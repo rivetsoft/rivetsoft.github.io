@@ -7,7 +7,7 @@ import Screenshot from "./Screenshot.astro";
 import Throwback from "./Throwback.astro";
 import type { ImageMetadata } from "astro";
 import { appBySlug, repoUrl, statusFor, statusLabel } from "../data/apps";
-import { releaseFor } from "../data/releases";
+import { releaseFor, releasesLink } from "../data/releases";
 import { shotSizes } from "../data/shots";
 import { url } from "../paths";
 
@@ -49,13 +49,13 @@ const codeUrl = app.repo ?? `${repoUrl}/tree/main/${folder}`;
   <p class="app-kicker">
     {app.icon && <img src={url(app.icon)} width="40" height="40" alt="" />}
     <span class={`badge badge-${status}`}>{statusLabel[status]}</span>
-    {release && <span class="app-version">{release.version}, {release.dateLabel}</span>}
+    {release && <a class="app-version" href={releasesLink(slug)}>Latest: {release.version}, {release.dateLabel}</a>}
   </p>
   <h1>{app.name}</h1>
   <p class="band-page-lead">{lead}</p>
   <p>{text}</p>
   <div class="cta-actions">
-    <a class="btn btn-primary" href="#download">{release ? `Download ${release.version} →` : "Get It →"}</a>
+    <a class="btn btn-primary" href={release ? releasesLink(slug) : "#download"}>{release ? "Download →" : "Get It →"}</a>
     <a class="btn btn-secondary" href={url(`docs/${slug}/`)}>Docs</a>
     <a class="btn btn-secondary" href={codeUrl}>GitHub</a>
   </div>

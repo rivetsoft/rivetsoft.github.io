@@ -1,7 +1,7 @@
 ---
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
-// with Rivet Welcome to install them), Desktop (Rivet Shell, its plugins, and Softcore), Docs and
-// Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
+// with Rivet Welcome to install them), Desktop (Rivet Shell, its plugins, and Softcore), Releases,
+// Docs and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
 // Without JavaScript, Apps and Desktop are plain links to their home page sections. On a
 // phone, the menus open in place as sections of the Menu sheet.
 import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
@@ -96,6 +96,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
         <p class="mega-foot">
           <a href={url("#apps-title")}>Every app on the home page</a>
           <a href={url("docs/apps/")}>Apps in the docs</a>
+          <a href={url("releases/")}>Every release</a>
         </p>
       </div>
     </div>
@@ -147,6 +148,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
         </div>
       </div>
     </div>
+    <a href={url("releases/")} aria-current={here("releases")}>Releases</a>
     <a href={url("docs/")} aria-current={here("docs")}>Docs</a>
     <a href={url("blog/")} aria-current={here("blog")}>Blog</a>
     <a class="repo" href={repoUrl} aria-label="GitHub repository" title="GitHub repository">

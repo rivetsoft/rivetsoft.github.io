@@ -13,6 +13,13 @@ export const appCategories = [
 
 export type AppCategory = (typeof appCategories)[number]["id"];
 
+/** The releases page's category filter: the home page's groups, with the desktop and Rivet Welcome as groups of their own. */
+export const releaseCategories = [{ id: "desktop", label: "Desktop" }, ...appCategories, { id: "welcome", label: "Rivet Welcome" }] as const;
+
+export function releaseCategory(app: { category?: AppCategory; spotlight?: "desktop" | "welcome" }): string {
+  return app.category ?? app.spotlight ?? "welcome";
+}
+
 export interface AppEntry {
   /** Route slug. The page is /{slug}/ */
   slug: string;
@@ -79,7 +86,6 @@ export interface AppEntry {
 }
 
 export const repoUrl = "https://github.com/rivetsoft/apps";
-export const allReleasesUrl = `${repoUrl}/releases`;
 /** Softcore's repository, where its releases are too. */
 export const softcoreRepoUrl = "https://github.com/rivetsoft/softcore";
 

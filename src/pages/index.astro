@@ -4,7 +4,7 @@ import Base from "../layouts/Base.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import StatusBadge from "../components/StatusBadge.astro";
 import { appCategories, apps, byReleaseStatus, repoUrl, statusFor } from "../data/apps";
-import { catalog, releaseFor } from "../data/releases";
+import { catalog, releaseFor, releasesLink } from "../data/releases";
 import { screenshot, shotSizes } from "../data/shots";
 import Screenshot from "../components/Screenshot.astro";
 import AppCard from "../components/AppCard.astro";
@@ -222,15 +222,7 @@ import islandArt from "../assets/mascot/island.svg?raw";
                   note={row.app.slug === "softcore" ? "An early pre-release that has run on one computer so far, so keep another session to log in to." : undefined}
                   links={[
                     { href: url(docs), label: "Docs", vh: `for ${row.app.name}` },
-                    ...(row.release
-                      ? [
-                          {
-                            href: url(`${row.app.slug}/#download`),
-                            label: row.release.prerelease ? `Download the ${row.release.version} pre-release` : `Download ${row.release.version}`,
-                            vh: `of ${row.app.name}`,
-                          },
-                        ]
-                      : []),
+                    ...(row.release ? [{ href: releasesLink(row.app.slug), label: "Releases", vh: `of ${row.app.name}` }] : []),
                   ]}
                 />
               </li>

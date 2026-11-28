@@ -1,7 +1,8 @@
 import { ownRepoApps, releaseApps, repoPath, type AppEntry } from "./apps";
 import fallback from "./releases.fallback.json";
 import ownRepoFallback from "./releases.own-repos.fallback.json";
-import { selectReleases, type AppRelease, type RawRelease } from "./release-model";
+import { url } from "../paths";
+import { listReleases, releaseAnchor, selectReleases, type AppRelease, type RawRelease } from "./release-model";
 
 const APPS_API = "https://api.github.com/repos/rivetsoft/apps/releases?per_page=100";
 
@@ -13,7 +14,10 @@ function env(name: string): string | undefined {
 export interface ReleaseCatalog {
   /** Where rivetsoft/apps' releases came from. */
   source: "github" | "fallback";
+  /** Each app's newest release. */
   bySlug: Record<string, AppRelease>;
+  /** Every release of every listed app, newest first, for the releases page. */
+  all: AppRelease[];
   /** Apps whose release info is the saved copy, because GitHub couldn't be reached. */
   fallbackSlugs: string[];
 }
@@ -57,31 +61,34 @@ function summary(releases: readonly AppRelease[]): string {
 }
 
 /** rivetsoft/apps: having no matching release at all means something is wrong, so the saved copy is used. */
-async function appsReleases(): Promise<{ releases: AppRelease[]; fallback: boolean }> {
+async function appsReleases(): Promise<{ releases: AppRelease[]; all: AppRelease[]; fallback: boolean }> {
   try {
-    const releases = selectReleases(await fetchReleases(env("RIVET_RELEASES_API") ?? APPS_API), releaseApps);
+    const raw = await fetchReleases(env("RIVET_RELEASES_API") ?? APPS_API);
+    const releases = selectReleases(raw, releaseApps);
     if (releases.length === 0) throw new Error("GitHub returned no matching releases");
     console.log(`[releases] rivetsoft/apps: ${summary(releases)}`);
-    return { releases, fallback: false };
+    return { releases, all: listReleases(raw, releaseApps), fallback: false };
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     console.warn(`[releases] rivetsoft/apps: using saved release info (${message})`);
-    return { releases: selectReleases(fallback as RawRelease[], releaseApps), fallback: true };
+    const raw = fallback as RawRelease[];
+    return { releases: selectReleases(raw, releaseApps), all: listReleases(raw, releaseApps), fallback: true };
   }
 }
 
 /** An app with a repository of its own. No release yet is a normal answer there. */
-async function ownRepoReleases(app: AppEntry): Promise<{ releases: AppRelease[]; fallback: boolean }> {
+async function ownRepoReleases(app: AppEntry): Promise<{ releases: AppRelease[]; all: AppRelease[]; fallback: boolean }> {
   const repo = repoPath(app.repo!);
   try {
-    const releases = selectReleases(await fetchReleases(`https://api.github.com/repos/${repo}/releases?per_page=100`), [app]);
+    const raw = await fetchReleases(`https://api.github.com/repos/${repo}/releases?per_page=100`);
+    const releases = selectReleases(raw, [app]);
     console.log(`[releases] ${repo}: ${summary(releases)}`);
-    return { releases, fallback: false };
+    return { releases, all: listReleases(raw, [app]), fallback: false };
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     console.warn(`[releases] ${repo}: using saved release info (${message})`);
     const saved = (ownRepoFallback as Record<string, RawRelease[]>)[repo] ?? [];
-    return { releases: selectReleases(saved, [app]), fallback: true };
+    return { releases: selectReleases(saved, [app]), all: listReleases(saved, [app]), fallback: true };
   }
 }
 
@@ -93,6 +100,9 @@ export const catalog: ReleaseCatalog = await (async () => {
   return {
     source: apps.fallback ? "fallback" : "github",
     bySlug: Object.fromEntries(releases.map((release) => [release.slug, release])),
+    all: [...apps.all, ...own.flatMap((entry) => entry.all)].sort(
+      (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.slug.localeCompare(b.slug),
+    ),
     fallbackSlugs: [
       ...(apps.fallback ? releaseApps.map((app) => app.slug) : []),
       ...own.filter((entry) => entry.fallback).map((entry) => entry.app.slug),
@@ -102,4 +112,11 @@ export const catalog: ReleaseCatalog = await (async () => {
 
 export function releaseFor(slug: string): AppRelease | undefined {
   return catalog.bySlug[slug];
+}
+
+/** The releases page, filtered to one app, at that app's newest release when it has one. */
+export function releasesLink(slug?: string): string {
+  if (!slug) return url("releases/");
+  const release = releaseFor(slug);
+  return url(`releases/?app=${encodeURIComponent(slug)}`) + (release ? `#${releaseAnchor(release)}` : "");
 }

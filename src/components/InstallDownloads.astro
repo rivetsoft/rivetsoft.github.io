@@ -1,10 +1,11 @@
 ---
-// The install guide's per-app downloads, from the release data. An app with no release, or a
-// release without this kind of file, gets a sentence instead of a link.
+// The install guide's per-app steps, from the release data. The file to download links to its
+// release on the releases page, which has the download, its checksum and the notes. An app with no
+// release, or a release without this kind of file, gets a sentence instead.
 import { Code, TabItem, Tabs } from "@astrojs/starlight/components";
-import { allReleasesUrl, ownRepoApps, pageApps, programFor, releaseApps } from "../data/apps";
+import { ownRepoApps, programFor, releaseApps } from "../data/apps";
 import { assetByKind, archiveFolder } from "../data/release-model";
-import { releaseFor } from "../data/releases";
+import { releaseFor, releasesLink } from "../data/releases";
 import { url } from "../paths";
 
 interface Props {
@@ -15,8 +16,6 @@ interface Props {
 
 const { kind, slug } = Astro.props;
 const chosen = slug ? [...releaseApps, ...ownRepoApps].filter((app) => app.slug === slug) : releaseApps;
-// An app with a repository of its own has its own releases page.
-const releasesUrl = slug && chosen[0]?.repo ? `${chosen[0].repo}/releases` : allReleasesUrl;
 const rows = chosen.map((app) => {
   const release = releaseFor(app.slug);
   const asset = release ? assetByKind(release, kind) : undefined;
@@ -26,9 +25,8 @@ const rows = chosen.map((app) => {
       : asset
         ? `chmod +x ${asset.name}\n./${asset.name}`
         : "";
-  const page = pageApps.some((entry) => entry.slug === app.slug) ? url(`${app.slug}/`) : undefined;
   const tab = app.name.replace(/^Rivet /, "");
-  return { app, release, asset, commands, page, tab, program: programFor(app) };
+  return { app, release, asset, commands, link: releasesLink(app.slug), tab, program: programFor(app) };
 });
 const ready = rows.filter((row) => row.asset);
 const waiting = rows.filter((row) => !row.asset);
@@ -39,8 +37,9 @@ const waiting = rows.filter((row) => !row.asset);
     ready.map((row) => (
       <>
         <p>
-          Download <a href={row.asset!.url}>{row.asset!.name}</a>
-          {row.release!.prerelease ? ` (${row.release!.version}, a pre-release)` : ` (${row.release!.version})`}.
+          Download <code>{row.asset!.name}</code> from{" "}
+          <a href={row.link}>{`${row.app.name} ${row.release!.version}`}</a>{" "}
+          on the releases page.{row.release!.prerelease ? " It is a pre-release." : ""}
         </p>
         <Code code={row.commands} lang="sh" />
       </>
@@ -50,32 +49,23 @@ const waiting = rows.filter((row) => !row.asset);
       {ready.map((row) => (
         <TabItem label={row.tab}>
           <p>
-            <a href={row.asset!.url}>{row.asset!.name}</a>
+            Download <code>{row.asset!.name}</code> from{" "}
+            <a href={row.link}>{`${row.app.name} ${row.release!.version}`}</a>{" "}
+            on the releases page.{row.release!.prerelease ? " It is a pre-release." : ""}
           </p>
           <Code code={row.commands} lang="sh" />
-          <p>
-            {row.app.name} {row.release!.version}
-            {row.release!.prerelease ? " is a pre-release." : "."}
-            {kind === "archive" && (
-              <>
-                {" "}
-                It installs the command <code>{row.program}</code>.
-              </>
-            )}
-            {kind === "archive" && row.app.slug === "shell" && <> It puts Rivet Shell Settings in the launcher.</>}
-            {kind === "archive" && row.app.slug === "files" && (
-              <>
-                {" "}
-                <code>./install.sh --default</code> makes it the default file manager.
-              </>
-            )}
-            {row.page && (
-              <>
-                {" "}
-                Other downloads are on the <a href={row.page}>{row.tab} page</a>.
-              </>
-            )}
-          </p>
+          {kind === "archive" && (
+            <p>
+              It installs the command <code>{row.program}</code>.
+              {row.app.slug === "shell" && <> It puts Rivet Shell Settings in the launcher.</>}
+              {row.app.slug === "files" && (
+                <>
+                  {" "}
+                  <code>./install.sh --default</code> makes it the default file manager.
+                </>
+              )}
+            </p>
+          )}
         </TabItem>
       ))}
     </Tabs>
@@ -86,7 +76,7 @@ const waiting = rows.filter((row) => !row.asset);
     <p>
       {slug ? "This download is not published yet" : `Not published as ${kind === "archive" ? "a portable build" : "an AppImage"} yet`}
       {slug ? "" : `: ${waiting.map((row) => row.app.name).join(", ")}`}. Look on{" "}
-      <a href={releasesUrl}>the releases page</a>, or build from source.
+      <a href={url("releases/")}>the releases page</a>, or build from source.
     </p>
   )
 }
