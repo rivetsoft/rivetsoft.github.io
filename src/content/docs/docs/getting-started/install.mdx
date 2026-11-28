@@ -6,7 +6,7 @@ description: Install the Rivet apps with Rivet Welcome, an AppImage, or the port
 import { Aside, Steps, TabItem, Tabs } from '@astrojs/starlight/components';
 import InstallDownloads from '../../../../components/InstallDownloads.astro';
 import { releaseApps } from '../../../../data/apps';
-import { releaseFor } from '../../../../data/releases';
+import { releaseFor, releasesLink } from '../../../../data/releases';
 
 export const welcome = releaseFor('welcome');
 
@@ -16,11 +16,11 @@ There are three ways to install a Rivet app, and every app has all three:
 - **An AppImage** is one file you run. Nothing is installed.
 - **The portable build** is an archive with `install.sh`, which installs the app for your user. It is the same file Welcome installs.
 
-The apps are {releaseApps.map((app) => app.name).join(', ')}. Each release also has GitHub's archive of the source code at its tag.
+The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, with its downloads, checksums, notes and GitHub's archive of the source code at its tag, is on the [releases page](/releases/).
 
 {welcome?.prerelease && (
   <Aside type="caution" title="Pre-release">
-    Welcome {welcome.version} is a pre-release.
+    Welcome <a href={releasesLink('welcome')}>{welcome.version}</a> is a pre-release.
   </Aside>
 )}
 
