@@ -1334,6 +1334,199 @@ a.download:hover {
   margin-top: 0.35rem;
 }
 
+a.app-version,
+a.card-version {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.release-go {
+  margin: 0.9rem 0 1rem;
+}
+
+/* The releases page: the filters as a sticker of a panel, then the releases newest first, each a
+   card with its notes, downloads and links. */
+.releases-head {
+  max-width: 46rem;
+}
+
+.rel-filter {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.1rem 1.1rem;
+  border: 2px solid #24121b;
+  background: var(--bg-raised);
+  box-shadow: 4px 4px 0 var(--shadow-hard);
+}
+
+.rel-filter[hidden],
+.rel[hidden],
+.rel-empty[hidden] {
+  display: none;
+}
+
+.rel-set {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.rel-set legend,
+.rel-search label {
+  padding: 0;
+  margin-bottom: 0.45rem;
+  font: 700 0.8rem/1.2 "Space Mono", ui-monospace, monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.rel-search label {
+  display: block;
+}
+
+.rel-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.rel-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.3rem 0.7rem;
+  border: 2px solid #24121b;
+  background: var(--bg);
+  box-shadow: 2px 2px 0 var(--shadow-hard);
+  color: var(--fg);
+  font: 700 0.82rem/1.1 "Space Mono", ui-monospace, monospace;
+  cursor: pointer;
+}
+
+.rel-option:has(input:checked) {
+  background: #fff270;
+  color: #24121b;
+}
+
+.rel-option:has(input:focus-visible) {
+  outline: 3px solid var(--accent-2);
+  outline-offset: 2px;
+}
+
+.rel-option input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: #d53f8c;
+}
+
+.rel-search input {
+  width: min(100%, 26rem);
+  min-height: 44px;
+  padding: 0.4rem 0.7rem;
+  border: 2px solid #24121b;
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+}
+
+.rel-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 0;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.rel-empty {
+  margin: 1.5rem 0 0;
+}
+
+.rel-list {
+  list-style: none;
+  display: grid;
+  gap: 1.5rem;
+  margin: 1.75rem 0 2rem;
+  padding: 0;
+}
+
+main .rel-list > li.rel {
+  max-width: none;
+  margin: 0;
+  padding: 1.1rem 1.2rem 0.6rem;
+  border: 2px solid #24121b;
+  background: var(--bg-raised);
+  box-shadow: 4px 4px 0 var(--shadow-hard);
+  scroll-margin-top: 5.5rem;
+  min-width: 0;
+}
+
+.rel:target {
+  outline: 3px solid #d53f8c;
+  outline-offset: 3px;
+}
+
+.rel-head {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+
+.rel-head img,
+.rel-blank {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+}
+
+.rel-title {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.rel-version {
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.85em;
+}
+
+.rel-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.7rem;
+  margin: 0.35rem 0 0.4rem;
+  color: var(--muted);
+}
+
+.rel-latest {
+  font: 700 0.75rem/1 "Space Mono", ui-monospace, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--fg);
+}
+
+.rel-anchor {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.85rem;
+}
+
+.rel .download-list {
+  max-width: none;
+}
+
 pre {
   max-width: 100%;
   overflow-x: auto;

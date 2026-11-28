@@ -4,7 +4,7 @@ import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
 import { appBySlug, repoUrl, statusFor, statusLabel } from "../data/apps";
-import { releaseFor } from "../data/releases";
+import { releaseFor, releasesLink } from "../data/releases";
 import { screenshot, shotSizes } from "../data/shots";
 import { url } from "../paths";
 // Rivet at a note, beside the downloads.
@@ -84,7 +84,7 @@ const looks = [
   <p class="app-kicker">
     <img src={url(app.icon ?? "rivet-notes.svg")} width="40" height="40" alt="" />
     <span class={`badge badge-${status}`}>{statusLabel[status]}</span>
-    {release && <span class="app-version">{release.version}, {release.dateLabel}</span>}
+    {release && <a class="app-version" href={releasesLink("notes")}>Latest: {release.version}, {release.dateLabel}</a>}
   </p>
   <h1>Rivet Notes</h1>
   <p class="band-page-lead">Markdown notes in plain folders.</p>
@@ -93,7 +93,7 @@ const looks = [
     Markdown app can open the same notes.
   </p>
   <div class="cta-actions">
-    <a class="btn btn-primary" href="#download">{release ? `Download ${release.version} →` : "Download →"}</a>
+    <a class="btn btn-primary" href={release ? releasesLink("notes") : "#download"}>Download →</a>
     <a class="btn btn-secondary" href={url("docs/notes/")}>Docs</a>
     <a class="btn btn-secondary" href={`${repoUrl}/tree/main/apps/rivet-notes`}>GitHub</a>
   </div>
