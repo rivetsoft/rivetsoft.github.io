@@ -46,6 +46,19 @@ export interface AppRelease {
   assets: ReleaseAsset[];
 }
 
+/**
+ * A rolling edge build: its tag (`rivet-notes-edge`) or its version (`0.4.1-edge.20261127.gabc1234`).
+ * The site never lists them; they are replaced every night.
+ */
+export function isEdge(tag: string): boolean {
+  return /-edge$/.test(tag) || /-edge\./.test(tag);
+}
+
+/** The id of a release on the releases page, such as files-0.11.1. */
+export function releaseAnchor(release: { slug: string; version: string }): string {
+  return `${release.slug}-${release.version}`;
+}
+
 const BARE_VERSION = /^v\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.]+)?$/;
 
 /** Longest prefix wins. "v" matches only a bare vX.Y.Z tag. */
@@ -202,12 +215,15 @@ function toAppRelease(slug: string, release: RawRelease): AppRelease {
   };
 }
 
-/** Skip drafts. Keep prereleases. One newest release per app, by publish date, then semver. */
+function listable(release: RawRelease): release is RawRelease & { tag_name: string; published_at: string; html_url: string } {
+  return !release.draft && Boolean(release.tag_name && release.published_at && release.html_url) && !isEdge(release.tag_name ?? "");
+}
+
+/** Skip drafts and edge builds. Keep prereleases. One newest release per app, by publish date, then semver. */
 export function selectReleases(raw: readonly RawRelease[], apps: readonly TagApp[]): AppRelease[] {
   const best = new Map<string, RawRelease>();
   for (const release of raw) {
-    if (release.draft) continue;
-    if (!release.tag_name || !release.published_at || !release.html_url) continue;
+    if (!listable(release)) continue;
     const slug = matchSlug(release.tag_name, apps);
     if (!slug) continue;
     const current = best.get(slug);
@@ -219,6 +235,22 @@ export function selectReleases(raw: readonly RawRelease[], apps: readonly TagApp
     if (release) selected.push(toAppRelease(app.slug, release));
   }
   return selected;
+}
+
+/** Every published release of these apps, newest first: no drafts, no edge builds, each tag once. */
+export function listReleases(raw: readonly RawRelease[], apps: readonly TagApp[]): AppRelease[] {
+  const seen = new Set<string>();
+  const releases: AppRelease[] = [];
+  for (const release of raw) {
+    if (!listable(release) || seen.has(release.tag_name)) continue;
+    const slug = matchSlug(release.tag_name, apps);
+    if (!slug) continue;
+    seen.add(release.tag_name);
+    releases.push(toAppRelease(slug, release));
+  }
+  return releases.sort(
+    (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || compareVersions(b.version, a.version) || a.slug.localeCompare(b.slug),
+  );
 }
 
 export function assetByKind(release: AppRelease, kind: AssetKind): ReleaseAsset | undefined {

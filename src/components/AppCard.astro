@@ -7,6 +7,7 @@ import { getImage } from "astro:assets";
 import Screenshot from "./Screenshot.astro";
 import Throwback from "./Throwback.astro";
 import { statusFor, statusLabel, type AppEntry } from "../data/apps";
+import { releasesLink } from "../data/releases";
 import type { AppRelease } from "../data/release-model";
 import { assetShot, screenshot, shotSizes } from "../data/shots";
 import { url } from "../paths";
@@ -31,7 +32,7 @@ const status = statusFor(app, release);
 const soon = status === "soon";
 const page = url(`${app.slug}/`);
 const icon = app.icon ?? app.homeIcon;
-const version = !soon && release && (release.prerelease ? `${release.version} pre-release, ${release.dateLabel}` : `${release.version}, ${release.dateLabel}`);
+const version = !soon && release && `Latest: ${release.version}, ${release.dateLabel}`;
 const thumbs = await Promise.all(
   (app.homeShots ?? []).map(async (shot) => {
     const img = assetShot(shot.file);
@@ -55,7 +56,7 @@ const thumbs = await Promise.all(
     <Heading class="app-card-name">{soon ? app.name : <a href={page}>{app.name}</a>}</Heading>
     <p class="app-card-status">
       <span class={`badge badge-${status}`}>{statusLabel[status]}</span>
-      {version && <span class="card-version">{version}</span>}
+      {version && <a class="card-version" href={releasesLink(app.slug)}>{version}<span class="vh">, {app.name} releases</span></a>}
     </p>
     <p class="app-card-line">{app.line}</p>
     {

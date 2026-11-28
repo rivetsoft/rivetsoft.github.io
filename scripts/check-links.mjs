@@ -18,6 +18,9 @@ export function brokenLinks(dist) {
     if (target.endsWith("/")) return existsSync(join(file, "index.html"));
     return existsSync(file) && (statSync(file).isFile() || existsSync(join(file, "index.html")));
   };
+  let ids;
+  const releaseIds = () =>
+    (ids ??= new Set([...readFileSync(join(dist, "releases", "index.html"), "utf8").matchAll(/\sid="([^"]+)"/g)].map((match) => match[1])));
   const broken = [];
   for (const page of pages) {
     const from = "/" + relative(dist, page).split(sep).join("/");
@@ -29,6 +32,9 @@ export function brokenLinks(dist) {
       if (!path) continue;
       const target = path.startsWith("/") ? path : posix.join(posix.dirname(from), path);
       if (!found(target.replace(/^\//, ""))) broken.push(`${from} -> ${raw}`);
+      // A link to one release must land on it: the releases page has an id for each.
+      const hash = raw.split("#")[1];
+      if (hash && target.replace(/^\//, "") === "releases/" && found("releases/") && !releaseIds().has(decodeURIComponent(hash))) broken.push(`${from} -> ${raw}`);
     }
   }
   return { pages: pages.length, broken: [...new Set(broken)] };

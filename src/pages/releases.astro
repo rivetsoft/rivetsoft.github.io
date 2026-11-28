@@ -1,0 +1,269 @@
+---
+// Every release of every listed app and of Softcore, newest first, built from the same release
+// data as the rest of the site. Each one has its downloads, checksums and notes, and an id to link
+// to. The filters (app, channel, category, words) live in the address, so a filtered list can be
+// shared: /releases/?app=files&channel=stable. Without JavaScript the filters stay hidden and every
+// release shows. Edge builds, and held or coming soon apps, never get here: the release data leaves
+// them out.
+import Base from "../layouts/Base.astro";
+import { apps, releaseCategories, releaseCategory, repoUrl } from "../data/apps";
+import { formatBytes, releaseAnchor, renderMarkdown, sourceArchives, splitRenderedNotes } from "../data/release-model";
+import { catalog } from "../data/releases";
+import { url } from "../paths";
+import { breadcrumb, siteRoot } from "../seo";
+
+const bySlug = new Map(apps.map((app) => [app.slug, app]));
+const releases = catalog.all.flatMap((release) => {
+  const app = bySlug.get(release.slug);
+  if (!app) return [];
+  // A screenshot at the top of a release's notes is left out: the app's page has its pictures.
+  const notes = splitRenderedNotes(renderMarkdown(release.notes.replace(/^\s*!\[[^\]]*\]\([^)]*\)\s*$/gm, "")));
+  const words = [app.name, app.slug, release.version, release.tag, release.notes].join(" ").toLowerCase();
+  return [{ release, app, notes, words, category: releaseCategory(app), icon: app.icon ?? app.homeIcon, sources: sourceArchives(app.repo ?? repoUrl, release.tag) }];
+});
+// The app filter lists the apps that have a release, by name; the category filter only the groups that have one.
+const filterApps = [...new Map(releases.map(({ app }) => [app.slug, app])).values()].sort((a, b) => a.name.localeCompare(b.name));
+const filterCategories = releaseCategories.filter((category) => releases.some((entry) => entry.category === category.id));
+const latest = new Set(Object.values(catalog.bySlug).map((release) => release.tag));
+const description = "Every Rivet app and Softcore release, newest first, with its downloads, checksums and notes.";
+---
+
+<Base
+  title="Releases"
+  description={description}
+  current="releases"
+  jsonLd={[
+    breadcrumb([
+      { name: "Rivetsoft", url: siteRoot },
+      { name: "Releases", url: `${siteRoot}releases/` },
+    ]),
+  ]}
+>
+  <header class="blog-head releases-head">
+    <h1>Releases</h1>
+    <p>
+      Every release of the apps and Softcore, newest first. An AppImage is one file you run; a portable build is an
+      archive with <code>install.sh</code>. <a href={url("welcome/")}>Rivet Welcome</a> installs and updates them for
+      you, and the <a href={url("docs/getting-started/install/")}>install guide</a> has the steps.
+    </p>
+    {
+      catalog.fallbackSlugs.length > 0 && (
+        <p class="notice">GitHub was unreachable when this page was built, so some of this is the last saved release info.</p>
+      )
+    }
+  </header>
+
+  <form class="rel-filter" data-rel-filter hidden aria-label="Filter releases">
+    <fieldset class="rel-set">
+      <legend>App</legend>
+      <div class="rel-options">
+        {
+          filterApps.map((app) => (
+            <label class="rel-option">
+              <input type="checkbox" name="app" value={app.slug} />
+              <span>{app.name}</span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+    <fieldset class="rel-set">
+      <legend>Channel</legend>
+      <div class="rel-options">
+        <label class="rel-option"><input type="radio" name="channel" value="" checked /><span>Both</span></label>
+        <label class="rel-option"><input type="radio" name="channel" value="stable" /><span>Stable</span></label>
+        <label class="rel-option"><input type="radio" name="channel" value="pre" /><span>Pre-release</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="rel-set">
+      <legend>Category</legend>
+      <div class="rel-options">
+        {
+          filterCategories.map((category) => (
+            <label class="rel-option">
+              <input type="checkbox" name="category" value={category.id} />
+              <span>{category.label}</span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+    <div class="rel-search">
+      <label for="rel-q">Search the notes</label>
+      <input id="rel-q" type="search" name="q" autocomplete="off" />
+    </div>
+    <p class="rel-summary">
+      <span data-rel-status role="status">{releases.length} releases</span>
+      <button type="reset" class="chip" data-rel-clear>Clear filters</button>
+    </p>
+  </form>
+
+  <p class="rel-empty" data-rel-empty hidden>No release matches these filters. Clear one to see more.</p>
+
+  <ol class="rel-list" aria-label="Releases, newest first">
+    {
+      releases.map(({ release, app, notes, words, category, icon, sources }) => (
+        <li
+          class="rel"
+          id={releaseAnchor(release)}
+          data-app={app.slug}
+          data-channel={release.prerelease ? "pre" : "stable"}
+          data-category={category}
+          data-words={words}
+        >
+          <article aria-labelledby={`${releaseAnchor(release)}-title`}>
+            <header class="rel-head">
+              {icon ? <img src={url(icon)} width="48" height="48" alt="" loading="lazy" /> : <span class="rel-blank" />}
+              <div>
+                <h2 class="rel-title" id={`${releaseAnchor(release)}-title`}>
+                  {app.name} <span class="rel-version">{release.version}</span>
+                </h2>
+                <p class="rel-meta">
+                  <time datetime={release.publishedAt}>{release.dateLabel}</time>
+                  <span class={`badge ${release.prerelease ? "badge-alpha" : "badge-released"}`}>{release.prerelease ? "Pre-release" : "Stable"}</span>
+                  {latest.has(release.tag) && <span class="rel-latest">Latest</span>}
+                  <a class="rel-anchor" href={`#${releaseAnchor(release)}`}>
+                    Link<span class="vh"> to {app.name} {release.version}</span>
+                  </a>
+                </p>
+              </div>
+            </header>
+            {notes.lead && <div class="notes-body" set:html={notes.lead} />}
+            {notes.rest && (
+              <details class="notes">
+                <summary>Release notes<span class="vh"> for {app.name} {release.version}</span></summary>
+                <div class="notes-body" set:html={notes.rest} />
+              </details>
+            )}
+            {release.assets.length > 0 ? (
+              <ul class="download-list" aria-label={`Downloads for ${app.name} ${release.version}`}>
+                {release.assets.map((asset) => (
+                  <li>
+                    <a class="download" href={asset.url}>
+                      <span class="download-kind">{asset.label}</span>
+                      <span class="download-name">{asset.name}</span>
+                      {asset.size > 0 && <span class="download-size">{formatBytes(asset.size)}</span>}
+                    </a>
+                    {asset.checksumUrl && (
+                      <a class="checksum" href={asset.checksumUrl}>
+                        sha256<span class="vh"> checksum for {asset.name}</span>
+                      </a>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p>No downloads are attached to this release.</p>
+            )}
+            <ul class="release-links">
+              {sources.map((source) => (
+                <li>
+                  <a href={source.url}>
+                    {source.label}
+                    <span class="vh"> of {app.name} {release.version}</span>
+                  </a>
+                </li>
+              ))}
+              <li>
+                <a href={release.htmlUrl}>
+                  On GitHub<span class="vh">: {app.name} {release.version}</span>
+                </a>
+              </li>
+              {bySlug.has(app.slug) && (
+                <li>
+                  <a href={url(`${app.slug}/`)}>About {app.name}</a>
+                </li>
+              )}
+            </ul>
+          </article>
+        </li>
+      ))
+    }
+  </ol>
+</Base>
+
+<script is:inline>
+  (function () {
+    var form = document.querySelector("[data-rel-filter]");
+    if (!form) return;
+    var items = Array.prototype.slice.call(document.querySelectorAll(".rel"));
+    var status = form.querySelector("[data-rel-status]");
+    var empty = document.querySelector("[data-rel-empty]");
+    var search = form.querySelector("#rel-q");
+    form.hidden = false;
+
+    function checked(name) {
+      return Array.prototype.slice
+        .call(form.querySelectorAll('input[name="' + name + '"]:checked'))
+        .map(function (input) { return input.value; })
+        .filter(Boolean);
+    }
+
+    // The address holds the filters: app and category repeat or take commas, channel is stable or pre.
+    function fromAddress() {
+      var params = new URLSearchParams(location.search);
+      var list = function (name) {
+        return params.getAll(name).join(",").split(",").filter(Boolean);
+      };
+      var appsWanted = list("app");
+      var categories = list("category");
+      var channel = params.get("channel") || "";
+      Array.prototype.forEach.call(form.querySelectorAll('input[name="app"]'), function (input) {
+        input.checked = appsWanted.indexOf(input.value) >= 0;
+      });
+      Array.prototype.forEach.call(form.querySelectorAll('input[name="category"]'), function (input) {
+        input.checked = categories.indexOf(input.value) >= 0;
+      });
+      Array.prototype.forEach.call(form.querySelectorAll('input[name="channel"]'), function (input) {
+        input.checked = input.value === (channel === "stable" || channel === "pre" ? channel : "");
+      });
+      search.value = params.get("q") || "";
+    }
+
+    function toAddress() {
+      var params = new URLSearchParams();
+      checked("app").forEach(function (value) { params.append("app", value); });
+      var channel = checked("channel")[0];
+      if (channel) params.set("channel", channel);
+      checked("category").forEach(function (value) { params.append("category", value); });
+      if (search.value.trim()) params.set("q", search.value.trim());
+      var query = params.toString();
+      history.replaceState(null, "", location.pathname + (query ? "?" + query : "") + location.hash);
+    }
+
+    function apply() {
+      var appsWanted = checked("app");
+      var categories = checked("category");
+      var channel = checked("channel")[0];
+      var words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      var shown = 0;
+      items.forEach(function (item) {
+        var show =
+          (appsWanted.length === 0 || appsWanted.indexOf(item.dataset.app) >= 0) &&
+          (categories.length === 0 || categories.indexOf(item.dataset.category) >= 0) &&
+          (!channel || item.dataset.channel === channel) &&
+          words.every(function (word) { return item.dataset.words.indexOf(word) >= 0; });
+        item.hidden = !show;
+        if (show) shown += 1;
+      });
+      status.textContent = shown === items.length ? items.length + " releases" : shown + " of " + items.length + " releases";
+      empty.hidden = shown > 0;
+    }
+
+    fromAddress();
+    apply();
+    var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target && !target.hidden) target.scrollIntoView();
+
+    form.addEventListener("change", function () { apply(); toAddress(); });
+    var typing;
+    search.addEventListener("input", function () {
+      clearTimeout(typing);
+      typing = setTimeout(function () { apply(); toAddress(); }, 150);
+    });
+    form.addEventListener("submit", function (event) { event.preventDefault(); });
+    form.addEventListener("reset", function () {
+      setTimeout(function () { apply(); toAddress(); search.focus(); }, 0);
+    });
+  })();
+</script>
