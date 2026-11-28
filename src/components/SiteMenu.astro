@@ -185,14 +185,29 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     var menuBtn = document.getElementById("menu-toggle");
     var themeBtn = document.getElementById("theme");
     var wide = window.matchMedia("(min-width: 960px) and (hover: hover)");
+    var desk = window.matchMedia("(min-width: 960px)");
     var items = Array.prototype.slice.call(document.querySelectorAll("[data-menu]"));
     var timers = new Map();
 
+    // On a phone the open menu is a sheet that scrolls on its own, from just under the header's
+    // top row to the bottom of the screen, while the page behind it stays put.
+    function fitSheet() {
+      nav.style.setProperty("--menu-top", Math.max(0, nav.getBoundingClientRect().top) + "px");
+    }
+    function setSheet(open) {
+      nav.classList.toggle("is-open", open);
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      document.documentElement.classList.toggle("menu-locked", open && !desk.matches);
+      if (open) fitSheet();
+    }
     if (menuBtn && nav) {
       menuBtn.addEventListener("click", function () {
-        var open = !nav.classList.contains("is-open");
-        nav.classList.toggle("is-open", open);
-        menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        setSheet(!nav.classList.contains("is-open"));
+      });
+      window.addEventListener("resize", function () {
+        if (!nav.classList.contains("is-open")) return;
+        document.documentElement.classList.toggle("menu-locked", !desk.matches);
+        fitSheet();
       });
     }
 
@@ -427,6 +442,17 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 
   .site-nav.is-open {
     display: flex;
+    max-height: calc(100vh - var(--menu-top, 4rem));
+    max-height: calc(100dvh - var(--menu-top, 4rem));
+    box-sizing: border-box;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  :global(html.menu-locked),
+  :global(html.menu-locked body) {
+    overflow: hidden;
   }
 
   .site-nav > a,
@@ -670,13 +696,16 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
       display: none;
     }
 
-    .site-nav {
+    .site-nav,
+    .site-nav.is-open {
       display: flex;
       flex-basis: auto;
       flex-direction: row;
       align-items: center;
       gap: 0.15rem;
       padding-bottom: 0;
+      max-height: none;
+      overflow: visible;
     }
 
     /* On a wide screen a panel hangs under the header, at the right, over the page. */
