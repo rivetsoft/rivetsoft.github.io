@@ -1,6 +1,6 @@
 ---
 title: What isn't built yet
-description: What in Softcore is in daily use on real hardware, what is checked by tests, what isn't checked yet, and what is missing.
+description: What in Softcore works on real hardware, what is checked by tests, what isn't checked yet, and what is missing.
 ---
 
 Softcore is early. This page is the honest list.
@@ -14,8 +14,6 @@ Softcore is early. This page is the honest list.
 - Each part of screen sharing on its own: the D-Bus service called by hand, the picker, and the stream read by GStreamer.
 
 ## Tested on real hardware
-
-Softcore has been its author's everyday desktop since the start, on a real machine.
 
 - **Real displays.** Started from a TTY and from a display manager's login screen, drawing with one GPU.
 - **Real keyboards and mice.** Typing, bindings, the pointer, the wheel and clicks, all through libinput.
