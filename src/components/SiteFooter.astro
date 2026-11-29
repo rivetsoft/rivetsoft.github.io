@@ -1,0 +1,285 @@
+---
+// The site's footer, on the site and in the docs: the name and a line about Rivet, then a column
+// each for the apps by group, the desktop, getting Rivet, the docs, the newest comparisons from
+// the blog and the community, then the license. Coming soon apps are listed with a badge and no
+// link, as in the header menu. Plain links and no script, so it works without JavaScript.
+import { getCollection } from "astro:content";
+import { appCategories, apps, appBySlug, repoUrl, softcoreRepoUrl } from "../data/apps";
+import { url } from "../paths";
+
+const groups = appCategories
+  .map((category) => ({ ...category, apps: apps.filter((app) => app.category === category.id) }))
+  .filter((group) => group.apps.length > 0);
+const desktop = ["shell", "softcore", ...apps.filter((app) => app.spotlight === "desktop" && app.comingSoon).map((app) => app.slug)].map(appBySlug);
+const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comingSoon);
+const comparisons = (await getCollection("blog", (post) => post.data.category === "comparisons"))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+  .slice(0, 4);
+---
+
+<footer class="rivet-footer">
+  <div class="rf-inner">
+    <div class="rf-brand">
+      <a class="rf-name" href={url()}>
+        <img src={url("rivet-mark.svg")} width="34" height="36" alt="" loading="lazy" />
+        Rivetsoft
+      </a>
+      <p>Nifty apps and a desktop for Linux, made in Rust and dressed in your wallpaper's colors.</p>
+    </div>
+    <nav class="rf-cols" aria-label="Site">
+      <section class="rf-col rf-apps" aria-labelledby="rf-apps">
+        <h2 id="rf-apps">Apps</h2>
+        <div class="rf-groups">
+          {
+            groups.map((group) => (
+              <div>
+                <h3>{group.label}</h3>
+                <ul>
+                  {group.apps.map((app) => (
+                    <li>{app.comingSoon ? <span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span> : <a href={url(`${app.slug}/`)}>{app.name}</a>}</li>
+                  ))}
+                </ul>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+      <section class="rf-col" aria-labelledby="rf-desktop">
+        <h2 id="rf-desktop">Desktop</h2>
+        <ul>
+          {desktop.map((app) => (
+            <li>{app.comingSoon ? <span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span> : <a href={url(`${app.slug}/`)}>{app.name}</a>}</li>
+          ))}
+          <li><a href={url("plugins/")}>Plugins</a></li>
+        </ul>
+      </section>
+      <section class="rf-col" aria-labelledby="rf-get">
+        <h2 id="rf-get">Get Rivet</h2>
+        <ul>
+          <li><a href={url("docs/getting-started/install/")}>Install</a></li>
+          <li><a href={url("welcome/")}>Rivet Welcome</a></li>
+          <li><a href={url("releases/")}>Releases</a></li>
+          {welcomeSoon.map((app) => (
+            <li><span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span></li>
+          ))}
+        </ul>
+      </section>
+      <section class="rf-col" aria-labelledby="rf-docs">
+        <h2 id="rf-docs">Docs</h2>
+        <ul>
+          <li><a href={url("docs/getting-started/install/")}>Getting started</a></li>
+          <li><a href={url("docs/apps/")}>Apps overview</a></li>
+          <li><a href={url("docs/contributing/")}>Contributing</a></li>
+          <li><a href={url("docs/contributing/ethos/")}>Ethos</a></li>
+          <li><a href={url("docs/contributing/building-an-app/")}>Building an app</a></li>
+        </ul>
+      </section>
+      <section class="rf-col" aria-labelledby="rf-compare">
+        <h2 id="rf-compare">Compare</h2>
+        <ul>
+          {comparisons.map((post) => (
+            <li><a href={url(`blog/${post.id}/`)}>{post.data.title}</a></li>
+          ))}
+          <li><a class="rf-more" href={url("blog/category/comparisons/")}>All comparisons →</a></li>
+        </ul>
+      </section>
+      <section class="rf-col" aria-labelledby="rf-community">
+        <h2 id="rf-community">Community</h2>
+        <ul>
+          <li><a href={repoUrl}>The apps on GitHub</a></li>
+          <li><a href={softcoreRepoUrl}>Softcore on GitHub</a></li>
+          <li><a href="https://github.com/rivetsoft/rivetsoft.github.io">This site on GitHub</a></li>
+          <li><a href={`${repoUrl}/issues`}>Report a Bug</a></li>
+          <li><a href={url("blog/")}>Blog</a></li>
+          <li><a href={url("rss.xml")}>RSS feed</a></li>
+        </ul>
+      </section>
+    </nav>
+    <div class="rf-base">
+      <p>
+        <a href={`${repoUrl}/blob/main/LICENSE-MIT`}>MIT</a> or <a href={`${repoUrl}/blob/main/LICENSE-APACHE`}>Apache-2.0</a>.
+        <span class="rf-vibe">Proudly vibe-coded with sloppy love.</span>
+      </p>
+      <p class="rf-visits">Visits are counted with self-hosted Umami. No cookies, no personal data.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .rivet-footer {
+    width: 100%;
+    margin-top: 4rem;
+    container-type: inline-size;
+    padding: 0 var(--frame, 1.25rem) 2.5rem;
+    color: var(--fg);
+  }
+
+  .rf-inner {
+    display: grid;
+    align-items: start;
+    gap: 2rem;
+    padding: 1.75rem clamp(1.1rem, 3vw, 2.25rem);
+    border: 2px solid #24121b;
+    background: var(--bg-raised);
+    box-shadow: 6px 6px 0 var(--shadow-hard);
+  }
+
+  .rf-brand {
+    display: grid;
+    gap: 0.5rem;
+    max-width: 34rem;
+  }
+
+  .rf-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    width: fit-content;
+    color: var(--fg);
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .rf-brand p,
+  .rf-base p {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .rf-cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1.25rem;
+  }
+
+  .rf-apps {
+    grid-column: 1 / -1;
+  }
+
+  .rf-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem 1.25rem;
+  }
+
+  .rf-col h2 {
+    margin: 0 0 0.7rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--fg);
+    color: var(--fg);
+    font-family: var(--sl-font-mono, "Space Mono", ui-monospace, monospace);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .rf-col h3 {
+    margin: 0 0 0.35rem;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 500;
+  }
+
+  .rivet-footer ul {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .rivet-footer li {
+    margin: 0;
+    max-width: none;
+    font-size: 0.92rem;
+    line-height: 1.35;
+    overflow-wrap: break-word;
+  }
+
+  .rivet-footer a {
+    color: var(--fg);
+    text-decoration: none;
+  }
+
+  .rf-cols a:hover,
+  .rf-base a:hover {
+    color: var(--press);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  .rf-base a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  .rf-more {
+    font-weight: 700;
+  }
+
+  .rf-soon {
+    color: var(--muted);
+  }
+
+  .rf-soon .badge {
+    display: inline-block;
+    min-height: 0;
+    border: 1px solid #24121b;
+    background: #8fd5ee;
+    color: #24121b;
+    font-weight: 700;
+    margin-left: 0.2rem;
+    padding: 0 0.35rem;
+    font-size: 0.68rem;
+    vertical-align: 0.1em;
+    box-shadow: 1px 1px 0 var(--shadow-hard);
+  }
+
+  .rf-base {
+    display: grid;
+    gap: 0.35rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.9rem;
+  }
+
+  .rf-vibe {
+    margin-left: 0.3rem;
+  }
+
+  .rf-visits {
+    font-size: 0.82rem;
+  }
+
+  /* The home page ends on the same line as its last heading, so the footer leaves it out there. */
+  :global(body:has(.band-bio)) .rf-vibe {
+    display: none;
+  }
+
+  /* The footer measures itself rather than the window, since in the docs it sits in the narrower
+     column beside the sidebar. */
+  @container (min-width: 660px) {
+    .rf-cols {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @container (min-width: 900px) {
+    .rf-groups {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @container (min-width: 1100px) {
+    .rf-inner {
+      grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+      gap: 2rem 3rem;
+    }
+
+    .rf-base {
+      grid-column: 1 / -1;
+    }
+  }
+</style>
