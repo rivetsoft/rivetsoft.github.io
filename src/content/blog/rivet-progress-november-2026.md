@@ -22,7 +22,7 @@ Here's what landed, roughly in order of how much noise it made.
 
 [Softcore](/softcore/) is Rivet's own Wayland compositor: windows sit in columns on a strip that runs off both sides of the screen, and you scroll through them. It works the way niri does, so niri's actions and `niri msg` carry over, and it is written from scratch in Rust on Smithay.
 
-Its first release, 0.1.0, came out on November 27 as a **pre-release**. It has run on its author's computer and not many others yet, so keep another session to log in to. It already has workspaces per display, tabs, floating windows, scratchpads, the overview, chords, rules, built-in screen sharing and screenshots that open in Rivet Snip.
+Its first release, 0.1.0, came out on November 27 as a **pre-release**. It already has workspaces per display, tabs, floating windows, scratchpads, the overview, chords, rules, built-in screen sharing and screenshots that open in Rivet Snip.
 
 ![Softcore's overview, with two workspaces drawn at half size over the wallpaper](../../assets/softcore/overview.jpg)
 
