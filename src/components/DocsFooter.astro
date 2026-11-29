@@ -1,5 +1,21 @@
 ---
 import Default from "@astrojs/starlight/components/Footer.astro";
+import { url } from "../paths";
 ---
 
 <Default />
+<p class="docs-contribute">
+  Rivet is open source. <a href={url("docs/contributing/")}>Help build it</a>.
+</p>
+
+<style>
+  .docs-contribute {
+    margin-top: 1.5rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-3);
+  }
+
+  .docs-contribute a {
+    color: var(--sl-color-text-accent);
+  }
+</style>
