@@ -389,7 +389,7 @@ export const allApps: AppEntry[] = [
   {
     slug: "vice",
     homeShots: [
-      { file: "screenshots/rivet-vice-wide.png", alt: "Rivet Vice inside a trip archive, with folders of photos, maps and notes and a dozen files" },
+      { file: "screenshots/rivet-vice-wide.png", alt: "Rivet Vice inside a trip archive, with its icon toolbar, folders of photos, maps and notes and a dozen files" },
     ],
     homePoints: [
       { icon: "cd", text: "Zip, tar, 7z and more" },
@@ -403,7 +403,7 @@ export const allApps: AppEntry[] = [
     nav: false,
     applicationCategory: "UtilitiesApplication",
     cardShot: "rivet-vice-wide.png",
-    cardAlt: "Rivet Vice inside a trip archive, with folders of photos, maps and notes and a dozen files",
+    cardAlt: "Rivet Vice inside a trip archive, with its icon toolbar, folders of photos, maps and notes and a dozen files",
     cardCaption: "Rivet Vice, looking inside an archive.",
     icon: "rivet-vice.svg",
     readme: "apps/rivet-vice/README.md",

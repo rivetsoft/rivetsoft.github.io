@@ -11,7 +11,7 @@ Rivet Vice opens an archive and shows what is in it, folder by folder. Take out 
 
 Vice opens zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb and rpm, and single compressed files (gz, xz, bz2, zst). It runs the archive tools the computer already has (`zip`, `unzip`, `tar`, `7z`), so what it can open depends on which are installed.
 
-Walk through the folders like a file manager. Each row shows its size and when it was last changed. Click a heading to sort by it. In Rivet Files, right-click an archive and choose **Open in Rivet Vice**.
+Walk through the folders as in Rivet Files, with the same toolbar and a button for each folder. Each row shows its type icon, size, type and when it was last changed. Click a heading, or use the sort button, to sort by it. `Ctrl+F` finds names anywhere in the archive. In Rivet Files, right-click an archive and choose **Open in Rivet Vice**.
 
 ## Taking things out
 
@@ -21,13 +21,20 @@ Select rows and **Extract Selected** takes out only those, keeping the folders t
 
 ## Making an archive
 
-**Compress a Folder**, or drop files on the window, then choose the name and the kind: zip, tar.gz, tar.xz, tar.zst or 7z.
+**New Archive** makes one of files or of a folder, or drop files on the window. Then choose the name and the kind: zip, tar.gz, tar.xz, tar.zst or 7z.
+
+## Adding to an archive
+
+**Add**, or dropping files on an open archive, puts them into the folder shown. This works for zip, 7z and plain tar. A name already in the archive gets a number after it. Adding is built from source and comes in the next release.
 
 ## Keys
 
 | Key | What |
 | --- | --- |
 | `Ctrl+O` | Open an archive |
+| `Ctrl+N` | Make a new archive of files |
+| `Ctrl+E` | Extract everything |
+| `Ctrl+F` | Find names in the archive |
 | `Ctrl+A` | Select everything in the folder shown |
 | `Backspace`, `Alt+Up` | Go up a folder |
 | `Escape` | Clear the selection |
@@ -43,7 +50,7 @@ rivet-vice --compress --format tar.gz FILE…
 
 ## Not yet
 
-Adding to or deleting from an archive, opening a file straight from one, archives with a password, and archives split into parts.
+Adding to a compressed tar, deleting from an archive, opening a file straight from one, archives with a password, and archives split into parts.
 
 ## Get it
 
