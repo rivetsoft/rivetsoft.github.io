@@ -98,6 +98,14 @@ export default defineConfig({
           ],
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },
+        {
+          label: "Contributing",
+          items: [
+            { label: "Ethos", link: "/docs/contributing/ethos/" },
+            { label: "Contributing", link: "/docs/contributing/" },
+            { label: "Building an app", link: "/docs/contributing/building-an-app/" },
+          ],
+        },
       ],
     }),
     sitemap(),
