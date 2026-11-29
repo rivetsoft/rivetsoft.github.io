@@ -10,9 +10,11 @@ interface Props {
   current?: string;
   jsonLd?: unknown[];
   ogType?: string;
+  image?: { url: string; width: number; height: number; alt: string };
+  article?: { published: Date; modified?: Date; section: string; tags: string[] };
 }
 
-const { title, description, current = "", jsonLd = [], ogType = "website" } = Astro.props;
+const { title, description, current = "", jsonLd = [], ogType = "website", image, article } = Astro.props;
 const documentTitle = current === "home" ? "Rivetsoft: a Linux desktop shell and apps in Rust" : `${title} | Rivetsoft`;
 ---
 
@@ -23,8 +25,9 @@ const documentTitle = current === "home" ? "Rivetsoft: a Linux desktop shell and
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{documentTitle}</title>
     <meta name="description" content={description} />
-    <Seo title={documentTitle} description={description} jsonLd={jsonLd} ogType={ogType} />
+    <Seo title={documentTitle} description={description} jsonLd={jsonLd} ogType={ogType} image={image} article={article} />
     <link rel="icon" href={url("rivet-mark.svg")} type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="Rivetsoft blog" href={url("rss.xml")} />
     <script
       is:inline
       defer
