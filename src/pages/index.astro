@@ -218,7 +218,6 @@ import islandArt from "../assets/mascot/island.svg?raw";
                   heading="h3"
                   role={role}
                   lead
-                  note={row.app.slug === "softcore" ? "An early pre-release that has run on one computer so far, so keep another session to log in to." : undefined}
                   links={[
                     { href: url(docs), label: "Docs", vh: `for ${row.app.name}` },
                     ...(row.release ? [{ href: releasesLink(row.app.slug), label: "Releases", vh: `of ${row.app.name}` }] : []),
