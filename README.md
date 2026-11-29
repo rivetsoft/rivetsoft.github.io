@@ -51,6 +51,37 @@ The site rebuilds on every push to `main`, from Actions' Run workflow button, fr
 
 Put screenshots in `src/assets/screenshots/` and show them with the `Screenshot` component (or `Shot`, for a figure with a caption). The build makes AVIF and WebP copies in a few widths, so a phone loads one about as wide as its screen; the link around a picture opens the original. In the docs, link a picture by its relative path, such as `../../../../assets/screenshots/icons-wide.png`. If you do not have a picture, do not draw a fake window. Say "Screenshot coming".
 
+## Writing a blog post
+
+A post is a Markdown file in `src/content/blog/`; its file name is its address (`shell.md` is `/blog/shell/`). Every post starts like this, and `npm test` fails if a post is missing its description, category, keywords or cover:
+
+```yaml
+---
+title: "What a person would search for, then what's new"
+description: One or two sentences, 50 to 160 characters, that answer the search. Shown in results and link previews.
+date: 2026-11-28
+author: Aaron Mazade
+category: progress # progress, releases, guides, comparisons or behind-the-build (src/data/blog.ts)
+keywords:
+  - the searches this post answers, two to six of them
+cover: ../../assets/screenshots/icons-wide.png # a real screenshot; also the picture in link previews
+coverAlt: What the cover shows, using a keyword where it fits naturally
+---
+```
+
+Choose the keywords first, then use them where they fit naturally: in the title, the first paragraph, a heading or two, and the pictures' alt text. Never repeat one just to repeat it. Each category has its own page (`/blog/category/progress/`), and the blog's filter links to them. Link to `/releases/` for versions rather than naming one, unless the version is the news.
+
+### Comparisons
+
+Posts in Comparisons put a Rivet app beside other apps. They point out differences; they don't compete.
+
+- **Facts, with links.** Every statement about another project is checked against its current docs, repository or source, with a link beside it. What can't be checked is left out.
+- **Fair to the other app.** Say what each is built with, the choices behind it, where it fits, and plainly when the other app is the better pick. No put-downs, and no adjectives about the other app that its own docs wouldn't use.
+- **Honest about Rivet.** Say what's alpha, what's missing and what's young.
+- **No numbers without a method.** No speed or memory figures unless every app was measured in the same conditions, with the method in the post.
+- **Their pictures stay theirs.** Use real screenshots of Rivet; link to the other projects' own screenshots instead of copying them.
+- **Dated.** Projects change. Say in the post how to report something out of date, and fix it when someone does.
+
 ## Releasing: what the site needs
 
 Releases are made in `rivetsoft/apps`. `utilities/rivet-dev ship APP` pushes the tag, and a workflow builds the release as a draft. `utilities/rivet-dev live APP` publishes it and rebuilds this site with:
