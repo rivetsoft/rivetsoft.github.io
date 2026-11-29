@@ -3,7 +3,7 @@ import PageBand from "../components/PageBand.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
-import { appBySlug, repoUrl, statusFor, statusLabel } from "../data/apps";
+import { appBySlug, featureRequestFor, repoUrl, statusFor, statusLabel } from "../data/apps";
 import { assetByKind, formatBytes } from "../data/release-model";
 import { releaseFor, releasesLink } from "../data/releases";
 import { screenshot, shotSizes } from "../data/shots";
@@ -221,6 +221,7 @@ const numbers = [
       <a href={url("docs/getting-started/install/")}>Install guide</a>
       <a href={url("docs/files/#installing")}>Flatpak, Arch and building from source</a>
       <a href={`${repoUrl}/blob/main/apps/rivet-files/CHANGELOG.md`}>Changelog</a>
+      <a href={featureRequestFor(appBySlug("files"))}>Request a Feature</a>
     </p>
     <p class="app-download-small">Crash reports stay on your computer. Nothing is sent unless you choose to share it.</p>
   </div>
