@@ -89,6 +89,18 @@ export const repoUrl = "https://github.com/rivetsoft/apps";
 /** Softcore's repository, where its releases are too. */
 export const softcoreRepoUrl = "https://github.com/rivetsoft/softcore";
 
+/** The feature request form in the apps repository, the footer's Request a Feature link. */
+export const featureRequestUrl = `${repoUrl}/issues/new?template=feature_request.yml`;
+
+/** The feature request form for one app, in its own repository when it has one. GitHub fills only
+ *  text fields from a link, so the title carries the app's name; `app` names the dropdown's choice
+ *  too, which GitHub ignores today. */
+export function featureRequestFor(app: { name: string; repo?: string }): string {
+  const params = new URLSearchParams({ template: "feature_request.yml", title: `${app.name}: ` });
+  if (!app.repo) params.set("app", app.name);
+  return `${app.repo ?? repoUrl}/issues/new?${params}`;
+}
+
 /** Every app, held ones included. The site reads apps. */
 export const allApps: AppEntry[] = [
   {
