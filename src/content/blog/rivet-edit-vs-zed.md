@@ -28,7 +28,7 @@ Every fact about Zed comes from its own docs and source, linked as we go and che
 
 ## Maturity first
 
-Zed is by far the more mature editor. It comes from the people who made Atom and Tree-sitter ([README](https://github.com/zed-industries/zed#readme)), and its repository has tens of thousands of commits ([GitHub](https://github.com/zed-industries/zed)). It has a debugger, a terminal, remote editing over SSH, real-time collaboration, AI tools and an extension store, all covered below. Rivet Edit has none of those. It's a young editor: a few releases old, used by few people, and missing things you may take for granted, such as split panes and renaming a symbol across a project.
+Zed is by far the more mature editor. It comes from the people who made Atom and Tree-sitter ([README](https://github.com/zed-industries/zed#readme)), and its repository has tens of thousands of commits ([GitHub](https://github.com/zed-industries/zed)). It has a debugger, a terminal, remote editing over SSH, real-time collaboration, AI tools and an extension store, all covered below. Rivet Edit has none of those. It's a young editor: a few releases old, used by few people, and missing things you may take for granted, such as split panes, a debugger and a built-in terminal.
 
 So this isn't a contest. Rivet Edit doesn't try to be a smaller Zed. It's the code editor of a set of Linux apps that share one look, so it fits that set.
 
@@ -37,12 +37,12 @@ So this isn't a contest. Rivet Edit doesn't try to be a smaller Zed. It's the co
 Rivet Edit opens a folder as its workspace, with the files in a tree and each open file in a tab. It's drawn with egui and has no GTK or Qt. Here is what it does with code today, without overstating it.
 
 - **Tree-sitter, for colors.** Rivet Edit has tree-sitter grammars for Rust, Python, JavaScript, TypeScript and TSX, JSON, shell, C, Go, HTML, CSS, TOML and YAML. It uses them to color the code, worked out on a separate thread so typing never waits for the colors. That's all it uses them for so far: there's no folding, no selecting by syntax node and no outline yet.
-- **Language servers you already have.** For a language whose server is installed, such as rust-analyzer, clangd, pyright, gopls, typescript-language-server or taplo, Rivet Edit starts it and shows its errors and warnings as wavy lines, with a count in the status bar. Hover shows what a name is, F12 or Ctrl+click goes to its definition, Shift+F12 lists where it's used, and Alt+Left goes back. It downloads nothing. With no server, Go to Definition looks the name up in the folder, and Find References becomes a folder search. Renaming, quick fixes, formatting, signature help and inlay hints aren't there yet.
-- **Suggestions as you type.** The list opens as you type, or with Ctrl+Space, and shows the language server's suggestions with their kind and type. When there's no server, it suggests words already in the file. This is the youngest part of the editor: snippets go in as plain text, suggestions that need an import don't add the import, there's no documentation beside the list, and a list asked for while the server is still loading a project stays empty.
+- **Language servers you already have.** For a language whose server is installed, such as rust-analyzer, clangd, pyright, gopls, typescript-language-server or taplo, Rivet Edit starts it and shows its errors and warnings as wavy lines, with a count in the status bar. Hover shows a name's documentation, formatted, with code in its colors. F12 or Ctrl+click goes to its definition, Shift+F12 lists where it's used, and Alt+Left goes back. Rename Symbol (F2) shows every line it will change before it changes them, Format Document (Shift+Alt+F) formats the file, and Quick Fix (`Ctrl+.`) lists the server's fixes and refactorings for the cursor's place. It downloads nothing. With no server, Go to Definition looks the name up in the folder, and Find References becomes a folder search. Inlay hints and symbol search aren't there yet.
+- **Suggestions as you type.** The list opens as you type, or with Ctrl+Space, and shows the language server's suggestions with their kind and type, then words already in the file. The selected suggestion's documentation shows beside the list. A suggestion such as a function call puts in its arguments as placeholders that Tab moves between, and one that needs an import adds it. While you type a call's arguments, its parameters show above the line, with the current one underlined. Suggestions asked for while the server is still loading a project arrive once it's ready. This is the newest part of the editor: most of it landed after the last release, so until the next one it's in the build from source.
 - **Git**, through the shared rivet-git crate, which runs your own `git`. There's a panel to stage, commit, amend and switch branches, and the gutter marks each change, so you can view it, revert it or stage just that part.
 - **The rest of an everyday editor:** several cursors, find and replace in a file or a whole folder, Vim keys, and forty color themes.
 
-![Rivet Edit's suggestion list in a C file: clangd offers count, word and first_line after "fox."](../../assets/blog/edit-vs-zed-completion.png)
+![Rivet Edit's suggestion list in a Rust file: rust-analyzer suggests iter().le(…) and len() after "counts.le", with the selected suggestion's documentation beside the list](../../assets/blog/edit-vs-zed-completion.png)
 
 ### How it fits the Rivet desktop
 
@@ -73,6 +73,6 @@ The [Rivet Edit docs](/docs/edit/) cover the keys and settings.
 ## In short
 
 - **For most people, Zed.** It's mature, has the language features you'd expect in a modern editor, and runs on all three big desktop systems.
-- **Rivet Edit** fits if you use the Rivet apps or Rivet Shell and want an editor that matches them: the same colors from your wallpaper, the same `Ctrl+P` panel, themes shared with Rivet Terminal and recent folders in the launcher, in a small app with no GTK or Qt. Expect a young editor, especially in its suggestions.
+- **Rivet Edit** fits if you use the Rivet apps or Rivet Shell and want an editor that matches them: the same colors from your wallpaper, the same `Ctrl+P` panel, themes shared with Rivet Terminal and recent folders in the launcher, in a small app with no GTK or Qt. Expect a young editor, with far fewer features than Zed.
 
 Try it from [its page](/edit/), or see every version on the [releases page](/releases/?app=edit). Rivet Edit and Zed run fine side by side, so there's no harm in having both.
