@@ -17,6 +17,8 @@ Rivetsoft is built for fun and held together with rivets. These are the habits t
 
 **General, not for one machine.** No hard-coded paths, compositors or hardware. Rivet checks what is there and leaves out what isn't, without errors on screen.
 
+**Zero telemetry.** The apps collect nothing about you or how you use them, and crash reports stay on your computer unless you choose to share one, and [Privacy](/docs/privacy/) lists what does go online.
+
 **Plain, calm words.** A label says what a thing does. An error says what happened and what to do next. The apps have no exclamation marks; the homepage keeps all of them.
 
 **Our own code.** Rivet is original work, with no fork and no copied source. Libraries come in through their licenses, and Rivet stays MIT or Apache-2.0: nothing under the GPL or LGPL is bundled or linked when building. When an app needs such a library, it uses the system's copy at run time or runs it as a separate program.
