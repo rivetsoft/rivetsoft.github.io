@@ -42,6 +42,10 @@ content:
         label: Title
         type: string
         required: true
+      - name: shortTitle
+        label: Short title
+        description: Optional, and needed for Comparisons. The post's name in the site footer, such as "Files vs Nautilus, Dolphin, Nemo". At most 40 characters, no verbs or tagline.
+        type: string
       - name: description
         label: Description
         description: One or two sentences, shown under the title, in the blog's list and in search results.

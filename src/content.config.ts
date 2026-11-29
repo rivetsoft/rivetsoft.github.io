@@ -13,6 +13,7 @@ export const collections = {
     schema: ({ image }) =>
       z.object({
         title: z.string(),
+        shortTitle: z.string().max(40).optional(),
         description: z.string().min(50),
         date: z.coerce.date(),
         updated: z.coerce.date().optional(),

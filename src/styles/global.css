@@ -794,6 +794,12 @@ h1 {
   margin: 0.5rem 0 1.75rem;
 }
 
+/* The blog's titles start well clear of the sticky header, so each one reads as the top of a new page. */
+.blog-head,
+.post {
+  padding-top: clamp(3.5rem, 7vw, 5rem);
+}
+
 .blog-head h1 {
   margin-bottom: 0.45rem;
 }
@@ -2227,8 +2233,9 @@ a {
   }
 }
 
+/* Its bottom runs on under the wave of the band after it. */
 .band-colors {
-  padding: 2.5rem var(--frame) 2.75rem;
+  padding: 2.5rem var(--frame) calc(2.75rem + clamp(3.6rem, 8vw, 6rem));
   background-color: #d53f8c;
   background-image:
     radial-gradient(900px 520px at 8% 0%, #fff270 0%, transparent 58%),
@@ -2569,7 +2576,7 @@ a {
 
 @media (min-width: 800px) {
   .band-colors {
-    padding-block: 3rem 3.25rem;
+    padding-block: 3rem calc(3.25rem + clamp(3.6rem, 8vw, 6rem));
   }
 
   .colors-layout {
@@ -2672,18 +2679,24 @@ a {
   to { offset-distance: 100%; }
 }
 
+/* The top wave lies over the bottom of the band above, whichever band that is: the band is pulled
+   up by the wave's height, the wave's cap is left clear so that band shows through, and the
+   wave's own blue fills under its stripes. The band's blue starts where the wave ends. */
 .band-cta {
+  --wave-h: clamp(3.6rem, 8vw, 6rem);
   position: relative;
+  z-index: 1;
   overflow: hidden;
   --shadow-hard: #24121b;
-  /* The blue stops short of the band's top and bottom, where the neighbours' colours take over.
-     A phone rounds the band's edge and the waves' edges separately, and a row of blue between
-     them would show as a line. */
+  margin-top: calc(var(--wave-h) * -1);
+  /* The blue stops short of the band's bottom, where the next band's colour takes over. A phone
+     rounds the band's edge and the wave's edge separately, and a row of blue between them would
+     show as a line. */
   background:
-    linear-gradient(#0084b8, #0084b8) center / 100% calc(100% - 8px) no-repeat,
-    linear-gradient(color-mix(in srgb, var(--accent-2) 8%, var(--bg)) 50%, var(--bg) 50%);
+    linear-gradient(#0084b8, #0084b8) 0 calc(var(--wave-h) - 2px) / 100% calc(100% - var(--wave-h) - 2px) no-repeat,
+    linear-gradient(transparent 50%, var(--bg) 50%);
   color: #e9dee5;
-  padding-top: 5.75rem;
+  padding-top: calc(5.75rem + var(--wave-h));
   padding-bottom: 6rem;
 }
 
@@ -2693,7 +2706,7 @@ a {
   z-index: 2;
   display: block;
   width: 100%;
-  height: clamp(3.6rem, 8vw, 6rem);
+  height: var(--wave-h);
   pointer-events: none;
 }
 
@@ -2707,14 +2720,17 @@ a {
 }
 
 .cta-wave-top .cta-wave-cap {
-  fill: color-mix(in srgb, var(--accent-2) 8%, var(--bg));
+  fill: none;
+}
+
+.cta-wave-top .cta-wave-sea {
+  fill: #0084b8;
 }
 
 .cta-wave-bottom .cta-wave-cap {
   fill: var(--bg);
 }
 
-.band-cta::before,
 .band-cta::after {
   content: "";
   position: absolute;
@@ -2725,12 +2741,7 @@ a {
   pointer-events: none;
 }
 
-/* Each strip starts outside the band, so it reaches the edge however the edge is rounded. */
-.band-cta::before {
-  top: -2px;
-  background: color-mix(in srgb, var(--accent-2) 8%, var(--bg));
-}
-
+/* The strip starts outside the band, so it reaches the edge however the edge is rounded. */
 .band-cta::after {
   bottom: -2px;
   background: var(--bg);
@@ -2850,7 +2861,7 @@ a {
 
 @media (min-width: 800px) {
   .band-cta {
-    padding-top: 7.5rem;
+    padding-top: calc(7.5rem + var(--wave-h));
     padding-bottom: 7.75rem;
   }
 
