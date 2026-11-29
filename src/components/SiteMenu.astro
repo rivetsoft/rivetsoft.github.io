@@ -94,9 +94,11 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
           </section>
         </div>
         <p class="mega-foot">
-          <a href={url("#apps-title")}>Every app on the home page</a>
-          <a href={url("docs/apps/")}>Apps in the docs</a>
-          <a href={url("releases/")}>Every release</a>
+          <a href={url("#apps-title")}>View all Apps</a>
+          <span class="mega-sep" aria-hidden="true">|</span>
+          <a href={url("docs/apps/")}>App Docs</a>
+          <span class="mega-sep" aria-hidden="true">|</span>
+          <a href={url("releases/")}>App Releases</a>
         </p>
       </div>
     </div>
@@ -663,13 +665,34 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     max-width: none;
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem 1.5rem;
+    align-items: center;
+    gap: 0.4rem 0.8rem;
     margin: 0.9rem 0 0;
     padding: 0.75rem 0.45rem 0;
     border-top: 2px solid var(--line);
     font-family: "Space Mono", ui-monospace, monospace;
     font-size: 0.85rem;
     font-weight: 700;
+  }
+
+  .mega-sep {
+    color: var(--muted);
+    font-weight: 400;
+  }
+
+  /* On a phone the three links and their separators stay on one line, like the wide menu. */
+  @media (max-width: 959px) {
+    .mega-foot {
+      flex-wrap: nowrap;
+      gap: 0.35rem;
+      padding-inline: 0;
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+
+    .menu-panel .mega-foot a {
+      padding-inline: 0.15rem;
+    }
   }
 
   .desk-links {
