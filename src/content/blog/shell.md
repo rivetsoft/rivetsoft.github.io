@@ -1,8 +1,15 @@
 ---
 title: Rivet now has a shell
-description: The Wayland shell is in the repo. It is early, and the apps still run on their own.
+description: Rivet Shell is a Wayland desktop shell in Rust for niri, Hyprland and Sway, with a panel, dock and launcher. It is early, and the apps still run on their own.
 date: 2026-11-19
 author: Aaron Mazade
+category: progress
+keywords:
+  - Rivet Shell
+  - Wayland desktop shell
+  - niri panel and dock
+  - Hyprland bar
+  - Rust
 cover: ../../assets/shell/desktop.jpg
 coverAlt: Rivet Shell with a floating top panel, a clock and system readings, and a dock, over a sunset wallpaper
 ---

@@ -1,7 +1,9 @@
 ---
-import { Image } from "astro:assets";
+import { getImage, Image } from "astro:assets";
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
+import { blogCategory } from "../../data/blog";
+import { url } from "../../paths";
 import { breadcrumb, person, siteRoot } from "../../seo";
 
 export async function getStaticPaths() {
@@ -15,16 +17,28 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
-const image = new URL(`${import.meta.env.BASE_URL}og.jpg`, Astro.site).href;
+const category = blogCategory(post.data.category)!;
+// The cover, as a JPEG 1200 wide, is the post's picture in link previews.
+const og = await getImage({ src: post.data.cover, width: 1200, format: "jpg" });
+const ogImage = {
+  url: new URL(og.src, Astro.site).href,
+  width: Number(og.attributes.width),
+  height: Number(og.attributes.height),
+  alt: post.data.coverAlt,
+};
+const modified = post.data.updated ?? post.data.date;
 const jsonLd = [
   {
     "@type": "BlogPosting",
     headline: post.data.title,
     description: post.data.description,
     datePublished: post.data.date.toISOString(),
-    dateModified: post.data.date.toISOString(),
+    dateModified: modified.toISOString(),
     author: person,
-    image,
+    publisher: person,
+    image: { "@type": "ImageObject", url: ogImage.url, width: ogImage.width, height: ogImage.height },
+    articleSection: category.label,
+    keywords: post.data.keywords.join(", "),
     mainEntityOfPage: pageUrl,
     url: pageUrl,
     inLanguage: "en",
@@ -32,6 +46,7 @@ const jsonLd = [
   breadcrumb([
     { name: "Rivetsoft", url: siteRoot },
     { name: "Blog", url: `${siteRoot}blog/` },
+    { name: category.label, url: `${siteRoot}blog/category/${category.id}/` },
     { name: post.data.title, url: pageUrl },
   ]),
 ];
@@ -43,32 +58,55 @@ const posted = post.data.date.toLocaleDateString("en-US", {
 });
 ---
 
-<Base title={post.data.title} description={post.data.description} current="blog" ogType="article" jsonLd={jsonLd}>
+<Base
+  title={post.data.title}
+  description={post.data.description}
+  current="blog"
+  ogType="article"
+  jsonLd={jsonLd}
+  image={ogImage}
+  article={{ published: post.data.date, modified, section: category.label, tags: post.data.keywords }}
+>
   <article class="post">
     <h1>{post.data.title}</h1>
     <p class="meta">
+      <a class="post-category" href={url(`blog/category/${category.id}/`)}>{category.label}</a>
       <time datetime={post.data.date.toISOString().slice(0, 10)}>{posted}</time>
       {" · "}
       {post.data.author}
     </p>
-    {
-      post.data.cover && (
-        <Image
-          src={post.data.cover}
-          alt={post.data.coverAlt ?? ""}
-          widths={[720, 1100, 1440, 1920]}
-          sizes="(min-width: 800px) 64rem, 100vw"
-          class="post-cover"
-          loading="eager"
-        />
-      )
-    }
+    <Image
+      src={post.data.cover}
+      alt={post.data.coverAlt}
+      widths={[720, 1100, 1440, 1920]}
+      sizes="(min-width: 800px) 64rem, 100vw"
+      class="post-cover"
+      loading="eager"
+    />
     <Content />
   </article>
 </Base>
 
 <style>
+  /* Post titles are long, written for search, so they're smaller than a page's and break where they must. */
+  .post h1 {
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+    line-height: 1.05;
+    overflow-wrap: break-word;
+  }
+
+  /* A wide table scrolls on its own on a phone instead of pushing the page sideways. */
+  .post :global(table) {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
   .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
     color: var(--muted);
   }
 
