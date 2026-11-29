@@ -2032,9 +2032,33 @@ body:has(.band) .site-footer-inner {
   }
 }
 
-.app-cards.welcome-soon {
-  grid-template-columns: minmax(0, 1fr);
-  margin-top: 2rem;
+.welcome-get {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.1rem;
+  margin: 1.4rem 0 0;
+}
+
+.welcome-version {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.welcome-cli {
+  margin-top: 2.4rem;
+}
+
+.welcome-cli h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.welcome-cli p {
+  margin: 0.5rem 0 0;
 }
 
 /* The large screenshot, over the dimmed page. */
@@ -2089,31 +2113,6 @@ body:has(.band) .site-footer-inner {
   margin-left: auto;
 }
 
-.desktop-ways {
-  list-style: none;
-  display: grid;
-  gap: 1.25rem;
-  margin: 2.5rem 0 0;
-  padding: 0;
-}
-
-.desktop-ways li {
-  margin: 0;
-  max-width: none;
-  padding-top: 0.85rem;
-  border-top: 2px solid var(--fg);
-}
-
-.desktop-ways h3 {
-  margin: 0 0 0.35rem;
-  font-size: 1.1rem;
-}
-
-.desktop-ways p {
-  margin: 0;
-  color: var(--muted);
-}
-
 @media (min-width: 800px) {
   .band-desktop {
     padding-top: 4.5rem;
@@ -2122,11 +2121,6 @@ body:has(.band) .site-footer-inner {
   .desktop-pair {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 2.6rem;
-  }
-
-  .desktop-ways {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.2rem;
   }
 }
 
