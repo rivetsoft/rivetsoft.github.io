@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import Seo from "../components/Seo.astro";
 import SiteMenu from "../components/SiteMenu.astro";
+import SiteFooter from "../components/SiteFooter.astro";
 import { url } from "../paths";
 
 interface Props {
@@ -57,20 +58,6 @@ const documentTitle = current === "home" ? "Rivetsoft: a Linux desktop shell and
     <main id="content" class="column">
       <slot />
     </main>
-    <footer class="site-footer column">
-      <div class="site-footer-inner">
-        <div class="site-footer-copy">
-          <p>
-            <a href="https://github.com/rivetsoft/apps/blob/main/LICENSE-MIT">MIT</a> or
-            <a href="https://github.com/rivetsoft/apps/blob/main/LICENSE-APACHE">Apache-2.0</a>.
-            Code on <a href="https://github.com/rivetsoft/apps">GitHub</a>.
-            Every version is on the <a href={url("releases/")}>releases page</a>.
-            Want to help? <a href={url("docs/contributing/")}>Contribute</a>.
-          </p>
-          <p class="visits">Visits are counted with self-hosted Umami. No cookies, no personal data.</p>
-        </div>
-        <slot name="footer-aside" />
-      </div>
-    </footer>
+    <SiteFooter />
   </body>
 </html>
