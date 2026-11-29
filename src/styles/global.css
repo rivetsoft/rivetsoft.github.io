@@ -1604,40 +1604,6 @@ a {
   text-underline-offset: 0.18em;
 }
 
-.site-footer {
-  margin-top: 3rem;
-  padding-top: 1.25rem;
-  padding-bottom: 2.5rem;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-}
-
-body:has(.band) .site-footer {
-  width: 100%;
-  max-width: none;
-  margin: 40px 0 0;
-  padding: 0 var(--frame) 2.5rem;
-  border-top: 0;
-}
-
-body:has(.band) .site-footer-inner {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1.25rem 2.5rem;
-  border-top: 1px solid var(--line);
-  padding-top: 1.25rem;
-}
-
-.site-footer p {
-  margin: 0;
-}
-
-.site-footer .visits {
-  margin-top: 0.35rem;
-  font-size: 0.82rem;
-}
-
 /* The maker's note, last on the home page: the title and a few honest lines beside Rivet's
    version of events. */
 .band-bio {
@@ -3148,10 +3114,6 @@ body:has(.band) .site-footer-inner {
 }
 
 @media (min-width: 800px) {
-  body:has(.band) .site-footer {
-    margin-top: 64px;
-  }
-
   .band-facts {
     padding-top: 0;
     padding-bottom: calc(6.5rem + clamp(3.6rem, 8vw, 6rem));
