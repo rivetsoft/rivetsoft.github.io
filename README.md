@@ -37,6 +37,20 @@ npm run build
 
 The build writes `dist/`. `npm run preview` serves that folder, also on port 43123.
 
+### Checking a change
+
+After `npm run build`, run `npm test` and `node scripts/check-links.mjs`, which CI runs too.
+
+For anything that changes how a page looks, also run `npm run test:visual`. It needs Playwright's Chromium once (`npx playwright install chromium`). It compares the whole home page at 1440 and 390 pixels wide, in light and dark, with the saved screenshots in `test/visual/`. A gap between sections, a moved band or a clipped row fails it. It also checks that the footer fits its panel and the window on site and docs pages, from 360 to 1920 pixels wide. When it fails, `test/visual/out/` has the new shot and a diff with the changed pixels in red.
+
+When the change was meant, save new baselines and commit them with the change:
+
+```sh
+npm run test:visual -- --update
+```
+
+The shots are kept at a quarter of their width, so text antialiasing doesn't count. Versions and dates are covered, so a new release doesn't fail it. A new app or a longer blurb does fail it, and that's a meant change: update the baselines. The baselines are made with Playwright's Chromium on Linux. Other systems draw fonts a little differently, so CI doesn't run this check.
+
 ## Add an app
 
 App entries live in `src/data/apps.ts`. A new app needs a `tagPrefixes` entry, for example `rivet-notes-v` for tags `rivet-notes-v0.1.0`. Rivet Files also accepts bare tags such as `v0.6.0`. The badge follows the newest matching release: a final release is Released, a pre-release is Alpha, and no release is "No release yet". Set `laterPhrase` for an idea that should stay "Maybe later" until a tag exists.
@@ -58,6 +72,7 @@ A post is a Markdown file in `src/content/blog/`; its file name is its address (
 ```yaml
 ---
 title: "What a person would search for, then what's new"
+shortTitle: X vs Y # optional, at most 40 characters: the post's name in the site footer, where the full title would read as a headline
 description: One or two sentences, 50 to 160 characters, that answer the search. Shown in results and link previews.
 date: 2026-11-28
 author: Aaron Mazade
@@ -80,6 +95,7 @@ Posts in Comparisons put a Rivet app beside other apps. They point out differenc
 - **Honest about Rivet.** Say what's alpha, what's missing and what's young.
 - **No numbers without a method.** No speed or memory figures unless every app was measured in the same conditions, with the method in the post.
 - **Their pictures stay theirs.** Use real screenshots of Rivet; link to the other projects' own screenshots instead of copying them.
+- **A short title.** Give every comparison a `shortTitle` of the form "X vs Y", such as "Files vs Nautilus, Dolphin, Nemo": the names alone, no verbs or tagline. The site footer lists comparisons by it; the post keeps its full title. `npm test` checks it.
 - **Dated.** Projects change. Say in the post how to report something out of date, and fix it when someone does.
 
 ## Releasing: what the site needs
