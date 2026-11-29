@@ -35,7 +35,7 @@ If a tool is missing, that control simply does not show. The list includes `wpct
 
 A plugin adds an item to a panel and entries to the launcher. Notes, FTP, Edit and Disk Space come with the shell, and other people can share theirs. [Plugins and hooks](/docs/shell/plugins/) covers installing one, writing one, and running your own commands on the shell's events.
 
-The shell paints with `rivet_kit::soft` into shared memory. There is no GPU path. It redraws when something on screen changed.
+The shell sits still when you do: while nothing on screen changes, it uses no CPU and no GPU. It paints with Rivet's own software renderer (`rivet_kit::soft`) into shared memory, and paints again only when something moves: the clock each minute, a status, a hover.
 
 There is no GitHub release yet. Build it from the [Shell README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-shell/README.md). Startup snippets for niri, Hyprland, and Sway are there too.
 
