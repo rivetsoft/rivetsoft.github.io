@@ -49,5 +49,11 @@ for (const name of posts) {
     assert.ok(typeof data.cover === "string", "cover: a real screenshot");
     assert.ok(existsSync(resolve(dirname(resolve(dir, name)), data.cover as string)), `cover: ${data.cover} is missing`);
     assert.ok(typeof data.coverAlt === "string" && data.coverAlt.length > 0, "coverAlt: what the cover shows");
+    if (data.category === "comparisons") {
+      assert.ok(typeof data.shortTitle === "string" && /\svs\s/.test(data.shortTitle), 'shortTitle: "X vs Y", the name the site footer shows');
+    }
+    if (typeof data.shortTitle === "string") {
+      assert.ok(data.shortTitle.length <= 40 && !data.shortTitle.includes(":"), "shortTitle: at most 40 characters, the names only, with no tagline");
+    }
   });
 }
