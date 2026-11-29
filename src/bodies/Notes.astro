@@ -3,7 +3,7 @@ import PageBand from "../components/PageBand.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
-import { appBySlug, repoUrl, statusFor, statusLabel } from "../data/apps";
+import { appBySlug, featureRequestFor, repoUrl, statusFor, statusLabel } from "../data/apps";
 import { releaseFor, releasesLink } from "../data/releases";
 import { screenshot, shotSizes } from "../data/shots";
 import { url } from "../paths";
@@ -179,6 +179,7 @@ const looks = [
       <a href={url("docs/getting-started/install/")}>Install guide</a>
       <a href={url("docs/notes/#installing")}>What it needs, and building from source</a>
       <a href={`${repoUrl}/blob/main/apps/rivet-notes/CHANGELOG.md`}>Changelog</a>
+      <a href={featureRequestFor(appBySlug("notes"))}>Request a Feature</a>
     </p>
   </div>
   <div class="app-download-rivet" role="img" aria-label="Rivet, the mascot, with a note." set:html={notesArt} />

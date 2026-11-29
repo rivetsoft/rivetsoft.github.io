@@ -12,7 +12,7 @@ import EditBody from "../bodies/Edit.astro";
 import TerminalBody from "../bodies/Terminal.astro";
 import WelcomeBody from "../bodies/Welcome.astro";
 import ColorBody from "../bodies/Color.astro";
-import { pageApps, repoUrl, type AppEntry } from "../data/apps";
+import { featureRequestFor, pageApps, repoUrl, type AppEntry } from "../data/apps";
 import { releaseFor } from "../data/releases";
 import { url } from "../paths";
 import { breadcrumb, siteRoot, softwareApplication } from "../seo";
@@ -86,6 +86,9 @@ const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
             <pre><code>{app.source}</code></pre>
           </>
         )}
+        <p>
+          Missing something? <a href={featureRequestFor(app)}>Request a Feature</a>.
+        </p>
       </>
     )
   }

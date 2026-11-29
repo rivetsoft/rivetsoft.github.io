@@ -14,6 +14,7 @@ Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it expl
 ## What's welcome
 
 - **Bug reports**, with the steps that make it happen. See [Reporting a bug](#reporting-a-bug).
+- **Feature requests.** Ask with the [feature request form](https://github.com/rivetsoft/apps/issues/new?template=feature_request.yml) for the apps and the shell, or [Softcore's](https://github.com/rivetsoft/softcore/issues/new?template=feature_request.yml) for the compositor. Every app's page has a Request a Feature link that fills in the app's name.
 - **Fixes and features** for an app, the shell or a shared crate. For anything big, open an issue first so we can agree on the shape.
 - **New apps.** [Building a Rivet app](/docs/contributing/building-an-app/) is the outline.
 - **Shell plugins.** A plugin is its own program in any language. Share yours by adding it to [`plugins/registry.json`](https://github.com/rivetsoft/apps/blob/main/plugins/registry.json) in a pull request; Rivet Shell's Get Plugins list and the [Plugins page](/plugins/) read it. [Plugins and hooks](/docs/shell/plugins/) covers writing one.
