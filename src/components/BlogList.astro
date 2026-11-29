@@ -1,0 +1,62 @@
+---
+// The blog's list of posts, newest first, under a row of category links. The links are plain
+// pages (/blog/ and /blog/category/<id>/), so a filtered list has its own address and works
+// without JavaScript.
+import { Image } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+import { blogCategories, blogCategory } from "../data/blog";
+import { url } from "../paths";
+
+interface Props {
+  posts: CollectionEntry<"blog">[];
+  /** Every post, for the counts on the category links. */
+  all: CollectionEntry<"blog">[];
+  /** The category shown, or none for every post. */
+  current?: string;
+}
+
+const { posts, all, current } = Astro.props;
+const shown = blogCategories.filter((category) => all.some((post) => post.data.category === category.id));
+const dateOf = (date: Date) =>
+  date.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+---
+
+<nav class="blog-filter" aria-label="Blog categories">
+  <a class="chip" href={url("blog/")} aria-current={current ? undefined : "page"}>
+    All <span class="chip-count">{all.length}</span>
+  </a>
+  {
+    shown.map((category) => (
+      <a class="chip" href={url(`blog/category/${category.id}/`)} aria-current={current === category.id ? "page" : undefined}>
+        {category.label} <span class="chip-count">{all.filter((post) => post.data.category === category.id).length}</span>
+      </a>
+    ))
+  }
+</nav>
+<ul class="post-cards">
+  {
+    posts.map((post) => (
+      <li>
+        <a class="post-card" href={url(`blog/${post.id}/`)}>
+          <Image
+            src={post.data.cover}
+            alt={post.data.coverAlt}
+            widths={[720, 1100, 1440]}
+            sizes="(min-width: 800px) 64rem, 100vw"
+            class="post-card-cover"
+          />
+          <span class="post-card-copy">
+            <span class="post-card-title">{post.data.title}</span>
+            <span class="post-card-meta">
+              <span class="post-category">{blogCategory(post.data.category)?.label}</span>
+              <time datetime={post.data.date.toISOString().slice(0, 10)}>{dateOf(post.data.date)}</time>
+              <span aria-hidden="true">·</span>
+              {post.data.author}
+            </span>
+            <span class="post-card-excerpt">{post.data.description}</span>
+          </span>
+        </a>
+      </li>
+    ))
+  }
+</ul>

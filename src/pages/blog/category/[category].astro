@@ -1,0 +1,40 @@
+---
+import { getCollection } from "astro:content";
+import BlogList from "../../../components/BlogList.astro";
+import Base from "../../../layouts/Base.astro";
+import { blogCategories } from "../../../data/blog";
+import { breadcrumb, siteRoot } from "../../../seo";
+
+// A page for each category that has a post.
+export async function getStaticPaths() {
+  const all = (await getCollection("blog")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+  return blogCategories
+    .filter((category) => all.some((post) => post.data.category === category.id))
+    .map((category) => ({
+      params: { category: category.id },
+      props: { category, all, posts: all.filter((post) => post.data.category === category.id) },
+    }));
+}
+
+const { category, all, posts } = Astro.props;
+const pageUrl = `${siteRoot}blog/category/${category.id}/`;
+---
+
+<Base
+  title={`${category.label}: the Rivetsoft blog`}
+  description={category.description}
+  current="blog"
+  jsonLd={[
+    breadcrumb([
+      { name: "Rivetsoft", url: siteRoot },
+      { name: "Blog", url: `${siteRoot}blog/` },
+      { name: category.label, url: pageUrl },
+    ]),
+  ]}
+>
+  <header class="blog-head">
+    <h1>{category.label}</h1>
+    <p>{category.description}</p>
+  </header>
+  <BlogList posts={posts} all={all} current={category.id} />
+</Base>
