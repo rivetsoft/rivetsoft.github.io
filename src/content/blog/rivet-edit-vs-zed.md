@@ -1,5 +1,6 @@
 ---
 title: "Rivet Edit vs Zed: two Rust code editors for Linux, side by side"
+shortTitle: Edit vs Zed
 description: How Rivet Edit and Zed differ in maturity, language support and fit, and why Zed is the better pick for most people while Rivet Edit suits the Rivet desktop.
 date: 2026-11-29
 author: Aaron Mazade
