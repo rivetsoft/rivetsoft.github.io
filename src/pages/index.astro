@@ -1,7 +1,6 @@
 ---
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
-import ReleaseBlock from "../components/ReleaseBlock.astro";
 import StatusBadge from "../components/StatusBadge.astro";
 import { appCategories, apps, byReleaseStatus, repoUrl, statusFor } from "../data/apps";
 import { catalog, releaseFor, releasesLink } from "../data/releases";
@@ -241,20 +240,6 @@ import islandArt from "../assets/mascot/island.svg?raw";
         </ul>
       )
     }
-    <ul class="desktop-ways">
-      <li>
-        <h3>Together</h3>
-        <p>Rivet Shell shows Softcore's workspaces and windows, and both take their colors from your wallpaper.</p>
-      </li>
-      <li>
-        <h3>Rivet Shell on its own</h3>
-        <p>It runs on niri, Hyprland, Sway and other compositors with layer-shell. Not on GNOME.</p>
-      </li>
-      <li>
-        <h3>Softcore on its own</h3>
-        <p>Any panel or dock made for layer-shell compositors works on it.</p>
-      </li>
-    </ul>
   </section>
 
   <section class="band band-apps reveal" aria-labelledby="apps-title">
@@ -432,25 +417,28 @@ import islandArt from "../assets/mascot/island.svg?raw";
               {welcome.app.name}
             </h2>
             <StatusBadge app={welcome.app} release={welcome.release} />
-            <p>
-              The way to install the set. It downloads each release, checks the sha256, and runs
-              install.sh, so the programs land in <code>~/.local/bin</code> and in your launcher. A
-              tray icon looks for newer versions after you sign in. Skip it if you would rather
-              install one app from its own release. Apps installed by a package are shown and left
-              alone.
+            <p>One app installs and updates all of Rivet, and a tray icon tells you when there's something new.</p>
+            <p class="welcome-get">
+              <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Get Rivet Welcome →</a>
+              {
+                welcome.release && (
+                  <a class="welcome-version" href={releasesLink("welcome")}>
+                    {welcome.release.version}, {welcome.release.prerelease ? "pre-release" : "stable"}
+                    <span class="vh">, Rivet Welcome releases</span>
+                  </a>
+                )
+              }
             </p>
-            <ReleaseBlock slug="welcome" heading="h3" />
-            {
-              welcomeSoon.length > 0 && (
-                <ul class="app-cards welcome-soon">
-                  {welcomeSoon.map(({ app, release }) => (
-                    <li>
-                      <AppCard app={app} release={release} heading="h3" />
-                    </li>
-                  ))}
-                </ul>
-              )
-            }
+            {welcomeSoon.map(({ app, release }) => (
+              <div class="welcome-cli">
+                <h3>
+                  {app.icon && <img src={url(app.icon)} width="24" height="24" alt="" loading="lazy" />}
+                  From the terminal
+                </h3>
+                <StatusBadge app={app} release={release} />
+                <p>{app.name} does the same from a terminal, and can build an app from source.</p>
+              </div>
+            ))}
           </div>
           {/* Rivet on his island stands where the screenshot was: the home page has plenty of
               those, and the app's own page still shows it. */}
