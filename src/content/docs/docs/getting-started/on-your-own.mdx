@@ -43,6 +43,16 @@ There is no Shell release. It needs niri, Hyprland, Sway, river, labwc, Wayfire,
        ```
      </TabItem>
      <TabItem label="Hyprland">
+       Hyprland 0.57 ignores `hyprland.conf`. In `~/.config/hypr/hyprland.lua`:
+
+       ```lua
+       hl.on("hyprland.start", function()
+           hl.exec_cmd("rivet-shell")
+       end)
+       ```
+
+       Before 0.57, in `hyprland.conf`:
+
        ```text
        exec-once = rivet-shell
        ```
