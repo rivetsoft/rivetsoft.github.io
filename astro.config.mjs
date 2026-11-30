@@ -44,7 +44,7 @@ export default defineConfig({
       },
       components: {
         Header: "./src/components/DocsHeader.astro",
-        Footer: "./src/components/DocsFooter.astro",
+        PageFrame: "./src/components/DocsPageFrame.astro",
         Head: "./src/components/DocsHead.astro",
       },
       lastUpdated: false,
@@ -70,7 +70,6 @@ export default defineConfig({
             { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
             { label: "How colors work", link: "/docs/colors/" },
             { label: "Rivet Welcome", link: "/docs/welcome/" },
-            { label: "Privacy", link: "/docs/privacy/" },
           ],
         },
         {
@@ -100,9 +99,15 @@ export default defineConfig({
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },
         {
-          label: "Contributing",
+          label: "About Rivet",
           items: [
             { label: "Ethos", link: "/docs/contributing/ethos/" },
+            { label: "Privacy", link: "/docs/privacy/" },
+          ],
+        },
+        {
+          label: "Contributing",
+          items: [
             { label: "Contributing", link: "/docs/contributing/" },
             { label: "Building an app", link: "/docs/contributing/building-an-app/" },
           ],
