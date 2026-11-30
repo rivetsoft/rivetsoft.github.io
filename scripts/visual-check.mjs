@@ -1,6 +1,6 @@
-// The home page compared with saved screenshots, the footer checked for fit, and the docs' footer
-// compared with the home page's, so a gap between sections, a clipped row, a moved band or a footer
-// that drifts in the docs fails before it ships. Run after npm run build:
+// The home page and the end of a docs page compared with saved screenshots, the footer checked for
+// fit, and the docs' footer compared with the home page's, so a gap between sections, a clipped row,
+// a moved band, a sidebar over the footer or a footer that drifts in the docs fails before it ships. Run after npm run build:
 //   npm run test:visual            compare with test/visual/*.png
 //   npm run test:visual -- --update  save new baselines after a change you meant to make
 // Needs Playwright's Chromium once: npx playwright install chromium. Differences are written to
@@ -70,21 +70,58 @@ for (const width of [1440, 390]) {
     const full = await page.screenshot({ fullPage: true, animations: "disabled", caret: "hide", mask: [page.locator(".card-version, .welcome-version, .release-meta")], maskColor: "#888888" });
     const shot = await shrink(page, full);
     await context.close();
-    const baseline = join(dir, `${name}.png`);
-    if (update || !existsSync(baseline)) {
-      mkdirSync(dir, { recursive: true });
-      writeFileSync(baseline, shot);
-      console.log(`saved ${baseline}`);
-      continue;
-    }
-    const result = await compare(readFileSync(baseline), shot);
-    if (result.message) {
-      mkdirSync(out, { recursive: true });
-      writeFileSync(join(out, `${name}.png`), shot);
-      if (result.diff) writeFileSync(join(out, `${name}-diff.png`), result.diff);
-      failures.push(`${name}: ${result.message} (see ${out}/)`);
-    } else console.log(`ok ${name}: ${result.changed} pixels changed`);
+    await match(name, shot);
   }
+}
+
+// The end of a docs page in its context: the last of the content, the sidebars beside it and the
+// footer below, as one picture down to the bottom of the page. The sidebars are drawn where they
+// are when the page is scrolled to its end, and must stop where the footer starts. Privacy is a
+// page with every column: the sidebar, the page's contents and the previous and next links.
+for (const width of [1440, 390]) {
+  for (const theme of ["light", "dark"]) {
+    const name = `docs-bottom-${width}-${theme}`;
+    const { context, page } = await open(width, theme, "docs/privacy/");
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      window.scrollTo(0, document.documentElement.scrollHeight);
+    });
+    await page.waitForTimeout(300);
+    const overlap = await page.evaluate(() => {
+      const footer = document.querySelector(".rivet-footer").getBoundingClientRect().top;
+      return [...document.querySelectorAll(".sidebar-pane, .right-sidebar")]
+        .filter((el) => getComputedStyle(el).visibility !== "hidden")
+        .map((el) => [el.className, el.getBoundingClientRect().bottom])
+        .filter(([, bottom]) => bottom > footer + 0.5)
+        .map(([name]) => name);
+    });
+    if (overlap.length) failures.push(`${name}: ${overlap.join(", ")} runs over the footer`);
+    await page.evaluate(() => document.querySelectorAll("header.header, starlight-toc nav, mobile-starlight-toc nav").forEach((el) => el.style.setProperty("position", "absolute", "important")));
+    const height = await page.evaluate(() => document.documentElement.scrollHeight);
+    const top = Math.max(0, height - 1800);
+    const full = await page.screenshot({ fullPage: true, clip: { x: 0, y: top, width, height: height - top }, animations: "disabled", caret: "hide" });
+    const shot = await shrink(page, full);
+    await context.close();
+    await match(name, shot);
+  }
+}
+
+// A shot against its saved baseline, or saved as the baseline when there is none or on --update.
+async function match(name, shot) {
+  const baseline = join(dir, `${name}.png`);
+  if (update || !existsSync(baseline)) {
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(baseline, shot);
+    console.log(`saved ${baseline}`);
+    return;
+  }
+  const result = await compare(readFileSync(baseline), shot);
+  if (result.message) {
+    mkdirSync(out, { recursive: true });
+    writeFileSync(join(out, `${name}.png`), shot);
+    if (result.diff) writeFileSync(join(out, `${name}-diff.png`), result.diff);
+    failures.push(`${name}: ${result.message} (see ${out}/)`);
+  } else console.log(`ok ${name}: ${result.changed} pixels changed`);
 }
 
 // Shots are kept at a quarter of their width, which keeps the baselines small and smooths away
@@ -171,8 +208,8 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
 // part of it should sit in the same place in its panel, in the same type and colors, with the same
 // hover and focus, and the panel itself in the same place in the window, at every width and in both
 // themes. Two things are left out: the line at the bottom of the panel, which on the home page
-// drops its last sentence, and the band behind the panel, which in the docs covers the fixed
-// sidebars.
+// drops its last sentence, and how the footer makes its room above the panel, which in the docs is
+// padding inside the band it paints rather than a margin, so the band starts where the docs end.
 const footerProps = ["display", "font-family", "font-size", "font-weight", "font-style", "line-height", "letter-spacing", "text-transform", "text-decoration-line", "color", "background-color", "border-top-width", "border-top-color", "box-shadow", "transform", "max-width", "margin-top", "margin-bottom", "padding-top", "padding-left", "padding-right", "padding-bottom", "grid-template-columns", "gap", "list-style-type"];
 
 async function footerFacts(page) {
@@ -185,7 +222,7 @@ async function footerFacts(page) {
       if (el.closest(".rf-vibe")) return { name };
       const style = getComputedStyle(el);
       const facts = Object.fromEntries(props.map((prop) => [prop, style.getPropertyValue(prop)]));
-      if (el === footer) delete facts["background-color"];
+      if (el === footer) for (const prop of ["background-color", "margin-top", "padding-top"]) delete facts[prop];
       if (!el.closest(".rf-base") && el !== footer) {
         const r = el.getBoundingClientRect();
         const box = [round(r.left - panel.left), round(r.top - panel.top), round(r.width), round(r.height)];
