@@ -44,7 +44,6 @@ export default defineConfig({
       },
       components: {
         Header: "./src/components/DocsHeader.astro",
-        PageFrame: "./src/components/DocsPageFrame.astro",
         Head: "./src/components/DocsHead.astro",
       },
       lastUpdated: false,
