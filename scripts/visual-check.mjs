@@ -1,5 +1,6 @@
-// The home page compared with saved screenshots, and the footer checked for fit, so a gap between
-// sections, a clipped row or a moved band fails before it ships. Run after npm run build:
+// The home page compared with saved screenshots, the footer checked for fit, and the docs' footer
+// compared with the home page's, so a gap between sections, a clipped row, a moved band or a footer
+// that drifts in the docs fails before it ships. Run after npm run build:
 //   npm run test:visual            compare with test/visual/*.png
 //   npm run test:visual -- --update  save new baselines after a change you meant to make
 // Needs Playwright's Chromium once: npx playwright install chromium. Differences are written to
@@ -147,7 +148,7 @@ async function compare(expected, actual) {
 // small phone to a wide screen, on site pages and docs pages.
 for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   const { context, page } = await open(width, "light", "");
-  for (const path of ["", "releases/", "blog/", "plugins/", "files/", "docs/", "docs/contributing/ethos/"]) {
+  for (const path of ["", "releases/", "blog/", "plugins/", "files/", "docs/", "docs/contributing/ethos/", "docs/privacy/"]) {
     await page.goto(base + path, { waitUntil: "load" });
     const problem = await page.evaluate(() => {
       const panel = document.querySelector(".rivet-footer .rf-inner");
@@ -164,6 +165,68 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
     if (problem) failures.push(`footer at ${width}px on /${path}: ${problem}`);
   }
   await context.close();
+}
+
+// The docs' footer against the home page's. It is the same component with the same CSS, so every
+// part of it should sit in the same place in its panel, in the same type and colors, with the same
+// hover and focus, and the panel itself in the same place in the window, at every width and in both
+// themes. Two things are left out: the line at the bottom of the panel, which on the home page
+// drops its last sentence, and the band behind the panel, which in the docs covers the fixed
+// sidebars.
+const footerProps = ["display", "font-family", "font-size", "font-weight", "font-style", "line-height", "letter-spacing", "text-transform", "text-decoration-line", "color", "background-color", "border-top-width", "border-top-color", "box-shadow", "transform", "max-width", "margin-top", "margin-bottom", "padding-top", "padding-left", "padding-right", "padding-bottom", "grid-template-columns", "gap", "list-style-type"];
+
+async function footerFacts(page) {
+  return page.evaluate((props) => {
+    const footer = document.querySelector(".rivet-footer");
+    const panel = footer.querySelector(".rf-inner").getBoundingClientRect();
+    const round = (n) => Math.round(n * 2) / 2;
+    const parts = [footer, ...footer.querySelectorAll("*")].map((el) => {
+      const name = el === footer ? "footer" : `${el.tagName.toLowerCase()} ${el.className ? "." + String(el.className.baseVal ?? el.className).trim().split(/\s+/).join(".") : ""} ${el.textContent.trim().slice(0, 24)}`.trim();
+      if (el.closest(".rf-vibe")) return { name };
+      const style = getComputedStyle(el);
+      const facts = Object.fromEntries(props.map((prop) => [prop, style.getPropertyValue(prop)]));
+      if (el === footer) delete facts["background-color"];
+      if (!el.closest(".rf-base") && el !== footer) {
+        const r = el.getBoundingClientRect();
+        const box = [round(r.left - panel.left), round(r.top - panel.top), round(r.width), round(r.height)];
+        facts.box = (el.querySelector(".rf-base") ? box.slice(0, 3) : box).join(" ");
+      }
+      return { name, facts };
+    });
+    return { panel: `left ${round(panel.left)}, width ${round(panel.width)}`, parts };
+  }, footerProps);
+}
+
+// A link's look when the pointer is over it, and when the keyboard has moved to it.
+async function linkStates(page) {
+  const link = page.locator(".rivet-footer .rf-cols a").first();
+  await link.focus();
+  const focus = await link.evaluate((el) => { const s = getComputedStyle(el); return `${s.outlineStyle} ${s.outlineWidth} ${s.outlineColor} ${s.outlineOffset}`; });
+  await page.evaluate(() => document.activeElement.blur());
+  await link.hover();
+  const hover = await link.evaluate((el) => { const s = getComputedStyle(el); return `${s.color} ${s.textDecorationLine}`; });
+  return { focus, hover };
+}
+
+for (const width of [360, 390, 768, 1024, 1185, 1440, 1920]) {
+  for (const theme of ["light", "dark"]) {
+    const { context, page } = await open(width, theme, "");
+    const home = { ...(await footerFacts(page)), ...(await linkStates(page)) };
+    await page.goto(base + "docs/contributing/ethos/", { waitUntil: "networkidle" });
+    const docs = { ...(await footerFacts(page)), ...(await linkStates(page)) };
+    await context.close();
+    const where = `docs footer at ${width}px, ${theme}`;
+    const differences = [];
+    for (const key of ["panel", "focus", "hover"]) if (home[key] !== docs[key]) differences.push(`${key}: home ${home[key]}, docs ${docs[key]}`);
+    if (home.parts.length !== docs.parts.length) differences.push(`${home.parts.length} parts on the home page, ${docs.parts.length} in the docs`);
+    else
+      home.parts.forEach((part, i) => {
+        for (const [prop, value] of Object.entries(part.facts ?? {}))
+          if (docs.parts[i].facts?.[prop] !== value) differences.push(`${part.name}: ${prop} is ${value} on the home page, ${docs.parts[i].facts?.[prop]} in the docs`);
+      });
+    if (differences.length) failures.push(`${where} differs from the home page's: ${differences.slice(0, 5).join("; ")}${differences.length > 5 ? ` (and ${differences.length - 5} more)` : ""}`);
+    else console.log(`ok ${where} matches the home page`);
+  }
 }
 
 await browser.close();

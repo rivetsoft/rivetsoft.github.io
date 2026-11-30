@@ -71,9 +71,9 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
         <ul>
           <li><a href={url("docs/getting-started/install/")}>Getting started</a></li>
           <li><a href={url("docs/apps/")}>Apps overview</a></li>
-          <li><a href={url("docs/contributing/")}>Contributing</a></li>
           <li><a href={url("docs/contributing/ethos/")}>Ethos</a></li>
           <li><a href={url("docs/privacy/")}>Privacy</a></li>
+          <li><a href={url("docs/contributing/")}>Contributing</a></li>
           <li><a href={url("docs/contributing/building-an-app/")}>Building an app</a></li>
         </ul>
       </section>
@@ -109,12 +109,18 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
 </footer>
 
 <style>
+  /* The footer sets its own type rather than taking the page's, so it reads the same below the
+     docs, whose body text is a little smaller, as below the rest of the site. */
   .rivet-footer {
     width: 100%;
     margin-top: 4rem;
     container-type: inline-size;
-    padding: 0 var(--frame, 1.25rem) 2.5rem;
+    padding: 0 var(--frame) 2.5rem;
     color: var(--fg);
+    font-family: "Space Grotesk", "Segoe UI", sans-serif;
+    font-size: 1.0625rem;
+    font-weight: 400;
+    line-height: 1.7;
   }
 
   .rf-inner {
@@ -146,6 +152,7 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
 
   .rf-brand p,
   .rf-base p {
+    max-width: 68ch;
     margin: 0;
     color: var(--muted);
   }
@@ -206,6 +213,8 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
     color: var(--muted);
     font-size: 0.8rem;
     font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
   }
 
   .rivet-footer ul {
@@ -234,6 +243,11 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
     color: var(--press);
     text-decoration: underline;
     text-underline-offset: 0.18em;
+  }
+
+  .rivet-footer a:focus-visible {
+    outline: 3px solid var(--accent-2);
+    outline-offset: 3px;
   }
 
   .rf-base a {
@@ -267,7 +281,9 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
     border: 1px solid #24121b;
     background: #8fd5ee;
     color: #24121b;
+    border-radius: 0;
     font-weight: 700;
+    line-height: 1;
     margin-left: 0.2rem;
     padding: 0 0.35rem;
     font-size: 0.68rem;
