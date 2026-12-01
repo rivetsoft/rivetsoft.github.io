@@ -11,7 +11,7 @@ The source is [rivetsoft/apps](https://github.com/rivetsoft/apps), under MIT or 
 
 ## Get started
 
-Download the Welcome AppImage, make it executable, and run it. Welcome then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started).
+Download the Welcome AppImage, make it executable, and run it. Welcome then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started). On Arch, pacman can install the apps from [Rivet's repository](/docs/getting-started/install/#arch-linux) instead.
 
 ## Pieces
 

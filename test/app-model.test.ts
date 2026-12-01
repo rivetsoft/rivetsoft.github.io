@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { allApps, appCategories, apps, navApps, ownRepoApps, pageApps, releaseApps, statusFor } from "../src/data/apps.ts";
+import { allApps, appCategories, apps, archApps, archPackageFor, navApps, ownRepoApps, pageApps, releaseApps, statusFor } from "../src/data/apps.ts";
 
 const categoryIds = new Set<string>(appCategories.map((category) => category.id));
 
@@ -28,9 +28,17 @@ test("the desktop section holds Rivet Shell and Softcore, with Rivet Greeter com
 });
 
 test("held apps stay off the site, its menus and the install guide", () => {
-  for (const list of [apps, pageApps, navApps, releaseApps, ownRepoApps]) {
+  for (const list of [apps, pageApps, navApps, releaseApps, ownRepoApps, archApps]) {
     assert.ok(list.every((app) => !app.held));
   }
+});
+
+test("the Arch repository's packages are the twelve released apps, with no coming soon app", () => {
+  assert.deepEqual(archApps.map(archPackageFor).sort(), [
+    "rivet-calendar", "rivet-color", "rivet-edit", "rivet-fetch", "rivet-files", "rivet-ftp",
+    "rivet-notes", "rivet-shell", "rivet-snip", "rivet-terminal", "rivet-vice", "rivet-welcome",
+  ]);
+  assert.ok(archApps.every((app) => !app.comingSoon));
 });
 
 test("coming soon apps are listed, but get no page, menu link, download or install line", () => {

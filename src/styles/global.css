@@ -3471,6 +3471,19 @@ picture {
   font-weight: 620;
 }
 
+.app-pacman {
+  max-width: 40rem;
+  margin: 1.2rem 0 0;
+}
+
+.app-pacman p {
+  margin: 0;
+}
+
+.app-pacman pre {
+  margin: 0.5rem 0 0;
+}
+
 .app-download-small {
   margin: 1.2rem 0 0;
   color: var(--muted);
