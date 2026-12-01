@@ -629,6 +629,15 @@ export function programFor(app: { slug: string; program?: string }): string {
   return app.program ?? `rivet-${app.slug}`;
 }
 
+/** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
+ *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "welcome", "calendar", "color", "fetch", "snip", "vice", "shell"];
+export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
+
+export function archPackageFor(app: { slug: string }): string {
+  return `rivet-${app.slug}`;
+}
+
 export const navApps = pageApps.filter((app) => app.nav);
 
 export const statusLabel: Record<AppStatus, string> = {
