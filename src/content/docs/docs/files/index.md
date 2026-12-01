@@ -146,7 +146,7 @@ Inside the sandbox, home, other disks, Trash, and the theme files in `~/.config`
 
 ### Arch Linux
 
-PKGBUILDs for `rivet-files-bin` (the release archive) and `rivet-files` (built from the git tag) are in `apps/rivet-files/packaging/aur`. They are not in the AUR yet.
+Rivet Files is `rivet-files` in Rivet's pacman repository. The [install guide](/docs/getting-started/install/#arch-linux) adds the repository and installs it.
 
 ### From source
 
