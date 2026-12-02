@@ -50,6 +50,8 @@ All of this is on the main branch:
 - **Notes, bookmarks and settings sync.** Rivet Notes syncs the vaults you pick, Rivet Bookmarks syncs your bookmarks and gives you a start page, and Notes, Edit and Terminal can share their settings between computers.
 - **AI agents.** Claude, ChatGPT and other assistants can read and change your notes through your server, once you turn that on and approve each one.
 
+![Riveting with a Rivet named Nova open, its details in the sidebar on the right, and Chat, Board, Memory and Files at the top of the left sidebar](../../assets/blog/rivet-cloud-chat.jpg)
+
 ![Rivet's phone app, with a Rivet named Nova planning a trip, answered from a self-hosted Rivet Cloud server](../../assets/blog/rivet-cloud-phone.jpg)
 
 ## Hosting for less technical friends
