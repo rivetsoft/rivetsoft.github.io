@@ -21,6 +21,24 @@
   color: #fff270;
 }
 
+/* The one quiet link beside a hero's button. */
+.band-page .cta-actions {
+  align-items: center;
+}
+.band-page .cta-quiet {
+  color: #f7f2f4;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.band-page .cta-quiet:hover {
+  color: #fff270;
+}
+.band-page.band-page-riveting .cta-quiet,
+.band-page.band-page-riveting .cta-quiet:hover {
+  color: #24121b;
+}
+
 /* A grid of cards, each an icon, a name and a line, linking to more. */
 .cloud-cards {
   display: grid;
