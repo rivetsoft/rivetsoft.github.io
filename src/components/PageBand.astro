@@ -1,10 +1,16 @@
 ---
 // A page header in the home page's style: a blue band, flush under the site header, with a wavy yellow
 // and pink edge along the bottom.
-// The default slot is the words; the "art" slot is a picture beside them.
+// The default slot is the words; the "art" slot is a picture beside them. `tone` gives a page a
+// band of its own (Riveting's dotted paper).
+interface Props {
+  tone?: "riveting";
+}
+
+const { tone } = Astro.props;
 ---
 
-<section class="band band-cta band-page">
+<section class:list={["band band-cta band-page", tone && `band-page-${tone}`]}>
   <div class="cta-layout">
     <div class="cta-copy"><slot /></div>
     <div class="band-page-art"><slot name="art" /></div>
