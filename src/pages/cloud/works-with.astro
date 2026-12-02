@@ -8,6 +8,7 @@ import { cloudWorks } from "../../data/cloud-works";
 import { shotSizes } from "../../data/shots";
 import { url } from "../../paths";
 import libraryArt from "../../assets/cloud/scene-library.svg?raw";
+import syncArt from "../../assets/cloud/scene-sync.svg?raw";
 
 interface Point {
   icon: string;
@@ -139,15 +140,19 @@ const comingSoon = cloudWorks.find((work) => work.id === "integrations");
       Each app works on its own, with the files on your computer. Pair it with your Rivet Cloud and turn
       on its sync, and the same things are on your server, your other computers and your phone.
     </p>
-    <div class="cta-actions">
+    <ul class="cloud-icons">
       {
         cloudWorks.map((work) => (
-          <a class="btn btn-secondary" href={`#${work.id}`}>
-            {work.name}
-          </a>
+          <li>
+            <a href={`#${work.id}`}>
+              <img src={url(work.icon)} width="48" height="48" alt="" />
+              <span>{work.short}</span>
+            </a>
+          </li>
         ))
       }
-    </div>
+    </ul>
+    <div slot="art" role="img" aria-label="A note on its way from a desktop computer to a phone, through the Rivet Cloud, with Rivet watching." set:html={syncArt} />
   </PageBand>
 
   <section class="band band-apps app-rows" aria-label="What each app gains">
