@@ -6,8 +6,8 @@
 // release shows. Edge builds, and held or coming soon apps, never get here: the release data leaves
 // them out.
 import Base from "../layouts/Base.astro";
-import { apps, releaseCategories, releaseCategory, repoUrl } from "../data/apps";
-import { formatBytes, releaseAnchor, renderMarkdown, sourceArchives, splitRenderedNotes } from "../data/release-model";
+import { apps, releaseCategories, releaseCategory } from "../data/apps";
+import { formatBytes, releaseAnchor, releaseRepo, renderMarkdown, sourceArchives, splitRenderedNotes } from "../data/release-model";
 import { catalog } from "../data/releases";
 import { url } from "../paths";
 import { breadcrumb, siteRoot } from "../seo";
@@ -19,7 +19,7 @@ const releases = catalog.all.flatMap((release) => {
   // A screenshot at the top of a release's notes is left out: the app's page has its pictures.
   const notes = splitRenderedNotes(renderMarkdown(release.notes.replace(/^\s*!\[[^\]]*\]\([^)]*\)\s*$/gm, "")));
   const words = [app.name, app.slug, release.version, release.tag, release.notes].join(" ").toLowerCase();
-  return [{ release, app, notes, words, category: releaseCategory(app), icon: app.icon ?? app.homeIcon, sources: sourceArchives(app.repo ?? repoUrl, release.tag) }];
+  return [{ release, app, notes, words, category: releaseCategory(app), icon: app.icon ?? app.homeIcon, sources: sourceArchives(releaseRepo(release.htmlUrl), release.tag) }];
 });
 // The app filter lists the apps that have a release, by name; the category filter only the groups that have one.
 const filterApps = [...new Map(releases.map(({ app }) => [app.slug, app])).values()].sort((a, b) => a.name.localeCompare(b.name));

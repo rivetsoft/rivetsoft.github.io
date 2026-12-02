@@ -5,7 +5,7 @@ description: A scrolling-tiling Wayland compositor for the Rivet desktop. Instal
 
 import InstallDownloads from '../../../../components/InstallDownloads.astro';
 
-Softcore is a scrolling-tiling Wayland compositor, in Rust on [smithay](https://github.com/Smithay/smithay). Windows sit in columns on a strip that runs off both sides of the screen. Each display has its own stack of workspaces, with an empty one always last.
+Softcore is a scrolling-tiling Wayland compositor, in Rust on [smithay](https://github.com/Smithay/smithay), and the compositor the Rivet desktop runs on. It lives in [the Rivet apps' repository](https://github.com/rivetsoft/apps/tree/main/apps/softcore), beside Rivet Shell and the apps. Windows sit in columns on a strip that runs off both sides of the screen. Each display has its own stack of workspaces, with an empty one always last.
 
 ![Softcore with three columns of windows on a strip that runs off both sides of the screen](../../../../assets/screenshots/softcore-wide.jpg)
 
@@ -15,7 +15,7 @@ Softcore is early. It runs on real hardware, started from a TTY or a login scree
 
 ## Install
 
-Each release has a portable build for x86_64. Its `install.sh` asks for your password, installs Softcore for everyone on the computer, and adds it to the login screen's list of sessions. Log out and choose Softcore there. Releases are pre-releases for now.
+[Rivet Welcome](/docs/welcome/) installs Softcore and adds it to the login screen, asking for your password once. Or download it: each release has a portable build for x86_64. Its `install.sh` asks for your password, installs Softcore for everyone on the computer, and adds it to the login screen's list of sessions. Log out and choose Softcore there. Releases are pre-releases for now.
 
 <InstallDownloads kind="archive" slug="softcore" />
 
@@ -23,14 +23,16 @@ Each release has a portable build for x86_64. Its `install.sh` asks for your pas
 
 ## Build
 
-Build it from the [repository](https://github.com/rivetsoft/softcore). It needs Rust 1.88 or newer and the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libxkbcommon, EGL, PipeWire and libdisplay-info.
+Build it from [rivetsoft/apps](https://github.com/rivetsoft/apps), where it is `apps/softcore`. It needs Rust 1.88 or newer and the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libxkbcommon, EGL, PipeWire and libdisplay-info.
 
 ```sh
-./install.sh            # builds Softcore, then installs it for everyone
-cargo build --release   # or only build it, to run it from target/release
+git clone https://github.com/rivetsoft/apps.git
+cd apps/apps/softcore
+./install.sh                     # builds Softcore, then installs it for everyone
+cargo build --release -p softcore  # or only build it, to run it from target/release
 ```
 
-The shared Rivet crates (`rivet-look`, `rivet-kit`, `rivet-xdg`) are pinned to a commit of [rivetsoft/apps](https://github.com/rivetsoft/apps) in `Cargo.toml`. To build against a checkout of the apps repository, copy `.cargo/config.toml.example` to `.cargo/config.toml` and set the path.
+`rivetctl build softcore` does the same and adds it to the login screen. Softcore uses the shared Rivet crates (`rivet-look`, `rivet-kit`, `rivet-xdg`) from the same checkout.
 
 ## Run
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Saves the published releases of rivetsoft/apps to src/data/releases.fallback.json, and those of
-// the apps with a repository of their own (Softcore) to src/data/releases.own-repos.fallback.json:
-// the copies the build uses when the GitHub API is unreachable. Drafts are left out, as on the site,
+// Saves the published releases of rivetsoft/apps to src/data/releases.fallback.json: the copy the
+// build uses when the GitHub API is unreachable. (src/data/releases.softcore-repo.json holds
+// Softcore's releases from before it moved into rivetsoft/apps, and doesn't change.) Drafts are left out, as on the site,
 // and so are the rolling edge builds (tags ending in -edge), which the site never lists and which
 // change every night.
 //
@@ -10,9 +10,6 @@
 // Uses GITHUB_TOKEN or GH_TOKEN, or `gh auth token`, when there is one.
 import { execFileSync } from "node:child_process";
 import { writeFileSync } from "node:fs";
-
-// The repositories of ownRepoApps in src/data/apps.ts.
-const OWN_REPOS = ["rivetsoft/softcore"];
 
 function token() {
   if (process.env.GITHUB_TOKEN || process.env.GH_TOKEN) return process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
@@ -59,14 +56,5 @@ async function published(first) {
 const saved = await published(process.env.RIVET_RELEASES_API || "https://api.github.com/repos/rivetsoft/apps/releases?per_page=100");
 if (saved.length === 0) throw new Error("GitHub returned no published releases; the saved copy is unchanged");
 
-const own = {};
-for (const repo of OWN_REPOS) {
-  own[repo] = await published(`https://api.github.com/repos/${repo}/releases?per_page=100`);
-}
-
 writeFileSync(new URL("../src/data/releases.fallback.json", import.meta.url), `${JSON.stringify(saved, null, 2)}\n`);
-writeFileSync(new URL("../src/data/releases.own-repos.fallback.json", import.meta.url), `${JSON.stringify(own, null, 2)}\n`);
 console.log(`Saved ${saved.length} releases, newest ${saved[0].tag_name}, to src/data/releases.fallback.json`);
-for (const repo of OWN_REPOS) {
-  console.log(`Saved ${own[repo].length} releases of ${repo} to src/data/releases.own-repos.fallback.json`);
-}
