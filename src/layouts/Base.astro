@@ -27,7 +27,9 @@ const documentTitle = current === "home" ? "Rivetsoft: a Linux desktop shell and
     <title>{documentTitle}</title>
     <meta name="description" content={description} />
     <Seo title={documentTitle} description={description} jsonLd={jsonLd} ogType={ogType} image={image} article={article} />
+    <link rel="icon" href={url("favicon.ico")} sizes="16x16 32x32 48x48" />
     <link rel="icon" href={url("rivet-mark.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url("apple-touch-icon.png")} />
     <link rel="alternate" type="application/rss+xml" title="Rivetsoft blog" href={url("rss.xml")} />
     <script
       is:inline
