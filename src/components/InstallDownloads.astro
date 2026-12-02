@@ -3,7 +3,7 @@
 // release on the releases page, which has the download, its checksum and the notes. An app with no
 // release, or a release without this kind of file, gets a sentence instead.
 import { Code, TabItem, Tabs } from "@astrojs/starlight/components";
-import { ownRepoApps, programFor, releaseApps } from "../data/apps";
+import { installApps, programFor, releaseApps } from "../data/apps";
 import { assetByKind, archiveFolder } from "../data/release-model";
 import { releaseFor, releasesLink } from "../data/releases";
 import { url } from "../paths";
@@ -15,7 +15,7 @@ interface Props {
 }
 
 const { kind, slug } = Astro.props;
-const chosen = slug ? [...releaseApps, ...ownRepoApps].filter((app) => app.slug === slug) : releaseApps;
+const chosen = slug ? releaseApps.filter((app) => app.slug === slug) : installApps;
 const rows = chosen.map((app) => {
   const release = releaseFor(app.slug);
   const asset = release ? assetByKind(release, kind) : undefined;
