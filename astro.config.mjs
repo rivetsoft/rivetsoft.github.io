@@ -22,6 +22,10 @@ export default defineConfig({
   site: "https://rivetsoft.github.io",
   base: "/",
   trailingSlash: "always",
+  // The Rivet Cloud microsite's Apps page was called Works with.
+  redirects: {
+    "/cloud/works-with/": "/cloud/apps/",
+  },
   compressHTML: true,
   server: {
     host: "0.0.0.0",

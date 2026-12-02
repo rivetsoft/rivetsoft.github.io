@@ -52,7 +52,7 @@ const people = [
     <div slot="art" role="img" aria-label="Rivet, the mascot, leaning on his server, with a pink cloud parked over it." set:html={serverArt} />
   </PageBand>
 
-  <section class="band app-modes cloud-section cloud-dots" aria-labelledby="needs-title">
+  <section class="band app-modes cloud-section cloud-dots" id="what-it-needs" aria-labelledby="needs-title">
     <h2 id="needs-title">What it needs.</h2>
     <p class="app-band-lead">
       The image is built for you, so nothing compiles on your server. A backup is a copy of one folder.
@@ -70,7 +70,7 @@ const people = [
     </ul>
   </section>
 
-  <section class="band band-apps app-rows" aria-label="Hosting for the people around you">
+  <section class="band band-apps app-rows" id="for-the-people-around-you" aria-label="Hosting for the people around you">
     <ul class="showcase">
       <li class="show-row">
         <a class="show-shot-link" href={cloudShot("blog/rivet-cloud-people.jpg").src}>
@@ -109,7 +109,7 @@ const people = [
     </ul>
   </section>
 
-  <section class="band band-apps app-download cloud-section" aria-labelledby="docs-title">
+  <section class="band band-apps app-download cloud-section" id="setting-it-up" aria-labelledby="docs-title">
     <div class="app-download-copy">
       <h2 id="docs-title">Setting it up.</h2>
       <p class="app-band-lead">

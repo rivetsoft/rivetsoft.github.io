@@ -2,7 +2,7 @@
 import Cloud from "../../layouts/Cloud.astro";
 import PageBand from "../../components/PageBand.astro";
 import { url } from "../../paths";
-import syncArt from "../../assets/cloud/scene-sync.svg?raw";
+import pointArt from "../../assets/cloud/scene-point.svg?raw";
 
 const terms = [
   {
@@ -66,10 +66,10 @@ const terms = [
     <h1>Privacy</h1>
     <p class="band-page-lead">Your data never sees our servers. We don't have any.</p>
     <p>Rivet Cloud is yours to run. Here's what stays on your server, and the few things that leave it.</p>
-    <div slot="art" role="img" aria-label="A note on its way from a desktop computer to a phone, through the Rivet Cloud, with Rivet watching." set:html={syncArt} />
+    <div slot="art" role="img" aria-label="Two Rivets pointing at each other, one tagged Your computer and one tagged Your Rivet Cloud, with nobody else in the room." set:html={pointArt} />
   </PageBand>
 
-  <section class="band app-modes cloud-section" aria-labelledby="where-title">
+  <section class="band app-modes cloud-section" id="what-goes-where" aria-labelledby="where-title">
     <h2 id="where-title">What goes where.</h2>
     <dl class="cloud-terms">
       {
