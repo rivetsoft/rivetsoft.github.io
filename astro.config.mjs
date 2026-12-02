@@ -50,6 +50,10 @@ export default defineConfig({
       pagefind: true,
       disable404Route: true,
       head: [
+        // Beside the SVG icon: favicon.ico for browsers and services that don't read SVG, and
+        // the icon iOS puts on the home screen.
+        { tag: "link", attrs: { rel: "icon", href: "/favicon.ico", sizes: "16x16 32x32 48x48" } },
+        { tag: "link", attrs: { rel: "apple-touch-icon", href: "/apple-touch-icon.png" } },
         {
           tag: "script",
           attrs: {
