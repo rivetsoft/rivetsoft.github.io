@@ -1,0 +1,214 @@
+---
+import Cloud from "../../layouts/Cloud.astro";
+import PageBand from "../../components/PageBand.astro";
+import Screenshot from "../../components/Screenshot.astro";
+import Throwback from "../../components/Throwback.astro";
+import { cloudShot } from "../../data/cloud-shots";
+import { cloudWorks } from "../../data/cloud-works";
+import { shotSizes } from "../../data/shots";
+import { url } from "../../paths";
+import libraryArt from "../../assets/cloud/scene-library.svg?raw";
+import retroArt from "../../assets/cloud/scene-retro.svg?raw";
+
+interface Point {
+  icon: string;
+  text: string;
+  soon?: boolean;
+}
+
+// One row per app: a picture, a claim, and what backs it up. Every point is on main unless it's
+// marked soon.
+// A row shows a screenshot, or a drawing in its place.
+type Picture = { shot: string; alt: string; art?: undefined } | { art: { svg: string; label: string }; shot?: undefined; alt?: undefined };
+const rows: (Picture & { id: string; title: string; line: string; points: Point[]; more?: { href: string; label: string } })[] = [
+  {
+    id: "notes",
+    shot: "cloud/notes-cloud.png",
+    alt: "Rivet Notes Preferences, Vaults, with Sync with Rivet Cloud turned on for a vault",
+    title: "Your vaults, on every computer.",
+    line: "In Rivet Notes, turn on Sync with Rivet Cloud for each vault you want there.",
+    points: [
+      { icon: "yinyang", text: "Two computers changed one note? The changes merge line by line. When both changed the same lines, you keep both copies" },
+      { icon: "peace", text: "Share a vault with someone, to read or to change, and they see that vault and nothing else of yours" },
+      { icon: "floppy", text: "Files whose names start with a dot, such as .git and .obsidian, stay on the computer" },
+      { icon: "alien", text: "Your Rivets' memories as a vault of their own, to read and change in Notes", soon: true },
+    ],
+  },
+  {
+    id: "calendar",
+    shot: "cloud/calendar-cloud.png",
+    alt: "Rivet Calendar's month view, with Add a Rivet Cloud Account open",
+    title: "Calendars and contacts, on your server.",
+    line: "Rivet Cloud is a CalDAV and CardDAV server, so most calendar and contacts apps can use it.",
+    points: [
+      { icon: "checkbox", text: "Add a Rivet Cloud account in Rivet Calendar, with no password: it signs in as your paired computer" },
+      { icon: "pager", text: "Your phone's calendar and contacts, DAVx5 and Thunderbird sign in with an app password, one for each app" },
+      { icon: "floppy", text: "Every event and contact is a plain file, in the layout khal and vdirsyncer use" },
+      { icon: "hourglass", text: "Free and busy times, and invitations between people, aren't built yet" },
+    ],
+  },
+  {
+    id: "bookmarks",
+    shot: "cloud/bookmarks-cloud.png",
+    alt: "Rivet Bookmarks Preferences, on the Rivet Cloud page, with Sync bookmarks on",
+    title: "Bookmarks that follow you.",
+    line: "In Rivet Bookmarks, turn on Sync bookmarks.",
+    points: [
+      { icon: "squiggle", text: "Each field syncs on its own, so changes on two computers both stay, and the later one wins a tie" },
+      { icon: "globe", text: "A start page at your server's address, for any browser you pair" },
+      { icon: "eye", text: "A start page link for a browser you can't pair, which shows your bookmarks and can't change them" },
+    ],
+  },
+  {
+    id: "settings",
+    shot: "cloud/edit-cloud.png",
+    alt: "Rivet Edit Preferences, Window, with Sync settings with Rivet Cloud on",
+    title: "Your settings, on every computer.",
+    line: "Rivet Edit, Rivet Terminal and Rivet Notes each have a Sync settings with Rivet Cloud switch.",
+    points: [
+      { icon: "lavalamp", text: "The look, fonts, color scheme, keys and editor choices follow you" },
+      { icon: "floppy", text: "Window sizes, folders, recent files and the shell to run stay on each computer" },
+      { icon: "hourglass", text: "The later change wins, on every computer" },
+    ],
+  },
+  {
+    id: "riveting",
+    shot: "screenshots/riveting-cloud-wide.png",
+    alt: "Riveting's Preferences on the Rivet Cloud page, paired with a server, with Move My Rivets",
+    title: "Rivets that keep working.",
+    line: "In Riveting's Preferences, pair with your server and move your Rivets there.",
+    points: [
+      { icon: "flame", text: "Chats, rooms, the board and memory run on your server while your laptop sleeps" },
+      { icon: "cassette", text: "Install Claude, Codex or Grok on the server and sign in from any computer" },
+      { icon: "yinyang", text: "Bring Them Back returns them to this computer" },
+    ],
+    more: { href: url("cloud/riveting/"), label: "Riveting on Rivet Cloud →" },
+  },
+  {
+    id: "web",
+    art: { svg: retroArt, label: "A cream 90s computer and an old candybar phone, both showing Rivet Cloud's web app, with the blue cloud between them." },
+    title: "In a browser, and on your phone.",
+    line: "Your server's address opens Rivet Cloud's web app.",
+    points: [
+      { icon: "tamagotchi", text: "Your Rivets, the board, notes, calendar and bookmarks, in a browser or added to your phone's home screen" },
+      { icon: "pager", text: "Your phone gets a notification when a Rivet answers you or needs you, sent by your own server" },
+      { icon: "eye", text: "With no connection it still opens and shows what it last loaded" },
+    ],
+  },
+  {
+    id: "agents",
+    shot: "cloud/web-agents.png",
+    alt: "Preferences, AI agents, on a Rivet Cloud server: the switch, Make an Agent Token, and two agents let in",
+    title: "AI agents, on your terms.",
+    line: "Your server is an MCP server too, so Claude, ChatGPT, Claude Code, Codex and others can read and change your notes once you let them in.",
+    points: [
+      { icon: "checkbox", text: "Nothing gets in until you turn on Let AI agents use my data" },
+      { icon: "cursor", text: "Each agent asks to come in, and you tick Read, Change or both for Notes" },
+      { icon: "yinyang", text: "A change an agent makes syncs to Rivet Notes like an edit from another computer" },
+      { icon: "peace", text: "Forget an agent and its access ends at once. Its token reaches your notes and nothing else" },
+    ],
+  },
+  {
+    id: "people",
+    shot: "cloud/web-people.png",
+    alt: "Preferences, People, on a Rivet Cloud server: the owner, a teammate and an invite",
+    title: "Room for the people around you.",
+    line: "Invite teammates to a Rivet Cloud of their own, on your server.",
+    points: [
+      { icon: "smiley", text: "Each teammate gets their own Rivets, notes, calendars, bookmarks and devices, kept apart from yours" },
+      { icon: "die", text: "Set limits on storage, devices, Rivets and providers for each person" },
+      { icon: "eye", text: "You see each person's name, devices and how much they keep, never what's in it" },
+    ],
+  },
+];
+
+---
+
+<Cloud
+  title="Rivet Cloud apps"
+  description="Rivet Notes, Calendar, Bookmarks, Edit, Terminal and Riveting each gain something from a self-hosted Rivet Cloud, and so do your phone and your AI agents."
+  page="cloud/apps/"
+>
+  <PageBand>
+    <p class="app-kicker">
+      <img src={url("rivet-cloud.svg")} width="40" height="40" alt="" />
+      <span class="badge badge-soon">Coming soon</span>
+    </p>
+    <h1>Apps</h1>
+    <p class="band-page-lead">Every Rivet app that syncs, and what it gains.</p>
+    <p>
+      Each app works on its own, with the files on your computer. Pair it with your Rivet Cloud and turn
+      on its sync, and the same things are on your server, your other computers and your phone.
+    </p>
+    <ul slot="art" class="cloud-icons">
+      {
+        cloudWorks.map((work) => (
+          <li>
+            <a href={`#${work.id}`}>
+              <img src={url(work.icon)} width="48" height="48" alt="" />
+              <span>{work.short}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </PageBand>
+
+  <section class="band band-apps app-rows" id="what-each-app-gains" aria-label="What each app gains">
+    <ul class="showcase">
+      {
+        rows.map((row) => (
+          <li class="show-row" id={row.id}>
+            {row.art ? (
+              <div class="show-shot-link cloud-row-art" role="img" aria-label={row.art.label} set:html={row.art.svg} />
+            ) : (
+              <a class="show-shot-link" href={cloudShot(row.shot).src}>
+                <Screenshot class="show-shot" img={cloudShot(row.shot)} alt={row.alt} sizes={shotSizes.row} />
+              </a>
+            )}
+            <div class="show-copy">
+              <h2 class="app-row-title">{row.title}</h2>
+              <span class="card-summary">{row.line}</span>
+              <ul class="show-points">
+                {row.points.map((point) => (
+                  <li>
+                    <Throwback name={point.icon} />
+                    <span>
+                      {point.text}
+                      {point.soon && <span class="badge badge-soon cloud-soon">Coming soon</span>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              {row.more && (
+                <p>
+                  <a href={row.more.href}>{row.more.label}</a>
+                </p>
+              )}
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="band cloud-section cloud-memphis" id="integrations" aria-labelledby="integrations-title">
+    <div class="cloud-split">
+      <div class="cloud-panel">
+        <p><span class="badge badge-soon">Coming soon</span></p>
+        <h2 id="integrations-title">Riveting's integrations library.</h2>
+        <p class="app-band-lead">
+          The services your Rivets can reach, in one library. Pick one, sign in to it in your
+          browser or give it a key, and choose which Rivets may use it.
+        </p>
+        <ul class="show-points">
+          <li><Throwback name="globe" /><span>Services' own sign-in, such as Linear, Notion, Sentry, Stripe and Figma, and any other MCP server by its address</span></li>
+          <li><Throwback name="cd" /><span>Keys stay in your keyring, and your Rivets never see them</span></li>
+          <li><Throwback name="burst" /><span>A Rivet asks before it changes anything, unless you tell it not to</span></li>
+          <li><Throwback name="floppy" /><span>Your Rivet Cloud is in the library too, and 1Password comes next</span></li>
+        </ul>
+      </div>
+      <div class="cloud-split-art" role="img" aria-label="Rivet, the mascot, stocking a shelf of services for his Rivets." set:html={libraryArt} />
+    </div>
+  </section>
+</Cloud>

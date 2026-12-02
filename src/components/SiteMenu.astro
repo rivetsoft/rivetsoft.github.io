@@ -1,6 +1,7 @@
 ---
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
-// with Rivet Welcome to install them), Desktop (Rivet Shell, its plugins, and Softcore), Releases,
+// with Rivet Welcome to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
+// Rivet Cloud microsite, which Riveting's page belongs to), Releases,
 // Docs and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
 // Without JavaScript, Apps and Desktop are plain links to their home page sections. On a
 // phone, the menus open in place as sections of the Menu sheet.
@@ -150,6 +151,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
         </div>
       </div>
     </div>
+    <a href={url("cloud/")} aria-current={current === "cloud" || current === "riveting" ? "true" : undefined}>Cloud</a>
     <a href={url("releases/")} aria-current={here("releases")}>Releases</a>
     <a href={url("docs/")} aria-current={here("docs")}>Docs</a>
     <a href={url("blog/")} aria-current={here("blog")}>Blog</a>
