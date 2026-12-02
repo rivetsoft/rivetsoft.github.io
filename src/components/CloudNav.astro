@@ -1,6 +1,7 @@
 ---
-// The Rivet Cloud microsite's own menu, under the site's header: the microsite's name with its
-// status, then its pages. On a phone the pages scroll sideways inside the bar.
+// The Rivet Cloud microsite's own menu, under the site's header: a yellow bar from edge to edge with
+// the microsite's name and status, then its pages, the current one inked in. On a phone the pages
+// scroll sideways inside the bar.
 import { cloudPages, type CloudPage } from "../data/cloud";
 import { url } from "../paths";
 
@@ -34,9 +35,9 @@ const { current } = Astro.props;
 
 <style is:global>
   .cloud-nav {
-    background: #24121b;
-    border-bottom: 3px solid #fff270;
-    color: #f7f2f4;
+    background: #fff270;
+    border-block: 3px solid #24121b;
+    color: #24121b;
   }
   .cloud-nav-inner {
     display: flex;
@@ -49,7 +50,7 @@ const { current } = Astro.props;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    color: #fff270;
+    color: #24121b;
     font-weight: 700;
     text-decoration: none;
   }
@@ -68,27 +69,32 @@ const { current } = Astro.props;
   }
   .cloud-nav ul a {
     display: block;
-    padding: 0.35rem 0.7rem;
-    border: 1px solid transparent;
-    color: #f7f2f4;
+    padding: 0.35rem 0.75rem;
+    border: 2px solid transparent;
+    color: #24121b;
+    font-weight: 600;
     font-size: 0.95rem;
     text-decoration: none;
     white-space: nowrap;
   }
   .cloud-nav ul a:hover {
-    border-color: #f7f2f4;
+    border-color: #24121b;
+    background: #f7f2f4;
   }
   .cloud-nav ul a[aria-current="page"] {
-    background: #fff270;
+    background: #24121b;
     border-color: #24121b;
-    box-shadow: 2px 2px 0 #000;
-    color: #24121b;
+    box-shadow: 3px 3px 0 #d53f8c;
+    color: #fff270;
     font-weight: 700;
   }
   .cloud-nav-home:focus-visible,
   .cloud-nav ul a:focus-visible {
-    outline: 2px solid #fff270;
+    outline: 3px solid #d53f8c;
     outline-offset: 2px;
+  }
+  .cloud-nav ul {
+    padding-block: 0.2rem 0.35rem;
   }
   @media (max-width: 719px) {
     .cloud-nav ul {
