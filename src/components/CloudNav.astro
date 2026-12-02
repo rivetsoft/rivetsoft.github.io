@@ -1,7 +1,9 @@
 ---
-// The Rivet Cloud microsite's own menu, under the site's header: a yellow bar from edge to edge with
-// the microsite's name and status, then its pages, the current one inked in. On a phone the pages
-// scroll sideways inside the bar.
+// The Rivet Cloud microsite's own menu: a yellow bar from edge to edge, under the site's header and
+// stuck under it while the page scrolls, with the microsite's name and status, then its pages, the
+// current one inked in. Once it sticks it shrinks to a thin bar; an observer on a line just above it
+// says when, so nothing runs on scroll. On a phone the name shrinks to its mark and the pages scroll
+// sideways.
 import { cloudPages, type CloudPage } from "../data/cloud";
 import { url } from "../paths";
 
@@ -12,13 +14,14 @@ interface Props {
 const { current } = Astro.props;
 ---
 
+<div class="cloud-nav-sentinel" aria-hidden="true"></div>
 <nav class="cloud-nav" aria-label="Rivet Cloud">
   <div class="cloud-nav-inner">
     <a class="cloud-nav-home" href={url("cloud/")}>
-      <img src={url("rivet-cloud.svg")} width="28" height="28" alt="" />
-      Rivet Cloud
+      <img src={url("rivet-cloud.svg")} width="22" height="22" alt="" />
+      <span>Rivet Cloud</span>
     </a>
-    <span class="badge badge-soon">Coming soon</span>
+    <span class="badge badge-soon cloud-nav-soon">Coming soon</span>
     <ul>
       {
         cloudPages.map((page) => (
@@ -33,47 +36,140 @@ const { current } = Astro.props;
   </div>
 </nav>
 
+<script is:inline>
+  // Stick just under the site's header, whatever height it has at this width, and go thin once the
+  // line above the bar has passed under the header.
+  (function () {
+    var mast = document.querySelector(".mast");
+    var nav = document.querySelector(".cloud-nav");
+    var line = document.querySelector(".cloud-nav-sentinel");
+    if (!mast || !nav || !line) return;
+    var observer;
+    function watch() {
+      var h = mast.offsetHeight;
+      document.documentElement.style.setProperty("--mast-h", h + "px");
+      if (!window.IntersectionObserver) return;
+      if (observer) observer.disconnect();
+      observer = new IntersectionObserver(
+        function (entries) {
+          var entry = entries[0];
+          nav.classList.toggle("is-stuck", !entry.isIntersecting && entry.boundingClientRect.top < h + 1);
+        },
+        { rootMargin: "-" + (h + 1) + "px 0px 0px 0px" }
+      );
+      observer.observe(line);
+    }
+    watch();
+    if (window.ResizeObserver) new ResizeObserver(watch).observe(mast);
+    else window.addEventListener("resize", watch);
+  })();
+</script>
+
 <style is:global>
+  .cloud-nav-sentinel {
+    height: 1px;
+    margin-bottom: -1px;
+  }
+  /* Full size at the top of the page, thin once stuck. */
   .cloud-nav {
+    --bar-h: 3rem;
+    --link-h: 2rem;
+    --link-size: 0.92rem;
+    --name-size: 1rem;
+    --mark: 1.75rem;
+    --soon-size: 0.75rem;
+  }
+  .cloud-nav.is-stuck {
+    --bar-h: 2.125rem;
+    --link-h: 1.5rem;
+    --link-size: 0.82rem;
+    --name-size: 0.875rem;
+    --mark: 1.375rem;
+    --soon-size: 0.68rem;
+  }
+  .cloud-nav-inner,
+  .cloud-nav ul a,
+  .cloud-nav-home,
+  .cloud-nav-home img,
+  .cloud-nav .cloud-nav-soon {
+    transition:
+      height 0.18s ease,
+      width 0.18s ease,
+      font-size 0.18s ease;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cloud-nav-inner,
+    .cloud-nav ul a,
+    .cloud-nav-home,
+    .cloud-nav-home img,
+    .cloud-nav .cloud-nav-soon {
+      transition: none;
+    }
+  }
+  .cloud-nav {
+    position: sticky;
+    top: var(--mast-h, 3.5rem);
+    z-index: 2;
     background: #fff270;
-    border-block: 3px solid #24121b;
+    border-block: 2px solid #24121b;
     color: #24121b;
   }
   .cloud-nav-inner {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 0.4rem 0.9rem;
-    padding: 0.6rem var(--frame);
+    gap: 0.75rem;
+    height: var(--bar-h);
+    padding: 0 var(--frame);
   }
   .cloud-nav-home {
     display: inline-flex;
+    flex: none;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.4rem;
     color: #24121b;
+    font-size: var(--name-size);
     font-weight: 700;
     text-decoration: none;
   }
+  .cloud-nav-home img {
+    width: var(--mark);
+    height: var(--mark);
+  }
+  .cloud-nav .cloud-nav-soon {
+    flex: none;
+    min-height: 1.15rem;
+    padding: 0 0.4rem;
+    box-shadow: 1px 1px 0 #24121b;
+    font-size: var(--soon-size);
+  }
   .cloud-nav ul {
     display: flex;
-    gap: 0.25rem;
-    margin: 0;
+    align-self: stretch;
+    align-items: center;
+    gap: 0.15rem;
+    min-width: 0;
+    margin: 0 0 0 auto;
     padding: 0;
     list-style: none;
     overflow-x: auto;
     scrollbar-width: none;
+  }
+  .cloud-nav ul::-webkit-scrollbar {
+    display: none;
   }
   .cloud-nav li {
     flex: none;
     margin: 0;
   }
   .cloud-nav ul a {
-    display: block;
-    padding: 0.35rem 0.75rem;
-    border: 2px solid transparent;
+    display: flex;
+    align-items: center;
+    height: var(--link-h);
+    padding: 0 0.6rem;
+    border: 1.5px solid transparent;
     color: #24121b;
+    font-size: var(--link-size);
     font-weight: 600;
-    font-size: 0.95rem;
     text-decoration: none;
     white-space: nowrap;
   }
@@ -84,28 +180,37 @@ const { current } = Astro.props;
   .cloud-nav ul a[aria-current="page"] {
     background: #24121b;
     border-color: #24121b;
-    box-shadow: 3px 3px 0 #d53f8c;
+    box-shadow: 2px 2px 0 #d53f8c;
     color: #fff270;
     font-weight: 700;
   }
   .cloud-nav-home:focus-visible,
   .cloud-nav ul a:focus-visible {
-    outline: 3px solid #d53f8c;
-    outline-offset: 2px;
+    outline: 2px solid #d53f8c;
+    outline-offset: 1px;
   }
-  .cloud-nav ul {
-    padding-block: 0.2rem 0.35rem;
-  }
+  /* On a phone: the mark alone, and taller links for a thumb, with the bar a little taller too. */
   @media (max-width: 719px) {
-    .cloud-nav ul {
-      flex-basis: 100%;
-      margin-inline: calc(-1 * var(--frame));
-      padding-inline: var(--frame);
+    .cloud-nav {
+      --bar-h: 2.75rem;
+      --link-h: 2.25rem;
     }
-  }
-  @media (min-width: 720px) {
+    .cloud-nav.is-stuck {
+      --bar-h: 2.25rem;
+      --link-h: 1.75rem;
+    }
+    .cloud-nav-inner {
+      gap: 0.5rem;
+    }
+    .cloud-nav-home span,
+    .cloud-nav .cloud-nav-soon {
+      display: none;
+    }
     .cloud-nav ul {
-      margin-left: auto;
+      margin-left: 0;
+    }
+    .cloud-nav ul a {
+      padding: 0 0.7rem;
     }
   }
 </style>

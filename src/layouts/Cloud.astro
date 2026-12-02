@@ -18,4 +18,21 @@ const { title, description, page } = Astro.props;
 <Base title={title} description={description} current="cloud">
   <CloudNav current={page} />
   <slot />
+  <script is:inline>
+    // A "#" beside each section's heading, showing on hover or focus, so a section's link can be copied.
+    // A section with an id gets one on its first heading; a row with an id gets one on its own.
+    (function () {
+      document.querySelectorAll("main section[id], main .show-row[id]").forEach(function (box) {
+        var heading = box.querySelector("h2");
+        if (!heading || heading.querySelector(".cloud-anchor")) return;
+        if (box.matches("section") && box.querySelector(".show-row[id]")) return;
+        var link = document.createElement("a");
+        link.className = "cloud-anchor";
+        link.href = "#" + box.id;
+        link.textContent = "#";
+        link.setAttribute("aria-label", "Link to this section");
+        heading.appendChild(link);
+      });
+    })();
+  </script>
 </Base>

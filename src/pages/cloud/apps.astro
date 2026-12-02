@@ -8,7 +8,7 @@ import { cloudWorks } from "../../data/cloud-works";
 import { shotSizes } from "../../data/shots";
 import { url } from "../../paths";
 import libraryArt from "../../assets/cloud/scene-library.svg?raw";
-import syncArt from "../../assets/cloud/scene-sync.svg?raw";
+import retroArt from "../../assets/cloud/scene-retro.svg?raw";
 
 interface Point {
   icon: string;
@@ -18,7 +18,9 @@ interface Point {
 
 // One row per app: a picture, a claim, and what backs it up. Every point is on main unless it's
 // marked soon.
-const rows: { id: string; shot: string; alt: string; title: string; line: string; points: Point[]; more?: { href: string; label: string } }[] = [
+// A row shows a screenshot, or a drawing in its place.
+type Picture = { shot: string; alt: string; art?: undefined } | { art: { svg: string; label: string }; shot?: undefined; alt?: undefined };
+const rows: (Picture & { id: string; title: string; line: string; points: Point[]; more?: { href: string; label: string } })[] = [
   {
     id: "notes",
     shot: "cloud/notes-cloud.png",
@@ -84,8 +86,7 @@ const rows: { id: string; shot: string; alt: string; title: string; line: string
   },
   {
     id: "web",
-    shot: "cloud/web-notes.png",
-    alt: "Rivet Cloud's web app in a browser, with a note open beside the vault's notes",
+    art: { svg: retroArt, label: "A cream 90s computer and an old candybar phone, both showing Rivet Cloud's web app, with the blue cloud between them." },
     title: "In a browser, and on your phone.",
     line: "Your server's address opens Rivet Cloud's web app.",
     points: [
@@ -121,26 +122,25 @@ const rows: { id: string; shot: string; alt: string; title: string; line: string
   },
 ];
 
-const comingSoon = cloudWorks.find((work) => work.id === "integrations");
 ---
 
 <Cloud
-  title="What Rivet Cloud works with"
+  title="Rivet Cloud apps"
   description="Rivet Notes, Calendar, Bookmarks, Edit, Terminal and Riveting each gain something from a self-hosted Rivet Cloud, and so do your phone and your AI agents."
-  page="cloud/works-with/"
+  page="cloud/apps/"
 >
   <PageBand>
     <p class="app-kicker">
       <img src={url("rivet-cloud.svg")} width="40" height="40" alt="" />
       <span class="badge badge-soon">Coming soon</span>
     </p>
-    <h1>Works with</h1>
+    <h1>Apps</h1>
     <p class="band-page-lead">Every Rivet app that syncs, and what it gains.</p>
     <p>
       Each app works on its own, with the files on your computer. Pair it with your Rivet Cloud and turn
       on its sync, and the same things are on your server, your other computers and your phone.
     </p>
-    <ul class="cloud-icons">
+    <ul slot="art" class="cloud-icons">
       {
         cloudWorks.map((work) => (
           <li>
@@ -152,17 +152,20 @@ const comingSoon = cloudWorks.find((work) => work.id === "integrations");
         ))
       }
     </ul>
-    <div slot="art" role="img" aria-label="A note on its way from a desktop computer to a phone, through the Rivet Cloud, with Rivet watching." set:html={syncArt} />
   </PageBand>
 
-  <section class="band band-apps app-rows" aria-label="What each app gains">
+  <section class="band band-apps app-rows" id="what-each-app-gains" aria-label="What each app gains">
     <ul class="showcase">
       {
         rows.map((row) => (
           <li class="show-row" id={row.id}>
-            <a class="show-shot-link" href={cloudShot(row.shot).src}>
-              <Screenshot class="show-shot" img={cloudShot(row.shot)} alt={row.alt} sizes={shotSizes.row} />
-            </a>
+            {row.art ? (
+              <div class="show-shot-link cloud-row-art" role="img" aria-label={row.art.label} set:html={row.art.svg} />
+            ) : (
+              <a class="show-shot-link" href={cloudShot(row.shot).src}>
+                <Screenshot class="show-shot" img={cloudShot(row.shot)} alt={row.alt} sizes={shotSizes.row} />
+              </a>
+            )}
             <div class="show-copy">
               <h2 class="app-row-title">{row.title}</h2>
               <span class="card-summary">{row.line}</span>
@@ -189,13 +192,13 @@ const comingSoon = cloudWorks.find((work) => work.id === "integrations");
     </ul>
   </section>
 
-  <section class="band band-colors cloud-section cloud-clouds" id="integrations" aria-labelledby="integrations-title">
+  <section class="band cloud-section cloud-memphis" id="integrations" aria-labelledby="integrations-title">
     <div class="cloud-split">
-      <div>
+      <div class="cloud-panel">
         <p><span class="badge badge-soon">Coming soon</span></p>
-        <h2 id="integrations-title">{comingSoon?.name}: services your Rivets can reach.</h2>
+        <h2 id="integrations-title">Riveting's integrations library.</h2>
         <p class="app-band-lead">
-          A library in Riveting of the services your Rivets can use. Pick one, sign in to it in your
+          The services your Rivets can reach, in one library. Pick one, sign in to it in your
           browser or give it a key, and choose which Rivets may use it.
         </p>
         <ul class="show-points">

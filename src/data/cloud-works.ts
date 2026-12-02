@@ -1,16 +1,16 @@
 /** What each Rivet app gains with Rivet Cloud, read from the apps' READMEs and changelogs. The
- *  overview's cards and the Works with page both read this list; `soon` marks what isn't on main yet. */
+ *  overview's cards and the Apps page both read this list; `soon` marks what isn't on main yet. */
 export interface CloudWork {
   id: string;
   name: string;
   /** An icon in public/. */
   icon: string;
-  /** The name under its icon in the Works with page's grid. */
+  /** The name under its icon in the Apps page's grid. */
   short: string;
   /** One line for the overview's card. */
   line: string;
   soon?: boolean;
-  /** Only on the Works with page, not among the overview's cards. */
+  /** Only on the Apps page, not among the overview's cards. */
   worksWithOnly?: boolean;
 }
 

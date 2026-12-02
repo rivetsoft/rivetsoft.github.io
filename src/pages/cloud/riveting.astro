@@ -24,6 +24,7 @@ const rows = [
   {
     shot: "blog/rivet-cloud-phone.jpg",
     alt: "Rivet Cloud's web app on a phone, with a Rivet named Nova planning a trip",
+    phone: true,
     title: "Talk to them from your phone.",
     line: "Open your server on your phone and add it to the home screen.",
     points: [
@@ -60,18 +61,18 @@ const facts = [
     </p>
     <div class="cta-actions">
       <a class="btn btn-primary" href={url("riveting/")}>About Riveting →</a>
-      <a class="btn btn-secondary" href={url("cloud/works-with/")}>What Else It Works With</a>
+      <a class="btn btn-secondary" href={url("cloud/apps/")}>The Other Apps</a>
     </div>
     <a slot="art" class="app-hero-shot" href={hero.src}>
       <Screenshot img={hero} alt="Riveting with a Rivet named Nova open, its details beside the chat, and Chat, Board, Memory and Files at the top of the sidebar" sizes={shotSizes.hero} eager />
     </a>
   </PageBand>
 
-  <section class="band band-apps app-rows" aria-label="Your Rivets on your server">
+  <section class="band band-apps app-rows" id="rivets" aria-label="Your Rivets on your server">
     <ul class="showcase">
       {
         rows.map((row) => (
-          <li class="show-row">
+          <li class:list={["show-row", row.phone && "show-row-phone"]}>
             <a class="show-shot-link" href={cloudShot(row.shot).src}>
               <Screenshot class="show-shot" img={cloudShot(row.shot)} alt={row.alt} sizes={shotSizes.row} />
             </a>
@@ -93,7 +94,7 @@ const facts = [
     </ul>
   </section>
 
-  <section class="band app-modes cloud-section cloud-dots" aria-labelledby="facts-title">
+  <section class="band app-modes cloud-section cloud-dots" id="your-server" aria-labelledby="facts-title">
     <h2 id="facts-title">Your server does the work.</h2>
     <p class="app-band-lead">No relay, no account with anyone but your AI provider.</p>
     <ul class="app-facts">
@@ -109,7 +110,7 @@ const facts = [
     </ul>
   </section>
 
-  <section class="band band-apps app-download cloud-section" aria-labelledby="next-title">
+  <section class="band band-apps app-download cloud-section" id="not-there-yet" aria-labelledby="next-title">
     <div class="app-download-copy">
       <h2 id="next-title">Not there yet.</h2>
       <p class="app-band-lead">

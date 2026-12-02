@@ -1,7 +1,7 @@
 /** The Rivet Cloud microsite's pages, in the order its sub nav shows them. */
 export const cloudPages = [
   { path: "cloud/", label: "Overview" },
-  { path: "cloud/works-with/", label: "Works with" },
+  { path: "cloud/apps/", label: "Apps" },
   { path: "cloud/riveting/", label: "Riveting" },
   { path: "cloud/self-hosting/", label: "Self-hosting" },
   { path: "cloud/privacy/", label: "Privacy" },
