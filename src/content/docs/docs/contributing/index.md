@@ -3,10 +3,9 @@ title: Contributing
 description: Set up a computer, find your way around the code, and send a change to Rivet.
 ---
 
-Rivet is three repositories on GitHub:
+Rivet is two repositories on GitHub:
 
-- [rivetsoft/apps](https://github.com/rivetsoft/apps): the apps, Rivet Shell, Rivet Welcome and the crates they share.
-- [rivetsoft/softcore](https://github.com/rivetsoft/softcore): Softcore, the compositor.
+- [rivetsoft/apps](https://github.com/rivetsoft/apps): Softcore, Rivet Shell, the apps, Rivet Welcome and the crates they share.
 - [rivetsoft/rivetsoft.github.io](https://github.com/rivetsoft/rivetsoft.github.io): this website and these docs.
 
 Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it explains most of the rules below.
@@ -14,7 +13,7 @@ Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it expl
 ## What's welcome
 
 - **Bug reports**, with the steps that make it happen. See [Reporting a bug](#reporting-a-bug).
-- **Feature requests.** Ask with the [feature request form](https://github.com/rivetsoft/apps/issues/new?template=feature_request.yml) for the apps and the shell, or [Softcore's](https://github.com/rivetsoft/softcore/issues/new?template=feature_request.yml) for the compositor. Every app's page has a Request a Feature link that fills in the app's name.
+- **Feature requests.** Ask with the [feature request form](https://github.com/rivetsoft/apps/issues/new?template=feature_request.yml) for the apps, the shell and Softcore. Every app's page has a Request a Feature link that fills in the app's name.
 - **Fixes and features** for an app, the shell or a shared crate. For anything big, open an issue first so we can agree on the shape.
 - **New apps.** [Building a Rivet app](/docs/contributing/building-an-app/) is the outline.
 - **Shell plugins.** A plugin is its own program in any language. Share yours by adding it to [`plugins/registry.json`](https://github.com/rivetsoft/apps/blob/main/plugins/registry.json) in a pull request; Rivet Shell's Get Plugins list and the [Plugins page](/plugins/) read it. [Plugins and hooks](/docs/shell/plugins/) covers writing one.
@@ -23,7 +22,7 @@ Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it expl
 
 ## Reporting a bug
 
-Bugs go in the issues of the repository they belong to: [apps](https://github.com/rivetsoft/apps/issues) for the apps and the shell, [softcore](https://github.com/rivetsoft/softcore/issues) for the compositor, and [the website's](https://github.com/rivetsoft/rivetsoft.github.io/issues) for this site.
+Bugs go in the issues of the repository they belong to: [apps](https://github.com/rivetsoft/apps/issues) for the apps, the shell and Softcore, and [the website's](https://github.com/rivetsoft/rivetsoft.github.io/issues) for this site.
 
 - Say which app and which version (`rivet-notes --version`), your distribution, and your desktop or compositor.
 - If you run the Edge channel in Rivet Welcome, say so: edge builds are made every night from `main`.
@@ -119,16 +118,16 @@ Each app's README lists what it is built from and under which licenses.
 
 ## Softcore
 
-[Softcore](https://github.com/rivetsoft/softcore) is a separate repository, built on [Smithay](https://github.com/Smithay/smithay). It needs the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libdrm, libxkbcommon, EGL, libwayland, PipeWire, libdisplay-info, and clang for the PipeWire bindings.
+[Softcore](https://github.com/rivetsoft/apps/tree/main/apps/softcore) is in the apps repository, in `apps/softcore`, built on [Smithay](https://github.com/Smithay/smithay). It needs the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libdrm, libxkbcommon, EGL, libwayland, PipeWire, libdisplay-info, and clang for the PipeWire bindings.
 
 ```sh
-cargo build --release
+cargo build --release -p softcore
 ./target/release/softcore              # from a desktop it opens in a window
 ./target/release/softcore --headless   # a display in memory, for checks and screenshots
-cargo test --workspace
+cargo test -p softcore -p softcore-settings
 ```
 
-CI builds and tests with `--locked`. Softcore takes `rivet-look`, `rivet-kit` and `rivet-xdg` from `rivetsoft/apps`, pinned to a commit in `Cargo.toml`. To build against your own checkout of the apps, copy `.cargo/config.toml.example` to `.cargo/config.toml` and set the path. A change you can see goes under `## Unreleased` in its `CHANGELOG.md`, and [the manual](https://github.com/rivetsoft/softcore/blob/main/docs/manual.md) explains every setting.
+It uses `rivet-look`, `rivet-kit` and `rivet-xdg` from the same checkout, so a change to a shared crate reaches Softcore in the same pull request. CI checks it in a job of its own whenever it or a crate it uses changes; without the compositor libraries, add `--exclude softcore --exclude softcore-settings` to `--workspace` commands. A change you can see goes under `## Unreleased` in its `CHANGELOG.md`, and [the manual](https://github.com/rivetsoft/apps/blob/main/apps/softcore/docs/manual.md) explains every setting.
 
 ## This website
 

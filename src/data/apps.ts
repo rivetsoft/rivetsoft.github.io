@@ -58,8 +58,11 @@ export interface AppEntry {
   homeShots?: readonly { file: string; alt: string }[];
   /** README path inside the rivet-apps repository. */
   readme?: string;
-  /** A repository of its own, when it is not part of rivetsoft/apps. */
-  repo?: string;
+  /**
+   * Installed for everyone by its own install.sh (it asks for a password) and listed on the login
+   * screen, so the apps' install guide leaves it out and its own page says how (Softcore).
+   */
+  systemInstall?: boolean;
   /** Three short points for the home page, each with the throwback picture that is its bullet. */
   homePoints?: readonly { icon: string; text: string }[];
   /** Short facts for the generic page. */
@@ -86,19 +89,15 @@ export interface AppEntry {
 }
 
 export const repoUrl = "https://github.com/rivetsoft/apps";
-/** Softcore's repository, where its releases are too. */
-export const softcoreRepoUrl = "https://github.com/rivetsoft/softcore";
 
 /** The feature request form in the apps repository, the footer's Request a Feature link. */
 export const featureRequestUrl = `${repoUrl}/issues/new?template=feature_request.yml`;
 
-/** The feature request form for one app, in its own repository when it has one. GitHub fills only
- *  text fields from a link, so the title carries the app's name; `app` names the dropdown's choice
- *  too, which GitHub ignores today. */
-export function featureRequestFor(app: { name: string; repo?: string }): string {
-  const params = new URLSearchParams({ template: "feature_request.yml", title: `${app.name}: ` });
-  if (!app.repo) params.set("app", app.name);
-  return `${app.repo ?? repoUrl}/issues/new?${params}`;
+/** The feature request form for one app. GitHub fills only text fields from a link, so the title
+ *  carries the app's name; `app` names the dropdown's choice too, which GitHub ignores today. */
+export function featureRequestFor(app: { name: string }): string {
+  const params = new URLSearchParams({ template: "feature_request.yml", title: `${app.name}: `, app: app.name });
+  return `${repoUrl}/issues/new?${params}`;
 }
 
 /** Every app, held ones included. The site reads apps. */
@@ -161,7 +160,8 @@ export const allApps: AppEntry[] = [
     cardAlt: "Softcore with three columns of windows on a strip that runs off both sides of the screen, under Rivet Shell's panel",
     cardCaption: "Softcore, with windows running off both sides.",
     icon: "softcore.svg",
-    repo: softcoreRepoUrl,
+    readme: "apps/softcore/README.md",
+    systemInstall: true,
     homePoints: [
       { icon: "squiggle", text: "Scroll side to side, or up and down" },
       { icon: "cassette", text: "Tabs, floats and scratchpads" },
@@ -614,16 +614,11 @@ export const apps: AppEntry[] = allApps.filter((app) => !app.held);
 /** The apps with a page of their own: every listed app but the coming soon ones. */
 export const pageApps = apps.filter((app) => !app.comingSoon);
 
-/** Every app released from rivetsoft/apps, in the order the install guide lists them. */
-export const releaseApps = pageApps.filter((app) => app.tagPrefixes.length > 0 && !app.repo);
+/** Every app released from rivetsoft/apps. */
+export const releaseApps = pageApps.filter((app) => app.tagPrefixes.length > 0);
 
-/** Apps released from a repository of their own (Softcore), each read from its own releases. */
-export const ownRepoApps = pageApps.filter((app) => app.tagPrefixes.length > 0 && app.repo);
-
-/** "owner/name" of a github.com repository URL. */
-export function repoPath(url: string): string {
-  return new URL(url).pathname.replace(/^\/|\/$/g, "");
-}
+/** The apps the install guide lists, in its order: every released app that installs for one person. */
+export const installApps = releaseApps.filter((app) => !app.systemInstall);
 
 export function programFor(app: { slug: string; program?: string }): string {
   return app.program ?? `rivet-${app.slug}`;

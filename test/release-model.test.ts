@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
-import { ownRepoApps, releaseApps, repoPath } from "../src/data/apps.ts";
+import { installApps, releaseApps } from "../src/data/apps.ts";
 import {
   assetByKind,
   compareVersions,
   matchSlug,
+  releaseRepo,
   renderMarkdown,
   selectReleases,
   splitRenderedNotes,
@@ -158,33 +159,38 @@ describe("saved releases", () => {
   });
 });
 
-describe("apps with a repository of their own", () => {
-  it("reads Softcore's releases from rivetsoft/softcore and keeps it out of the apps' install guide", () => {
-    assert.equal(releaseApps.find((app) => app.slug === "softcore"), undefined);
-    const softcore = ownRepoApps.find((app) => app.slug === "softcore")!;
-    assert.equal(repoPath(softcore.repo!), "rivetsoft/softcore");
-    const download = "https://github.com/rivetsoft/softcore/releases/download/softcore-v0.1.0/";
+describe("Softcore", () => {
+  it("is released from rivetsoft/apps, keeps its 0.1.0 from rivetsoft/softcore, and stays out of the apps' install guide", () => {
+    const softcore = releaseApps.find((app) => app.slug === "softcore")!;
+    assert.ok(softcore);
+    assert.equal(installApps.find((app) => app.slug === "softcore"), undefined);
+    const earlier = JSON.parse(readFileSync(new URL("../src/data/releases.softcore-repo.json", import.meta.url), "utf8")) as RawRelease[];
+    const [old] = selectReleases(earlier, [softcore]);
+    assert.equal(old.version, "0.1.0");
+    assert.equal(old.prerelease, true);
+    const oldDownload = "https://github.com/rivetsoft/softcore/releases/download/softcore-v0.1.0/";
+    assert.equal(assetByKind(old, "archive")?.url, oldDownload + "softcore-0.1.0-x86_64-linux.tar.gz");
+    assert.equal(assetByKind(old, "appimage"), undefined);
+    assert.equal(releaseRepo(old.htmlUrl), "https://github.com/rivetsoft/softcore");
+    const download = "https://github.com/rivetsoft/apps/releases/download/softcore-v0.2.0/";
     const [selected] = selectReleases(
       [
         release({
-          tag_name: "softcore-v0.1.0",
+          tag_name: "softcore-v0.2.0",
           prerelease: true,
-          html_url: "https://github.com/rivetsoft/softcore/releases/tag/softcore-v0.1.0",
+          published_at: "2026-12-10T00:00:00Z",
+          html_url: "https://github.com/rivetsoft/apps/releases/tag/softcore-v0.2.0",
           assets: [
-            { name: "softcore-0.1.0-x86_64-linux.tar.gz", size: 9, browser_download_url: download + "softcore-0.1.0-x86_64-linux.tar.gz" },
-            { name: "softcore-0.1.0-x86_64-linux.tar.gz.sha256", size: 1, browser_download_url: download + "softcore-0.1.0-x86_64-linux.tar.gz.sha256" },
+            { name: "softcore-0.2.0-x86_64-linux.tar.gz", size: 9, browser_download_url: download + "softcore-0.2.0-x86_64-linux.tar.gz" },
+            { name: "softcore-0.2.0-x86_64-linux.tar.gz.sha256", size: 1, browser_download_url: download + "softcore-0.2.0-x86_64-linux.tar.gz.sha256" },
           ],
         }),
-        release({ tag_name: "softcore-v0.2.0", draft: true }),
+        ...earlier,
       ],
       [softcore],
     );
-    assert.equal(selected.slug, "softcore");
-    assert.equal(selected.version, "0.1.0");
-    assert.equal(selected.prerelease, true);
-    const archive = assetByKind(selected, "archive");
-    assert.equal(archive?.name, "softcore-0.1.0-x86_64-linux.tar.gz");
-    assert.equal(archive?.checksumUrl, download + "softcore-0.1.0-x86_64-linux.tar.gz.sha256");
-    assert.equal(assetByKind(selected, "appimage"), undefined);
+    assert.equal(selected.version, "0.2.0");
+    assert.equal(assetByKind(selected, "archive")?.checksumUrl, download + "softcore-0.2.0-x86_64-linux.tar.gz.sha256");
+    assert.equal(releaseRepo(selected.htmlUrl), "https://github.com/rivetsoft/apps");
   });
 });

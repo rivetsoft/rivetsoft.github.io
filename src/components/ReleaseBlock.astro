@@ -14,8 +14,8 @@ const { slug, heading } = Astro.props;
 const app = appBySlug(slug);
 const release = releaseFor(slug);
 const Heading = heading;
-const codeUrl = app.repo ?? repoUrl;
-const readmeUrl = app.repo ?? (app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl);
+const codeUrl = repoUrl;
+const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
 ---
 
 <section class="release" aria-label={`${app.name} download`}>
