@@ -1,0 +1,232 @@
+---
+// Riveting's page: the app pages' shape (band, rows, facts, gallery, the way to get it), on a band
+// of its own, the dotted paper of its icon, with its Rivets' colors on the badges.
+import "../styles/cloud.css";
+import Base from "../layouts/Base.astro";
+import PageBand from "../components/PageBand.astro";
+import Screenshot from "../components/Screenshot.astro";
+import Throwback from "../components/Throwback.astro";
+import { featureRequestFor } from "../data/apps";
+import { rivetingReadme } from "../data/cloud";
+import { screenshot, shotSizes } from "../data/shots";
+import { url } from "../paths";
+import art from "../assets/mascot/rivet-pixel.svg?raw";
+
+const rows = [
+  {
+    shot: "riveting-chat-wide.png",
+    alt: "Riveting with a chat open with a Rivet named Nova: a reply, a side conversation folded into one line, a Needs you card and Nova's details",
+    title: "A chat with each Rivet.",
+    line: "Like a messaging app: each Rivet in the sidebar with its face, the last line and what you haven't read.",
+    points: [
+      { icon: "smiley", text: "Each Rivet has a name, a title, a face and a soul you write for it" },
+      { icon: "pager", text: "When it needs another Rivet, it messages them on the side. Your chat shows one line, which opens" },
+      { icon: "burst", text: "A Needs you card when a Rivet is waiting on you, such as for a key or a sign-in" },
+    ],
+  },
+  {
+    shot: "riveting-room-wide.png",
+    alt: "A room in Riveting with several Rivets and a lead",
+    title: "Rooms, with a lead.",
+    line: "Group chats you make, with the Rivets you pick.",
+    points: [
+      { icon: "cursor", text: "A message that names no one goes to the lead, which hands parts on by @name" },
+      { icon: "yinyang", text: "Each room keeps a memory every Rivet in it reads" },
+    ],
+  },
+  {
+    shot: "riveting-board-wide.png",
+    alt: "Riveting's board, with cards in To do, Working and Done",
+    title: "A board everyone shares.",
+    line: "A lead's split shows as cards, not only as chat.",
+    points: [
+      { icon: "checkbox", text: "Each Rivet moves its own cards" },
+      { icon: "die", text: "Look at one conversation's cards, or everyone's" },
+    ],
+  },
+  {
+    shot: "riveting-memory-wide.png",
+    alt: "A room's memory in Riveting, each line with Unpin or Pin and Forget beside it",
+    title: "Memory you can read.",
+    line: "Plain Markdown files, one for each Rivet and one for each room.",
+    points: [
+      { icon: "floppy", text: "A Rivet adds what will matter later and forgets what doesn't" },
+      { icon: "eye", text: "Pin, change or forget a line in the window, or open the file in Rivet Notes" },
+      { icon: "hourglass", text: "A memory stops at 4 KB, and the Rivet reads pinned and newest lines first" },
+    ],
+  },
+].filter((row) => screenshotExists(row.shot));
+
+const facts = [
+  { icon: "globe", title: "Your own provider", text: "Rivets answer through the claude, codex or grok command already on your computer, signed in with your own account." },
+  { icon: "alien", title: "Kept apart", text: "None of your own MCP servers, plugins, hooks or memory, and no Rivet shows up among your own sessions." },
+  { icon: "cassette", title: "A computer of its own", text: "Turn one on and a Rivet works in a Linux container on your computer. It can't see your home folder or your sign-ins." },
+  { icon: "flame", title: "Awake on Rivet Cloud", text: "Move your Rivets to your own server and they keep working while your laptop sleeps." },
+];
+
+const looks = [
+  { shot: "riveting-details-wide.png", alt: "A Rivet's details beside its chat, scrolled to its own computer", name: "Its details, beside the chat" },
+  { shot: "riveting-light-wide.png", alt: "Riveting in the light theme", name: "Light" },
+  { shot: "riveting-retro-wide.png", alt: "A room in Riveting's Retro look, with ink outlines and hard shadows", name: "Retro" },
+  { shot: "riveting-cloud-wide.png", alt: "Riveting's Preferences on the Rivet Cloud page", name: "Rivet Cloud in Preferences" },
+].filter((look) => screenshotExists(look.shot));
+
+function screenshotExists(name: string): boolean {
+  try {
+    screenshot(name);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+const hero = rows[0] ?? null;
+---
+
+<Base title="Riveting" description="Riveting is a chat with each of your Rivets, the AI helpers that answer through your own Claude, Codex or Grok. Coming soon." current="riveting">
+  <PageBand tone="riveting">
+    <p class="app-kicker">
+      <img src={url("riveting.svg")} width="40" height="40" alt="" />
+      <span class="badge badge-soon">Coming soon</span>
+    </p>
+    <h1>Riveting</h1>
+    <p class="band-page-lead">A chat with each of your Rivets.</p>
+    <p>
+      Rivets are AI helpers with a name, a face and a job. Talk to one alone, or put a few in a room with
+      a lead that hands out the work.
+    </p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href={url("cloud/riveting/")}>Riveting on Rivet Cloud →</a>
+      <a class="cta-quiet" href={rivetingReadme}>Riveting on GitHub</a>
+    </div>
+    <p class="cloud-early">Not released yet. To try it early, build it from source: <a href={rivetingReadme}>the README</a> says how.</p>
+    {
+      hero && (
+        <a slot="art" class="app-hero-shot" href={screenshot(hero.shot).src}>
+          <Screenshot img={screenshot(hero.shot)} alt={hero.alt} sizes={shotSizes.hero} eager />
+        </a>
+      )
+    }
+  </PageBand>
+
+  <section class="band band-apps app-rows" aria-label="What it does">
+    <ul class="showcase">
+      {
+        rows.slice(1).map((row) => (
+          <li class="show-row">
+            <a class="show-shot-link" href={screenshot(row.shot).src}>
+              <Screenshot class="show-shot" img={screenshot(row.shot)} alt={row.alt} sizes={shotSizes.row} />
+            </a>
+            <div class="show-copy">
+              <h2 class="app-row-title">{row.title}</h2>
+              <span class="card-summary">{row.line}</span>
+              <ul class="show-points">
+                {row.points.map((point) => (
+                  <li>
+                    <Throwback name={point.icon} />
+                    <span>{point.text}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="band app-modes riveting-facts" aria-labelledby="facts-title">
+    <h2 id="facts-title">Your account, your Rivets.</h2>
+    <p class="app-band-lead">Riveting runs the AI you already pay for, and keeps it to its own corner.</p>
+    <ul class="app-facts">
+      {
+        facts.map((fact) => (
+          <li>
+            <Throwback name={fact.icon} />
+            <h3>{fact.title}</h3>
+            <p>{fact.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  {
+    looks.length > 0 && (
+      <section class="band band-colors app-themes" aria-labelledby="looks-title">
+        <h2 id="looks-title">Modern or Retro, light or dark.</h2>
+        <p class="app-band-lead">Colors, fonts and the look come from the desktop, the same way as the other Rivet apps.</p>
+        <ul class={`app-grid app-grid-${Math.min(looks.length, 4)}`}>
+          {looks.map((look) => (
+            <li>
+              <a href={screenshot(look.shot).src}>
+                <Screenshot img={screenshot(look.shot)} alt={look.alt} sizes={shotSizes.grid} />
+              </a>
+              <h3>{look.name}</h3>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <section class="band band-apps app-download" id="download" aria-labelledby="download-title">
+    <div class="app-download-copy">
+      <h2 id="download-title">Coming soon.</h2>
+      <p class="app-band-lead">
+        Riveting isn't released yet. It's early alpha: integrations are still to come, and Rivets on
+        Rivet Cloud don't have a computer of their own yet.
+      </p>
+      <p class="app-download-more">
+        <a href={url("cloud/riveting/")}>Riveting on Rivet Cloud</a>
+        <a href={`${rivetingReadme.replace("/tree/", "/blob/")}/CHANGELOG.md`}>Changelog</a>
+        <a href={featureRequestFor({ name: "Riveting" })}>Request a Feature</a>
+      </p>
+      <p class="app-download-small">To try it early, build it from source with Rust. The <a href={rivetingReadme}>README</a> says how.</p>
+    </div>
+    <div class="app-download-rivet" role="img" aria-label="Rivet, the mascot, in pixels." set:html={art} />
+  </section>
+</Base>
+
+<style is:global>
+  .band-page-riveting {
+    background:
+      linear-gradient(#f7eef3, #f7eef3) 0 0 / 100% calc(100% - 4px) no-repeat,
+      linear-gradient(transparent 50%, var(--bg) 50%);
+  }
+  .band-page.band-page-riveting::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 4px;
+    background: radial-gradient(circle, rgba(36, 18, 27, 0.2) 1.3px, transparent 1.6px) 0 0 / 12px 12px;
+    pointer-events: none;
+  }
+  .band-page-riveting .cta-layout {
+    position: relative;
+  }
+  .band-page.band-page-riveting .cta-copy h1 {
+    color: #24121b;
+    text-shadow: 4px 4px 0 #e07aab;
+  }
+  .band-page.band-page-riveting .cta-copy p,
+  .band-page.band-page-riveting .cloud-early a {
+    color: #24121b;
+  }
+  .riveting-facts .throwback {
+    padding: 0.4rem;
+    border: 2px solid #24121b;
+    box-shadow: 3px 3px 0 var(--shadow-hard);
+  }
+  .riveting-facts li:nth-child(4n + 1) .throwback {
+    background: #e07aab;
+  }
+  .riveting-facts li:nth-child(4n + 2) .throwback {
+    background: #fff270;
+  }
+  .riveting-facts li:nth-child(4n + 3) .throwback {
+    background: #6aa8d4;
+  }
+  .riveting-facts li:nth-child(4n + 4) .throwback {
+    background: #3ecf9a;
+  }
+</style>

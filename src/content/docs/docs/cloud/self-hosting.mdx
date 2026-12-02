@@ -1,0 +1,93 @@
+---
+title: Setting up Rivet Cloud
+description: Run the early build of Rivet Cloud with Coolify or Docker Compose, put HTTPS in front of it, pair your first computer and keep it updated.
+---
+
+import { Aside, Steps } from '@astrojs/starlight/components';
+
+Rivet Cloud runs as one Docker image on a server you run: a VPS, a box at home or a Coolify host, on x86_64 or ARM. Rivetsoft doesn't host Rivet Cloud for anyone. Hosting companies that offer Rivet Cloud in one click may be listed here later as recommended options.
+
+<Aside type="caution" title="Coming soon: an early build for testers">
+Rivet Cloud isn't generally available. The only image is `ghcr.io/rivetsoft/rivet-cloud:edge`, which GitHub builds from the main branch of [rivetsoft/apps](https://github.com/rivetsoft/apps). It can change from one build to the next, and it comes with no promise of support. Report what you find in the [issues](https://github.com/rivetsoft/apps/issues).
+</Aside>
+
+## What it needs
+
+- **Docker**, with Compose, or a Coolify host.
+- **Memory.** The server is held to 2 GB of memory and two processors by default. Each Rivet's provider (`claude`, `codex` or `grok`) takes a few hundred MB while it's open, so 2 GB fits a few Rivets answering at once. Set `RIVET_CLOUD_MEMORY` (such as `4G`) and `RIVET_CLOUD_CPUS` to change it.
+- **Disk.** The providers take about 1 GB together once installed, plus whatever you keep.
+- **HTTPS**, for your phone and your other computers. Coolify adds it for you. On a box at home, `tailscale serve` works; on a server with a domain, Caddy does.
+
+<Aside type="danger" title="Never build it on a busy server">
+The image is built for you, so nothing compiles on your server. Building Rivet Cloud from source compiles Rust: it needs about 4 GB of memory and takes many minutes, and on a server that runs anything else it can take down every site and service there until it ends. Build from source only on a computer of your own.
+</Aside>
+
+## With Coolify
+
+<Steps>
+
+1. In your project, add a new resource: **Docker Compose Empty**.
+2. Paste in [`compose.yaml`](https://github.com/rivetsoft/apps/blob/main/apps/rivet-cloud/deploy/compose.yaml) and save.
+3. Give the `rivet-cloud` service a domain. Coolify's proxy adds HTTPS.
+4. Deploy. Coolify pulls the edge image; nothing is compiled on your server.
+5. Open the service's **Logs** and find the line with the setup code. Then [set up the server](#first-start).
+
+</Steps>
+
+Your data lives in the `rivet-cloud-data` volume. To change the memory or processors, set `RIVET_CLOUD_MEMORY` and `RIVET_CLOUD_CPUS` under **Environment Variables**.
+
+## With Docker Compose
+
+<Steps>
+
+1. Get the two compose files, [`compose.yaml`](https://github.com/rivetsoft/apps/blob/main/apps/rivet-cloud/deploy/compose.yaml) and [`compose.local.yaml`](https://github.com/rivetsoft/apps/blob/main/apps/rivet-cloud/deploy/compose.local.yaml), from `apps/rivet-cloud/deploy` in the repository.
+
+2. Start it, and read the setup code from its log:
+
+   ```sh
+   docker compose -f compose.yaml -f compose.local.yaml up -d
+   docker compose logs rivet-cloud
+   ```
+
+3. It listens on `http://127.0.0.1:8080`, on that machine only. Set `RIVET_CLOUD_PORT` for another port.
+
+4. Put HTTPS in front of it before using it from other devices: `tailscale serve --bg 8080` on a box at home, or Caddy on a server with a domain.
+
+</Steps>
+
+## First start
+
+<Steps>
+
+1. Open the server's address in a browser. It asks for the setup code.
+2. Enter the code from the log and your name. That browser becomes your first device, as a computer. The code works for 30 minutes; a new one is printed after it runs out or when the server restarts.
+3. A guide walks you through pairing a computer and a phone. On the computer, each app asks for a code from **Preferences → Devices → Pair a Device**. [Connecting the apps](/docs/cloud/#connecting-the-apps) has where each one turns sync on.
+4. To run your Rivets there, open **Preferences → Providers** and install Claude, Codex or Grok, then sign in with your own account.
+
+</Steps>
+
+If you can't reach a paired computer any more, run `rivet-cloud reset-owner-pairing` where the server runs (`docker compose exec rivet-cloud rivet-cloud reset-owner-pairing`). It prints a code that pairs a new computer as yours for 10 minutes, and your other devices stay paired.
+
+## Updating
+
+Each push to main publishes a new edge image, also tagged `sha-` and the commit's first seven characters, so you can hold on to one build.
+
+- **Coolify:** choose **Redeploy** on the service.
+- **Docker Compose:** `docker compose -f compose.yaml -f compose.local.yaml pull`, then `up -d` again.
+
+A newer Rivet Cloud upgrades its database when it starts, after saving a copy in `backups/` in the data folder. An older one refuses to start on a newer database instead of guessing.
+
+## Backing up
+
+Everything is in one folder, `/data` in the container (the `rivet-cloud-data` volume): each person's notes, calendars, contacts, bookmarks, settings and Rivets as plain files, and one small database of the server's own records. To back it up, stop the server and copy that folder.
+
+## Without Docker
+
+Build it on a computer of your own, with Rust, then copy the program to the server:
+
+```sh
+cargo build --release -p rivet-cloud
+target/release/rivet-cloud serve --data ~/rivet-cloud --listen 127.0.0.1:8080
+```
+
+`rivet-cloud --help` lists the commands. `RIVET_CLOUD_DATA` and `RIVET_CLOUD_LISTEN` do what `--data` and `--listen` do. The [Rivet Cloud README](https://github.com/rivetsoft/apps/tree/main/apps/rivet-cloud) has the rest, including its API.
