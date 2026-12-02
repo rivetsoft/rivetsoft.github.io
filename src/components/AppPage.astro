@@ -43,7 +43,7 @@ const app = appBySlug(slug);
 const release = releaseFor(slug);
 const status = statusFor(app, release);
 const folder = app.readme ? app.readme.replace(/\/README\.md$/, "") : "";
-const codeUrl = app.repo ?? `${repoUrl}/tree/main/${folder}`;
+const codeUrl = `${repoUrl}/tree/main/${folder}`;
 ---
 
 <PageBand>

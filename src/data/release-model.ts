@@ -258,6 +258,11 @@ export function assetByKind(release: AppRelease, kind: AssetKind): ReleaseAsset 
 }
 
 /** GitHub's automatic archives of the repository at a release's tag. */
+/** The repository a release is on, from its page: rivetsoft/apps, or rivetsoft/softcore for Softcore 0.1.0. */
+export function releaseRepo(htmlUrl: string): string {
+  return htmlUrl.match(/^https:\/\/github\.com\/[^/]+\/[^/]+/)?.[0] ?? "https://github.com/rivetsoft/apps";
+}
+
 export function sourceArchives(repoUrl: string, tag: string): { label: string; url: string }[] {
   const ref = encodeURIComponent(tag);
   return [
