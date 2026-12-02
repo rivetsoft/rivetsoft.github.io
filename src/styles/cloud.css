@@ -185,8 +185,16 @@
   }
 }
 
-/* The overview's "Coming soon." card: ink-outlined with a hard shadow, the hard-hat scene beside
-   the words on a wide screen and above them on a phone. */
+/* The overview's "Coming soon." band: white, in either theme, over a pale city with cranes on it,
+   the hard-hat scene beside the words on a wide screen and above them on a phone. */
+.band.cloud-soon-band {
+  padding-bottom: clamp(11rem, 16vw, 14rem);
+  background: url("/cloud/city-skyline.svg") center bottom / auto 12rem repeat-x, #f7f2f4;
+  color: #24121b;
+}
+.cloud-soon-band h2 {
+  color: #24121b;
+}
 .cloud-soon-card {
   box-sizing: border-box;
   display: grid;
@@ -195,11 +203,6 @@
   width: 100%;
   max-width: 64rem;
   margin-inline: auto;
-  padding: clamp(1.5rem, 4vw, 2.5rem);
-  border: 3px solid #24121b;
-  box-shadow: 8px 8px 0 #24121b;
-  background: #f7f2f4;
-  color: #24121b;
 }
 @media (min-width: 800px) {
   .cloud-soon-card {
