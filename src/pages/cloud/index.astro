@@ -62,7 +62,7 @@ const promises = [
     <p class="app-band-lead">Each app turns its own sync on, in its own Preferences.</p>
     <ul class="cloud-cards">
       {
-        cloudWorks.map((work) => (
+        cloudWorks.filter((work) => !work.worksWithOnly).map((work) => (
           <li>
             <a class="cloud-card" href={url(`cloud/works-with/#${work.id}`)}>
               <img src={url(work.icon)} width="48" height="48" alt="" />
