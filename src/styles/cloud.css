@@ -1,0 +1,152 @@
+/* The Rivet Cloud microsite and the Riveting page: the site's bands, with a halftone dot field
+   on the light sections and a soft cloud pattern on the bright ones. Both are still pictures. */
+.cloud-dots {
+  background-image: url("/cloud/texture-halftone.svg");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: min(36rem, 70%) auto;
+}
+
+.cloud-clouds {
+  background-image: url("/cloud/texture-clouds.svg");
+  background-size: 20rem auto;
+}
+
+/* The badge in a page's blue band, and the quiet line for people who want to try it early. */
+.cloud-early {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}
+.band-page .cloud-early a {
+  color: #fff270;
+}
+
+/* A grid of cards, each an icon, a name and a line, linking to more. */
+.cloud-cards {
+  display: grid;
+  gap: 1.25rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 620px) {
+  .cloud-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1100px) {
+  .cloud-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.cloud-cards li {
+  margin: 0;
+  max-width: none;
+}
+.cloud-card {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: 0.2rem 0.9rem;
+  height: 100%;
+  padding: 1rem 1.1rem;
+  border: 2px solid #24121b;
+  box-shadow: 5px 5px 0 var(--shadow-hard);
+  background: var(--bg-raised);
+  color: var(--fg);
+  text-decoration: none;
+}
+a.cloud-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--shadow-hard);
+}
+@media (prefers-reduced-motion: reduce) {
+  a.cloud-card:hover {
+    transform: none;
+  }
+}
+.cloud-card img {
+  grid-row: span 2;
+  width: 3rem;
+  height: 3rem;
+}
+.cloud-card strong {
+  font-size: 1.1rem;
+}
+.cloud-card span {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.cloud-card .badge {
+  justify-self: start;
+  white-space: nowrap;
+  margin-top: 0.35rem;
+  color: #24121b;
+}
+
+/* A section's own heading and lead, on the plain bands. */
+.cloud-section h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  letter-spacing: -0.03em;
+}
+.cloud-section .app-band-lead {
+  max-width: 44em;
+}
+.cloud-more {
+  margin-top: 1.75rem;
+}
+
+/* Words beside a scene: the picture on one side, a few short paragraphs on the other. */
+.cloud-split {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+.cloud-split-art svg {
+  display: block;
+  width: min(100%, 30rem);
+  height: auto;
+  margin-inline: auto;
+}
+@media (min-width: 900px) {
+  .cloud-split {
+    grid-template-columns: 1fr 1fr;
+    gap: 3.5rem;
+  }
+}
+.cloud-split p {
+  max-width: 34em;
+}
+
+/* "Coming soon" beside a row's title or a point. */
+.cloud-soon {
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+/* The list of plain statements on Privacy: a term, then what it means. */
+.cloud-terms {
+  display: grid;
+  gap: 1.75rem 3rem;
+  margin: 2rem 0 0;
+}
+@media (min-width: 900px) {
+  .cloud-terms {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.cloud-terms div {
+  padding-left: 1rem;
+  border-left: 4px solid var(--accent);
+}
+.cloud-terms dt {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.cloud-terms dd {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+.cloud-terms dd + dd {
+  margin-top: 0.5rem;
+}

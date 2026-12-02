@@ -1,0 +1,114 @@
+---
+import Cloud from "../../layouts/Cloud.astro";
+import PageBand from "../../components/PageBand.astro";
+import Throwback from "../../components/Throwback.astro";
+import { cloudReadme } from "../../data/cloud";
+import { cloudWorks } from "../../data/cloud-works";
+import { featureRequestFor } from "../../data/apps";
+import { url } from "../../paths";
+import serverArt from "../../assets/cloud/scene-cloud-bare.svg?raw";
+import syncArt from "../../assets/cloud/scene-sync.svg?raw";
+
+const promises = [
+  { icon: "globe", title: "Self-hosted", text: "Run it on a VPS, a box at home or a Coolify host. There's no account with us and nothing phones home." },
+  { icon: "checkbox", title: "Opt in, app by app", text: "No Rivet app needs it. Nothing connects until you add a server, and each app's sync stays off until you turn it on." },
+  { icon: "floppy", title: "Plain files", text: "Notes stay Markdown, calendars stay .ics and contacts .vcf, in the folders the desktop apps use. A backup is a copy of one folder." },
+  { icon: "smiley", title: "Room for friends", text: "Host it for your household or a few friends. Each person gets a Rivet Cloud of their own, kept apart from yours." },
+];
+---
+
+<Cloud
+  title="Rivet Cloud"
+  description="Rivet Cloud is a self-hosted cloud for the Rivet apps and your Rivets. Your data stays on your server and never reaches ours. We don't have any."
+  page="cloud/"
+>
+  <PageBand>
+    <p class="app-kicker">
+      <img src={url("rivet-cloud.svg")} width="40" height="40" alt="" />
+      <span class="badge badge-soon">Coming soon</span>
+    </p>
+    <h1>Rivet Cloud</h1>
+    <p class="band-page-lead">Your own cloud, on your own server.</p>
+    <p>
+      A server for the Rivet apps and your Rivets that you run yourself. Your data never reaches our
+      servers, because we don't have any.
+    </p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href={url("cloud/works-with/")}>What It Works With →</a>
+      <a class="btn btn-secondary" href={url("cloud/riveting/")}>Riveting</a>
+      <a class="btn btn-secondary" href={url("blog/rivet-cloud-self-hosted/")}>Read the Post</a>
+    </div>
+    <p class="cloud-early">Not released yet. Testers can set up the early build: <a href={url("cloud/self-hosting/")}>Self-hosting</a>.</p>
+    <div slot="art" role="img" aria-label="Rivet, the mascot, leaning on his server, with a pink cloud parked over it." set:html={serverArt} />
+  </PageBand>
+
+  <section class="band app-modes cloud-section cloud-dots" aria-labelledby="promise-title">
+    <h2 id="promise-title">Yours, from end to end.</h2>
+    <p class="app-band-lead">One program, free, with nothing held back for a paid edition. Rivetsoft doesn't host it for anyone.</p>
+    <ul class="app-facts">
+      {
+        promises.map((item) => (
+          <li>
+            <Throwback name={item.icon} />
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="band band-apps cloud-section" aria-labelledby="works-title">
+    <h2 id="works-title">The apps you already use, on your server.</h2>
+    <p class="app-band-lead">Each app turns its own sync on, in its own Preferences.</p>
+    <ul class="cloud-cards">
+      {
+        cloudWorks.map((work) => (
+          <li>
+            <a class="cloud-card" href={url(`cloud/works-with/#${work.id}`)}>
+              <img src={url(work.icon)} width="48" height="48" alt="" />
+              <strong>{work.name}</strong>
+              <span>{work.line}</span>
+              {work.soon && <span class="badge badge-soon">Coming soon</span>}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="cloud-more"><a class="btn btn-primary" href={url("cloud/works-with/")}>Everything It Works With →</a></p>
+  </section>
+
+  <section class="band app-modes cloud-section" aria-labelledby="ai-title">
+    <div class="cloud-split">
+      <div class="cloud-split-art" role="img" aria-label="A note on its way from a desktop computer to a phone, through the Rivet Cloud, with Rivet watching." set:html={syncArt} />
+      <div>
+        <h2 id="ai-title">One honest note about AI.</h2>
+        <p>
+          Your Rivets answer through Claude, Codex or Grok, signed in on your server with your own
+          account. What you ask a Rivet goes to that provider, as it would from your desktop.
+        </p>
+        <p>Everything else stays on your server: your notes, calendars, bookmarks, settings, chats and memories.</p>
+        <p><a href={url("cloud/privacy/")}>What goes where →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-apps app-download cloud-section" id="status" aria-labelledby="status-title">
+    <div class="app-download-copy">
+      <h2 id="status-title">Coming soon.</h2>
+      <p class="app-band-lead">
+        Rivet Cloud isn't released yet. Next come sharing rooms, calendars and bookmarks, then a
+        computer on the server for your Rivets, then a first release. No dates.
+      </p>
+      <p class="app-download-more">
+        <a href={url("blog/rivet-cloud-self-hosted/")}>Where Rivet Cloud is going</a>
+        <a href={cloudReadme}>Rivet Cloud on GitHub</a>
+        <a href={featureRequestFor({ name: "Rivet Cloud" })}>Request a Feature</a>
+      </p>
+      <p class="app-download-small">
+        Want to try it early? The edge image and the steps are in the docs:
+        <a href={url("docs/cloud/self-hosting/")}>Set up Rivet Cloud</a>.
+      </p>
+    </div>
+  </section>
+</Cloud>

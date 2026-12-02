@@ -102,6 +102,13 @@ export default defineConfig({
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },
         {
+          label: "Rivet Cloud",
+          items: [
+            { label: "Overview", link: "/docs/cloud/" },
+            { label: "Setting it up", link: "/docs/cloud/self-hosting/" },
+          ],
+        },
+        {
           label: "About Rivet",
           items: [
             { label: "Ethos", link: "/docs/contributing/ethos/" },

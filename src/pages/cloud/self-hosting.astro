@@ -1,0 +1,125 @@
+---
+import Cloud from "../../layouts/Cloud.astro";
+import PageBand from "../../components/PageBand.astro";
+import Screenshot from "../../components/Screenshot.astro";
+import Throwback from "../../components/Throwback.astro";
+import { cloudShot } from "../../data/cloud-shots";
+import { cloudReadme } from "../../data/cloud";
+import { shotSizes } from "../../data/shots";
+import { url } from "../../paths";
+import serverArt from "../../assets/cloud/scene-cloud-bare.svg?raw";
+
+const needs = [
+  { icon: "globe", title: "A server you run", text: "A VPS, a box at home or a Coolify host, on x86_64 or ARM." },
+  { icon: "cassette", title: "Docker", text: "Rivet Cloud is one Docker image, or one program if you'd rather run it without Docker." },
+  { icon: "cd", title: "HTTPS", text: "Your phone and other computers need it. Coolify adds it, and Caddy or Tailscale can put it in front." },
+  { icon: "hourglass", title: "2 GB of memory", text: "It's held to 2 GB and two processors by default, which fits a few Rivets answering at once." },
+];
+
+const people = [
+  { icon: "smiley", title: "Teammates", text: "Invite someone with a link or an eight-letter code, and they get a Rivet Cloud of their own on your server." },
+  { icon: "peace", title: "Shares", text: "Share one notes vault with someone who doesn't need a whole Rivet Cloud, to read or to change." },
+  { icon: "die", title: "Limits", text: "Storage, devices, Rivets and which AI providers each person may use." },
+  { icon: "eye", title: "What you see", text: "Names, devices and how much each person keeps, never what's in it. Whoever runs the machine can still read its disk." },
+];
+---
+
+<Cloud
+  title="Self-hosting Rivet Cloud"
+  description="Rivet Cloud runs on a server you run: a Docker image for a VPS, a box at home or a Coolify host. Rivetsoft doesn't host it for anyone."
+  page="cloud/self-hosting/"
+>
+  <PageBand>
+    <p class="app-kicker">
+      <img src={url("rivet-cloud.svg")} width="40" height="40" alt="" />
+      <span class="badge badge-soon">Coming soon</span>
+    </p>
+    <h1>Self-hosting</h1>
+    <p class="band-page-lead">One program, on a server you run.</p>
+    <p>
+      Rivet Cloud runs on your own server, for you and the people you'd host. Rivetsoft doesn't host it
+      for anyone. Hosting companies that offer Rivet Cloud in one click may be listed here later as
+      recommended options.
+    </p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href={url("docs/cloud/self-hosting/")}>Read the Setup Docs →</a>
+      <a class="btn btn-secondary" href={cloudReadme}>GitHub</a>
+    </div>
+    <p class="cloud-early">
+      Not generally available. The early build is for testers: it follows the main branch, it can change
+      from one build to the next, and it comes with no promise of support.
+    </p>
+    <div slot="art" role="img" aria-label="Rivet, the mascot, leaning on his server, with a pink cloud parked over it." set:html={serverArt} />
+  </PageBand>
+
+  <section class="band app-modes cloud-section cloud-dots" aria-labelledby="needs-title">
+    <h2 id="needs-title">What it needs.</h2>
+    <p class="app-band-lead">
+      The image is built for you, so nothing compiles on your server. A backup is a copy of one folder.
+    </p>
+    <ul class="app-facts">
+      {
+        needs.map((item) => (
+          <li>
+            <Throwback name={item.icon} />
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="band band-apps app-rows" aria-label="Hosting for the people around you">
+    <ul class="showcase">
+      <li class="show-row">
+        <a class="show-shot-link" href={cloudShot("blog/rivet-cloud-people.jpg").src}>
+          <Screenshot class="show-shot" img={cloudShot("blog/rivet-cloud-people.jpg")} alt="The People page of a Rivet Cloud server, with the owner, a teammate with limits and an invite" sizes={shotSizes.row} />
+        </a>
+        <div class="show-copy">
+          <h2 class="app-row-title">Host it for friends.</h2>
+          <span class="card-summary">One person runs the server for a household or a small group.</span>
+          <ul class="show-points">
+            {
+              people.map((item) => (
+                <li>
+                  <Throwback name={item.icon} />
+                  <span>
+                    <strong>{item.title}.</strong> {item.text}
+                  </span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </li>
+      <li class="show-row">
+        <a class="show-shot-link" href={cloudShot("blog/rivet-cloud-share.jpg").src}>
+          <Screenshot class="show-shot" img={cloudShot("blog/rivet-cloud-share.jpg")} alt="Sharing a notes vault from Rivet Cloud with someone new, to read it" sizes={shotSizes.row} />
+        </a>
+        <div class="show-copy">
+          <h2 class="app-row-title">Pick a host you trust.</h2>
+          <span class="card-summary">The same holds for any server: whoever runs the machine can read the files on its disk.</span>
+          <ul class="show-points">
+            <li><Throwback name="flame" /><span>Run your own, or let someone you trust run it for you</span></li>
+            <li><Throwback name="floppy" /><span>Teammates can export what they keep and leave at any time</span></li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="band band-apps app-download cloud-section" aria-labelledby="docs-title">
+    <div class="app-download-copy">
+      <h2 id="docs-title">Setting it up.</h2>
+      <p class="app-band-lead">
+        The docs walk through Coolify or Docker Compose, HTTPS, pairing your first computer and updating.
+      </p>
+      <p class="app-download-more">
+        <a href={url("docs/cloud/self-hosting/")}>Set up Rivet Cloud</a>
+        <a href={url("docs/cloud/")}>Connecting the apps</a>
+        <a href={url("cloud/privacy/")}>Privacy</a>
+      </p>
+    </div>
+  </section>
+</Cloud>

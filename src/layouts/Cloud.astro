@@ -1,0 +1,21 @@
+---
+// A page of the Rivet Cloud microsite: the site's own header and footer, with the microsite's
+// menu under the header.
+import "../styles/cloud.css";
+import Base from "./Base.astro";
+import CloudNav from "../components/CloudNav.astro";
+import type { CloudPage } from "../data/cloud";
+
+interface Props {
+  title: string;
+  description: string;
+  page: CloudPage;
+}
+
+const { title, description, page } = Astro.props;
+---
+
+<Base title={title} description={description} current="cloud">
+  <CloudNav current={page} />
+  <slot />
+</Base>

@@ -1,0 +1,105 @@
+---
+// The Rivet Cloud microsite's own menu, under the site's header: the microsite's name with its
+// status, then its pages. On a phone the pages scroll sideways inside the bar.
+import { cloudPages, type CloudPage } from "../data/cloud";
+import { url } from "../paths";
+
+interface Props {
+  current: CloudPage;
+}
+
+const { current } = Astro.props;
+---
+
+<nav class="cloud-nav" aria-label="Rivet Cloud">
+  <div class="cloud-nav-inner">
+    <a class="cloud-nav-home" href={url("cloud/")}>
+      <img src={url("rivet-cloud.svg")} width="28" height="28" alt="" />
+      Rivet Cloud
+    </a>
+    <span class="badge badge-soon">Coming soon</span>
+    <ul>
+      {
+        cloudPages.map((page) => (
+          <li>
+            <a href={url(page.path)} aria-current={page.path === current ? "page" : undefined}>
+              {page.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</nav>
+
+<style is:global>
+  .cloud-nav {
+    background: #24121b;
+    border-bottom: 3px solid #fff270;
+    color: #f7f2f4;
+  }
+  .cloud-nav-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 0.9rem;
+    padding: 0.6rem var(--frame);
+  }
+  .cloud-nav-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #fff270;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .cloud-nav ul {
+    display: flex;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .cloud-nav li {
+    flex: none;
+    margin: 0;
+  }
+  .cloud-nav ul a {
+    display: block;
+    padding: 0.35rem 0.7rem;
+    border: 1px solid transparent;
+    color: #f7f2f4;
+    font-size: 0.95rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .cloud-nav ul a:hover {
+    border-color: #f7f2f4;
+  }
+  .cloud-nav ul a[aria-current="page"] {
+    background: #fff270;
+    border-color: #24121b;
+    box-shadow: 2px 2px 0 #000;
+    color: #24121b;
+    font-weight: 700;
+  }
+  .cloud-nav-home:focus-visible,
+  .cloud-nav ul a:focus-visible {
+    outline: 2px solid #fff270;
+    outline-offset: 2px;
+  }
+  @media (max-width: 719px) {
+    .cloud-nav ul {
+      flex-basis: 100%;
+      margin-inline: calc(-1 * var(--frame));
+      padding-inline: var(--frame);
+    }
+  }
+  @media (min-width: 720px) {
+    .cloud-nav ul {
+      margin-left: auto;
+    }
+  }
+</style>
