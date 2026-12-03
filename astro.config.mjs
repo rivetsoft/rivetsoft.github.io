@@ -110,6 +110,7 @@ export default defineConfig({
           items: [
             { label: "Overview", link: "/docs/cloud/" },
             { label: "Setting it up", link: "/docs/cloud/self-hosting/" },
+            { label: "Troubleshooting", link: "/docs/cloud/troubleshooting/" },
           ],
         },
         {
