@@ -24,7 +24,7 @@ const promises = [
   description="Rivet Cloud is a self-hosted cloud for the Rivet apps and your Rivets. Your data stays on your server and never reaches ours. We don't have any."
   page="cloud/"
 >
-  <PageBand>
+  <PageBand tone="sky">
     <p class="app-kicker">
       <img src={url("rivet-cloud.svg")} width="40" height="40" alt="" />
       <span class="badge badge-soon">Coming soon</span>
@@ -107,6 +107,7 @@ const promises = [
     </ul>
   </section>
 
+  <div class="band-apps cloud-apps-run">
   <section class="band band-apps cloud-section" id="apps" aria-labelledby="works-title">
     <h2 id="works-title">The apps you already use, on your server.</h2>
     <p class="app-band-lead">Each app turns its own sync on, in its own Preferences.</p>
@@ -141,6 +142,7 @@ const promises = [
       <div class="cloud-split-art" role="img" aria-label="A cream 90s computer and an old candybar phone, both showing Rivet Cloud's web app, with the blue cloud between them." set:html={retroArt} />
     </div>
   </section>
+  </div>
 
   <section class="band cloud-section cloud-warzone" id="ai" aria-labelledby="ai-title">
     <div class="cloud-embers" aria-hidden="true">
@@ -169,10 +171,10 @@ const promises = [
     <div class="app-download-copy cloud-soon-card">
       <div class="cloud-soon-art" role="img" aria-label="Rivet, the mascot, in a hard hat and hi-vis vest, with a crane lowering the last puff onto the blue cloud." set:html={buildArt} />
       <div class="cloud-soon-text">
-        <h2 id="status-title">Coming soon.</h2>
+        <h2 id="status-title">Under construction.</h2>
         <p class="app-band-lead">
-          Rivet Cloud isn't released yet. Next come sharing rooms, calendars and bookmarks, then a
-          computer on the server for your Rivets, then a first release. No dates.
+          Rivet Cloud isn't released yet. Next comes a computer on the server for your Rivets, then a
+          first release. No dates.
         </p>
         <p class="app-download-more">
           <a href={url("blog/rivet-cloud-self-hosted/")}>Where Rivet Cloud is going</a>

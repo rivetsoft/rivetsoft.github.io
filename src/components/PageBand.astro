@@ -2,9 +2,9 @@
 // A page header in the home page's style: a blue band, flush under the site header, with a wavy yellow
 // and pink edge along the bottom.
 // The default slot is the words; the "art" slot is a picture beside them. `tone` gives a page a
-// band of its own (Riveting's dotted paper).
+// band of its own (Riveting's dotted paper, the Rivet Cloud overview's pixel clouds).
 interface Props {
-  tone?: "riveting";
+  tone?: "riveting" | "sky";
 }
 
 const { tone } = Astro.props;
