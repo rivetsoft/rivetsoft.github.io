@@ -5,7 +5,7 @@ description: Set up a computer, find your way around the code, and send a change
 
 Rivet is two repositories on GitHub:
 
-- [rivetsoft/apps](https://github.com/rivetsoft/apps): Softcore, Rivet Shell, the apps, Rivet Welcome and the crates they share.
+- [rivetsoft/apps](https://github.com/rivetsoft/apps): Softcore, Rivet Shell, the apps, Rivet Manager and the crates they share.
 - [rivetsoft/rivetsoft.github.io](https://github.com/rivetsoft/rivetsoft.github.io): this website and these docs.
 
 Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it explains most of the rules below.
@@ -25,7 +25,7 @@ Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it expl
 Bugs go in the issues of the repository they belong to: [apps](https://github.com/rivetsoft/apps/issues) for the apps, the shell and Softcore, and [the website's](https://github.com/rivetsoft/rivetsoft.github.io/issues) for this site.
 
 - Say which app and which version (`rivet-notes --version`), your distribution, and your desktop or compositor.
-- If you run the Edge channel in Rivet Welcome, say so: edge builds are made every night from `main`.
+- If you run the Edge channel in Rivet Manager, say so: edge builds are made every night from `main`.
 - After a crash, an app offers **Report on GitHub**, which opens an issue with the report filled in. Read it before you send it, and remove anything you'd rather not share.
 
 ## Setting up a computer
@@ -61,7 +61,7 @@ To push or make releases you also need a git identity, an SSH remote (`git@githu
 | `rivet-archive` | Archives, by running the system's archive tools |
 | `rivet-doc` | PDFs, comic books and pictures as pages |
 | `rivet-lockscreen` | The lock screen Rivet Shell and Rivet Greeter share |
-| `rivet-install` | Installing and updating the apps from their releases: Rivet Welcome's engine |
+| `rivet-install` | Installing and updating the apps from their releases: Rivet Manager's engine |
 
 Before writing something an app needs, look for it in these crates. Before adding something to one app that a second app will want, put it in a crate. Each app has its own `README.md`, `CHANGELOG.md` and `data/` folder, and the longer notes are in [`docs/`](https://github.com/rivetsoft/apps/tree/main/docs). [AGENTS.md](https://github.com/rivetsoft/apps/blob/main/AGENTS.md) has the full map, including how the apps talk to each other.
 

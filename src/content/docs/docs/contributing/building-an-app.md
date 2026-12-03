@@ -248,7 +248,7 @@ A new app stays held until it's ready: built and checked like the others, but ne
 
 1. **`utilities/lib/apps.sh`**: add it to `ALL_APPS` and give it a line in `app_select` with `HOLD=1`. Release commands that go through every app pass over a held one.
 2. **CI**: add it to the `portable-release` list in `.github/workflows/ci.yml`, and to the list in `release.yml`'s description. CI then builds its release program and AppImage on every pull request.
-3. **Rivet Welcome**: add it to `known()` in `crates/rivet-install/src/catalog.rs` with `held: true`, and a line in Rivet Welcome's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
+3. **Rivet Manager**: add it to `known()` in `crates/rivet-install/src/catalog.rs` with `held: true`, and a line in Rivet Manager's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
 4. **AGENTS.md**: a row in the table of apps, and in the "used by" table for each crate it uses.
 5. **The top README**: an entry under Coming soon, with its screenshot.
 6. **Flatpak crate list**: if the app brought new crates into `Cargo.lock`, run `utilities/rivet-dev flatpak-sources` and commit the result. CI checks it.
@@ -262,4 +262,4 @@ An app can put an item on Rivet Shell's panel or entries in its launcher through
 
 1. **Held.** Merged with `HOLD=1`. People build it from source.
 2. **Coming soon.** Add it to `src/data/apps.ts` on this website with `comingSoon: true` and its screenshot, so it shows with a Coming soon badge and no downloads.
-3. **Released.** In one pull request in `rivetsoft/apps`, remove `HOLD=1` from `apps.sh` and `held: true` from `catalog.rs`, with a line in Rivet Welcome's changelog. Then `utilities/rivet-dev bump hello`, `ship hello` and `live hello` make the release (see [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md)). On the website, remove `comingSoon` and add its docs under `src/content/docs/docs/hello/`.
+3. **Released.** In one pull request in `rivetsoft/apps`, remove `HOLD=1` from `apps.sh` and `held: true` from `catalog.rs`, with a line in Rivet Manager's changelog. Then `utilities/rivet-dev bump hello`, `ship hello` and `live hello` make the release (see [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md)). On the website, remove `comingSoon` and add its docs under `src/content/docs/docs/hello/`.

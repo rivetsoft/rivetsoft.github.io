@@ -25,7 +25,7 @@ Rivetsoft is built for fun and held together with rivets. These are the habits t
 
 **Real screenshots, or none.** Every picture of an app is the app drawing itself, with tidy sample data. No mockups. If there is no picture yet, the page says so.
 
-**Releases for everyone.** Each app is released on its own, with its own version and changelog. Rivet Welcome installs and updates all of them from those releases, so nobody needs a build tool to keep up.
+**Releases for everyone.** Each app is released on its own, with its own version and changelog. Rivet Manager installs and updates all of them from those releases, so nobody needs a build tool to keep up.
 
 **Robots, under human direction.** As the homepage says, we use robots to do our bidding. AI agents write much of the code, and a human chooses what gets built, looks at the results and decides what ships. Proudly vibe-coded with sloppy love. Rivet, the mascot, did not read the code. He's a rivet.
 

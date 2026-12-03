@@ -1,0 +1,87 @@
+---
+title: Rivet Manager
+description: How Rivet Manager installs and updates the Rivet apps, which versions it offers, what it checks, and what to do when something goes wrong.
+---
+
+Rivet Manager installs and updates the Rivet apps, and tells you when there's something new. It's optional: every app can still be installed by hand from its release. The current downloads are on the [Rivet Manager page](/manager/), and the usual way to start is its AppImage, from the [install page](/docs/getting-started/install/#get-started).
+
+It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Manager and keeps its settings, the versions you kept and the tray, and `rivet-welcome` still starts it.
+
+![Rivet Manager with two updates ready](../../../../assets/screenshots/welcome-wide.png)
+
+## The apps
+
+Every Rivet app has a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Updates, Installed, Get More Apps and Coming Soon. Its badge says Stable or Alpha, from the release.
+
+- **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password.
+- **Update All** installs every update in turn.
+- **Remove** (in the card's menu) takes the program, its launcher entry and its icon. Its settings and your documents stay.
+- **What's New** (in the card's menu) shows the release notes.
+
+An app released after your copy of Rivet Manager shows up too, so nothing waits for Rivet Manager to learn its name.
+
+### Apps installed another way
+
+An app installed by Flatpak, a distribution package, the AUR or a build in `/usr/local/bin` is shown with its version and where it came from, but never updated or removed here. Update it the way you installed it.
+
+## Which versions
+
+**Versions** in Settings decides what's offered:
+
+- **Stable:** each app's stable releases, or its alpha versions while it has no stable release yet.
+- **Alpha:** every release, alpha versions included. They're newer and less tested.
+- **Edge:** a build of each app's newest code, made every night and shown by its commit and day. An app with no edge build gets its newest release. Going back from Edge replaces the edge builds with the channel's releases, even though their numbers are lower.
+
+![Rivet Manager's settings: the tray, notifications, which versions to install and how often to look](../../../../assets/screenshots/welcome-settings-wide.png)
+
+## What it checks
+
+Rivet Manager changes nothing until a download is complete and checked, so a failure leaves the version you had.
+
+1. It looks for the archive with the app's exact name for this computer, and refuses a release that has no SHA-256 sum published beside it.
+2. Before downloading, it checks there's room on the disk and that it can write to the folder the programs go in.
+3. It downloads, carrying on from where it stopped if the connection drops (up to four tries), and checks the archive against its sum.
+4. It runs the installer that comes in the archive, then asks the new program its version. If either fails, the version you had before is put back.
+
+One app is worked on by one Rivet Manager at a time, so the window, the tray and the terminal never install the same app at once.
+
+## The tray
+
+The tray icon starts when you sign in. It looks for new versions then and every few hours, shows a dot when there are some, and sends a notification once. Click it to open the window. Its menu has Check for Updates and Install Updates.
+
+It works in Rivet Shell's panel and in any tray that speaks StatusNotifierItem, such as KDE's and waybar's. In Settings you can turn it off, turn off the notification, and choose how often it looks: every 3, 6 or 12 hours, every day, or only when you sign in.
+
+## When something goes wrong
+
+- **The download stopped.** It's tried four times, carrying on from where it stopped. If it still fails, the half download is kept in `~/.cache/rivet-manager/downloads`, and the next try carries on from there.
+- **"Doesn't match its checksum" or "has no checksum".** The archive is refused. Try again; if it keeps happening, the release itself is broken, so [report it](https://github.com/rivetsoft/apps/issues).
+- **Not enough space, or the folder isn't yours to change.** Free some space, or fix the owner of `~/.local/bin`, and try again. Nothing was downloaded.
+- **The installer failed.** The version you had is put back, and the message ends with the installer's last line of output.
+- **GitHub's limit on checks is used up.** Without a token, GitHub answers 60 requests an hour from one address, and the message says when you can check again. To raise the limit to 5,000, set `GITHUB_TOKEN` to any GitHub token; it needs no scopes.
+- **"Another Rivet Manager is installing it".** Wait for the other one (the tray, the window or a terminal) to finish, then try again.
+
+## From a terminal
+
+```sh
+rivet-manager                # the window (and the tray, when it's on)
+rivet-manager --tray         # only the tray
+rivet-manager list           # every app: installed and released versions
+rivet-manager check          # look for updates (exit status 2 when there are some)
+rivet-manager install notes edit
+rivet-manager update         # install every update
+rivet-manager remove ftp
+```
+
+It needs `curl`, `tar` and `sha256sum`, which nearly every Linux system has.
+
+## Where things are
+
+| What | Where |
+| --- | --- |
+| Settings | `~/.config/rivet-manager/settings` |
+| The tray's sign-in entry | `~/.config/autostart/rivet-manager-tray.desktop` |
+| The last releases list | `~/.cache/rivet-manager/releases.json` |
+| Downloads in progress | `~/.cache/rivet-manager/downloads` |
+| Programs it installs | `~/.local/bin` (or `$XDG_BIN_HOME`) |
+
+The [Rivet Manager README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-manager/README.md) has the settings for testing against another repository.

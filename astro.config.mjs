@@ -6,8 +6,8 @@ import starlight from "@astrojs/starlight";
 import { apps } from "./src/data/apps.ts";
 
 // The docs sidebar's Apps section: every app the site lists that has a docs page, by name. The
-// shell and Softcore have the Desktop section, and Welcome is with Getting started.
-const notInApps = new Set(["shell", "softcore", "welcome"]);
+// shell and Softcore have the Desktop section, and Rivet Manager is with Getting started.
+const notInApps = new Set(["shell", "softcore", "manager"]);
 const appDocs = apps
   .filter((app) => !notInApps.has(app.slug))
   .filter((app) => existsSync(new URL(`./src/content/docs/docs/${app.slug}/`, import.meta.url)))
@@ -25,6 +25,9 @@ export default defineConfig({
   // The Rivet Cloud microsite's Apps page was called Works with.
   redirects: {
     "/cloud/works-with/": "/cloud/apps/",
+    // Rivet Manager was Rivet Welcome until December 2026.
+    "/welcome/": "/manager/",
+    "/docs/welcome/": "/docs/manager/",
   },
   compressHTML: true,
   server: {
@@ -35,7 +38,7 @@ export default defineConfig({
     starlight({
       title: "Rivetsoft",
       description:
-        "Notes on Rivet Shell, Rivet Welcome, and the apps. Each one also runs on its own.",
+        "Notes on Rivet Shell, Rivet Manager, and the apps. Each one also runs on its own.",
       favicon: "/rivet-mark.svg",
       logo: {
         src: "./public/rivet-files.svg",
@@ -76,7 +79,7 @@ export default defineConfig({
             { label: "Install", link: "/docs/getting-started/install/" },
             { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
             { label: "How colors work", link: "/docs/colors/" },
-            { label: "Rivet Welcome", link: "/docs/welcome/" },
+            { label: "Rivet Manager", link: "/docs/manager/" },
           ],
         },
         {

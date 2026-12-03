@@ -26,7 +26,7 @@ const rows = chosen.map((app) => {
         ? `chmod +x ${asset.name}\n./${asset.name}`
         : "";
   const tab = app.name.replace(/^Rivet /, "");
-  return { app, release, asset, commands, link: releasesLink(app.slug), tab, program: programFor(app) };
+  return { app, release, asset, commands, link: releasesLink(app.slug), tab, program: programFor(app, release) };
 });
 const ready = rows.filter((row) => row.asset);
 const waiting = rows.filter((row) => !row.asset);

@@ -1,6 +1,7 @@
 export interface TagApp {
   slug: string;
   tagPrefixes: readonly string[];
+  renamedFrom?: { tagPrefix: string };
 }
 
 export interface RawAsset {
@@ -219,10 +220,31 @@ function listable(release: RawRelease): release is RawRelease & { tag_name: stri
   return !release.draft && Boolean(release.tag_name && release.published_at && release.html_url) && !isEdge(release.tag_name ?? "");
 }
 
-/** Skip drafts and edge builds. Keep prereleases. One newest release per app, by publish date, then semver. */
+/**
+ * Drops a renamed app's releases under its old tag whose version also came out under the new
+ * name: copies published only so old installs can update, which the site never lists.
+ */
+function withoutBridges(raw: readonly RawRelease[], apps: readonly TagApp[]): readonly RawRelease[] {
+  const renamed = apps.filter((app) => app.renamedFrom);
+  if (renamed.length === 0) return raw;
+  const oldApp = (tag: string) => renamed.find((app) => tag.startsWith(app.renamedFrom!.tagPrefix));
+  const underNewName = new Set<string>();
+  for (const release of raw) {
+    const tag = release.tag_name ?? "";
+    const app = renamed.find((app) => !oldApp(tag) && app.tagPrefixes.some((prefix) => tag.startsWith(prefix)));
+    if (app) underNewName.add(`${app.slug}@${versionFromTag(tag)}`);
+  }
+  return raw.filter((release) => {
+    const tag = release.tag_name ?? "";
+    const app = oldApp(tag);
+    return !app || !underNewName.has(`${app.slug}@${versionFromTag(tag)}`);
+  });
+}
+
+/** Skip drafts, edge builds and a renamed app's bridge copies. Keep prereleases. One newest release per app, by publish date, then semver. */
 export function selectReleases(raw: readonly RawRelease[], apps: readonly TagApp[]): AppRelease[] {
   const best = new Map<string, RawRelease>();
-  for (const release of raw) {
+  for (const release of withoutBridges(raw, apps)) {
     if (!listable(release)) continue;
     const slug = matchSlug(release.tag_name, apps);
     if (!slug) continue;
@@ -237,11 +259,11 @@ export function selectReleases(raw: readonly RawRelease[], apps: readonly TagApp
   return selected;
 }
 
-/** Every published release of these apps, newest first: no drafts, no edge builds, each tag once. */
+/** Every published release of these apps, newest first: no drafts, no edge builds, no bridge copies, each tag once. */
 export function listReleases(raw: readonly RawRelease[], apps: readonly TagApp[]): AppRelease[] {
   const seen = new Set<string>();
   const releases: AppRelease[] = [];
-  for (const release of raw) {
+  for (const release of withoutBridges(raw, apps)) {
     if (!listable(release) || seen.has(release.tag_name)) continue;
     const slug = matchSlug(release.tag_name, apps);
     if (!slug) continue;
