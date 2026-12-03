@@ -10,10 +10,6 @@ import heroArt from "../../assets/cloud/scene-hero.svg?raw";
 import aiArt from "../../assets/cloud/scene-ai.svg?raw";
 import buildArt from "../../assets/cloud/scene-build.svg?raw";
 import retroArt from "../../assets/cloud/scene-retro.svg?raw";
-import windowArt from "../../assets/cloud/hero-window.svg?raw";
-import shedArt from "../../assets/cloud/hero-shed.svg?raw";
-import shedPlainArt from "../../assets/cloud/hero-shed-plain.svg?raw";
-import nightArt from "../../assets/cloud/hero-night.svg?raw";
 
 const promises = [
   { icon: "globe", title: "Self-hosted", text: "Run it on a VPS, a box at home or a Coolify host. There's no account with us and nothing phones home." },
@@ -29,10 +25,10 @@ const promises = [
   page="cloud/"
 >
   <script is:inline>
-    // Preview of the pixel scene choices for this hero (STE-250): ?hero=window, shed, shed-plain or night.
+    // Preview of the pixel scene choices for this hero (STE-250): ?hero=house-window or house-door.
     (function () {
       var pick = new URLSearchParams(location.search).get("hero");
-      if (pick && /^(window|shed|shed-plain|night)$/.test(pick)) document.documentElement.dataset.hero = pick;
+      if (pick && /^(house-window|house-door)$/.test(pick)) document.documentElement.dataset.hero = pick;
     })();
   </script>
   <PageBand tone="sky">
@@ -53,10 +49,8 @@ const promises = [
     <p class="cloud-early">Not released yet. Testers can set up the early build: <a href={url("cloud/self-hosting/")}>Self-hosting</a>.</p>
     <div slot="art" class="cloud-hero-slot">
       <div class="cloud-hero-art" role="img" aria-label="Rivet, the mascot, floating just above the blue Rivet Cloud." set:html={heroArt} />
-      <div class="cloud-hero-alt" data-alt="window" role="img" aria-label="A home server on a desk by a window, with clouds drifting past outside." set:html={windowArt} />
-      <div class="cloud-hero-alt" data-alt="shed" role="img" aria-label="Rivet on the roof of a little shed in the sky, the server inside it, a laptop and a phone tied to it on clouds of their own." set:html={shedArt} />
-      <div class="cloud-hero-alt" data-alt="shed-plain" role="img" aria-label="A little shed in the sky with the server inside it, a laptop and a phone tied to it on clouds of their own." set:html={shedPlainArt} />
-      <div class="cloud-hero-alt" data-alt="night" role="img" aria-label="A city at night, dark but for one lit window with the server in it, its signal climbing to a cloud." set:html={nightArt} />
+      <img class="cloud-hero-alt" data-alt="house-window" src={url("cloud/hero-house-window.png")} width="744" height="492" alt="Rivet peeking out of the window of a little house on a floating island, the server's lights behind him, a laptop and a phone tied to the house on clouds of their own." />
+      <img class="cloud-hero-alt" data-alt="house-door" src={url("cloud/hero-house-door.png")} width="744" height="492" alt="Rivet leaning out of the open door of a little house on a floating island, the server glowing behind him, a laptop and a phone tied to the house on clouds of their own." />
     </div>
   </PageBand>
   <script is:inline>
