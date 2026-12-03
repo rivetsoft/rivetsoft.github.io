@@ -11,7 +11,7 @@ import ShellBody from "../bodies/Shell.astro";
 import SoftcoreBody from "../bodies/Softcore.astro";
 import EditBody from "../bodies/Edit.astro";
 import TerminalBody from "../bodies/Terminal.astro";
-import WelcomeBody from "../bodies/Welcome.astro";
+import ManagerBody from "../bodies/Manager.astro";
 import ColorBody from "../bodies/Color.astro";
 import { featureRequestFor, pageApps, repoUrl, type AppEntry } from "../data/apps";
 import { releaseFor } from "../data/releases";
@@ -47,7 +47,7 @@ const bodies = {
   softcore: SoftcoreBody,
   edit: EditBody,
   terminal: TerminalBody,
-  welcome: WelcomeBody,
+  manager: ManagerBody,
   color: ColorBody,
 } as const;
 const Body = app.template ? bodies[app.template] : null;

@@ -60,7 +60,7 @@ There are two modes. Switch with the button left of the eye at the top right, or
 
 ![Source mode in the pink scheme](../../../../assets/screenshots/notes-source-dark.png)
 
-The **reading view** (the eye, or Ctrl+Space) works in either mode. It renders headings, bold and italic, lists and tasks, quotes, code blocks with a Copy button, tables, rules, links, tags, and pictures stored beside the note. Esc or Ctrl+Space closes it. Arrow keys, Page Up and Page Down, Space, Home, and End scroll. Links to other notes open in place, and Backspace goes back.
+The **reading view** (the eye, or Ctrl+Space) works in either mode. It renders headings, bold and italic, lists and todos, quotes, code blocks with a Copy button, tables, rules, links, tags, and pictures stored beside the note. Esc or Ctrl+Space closes it. Arrow keys, Page Up and Page Down, Space, Home, and End scroll. Links to other notes open in place, and Backspace goes back.
 
 ![The reading view of a note](../../../../assets/screenshots/notes-reading-wide.png)
 
@@ -72,7 +72,7 @@ Type `/` at the start of a line, or after a space, for a menu of blocks: heading
 
 ### Moving lines
 
-Point at a line and a handle shows in the margin. Drag it up or down. A list item or task brings the items nested under it, and a fenced code block moves as a whole. This works in both modes.
+Point at a line and a handle shows in the margin. Drag it up or down. A list item or todo brings the items nested under it, and a fenced code block moves as a whole. This works in both modes.
 
 ### Formatting
 
@@ -86,7 +86,7 @@ Selecting text brings up a small bar: bold, italic, strikethrough, code, link, h
 | Ctrl+K | Link. |
 | Ctrl+1, Ctrl+2, Ctrl+3 | Headings. Ctrl+0 is plain text. |
 | Shift+Ctrl+8, Shift+Ctrl+7, Shift+Ctrl+9 | The lists. |
-| Ctrl+Enter | Tick a task. |
+| Ctrl+Enter | Tick a todo. |
 | Shift+Ctrl+Q | Quote. |
 | Shift+Ctrl+E | Code block. |
 
@@ -120,7 +120,7 @@ The check box button, File, Todos, or Quick Actions opens it. It lists every sup
 
 - Filter by text, by Open, In progress, Done, or All, by when it is due, and by tag.
 - Sort by due date, priority, or note, which also groups the list.
-- Tick a box to finish a task. The note changes on disk.
+- Tick a box to finish a todo. The note changes on disk.
 - Click a row to open its note.
 - The board has To do, In progress, and Done columns. Drag a card to another column to change its progress.
 

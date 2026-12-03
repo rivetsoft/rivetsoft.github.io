@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
-import { installApps, releaseApps } from "../src/data/apps.ts";
+import { installApps, programFor, releaseApps } from "../src/data/apps.ts";
 import {
   assetByKind,
   compareVersions,
+  listReleases,
   matchSlug,
   releaseRepo,
   renderMarkdown,
@@ -36,9 +37,36 @@ describe("tag mapping", () => {
     assert.equal(matchSlug("rivet-edit-v0.1.0", tagApps), "edit");
     assert.equal(matchSlug("rivet-terminal-v0.1.0", tagApps), "terminal");
     assert.equal(matchSlug("rivet-shell-v0.1.0", tagApps), "shell");
-    assert.equal(matchSlug("rivet-welcome-v0.1.0", tagApps), "welcome");
+    assert.equal(matchSlug("rivet-welcome-v0.1.0", tagApps), "manager");
+    assert.equal(matchSlug("rivet-manager-v0.5.0", tagApps), "manager");
     assert.equal(matchSlug("rivet-color-v0.1.0", tagApps), "color");
     assert.equal(matchSlug("not-a-release", tagApps), undefined);
+  });
+});
+
+describe("Rivet Manager, renamed from Rivet Welcome", () => {
+  const manager = releaseApps.find((app) => app.slug === "manager")!;
+
+  it("is a Welcome release, installing rivet-welcome, until the first release under the new name", () => {
+    const raw = [release({ tag_name: "rivet-welcome-v0.4.0", prerelease: true })];
+    const [latest] = selectReleases(raw, releaseApps).filter((r) => r.slug === "manager");
+    assert.equal(latest.tag, "rivet-welcome-v0.4.0");
+    assert.equal(programFor(manager, latest), "rivet-welcome");
+  });
+
+  it("hides the Welcome copy of each Manager release, and keeps the Welcome releases before it", () => {
+    const raw = [
+      release({ tag_name: "rivet-welcome-v0.4.0", published_at: "2026-11-27T00:00:00Z" }),
+      release({ tag_name: "rivet-manager-v0.5.0", published_at: "2026-12-05T00:00:00Z" }),
+      release({ tag_name: "rivet-welcome-v0.5.0", published_at: "2026-12-05T00:00:01Z" }),
+    ];
+    const [latest] = selectReleases(raw, releaseApps).filter((r) => r.slug === "manager");
+    assert.equal(latest.tag, "rivet-manager-v0.5.0");
+    assert.equal(programFor(manager, latest), "rivet-manager");
+    assert.deepEqual(
+      listReleases(raw, releaseApps).map((r) => r.tag),
+      ["rivet-manager-v0.5.0", "rivet-welcome-v0.4.0"],
+    );
   });
 });
 
@@ -143,15 +171,19 @@ describe("saved releases", () => {
     assert.ok(selected.some((item) => item.slug === "files"));
     for (const item of selected) {
       const app = releaseApps.find((entry) => entry.slug === item.slug)!;
+      // A renamed app's releases under its old tag keep the old names.
+      const old = app.renamedFrom && item.tag.startsWith(app.renamedFrom.tagPrefix) ? app.renamedFrom : undefined;
+      const name = old?.name ?? app.name;
+      const program = old?.program ?? `rivet-${item.slug}`;
       const download = `https://github.com/rivetsoft/apps/releases/download/${item.tag}/`;
       const appImage = assetByKind(item, "appimage");
       if (appImage) {
-        assert.equal(appImage.name, `${app.name.replaceAll(" ", "_")}-${item.version}-x86_64.AppImage`);
+        assert.equal(appImage.name, `${name.replaceAll(" ", "_")}-${item.version}-x86_64.AppImage`);
         assert.equal(appImage.url, download + appImage.name);
         assert.equal(appImage.checksumUrl, `${download}${appImage.name}.sha256`);
       }
       const archive = assetByKind(item, "archive");
-      assert.equal(archive?.name, `rivet-${item.slug}-${item.version}-x86_64-linux.tar.gz`, item.slug);
+      assert.equal(archive?.name, `${program}-${item.version}-x86_64-linux.tar.gz`, item.slug);
       assert.equal(archive.url, download + archive.name);
       assert.equal(archive.checksumUrl, `${download}${archive.name}.sha256`);
     }

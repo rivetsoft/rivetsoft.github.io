@@ -5,7 +5,7 @@ import { allApps, appCategories, apps, archApps, archPackageFor, installApps, na
 
 const categoryIds = new Set<string>(appCategories.map((category) => category.id));
 
-test("every app outside the desktop and Welcome is in a known Apps group", () => {
+test("every app outside the desktop and Rivet Manager is in a known Apps group", () => {
   for (const app of allApps) {
     if (app.spotlight) {
       assert.equal(app.category, undefined, `${app.slug} has a spotlight and a category`);
