@@ -19,6 +19,18 @@ const { title, description, page } = Astro.props;
   <CloudNav current={page} />
   <slot />
   <script is:inline>
+    // Preview of the texture choices (STE-246): ?texture=sky, map, dither or riso, kept while moving
+    // between Cloud pages; ?texture=today goes back to the site's own.
+    (function () {
+      var pick = new URLSearchParams(location.search).get("texture");
+      try {
+        if (pick) sessionStorage.setItem("cloud-texture", pick);
+        else pick = sessionStorage.getItem("cloud-texture");
+      } catch (e) {}
+      if (pick && /^(sky|map|dither|riso)$/.test(pick)) document.documentElement.dataset.cloudTexture = pick;
+    })();
+  </script>
+  <script is:inline>
     // A "#" beside each section's heading, showing on hover or focus, so a section's link can be copied.
     // A section with an id gets one on its first heading; a row with an id gets one on its own.
     (function () {

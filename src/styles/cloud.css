@@ -554,3 +554,45 @@ a.cloud-card:hover {
 .cloud-terms dd + dd {
   margin-top: 0.5rem;
 }
+
+/* Texture choices for the Rivet Cloud pages' purple band, picked with ?texture= (STE-246). The
+   Cloud layout sets data-cloud-texture; with none, the band keeps the site's own texture. The
+   band's colour and its clear top stay as they are, so only the pattern changes. */
+:root[data-cloud-texture="sky"] .band-apps:not(.cloud-apps-run > .band) {
+  background: linear-gradient(var(--apps-bg), transparent 16rem), url("/cloud/texture-sky-light.svg") 0 4rem / 680px 440px, var(--apps-bg);
+}
+:root[data-cloud-texture="map"] .band-apps:not(.cloud-apps-run > .band) {
+  background: linear-gradient(var(--apps-bg), transparent 16rem), url("/cloud/texture-map-light.svg") 0 0 / 960px 960px, var(--apps-bg);
+}
+:root[data-cloud-texture="dither"] .band-apps:not(.cloud-apps-run > .band) {
+  background: url("/cloud/texture-dither-light.svg") left bottom / 16px 576px repeat-x, var(--apps-bg);
+}
+:root[data-cloud-texture="riso"] .band-apps:not(.cloud-apps-run > .band) {
+  background: linear-gradient(var(--apps-bg), transparent 12rem), url("/cloud/texture-riso-light.svg") 0 0 / 360px 360px, var(--apps-bg);
+}
+:root[data-theme="dark"][data-cloud-texture="sky"] .band-apps:not(.cloud-apps-run > .band) {
+  background-image: linear-gradient(var(--apps-bg), transparent 16rem), url("/cloud/texture-sky-dark.svg");
+}
+:root[data-theme="dark"][data-cloud-texture="map"] .band-apps:not(.cloud-apps-run > .band) {
+  background-image: linear-gradient(var(--apps-bg), transparent 16rem), url("/cloud/texture-map-dark.svg");
+}
+:root[data-theme="dark"][data-cloud-texture="dither"] .band-apps:not(.cloud-apps-run > .band) {
+  background-image: url("/cloud/texture-dither-dark.svg");
+}
+:root[data-theme="dark"][data-cloud-texture="riso"] .band-apps:not(.cloud-apps-run > .band) {
+  background-image: linear-gradient(var(--apps-bg), transparent 12rem), url("/cloud/texture-riso-dark.svg");
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"])[data-cloud-texture="sky"] .band-apps:not(.cloud-apps-run > .band) {
+    background-image: linear-gradient(var(--apps-bg), transparent 16rem), url("/cloud/texture-sky-dark.svg");
+  }
+  :root:not([data-theme="light"])[data-cloud-texture="map"] .band-apps:not(.cloud-apps-run > .band) {
+    background-image: linear-gradient(var(--apps-bg), transparent 16rem), url("/cloud/texture-map-dark.svg");
+  }
+  :root:not([data-theme="light"])[data-cloud-texture="dither"] .band-apps:not(.cloud-apps-run > .band) {
+    background-image: url("/cloud/texture-dither-dark.svg");
+  }
+  :root:not([data-theme="light"])[data-cloud-texture="riso"] .band-apps:not(.cloud-apps-run > .band) {
+    background-image: linear-gradient(var(--apps-bg), transparent 12rem), url("/cloud/texture-riso-dark.svg");
+  }
+}
