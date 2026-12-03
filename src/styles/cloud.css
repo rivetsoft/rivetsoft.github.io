@@ -128,6 +128,13 @@
 .cloud-warzone-panel a {
   color: #fff270;
 }
+/* The turn in the AI note: a beat of space before and after, and the word set apart. */
+.cloud-warzone-turn {
+  margin-block: 1.6rem;
+  color: #fff270;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
 .cloud-embers {
   position: absolute;
   inset: 0;
