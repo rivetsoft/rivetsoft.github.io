@@ -454,8 +454,9 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     -webkit-overflow-scrolling: touch;
   }
 
-  :global(html.menu-locked),
-  :global(html.menu-locked body) {
+  /* Only the root stops scrolling. Hiding the body's overflow too would make it a scroll box of its
+     own, which unsticks the header, so a menu opened after scrolling would open off screen. */
+  :global(html.menu-locked) {
     overflow: hidden;
   }
 
