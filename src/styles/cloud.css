@@ -555,14 +555,12 @@ a.cloud-card:hover {
   margin-top: 0.5rem;
 }
 
-/* Pixel scene choices for the overview hero, picked with ?hero= (STE-250). Each scene is drawn on a
-   small grid and shown at a whole multiple of it, so its pixels stay square and sharp. */
-.cloud-hero-alt {
+/* The floating house for the overview hero, in two versions picked with ?hero= (STE-250). It is
+   drawn one pixel per pixel and shown three times over on a wide screen, so its pixels stay
+   square; the words get a little less of the width so the scene gets more. */
+.band-page-art img.cloud-hero-alt {
   display: none;
-}
-.cloud-hero-alt svg {
-  display: block;
-  width: min(100%, 44rem);
+  width: min(100%, 744px);
   height: auto;
   margin-inline: auto;
   image-rendering: pixelated;
@@ -570,37 +568,13 @@ a.cloud-card:hover {
 :root[data-hero] .cloud-hero-art {
   display: none;
 }
-:root[data-hero="window"] .cloud-hero-alt[data-alt="window"],
-:root[data-hero="shed"] .cloud-hero-alt[data-alt="shed"],
-:root[data-hero="shed-plain"] .cloud-hero-alt[data-alt="shed-plain"],
-:root[data-hero="night"] .cloud-hero-alt[data-alt="night"] {
+:root[data-hero="house-window"] .cloud-hero-alt[data-alt="house-window"],
+:root[data-hero="house-door"] .cloud-hero-alt[data-alt="house-door"] {
   display: block;
 }
-/* The night scene: the band turns to a night sky, stars kept to the side away from the words, and a
-   dark city along its foot that the lit tower stands in. */
-:root[data-hero="night"] .band-page.band-page-sky {
-  background:
-    url("/cloud/hero-stars.svg") right 2rem top 1.5rem / 640px 480px no-repeat,
-    url("/cloud/hero-night-strip.svg") left 0 bottom 3.5rem / 288px 90px repeat-x,
-    linear-gradient(#15132e, #15132e) 0 calc(100% - 4px) / 100% 3.5rem no-repeat,
-    linear-gradient(#1d1b4a, #1d1b4a) 0 0 / 100% calc(100% - 4px) no-repeat,
-    linear-gradient(transparent 50%, var(--bg) 50%);
-}
 @media (min-width: 800px) {
-  :root[data-hero="night"] .band-page .cta-layout {
-    padding-bottom: 4.5rem;
-  }
-  :root[data-hero="night"] .band-page .band-page-art {
-    align-self: end;
-    margin-bottom: -5.5rem;
-  }
-}
-@media (max-width: 799px) {
-  :root[data-hero="night"] .band-page.band-page-sky {
-    background:
-      url("/cloud/hero-night-strip.svg") left 0 bottom 3rem / 192px 60px repeat-x,
-      linear-gradient(#15132e, #15132e) 0 calc(100% - 4px) / 100% 3rem no-repeat,
-      linear-gradient(#1d1b4a, #1d1b4a) 0 0 / 100% calc(100% - 4px) no-repeat,
-      linear-gradient(transparent 50%, var(--bg) 50%);
+  :root[data-hero] .band-page .cta-layout {
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    gap: 2rem;
   }
 }
