@@ -254,6 +254,20 @@
 .cloud-soon-band h2 {
   color: #24121b;
 }
+/* On a light page the site footer under that band takes the buildings' own fill, from the top of its
+   gap down, so the city rises out of it with no seam. The dark footer is left as it is. */
+:root[data-theme="light"] body:has(.cloud-soon-band) .rivet-footer {
+  margin-top: 0;
+  padding-top: 4rem;
+  background: #efe8ec;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) body:has(.cloud-soon-band) .rivet-footer {
+    margin-top: 0;
+    padding-top: 4rem;
+    background: #efe8ec;
+  }
+}
 .cloud-soon-card {
   box-sizing: border-box;
   display: grid;
