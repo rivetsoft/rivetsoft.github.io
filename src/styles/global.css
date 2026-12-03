@@ -647,44 +647,167 @@ main.column:has(.band) {
   max-width: none;
 }
 
-.fact-icon {
-  width: 2rem;
-  height: 2rem;
-  display: grid;
-  place-items: center;
-  border-radius: var(--radius-card);
-  color: var(--secondary);
-  background: var(--chip);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent-2) 50%, transparent);
+/* The features as a bento of outlined tiles, each with its own pixel picture. The wallpaper
+   feature has the big tile, with a small demo of a wallpaper handing its colors to a window, and
+   "Together or apart" a wide one; on a phone they stack in order. */
+.facts {
+  --fact-card: #f7f2f4;
+  grid-auto-flow: dense;
+}
+:root[data-theme="dark"] .facts {
+  --fact-card: #34222c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .facts {
+    --fact-card: #34222c;
+  }
 }
 
-.fact-icon.pink {
-  color: var(--press);
-  background: var(--code);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 55%, transparent);
+/* On the dark tiles the pictures' ink outlines would vanish, so each sits on a small paper chip. */
+:root[data-theme="dark"] .fact-art {
+  padding: 4px;
+  background: #e9dee5;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .fact-art {
+    padding: 4px;
+    background: #e9dee5;
+  }
 }
 
-.fact-icon.yellow {
-  color: #24121b;
-  background: var(--accent-3);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent-3) 75%, transparent);
+.facts li {
+  padding: 1.25rem;
+  border: 3px solid var(--shadow-hard);
+  background: var(--fact-card);
+  box-shadow: 5px 5px 0 var(--shadow-hard);
 }
 
-.fact-icon.mint {
-  color: #24121b;
-  background: var(--rivet-quaternary);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--rivet-quaternary) 60%, transparent);
+.facts li[data-feature="theme"] {
+  background: linear-gradient(#8ad4f6, #8ad4f6) 0 0 / 100% 0.6rem no-repeat, var(--fact-card);
 }
 
-.fact-icon svg {
-  width: 1.15rem;
-  height: 1.15rem;
+.fact-art {
   display: block;
+  width: 40px;
+  height: 40px;
+  image-rendering: pixelated;
+}
+
+li[data-feature="theme"] .fact-art,
+li[data-feature="together"] .fact-art {
+  width: 64px;
+  height: 64px;
+}
+
+.fact-demo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  align-items: end;
+  margin-top: 1rem;
+  animation: fact-demo 9s steps(1) infinite;
+}
+
+.fact-demo-wall {
+  grid-row: span 2;
+  height: 11rem;
+  border: 3px solid var(--shadow-hard);
+  background: linear-gradient(var(--w1) 0 35%, var(--w2) 35% 60%, var(--w3) 60%);
+}
+
+.fact-demo-win {
+  display: grid;
+  gap: 4px;
+  width: 7rem;
+  padding: 0 0 6px;
+  border: 3px solid var(--shadow-hard);
+  background: var(--fact-card);
+}
+
+.fact-demo-win i {
+  display: block;
+  height: 4px;
+  margin: 0 6px;
+  background: var(--w3);
+}
+
+.fact-demo-win i:first-child {
+  height: 0.75rem;
+  margin: 0;
+  background: var(--w1);
+}
+
+.fact-demo-win i:last-child {
+  width: 50%;
+  background: var(--w2);
+}
+
+.fact-demo-swatches {
+  display: flex;
+  gap: 4px;
+}
+
+.fact-demo-swatches i {
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 2px solid var(--shadow-hard);
+  background: var(--w1);
+}
+
+.fact-demo-swatches i:nth-child(2) {
+  background: var(--w2);
+}
+
+.fact-demo-swatches i:nth-child(3) {
+  background: var(--w3);
+}
+
+.fact-demo-swatches i:nth-child(4) {
+  background: var(--fact-card);
+}
+
+@property --w1 { syntax: "<color>"; inherits: true; initial-value: #ffb3c7; }
+@property --w2 { syntax: "<color>"; inherits: true; initial-value: #ffe1a0; }
+@property --w3 { syntax: "<color>"; inherits: true; initial-value: #e07aab; }
+
+@keyframes fact-demo {
+  0% { --w1: #ffb3c7; --w2: #ffe1a0; --w3: #e07aab; }
+  33% { --w1: #8ad4f6; --w2: #c8e8a0; --w3: #3d9ad3; }
+  66% { --w1: #c3a6ef; --w2: #f3c9a8; --w3: #7a4fb0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fact-demo {
+    animation: none;
+  }
+}
+
+@media (min-width: 800px) {
+  .facts li[data-feature="theme"],
+  .facts li[data-feature="together"] {
+    grid-column: span 2;
+  }
+
+  .facts li[data-feature="together"] {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    column-gap: 1.25rem;
+  }
+
+  .facts li[data-feature="together"] .fact-art {
+    grid-row: span 2;
+  }
+}
+
+@media (min-width: 1100px) {
+  .facts li[data-feature="theme"] {
+    grid-row: span 2;
+  }
 }
 
 .facts h3 {
   font-size: 1.05rem;
-  margin: 1.15rem 0 0.7rem;
+  margin: 0.75rem 0 0.7rem;
 }
 
 .facts p {
