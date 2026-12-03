@@ -3618,3 +3618,199 @@ picture {
 .app-themes .app-band-lead {
   color: #24121b;
 }
+
+/* Treatments for the home page's features to choose from, picked with ?features= (STE-252). With
+   none, the features stay the plain grid. The words and the link are the same in all of them. */
+.facts-scene,
+.fact-demo {
+  display: none;
+}
+:root[data-features] .band-facts {
+  --fc-ink: #24121b;
+  --fc-card: #f7f2f4;
+}
+:root[data-theme="dark"][data-features] .band-facts {
+  --fc-ink: #0d0509;
+  --fc-card: #34222c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"])[data-features] .band-facts {
+    --fc-ink: #0d0509;
+    --fc-card: #34222c;
+  }
+}
+.facts li[data-feature="together"] { --fc-art: url("/home/feature-together.svg"); --fc-tab: #fff270; }
+.facts li[data-feature="theme"] { --fc-art: url("/home/feature-theme.svg"); --fc-tab: #8ad4f6; }
+.facts li[data-feature="desktop"] { --fc-art: url("/home/feature-desktop.svg"); --fc-tab: #f3a6c8; }
+.facts li[data-feature="install"] { --fc-art: url("/home/feature-install.svg"); --fc-tab: #7fdcab; }
+.facts li[data-feature="plays"] { --fc-art: url("/home/feature-plays.svg"); --fc-tab: #fff270; }
+.facts li[data-feature="plugins"] { --fc-art: url("/home/feature-plugins.svg"); --fc-tab: #8ad4f6; }
+.facts li[data-feature="rust"] { --fc-art: url("/home/feature-rust.svg"); --fc-tab: #f3a6c8; }
+.facts li[data-feature="telemetry"] { --fc-art: url("/home/feature-telemetry.svg"); --fc-tab: #7fdcab; }
+
+/* A. Trading cards: each feature a card with a coloured top and its own pixel picture, tilted a
+   little either way; a card straightens when pointed at or focused. */
+:root[data-features="cards"] .band-facts .facts {
+  gap: 2rem 1.75rem;
+}
+:root[data-features="cards"] .facts li {
+  position: relative;
+  padding: 5.75rem 1.25rem 1.25rem;
+  border: 3px solid var(--fc-ink);
+  background: var(--fc-art) center 0.9rem / 64px 64px no-repeat, linear-gradient(var(--fc-tab), var(--fc-tab)) 0 0 / 100% 5rem no-repeat, var(--fc-card);
+  image-rendering: pixelated;
+  box-shadow: 6px 6px 0 var(--fc-ink);
+  transform: rotate(-1.2deg);
+  transition: transform 0.15s ease;
+}
+:root[data-features="cards"] .facts li:nth-child(even) { transform: rotate(1deg); }
+:root[data-features="cards"] .facts li:nth-child(3n) { transform: rotate(-0.5deg); }
+:root[data-features="cards"] .facts li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 5rem;
+  border-top: 3px solid var(--fc-ink);
+}
+:root[data-features="cards"] .facts li:hover,
+:root[data-features="cards"] .facts li:focus-within {
+  transform: none;
+}
+:root[data-features] .facts .fact-icon {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-features="cards"] .facts li { transition: none; }
+}
+
+/* B. Bento: the wallpaper feature gets a big tile with a small demo of a wallpaper handing its
+   colours to a window, "Together or apart" a wide one with its picture, the rest small tiles. */
+:root[data-features="bento"] .band-facts .facts {
+  gap: 1.25rem;
+  grid-auto-flow: dense;
+}
+:root[data-features="bento"] .facts li {
+  padding: 1.25rem;
+  border: 3px solid var(--fc-ink);
+  background: var(--fc-card);
+  box-shadow: 5px 5px 0 var(--fc-ink);
+}
+:root[data-features="bento"] .facts li::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 0.75rem;
+  background: var(--fc-art) 0 0 / 40px 40px;
+  image-rendering: pixelated;
+}
+:root[data-features="bento"] .facts li[data-feature="theme"] {
+  background: linear-gradient(var(--fc-tab), var(--fc-tab)) 0 0 / 100% 0.6rem no-repeat, var(--fc-card);
+}
+:root[data-features="bento"] .facts li[data-feature="theme"]::before,
+:root[data-features="bento"] .facts li[data-feature="together"]::before {
+  width: 64px;
+  height: 64px;
+  background-size: 64px 64px;
+}
+:root[data-features="bento"] .fact-demo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  align-items: end;
+  margin-top: 1rem;
+  --w1: #ffb3c7; --w2: #ffe1a0; --w3: #e07aab;
+  animation: fact-demo 9s steps(1) infinite;
+}
+.fact-demo-wall {
+  grid-row: span 2;
+  height: 11rem;
+  border: 3px solid var(--fc-ink);
+  background: linear-gradient(var(--w1) 0 35%, var(--w2) 35% 60%, var(--w3) 60%);
+}
+.fact-demo-win {
+  display: grid;
+  gap: 4px;
+  width: 7rem;
+  padding: 0 0 6px;
+  border: 3px solid var(--fc-ink);
+  background: var(--fc-card);
+}
+.fact-demo-win i:first-child { height: 0.75rem; background: var(--w1); }
+.fact-demo-win i { display: block; height: 4px; margin: 0 6px; background: var(--w3); }
+.fact-demo-win i:last-child { width: 50%; background: var(--w2); }
+.fact-demo-swatches { display: flex; gap: 4px; }
+.fact-demo-swatches i { width: 1.6rem; height: 1.6rem; border: 2px solid var(--fc-ink); background: var(--w1); }
+.fact-demo-swatches i:nth-child(2) { background: var(--w2); }
+.fact-demo-swatches i:nth-child(3) { background: var(--w3); }
+.fact-demo-swatches i:nth-child(4) { background: var(--fc-card); }
+@keyframes fact-demo {
+  0% { --w1: #ffb3c7; --w2: #ffe1a0; --w3: #e07aab; }
+  33% { --w1: #8ad4f6; --w2: #c8e8a0; --w3: #3d9ad3; }
+  66% { --w1: #c3a6ef; --w2: #f3c9a8; --w3: #7a4fb0; }
+}
+@property --w1 { syntax: "<color>"; inherits: true; initial-value: #ffb3c7; }
+@property --w2 { syntax: "<color>"; inherits: true; initial-value: #ffe1a0; }
+@property --w3 { syntax: "<color>"; inherits: true; initial-value: #e07aab; }
+@media (prefers-reduced-motion: reduce) {
+  :root[data-features="bento"] .fact-demo { animation: none; }
+}
+@media (min-width: 900px) {
+  :root[data-features="bento"] .band-facts .facts { grid-template-columns: repeat(4, 1fr); }
+  :root[data-features="bento"] .facts li[data-feature="theme"] { grid-column: span 2; grid-row: span 2; }
+  :root[data-features="bento"] .facts li[data-feature="together"] { grid-column: span 2; display: grid; grid-template-columns: 64px 1fr; column-gap: 1.25rem; }
+  :root[data-features="bento"] .facts li[data-feature="together"]::before { grid-row: span 2; }
+}
+
+/* C. One scene: a Rivet desktop drawn in pixels with a numbered spot for each feature, and the
+   features under it as the numbered key. */
+:root[data-features="scene"] .facts-scene {
+  display: block;
+  position: relative;
+  width: min(100%, 50rem);
+  margin: 2rem auto 2.5rem;
+}
+.facts-scene img {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  filter: drop-shadow(6px 6px 0 var(--fc-ink));
+}
+.facts-scene span {
+  position: absolute;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 3px solid #24121b;
+  background: #fff270;
+  color: #24121b;
+  font: 700 0.95rem/1 "Space Mono", monospace;
+  box-shadow: 3px 3px 0 #24121b;
+}
+:root[data-features="scene"] .facts {
+  counter-reset: fact;
+}
+:root[data-features="scene"] .facts li {
+  counter-increment: fact;
+}
+:root[data-features="scene"] .facts h3::before {
+  content: counter(fact);
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-right: 0.6rem;
+  border: 3px solid #24121b;
+  background: #fff270;
+  color: #24121b;
+  font: 700 0.85rem/1 "Space Mono", monospace;
+  box-shadow: 2px 2px 0 #24121b;
+  vertical-align: middle;
+}
+@media (max-width: 600px) {
+  .facts-scene span { width: 1.4rem; height: 1.4rem; font-size: 0.75rem; border-width: 2px; }
+}
