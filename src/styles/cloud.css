@@ -12,6 +12,47 @@
   background-size: 20rem auto;
 }
 
+/* The overview hero's blue, with a few faint pixel clouds in the open sky: clear of the words and
+   of Rivet's cloud, drawn at whole multiples of their grid so the steps stay sharp. They're still
+   pictures, so nothing moves. */
+.band-page.band-page-sky {
+  background:
+    url("/cloud/pixel-cloud-b.svg") right 1rem top 1.5rem / 60px auto no-repeat,
+    url("/cloud/pixel-cloud-a.svg") left 55% top 31rem / 96px auto no-repeat,
+    linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+    linear-gradient(transparent 50%, var(--bg) 50%);
+}
+@media (min-width: 800px) {
+  .band-page.band-page-sky {
+    background:
+      url("/cloud/pixel-cloud-a.svg") left 46% top 2.5rem / 160px auto no-repeat,
+      url("/cloud/pixel-cloud-b.svg") right 4rem top 5.5rem / 80px auto no-repeat,
+      url("/cloud/pixel-cloud-a.svg") left 48% top 21rem / 96px auto no-repeat,
+      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+      linear-gradient(transparent 50%, var(--bg) 50%);
+  }
+}
+@media (min-width: 1100px) {
+  .band-page.band-page-sky {
+    background:
+      url("/cloud/pixel-cloud-a.svg") left 46% top 2.5rem / 160px auto no-repeat,
+      url("/cloud/pixel-cloud-b.svg") right 4rem top 5.5rem / 80px auto no-repeat,
+      url("/cloud/pixel-cloud-a.svg") left 48% top 21rem / 96px auto no-repeat,
+      url("/cloud/pixel-cloud-b.svg") right 5rem top 29rem / 60px auto no-repeat,
+      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+      linear-gradient(transparent 50%, var(--bg) 50%);
+  }
+}
+
+/* The apps band and the web and phone band read as one area: the purple and its texture belong to
+   the wrapper around both, so the texture runs on with no seam, and the bands inside are clear. */
+.band-apps.cloud-apps-run {
+  padding: 0;
+}
+.cloud-apps-run > .band {
+  background: none;
+}
+
 /* The /cloud/ hero: Rivet floating on the cloud. The page's script leans its layers toward the
    pointer; on a touch screen Rivet sways in place instead, and with reduced motion nothing moves. */
 .cloud-hero-art svg {
@@ -192,7 +233,7 @@
   }
 }
 
-/* The overview's "Coming soon." band: white, in either theme, over a pale city with cranes on it,
+/* The overview's "Under construction." band: white, in either theme, over a pale city with cranes on it,
    the hard-hat scene beside the words on a wide screen and above them on a phone. */
 .band.cloud-soon-band {
   padding-bottom: clamp(11rem, 16vw, 14rem);
