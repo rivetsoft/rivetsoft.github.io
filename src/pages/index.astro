@@ -108,85 +108,44 @@ import islandArt from "../assets/mascot/island.svg?raw";
 
   <section class="band band-facts reveal">
   <ul class="facts">
-    <li>
-      <span class="fact-icon yellow" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-          <rect x="3" y="4" width="7" height="7" rx="1.5"></rect>
-          <rect x="14" y="4" width="7" height="7" rx="1.5"></rect>
-          <rect x="8" y="14" width="7" height="7" rx="1.5"></rect>
-        </svg>
-      </span>
+    <li data-feature="together">
+      <img class="fact-art" src={url("home/feature-together.svg")} width="64" height="64" alt="" />
       <h3>Together or apart</h3>
       <p>Every app runs on its own, on any Linux desktop. Put them together and they share a dock, a file picker, colors and the Ctrl+P quick panel.</p>
     </li>
-    <li>
-      <span class="fact-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-          <rect x="4" y="5" width="16" height="12" rx="2"></rect>
-          <path d="M8 20h8"></path>
-        </svg>
-      </span>
+    <li data-feature="theme">
+      <img class="fact-art" src={url("home/feature-theme.svg")} width="64" height="64" alt="" />
       <h3>Theme Follows Your Wallpaper</h3>
       <p>New wallpaper, new colors, live in every app with no restart. Rivet Shell hands them on to Qt apps and terminals like kitty and Ghostty too.</p>
+      <div class="fact-demo" aria-hidden="true"><span class="fact-demo-wall"></span><span class="fact-demo-win"><i></i><i></i><i></i></span><span class="fact-demo-swatches"><i></i><i></i><i></i><i></i></span></div>
     </li>
-    <li>
-      <span class="fact-icon pink" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="4" width="18" height="13" rx="2"></rect>
-          <path d="M3 8h18M7 13h3M14 13h3M9 21h6M12 17v4"></path>
-        </svg>
-      </span>
+    <li data-feature="desktop">
+      <img class="fact-art" src={url("home/feature-desktop.svg")} width="40" height="40" alt="" />
       <h3>A whole desktop</h3>
       <p>Rivet Shell and Softcore together, or the shell on niri, Hyprland or Sway. Your call.</p>
     </li>
-    <li>
-      <span class="fact-icon mint" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 4v10"></path>
-          <path d="m8 10 4 4 4-4"></path>
-          <path d="M5 19h14"></path>
-        </svg>
-      </span>
+    <li data-feature="install">
+      <img class="fact-art" src={url("home/feature-install.svg")} width="40" height="40" alt="" />
       <h3>Unified Install</h3>
       <p>Rivet Welcome installs and updates the lot, checks each sha256, and waves from the tray when there's something new.</p>
     </li>
-    <li>
-      <span class="fact-icon yellow" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M9 7V4M15 7V4"></path>
-          <path d="M6 7h12v4a6 6 0 0 1-12 0z"></path>
-          <path d="M12 17v4"></path>
-        </svg>
-      </span>
+    <li data-feature="plays">
+      <img class="fact-art" src={url("home/feature-plays.svg")} width="40" height="40" alt="" />
       <h3>Plays nice</h3>
       <p>Rivet Files can be every app's Open and Save window. Notifications, the tray and media keys use the standard services, so other apps fit right in.</p>
     </li>
-    <li>
-      <span class="fact-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 9h5V6a2 2 0 0 1 4 0v3h5v5h-3a2 2 0 0 0 0 4h3v3H4z"></path>
-        </svg>
-      </span>
+    <li data-feature="plugins">
+      <img class="fact-art" src={url("home/feature-plugins.svg")} width="40" height="40" alt="" />
       <h3>Plugins</h3>
       <p>Put your apps on Rivet Shell's panel and in its launcher. Six come with it, and anyone can share more.</p>
     </li>
-    <li>
-      <span class="fact-icon pink" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3 4 7v10l8 4 8-4V7z"></path>
-          <path d="M12 21V11M4 7l8 4 8-4"></path>
-        </svg>
-      </span>
+    <li data-feature="rust">
+      <img class="fact-art" src={url("home/feature-rust.svg")} width="40" height="40" alt="" />
       <h3>Rust, no GTK or Qt</h3>
       <p>Written from scratch in Rust and drawn with egui. Open source under MIT or Apache-2.0, at your option.</p>
     </li>
-    <li>
-      <span class="fact-icon mint" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-          <path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"></path>
-          <path d="m9 12 2 2 4-4"></path>
-        </svg>
-      </span>
+    <li data-feature="telemetry">
+      <img class="fact-art" src={url("home/feature-telemetry.svg")} width="40" height="40" alt="" />
       <h3>Zero telemetry</h3>
       <p>Nothing about you or how you use the apps is collected or sent. Crash reports stay on your computer unless you choose to share one. <a href={url("docs/privacy/")}>See what does go online.</a></p>
     </li>
