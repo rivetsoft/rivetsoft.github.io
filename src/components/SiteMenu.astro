@@ -21,7 +21,8 @@ const shell = appBySlug("shell");
 const softcore = appBySlug("softcore");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
 const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comingSoon);
-const inApps = groups.some((group) => group.apps.some((app) => app.slug === current)) || current === "welcome" || current === "apps";
+// An app with a page of its own elsewhere (Riveting's, with Rivet Cloud) leaves Apps unmarked there.
+const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "welcome" || current === "apps";
 const inDesktop = ["shell", "softcore", "plugins", "desktop"].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
 ---
@@ -61,10 +62,10 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
                     );
                     return (
                       <li>
-                        {app.comingSoon ? (
+                        {app.comingSoon && !app.page ? (
                           <div class="mega-app is-soon">{inner}</div>
                         ) : (
-                          <a class="mega-app" href={url(`${app.slug}/`)} aria-current={here(app.slug)}>
+                          <a class="mega-app" href={url(app.page ?? `${app.slug}/`)} aria-current={here(app.slug)}>
                             {inner}
                           </a>
                         )}
