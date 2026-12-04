@@ -1,17 +1,15 @@
 ---
 // Riveting's page: the app on your own computer, told by its Rivets. The drawn Rivets
-// (src/rivets/art.ts, through Rivet.astro) stand beside every section, perch on the screenshots
+// (src/rivets/art.ts, through Rivet.astro) stand beside every section, live in the drawn scenes
 // and mark the points, each in a pose for what the section says. Rivet Cloud is one short
 // section near the end; its own page is cloud/riveting/.
 import "../styles/cloud.css";
 import "../styles/rivets.css";
 import Base from "../layouts/Base.astro";
 import PageBand from "../components/PageBand.astro";
-import Screenshot from "../components/Screenshot.astro";
 import Rivet from "../components/Rivet.astro";
 import { featureRequestFor } from "../data/apps";
 import { rivetingReadme } from "../data/cloud";
-import { screenshot, shotSizes } from "../data/shots";
 import { url } from "../paths";
 import type { RivetColor, RivetPose } from "../rivets/art";
 import { sceneSvg, type SceneName } from "../rivets/scenes";
@@ -138,8 +136,6 @@ const plans: { name: string; price: string; per: string; color: RivetColor; pose
     cta: { label: "About Providers", href: "#providers" },
   },
 ];
-
-const hero = screenshot("riveting-chat-wide.png");
 ---
 
 <Base title="Riveting" description="Riveting is a window on your Rivets: AI helpers with a name, a face and a job, that answer through your own Claude, Codex, Grok or OpenCode. Coming soon." current="riveting">
@@ -155,28 +151,12 @@ const hero = screenshot("riveting-chat-wide.png");
       passes work to the others in a room. They live on your computer and answer through the AI you
       already pay for, signed in as you.
     </p>
-    <ul class="rv-roll" aria-label="Some Rivets">
-      {
-        team.map((rivet) => (
-          <li>
-            <Rivet pose="face" color={rivet.color} />
-            <span>{rivet.name}</span>
-          </li>
-        ))
-      }
-    </ul>
     <div class="cta-actions">
       <a class="btn btn-primary" href="#rivets">Meet the Rivets ↓</a>
       <a class="cta-quiet" href={rivetingReadme}>Riveting on GitHub</a>
     </div>
     <p class="cloud-early">Not released yet. To try it early, build it from source: <a href={rivetingReadme}>the README</a> says how.</p>
-    <div slot="art" class="rv-hero-art">
-      <a class="app-hero-shot" href={hero.src}>
-        <Screenshot img={hero} alt="Riveting with a chat open with a Rivet named Nova: a reply, a side conversation folded into one line, a Needs you card and Nova's details" sizes={shotSizes.hero} eager />
-      </a>
-      <Rivet pose="wave" color="pink" class="rv-hero-wave" />
-      <Rivet pose="typing" color="green" class="rv-hero-typing" />
-    </div>
+    <figure slot="art" class="rv-hero-art" set:html={sceneSvg("app")} />
   </PageBand>
 
   <section class="band rv-team" aria-labelledby="team-title">
@@ -258,7 +238,7 @@ const hero = screenshot("riveting-chat-wide.png");
               ))
             }
             <li>
-              <Rivet pose="face" color="green" class="rv-bullet" />
+              <Rivet pose="face" color="white" class="rv-bullet" />
               <span>Each kept apart from your own MCP servers, plugins, hooks and memory</span>
             </li>
           </ul>
@@ -334,53 +314,18 @@ const hero = screenshot("riveting-chat-wide.png");
     text-shadow: none;
   }
   .band-page.band-page-riveting .cta-copy p,
-  .band-page.band-page-riveting .cloud-early a,
-  .band-page.band-page-riveting .rv-roll {
+  .band-page.band-page-riveting .cloud-early a {
     color: #24121b;
   }
 
-  /* The hero: a Rivet waving from the top corner of the window, another at its laptop below. */
+  /* The hero: the app as a drawn scene, a Rivet waving from the window's corner and another at its laptop. */
   .rv-hero-art {
-    position: relative;
-    padding: 2.5rem 0.5rem 2rem;
-  }
-  .rv-hero-art picture {
-    display: block;
-  }
-  .rv-hero-art .rv {
-    position: absolute;
-    width: clamp(5rem, 13vw, 9rem);
-    height: auto;
-    pointer-events: none;
-  }
-  .rv-hero-wave {
-    top: -0.5rem;
-    left: -0.5rem;
-  }
-  .rv-hero-typing {
-    right: -0.25rem;
-    bottom: -1rem;
-  }
-
-  .rv-roll {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem 0.9rem;
-    margin: 1.25rem 0 0;
-    padding: 0;
-  }
-  .rv-roll li {
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
     margin: 0;
-    font-weight: 600;
-    font-size: 0.95rem;
   }
-  .rv-roll .rv {
-    width: 2rem;
-    height: 2rem;
+  @media (min-width: 800px) {
+    .band-page-riveting .cta-layout {
+      grid-template-columns: 0.8fr 1.2fr;
+    }
   }
 
   /* The sample team: a card each, in the Rivet's color, on a hard shadow like the site's stickers. */

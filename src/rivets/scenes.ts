@@ -4,7 +4,7 @@
 // app's current layout, so they stay true as the interface changes.
 import { rivetSvg, type RivetColor, type RivetPose } from "./art.ts";
 
-export const sceneNames = ["chat", "room", "board", "routines", "memory", "computer", "providers", "phone"] as const;
+export const sceneNames = ["app", "chat", "room", "board", "routines", "memory", "computer", "providers", "phone"] as const;
 export type SceneName = (typeof sceneNames)[number];
 
 const K = "var(--rv-ink, #24121b)";
@@ -70,6 +70,39 @@ function check(x: number, y: number, s = 1, color = c.green): string {
 }
 
 const scenes: Record<SceneName, () => string> = {
+  // The hero: the app as a friendly sketch. Rivets down the side, a chat with one Needs you card,
+  // a Rivet's details, with one Rivet waving from the window's corner and another at its laptop.
+  app: () =>
+    memphis.tri(770, 40, 20, 20, c.yellow) +
+    memphis.squiggle(560, 22, 5, c.deep) +
+    memphis.dot(40, 470, 9, c.blue) +
+    memphis.cross(760, 300, 9, c.pink) +
+    el(
+      "g",
+      { transform: "rotate(1.2 410 280)" },
+      box(80, 70, 660, 410, c.paper, 18, 10) +
+        el("path", { d: "M84 116H736M240 116V476M580 116V476", stroke: K, "stroke-width": 4, fill: "none" }) +
+        [c.deep, c.yellow, c.green].map((fill, i) => el("circle", { cx: 702 - i * 22, cy: 93, r: 7, fill, stroke: K, "stroke-width": 3 })).join("") +
+        el("rect", { x: 96, y: 132, width: 130, height: 58, rx: 10, fill: tint.pink, stroke: K, "stroke-width": 3 }) +
+        (["pink", "yellow", "blue", "green"] as RivetColor[]).map((color, i) => rivet("face", color, 102, 136 + i * 66, 48) + lines(158, 156 + i * 66, [52, 34], 14, i === 0 ? c.ink : c.mute, 6)).join("") +
+        rivet("face", "pink", 256, 126, 38) +
+        text(302, 152, "Nova", 20) +
+        bubble(258, 182, 200, 52, c.grey, "l", lines(276, 202, [160, 110], 14)) +
+        bubble(372, 256, 188, 44, c.pink, "r", lines(390, 278, [140], 14, c.paper)) +
+        box(258, 330, 300, 66, c.yellow, 12, 5) +
+        text(276, 358, "Needs you", 17) +
+        lines(276, 380, [130], 14, c.ink, 5) +
+        box(470, 346, 72, 34, c.paper, 10, 3) +
+        lines(486, 363, [40], 14, c.ink, 5) +
+        el("rect", { x: 258, y: 420, width: 300, height: 40, rx: 12, fill: c.paper, stroke: K, "stroke-width": 3 }) +
+        el("circle", { cx: 538, cy: 440, r: 11, fill: c.deep, stroke: K, "stroke-width": 3 }) +
+        rivet("face", "pink", 614, 132, 92) +
+        lines(620, 248, [92, 66], 16, c.ink, 6) +
+        [0, 1].map((i) => el("rect", { x: 600, y: 286 + i * 54, width: 120, height: 34, rx: 8, fill: c.paper, stroke: K, "stroke-width": 3 }) + lines(612, 303 + i * 54, [i ? 70 : 54], 14, c.mute, 5)).join(""),
+    ) +
+    rivet("wave", "pink", -4, -18, 150) +
+    rivet("typing", "green", 640, 380, 170),
+
   // A chat with one Rivet: Nova waves from beside the window, and the soul you wrote for it is pinned on.
   chat: () =>
     blob(340, 230, 270, 190, tint.blue) +
@@ -205,19 +238,13 @@ const scenes: Record<SceneName, () => string> = {
     memphis.tri(600, 70, 22, 60, c.green) +
     memphis.ring(600, 380, 12, c.blue) +
     memphis.cross(40, 380, 9, c.yellow) +
-    el("circle", { cx: 300, cy: 90, r: 44, fill: "none", stroke: H, "stroke-width": 14, transform: "translate(4 4)" }) +
-    el("circle", { cx: 300, cy: 90, r: 44, fill: "none", stroke: K, "stroke-width": 14 }) +
-    el("circle", { cx: 300, cy: 90, r: 44, fill: "none", stroke: c.mute, "stroke-width": 7 }) +
     [
-      { label: "Claude", fill: c.pink, x: 150, rot: 14 },
-      { label: "Codex", fill: c.blue, x: 254, rot: 4 },
-      { label: "Grok", fill: c.yellow, x: 352, rot: -5 },
-      { label: "OpenCode", fill: c.green, x: 450, rot: -14 },
+      { label: "Claude", fill: c.pink, x: 128, top: 110, rot: -12 },
+      { label: "Codex", fill: c.blue, x: 226, top: 82, rot: -4 },
+      { label: "Grok", fill: c.yellow, x: 322, top: 82, rot: 4 },
+      { label: "OpenCode", fill: c.green, x: 420, top: 110, rot: 12 },
     ]
-      .map((tag) => {
-        const top = 150;
-        return el("path", { d: "M" + (300 + (tag.x + 50 - 300) * 0.4) + " 130L" + (tag.x + 50) + " " + (top + 8), stroke: K, "stroke-width": 4, fill: "none" }) + el("g", { transform: "rotate(" + tag.rot + " " + (tag.x + 50) + " " + top + ")" }, box(tag.x, top, 100, 120, tag.fill, 12, 5) + el("circle", { cx: tag.x + 50, cy: top + 20, r: 8, fill: c.paper, stroke: K, "stroke-width": 3 }) + text(tag.x + 50, top + 70, tag.label, tag.label.length > 6 ? 15 : 18, { "text-anchor": "middle" }) + lines(tag.x + 26, top + 96, [48], 12, c.ink, 4));
-      })
+      .map((tag) => el("g", { transform: "rotate(" + tag.rot + " " + (tag.x + 50) + " " + (tag.top + 60) + ")" }, box(tag.x, tag.top, 100, 120, tag.fill, 12, 5) + text(tag.x + 50, tag.top + 64, tag.label, tag.label.length > 6 ? 15 : 18, { "text-anchor": "middle" }) + lines(tag.x + 26, tag.top + 92, [48], 12, c.ink, 4)))
       .join("") +
     rivet("cheer", "pink", 10, 230, 190) +
     rivet("thinking", "blue", 444, 250, 180),
@@ -247,17 +274,21 @@ const scenes: Record<SceneName, () => string> = {
 };
 
 const labels: Record<SceneName, string> = {
+  app: "A drawing of Riveting: your Rivets down the side, a chat with Nova with a Needs you card, and Nova's details, with one Rivet waving from the corner and another typing at its laptop",
   chat: "A drawing of a chat with a Rivet named Nova, who waves from beside it, with its soul pinned on a note",
   room: "A drawing of a room where the lead Rivet hands parts of a job to two other Rivets",
   board: "A drawing of a board with To do, Working and Done, and a Rivet carrying a card across",
   routines: "A drawing of a clock at 9:00 and a calendar of weekdays ticked off, with a Rivet holding the list",
   memory: "A drawing of a Rivet reading a memory page with its most important lines pinned",
   computer: "A drawing of a Rivet working on its own computer's screen, with a Take Over button",
-  providers: "A drawing of a key ring with tags for Claude, Codex, Grok and OpenCode, and two Rivets",
+  providers: "A drawing of tags for Claude, Codex, Grok and OpenCode, with two Rivets",
   phone: "A drawing of a phone listing your Rivets, reaching them on your own server",
 };
 
+/** The hero's scene is wider, the shape of the app's window; every other scene is 640 by 440. */
+const viewBoxes: Partial<Record<SceneName, string>> = { app: "0 0 820 560" };
+
 /** One scene as an SVG string, with the Rivets inside it. */
 export function sceneSvg(name: SceneName): string {
-  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" class="rv-scene rv-scene-' + name + '" role="img" aria-label="' + labels[name] + '">' + scenes[name]() + "</svg>";
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + (viewBoxes[name] ?? "0 0 640 440") + '" class="rv-scene rv-scene-' + name + '" role="img" aria-label="' + labels[name] + '">' + scenes[name]() + "</svg>";
 }
