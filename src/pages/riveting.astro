@@ -1,130 +1,215 @@
 ---
-// Riveting's page: the app pages' shape (band, rows, facts, gallery, the way to get it), on a band
-// of its own, the dotted paper of its icon, with its Rivets' colors on the badges.
+// Riveting's page: the app on your own computer, told by its Rivets. The drawn Rivets
+// (src/rivets/art.ts, through Rivet.astro) stand beside every section, perch on the screenshots
+// and mark the points, each in a pose for what the section says. Rivet Cloud is one short
+// section near the end; its own page is cloud/riveting/.
 import "../styles/cloud.css";
+import "../styles/rivets.css";
 import Base from "../layouts/Base.astro";
 import PageBand from "../components/PageBand.astro";
 import Screenshot from "../components/Screenshot.astro";
-import Throwback from "../components/Throwback.astro";
+import Rivet from "../components/Rivet.astro";
 import { featureRequestFor } from "../data/apps";
 import { rivetingReadme } from "../data/cloud";
 import { screenshot, shotSizes } from "../data/shots";
 import { url } from "../paths";
-import art from "../assets/mascot/rivet-pixel.svg?raw";
+import type { RivetColor, RivetPose } from "../rivets/art";
+import { sceneSvg, type SceneName } from "../rivets/scenes";
 
-const rows = [
-  {
-    shot: "riveting-chat-wide.png",
-    alt: "Riveting with a chat open with a Rivet named Nova: a reply, a side conversation folded into one line, a Needs you card and Nova's details",
-    title: "A chat with each Rivet.",
-    line: "Like a messaging app: each Rivet in the sidebar with its face, the last line and what you haven't read.",
-    points: [
-      { icon: "smiley", text: "Each Rivet has a name, a title, a face and a soul you write for it" },
-      { icon: "pager", text: "When it needs another Rivet, it messages them on the side. Your chat shows one line, which opens" },
-      { icon: "burst", text: "A Needs you card when a Rivet is waiting on you, such as for a key or a sign-in" },
-    ],
-  },
-  {
-    shot: "riveting-room-wide.png",
-    alt: "A room in Riveting with several Rivets and a lead",
-    title: "Rooms, with a lead.",
-    line: "Group chats you make, with the Rivets you pick.",
-    points: [
-      { icon: "cursor", text: "A message that names no one goes to the lead, which hands parts on by @name" },
-      { icon: "yinyang", text: "Each room keeps a memory every Rivet in it reads" },
-    ],
-  },
-  {
-    shot: "riveting-board-wide.png",
-    alt: "Riveting's board, with cards in To do, Working and Done",
-    title: "A board everyone shares.",
-    line: "A lead's split shows as cards, not only as chat.",
-    points: [
-      { icon: "checkbox", text: "Each Rivet moves its own cards" },
-      { icon: "die", text: "Look at one conversation's cards, or everyone's" },
-    ],
-  },
-  {
-    shot: "riveting-memory-wide.png",
-    alt: "A room's memory in Riveting, each line with Unpin or Pin and Forget beside it",
-    title: "Memory you can read.",
-    line: "Plain Markdown files, one for each Rivet and one for each room.",
-    points: [
-      { icon: "floppy", text: "A Rivet adds what will matter later and forgets what doesn't" },
-      { icon: "eye", text: "Pin, change or forget a line in the window, or open the file in Rivet Notes" },
-      { icon: "hourglass", text: "A memory stops at 4 KB, and the Rivet reads pinned and newest lines first" },
-    ],
-  },
-].filter((row) => screenshotExists(row.shot));
-
-const facts = [
-  { icon: "globe", title: "Your own provider", text: "Rivets answer through the claude, codex or grok command already on your computer, signed in with your own account." },
-  { icon: "alien", title: "Kept apart", text: "None of your own MCP servers, plugins, hooks or memory, and no Rivet shows up among your own sessions." },
-  { icon: "cassette", title: "A computer of its own", text: "Turn one on and a Rivet works in a Linux container on your computer. It can't see your home folder or your sign-ins." },
-  { icon: "flame", title: "Awake on Rivet Cloud", text: "Move your Rivets to your own server and they keep working while your laptop sleeps." },
+/** Sample Rivets for the page, named as in the screenshots. */
+const team: { name: string; title: string; soul: string; color: RivetColor; pose: RivetPose }[] = [
+  { name: "Nova", title: "Travel", soul: "Shortlists places and keeps the plan in one message.", color: "pink", pose: "wave" },
+  { name: "Ada", title: "Invites", soul: "Writes the invite, then chases the replies.", color: "yellow", pose: "todo" },
+  { name: "Milo", title: "Pages", soul: "Builds small web pages and checks them on a phone.", color: "blue", pose: "typing" },
+  { name: "Kai", title: "Errands", soul: "Books, orders and asks before it pays.", color: "green", pose: "thinking" },
+  { name: "Rivet", title: "Lead", soul: "Splits the work and hands each part on.", color: "pink", pose: "reading" },
 ];
 
-const looks = [
-  { shot: "riveting-details-wide.png", alt: "A Rivet's details beside its chat, scrolled to its own computer", name: "Its details, beside the chat" },
-  { shot: "riveting-light-wide.png", alt: "Riveting in the light theme", name: "Light" },
-  { shot: "riveting-retro-wide.png", alt: "A room in Riveting's Retro look, with ink outlines and hard shadows", name: "Retro" },
-  { shot: "riveting-cloud-wide.png", alt: "Riveting's Preferences on the Rivet Cloud page", name: "Rivet Cloud in Preferences" },
-].filter((look) => screenshotExists(look.shot));
+const pointColors: RivetColor[] = ["pink", "yellow", "green", "blue"];
 
-function screenshotExists(name: string): boolean {
-  try {
-    screenshot(name);
-    return true;
-  } catch {
-    return false;
-  }
+interface Row {
+  id: string;
+  scene: SceneName;
+  title: string;
+  line: string;
+  points: string[];
 }
 
-const hero = rows[0] ?? null;
+const rows: Row[] = [
+  {
+    id: "rivets",
+    scene: "chat",
+    title: "Meet your Rivets.",
+    line: "Each Rivet has a name, a title, a face in its own color, and a soul: a few lines you write about how it works.",
+    points: [
+      "Click a name or title to change it, and give a Rivet a picture of yours for a face",
+      "A Rivet can suggest a new Rivet. It's made only when you click Make Rivet",
+      "Pin Rivets to the top of the sidebar, or sort them into sections",
+    ],
+  },
+  {
+    id: "rooms",
+    scene: "room",
+    title: "A room they share.",
+    line: "Rooms are group chats you make with the Rivets you pick, and a lead.",
+    points: [
+      "A message that names no one goes to the lead, which hands parts on by @name",
+      "When a Rivet needs another, they talk on the side, and your chat shows one line that opens",
+      "Give a section of Rivets a lead and it's a team. One Rivet can lead every team",
+    ],
+  },
+  {
+    id: "tasks",
+    scene: "board",
+    title: "Tasks on a board.",
+    line: "What your Rivets are working on, as cards everyone can see.",
+    points: [
+      "Each Rivet moves its own cards",
+      "A hand-off is a card too, and it moves to Done when it's answered",
+      "When a Rivet is waiting on you, its chat shows a Needs you card",
+    ],
+  },
+  {
+    id: "routines",
+    scene: "routines",
+    title: "Routines, on a schedule.",
+    line: "Give a Rivet an instruction to run every weekday at 9:00, every hour, or on the days you pick.",
+    points: [
+      "Each run posts in the Rivet's chat, and can ask for you or add a card to the board",
+      "Ask a Rivet to do something every morning and it suggests a routine. Nothing runs until you save it",
+      "A run missed while Riveting was closed runs once when it opens, marked as late",
+    ],
+  },
+  {
+    id: "memories",
+    scene: "memory",
+    title: "Memories you can read.",
+    line: "Plain Markdown files: one for each Rivet, one for each room, and one they can share.",
+    points: [
+      "A Rivet adds what will matter later, and its first lines show in its details",
+      "Pin, change or forget a line in the window, or open the file in Rivet Notes",
+      "Choose which Rivets read the shared memory",
+    ],
+  },
+];
+
+const computer = [
+  { title: "Its own Linux computer", text: "A container through Podman or Docker, with its own home folder. The Rivet works there as a plain user, and none of your own files are in it unless you share a folder." },
+  { title: "A screen (early)", text: "The Rivet opens the Rivet apps on its computer's screen and clicks, types and scrolls in them." },
+  { title: "A web browser (early)", text: "Chromium, to open pages, read them, fill in forms and download files into its home folder." },
+  { title: "Files back to you (early)", text: "Ask for a screenshot or a file it made, and it arrives in the chat with its reply." },
+];
+
+const providers = [
+  { name: "Claude", text: "The claude command on your computer, signed in with your own account." },
+  { name: "Codex", text: "The codex command, signed in with your own account." },
+  { name: "Grok", text: "The grok command, signed in with your own account." },
+  { name: "OpenCode", text: "For models from OpenRouter, with your own OpenRouter key, kept in your system keyring." },
+];
+
+/** The pricing band, played straight: every column is true, and two of them cost nothing. */
+const plans: { name: string; price: string; per: string; color: RivetColor; pose: RivetPose; ribbon?: string; points: string[]; cta: { label: string; href: string } }[] = [
+  {
+    name: "Riveting",
+    price: "$0",
+    per: "no account, no subscription, no 'contact sales'",
+    color: "pink",
+    pose: "cheer",
+    ribbon: "The only plan",
+    points: ["Every Rivet, room, board, routine and memory", "Every provider. We don't play favorites", "A computer for each Rivet, because apparently they need those now", "Open source, so you can read exactly what you didn't pay for"],
+    cta: { label: "Build It from Source", href: rivetingReadme },
+  },
+  {
+    name: "Rivet Cloud",
+    price: "$0",
+    per: "on a server you provide",
+    color: "blue",
+    pose: "wave",
+    points: ["Your Rivets keep working while your laptop sleeps", "Check on them from your phone, like a responsible adult", "We don't host it and we don't want your data. We have enough problems"],
+    cta: { label: "Riveting on Rivet Cloud", href: url("cloud/riveting/") },
+  },
+  {
+    name: "Your AI",
+    price: "Their prices",
+    per: "the part that actually costs money",
+    color: "yellow",
+    pose: "thinking",
+    points: ["Claude, Codex or Grok on the plan you already have", "OpenRouter models with your own key, billed by use", "Nothing goes through Rivetsoft. We couldn't mark it up if we tried"],
+    cta: { label: "About Providers", href: "#providers" },
+  },
+];
+
+const hero = screenshot("riveting-chat-wide.png");
 ---
 
-<Base title="Riveting" description="Riveting is a chat with each of your Rivets, the AI helpers that answer through your own Claude, Codex or Grok. Coming soon." current="riveting">
+<Base title="Riveting" description="Riveting is a window on your Rivets: AI helpers with a name, a face and a job, that answer through your own Claude, Codex, Grok or OpenCode. Coming soon." current="riveting">
   <PageBand tone="riveting">
     <p class="app-kicker">
       <img src={url("riveting.svg")} width="40" height="40" alt="" />
       <span class="badge badge-soon">Coming soon</span>
     </p>
     <h1>Riveting</h1>
-    <p class="band-page-lead">A chat with each of your Rivets.</p>
+    <p class="band-page-lead">A small team of helpers that know their jobs, remember what you told them, and keep working.</p>
     <p>
-      Rivets are AI helpers with a name, a face and a job. Talk to one alone, or put a few in a room with
-      a lead that hands out the work.
+      Give each Rivet a name and a job. It keeps its own memory, runs its routines on a schedule, and
+      passes work to the others in a room. They live on your computer and answer through the AI you
+      already pay for, signed in as you.
     </p>
+    <ul class="rv-roll" aria-label="Some Rivets">
+      {
+        team.map((rivet) => (
+          <li>
+            <Rivet pose="face" color={rivet.color} />
+            <span>{rivet.name}</span>
+          </li>
+        ))
+      }
+    </ul>
     <div class="cta-actions">
-      <a class="btn btn-primary" href={url("cloud/riveting/")}>Riveting on Rivet Cloud →</a>
+      <a class="btn btn-primary" href="#rivets">Meet the Rivets ↓</a>
       <a class="cta-quiet" href={rivetingReadme}>Riveting on GitHub</a>
     </div>
     <p class="cloud-early">Not released yet. To try it early, build it from source: <a href={rivetingReadme}>the README</a> says how.</p>
-    {
-      hero && (
-        <a slot="art" class="app-hero-shot" href={screenshot(hero.shot).src}>
-          <Screenshot img={screenshot(hero.shot)} alt={hero.alt} sizes={shotSizes.hero} eager />
-        </a>
-      )
-    }
+    <div slot="art" class="rv-hero-art">
+      <a class="app-hero-shot" href={hero.src}>
+        <Screenshot img={hero} alt="Riveting with a chat open with a Rivet named Nova: a reply, a side conversation folded into one line, a Needs you card and Nova's details" sizes={shotSizes.hero} eager />
+      </a>
+      <Rivet pose="wave" color="pink" class="rv-hero-wave" />
+      <Rivet pose="typing" color="green" class="rv-hero-typing" />
+    </div>
   </PageBand>
 
-  <section class="band band-apps app-rows" aria-label="What it does">
+  <section class="band rv-team" aria-labelledby="team-title">
+    <h2 id="team-title">A few Rivets, for example.</h2>
+    <p class="app-band-lead">You make your own. Each one keeps its own chat, memory and tasks.</p>
+    <ul class="rv-cards">
+      {
+        team.map((rivet) => (
+          <li class={"rv-card rv-card-" + rivet.color}>
+            <Rivet pose={rivet.pose} color={rivet.color} />
+            <h3>{rivet.name}</h3>
+            <p class="rv-card-title">{rivet.title}</p>
+            <p class="rv-card-soul">{rivet.soul}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="band band-apps app-rows rv-rows" aria-label="What it does">
     <ul class="showcase">
       {
-        rows.slice(1).map((row) => (
-          <li class="show-row">
-            <a class="show-shot-link" href={screenshot(row.shot).src}>
-              <Screenshot class="show-shot" img={screenshot(row.shot)} alt={row.alt} sizes={shotSizes.row} />
-            </a>
+        rows.map((row) => (
+          <li class="show-row" id={row.id}>
+            <figure class="rv-scene-wrap" set:html={sceneSvg(row.scene)} />
             <div class="show-copy">
               <h2 class="app-row-title">{row.title}</h2>
               <span class="card-summary">{row.line}</span>
-              <ul class="show-points">
-                {row.points.map((point) => (
+              <ul class="show-points rv-points">
+                {row.points.map((point, i) => (
                   <li>
-                    <Throwback name={point.icon} />
-                    <span>{point.text}</span>
+                    <Rivet pose="face" color={pointColors[(i + rows.indexOf(row)) % pointColors.length]} class="rv-bullet" />
+                    <span>{point}</span>
                   </li>
                 ))}
               </ul>
@@ -135,14 +220,19 @@ const hero = rows[0] ?? null;
     </ul>
   </section>
 
-  <section class="band app-modes riveting-facts" aria-labelledby="facts-title">
-    <h2 id="facts-title">Your account, your Rivets.</h2>
-    <p class="app-band-lead">Riveting runs the AI you already pay for, and keeps it to its own corner.</p>
+  <section class="band app-modes rv-computer" id="computer" aria-labelledby="computer-title">
+    <div class="rv-band-head">
+      <figure class="rv-scene-wrap rv-band-scene" set:html={sceneSvg("computer")} />
+      <div>
+        <h2 id="computer-title">A computer of its own.</h2>
+        <p class="app-band-lead">Turn one on and a Rivet works on a Linux computer of its own, here on yours. You choose which of its tools it gets.</p>
+      </div>
+    </div>
     <ul class="app-facts">
       {
-        facts.map((fact) => (
+        computer.map((fact, i) => (
           <li>
-            <Throwback name={fact.icon} />
+            <Rivet pose="face" color={pointColors[i]} class="rv-fact" />
             <h3>{fact.title}</h3>
             <p>{fact.text}</p>
           </li>
@@ -151,45 +241,80 @@ const hero = rows[0] ?? null;
     </ul>
   </section>
 
-  {
-    looks.length > 0 && (
-      <section class="band band-colors app-themes" aria-labelledby="looks-title">
-        <h2 id="looks-title">Modern or Retro, light or dark.</h2>
-        <p class="app-band-lead">Colors, fonts and the look come from the desktop, the same way as the other Rivet apps.</p>
-        <ul class={`app-grid app-grid-${Math.min(looks.length, 4)}`}>
-          {looks.map((look) => (
+  <section class="band band-apps app-rows rv-rows rv-providers" id="providers" aria-labelledby="providers-title">
+    <ul class="showcase">
+      <li class="show-row">
+        <figure class="rv-scene-wrap" set:html={sceneSvg("providers")} />
+        <div class="show-copy">
+          <h2 class="app-row-title" id="providers-title">Your providers, your sign-in.</h2>
+          <span class="card-summary">Rivets answer through the AI you already use. Nothing goes through Rivetsoft.</span>
+          <ul class="show-points rv-points">
+            {
+              providers.map((provider, i) => (
+                <li>
+                  <Rivet pose="face" color={pointColors[i]} class="rv-bullet" />
+                  <span><strong>{provider.name}.</strong> {provider.text}</span>
+                </li>
+              ))
+            }
             <li>
-              <a href={screenshot(look.shot).src}>
-                <Screenshot img={screenshot(look.shot)} alt={look.alt} sizes={shotSizes.grid} />
-              </a>
-              <h3>{look.name}</h3>
+              <Rivet pose="face" color="green" class="rv-bullet" />
+              <span>Each kept apart from your own MCP servers, plugins, hooks and memory</span>
             </li>
-          ))}
-        </ul>
-      </section>
-    )
-  }
+          </ul>
+        </div>
+      </li>
+    </ul>
+  </section>
 
-  <section class="band band-apps app-download" id="download" aria-labelledby="download-title">
-    <div class="app-download-copy">
-      <h2 id="download-title">Coming soon.</h2>
-      <p class="app-band-lead">
-        Riveting isn't released yet. It's early alpha: integrations are still to come, and Rivets on
-        Rivet Cloud don't have a computer of their own yet.
-      </p>
-      <p class="app-download-more">
-        <a href={url("cloud/riveting/")}>Riveting on Rivet Cloud</a>
-        <a href={`${rivetingReadme.replace("/tree/", "/blob/")}/CHANGELOG.md`}>Changelog</a>
-        <a href={featureRequestFor({ name: "Riveting" })}>Request a Feature</a>
-      </p>
-      <p class="app-download-small">To try it early, build it from source with Rust. The <a href={rivetingReadme}>README</a> says how.</p>
-    </div>
-    <div class="app-download-rivet" role="img" aria-label="Rivet, the mascot, in pixels." set:html={art} />
+  <section class="band band-apps app-rows rv-rows rv-cloud" id="cloud" aria-labelledby="cloud-title">
+    <ul class="showcase">
+      <li class="show-row rv-flip">
+        <figure class="rv-scene-wrap" set:html={sceneSvg("phone")} />
+        <div class="show-copy">
+          <h2 class="app-row-title" id="cloud-title">From your phone, on Rivet Cloud.</h2>
+          <span class="card-summary">Riveting needs no server. If you run your own Rivet Cloud, move your Rivets there and they keep working while your laptop sleeps.</span>
+          <p class="rv-more"><a href={url("cloud/riveting/")}>Riveting on Rivet Cloud →</a></p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="band band-apps rv-pricing" id="pricing" aria-labelledby="pricing-title">
+    <h2 id="pricing-title">Pricing.</h2>
+    <p class="app-band-lead">It's free. We checked twice. The only bill comes from whichever AI company you already pay, and we never see a cent of it.</p>
+    <p class="rv-pricing-status"><span class="badge badge-soon">Early alpha</span> No download yet, so for now you build it from source. Character building.</p>
+    <ul class="rv-plans">
+      {
+        plans.map((plan) => (
+          <li class:list={["rv-plan", "rv-plan-" + plan.color, plan.ribbon && "rv-plan-main"]}>
+            {plan.ribbon && <span class="rv-plan-ribbon">{plan.ribbon}</span>}
+            <div class="rv-plan-head">
+              <Rivet pose={plan.pose} color={plan.color} />
+              <h3>{plan.name}</h3>
+            </div>
+            <p class="rv-plan-price">
+              <strong>{plan.price}</strong>
+              <span>{plan.per}</span>
+            </p>
+            <ul class="rv-plan-points">
+              {plan.points.map((point) => <li>{point}</li>)}
+            </ul>
+            <a class:list={["btn", plan.ribbon ? "btn-primary" : "btn-secondary"]} href={plan.cta.href}>{plan.cta.label}</a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="app-download-more rv-pricing-more">
+      <a href={rivetingReadme}>Riveting on GitHub</a>
+      <a href={rivetingReadme.replace("/tree/", "/blob/") + "/CHANGELOG.md"}>Changelog</a>
+      <a href={featureRequestFor({ name: "Riveting" })}>Request a Feature</a>
+    </p>
   </section>
 </Base>
 
 <style is:global>
-  .band-page-riveting {
+  .band.band-page.band-page-riveting {
     background:
       linear-gradient(#f7eef3, #f7eef3) 0 0 / 100% calc(100% - 4px) no-repeat,
       linear-gradient(transparent 50%, var(--bg) 50%);
@@ -206,27 +331,285 @@ const hero = rows[0] ?? null;
   }
   .band-page.band-page-riveting .cta-copy h1 {
     color: #24121b;
-    text-shadow: 4px 4px 0 #e07aab;
+    text-shadow: none;
   }
   .band-page.band-page-riveting .cta-copy p,
-  .band-page.band-page-riveting .cloud-early a {
+  .band-page.band-page-riveting .cloud-early a,
+  .band-page.band-page-riveting .rv-roll {
     color: #24121b;
   }
-  .riveting-facts .throwback {
-    padding: 0.4rem;
+
+  /* The hero: a Rivet waving from the top corner of the window, another at its laptop below. */
+  .rv-hero-art {
+    position: relative;
+    padding: 2.5rem 0.5rem 2rem;
+  }
+  .rv-hero-art picture {
+    display: block;
+  }
+  .rv-hero-art .rv {
+    position: absolute;
+    width: clamp(5rem, 13vw, 9rem);
+    height: auto;
+    pointer-events: none;
+  }
+  .rv-hero-wave {
+    top: -0.5rem;
+    left: -0.5rem;
+  }
+  .rv-hero-typing {
+    right: -0.25rem;
+    bottom: -1rem;
+  }
+
+  .rv-roll {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.9rem;
+    margin: 1.25rem 0 0;
+    padding: 0;
+  }
+  .rv-roll li {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .rv-roll .rv {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  /* The sample team: a card each, in the Rivet's color, on a hard shadow like the site's stickers. */
+  .rv-team {
+    padding-top: 3.5rem;
+  }
+  .rv-cards {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+  }
+  .rv-card {
+    margin: 0;
+    max-width: none;
+    padding: 0.75rem 1rem 1.1rem;
     border: 2px solid #24121b;
-    box-shadow: 3px 3px 0 var(--shadow-hard);
+    border-radius: var(--radius-card);
+    background: var(--bg-raised);
+    box-shadow: 5px 5px 0 var(--shadow-hard);
+    text-align: center;
   }
-  .riveting-facts li:nth-child(4n + 1) .throwback {
-    background: #e07aab;
+  .rv-card .rv {
+    width: clamp(5.5rem, 22vw, 7.5rem);
+    height: auto;
+    margin: 0 auto 0.25rem;
   }
-  .riveting-facts li:nth-child(4n + 2) .throwback {
+  .rv-card h3 {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+  .rv-card-title {
+    margin: 0;
+    font-weight: 600;
+    color: var(--secondary);
+  }
+  .rv-card-soul {
+    margin: 0.5rem 0 0;
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+  .rv-card-pink { border-top: 8px solid #ec8fbb; }
+  .rv-card-yellow { border-top: 8px solid #fff270; }
+  .rv-card-blue { border-top: 8px solid #6fb3de; }
+  .rv-card-green { border-top: 8px solid #3ecf9a; }
+
+  /* The scenes' bands: the site's own sparse Memphis shapes over the apps band's pink. */
+  .band.band-apps.rv-rows {
+    background:
+      url("/cloud/memphis-sparse.svg") 0 0 / 34rem auto,
+      color-mix(in srgb, var(--accent) 7%, var(--bg));
+  }
+
+  /* The words sit on a plain panel, as on the Rivet Cloud pages, so the shapes never run under them. */
+  .rv-rows .show-copy {
+    position: relative;
+    padding: clamp(1.1rem, 2.5vw, 1.75rem);
+    border: 3px solid #24121b;
+    border-radius: var(--radius-card);
+    background: var(--bg);
+    box-shadow: 8px 8px 0 var(--shadow-hard);
+  }
+
+  /* Each feature is a drawn scene (src/rivets/scenes.ts) with its Rivets inside it. */
+  .rv-scene-wrap {
+    margin: 0;
+    padding: 0 0.5rem 0.5rem 0;
+  }
+  .show-row:nth-child(even) .rv-scene-wrap {
+    order: 2;
+  }
+  @media (max-width: 799px) {
+    .show-row:nth-child(even) .rv-scene-wrap {
+      order: 0;
+    }
+  }
+  .rv-points .rv-bullet {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+  .rv-points li:nth-child(even) .rv-bullet {
+    transform: rotate(5deg);
+  }
+  .rv-points li:nth-child(odd) .rv-bullet {
+    transform: rotate(-5deg);
+  }
+
+  /* The computer band: a Rivet pointing at its screen beside the heading. */
+  .rv-band-head {
+    display: grid;
+    gap: 0.5rem 2rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  .rv-band-head h2 {
+    margin-top: 0;
+  }
+  /* From the memory row on, the scenes keep alternating sides: the computer's on the right, the
+     providers' on the left, the phone's on the right. */
+  @media (min-width: 800px) {
+    .rv-band-head {
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 0.5rem 3rem;
+    }
+    .rv-band-head .rv-band-scene {
+      order: 2;
+    }
+    .show-row.rv-flip {
+      grid-template-columns: 0.8fr 1.35fr;
+    }
+    .show-row.rv-flip .rv-scene-wrap {
+      order: 2;
+    }
+  }
+  .rv-fact {
+    width: 3.2rem;
+    height: 3.2rem;
+  }
+  .rv-more {
+    margin: 1rem 0 0;
+    font-weight: 600;
+  }
+
+  /* Pricing: three cards like any pricing table, where two of the prices are nothing. */
+  .rv-pricing > h2 {
+    margin-top: 0;
+  }
+  .rv-pricing-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: -1rem 0 2.25rem;
+    color: var(--muted);
+  }
+  .rv-plans {
+    list-style: none;
+    display: grid;
+    gap: 2rem 1.75rem;
+    margin: 0;
+    padding: 0;
+    align-items: stretch;
+  }
+  @media (min-width: 900px) {
+    .rv-plans {
+      grid-template-columns: 1.15fr 1fr 1fr;
+    }
+  }
+  .rv-plan {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: 0;
+    max-width: none;
+    padding: 1.25rem 1.4rem 1.5rem;
+    border: 3px solid #24121b;
+    border-radius: var(--radius-card);
+    background: var(--bg);
+    box-shadow: 8px 8px 0 var(--shadow-hard);
+  }
+  .rv-plan-pink { border-top: 12px solid #ec8fbb; }
+  .rv-plan-blue { border-top: 12px solid #6fb3de; }
+  .rv-plan-yellow { border-top: 12px solid #fff270; }
+  .rv-plan-main {
+    border-color: #24121b;
+    border-top-color: #d53f8c;
+  }
+  .rv-plan-ribbon {
+    position: absolute;
+    top: -1.1rem;
+    right: 1rem;
+    padding: 0.2rem 0.7rem;
+    border: 2px solid #24121b;
     background: #fff270;
+    color: #24121b;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transform: rotate(3deg);
+    box-shadow: 3px 3px 0 #24121b;
   }
-  .riveting-facts li:nth-child(4n + 3) .throwback {
-    background: #6aa8d4;
+  .rv-plan-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
   }
-  .riveting-facts li:nth-child(4n + 4) .throwback {
-    background: #3ecf9a;
+  .rv-plan-head .rv {
+    width: 5.5rem;
+    height: auto;
+    flex: none;
+  }
+  .rv-plan-head h3 {
+    margin: 0;
+    font-size: 1.35rem;
+  }
+  .rv-plan-price {
+    display: grid;
+    margin: 0;
+  }
+  .rv-plan-price strong {
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+  .rv-plan-yellow .rv-plan-price strong {
+    font-size: clamp(1.6rem, 2.6vw, 2rem);
+    line-height: 1.5;
+  }
+  .rv-plan-price span {
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .rv-plan-points {
+    display: grid;
+    gap: 0.45rem;
+    margin: 0;
+    padding: 0 0 0 1.2rem;
+    flex: 1;
+  }
+  .rv-plan-points li {
+    margin: 0;
+    max-width: none;
+  }
+  .rv-plan .btn {
+    align-self: flex-start;
+  }
+  .rv-pricing-more {
+    margin: 2.25rem 0 0;
   }
 </style>

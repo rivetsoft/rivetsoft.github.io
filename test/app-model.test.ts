@@ -43,7 +43,7 @@ test("the Arch repository's packages are the twelve released apps, with no comin
 
 test("coming soon apps are listed, but get no page, menu link, download or install line", () => {
   const soon = apps.filter((app) => app.comingSoon).map((app) => app.slug);
-  assert.deepEqual(soon, ["longshot", "reader", "cinema", "greeter", "rivetctl"]);
+  assert.deepEqual(soon, ["longshot", "reader", "cinema", "riveting", "greeter", "rivetctl"]);
   for (const list of [pageApps, navApps, releaseApps, installApps]) {
     assert.ok(list.every((app) => !app.comingSoon));
   }
@@ -51,6 +51,15 @@ test("coming soon apps are listed, but get no page, menu link, download or insta
     assert.equal(statusFor(app, { prerelease: false }), "soon", `${app.slug} shows a release`);
     assert.ok(app.icon && app.homePoints?.length && app.homeShots?.length, `${app.slug} needs an icon, points and screenshots`);
   }
+});
+
+test("Riveting is listed with the apps, coming soon, and links to its own page with no app page of its own", () => {
+  const riveting = apps.find((app) => app.slug === "riveting");
+  assert.ok(riveting, "Riveting is listed");
+  assert.equal(riveting.category, "organize");
+  assert.equal(riveting.comingSoon, true);
+  assert.equal(riveting.page, "riveting/");
+  assert.ok(!pageApps.includes(riveting), "Riveting's page is its own, not an app page");
 });
 
 test("slugs are unique across every app, held ones included", () => {
