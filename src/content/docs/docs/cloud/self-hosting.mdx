@@ -49,7 +49,7 @@ Off unless you set them up. With them, each Rivet whose Computer you turn on get
 - **A user for computers and nothing else**, with the id the server runs as in its image, 10001, lingering so its Podman socket stays up.
 - **Memory and processors on top of the server's.** Each computer gets up to 2 GB of memory and two processors, and two run at once by default. They run outside the server's own limits, so with the defaults count up to 4 GB and four processors more against the machine. `RIVET_CLOUD_COMPUTER_MEMORY_MB`, `RIVET_CLOUD_COMPUTER_CPUS` and `RIVET_CLOUD_COMPUTERS_RUNNING` change them.
 - **Disk.** A computer stops after 10 minutes with nothing to do, and a stopped one takes only disk, for its home folder.
-- **The computer image.** `ghcr.io/rivetsoft/rivet-computer`, Debian with the Rivet apps, built for amd64 and arm64. The server fetches it when it starts.
+- **The computer image.** `ghcr.io/rivetsoft/rivet-computer`, Debian with the Rivet apps, built for amd64 and arm64. It's about 500 to 700 MB to download, depending on its version, and the server fetches it when it starts.
 - **Linux 7.1 or later**, for the wall around providers to cover the Podman socket too. On an older kernel it covers files but not sockets, and the log says so at start.
 
 The steps are in the README's [Computers for Rivets](https://github.com/rivetsoft/apps/tree/main/apps/rivet-cloud#computers-for-rivets).
