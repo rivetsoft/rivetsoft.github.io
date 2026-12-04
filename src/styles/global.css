@@ -196,6 +196,13 @@ main.column {
   padding-bottom: 3.5rem;
 }
 
+/* A page with a hub's menu runs the menu from edge to edge; its words keep their own column. */
+main.column:has(> .hub-nav) {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}
+
 main.column:has(.band) {
   width: 100%;
   max-width: none;
@@ -647,44 +654,167 @@ main.column:has(.band) {
   max-width: none;
 }
 
-.fact-icon {
-  width: 2rem;
-  height: 2rem;
-  display: grid;
-  place-items: center;
-  border-radius: var(--radius-card);
-  color: var(--secondary);
-  background: var(--chip);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent-2) 50%, transparent);
+/* The features as a bento of outlined tiles, each with its own pixel picture. The wallpaper
+   feature has the big tile, with a small demo of a wallpaper handing its colors to a window, and
+   "Together or apart" a wide one; on a phone they stack in order. */
+.facts {
+  --fact-card: #f7f2f4;
+  grid-auto-flow: dense;
+}
+:root[data-theme="dark"] .facts {
+  --fact-card: #34222c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .facts {
+    --fact-card: #34222c;
+  }
 }
 
-.fact-icon.pink {
-  color: var(--press);
-  background: var(--code);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 55%, transparent);
+/* On the dark tiles the pictures' ink outlines would vanish, so each sits on a small paper chip. */
+:root[data-theme="dark"] .fact-art {
+  padding: 4px;
+  background: #e9dee5;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .fact-art {
+    padding: 4px;
+    background: #e9dee5;
+  }
 }
 
-.fact-icon.yellow {
-  color: #24121b;
-  background: var(--accent-3);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent-3) 75%, transparent);
+.facts li {
+  padding: 1.25rem;
+  border: 3px solid var(--shadow-hard);
+  background: var(--fact-card);
+  box-shadow: 5px 5px 0 var(--shadow-hard);
 }
 
-.fact-icon.mint {
-  color: #24121b;
-  background: var(--rivet-quaternary);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--rivet-quaternary) 60%, transparent);
+.facts li[data-feature="theme"] {
+  background: linear-gradient(#8ad4f6, #8ad4f6) 0 0 / 100% 0.6rem no-repeat, var(--fact-card);
 }
 
-.fact-icon svg {
-  width: 1.15rem;
-  height: 1.15rem;
+.fact-art {
   display: block;
+  width: 40px;
+  height: 40px;
+  image-rendering: pixelated;
+}
+
+li[data-feature="theme"] .fact-art,
+li[data-feature="together"] .fact-art {
+  width: 64px;
+  height: 64px;
+}
+
+.fact-demo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  align-items: end;
+  margin-top: 1rem;
+  animation: fact-demo 9s steps(1) infinite;
+}
+
+.fact-demo-wall {
+  grid-row: span 2;
+  height: 11rem;
+  border: 3px solid var(--shadow-hard);
+  background: linear-gradient(var(--w1) 0 35%, var(--w2) 35% 60%, var(--w3) 60%);
+}
+
+.fact-demo-win {
+  display: grid;
+  gap: 4px;
+  width: 7rem;
+  padding: 0 0 6px;
+  border: 3px solid var(--shadow-hard);
+  background: var(--fact-card);
+}
+
+.fact-demo-win i {
+  display: block;
+  height: 4px;
+  margin: 0 6px;
+  background: var(--w3);
+}
+
+.fact-demo-win i:first-child {
+  height: 0.75rem;
+  margin: 0;
+  background: var(--w1);
+}
+
+.fact-demo-win i:last-child {
+  width: 50%;
+  background: var(--w2);
+}
+
+.fact-demo-swatches {
+  display: flex;
+  gap: 4px;
+}
+
+.fact-demo-swatches i {
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 2px solid var(--shadow-hard);
+  background: var(--w1);
+}
+
+.fact-demo-swatches i:nth-child(2) {
+  background: var(--w2);
+}
+
+.fact-demo-swatches i:nth-child(3) {
+  background: var(--w3);
+}
+
+.fact-demo-swatches i:nth-child(4) {
+  background: var(--fact-card);
+}
+
+@property --w1 { syntax: "<color>"; inherits: true; initial-value: #ffb3c7; }
+@property --w2 { syntax: "<color>"; inherits: true; initial-value: #ffe1a0; }
+@property --w3 { syntax: "<color>"; inherits: true; initial-value: #e07aab; }
+
+@keyframes fact-demo {
+  0% { --w1: #ffb3c7; --w2: #ffe1a0; --w3: #e07aab; }
+  33% { --w1: #8ad4f6; --w2: #c8e8a0; --w3: #3d9ad3; }
+  66% { --w1: #c3a6ef; --w2: #f3c9a8; --w3: #7a4fb0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fact-demo {
+    animation: none;
+  }
+}
+
+@media (min-width: 800px) {
+  .facts li[data-feature="theme"],
+  .facts li[data-feature="together"] {
+    grid-column: span 2;
+  }
+
+  .facts li[data-feature="together"] {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    column-gap: 1.25rem;
+  }
+
+  .facts li[data-feature="together"] .fact-art {
+    grid-row: span 2;
+  }
+}
+
+@media (min-width: 1100px) {
+  .facts li[data-feature="theme"] {
+    grid-row: span 2;
+  }
 }
 
 .facts h3 {
   font-size: 1.05rem;
-  margin: 1.15rem 0 0.7rem;
+  margin: 0.75rem 0 0.7rem;
 }
 
 .facts p {
@@ -1756,6 +1886,221 @@ a {
   }
 }
 
+/* The home page's desktop and apps, at a glance: a head with the hub's button, a few picks with a
+   small screenshot each, and (for the apps) every app's icon and name by group. The full sections
+   are on the hubs' pages. */
+.band-desktop.home-hub {
+  padding-bottom: 2.5rem;
+}
+
+.band-apps.home-hub {
+  padding-top: 3rem;
+  padding-bottom: 4.5rem;
+}
+
+.home-hub-head {
+  display: grid;
+  gap: 0.85rem 2rem;
+  align-items: end;
+}
+
+.home-hub-head h2 {
+  margin: 0;
+  font-size: clamp(2.15rem, 4.4vw, 3.2rem);
+}
+
+.home-hub-head p {
+  max-width: 44rem;
+  margin: 0;
+}
+
+.home-hub-head .btn {
+  justify-self: start;
+}
+
+@media (min-width: 800px) {
+  .home-hub-head {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .home-hub-head h2,
+  .home-hub-head p {
+    grid-column: 1;
+  }
+  .home-hub-head .btn {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: end;
+  }
+}
+
+.home-picks {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 700px) {
+  .home-picks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .home-picks-desktop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.home-picks > li {
+  display: flex;
+  margin: 0;
+}
+
+.home-pick {
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
+  width: 100%;
+  padding: 0.7rem 0.7rem 0.9rem;
+  border: 2px solid #24121b;
+  background: var(--bg-raised);
+  box-shadow: 5px 5px 0 var(--shadow-hard);
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.home-pick:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 6px 6px 0 var(--shadow-hard);
+}
+
+.home-pick:focus-visible,
+.home-shelf a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.home-pick-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top left;
+  border: 1.5px solid #24121b;
+  background: var(--code);
+}
+
+.home-picks-desktop .home-pick-shot {
+  aspect-ratio: 21 / 9;
+}
+
+.home-pick-name {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 0.3rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.home-pick-name img {
+  width: 2rem;
+  height: 2rem;
+}
+
+.home-pick-line {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.home-shelf {
+  display: grid;
+  gap: 1.75rem 2rem;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 700px) {
+  .home-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .home-shelf {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.home-shelf-group h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+}
+
+.home-shelf-group h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--fg);
+}
+
+.home-shelf-group h3 .throwback {
+  flex: none;
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.home-shelf-group ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-shelf-group li {
+  margin: 0;
+}
+
+.home-shelf-app {
+  display: grid;
+  justify-items: center;
+  gap: 0.3rem;
+  padding: 0.45rem 0.15rem;
+  color: var(--fg);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+a.home-shelf-app:hover img {
+  transform: translateY(-2px) rotate(-3deg);
+}
+
+.home-shelf-app img,
+.home-shelf-blank {
+  width: 3rem;
+  height: 3rem;
+}
+
+.home-shelf-app .badge {
+  font-size: 0.65rem;
+}
+
+.home-shelf-app.is-soon img {
+  opacity: 0.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.home-shelf-app:hover img,
+  .home-pick:hover {
+    transform: none;
+  }
+}
+
 /* The desktop: Rivet Shell and Softcore as a pair of stickers. The band is the flat colour the
    wave above ends in, and the Apps band's texture fades in below it, so the two read as one sheet. */
 .band-desktop {
@@ -2066,27 +2411,6 @@ a {
   }
 }
 
-/* The Apps filter: a chip per group. It appears only when the page's script can run it. */
-.app-filter {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.65rem;
-  margin: 1.6rem 0 0;
-}
-
-.app-filter[hidden],
-.app-group[hidden] {
-  display: none;
-}
-
-.app-filter-label {
-  margin-right: 0.2rem;
-  font-family: "Space Mono", ui-monospace, monospace;
-  font-size: 0.85rem;
-  font-weight: 700;
-}
-
 .chip {
   display: inline-flex;
   align-items: center;
@@ -2122,10 +2446,6 @@ a {
 }
 
 @media (max-width: 479px) {
-  .app-filter {
-    gap: 0.55rem;
-  }
-
   .chip {
     padding: 0.35rem 0.6rem;
     font-size: 0.78rem;

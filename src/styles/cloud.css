@@ -64,35 +64,19 @@
   background: none;
 }
 
-/* The /cloud/ hero: Rivet floating on the cloud. The page's script leans its layers toward the
-   pointer; on a touch screen Rivet sways in place instead, and with reduced motion nothing moves. */
-.cloud-hero-art svg {
+/* The /cloud/ hero: Rivet's house on its floating island, pixel art drawn at 1x and shown at 3x.
+   On desktop the art takes the wider column. */
+.band-page-art .cloud-hero-art img {
   display: block;
-  width: min(100%, 30rem);
+  width: min(100%, 744px);
   height: auto;
   margin-inline: auto;
+  image-rendering: pixelated;
 }
-.cloud-hero-art .hero-layer {
-  will-change: transform;
-}
-@media (hover: none), (pointer: coarse), (max-width: 719px) {
-  .cloud-hero-art .hero-rivet {
-    transform-box: fill-box;
-    transform-origin: 50% 100%;
-    animation: cloud-hero-sway 5s ease-in-out infinite alternate;
-  }
-}
-@keyframes cloud-hero-sway {
-  from {
-    transform: rotate(-1.5deg);
-  }
-  to {
-    transform: rotate(1.5deg);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .cloud-hero-art .hero-rivet {
-    animation: none;
+@media (min-width: 800px) {
+  .band-page:has(.cloud-hero-art) .cta-layout {
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    gap: 2rem;
   }
 }
 
@@ -253,6 +237,20 @@
 }
 .cloud-soon-band h2 {
   color: #24121b;
+}
+/* On a light page the site footer under that band takes the buildings' own fill, from the top of its
+   gap down, so the city rises out of it with no seam. The dark footer is left as it is. */
+:root[data-theme="light"] body:has(.cloud-soon-band) .rivet-footer {
+  margin-top: 0;
+  padding-top: 4rem;
+  background: #efe8ec;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) body:has(.cloud-soon-band) .rivet-footer {
+    margin-top: 0;
+    padding-top: 4rem;
+    background: #efe8ec;
+  }
 }
 .cloud-soon-card {
   box-sizing: border-box;

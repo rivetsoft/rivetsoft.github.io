@@ -1,0 +1,102 @@
+---
+// The Desktop hub's landing: Rivet Shell and Softcore side by side, the login screen that's coming,
+// and the shell's plugins, as the home page used to show the desktop.
+import { Image } from "astro:assets";
+import Hub from "../../layouts/Hub.astro";
+import PageBand from "../../components/PageBand.astro";
+import AppCard from "../../components/AppCard.astro";
+import Lightbox from "../../components/Lightbox.astro";
+import Throwback from "../../components/Throwback.astro";
+import { apps, appBySlug } from "../../data/apps";
+import { releaseFor, releasesLink } from "../../data/releases";
+import { officialPlugins, sharedPlugins } from "../../data/plugins";
+import { url } from "../../paths";
+import { breadcrumb, siteRoot } from "../../seo";
+import heroDesktop from "../../assets/hero/hero-desktop.jpg";
+
+const pair = [
+  { app: appBySlug("shell"), role: "The shell", docs: "docs/shell/" },
+  { app: appBySlug("softcore"), role: "The compositor", docs: "docs/softcore/" },
+].map((item) => ({ ...item, release: releaseFor(item.app.slug) }));
+const soon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
+const pluginCount = officialPlugins.length + sharedPlugins.length;
+const description = "Rivet Shell draws the panel, dock, launcher and wallpaper. Softcore places your windows on a strip you scroll through. Each one works without the other.";
+---
+
+<Hub title="Desktop" description={description} hub="desktop" page="desktop/" jsonLd={[breadcrumb([{ name: "Rivetsoft", url: siteRoot }, { name: "Desktop", url: new URL("desktop/", siteRoot).href }])]}>
+  <PageBand>
+    <p class="app-kicker">
+      <img src={url("rivet-shell.svg")} width="40" height="40" alt="" />
+    </p>
+    <h1>Desktop</h1>
+    <p class="band-page-lead">
+      Rivet Shell draws the panel, dock, launcher and wallpaper. Softcore places your windows on a strip you scroll through.
+    </p>
+    <p>They're made for each other, and each one works without the other.</p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Getting Started →</a>
+      <a class="btn btn-secondary" href={url("docs/shell/")}>Docs</a>
+    </div>
+    <div slot="art" class="hub-desktop-shot">
+      <Image
+        src={heroDesktop}
+        alt="Rivet Shell over a wallpaper of Rivet at dusk"
+        widths={[640, 960, 1280]}
+        sizes="(min-width: 800px) 50vw, 100vw"
+        loading="eager"
+      />
+    </div>
+  </PageBand>
+
+  <section class="band band-desktop hub-desktop" aria-label="Rivet Shell and Softcore">
+    <ul class="desktop-pair">
+      {
+        pair.map(({ app, role, docs, release }) => (
+          <li>
+            <AppCard
+              app={app}
+              release={release}
+              heading="h2"
+              role={role}
+              lead
+              links={[
+                { href: url(docs), label: "Docs", vh: "for " + app.name },
+                ...(release ? [{ href: releasesLink(app.slug), label: "Download", vh: "for " + app.name }] : []),
+              ]}
+            />
+          </li>
+        ))
+      }
+    </ul>
+    {
+      soon.length > 0 && (
+        <ul class="app-cards desktop-soon">
+          {soon.map((app) => (
+            <li>
+              <AppCard app={app} release={releaseFor(app.slug)} heading="h2" role="The login screen" />
+            </li>
+          ))}
+          <li>
+            <article class="app-card hub-plugins">
+              <div class="app-card-body">
+                <Throwback name="pager" />
+                <p class="app-card-role">For Rivet Shell</p>
+                <h2 class="app-card-name"><a href={url("plugins/")}>Plugins</a></h2>
+                <p class="app-card-line">
+                  A plugin adds an item to a Rivet Shell panel, and can add entries to the launcher. {pluginCount} are listed so far.
+                </p>
+                <p class="app-card-actions">
+                  <a class="show-more" href={url("plugins/")}>
+                    See the Plugins <svg class="show-arrow" viewBox="0 0 24 16" aria-hidden="true"><path d="M1 8h20M14 1.5 21.5 8 14 14.5" /></svg>
+                  </a>
+                </p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      )
+    }
+    <p class="hub-across">Files, Notes, Edit and the rest have a page of their own: <a href={url("apps/")}>Apps</a>.</p>
+  </section>
+  <Lightbox />
+</Hub>

@@ -11,12 +11,69 @@ Rivet Cloud runs as one Docker image on a server you run: a VPS, a box at home o
 Rivet Cloud isn't generally available. The only image is `ghcr.io/rivetsoft/rivet-cloud:edge`, which GitHub builds from the main branch of [rivetsoft/apps](https://github.com/rivetsoft/apps). It can change from one build to the next, and it comes with no promise of support. Report what you find in the [issues](https://github.com/rivetsoft/apps/issues).
 </Aside>
 
-## What it needs
+## Before you start
 
-- **Docker**, with Compose, or a Coolify host.
-- **Memory.** The server is held to 2 GB of memory and two processors by default. Each Rivet's provider (`claude`, `codex` or `grok`) takes a few hundred MB while it's open, so 2 GB fits a few Rivets answering at once. Set `RIVET_CLOUD_MEMORY` (such as `4G`) and `RIVET_CLOUD_CPUS` to change it.
-- **Disk.** The providers take about 1 GB together once installed, plus whatever you keep.
-- **HTTPS**, for your phone and your other computers. Coolify adds it for you. On a box at home, `tailscale serve` works; on a server with a domain, Caddy does.
+- **A server you run**: a VPS, a box at home or a Coolify host, with a 64-bit x86 (amd64) or 64-bit ARM (arm64) processor. Rivetsoft doesn't host Rivet Cloud for anyone.
+- **Docker with Compose**, or a Coolify host.
+- **A way to serve HTTPS**: Coolify's proxy, Caddy on a server with a domain, or `tailscale serve` on a box at home.
+- **2 GB of memory and two processors** the server may use, and room on the disk for its data.
+- **A secret key** of 16 characters or more, kept outside the data folder. Coolify makes one for you.
+- **Your own Claude, ChatGPT or xAI account**, if your Rivets will run on the server.
+- **A Boat account**, if your Rivets will have computers at Boat.
+- **Podman and its init program, catatonit**, if your Rivets will have computers on this server. Most distributions package catatonit with Podman or beside it.
+
+[System requirements](#system-requirements) has the details, and what computers for Rivets add.
+
+## System requirements
+
+### The server
+
+- **Processor.** The image is built for amd64 and arm64.
+- **Linux 5.13 or later with Landlock on.** The image is Debian, so it runs on the host's Linux kernel. Rivet Cloud uses Landlock to wall each Rivet's provider off from the rest of the server's data, other people's included. In a container, the seccomp profile must allow Landlock too. Without it, the log warns at start and the owner's line on Home says **Not walled off**. Set `RIVET_CLOUD_REQUIRE_CONFINEMENT=1` to keep providers from starting until the server can wall them off.
+- **Memory and processors.** `compose.yaml` holds the server to 2 GB of memory and two processors, so it can't crowd out what else runs on the host. That's sized for a few Rivets answering at once, because the memory that matters is what their providers use while a Rivet is working. The server itself is small: in one measurement of the published image on amd64, it used about 12 MB of memory and next to no processor time at idle, with no Rivets or with three idle ones. Set `RIVET_CLOUD_MEMORY` (such as `4G`) and `RIVET_CLOUD_CPUS` to change it.
+- **Disk.** Everything is in one volume, `rivet-cloud-data` (`/data` in the container): each person's data as plain files, the server's database, and a copy of the database from before each upgrade. Give it room for what you'll keep: in the same measurement, the image was 198 MB to download, and a new data volume with an owner and three Rivets was under 1 MB. A file sent to a Rivet can be up to 25 MB; `RIVET_CLOUD_ATTACHMENT_MB` changes that.
+- **Ports.** The server listens on port 8080 in its container. `compose.local.yaml` publishes it on `127.0.0.1` only, and Coolify's proxy reaches the container directly, so other devices reach it only through your HTTPS proxy. `RIVET_CLOUD_PORT` picks another port on the host.
+- **Behind a proxy.** `compose.yaml` sets `RIVET_CLOUD_TRUSTED_PROXIES=1`, so a wrong pairing code locks out the client's address and not the proxy's. With a second proxy in front, such as Cloudflare, set it to 2.
+- **The secret key.** `RIVET_CLOUD_SECRET_KEY` encrypts the keys integrations use. Without it, integrations that need a key can't be added. Keep it the same: a new key can't open the keys already kept.
+- **Going out to the internet.** The server pulls its image from `ghcr.io`, fetches providers from the npm registry when you install them, and sends notifications through each phone's browser push service (Apple's, Google's or Mozilla's).
+
+### Rivets on the server
+
+- **Providers.** None is in the image. You install Claude, Codex or Grok from **Preferences → Providers**, and the server keeps them in the data volume. All three take about 1 GB of disk together.
+- **Memory.** Each provider takes a few hundred MB while it's open, which is why the server gets 2 GB. For more Rivets answering at once, raise `RIVET_CLOUD_MEMORY`.
+- **Accounts.** Each provider signs in with your own Claude, ChatGPT or xAI account. A Rivet's messages go to that provider.
+
+### Computers for Rivets
+
+Off unless you set them up. With them, each Rivet whose Computer you turn on gets a Linux computer of its own. The owner chooses where they run in **Preferences → Computers**: at Boat, or on this server.
+
+#### At Boat (recommended)
+
+Boat is the one we recommend, because a computer there takes none of the server's memory or processors. Rivetsoft doesn't host computers: [Boat](https://boat.dev) runs them in your own account, on your own key, and bills you directly.
+
+- **A Boat account.** Plans start at $20 a month, and a running computer is billed by the second. Each Rivet's computer is a virtual machine in Boat's data centers in Germany, Finland or France.
+- **A Boat key**, made with Boat's command and added once under **Preferences → Computers**. The server checks it with Boat, keeps it encrypted with `RIVET_CLOUD_SECRET_KEY`, and never gives it to a Rivet. Without the secret key, the server can't keep a Boat key.
+- **Limits.** Four computers run at Boat at once by default, at Boat's small size; `RIVET_CLOUD_BOAT_RUNNING` and `RIVET_CLOUD_BOAT_SIZE` change them. A computer at Boat stops after an hour unused.
+- **Boat's 14 days.** Boat may remove a computer unused for 14 days, with its files. With **Keep unused computers** on, as it is unless you turn it off, the server wakes each one for about a minute every 10 days, which Boat bills for.
+
+The steps are in the README's [At Boat](https://github.com/rivetsoft/apps/tree/main/apps/rivet-cloud#at-boat).
+
+#### On this server
+
+- **A rootless Podman** on the machine Rivet Cloud runs on, reached over its socket. Never give Rivet Cloud a Docker socket, or the socket of a Podman that runs as root: whoever reaches either is root on the machine. Rivet Cloud checks, and gives Rivets no computers if it runs as root.
+- **Podman's init program, catatonit**, installed on the machine. Computers don't start without it. Most distributions package it with Podman or beside it.
+- **A user for computers and nothing else**, with the id the server runs as in its image, 10001, lingering so its Podman socket stays up.
+- **Memory and processors on top of the server's.** Each computer gets up to 2 GB of memory and two processors, and two run at once by default. They run outside the server's own limits, so with the defaults the machine needs up to 4 GB of memory and four processors free beyond the server's. On a smaller machine, lower `RIVET_CLOUD_COMPUTERS_RUNNING` or `RIVET_CLOUD_COMPUTER_MEMORY_MB`; `RIVET_CLOUD_COMPUTER_CPUS` sets the processors.
+- **Disk.** A computer stops after 10 minutes with nothing to do, and a stopped one takes only disk, for its home folder.
+- **The computer image.** `ghcr.io/rivetsoft/rivet-computer`, Debian with the Rivet apps, built for amd64 and arm64. It's about 500 to 700 MB to download, depending on its version, and the server fetches it when it starts.
+- **Linux 7.1 or later**, for the wall around providers to cover the Podman socket too. On an older kernel it covers files but not sockets, and the log says so at start.
+
+The steps for this server are in the README's [Computers for Rivets](https://github.com/rivetsoft/apps/tree/main/apps/rivet-cloud#computers-for-rivets).
+
+### On your devices
+
+- **The desktop apps don't need Rivet Cloud.** None connects to a server until you add one, and each app's sync stays off until you turn it on.
+- **A browser** for setup and the web app, and on your phone for the app at `/app/`. On iPhone, notifications work only for the app added to the home screen, and only when the server is on HTTPS.
 
 <Aside type="danger" title="Never build it on a busy server">
 The image is built for you, so nothing compiles on your server. Building Rivet Cloud from source compiles Rust: it needs about 4 GB of memory and takes many minutes, and on a server that runs anything else it can take down every site and service there until it ends. Build from source only on a computer of your own.
