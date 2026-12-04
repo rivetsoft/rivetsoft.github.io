@@ -231,7 +231,12 @@ const phone = cloudShot("blog/rivet-cloud-phone.jpg");
         ))
       }
     </ul>
-    <p class="rv-note">On Rivet Cloud, you can watch a Rivet's screen live from your browser, take it over and hand it back (early). Screenshot coming.</p>
+    <figure class="rv-computer-shot">
+      <a href={screenshot("riveting-computer-wide.png").src}>
+        <Screenshot img={screenshot("riveting-computer-wide.png")} alt="Nova's screen, watched live in a browser: Rivet Notes open on a Lisbon weekend note beside Chromium showing a trip plan, with Take Over at the top" sizes={shotSizes.page} />
+      </a>
+      <figcaption>On Rivet Cloud, you can watch a Rivet's screen live from your browser, take it over and hand it back (early).</figcaption>
+    </figure>
   </section>
 
   <section class="band band-apps app-rows rv-providers" id="providers" aria-labelledby="providers-title">
@@ -495,8 +500,21 @@ const phone = cloudShot("blog/rivet-cloud-phone.jpg");
     width: 3.2rem;
     height: 3.2rem;
   }
-  .rv-note {
-    margin: 2rem 0 0;
+  .rv-computer-shot {
+    max-width: 60rem;
+    margin: 2.5rem auto 0;
+  }
+  .rv-computer-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid #24121b;
+    border-radius: var(--radius-shot);
+    box-shadow: 6px 6px 0 var(--shadow-hard);
+  }
+  .rv-computer-shot figcaption {
+    margin: 1rem 0 0;
+    font: inherit;
     color: var(--muted);
   }
   .rv-more {
