@@ -6,7 +6,6 @@ import { cloudReadme } from "../../data/cloud";
 import { cloudWorks } from "../../data/cloud-works";
 import { featureRequestFor } from "../../data/apps";
 import { url } from "../../paths";
-import heroArt from "../../assets/cloud/scene-hero.svg?raw";
 import aiArt from "../../assets/cloud/scene-ai.svg?raw";
 import buildArt from "../../assets/cloud/scene-build.svg?raw";
 import retroArt from "../../assets/cloud/scene-retro.svg?raw";
@@ -40,56 +39,15 @@ const promises = [
       <a class="cta-quiet" href={url("blog/rivet-cloud-self-hosted/")}>Read the post</a>
     </div>
     <p class="cloud-early">Not released yet. Testers can set up the early build: <a href={url("cloud/self-hosting/")}>Self-hosting</a>.</p>
-    <div slot="art" class="cloud-hero-art" role="img" aria-label="Rivet, the mascot, floating just above the blue Rivet Cloud." set:html={heroArt} />
+    <div slot="art" class="cloud-hero-art">
+      <img
+        src={url("cloud/hero-house-door.png")}
+        width="744"
+        height="492"
+        alt="Rivet leaning out of the open door of a little house on a floating island, the server glowing behind him, a laptop and a phone tied to the house on clouds of their own."
+      />
+    </div>
   </PageBand>
-  <script is:inline>
-    // The hero's layers lean a few pixels toward the pointer, Rivet more than the cloud, and glide
-    // there. With no pointer over the page they bob gently instead. Nothing moves with reduced
-    // motion, on a phone (where the CSS sways Rivet in place instead), or while the art is off screen.
-    (function () {
-      var art = document.querySelector(".cloud-hero-art");
-      if (!art || !window.matchMedia) return;
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      if (!matchMedia("(min-width: 720px) and (hover: hover) and (pointer: fine)").matches) return;
-      var layers = Array.prototype.map.call(art.querySelectorAll(".hero-layer"), function (el) {
-        return { el: el, depth: Number(el.getAttribute("data-depth")) || 4 };
-      });
-      var aim = { x: 0, y: 0 };
-      var at = { x: 0, y: 0 };
-      var pointer = false;
-      var frame = 0;
-      var seen = true;
-      function clamp(v) {
-        return v < -1 ? -1 : v > 1 ? 1 : v;
-      }
-      function tick(t) {
-        if (!pointer) {
-          aim.x = Math.sin(t / 2400) * 0.25;
-          aim.y = Math.sin(t / 1600) * 0.6;
-        }
-        at.x += (aim.x - at.x) * 0.06;
-        at.y += (aim.y - at.y) * 0.06;
-        for (var i = 0; i < layers.length; i++) {
-          var l = layers[i];
-          l.el.style.transform = "translate(" + (at.x * l.depth).toFixed(2) + "px," + (at.y * l.depth).toFixed(2) + "px)";
-        }
-        frame = seen ? requestAnimationFrame(tick) : 0;
-      }
-      window.addEventListener("pointermove", function (e) {
-        var box = art.getBoundingClientRect();
-        pointer = true;
-        aim.x = clamp((e.clientX - (box.left + box.width / 2)) / (box.width * 1.5));
-        aim.y = clamp((e.clientY - (box.top + box.height / 2)) / (box.height * 1.5));
-      }, { passive: true });
-      document.documentElement.addEventListener("pointerleave", function () {
-        pointer = false;
-      });
-      new IntersectionObserver(function (entries) {
-        seen = entries[0].isIntersecting;
-        if (seen && !frame) frame = requestAnimationFrame(tick);
-      }).observe(art);
-    })();
-  </script>
 
   <section class="band app-modes cloud-section cloud-dots" id="yours" aria-labelledby="promise-title">
     <h2 id="promise-title">Yours, from end to end.</h2>
