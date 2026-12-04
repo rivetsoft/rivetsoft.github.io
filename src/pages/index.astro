@@ -225,11 +225,16 @@ import islandArt from "../assets/mascot/island.svg?raw";
                 );
                 return (
                   <li>
-                    {status === "soon" ? (
+                    {status === "soon" && !app.page ? (
                       <span class="home-shelf-app is-soon" title={app.name + ", coming soon"}>
                         {inner}
                         <span class="badge badge-soon">Soon</span>
                       </span>
+                    ) : status === "soon" ? (
+                      <a class="home-shelf-app is-soon" href={url(app.page!)} title={app.name + ", coming soon"}>
+                        {inner}
+                        <span class="badge badge-soon">Soon</span>
+                      </a>
                     ) : (
                       <a class="home-shelf-app" href={url(app.slug + "/")} title={app.name}>
                         {inner}
