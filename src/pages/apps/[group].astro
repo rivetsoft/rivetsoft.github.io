@@ -1,0 +1,77 @@
+---
+// One group of the Apps hub: its apps with room for their pictures.
+import Hub from "../../layouts/Hub.astro";
+import PageBand from "../../components/PageBand.astro";
+import AppCard from "../../components/AppCard.astro";
+import Lightbox from "../../components/Lightbox.astro";
+import Throwback from "../../components/Throwback.astro";
+import { appCategories, apps, byReleaseStatus, statusFor, type AppCategory } from "../../data/apps";
+import { releaseFor, releasesLink } from "../../data/releases";
+import { groupLines, groupPaths } from "../../data/hubs";
+import { url } from "../../paths";
+import { breadcrumb, siteRoot } from "../../seo";
+
+export function getStaticPaths() {
+  return appCategories.map((category) => ({
+    params: { group: groupPaths[category.id].replace(/^apps\//, "").replace(/\/$/, "") },
+    props: { id: category.id },
+  }));
+}
+
+interface Props {
+  id: AppCategory;
+}
+
+const { id } = Astro.props;
+const category = appCategories.find((item) => item.id === id)!;
+const path = groupPaths[id];
+const rows = byReleaseStatus(
+  apps
+    .filter((app) => !app.spotlight && app.category === id)
+    .map((app) => {
+      const release = releaseFor(app.slug);
+      return { app, release, status: statusFor(app, release) };
+    })
+);
+const names = rows.map((row) => row.app.name);
+const description = category.label + ": " + names.join(", ") + ". " + groupLines[id];
+---
+
+<Hub
+  title={category.label + " apps"}
+  description={description}
+  hub="apps"
+  page={path}
+  jsonLd={[breadcrumb([{ name: "Rivetsoft", url: siteRoot }, { name: "Apps", url: new URL("apps/", siteRoot).href }, { name: category.label, url: new URL(path, siteRoot).href }])]}
+>
+  <PageBand>
+    <p class="app-kicker hub-kicker">
+      <Throwback name={category.icon} />
+    </p>
+    <h1>{category.label}</h1>
+    <p class="band-page-lead">{groupLines[id]}</p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Getting Started →</a>
+      <a class="btn btn-secondary" href={url("apps/")}>All the Apps</a>
+    </div>
+    <ul slot="art" class="hub-icons" aria-hidden="true">
+      {rows.map(({ app }) => <li>{(app.icon ?? app.homeIcon) && <img src={url((app.icon ?? app.homeIcon)!)} width="96" height="96" alt="" />}</li>)}
+    </ul>
+  </PageBand>
+
+  <section class="band band-apps hub-apps" aria-label={category.label + " apps"}>
+    <ul class="app-cards hub-cards">
+      {rows.map(({ app, release, status }) => (
+        <li>
+          <AppCard
+            app={app}
+            release={release}
+            heading="h2"
+            links={status !== "soon" && release ? [{ href: releasesLink(app.slug), label: "Download", vh: "for " + app.name }] : []}
+          />
+        </li>
+      ))}
+    </ul>
+  </section>
+  <Lightbox />
+</Hub>

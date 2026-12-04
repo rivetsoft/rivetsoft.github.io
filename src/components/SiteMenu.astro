@@ -3,7 +3,7 @@
 // with Rivet Welcome to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
 // Rivet Cloud microsite, which Riveting's page belongs to), Releases,
 // Docs and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
-// Without JavaScript, Apps and Desktop are plain links to their home page sections. On a
+// Without JavaScript, Apps and Desktop are plain links to their hubs' pages. On a
 // phone, the menus open in place as sections of the Menu sheet.
 import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
 import { url } from "../paths";
@@ -21,8 +21,8 @@ const shell = appBySlug("shell");
 const softcore = appBySlug("softcore");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
 const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comingSoon);
-const inApps = groups.some((group) => group.apps.some((app) => app.slug === current)) || current === "welcome";
-const inDesktop = ["shell", "softcore", "plugins"].includes(current);
+const inApps = groups.some((group) => group.apps.some((app) => app.slug === current)) || current === "welcome" || current === "apps";
+const inDesktop = ["shell", "softcore", "plugins", "desktop"].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
 ---
 
@@ -36,7 +36,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
   </button>
   <nav id="site-nav" class="site-nav" aria-label="Pages">
     <div class="menu-item" data-menu>
-      <a class="menu-top" href={url("#apps-title")} aria-current={inApps ? "true" : undefined} data-menu-link>Apps</a>
+      <a class="menu-top" href={url("apps/")} aria-current={inApps ? "true" : undefined} data-menu-link>Apps</a>
       <button type="button" class="menu-top" aria-expanded="false" aria-controls="menu-apps" data-menu-button hidden aria-current={inApps ? "true" : undefined}>
         Apps <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
       </button>
@@ -95,7 +95,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
           </section>
         </div>
         <p class="mega-foot">
-          <a href={url("#apps-title")}>View all Apps</a>
+          <a href={url("apps/")} aria-current={here("apps")}>View all Apps</a>
           <span class="mega-sep" aria-hidden="true">|</span>
           <a href={url("docs/apps/")}>App Docs</a>
           <span class="mega-sep" aria-hidden="true">|</span>
@@ -104,7 +104,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
       </div>
     </div>
     <div class="menu-item" data-menu>
-      <a class="menu-top" href={url("#desktop-title")} aria-current={inDesktop ? "true" : undefined} data-menu-link>Desktop</a>
+      <a class="menu-top" href={url("desktop/")} aria-current={inDesktop ? "true" : undefined} data-menu-link>Desktop</a>
       <button type="button" class="menu-top" aria-expanded="false" aria-controls="menu-desktop" data-menu-button hidden aria-current={inDesktop ? "true" : undefined}>
         Desktop <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
       </button>
@@ -149,6 +149,11 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
             </section>
           ))}
         </div>
+        <p class="mega-foot">
+          <a href={url("desktop/")} aria-current={here("desktop")}>View the Desktop</a>
+          <span class="mega-sep" aria-hidden="true">|</span>
+          <a href={url("plugins/")}>Plugins</a>
+        </p>
       </div>
     </div>
     <a href={url("cloud/")} aria-current={current === "cloud" || current === "riveting" ? "true" : undefined}>Cloud</a>
