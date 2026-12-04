@@ -141,6 +141,23 @@ describe("assets", () => {
   });
 });
 
+describe("older notes", () => {
+  it("keeps the early-alpha warning and drops the advice to keep backups", () => {
+    const [selected] = listReleases(
+      [
+        release({
+          tag_name: "rivet-welcome-v0.4.0",
+          published_at: "2026-11-30T00:00:00Z",
+          html_url: "https://github.com/rivetsoft/apps/releases/tag/rivet-welcome-v0.4.0",
+          body: "### Install\nRivet Welcome is an early alpha: keep backups of what you use it with.",
+        }),
+      ],
+      tagApps,
+    );
+    assert.equal(selected.notes, "### Install\nRivet Welcome is an early alpha.");
+  });
+});
+
 describe("markdown", () => {
   it("renders a short safe subset and drops unsafe links", () => {
     const html = renderMarkdown(
