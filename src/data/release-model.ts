@@ -199,6 +199,9 @@ function isNewer(candidate: RawRelease, current: RawRelease): boolean {
   return compareVersions(versionFromTag(candidate.tag_name ?? ""), versionFromTag(current.tag_name ?? "")) > 0;
 }
 
+/** Older release notes told people to keep backups; the site keeps only the early-alpha warning. */
+const oldBackupNote = /: keep backups of what you use it with\./g;
+
 function toAppRelease(slug: string, release: RawRelease): AppRelease {
   const tag = release.tag_name ?? "";
   const publishedAt = release.published_at ?? "";
@@ -211,7 +214,7 @@ function toAppRelease(slug: string, release: RawRelease): AppRelease {
     publishedAt,
     dateLabel: formatReleaseDate(publishedAt),
     htmlUrl: release.html_url ?? "",
-    notes: (release.body ?? "").replace(/\r\n/g, "\n").trim(),
+    notes: (release.body ?? "").replace(/\r\n/g, "\n").replace(oldBackupNote, ".").trim(),
     assets: toAssets(release.assets),
   };
 }

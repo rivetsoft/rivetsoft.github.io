@@ -196,9 +196,9 @@ export const allApps: AppEntry[] = [
     navLabel: "Manager",
     spotlight: "welcome",
     applicationCategory: "UtilitiesApplication",
-    cardShot: "welcome-wide.png",
-    cardAlt: "Rivet Manager with two updates and an install under way",
-    cardCaption: "Rivet Manager, with updates and an install under way.",
+    cardShot: "manager-apps-wide.png",
+    cardAlt: "Rivet Manager with two updates ready",
+    cardCaption: "Rivet Manager, with two updates ready.",
     icon: "rivet-manager.svg",
     readme: "apps/rivet-manager/README.md",
     summary:
