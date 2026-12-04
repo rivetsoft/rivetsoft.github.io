@@ -4,8 +4,8 @@
 import "../styles/cloud.css";
 import "../styles/cloud-pages.css";
 import Base from "./Base.astro";
-import CloudNav from "../components/CloudNav.astro";
-import type { CloudPage } from "../data/cloud";
+import HubNav from "../components/HubNav.astro";
+import { cloudPages, type CloudPage } from "../data/cloud";
 
 interface Props {
   title: string;
@@ -17,7 +17,7 @@ const { title, description, page } = Astro.props;
 ---
 
 <Base title={title} description={description} current="cloud">
-  <CloudNav current={page} />
+  <HubNav name="Rivet Cloud" icon="rivet-cloud.svg" tone="cloud" badge="Coming soon" pages={cloudPages} current={page} />
   <slot />
   <script is:inline>
     // A "#" beside each section's heading, showing on hover or focus, so a section's link can be copied.

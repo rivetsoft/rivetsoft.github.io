@@ -6,6 +6,7 @@
 import { getCollection } from "astro:content";
 import { appCategories, apps, appBySlug, featureRequestUrl, repoUrl } from "../data/apps";
 import { url } from "../paths";
+import { groupPaths } from "../data/hubs";
 
 const groups = appCategories
   .map((category) => ({ ...category, apps: apps.filter((app) => app.category === category.id) }))
@@ -30,12 +31,12 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
     </div>
     <nav class="rf-cols" aria-label="Site">
       <section class="rf-col rf-apps" aria-labelledby="rf-apps">
-        <h2 id="rf-apps">Apps</h2>
+        <h2 id="rf-apps"><a href={url("apps/")}>Apps</a></h2>
         <div class="rf-groups">
           {
             groups.map((group) => (
               <div>
-                <h3>{group.label}</h3>
+                <h3><a href={url(groupPaths[group.id])}>{group.label}</a></h3>
                 <ul>
                   {group.apps.map((app) => (
                     <li>{app.comingSoon ? <span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span> : <a href={url(`${app.slug}/`)}>{app.name}</a>}</li>
@@ -47,7 +48,7 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
         </div>
       </section>
       <section class="rf-col" aria-labelledby="rf-desktop">
-        <h2 id="rf-desktop">Desktop</h2>
+        <h2 id="rf-desktop"><a href={url("desktop/")}>Desktop</a></h2>
         <ul>
           {desktop.map((app) => (
             <li>{app.comingSoon ? <span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span> : <a href={url(`${app.slug}/`)}>{app.name}</a>}</li>
@@ -190,6 +191,18 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
     letter-spacing: 0.04em;
     text-transform: uppercase;
     transform: rotate(-1.5deg);
+  }
+
+  /* The Apps and Desktop headings open their hubs, and each apps group heading its group's page. */
+  .rf-col h2 a,
+  .rf-col h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .rf-col h2 a:hover,
+  .rf-col h3 a:hover {
+    text-decoration: underline;
   }
 
   .rf-col:nth-child(4n + 2) h2 {
