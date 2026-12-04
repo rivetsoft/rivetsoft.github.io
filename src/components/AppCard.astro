@@ -30,7 +30,8 @@ interface Props {
 const { app, release, heading: Heading, role, lead = false, note, links = [] } = Astro.props;
 const status = statusFor(app, release);
 const soon = status === "soon";
-const page = url(`${app.slug}/`);
+const page = url(app.page ?? `${app.slug}/`);
+const linked = !soon || Boolean(app.page);
 const icon = app.icon ?? app.homeIcon;
 const version = !soon && release && `Latest: ${release.version}, ${release.dateLabel}`;
 const thumbs = await Promise.all(
@@ -53,7 +54,7 @@ const thumbs = await Promise.all(
   <div class="app-card-body">
     {icon && <img class="app-card-icon" src={url(icon)} width="80" height="80" alt="" loading="lazy" />}
     {role && <p class="app-card-role">{role}</p>}
-    <Heading class="app-card-name">{soon ? app.name : <a href={page}>{app.name}</a>}</Heading>
+    <Heading class="app-card-name">{linked ? <a href={page}>{app.name}</a> : app.name}</Heading>
     <p class="app-card-status">
       <span class={`badge badge-${status}`}>{statusLabel[status]}</span>
       {version && <a class="card-version" href={releasesLink(app.slug)}>{version}<span class="vh">, {app.name} releases</span></a>}
@@ -72,7 +73,7 @@ const thumbs = await Promise.all(
       )
     }
     {note && <p class="app-card-note">{note}</p>}
-    {!soon && (
+    {linked && (
     <p class="app-card-actions">
       <a class="show-more" href={page}>
         More<span class="vh"> about {app.name}</span> <svg class="show-arrow" viewBox="0 0 24 16" aria-hidden="true">
