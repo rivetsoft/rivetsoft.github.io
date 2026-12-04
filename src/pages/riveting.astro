@@ -113,6 +113,11 @@ const computer = [
   { title: "Files back to you (early)", text: "Ask for a screenshot or a file it made, and it arrives in the chat with its reply." },
 ];
 
+const watch = [
+  { shot: "riveting-watch-wide.png", alt: "Nova's screen watched in a browser: Nova has the screen, with Take Over at the top", name: "Watching", text: "The Rivet has the screen, and you see what it does as it does it." },
+  { shot: "riveting-take-over-wide.png", alt: "Nova's screen taken over: you have the screen, with Hand Back at the top", name: "Taken over", text: "You have the screen, and the Rivet's screen tools wait until you hand it back." },
+];
+
 const providers = [
   { name: "Claude", text: "The claude command on your computer, signed in with your own account." },
   { name: "Codex", text: "The codex command, signed in with your own account." },
@@ -233,10 +238,26 @@ const phone = cloudShot("blog/rivet-cloud-phone.jpg");
     </ul>
     <figure class="rv-computer-shot">
       <a href={screenshot("riveting-computer-wide.png").src}>
-        <Screenshot img={screenshot("riveting-computer-wide.png")} alt="Nova's screen, watched live in a browser: Rivet Notes open on a Lisbon weekend note beside Chromium showing a trip plan, with Take Over at the top" sizes={shotSizes.page} />
+        <Screenshot img={screenshot("riveting-computer-wide.png")} alt="Nova's screen: Rivet Notes open on a Lisbon weekend note beside Chromium showing the trip plan Nova made" sizes={shotSizes.page} />
       </a>
-      <figcaption>On Rivet Cloud, you can watch a Rivet's screen live from your browser, take it over and hand it back (early).</figcaption>
     </figure>
+    <div class="rv-watch">
+      <h3>Watch it work, or take over.</h3>
+      <p>On Rivet Cloud, open a Rivet's screen in your browser and see it work as it happens (early).</p>
+      <ul class="app-grid app-grid-2 rv-watch-pair">
+        {
+          watch.map((step) => (
+            <li>
+              <a href={screenshot(step.shot).src}>
+                <Screenshot img={screenshot(step.shot)} alt={step.alt} sizes={shotSizes.pair} />
+              </a>
+              <h4>{step.name}</h4>
+              <p>{step.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
   </section>
 
   <section class="band band-apps app-rows rv-providers" id="providers" aria-labelledby="providers-title">
@@ -512,9 +533,24 @@ const phone = cloudShot("blog/rivet-cloud-phone.jpg");
     border-radius: var(--radius-shot);
     box-shadow: 6px 6px 0 var(--shadow-hard);
   }
-  .rv-computer-shot figcaption {
-    margin: 1rem 0 0;
-    font: inherit;
+  .rv-watch {
+    max-width: 60rem;
+    margin: 3rem auto 0;
+  }
+  .rv-watch > h3 {
+    margin: 0;
+    font-size: 1.4rem;
+  }
+  .rv-watch > p {
+    margin: 0.3rem 0 1.5rem;
+    color: var(--muted);
+  }
+  .rv-watch-pair h4 {
+    margin: 1rem 0 0.2rem;
+    font-size: 1.1rem;
+  }
+  .rv-watch-pair p {
+    margin: 0;
     color: var(--muted);
   }
   .rv-more {
