@@ -1,0 +1,108 @@
+/* Colors for the drawn Rivets (src/rivets/art.ts): one class per Rivet color, and the ink, paper
+   and props, with the hard shadow black in the dark theme as on the site's other stickers. */
+.rv {
+  --rv-ink: #24121b;
+  --rv-eye: #fffafc;
+  --rv-paper: #fffafc;
+  --rv-hard: var(--shadow-hard, #24121b);
+  --rv-prop: #3b2731;
+  --rv-prop-light: #b09aa2;
+  --rv-prop-accent: #0084b8;
+  --rv-screen: #0084b8;
+  --rv-check: #1f9e70;
+  --rv-spark: var(--accent-3, #fff270);
+  --rv-mark: #24121b;
+  --rv-fill: #f7f2f4;
+  --rv-shade: #d3c2cb;
+  --rv-blush: #e07aab;
+  display: block;
+  overflow: visible;
+}
+.rv-white {
+  --rv-fill: #f7f2f4;
+  --rv-shade: #d3c2cb;
+}
+.rv-pink {
+  --rv-fill: #ec8fbb;
+  --rv-shade: #cc6197;
+  --rv-blush: #b8387a;
+  --rv-prop-accent: #3ecf9a;
+}
+.rv-yellow {
+  --rv-fill: var(--accent-3, #fff270);
+  --rv-shade: #e2c83c;
+  --rv-prop-accent: #d53f8c;
+}
+.rv-green {
+  --rv-fill: var(--rivet-quaternary, #3ecf9a);
+  --rv-shade: #26a77a;
+  --rv-prop-accent: #d53f8c;
+}
+.rv-blue {
+  --rv-fill: #6fb3de;
+  --rv-shade: #4b8fbf;
+  --rv-prop-accent: #fff270;
+  --rv-screen: #d53f8c;
+}
+.rv-scene {
+  --sc-hard: var(--shadow-hard, #24121b);
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+}
+:root[data-theme="dark"] .rv {
+  --rv-hard: #000;
+  --rv-mark: #e9dee5;
+  --rv-prop: #5a3d4b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .rv {
+    --rv-hard: #000;
+    --rv-mark: #e9dee5;
+    --rv-prop: #5a3d4b;
+  }
+}
+
+/* Small motion in place: a blink, a wave, sleepy z's and thought dots that fade, sparkles that
+   twinkle. None of it moves across the page, and all of it stops with reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .rv-pupils {
+    animation: rv-blink 6s infinite;
+  }
+  .rv-pink .rv-pupils { animation-delay: -1.3s; }
+  .rv-yellow .rv-pupils { animation-delay: -2.9s; }
+  .rv-green .rv-pupils { animation-delay: -4.1s; }
+  .rv-blue .rv-pupils { animation-delay: -5.2s; }
+  .rv-wave {
+    animation: rv-wave 2.4s ease-in-out infinite;
+  }
+  .rv-z, .rv-dot {
+    animation: rv-fade 3s ease-in-out infinite;
+  }
+  .rv-z2, .rv-dot2 { animation-delay: 0.5s; }
+  .rv-z3, .rv-dot3 { animation-delay: 1s; }
+  .rv-spark {
+    animation: rv-twinkle 2.2s ease-in-out infinite;
+  }
+  .rv-spark2 { animation-delay: 0.7s; }
+  .rv-spark3 { animation-delay: 1.3s; }
+}
+@keyframes rv-blink {
+  0%, 46%, 50%, 100% { transform: scaleY(1); }
+  48% { transform: scaleY(0.1); }
+}
+@keyframes rv-wave {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  15%, 45% { transform: rotate(-10deg); }
+  30% { transform: rotate(6deg); }
+}
+@keyframes rv-fade {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 1; }
+}
+@keyframes rv-twinkle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(0.6); }
+}
