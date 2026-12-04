@@ -1,0 +1,32 @@
+---
+// A page of the Apps or Desktop hub: the site's own header and footer, with the hub's menu under the
+// header, as the Rivet Cloud microsite has.
+import "../styles/hubs.css";
+import Base from "./Base.astro";
+import HubNav from "../components/HubNav.astro";
+import { appsPages, desktopPages } from "../data/hubs";
+
+interface Props {
+  title: string;
+  description: string;
+  hub: "apps" | "desktop";
+  /** The hub page this page is, or belongs under. */
+  page: string;
+  /** What the header menu marks as current. */
+  current?: string;
+  jsonLd?: unknown[];
+}
+
+const { title, description, hub, page, current = hub, jsonLd } = Astro.props;
+---
+
+<Base title={title} description={description} current={current} jsonLd={jsonLd}>
+  {
+    hub === "apps" ? (
+      <HubNav name="Apps" icon="rivet-apps.svg" tone="apps" pages={appsPages} current={page} />
+    ) : (
+      <HubNav name="Desktop" icon="rivet-shell.svg" tone="desktop" pages={desktopPages} current={page} />
+    )
+  }
+  <slot />
+</Base>
