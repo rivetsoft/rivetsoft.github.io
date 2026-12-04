@@ -20,7 +20,7 @@ Rivet Cloud isn't generally available. The only image is `ghcr.io/rivetsoft/rive
 - **A secret key** of 16 characters or more, kept outside the data folder. Coolify makes one for you.
 - **Your own Claude, ChatGPT or xAI account**, if your Rivets will run on the server.
 - **A Boat account**, if your Rivets will have computers at Boat.
-- **Podman and its init program, catatonit**, if your Rivets will have computers on this server. Most distributions package catatonit with Podman or beside it.
+- **Podman**, if your Rivets will have computers on this server.
 
 [System requirements](#system-requirements) has the details, and what computers for Rivets add.
 
@@ -61,11 +61,10 @@ The steps are in the README's [At Boat](https://github.com/rivetsoft/apps/tree/m
 #### On this server
 
 - **A rootless Podman** on the machine Rivet Cloud runs on, reached over its socket. Never give Rivet Cloud a Docker socket, or the socket of a Podman that runs as root: whoever reaches either is root on the machine. Rivet Cloud checks, and gives Rivets no computers if it runs as root.
-- **Podman's init program, catatonit**, installed on the machine. Computers don't start without it. Most distributions package it with Podman or beside it.
 - **A user for computers and nothing else**, with the id the server runs as in its image, 10001, lingering so its Podman socket stays up.
-- **Memory and processors on top of the server's.** Each computer gets up to 2 GB of memory and two processors, and two run at once by default. They run outside the server's own limits, so with the defaults the machine needs up to 4 GB of memory and four processors free beyond the server's. On a smaller machine, lower `RIVET_CLOUD_COMPUTERS_RUNNING` or `RIVET_CLOUD_COMPUTER_MEMORY_MB`; `RIVET_CLOUD_COMPUTER_CPUS` sets the processors.
+- **Memory and processors on top of the server's.** Computers run outside the server's own limits, so count them against the machine. Each gets up to two processors (`RIVET_CLOUD_COMPUTER_CPUS`). Unless you set `RIVET_CLOUD_COMPUTERS_RUNNING` or `RIVET_CLOUD_COMPUTER_MEMORY_MB`, the server sizes computers to the memory the machine has free when it starts: two at a time with up to 2 GB each when that fits, otherwise one with what's free less 256 MB (up to 2 GB, in steps of 256 MB), and none when less than 1280 MB is free. The log says what it chose. What you set yourself always stands, and the log warns when it's more than the machine has free. A limit is a ceiling, not a reservation: a computer takes what its programs use.
 - **Disk.** A computer stops after 10 minutes with nothing to do, and a stopped one takes only disk, for its home folder.
-- **The computer image.** `ghcr.io/rivetsoft/rivet-computer`, Debian with the Rivet apps, built for amd64 and arm64. It's about 500 to 700 MB to download, depending on its version, and the server fetches it when it starts.
+- **The computer image.** `ghcr.io/rivetsoft/rivet-computer`, Debian with the Rivet apps, built for amd64 and arm64. It's about 500 to 700 MB to download, depending on its version, and the server fetches it when it starts. It brings its own init program, so the machine needs only Podman; a custom image set with `RIVET_CLOUD_COMPUTER_IMAGE` that has no init of its own uses Podman's, catatonit, which then has to be installed on the machine.
 - **Linux 7.1 or later**, for the wall around providers to cover the Podman socket too. On an older kernel it covers files but not sockets, and the log says so at start.
 
 The steps for this server are in the README's [Computers for Rivets](https://github.com/rivetsoft/apps/tree/main/apps/rivet-cloud#computers-for-rivets).
