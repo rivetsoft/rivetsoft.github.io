@@ -9,6 +9,14 @@ export const person = {
   url: "https://github.com/ulinaaron",
 };
 
+/** The picture link previews show when a page has none of its own: Rivet Shell as it looks today. */
+export const shareImage = {
+  url: `${siteRoot}og-desktop.jpg`,
+  width: 1200,
+  height: 630,
+  alt: "Rivet Shell's panel, clock, system widget and dock over a pink and yellow sunset wallpaper",
+};
+
 export function breadcrumb(items: { name: string; url: string }[]) {
   return {
     "@type": "BreadcrumbList",

@@ -83,6 +83,7 @@ keywords:
   - the searches this post answers, two to six of them
 cover: ../../assets/screenshots/icons-wide.png # a real screenshot; also the picture in link previews
 coverAlt: What the cover shows, using a keyword where it fits naturally
+shareCover: false # optional: link previews show the site's picture instead, for a cover that shows an older look
 ---
 ```
 

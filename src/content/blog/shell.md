@@ -12,6 +12,7 @@ keywords:
   - Rust
 cover: ../../assets/shell/desktop.jpg
 coverAlt: Rivet Shell with a floating top panel, a clock and system readings, and a dock, over a sunset wallpaper
+shareCover: false
 ---
 
 Rivet has a shell now. It is early. There is no release yet, so you build it from source, and you should expect rough edges and changes.
