@@ -4,6 +4,8 @@ import Shot from "../components/Shot.astro";
 import PacmanLine from "../components/PacmanLine.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import StatusBadge from "../components/StatusBadge.astro";
+import HubNav from "../components/HubNav.astro";
+import { appsPages, desktopPages, groupPaths } from "../data/hubs";
 import FilesBody from "../bodies/Files.astro";
 import FtpBody from "../bodies/Ftp.astro";
 import NotesBody from "../bodies/Notes.astro";
@@ -51,10 +53,14 @@ const bodies = {
   color: ColorBody,
 } as const;
 const Body = app.template ? bodies[app.template] : null;
+// An app's page sits in its hub: the Apps hub under its group, or the Desktop hub.
+const desktopPage = desktopPages.find((page) => page.path === `${app.slug}/`);
 const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
 ---
 
 <Base title={app.name} description={app.summary} current={app.slug} jsonLd={jsonLd}>
+  {app.category && <HubNav name="Apps" icon="rivet-apps.svg" tone="apps" pages={appsPages} current={groupPaths[app.category]} />}
+  {desktopPage && <HubNav name="Desktop" icon="rivet-shell.svg" tone="desktop" pages={desktopPages} current={desktopPage.path} />}
   {
     Body ? (
       <Body />

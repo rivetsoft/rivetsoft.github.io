@@ -1,30 +1,39 @@
 ---
-// The Rivet Cloud microsite's own menu: a yellow bar from edge to edge, under the site's header and
-// stuck under it while the page scrolls, with the microsite's name and status, then its pages, the
-// current one inked in. Once it sticks it shrinks to a thin bar; an observer on a line just above it
-// says when, so nothing runs on scroll. On a phone the name shrinks to its mark and the pages scroll
+// A hub's own menu, shared by the Rivet Cloud microsite, the Apps hub and the Desktop hub: a bar from
+// edge to edge, under the site's header and stuck under it while the page scrolls, with the hub's
+// name (and a status, where it has one), then its pages, the current one inked in. Each hub has its
+// own color. Once it sticks it shrinks to a thin bar; an observer on a line just above it says
+// when, so nothing runs on scroll. On a phone the name shrinks to its mark and the pages scroll
 // sideways.
-import { cloudPages, type CloudPage } from "../data/cloud";
 import { url } from "../paths";
 
 interface Props {
-  current: CloudPage;
+  /** The hub's name, which also labels the menu for screen readers. */
+  name: string;
+  /** The hub's mark, a file under public/. */
+  icon: string;
+  /** The hub's color. */
+  tone: "cloud" | "apps" | "desktop";
+  pages: readonly { path: string; label: string }[];
+  current?: string;
+  /** A status beside the name, such as Coming soon. */
+  badge?: string;
 }
 
-const { current } = Astro.props;
+const { name, icon, tone, pages, current, badge } = Astro.props;
 ---
 
-<div class="cloud-nav-sentinel" aria-hidden="true"></div>
-<nav class="cloud-nav" aria-label="Rivet Cloud">
-  <div class="cloud-nav-inner">
-    <a class="cloud-nav-home" href={url("cloud/")}>
-      <img src={url("rivet-cloud.svg")} width="22" height="22" alt="" />
-      <span>Rivet Cloud</span>
+<div class="hub-nav-sentinel" aria-hidden="true"></div>
+<nav class={"hub-nav hub-nav-" + tone} aria-label={name}>
+  <div class="hub-nav-inner">
+    <a class="hub-nav-home" href={url(pages[0].path)}>
+      <img src={url(icon)} width="22" height="22" alt="" />
+      <span>{name}</span>
     </a>
-    <span class="badge badge-soon cloud-nav-soon">Coming soon</span>
+    {badge && <span class="badge badge-soon hub-nav-soon">{badge}</span>}
     <ul>
       {
-        cloudPages.map((page) => (
+        pages.map((page) => (
           <li>
             <a href={url(page.path)} aria-current={page.path === current ? "page" : undefined}>
               {page.label}
@@ -41,8 +50,8 @@ const { current } = Astro.props;
   // line above the bar has passed under the header.
   (function () {
     var mast = document.querySelector(".mast");
-    var nav = document.querySelector(".cloud-nav");
-    var line = document.querySelector(".cloud-nav-sentinel");
+    var nav = document.querySelector(".hub-nav");
+    var line = document.querySelector(".hub-nav-sentinel");
     if (!mast || !nav || !line) return;
     var observer;
     function watch() {
@@ -66,12 +75,25 @@ const { current } = Astro.props;
 </script>
 
 <style is:global>
-  .cloud-nav-sentinel {
+  .hub-nav-sentinel {
     height: 1px;
     margin-bottom: -1px;
   }
+  /* Each hub's color, and the color of the current page's shadow on it. */
+  .hub-nav-cloud {
+    --hub-bg: #fff270;
+    --hub-mark: #d53f8c;
+  }
+  .hub-nav-apps {
+    --hub-bg: #3ecf9a;
+    --hub-mark: #d53f8c;
+  }
+  .hub-nav-desktop {
+    --hub-bg: #e07aab;
+    --hub-mark: #fff270;
+  }
   /* Full size at the top of the page, thin once stuck. */
-  .cloud-nav {
+  .hub-nav {
     --bar-h: 3rem;
     --link-h: 2rem;
     --link-size: 0.92rem;
@@ -79,7 +101,7 @@ const { current } = Astro.props;
     --mark: 1.75rem;
     --soon-size: 0.75rem;
   }
-  .cloud-nav.is-stuck {
+  .hub-nav.is-stuck {
     --bar-h: 2.125rem;
     --link-h: 1.5rem;
     --link-size: 0.82rem;
@@ -87,41 +109,41 @@ const { current } = Astro.props;
     --mark: 1.375rem;
     --soon-size: 0.68rem;
   }
-  .cloud-nav-inner,
-  .cloud-nav ul a,
-  .cloud-nav-home,
-  .cloud-nav-home img,
-  .cloud-nav .cloud-nav-soon {
+  .hub-nav-inner,
+  .hub-nav ul a,
+  .hub-nav-home,
+  .hub-nav-home img,
+  .hub-nav .hub-nav-soon {
     transition:
       height 0.18s ease,
       width 0.18s ease,
       font-size 0.18s ease;
   }
   @media (prefers-reduced-motion: reduce) {
-    .cloud-nav-inner,
-    .cloud-nav ul a,
-    .cloud-nav-home,
-    .cloud-nav-home img,
-    .cloud-nav .cloud-nav-soon {
+    .hub-nav-inner,
+    .hub-nav ul a,
+    .hub-nav-home,
+    .hub-nav-home img,
+    .hub-nav .hub-nav-soon {
       transition: none;
     }
   }
-  .cloud-nav {
+  .hub-nav {
     position: sticky;
     top: var(--mast-h, 3.5rem);
     z-index: 2;
-    background: #fff270;
+    background: var(--hub-bg);
     border-block: 2px solid #24121b;
     color: #24121b;
   }
-  .cloud-nav-inner {
+  .hub-nav-inner {
     display: flex;
     align-items: center;
     gap: 0.75rem;
     height: var(--bar-h);
     padding: 0 var(--frame);
   }
-  .cloud-nav-home {
+  .hub-nav-home {
     display: inline-flex;
     flex: none;
     align-items: center;
@@ -131,18 +153,18 @@ const { current } = Astro.props;
     font-weight: 700;
     text-decoration: none;
   }
-  .cloud-nav-home img {
+  .hub-nav-home img {
     width: var(--mark);
     height: var(--mark);
   }
-  .cloud-nav .cloud-nav-soon {
+  .hub-nav .hub-nav-soon {
     flex: none;
     min-height: 1.15rem;
     padding: 0 0.4rem;
     box-shadow: 1px 1px 0 #24121b;
     font-size: var(--soon-size);
   }
-  .cloud-nav ul {
+  .hub-nav ul {
     display: flex;
     align-self: stretch;
     align-items: center;
@@ -154,14 +176,14 @@ const { current } = Astro.props;
     overflow-x: auto;
     scrollbar-width: none;
   }
-  .cloud-nav ul::-webkit-scrollbar {
+  .hub-nav ul::-webkit-scrollbar {
     display: none;
   }
-  .cloud-nav li {
+  .hub-nav li {
     flex: none;
     margin: 0;
   }
-  .cloud-nav ul a {
+  .hub-nav ul a {
     display: flex;
     align-items: center;
     height: var(--link-h);
@@ -173,43 +195,43 @@ const { current } = Astro.props;
     text-decoration: none;
     white-space: nowrap;
   }
-  .cloud-nav ul a:hover {
+  .hub-nav ul a:hover {
     border-color: #24121b;
     background: #f7f2f4;
   }
-  .cloud-nav ul a[aria-current="page"] {
+  .hub-nav ul a[aria-current="page"] {
     background: #24121b;
     border-color: #24121b;
-    box-shadow: 2px 2px 0 #d53f8c;
+    box-shadow: 2px 2px 0 var(--hub-mark);
     color: #fff270;
     font-weight: 700;
   }
-  .cloud-nav-home:focus-visible,
-  .cloud-nav ul a:focus-visible {
+  .hub-nav-home:focus-visible,
+  .hub-nav ul a:focus-visible {
     outline: 2px solid #d53f8c;
     outline-offset: 1px;
   }
   /* On a phone: the mark alone, and taller links for a thumb, with the bar a little taller too. */
   @media (max-width: 719px) {
-    .cloud-nav {
+    .hub-nav {
       --bar-h: 2.75rem;
       --link-h: 2.25rem;
     }
-    .cloud-nav.is-stuck {
+    .hub-nav.is-stuck {
       --bar-h: 2.25rem;
       --link-h: 1.75rem;
     }
-    .cloud-nav-inner {
+    .hub-nav-inner {
       gap: 0.5rem;
     }
-    .cloud-nav-home span,
-    .cloud-nav .cloud-nav-soon {
+    .hub-nav-home span,
+    .hub-nav .hub-nav-soon {
       display: none;
     }
-    .cloud-nav ul {
+    .hub-nav ul {
       margin-left: 0;
     }
-    .cloud-nav ul a {
+    .hub-nav ul a {
       padding: 0 0.7rem;
     }
   }
