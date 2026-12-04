@@ -1,0 +1,84 @@
+---
+// The Apps hub's landing: every app, by group, as the home page used to show them all.
+import Hub from "../../layouts/Hub.astro";
+import PageBand from "../../components/PageBand.astro";
+import AppCard from "../../components/AppCard.astro";
+import Lightbox from "../../components/Lightbox.astro";
+import Throwback from "../../components/Throwback.astro";
+import { appCategories, apps, byReleaseStatus, statusFor } from "../../data/apps";
+import { releaseFor, releasesLink } from "../../data/releases";
+import { groupPaths } from "../../data/hubs";
+import { url } from "../../paths";
+import { breadcrumb, siteRoot } from "../../seo";
+import namedArt from "../../assets/mascot/named.svg?raw";
+
+const groups = appCategories
+  .map((category) => ({
+    ...category,
+    rows: byReleaseStatus(
+      apps
+        .filter((app) => !app.spotlight && app.category === category.id)
+        .map((app) => {
+          const release = releaseFor(app.slug);
+          return { app, release, status: statusFor(app, release) };
+        })
+    ),
+  }))
+  .filter((group) => group.rows.length > 0);
+const count = groups.reduce((sum, group) => sum + group.rows.length, 0);
+const description = "Every Rivet app for Linux, by group: files and documents, development, graphics and media, and organizing. Each one runs on its own.";
+---
+
+<Hub title="Apps" description={description} hub="apps" page="apps/" jsonLd={[breadcrumb([{ name: "Rivetsoft", url: siteRoot }, { name: "Apps", url: new URL("apps/", siteRoot).href }])]}>
+  <PageBand>
+    <p class="app-kicker">
+      <img src={url("rivet-apps.svg")} width="40" height="40" alt="" />
+    </p>
+    <h1>Apps</h1>
+    <p class="band-page-lead">Each app runs on its own, with or without Rivet Shell and Softcore.</p>
+    <p>{count} apps in {groups.length} groups, from a file manager to a color picker, all in your wallpaper's colors.</p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Getting Started →</a>
+      <a class="btn btn-secondary" href={url("releases/")}>Releases</a>
+    </div>
+    <div
+      slot="art"
+      class="apps-rivet"
+      role="img"
+      aria-label="Rivet, the mascot, stands in a folder, looks down at the apps and says: They named all of these after me. I don't know what any of them do."
+      set:html={namedArt}
+    />
+  </PageBand>
+
+  <section class="band band-apps hub-apps" aria-label="Every app, by group">
+    {
+      groups.map((group) => (
+        <section class="app-group" id={group.id} aria-labelledby={"apps-" + group.id + "-title"}>
+          <h2 class="app-group-title" id={"apps-" + group.id + "-title"}>
+            <a class="app-group-label" href={url(groupPaths[group.id])}>
+              <Throwback name={group.icon} />
+              {group.label}
+            </a>
+            <span class="app-group-count">{group.rows.length === 1 ? "1 app" : group.rows.length + " apps"}</span>
+          </h2>
+          <ul class="app-cards">
+            {group.rows.map(({ app, release, status }) => (
+              <li>
+                <AppCard
+                  app={app}
+                  release={release}
+                  heading="h3"
+                  links={status !== "soon" && release ? [{ href: releasesLink(app.slug), label: "Download", vh: "for " + app.name }] : []}
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+    <p class="hub-across">
+      Rivet Shell, Softcore and the login screen have a page of their own: <a href={url("desktop/")}>Desktop</a>.
+    </p>
+  </section>
+  <Lightbox />
+</Hub>

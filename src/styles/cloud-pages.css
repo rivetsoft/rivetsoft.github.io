@@ -1,0 +1,18 @@
+/* The Rivet Cloud pages' own texture for the purple band: an ordered dither in sky blue that
+   thickens in steps toward the bottom of the band, as an old pixel sky does near the ground. It is
+   only 70px tall, inside the empty foot every Cloud band keeps under its last row (76px at the
+   least), so no dot sits behind words
+   (renders/APPS-119/assets/src/cloud_texture.py). Only the Cloud layout loads this file, so every
+   other page, the Riveting page included, keeps the site's own texture. On the light band the
+   dots are paler than the band, so the words never sit on anything darker. */
+.band-apps:not(.cloud-apps-run > .band) {
+  background: url("/cloud/texture-dither-light.svg") left bottom / 16px 70px repeat-x, var(--apps-bg);
+}
+:root[data-theme="dark"] .band-apps:not(.cloud-apps-run > .band) {
+  background-image: url("/cloud/texture-dither-dark.svg");
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .band-apps:not(.cloud-apps-run > .band) {
+    background-image: url("/cloud/texture-dither-dark.svg");
+  }
+}

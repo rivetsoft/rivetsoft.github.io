@@ -1,0 +1,73 @@
+---
+// One window for every app's screenshots on a page of app cards: a thumbnail opens it, Escape or
+// Close shuts it, and the arrow keys step through that app's pictures.
+---
+
+<dialog class="lightbox" aria-labelledby="lightbox-title" data-lightbox>
+  <h2 class="vh" id="lightbox-title">Screenshot</h2>
+  <figure>
+    <img alt="" data-lightbox-img />
+    <figcaption data-lightbox-caption></figcaption>
+  </figure>
+  <div class="lightbox-bar">
+    <button type="button" class="chip" data-lightbox-prev>Previous</button>
+    <span class="lightbox-count" data-lightbox-count></span>
+    <button type="button" class="chip" data-lightbox-next>Next</button>
+    <button type="button" class="chip lightbox-close" data-lightbox-close>Close</button>
+  </div>
+</dialog>
+
+<script is:inline>
+  (function () {
+    var box = document.querySelector("[data-lightbox]");
+    if (!box || typeof box.showModal !== "function") return;
+    var img = box.querySelector("[data-lightbox-img]");
+    var caption = box.querySelector("[data-lightbox-caption]");
+    var count = box.querySelector("[data-lightbox-count]");
+    var prev = box.querySelector("[data-lightbox-prev]");
+    var next = box.querySelector("[data-lightbox-next]");
+    var set = [];
+    var at = 0;
+    var opener = null;
+    function paint() {
+      var link = set[at];
+      img.src = link.getAttribute("data-full");
+      img.alt = link.getAttribute("data-alt") || "";
+      caption.textContent = link.getAttribute("data-alt") || "";
+      count.textContent = set.length > 1 ? at + 1 + " of " + set.length : "";
+      prev.hidden = next.hidden = set.length < 2;
+    }
+    function step(by) {
+      if (set.length < 2) return;
+      at = (at + by + set.length) % set.length;
+      paint();
+    }
+    document.addEventListener("click", function (e) {
+      var link = e.target.closest && e.target.closest("a.thumb");
+      if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      var list = link.closest(".thumbs");
+      set = list ? Array.prototype.slice.call(list.querySelectorAll("a.thumb")) : [link];
+      at = Math.max(0, set.indexOf(link));
+      opener = link;
+      paint();
+      box.showModal();
+      box.querySelector("[data-lightbox-close]").focus();
+    });
+    prev.addEventListener("click", function () { step(-1); });
+    next.addEventListener("click", function () { step(1); });
+    box.querySelector("[data-lightbox-close]").addEventListener("click", function () { box.close(); });
+    box.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") step(-1);
+      else if (e.key === "ArrowRight") step(1);
+    });
+    // A click on the dimmed page around the picture closes it, as Escape does.
+    box.addEventListener("click", function (e) {
+      if (e.target === box) box.close();
+    });
+    box.addEventListener("close", function () {
+      img.removeAttribute("src");
+      if (opener) opener.focus();
+    });
+  })();
+</script>
