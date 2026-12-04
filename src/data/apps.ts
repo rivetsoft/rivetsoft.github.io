@@ -84,6 +84,12 @@ export interface AppEntry {
    * release it.
    */
   comingSoon?: boolean;
+  /**
+   * A page of its own outside the app pages, under public paths such as riveting/ (Riveting's
+   * page belongs with Rivet Cloud). A coming soon app with one links there in the menus and lists,
+   * still with no download or install line.
+   */
+  page?: string;
   /** schema.org applicationCategory. */
   applicationCategory: string;
 }
@@ -558,6 +564,32 @@ export const allApps: AppEntry[] = [
     readme: "apps/rivet-cinema/README.md",
     summary:
       "A video and music player: a queue of files, folders and playlists, previews as you seek, tracks and subtitles, and it picks up where you left off.",
+  },
+  {
+    slug: "riveting",
+    category: "organize",
+    comingSoon: true,
+    page: "riveting/",
+    name: "Riveting",
+    line: "A chat with each of your Rivets.",
+    icon: "riveting.svg",
+    homePoints: [
+      { icon: "smiley", text: "Each Rivet has a name, a title, a face and a soul you write for it" },
+      { icon: "checkbox", text: "Rooms with a lead, and a board everyone shares" },
+      { icon: "floppy", text: "Memory in plain Markdown files you can read" },
+    ],
+    homeShots: [
+      { file: "screenshots/riveting-chat-wide.png", alt: "Riveting with a chat open with a Rivet named Nova: a reply, a side conversation folded into one line, a Needs you card and Nova's details" },
+      { file: "screenshots/riveting-room-wide.png", alt: "A room in Riveting with several Rivets and a lead" },
+      { file: "screenshots/riveting-board-wide.png", alt: "Riveting's board, with cards in To do, Working and Done" },
+    ],
+    tagPrefixes: ["riveting-v"],
+    program: "riveting",
+    nav: false,
+    applicationCategory: "CommunicationApplication",
+    readme: "apps/riveting/README.md",
+    summary:
+      "Riveting is a chat with each of your Rivets, the AI helpers that answer through your own Claude, Codex or Grok.",
   },
   {
     slug: "greeter",
