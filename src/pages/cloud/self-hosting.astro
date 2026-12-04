@@ -10,10 +10,10 @@ import { url } from "../../paths";
 import serverArt from "../../assets/cloud/scene-cloud-bare.svg?raw";
 
 const needs = [
-  { icon: "globe", title: "A server you run", text: "A VPS, a box at home or a Coolify host, on x86_64 or ARM." },
-  { icon: "cassette", title: "Docker", text: "Rivet Cloud is one Docker image, or one program if you'd rather run it without Docker." },
+  { icon: "globe", title: "A server you run", text: "A VPS, a box at home or a Coolify host, on 64-bit x86 or ARM, with Linux 5.13 or later." },
+  { icon: "cassette", title: "Docker", text: "Docker with Compose, or Coolify. Rivet Cloud is one image, or one program if you'd rather run it without Docker." },
   { icon: "cd", title: "HTTPS", text: "Your phone and other computers need it. Coolify adds it, and Caddy or Tailscale can put it in front." },
-  { icon: "hourglass", title: "2 GB of memory", text: "It's held to 2 GB and two processors by default, which fits a few Rivets answering at once." },
+  { icon: "hourglass", title: "2 GB of memory", text: "It's held to 2 GB and two processors by default, which fits a few Rivets answering at once. Their providers take about 1 GB of disk." },
 ];
 
 const people = [
@@ -68,6 +68,7 @@ const people = [
         ))
       }
     </ul>
+    <p class="cloud-more">Everything to have ready, and what Rivets and their computers add: <a href={url("docs/cloud/self-hosting/#before-you-start")}>Before you start</a>.</p>
   </section>
 
   <section class="band band-apps app-rows" id="for-the-people-around-you" aria-label="Hosting for the people around you">
