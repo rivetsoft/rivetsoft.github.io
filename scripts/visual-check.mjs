@@ -1,6 +1,7 @@
-// The home page and the end of a docs page compared with saved screenshots, and the footer checked
-// for fit, so a gap between sections, a clipped row, a moved band, a footer in the docs or a sidebar
-// that stops short of the window fails before it ships. Run after npm run build:
+// The home page and the end of a docs page compared with saved screenshots, the footer checked
+// for fit and the header's menus checked by pointer, keyboard and touch, so a gap between
+// sections, a clipped row, a moved band, a footer in the docs, a sidebar that stops short of the
+// window or a menu the keyboard can't reach fails before it ships. Run after npm run build:
 //   npm run test:visual            compare with test/visual/*.png
 //   npm run test:visual -- --update  save new baselines after a change you meant to make
 // Needs Playwright's Chromium once: npx playwright install chromium. Differences are written to
@@ -201,6 +202,49 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
     if (problem) failures.push(`footer at ${width}px on /${path}: ${problem}`);
   }
   await context.close();
+}
+
+// The header's Apps and Desktop: on a wide screen a click on the name goes to the hub, the pointer
+// resting on it opens the menu, and the keyboard reaches every link in it (Down from the name or the
+// arrow, Escape back to the arrow); on a phone the Menu sheet folds each list open in place.
+{
+  const check = (label, ok) => ok || failures.push("header menu: " + label);
+  const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: "reduce" });
+  const page = await context.newPage();
+  await page.goto(base, { waitUntil: "load" });
+  for (const [name, hub, panel] of [["Apps", "apps/", "#menu-apps"], ["Desktop", "desktop/", "#menu-desktop"]]) {
+    const link = page.locator(".site-nav a.menu-top", { hasText: name });
+    const arrow = page.getByRole("button", { name: name + " menu" });
+    check(name + " is a link to /" + hub, (await link.getAttribute("href")).endsWith("/" + hub) && (await link.isVisible()));
+    await link.hover();
+    await page.waitForTimeout(400);
+    check(name + "'s menu opens when the pointer rests on it", await page.locator(panel).isVisible());
+    await page.mouse.move(700, 800);
+    await page.waitForTimeout(600);
+    check(name + "'s menu closes when the pointer leaves", !(await page.locator(panel).isVisible()));
+    await link.focus();
+    await page.keyboard.press("ArrowDown");
+    check("Down on " + name + " opens its menu at its first link", (await arrow.getAttribute("aria-expanded")) === "true" && (await page.evaluate((sel) => document.activeElement === document.querySelector(sel + " a"), panel)));
+    await page.keyboard.press("Escape");
+    check("Escape closes " + name + "'s menu and returns to its arrow", !(await page.locator(panel).isVisible()) && (await arrow.evaluate((el) => el === document.activeElement)));
+    await page.keyboard.press("Enter");
+    check("Enter on " + name + "'s arrow opens its menu", await page.locator(panel).isVisible());
+    await page.keyboard.press("Escape");
+    await link.click();
+    await page.waitForURL("**/" + hub);
+    check("a click on " + name + " goes to /" + hub, new URL(page.url()).pathname.endsWith("/" + hub));
+    await page.goto(base, { waitUntil: "load" });
+  }
+  await context.close();
+  const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+  const tap = await phone.newPage();
+  await tap.goto(base, { waitUntil: "load" });
+  await tap.getByRole("button", { name: "Menu" }).click();
+  const apps = tap.getByRole("button", { name: "Apps menu" });
+  check("the phone's sheet shows Apps as a button", await apps.isVisible());
+  await apps.click();
+  check("the phone's sheet folds the Apps list open", await tap.locator("#menu-apps").isVisible());
+  await phone.close();
 }
 
 await browser.close();
