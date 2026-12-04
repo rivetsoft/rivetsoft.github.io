@@ -22,6 +22,7 @@ export const collections = {
         keywords: z.array(z.string()).min(1),
         cover: image(),
         coverAlt: z.string().min(1),
+        shareCover: z.boolean().default(true),
       }),
   }),
 };
