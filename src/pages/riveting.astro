@@ -107,6 +107,38 @@ const providers = [
   { name: "OpenCode", text: "For models from OpenRouter, with your own OpenRouter key, kept in your system keyring." },
 ];
 
+/** The pricing band, played straight: every column is true, and two of them cost nothing. */
+const plans: { name: string; price: string; per: string; color: RivetColor; pose: RivetPose; ribbon?: string; points: string[]; cta: { label: string; href: string } }[] = [
+  {
+    name: "Riveting",
+    price: "$0",
+    per: "no account, no subscription",
+    color: "pink",
+    pose: "cheer",
+    ribbon: "The only plan",
+    points: ["Every Rivet, room, board, routine and memory", "Every provider: Claude, Codex, Grok and OpenCode", "A computer of its own for each Rivet", "Open source, MIT or Apache-2.0"],
+    cta: { label: "Build It from Source", href: rivetingReadme },
+  },
+  {
+    name: "Rivet Cloud",
+    price: "$0",
+    per: "on a server you provide",
+    color: "blue",
+    pose: "wave",
+    points: ["Your Rivets keep working while your laptop sleeps", "Reach them from a browser or your phone", "Rivetsoft doesn't run it for anyone: it's yours"],
+    cta: { label: "Riveting on Rivet Cloud", href: url("cloud/riveting/") },
+  },
+  {
+    name: "Your AI",
+    price: "Their prices",
+    per: "paid to your provider",
+    color: "yellow",
+    pose: "thinking",
+    points: ["Claude, Codex or Grok on the plan you already have", "OpenRouter models, by use, with your own key", "Nothing goes through Rivetsoft"],
+    cta: { label: "About Providers", href: "#providers" },
+  },
+];
+
 const hero = screenshot("riveting-chat-wide.png");
 ---
 
@@ -248,22 +280,36 @@ const hero = screenshot("riveting-chat-wide.png");
     </ul>
   </section>
 
-  <section class="band band-apps app-download rv-download" id="download" aria-labelledby="download-title">
-    <div class="app-download-copy">
-      <h2 id="download-title">Coming soon.</h2>
-      <p class="app-band-lead">
-        Riveting isn't released yet. It's early alpha: a Rivet's screen, browser and files from its computer are early, and some integrations are still to come.
-      </p>
-      <p class="app-download-more">
-        <a href={url("cloud/riveting/")}>Riveting on Rivet Cloud</a>
-        <a href={rivetingReadme.replace("/tree/", "/blob/") + "/CHANGELOG.md"}>Changelog</a>
-        <a href={featureRequestFor({ name: "Riveting" })}>Request a Feature</a>
-      </p>
-      <p class="app-download-small">To try it early, build it from source with Rust. The <a href={rivetingReadme}>README</a> says how.</p>
-    </div>
-    <div class="rv-download-art">
-      <Rivet pose="asleep" color="blue" label="A Rivet asleep, waiting for the release." />
-    </div>
+  <section class="band band-apps rv-pricing" id="pricing" aria-labelledby="pricing-title">
+    <h2 id="pricing-title">Pricing.</h2>
+    <p class="app-band-lead">Riveting is free. The only bill is for the AI your Rivets use, and you pay your provider for it directly.</p>
+    <p class="rv-pricing-status"><span class="badge badge-soon">Early alpha</span> Not released yet: for now you build it from source.</p>
+    <ul class="rv-plans">
+      {
+        plans.map((plan) => (
+          <li class:list={["rv-plan", "rv-plan-" + plan.color, plan.ribbon && "rv-plan-main"]}>
+            {plan.ribbon && <span class="rv-plan-ribbon">{plan.ribbon}</span>}
+            <div class="rv-plan-head">
+              <Rivet pose={plan.pose} color={plan.color} />
+              <h3>{plan.name}</h3>
+            </div>
+            <p class="rv-plan-price">
+              <strong>{plan.price}</strong>
+              <span>{plan.per}</span>
+            </p>
+            <ul class="rv-plan-points">
+              {plan.points.map((point) => <li>{point}</li>)}
+            </ul>
+            <a class:list={["btn", plan.ribbon ? "btn-primary" : "btn-secondary"]} href={plan.cta.href}>{plan.cta.label}</a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="app-download-more rv-pricing-more">
+      <a href={rivetingReadme}>Riveting on GitHub</a>
+      <a href={rivetingReadme.replace("/tree/", "/blob/") + "/CHANGELOG.md"}>Changelog</a>
+      <a href={featureRequestFor({ name: "Riveting" })}>Request a Feature</a>
+    </p>
     <ul class="rv-parade" aria-hidden="true">
       {team.map((rivet) => <li><Rivet pose="hello" color={rivet.color} /></li>)}
     </ul>
@@ -463,15 +509,113 @@ const hero = screenshot("riveting-chat-wide.png");
     font-weight: 600;
   }
 
-  /* The end: a Rivet asleep until the release, and the team lined up along the bottom. */
-  .rv-download {
+  /* Pricing: three cards like any pricing table, where two of the prices are nothing. */
+  .rv-pricing > h2 {
+    margin-top: 0;
+  }
+  .rv-pricing-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: -1rem 0 2.25rem;
+    color: var(--muted);
+  }
+  .rv-plans {
+    list-style: none;
+    display: grid;
+    gap: 2rem 1.75rem;
+    margin: 0;
+    padding: 0;
+    align-items: stretch;
+  }
+  @media (min-width: 900px) {
+    .rv-plans {
+      grid-template-columns: 1.15fr 1fr 1fr;
+    }
+  }
+  .rv-plan {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: 0;
+    max-width: none;
+    padding: 1.25rem 1.4rem 1.5rem;
+    border: 3px solid #24121b;
+    border-radius: var(--radius-card);
+    background: var(--bg);
+    box-shadow: 8px 8px 0 var(--shadow-hard);
   }
-  .rv-download-art .rv {
-    width: min(100%, 15rem);
+  .rv-plan-pink { border-top: 12px solid #ec8fbb; }
+  .rv-plan-blue { border-top: 12px solid #6fb3de; }
+  .rv-plan-yellow { border-top: 12px solid #fff270; }
+  .rv-plan-main {
+    border-color: #24121b;
+    border-top-color: #d53f8c;
+  }
+  .rv-plan-ribbon {
+    position: absolute;
+    top: -1.1rem;
+    right: 1rem;
+    padding: 0.2rem 0.7rem;
+    border: 2px solid #24121b;
+    background: #fff270;
+    color: #24121b;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transform: rotate(3deg);
+    box-shadow: 3px 3px 0 #24121b;
+  }
+  .rv-plan-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .rv-plan-head .rv {
+    width: 5.5rem;
     height: auto;
-    margin-inline: auto;
+    flex: none;
   }
+  .rv-plan-head h3 {
+    margin: 0;
+    font-size: 1.35rem;
+  }
+  .rv-plan-price {
+    display: grid;
+    margin: 0;
+  }
+  .rv-plan-price strong {
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+  .rv-plan-yellow .rv-plan-price strong {
+    font-size: clamp(1.6rem, 2.6vw, 2rem);
+    line-height: 1.5;
+  }
+  .rv-plan-price span {
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .rv-plan-points {
+    display: grid;
+    gap: 0.45rem;
+    margin: 0;
+    padding: 0 0 0 1.2rem;
+    flex: 1;
+  }
+  .rv-plan-points li {
+    margin: 0;
+    max-width: none;
+  }
+  .rv-plan .btn {
+    align-self: flex-start;
+  }
+  .rv-pricing-more {
+    margin-top: 2.25rem;
+  }
+  /* The team lined up along the bottom. */
   .rv-parade {
     list-style: none;
     grid-column: 1 / -1;
