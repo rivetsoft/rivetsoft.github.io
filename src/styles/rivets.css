@@ -44,6 +44,14 @@
   --rv-prop-accent: #fff270;
   --rv-screen: #d53f8c;
 }
+.rv-scene {
+  --sc-hard: var(--shadow-hard, #24121b);
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+}
 :root[data-theme="dark"] .rv {
   --rv-hard: #000;
   --rv-mark: #e9dee5;

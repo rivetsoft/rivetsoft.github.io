@@ -59,7 +59,7 @@ const looks: Record<RivetStyle, Look> = {
 
 type Eyes = "open" | "happy" | "closed";
 type Mouth = "smile" | "grin" | "o" | "flat" | "side" | "tiny";
-type Brows = "calm" | "focus" | "raised" | "sleepy";
+type Brows = "calm" | "raised" | "sleepy";
 interface Arm {
   to: [number, number];
   side: "l" | "r";
@@ -146,8 +146,7 @@ function cap(look: Look): string {
 
 function brows(kind: Brows): string {
   const d =
-    kind === "focus" ? "M66 70Q78 72 88 78M112 78Q122 72 134 70"
-    : kind === "raised" ? "M64 72Q76 60 88 68M112 70Q124 66 136 72"
+    kind === "raised" ? "M64 72Q76 60 88 68M112 70Q124 66 136 72"
     : kind === "sleepy" ? "M66 76Q77 78 88 76M112 76Q123 78 134 76"
     : "M66 76Q76 66 88 72M112 72Q124 66 134 76";
   return el("path", { d, fill: "none", stroke: K, "stroke-width": 5, "stroke-linecap": "round", "stroke-linejoin": "round" });
@@ -193,9 +192,9 @@ function propShadow(look: Look, shape: string, attrs: Attrs): string {
 }
 
 const laptop = (look: Look) => {
-  const lid = { x: 50, y: 138, width: 100, height: 44, rx: 6 };
-  const base = { x: 40, y: 178, width: 120, height: 9, rx: 4 };
-  return propShadow(look, "rect", lid) + propShadow(look, "rect", base) + shapeWithLine(look, "rect", lid, D) + shapeWithLine(look, "rect", base, "var(--rv-prop-light)") + el("path", { d: "M90 164C90 156 110 156 110 164Z", fill: F });
+  const lid = { x: 50, y: 148, width: 100, height: 38, rx: 6 };
+  const base = { x: 40, y: 182, width: 120, height: 9, rx: 4 };
+  return propShadow(look, "rect", lid) + propShadow(look, "rect", base) + shapeWithLine(look, "rect", lid, D) + shapeWithLine(look, "rect", base, "var(--rv-prop-light)");
 };
 
 const book = (look: Look) => {
@@ -250,7 +249,7 @@ const poses: Record<RivetPose, Pose> = {
   hello: { eyes: "open", gaze: [1, 1], mouth: "smile", brows: "calm", arms: [{ side: "l", to: [60, 160] }, { side: "r", to: [140, 160] }] },
   face: { eyes: "open", gaze: [1, 1], mouth: "smile", brows: "calm", arms: [], viewBox: "20 22 160 160" },
   wave: { eyes: "happy", gaze: [0, 0], mouth: "grin", brows: "raised", arms: [{ side: "l", to: [60, 160] }], hands: [{ side: "r", to: [162, 116], wave: true }] },
-  typing: { eyes: "open", gaze: [0, 6], mouth: "flat", brows: "focus", arms: [], front: laptop, hands: [{ side: "l", to: [74, 142] }, { side: "r", to: [126, 142] }] },
+  typing: { eyes: "open", gaze: [0, 6], mouth: "smile", brows: "calm", arms: [], front: laptop, hands: [{ side: "l", to: [74, 150] }, { side: "r", to: [126, 150] }] },
   reading: { eyes: "open", gaze: [-2, 6], mouth: "o", brows: "calm", arms: [], front: book, hands: [{ side: "l", to: [56, 158] }, { side: "r", to: [144, 158] }] },
   todo: { eyes: "open", gaze: [5, 0], mouth: "smile", brows: "raised", arms: [{ side: "l", to: [60, 160] }], front: todoCard, hands: [{ side: "r", to: [142, 136] }] },
   asleep: { eyes: "closed", gaze: [0, 0], mouth: "tiny", brows: "sleepy", arms: [{ side: "l", to: [62, 162] }, { side: "r", to: [138, 162] }], tilt: -6, front: () => zees() },
@@ -266,6 +265,8 @@ export interface RivetOptions {
   /** Spoken name for screen readers; with none the drawing is hidden from them. */
   label?: string;
   class?: string;
+  /** Where to put it inside a scene (src/rivets/scenes.ts): its left, top and width there. */
+  place?: { x: number; y: number; w: number };
 }
 
 /** One Rivet as an SVG string. */
@@ -284,5 +285,12 @@ export function rivetSvg(options: RivetOptions = {}): string {
   const behind = pose.behind ? pose.behind(look) : "";
   const classes = ["rv", "rv-" + (options.color ?? "white"), "rv-pose-" + (options.pose ?? "hello"), "rv-style-" + (options.style ?? siteRivetStyle), options.class].filter(Boolean).join(" ");
   const a11y = options.label ? 'role="img" aria-label="' + options.label.replace(/"/g, "&quot;") + '"' : 'aria-hidden="true"';
-  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + (pose.viewBox ?? "0 0 200 200") + '" class="' + classes + '" ' + a11y + ' focusable="false">' + behind + tilt + front + hands + "</svg>";
+  const viewBox = pose.viewBox ?? "0 0 200 200";
+  const inner = behind + tilt + front + hands;
+  if (options.place) {
+    const [, , vw, vh] = viewBox.split(" ").map(Number);
+    const { x, y, w } = options.place;
+    return '<svg x="' + x + '" y="' + y + '" width="' + w + '" height="' + (w * vh) / vw + '" viewBox="' + viewBox + '" class="' + classes + '" overflow="visible">' + inner + "</svg>";
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + viewBox + '" class="' + classes + '" ' + a11y + ' focusable="false">' + inner + "</svg>";
 }
