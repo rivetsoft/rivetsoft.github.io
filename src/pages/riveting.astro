@@ -112,11 +112,11 @@ const plans: { name: string; price: string; per: string; color: RivetColor; pose
   {
     name: "Riveting",
     price: "$0",
-    per: "no account, no subscription",
+    per: "no account, no subscription, no 'contact sales'",
     color: "pink",
     pose: "cheer",
     ribbon: "The only plan",
-    points: ["Every Rivet, room, board, routine and memory", "Every provider: Claude, Codex, Grok and OpenCode", "A computer of its own for each Rivet", "Open source, MIT or Apache-2.0"],
+    points: ["Every Rivet, room, board, routine and memory", "Every provider. We don't play favorites", "A computer for each Rivet, because apparently they need those now", "Open source, so you can read exactly what you didn't pay for"],
     cta: { label: "Build It from Source", href: rivetingReadme },
   },
   {
@@ -125,16 +125,16 @@ const plans: { name: string; price: string; per: string; color: RivetColor; pose
     per: "on a server you provide",
     color: "blue",
     pose: "wave",
-    points: ["Your Rivets keep working while your laptop sleeps", "Reach them from a browser or your phone", "Rivetsoft doesn't run it for anyone: it's yours"],
+    points: ["Your Rivets keep working while your laptop sleeps", "Check on them from your phone, like a responsible adult", "We don't host it and we don't want your data. We have enough problems"],
     cta: { label: "Riveting on Rivet Cloud", href: url("cloud/riveting/") },
   },
   {
     name: "Your AI",
     price: "Their prices",
-    per: "paid to your provider",
+    per: "the part that actually costs money",
     color: "yellow",
     pose: "thinking",
-    points: ["Claude, Codex or Grok on the plan you already have", "OpenRouter models, by use, with your own key", "Nothing goes through Rivetsoft"],
+    points: ["Claude, Codex or Grok on the plan you already have", "OpenRouter models with your own key, billed by use", "Nothing goes through Rivetsoft. We couldn't mark it up if we tried"],
     cta: { label: "About Providers", href: "#providers" },
   },
 ];
@@ -282,8 +282,8 @@ const hero = screenshot("riveting-chat-wide.png");
 
   <section class="band band-apps rv-pricing" id="pricing" aria-labelledby="pricing-title">
     <h2 id="pricing-title">Pricing.</h2>
-    <p class="app-band-lead">Riveting is free. The only bill is for the AI your Rivets use, and you pay your provider for it directly.</p>
-    <p class="rv-pricing-status"><span class="badge badge-soon">Early alpha</span> Not released yet: for now you build it from source.</p>
+    <p class="app-band-lead">It's free. We checked twice. The only bill comes from whichever AI company you already pay, and we never see a cent of it.</p>
+    <p class="rv-pricing-status"><span class="badge badge-soon">Early alpha</span> No download yet, so for now you build it from source. Character building.</p>
     <ul class="rv-plans">
       {
         plans.map((plan) => (
@@ -310,9 +310,6 @@ const hero = screenshot("riveting-chat-wide.png");
       <a href={rivetingReadme.replace("/tree/", "/blob/") + "/CHANGELOG.md"}>Changelog</a>
       <a href={featureRequestFor({ name: "Riveting" })}>Request a Feature</a>
     </p>
-    <ul class="rv-parade" aria-hidden="true">
-      {team.map((rivet) => <li><Rivet pose="hello" color={rivet.color} /></li>)}
-    </ul>
   </section>
 </Base>
 
@@ -613,24 +610,6 @@ const hero = screenshot("riveting-chat-wide.png");
     align-self: flex-start;
   }
   .rv-pricing-more {
-    margin-top: 2.25rem;
-  }
-  /* The team lined up along the bottom. */
-  .rv-parade {
-    list-style: none;
-    grid-column: 1 / -1;
-    display: flex;
-    justify-content: center;
-    gap: clamp(0.25rem, 2vw, 1.5rem);
-    margin: 1.5rem 0 0;
-    padding: 0;
-  }
-  .rv-parade li {
-    margin: 0;
-    width: clamp(3.4rem, 9vw, 5.5rem);
-  }
-  .rv-parade .rv {
-    width: 100%;
-    height: auto;
+    margin: 2.25rem 0 0;
   }
 </style>
