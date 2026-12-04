@@ -4,7 +4,7 @@ import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import { blogCategory } from "../../data/blog";
 import { url } from "../../paths";
-import { breadcrumb, person, siteRoot } from "../../seo";
+import { breadcrumb, person, shareImage, siteRoot } from "../../seo";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -20,12 +20,14 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const category = blogCategory(post.data.category)!;
 // The cover, as a JPEG 1200 wide, is the post's picture in link previews.
 const og = await getImage({ src: post.data.cover, width: 1200, format: "jpg" });
-const ogImage = {
-  url: new URL(og.src, Astro.site).href,
-  width: Number(og.attributes.width),
-  height: Number(og.attributes.height),
-  alt: post.data.coverAlt,
-};
+const ogImage = post.data.shareCover
+  ? {
+      url: new URL(og.src, Astro.site).href,
+      width: Number(og.attributes.width),
+      height: Number(og.attributes.height),
+      alt: post.data.coverAlt,
+    }
+  : shareImage;
 const modified = post.data.updated ?? post.data.date;
 const jsonLd = [
   {
