@@ -7,13 +7,13 @@ import art from "../assets/mascot/welcome.svg?raw";
 ---
 
 <AppPage
-  slug="welcome"
+  slug="manager"
   lead="Installs and updates the lot."
-  text="Optional. It installs Rivet Shell and the apps from their GitHub releases, and watches for new versions from a tray icon. Every app can still be installed from its own release."
-  hero={shotPic("welcome-wide.png", "Rivet Welcome with two updates and an install under way")}
+  text="Optional. It installs Rivet Shell and the apps from their GitHub releases, and watches for new versions from a tray icon. Every app can still be installed from its own release. It used to be called Rivet Welcome."
+  hero={shotPic("manager-apps-wide.png", "Rivet Manager with two updates ready")}
   facts={{
     title: "One window for every app.",
-    lead: "Every Rivet app and Welcome itself, each with Install, Update, Open or Remove.",
+    lead: "Every Rivet app and Rivet Manager itself, each with Install, Update, Open or Remove.",
     items: [
       { icon: "checkbox", title: "Checked before it runs", text: "It downloads the archive for this computer, checks the published sha256, and runs install.sh." },
       { icon: "peace", title: "No password", text: "Programs go in ~/.local/bin, for your user only." },
@@ -25,9 +25,9 @@ import art from "../assets/mascot/welcome.svg?raw";
     lead: "The AppImage is the usual way to start: one file that installs everything else.",
     links: [
       { href: url("docs/getting-started/install/#get-started"), label: "Install guide" },
-      { href: url("docs/welcome/"), label: "Docs" },
-      { href: `${repoUrl}/blob/main/apps/rivet-welcome/README.md`, label: "Commands and paths" },
-      { href: `${repoUrl}/blob/main/apps/rivet-welcome/CHANGELOG.md`, label: "Changelog" },
+      { href: url("docs/manager/"), label: "Docs" },
+      { href: `${repoUrl}/blob/main/apps/rivet-manager/README.md`, label: "Commands and paths" },
+      { href: `${repoUrl}/blob/main/apps/rivet-manager/CHANGELOG.md`, label: "Changelog" },
     ],
   }}
   art={art}

@@ -1,6 +1,6 @@
 ---
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
-// with Rivet Welcome to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
+// with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
 // Rivet Cloud microsite, which Riveting's page belongs to), Releases,
 // Docs and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
 // Without JavaScript, Apps and Desktop are plain links to their hubs' pages. On a
@@ -16,13 +16,13 @@ const { current = "" } = Astro.props;
 const groups = appCategories
   .map((category) => ({ ...category, apps: apps.filter((app) => app.category === category.id) }))
   .filter((group) => group.apps.length > 0);
-const welcome = appBySlug("welcome");
+const welcome = appBySlug("manager");
 const shell = appBySlug("shell");
 const softcore = appBySlug("softcore");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
 const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comingSoon);
 // An app with a page of its own elsewhere (Riveting's, with Rivet Cloud) leaves Apps unmarked there.
-const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "welcome" || current === "apps";
+const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "apps";
 const inDesktop = ["shell", "softcore", "plugins", "desktop"].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
 ---
@@ -82,7 +82,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
             <p class="mega-name">{welcome.name}</p>
             <p class="mega-line">{welcome.line}</p>
             <a class="mega-btn" href={url("docs/getting-started/install/#get-started")}>Install</a>
-            <a class="mega-more" href={url("welcome/")} aria-current={here("welcome")}>About Rivet Welcome</a>
+            <a class="mega-more" href={url("manager/")} aria-current={here("manager")}>About Rivet Manager</a>
             {welcomeSoon.map((app) => (
               <div class="mega-app is-soon mega-beside">
                 {app.icon && <img src={url(app.icon)} width="32" height="32" alt="" />}
@@ -633,7 +633,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     border-top: 2px dashed #24121b;
   }
 
-  /* Rivet Welcome's column is a yellow sticker: the one place to install everything. */
+  /* Rivet Manager's column is a yellow sticker: the one place to install everything. */
   .mega-welcome {
     align-self: start;
     display: flex;

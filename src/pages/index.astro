@@ -17,8 +17,8 @@ const rows = apps.map((app) => {
   return { app, release, status: statusFor(app, release), shot: app.cardShot ? screenshot(app.cardShot) : undefined };
 });
 
-const welcome = rows.find((row) => row.app.slug === "welcome");
-// Coming soon apps beside Welcome (rivetctl) and under the desktop pair (Rivet Greeter).
+const welcome = rows.find((row) => row.app.slug === "manager");
+// Coming soon apps beside Rivet Manager (rivetctl) and under the desktop pair (Rivet Greeter).
 const welcomeSoon = rows.filter((row) => row.app.spotlight === "welcome" && row.app.comingSoon);
 // The desktop's pair and three apps lead their bands with a small screenshot each.
 const pick = (slug: string) => rows.find((row) => row.app.slug === slug)!;
@@ -39,7 +39,7 @@ const description =
 
 // Rivet in pixels, for the grid floor of the last band.
 import pixelArt from "../assets/mascot/rivet-pixel.svg?raw";
-// Rivet on his island, for the Rivet Welcome band.
+// Rivet on his island, for the Rivet Manager band.
 import Throwback from "../components/Throwback.astro";
 // Rivet in the maker's note, owning up to how it was all made.
 import vibesArt from "../assets/mascot/vibes.svg?raw";
@@ -124,7 +124,7 @@ import islandArt from "../assets/mascot/island.svg?raw";
     <li data-feature="install">
       <img class="fact-art" src={url("home/feature-install.svg")} width="40" height="40" alt="" />
       <h3>Unified Install</h3>
-      <p>Rivet Welcome installs and updates the lot, checks each sha256, and waves from the tray when there's something new.</p>
+      <p>Rivet Manager installs and updates the lot, checks each sha256, and waves from the tray when there's something new.</p>
     </li>
     <li data-feature="plays">
       <img class="fact-art" src={url("home/feature-plays.svg")} width="40" height="40" alt="" />
@@ -277,12 +277,12 @@ import islandArt from "../assets/mascot/island.svg?raw";
             <StatusBadge app={welcome.app} release={welcome.release} />
             <p>One app installs and updates all of Rivet, and a tray icon tells you when there's something new.</p>
             <p class="welcome-get">
-              <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Get Rivet Welcome →</a>
+              <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Get Rivet Manager →</a>
               {
                 welcome.release && (
-                  <a class="welcome-version" href={releasesLink("welcome")}>
+                  <a class="welcome-version" href={releasesLink("manager")}>
                     {welcome.release.version}, {welcome.release.prerelease ? "pre-release" : "stable"}
-                    <span class="vh">, Rivet Welcome releases</span>
+                    <span class="vh">, Rivet Manager releases</span>
                   </a>
                 )
               }

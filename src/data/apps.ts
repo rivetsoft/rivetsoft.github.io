@@ -13,8 +13,8 @@ export const appCategories = [
 
 export type AppCategory = (typeof appCategories)[number]["id"];
 
-/** The releases page's category filter: the home page's groups, with the desktop and Rivet Welcome as groups of their own. */
-export const releaseCategories = [{ id: "desktop", label: "Desktop" }, ...appCategories, { id: "welcome", label: "Rivet Welcome" }] as const;
+/** The releases page's category filter: the home page's groups, with the desktop and Rivet Manager as groups of their own. */
+export const releaseCategories = [{ id: "desktop", label: "Desktop" }, ...appCategories, { id: "welcome", label: "Rivet Manager" }] as const;
 
 export function releaseCategory(app: { category?: AppCategory; spotlight?: "desktop" | "welcome" }): string {
   return app.category ?? app.spotlight ?? "welcome";
@@ -31,6 +31,14 @@ export interface AppEntry {
   tagPrefixes: readonly string[];
   /** The command it installs, when it is not rivet-{slug}. */
   program?: string;
+  /**
+   * The app's name before a rename. Its old tags still count as this app's releases, except the
+   * copies a release under the new name also publishes for old installs to update from. Until the
+   * first release under the new name, the newest release still installs the old command.
+   */
+  renamedFrom?: { name: string; tagPrefix: string; program: string };
+  /** Its package in Rivet's Arch repository, when that is not rivet-{slug}. */
+  archPackage?: string;
   /** Included in the header. */
   nav: boolean;
   /** Short header label. Defaults to the name. */
@@ -42,7 +50,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "welcome" | "color";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -69,7 +77,7 @@ export interface AppEntry {
   points?: readonly string[];
   /** Shell lines shown on the short page. */
   source?: string;
-  /** Home page placement: the Desktop section (shell and compositor) or the Welcome band. Other apps go in the Apps section. */
+  /** Home page placement: the Desktop section (shell and compositor) or the Rivet Manager band. Other apps go in the Apps section. */
   spotlight?: "desktop" | "welcome";
   /** The Apps section group. Every app without a spotlight needs one. */
   category?: AppCategory;
@@ -177,20 +185,22 @@ export const allApps: AppEntry[] = [
       "A scrolling Wayland compositor for the Rivet desktop, built in Rust with Smithay. Scroll side to side or up and down, with workspaces per display, tabs, floating windows, an overview and chords. It is early, and its releases are pre-releases.",
   },
   {
-    slug: "welcome",
-    template: "welcome",
-    name: "Rivet Welcome",
+    slug: "manager",
+    template: "manager",
+    name: "Rivet Manager",
     line: "Installs and updates the shell and the apps.",
-    tagPrefixes: ["rivet-welcome-v"],
+    tagPrefixes: ["rivet-manager-v", "rivet-welcome-v"],
+    renamedFrom: { name: "Rivet Welcome", tagPrefix: "rivet-welcome-v", program: "rivet-welcome" },
+    archPackage: "rivet-welcome",
     nav: true,
-    navLabel: "Welcome",
+    navLabel: "Manager",
     spotlight: "welcome",
     applicationCategory: "UtilitiesApplication",
-    cardShot: "welcome-wide.png",
-    cardAlt: "Rivet Welcome with two updates and an install under way",
-    cardCaption: "Rivet Welcome, with updates and an install under way.",
-    icon: "rivet-welcome.svg",
-    readme: "apps/rivet-welcome/README.md",
+    cardShot: "manager-apps-wide.png",
+    cardAlt: "Rivet Manager with two updates ready",
+    cardCaption: "Rivet Manager, with two updates ready.",
+    icon: "rivet-manager.svg",
+    readme: "apps/rivet-manager/README.md",
     summary:
       "Optional. Installs and updates Rivet Shell and the apps from their GitHub releases, and looks for new versions from a tray icon. Every app can still be installed from its own release.",
     points: [
@@ -199,9 +209,9 @@ export const allApps: AppEntry[] = [
       "An app installed by a package (AUR, a distribution, a build in /usr/local/bin) is shown and left alone.",
       "A tray icon checks at sign-in and on a schedule. It works with Rivet Shell, KDE, waybar and other StatusNotifierItem trays.",
     ],
-    source: `cargo build --release -p rivet-welcome
-./target/release/rivet-welcome --install-desktop-entry
-./target/release/rivet-welcome`,
+    source: `cargo build --release -p rivet-manager
+./target/release/rivet-manager --install-desktop-entry
+./target/release/rivet-manager`,
   },
   {
     slug: "files",
@@ -628,7 +638,7 @@ export const allApps: AppEntry[] = [
     readme: "apps/rivetctl/README.md",
     homePoints: [
       { icon: "pager", text: "A full-screen list of every app, or one command at a time" },
-      { icon: "bolt", text: "The same installs as Rivet Welcome, so they never disagree" },
+      { icon: "bolt", text: "The same installs as Rivet Manager, so they never disagree" },
       { icon: "tamagotchi", text: "Build an app from any branch, tag or commit" },
     ],
     homeShots: [
@@ -636,7 +646,7 @@ export const allApps: AppEntry[] = [
       { file: "screenshots/rivetctl-progress-wide.png", alt: "rivetctl updating Rivet Notes, with the download's progress" },
     ],
     summary:
-      "Installs, updates and removes the Rivet apps from the terminal, on the same engine as Rivet Welcome.",
+      "Installs, updates and removes the Rivet apps from the terminal, on the same engine as Rivet Manager.",
   },
 ];
 
@@ -652,17 +662,19 @@ export const releaseApps = pageApps.filter((app) => app.tagPrefixes.length > 0);
 /** The apps the install guide lists, in its order: every released app that installs for one person. */
 export const installApps = releaseApps.filter((app) => !app.systemInstall);
 
-export function programFor(app: { slug: string; program?: string }): string {
+/** The command an app's release installs: the old one, for a renamed app whose newest release is still under the old name. */
+export function programFor(app: { slug: string; program?: string; renamedFrom?: { tagPrefix: string; program: string } }, release?: { tag: string }): string {
+  if (app.renamedFrom && release?.tag.startsWith(app.renamedFrom.tagPrefix)) return app.renamedFrom.program;
   return app.program ?? `rivet-${app.slug}`;
 }
 
 /** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
  *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
-const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "welcome", "calendar", "color", "fetch", "snip", "vice", "shell"];
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
 
-export function archPackageFor(app: { slug: string }): string {
-  return `rivet-${app.slug}`;
+export function archPackageFor(app: { slug: string; archPackage?: string }): string {
+  return app.archPackage ?? `rivet-${app.slug}`;
 }
 
 export const navApps = pageApps.filter((app) => app.nav);

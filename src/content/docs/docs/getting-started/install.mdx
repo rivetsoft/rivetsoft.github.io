@@ -1,6 +1,6 @@
 ---
 title: Install
-description: Install the Rivet apps with Rivet Welcome, an AppImage, the portable build, or pacman on Arch.
+description: Install the Rivet apps with Rivet Manager, an AppImage, the portable build, or pacman on Arch.
 ---
 
 import { Aside, Steps, TabItem, Tabs } from '@astrojs/starlight/components';
@@ -8,21 +8,21 @@ import InstallDownloads from '../../../../components/InstallDownloads.astro';
 import { archApps, archPackageFor, releaseApps } from '../../../../data/apps';
 import { releaseFor, releasesLink } from '../../../../data/releases';
 
-export const welcome = releaseFor('welcome');
+export const manager = releaseFor('manager');
 
 There are three ways to install a Rivet app, and every app has all three:
 
-- **Rivet Welcome** installs and updates the apps for you. This is the usual way.
+- **Rivet Manager** installs and updates the apps for you. This is the usual way.
 - **An AppImage** is one file you run. Nothing is installed.
-- **The portable build** is an archive with `install.sh`, which installs the app for your user. It is the same file Welcome installs.
+- **The portable build** is an archive with `install.sh`, which installs the app for your user. It is the same file Rivet Manager installs.
 
 On Arch, pacman can also install them from [Rivet's repository](#arch-linux).
 
 The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, with its downloads, checksums, notes and GitHub's archive of the source code at its tag, is on the [releases page](/releases/).
 
-{welcome?.prerelease && (
+{manager?.prerelease && (
   <Aside type="caution" title="Pre-release">
-    Welcome <a href={releasesLink('welcome')}>{welcome.version}</a> is a pre-release.
+    Rivet Manager <a href={releasesLink('manager')}>{manager.version}</a> is a pre-release.
   </Aside>
 )}
 
@@ -30,15 +30,15 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
 <Steps>
 
-1. Download the Welcome AppImage, make it executable, and run it.
+1. Download the Rivet Manager AppImage, make it executable, and run it.
 
-   <InstallDownloads kind="appimage" slug="welcome" />
+   <InstallDownloads kind="appimage" slug="manager" />
 
-2. In Welcome, install the apps. They land in `~/.local/bin` and in your launcher. Welcome does not ask for a password.
+2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password.
 
 </Steps>
 
-What Welcome does after that is on the [Welcome page](/docs/welcome/). The terminal commands are in the [Welcome README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-welcome/README.md).
+What Rivet Manager does after that is on its [docs page](/docs/manager/). The terminal commands are in the [Rivet Manager README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-manager/README.md).
 
 ## Arch Linux
 
@@ -70,7 +70,7 @@ The released apps are in Rivet's own pacman repository, which is signed. pacman 
 
 </Steps>
 
-The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. Choose one way per app: an app installed by pacman and by Welcome runs from Welcome's copy. Removing an app, and building the packages yourself, are in [Rivet on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
+The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. Choose one way per app: an app installed by pacman and by Rivet Manager runs from Rivet Manager's copy. Removing an app, and building the packages yourself, are in [Rivet on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
 
 ## Alternative methods
 
@@ -115,7 +115,7 @@ In the app, Preferences, System, Add Rivet to the app launcher puts that AppImag
 
 ## Updating
 
-Welcome checks for new versions from its tray icon and updates the apps it installed. Apps from Rivet's Arch repository update with the rest of your system, through `sudo pacman -Syu`. For an AppImage, download the new one and run it in place of the old. For the portable build, run the new release's `install.sh` the same way; it replaces the old version.
+Rivet Manager checks for new versions from its tray icon and updates the apps it installed. Apps from Rivet's Arch repository update with the rest of your system, through `sudo pacman -Syu`. For an AppImage, download the new one and run it in place of the old. For the portable build, run the new release's `install.sh` the same way; it replaces the old version.
 
 ## From source
 
