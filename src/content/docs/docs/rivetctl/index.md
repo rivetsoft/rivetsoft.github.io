@@ -3,7 +3,7 @@ title: rivetctl
 description: rivetctl installs, updates and builds the Rivet apps from the terminal, and lets an AI assistant do the same.
 ---
 
-`rivetctl` is Rivet Welcome for the terminal. Run it on its own for a full-screen list of every app, or give it a command for scripts. It uses the same engine as Rivet Welcome, so the two always agree on what's installed and never install the same app at once.
+`rivetctl` is Rivet Manager for the terminal. Run it on its own for a full-screen list of every app, or give it a command for scripts. It uses the same engine as Rivet Manager, so the two always agree on what's installed and never install the same app at once.
 
 ![rivetctl's list of the Rivet apps in Rivet Terminal](../../../../assets/screenshots/rivetctl-wide.png)
 
@@ -33,7 +33,7 @@ Add `--json` to `list`, `install`, `update`, `remove`, `channel` or `doctor` for
 
 ## Channels
 
-Every app follows the channel chosen in [Rivet Welcome](/docs/welcome/#which-versions) (stable when there's none). One app can follow another: `rivetctl channel notes edge`. Rivet Welcome keeps that app on its channel too. `rivetctl channel notes default` puts it back.
+Every app follows the channel chosen in [Rivet Manager](/docs/manager/#which-versions) (stable when there's none). One app can follow another: `rivetctl channel notes edge`. Rivet Manager keeps that app on its channel too. `rivetctl channel notes default` puts it back.
 
 Edge is a build of each app's newest code, made every night. It can break, so keep backups of what you use it with.
 

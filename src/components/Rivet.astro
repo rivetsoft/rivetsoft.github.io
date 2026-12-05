@@ -1,0 +1,16 @@
+---
+// One of the drawn Rivets (src/rivets/art.ts) inline, so it takes the page's colors and theme.
+// With a label it's a picture for screen readers; without one it's decoration and hidden from them.
+import { rivetSvg, type RivetColor, type RivetPose } from "../rivets/art";
+
+interface Props {
+  pose?: RivetPose;
+  color?: RivetColor;
+  label?: string;
+  class?: string;
+}
+
+const { pose, color, label, class: className } = Astro.props;
+---
+
+<Fragment set:html={rivetSvg({ pose, color, label, class: className })} />

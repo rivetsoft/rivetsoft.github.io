@@ -13,6 +13,13 @@ export const appCategories = [
 
 export type AppCategory = (typeof appCategories)[number]["id"];
 
+/** The releases page's category filter: the home page's groups, with the desktop and Rivet Manager as groups of their own. */
+export const releaseCategories = [{ id: "desktop", label: "Desktop" }, ...appCategories, { id: "welcome", label: "Rivet Manager" }] as const;
+
+export function releaseCategory(app: { category?: AppCategory; spotlight?: "desktop" | "welcome" }): string {
+  return app.category ?? app.spotlight ?? "welcome";
+}
+
 export interface AppEntry {
   /** Route slug. The page is /{slug}/ */
   slug: string;
@@ -24,6 +31,14 @@ export interface AppEntry {
   tagPrefixes: readonly string[];
   /** The command it installs, when it is not rivet-{slug}. */
   program?: string;
+  /**
+   * The app's name before a rename. Its old tags still count as this app's releases, except the
+   * copies a release under the new name also publishes for old installs to update from. Until the
+   * first release under the new name, the newest release still installs the old command.
+   */
+  renamedFrom?: { name: string; tagPrefix: string; program: string };
+  /** Its package in Rivet's Arch repository, when that is not rivet-{slug}. */
+  archPackage?: string;
   /** Included in the header. */
   nav: boolean;
   /** Short header label. Defaults to the name. */
@@ -35,7 +50,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "welcome" | "color";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -51,15 +66,18 @@ export interface AppEntry {
   homeShots?: readonly { file: string; alt: string }[];
   /** README path inside the rivet-apps repository. */
   readme?: string;
-  /** A repository of its own, when it is not part of rivetsoft/apps. */
-  repo?: string;
+  /**
+   * Installed for everyone by its own install.sh (it asks for a password) and listed on the login
+   * screen, so the apps' install guide leaves it out and its own page says how (Softcore).
+   */
+  systemInstall?: boolean;
   /** Three short points for the home page, each with the throwback picture that is its bullet. */
   homePoints?: readonly { icon: string; text: string }[];
   /** Short facts for the generic page. */
   points?: readonly string[];
   /** Shell lines shown on the short page. */
   source?: string;
-  /** Home page placement: the Desktop section (shell and compositor) or the Welcome band. Other apps go in the Apps section. */
+  /** Home page placement: the Desktop section (shell and compositor) or the Rivet Manager band. Other apps go in the Apps section. */
   spotlight?: "desktop" | "welcome";
   /** The Apps section group. Every app without a spotlight needs one. */
   category?: AppCategory;
@@ -74,14 +92,27 @@ export interface AppEntry {
    * release it.
    */
   comingSoon?: boolean;
+  /**
+   * A page of its own outside the app pages, under public paths such as riveting/ (Riveting's
+   * page belongs with Rivet Cloud). A coming soon app with one links there in the menus and lists,
+   * still with no download or install line.
+   */
+  page?: string;
   /** schema.org applicationCategory. */
   applicationCategory: string;
 }
 
 export const repoUrl = "https://github.com/rivetsoft/apps";
-export const allReleasesUrl = `${repoUrl}/releases`;
-/** Softcore's repository, where its releases are too. */
-export const softcoreRepoUrl = "https://github.com/rivetsoft/softcore";
+
+/** The feature request form in the apps repository, the footer's Request a Feature link. */
+export const featureRequestUrl = `${repoUrl}/issues/new?template=feature_request.yml`;
+
+/** The feature request form for one app. GitHub fills only text fields from a link, so the title
+ *  carries the app's name; `app` names the dropdown's choice too, which GitHub ignores today. */
+export function featureRequestFor(app: { name: string }): string {
+  const params = new URLSearchParams({ template: "feature_request.yml", title: `${app.name}: `, app: app.name });
+  return `${repoUrl}/issues/new?${params}`;
+}
 
 /** Every app, held ones included. The site reads apps. */
 export const allApps: AppEntry[] = [
@@ -143,7 +174,8 @@ export const allApps: AppEntry[] = [
     cardAlt: "Softcore with three columns of windows on a strip that runs off both sides of the screen, under Rivet Shell's panel",
     cardCaption: "Softcore, with windows running off both sides.",
     icon: "softcore.svg",
-    repo: softcoreRepoUrl,
+    readme: "apps/softcore/README.md",
+    systemInstall: true,
     homePoints: [
       { icon: "squiggle", text: "Scroll side to side, or up and down" },
       { icon: "cassette", text: "Tabs, floats and scratchpads" },
@@ -153,20 +185,22 @@ export const allApps: AppEntry[] = [
       "A scrolling Wayland compositor for the Rivet desktop, built in Rust with Smithay. Scroll side to side or up and down, with workspaces per display, tabs, floating windows, an overview and chords. It is early, and its releases are pre-releases.",
   },
   {
-    slug: "welcome",
-    template: "welcome",
-    name: "Rivet Welcome",
+    slug: "manager",
+    template: "manager",
+    name: "Rivet Manager",
     line: "Installs and updates the shell and the apps.",
-    tagPrefixes: ["rivet-welcome-v"],
+    tagPrefixes: ["rivet-manager-v", "rivet-welcome-v"],
+    renamedFrom: { name: "Rivet Welcome", tagPrefix: "rivet-welcome-v", program: "rivet-welcome" },
+    archPackage: "rivet-welcome",
     nav: true,
-    navLabel: "Welcome",
+    navLabel: "Manager",
     spotlight: "welcome",
     applicationCategory: "UtilitiesApplication",
-    cardShot: "welcome-wide.png",
-    cardAlt: "Rivet Welcome with two updates and an install under way",
-    cardCaption: "Rivet Welcome, with updates and an install under way.",
-    icon: "rivet-welcome.svg",
-    readme: "apps/rivet-welcome/README.md",
+    cardShot: "manager-apps-wide.png",
+    cardAlt: "Rivet Manager with two updates ready",
+    cardCaption: "Rivet Manager, with two updates ready.",
+    icon: "rivet-manager.svg",
+    readme: "apps/rivet-manager/README.md",
     summary:
       "Optional. Installs and updates Rivet Shell and the apps from their GitHub releases, and looks for new versions from a tray icon. Every app can still be installed from its own release.",
     points: [
@@ -175,9 +209,9 @@ export const allApps: AppEntry[] = [
       "An app installed by a package (AUR, a distribution, a build in /usr/local/bin) is shown and left alone.",
       "A tray icon checks at sign-in and on a schedule. It works with Rivet Shell, KDE, waybar and other StatusNotifierItem trays.",
     ],
-    source: `cargo build --release -p rivet-welcome
-./target/release/rivet-welcome --install-desktop-entry
-./target/release/rivet-welcome`,
+    source: `cargo build --release -p rivet-manager
+./target/release/rivet-manager --install-desktop-entry
+./target/release/rivet-manager`,
   },
   {
     slug: "files",
@@ -383,7 +417,7 @@ export const allApps: AppEntry[] = [
   {
     slug: "vice",
     homeShots: [
-      { file: "screenshots/rivet-vice-wide.png", alt: "Rivet Vice inside a trip archive, with folders of photos, maps and notes and a dozen files" },
+      { file: "screenshots/rivet-vice-wide.png", alt: "Rivet Vice inside a trip archive, with its icon toolbar, folders of photos, maps and notes and a dozen files" },
     ],
     homePoints: [
       { icon: "cd", text: "Zip, tar, 7z and more" },
@@ -397,7 +431,7 @@ export const allApps: AppEntry[] = [
     nav: false,
     applicationCategory: "UtilitiesApplication",
     cardShot: "rivet-vice-wide.png",
-    cardAlt: "Rivet Vice inside a trip archive, with folders of photos, maps and notes and a dozen files",
+    cardAlt: "Rivet Vice inside a trip archive, with its icon toolbar, folders of photos, maps and notes and a dozen files",
     cardCaption: "Rivet Vice, looking inside an archive.",
     icon: "rivet-vice.svg",
     readme: "apps/rivet-vice/README.md",
@@ -542,6 +576,32 @@ export const allApps: AppEntry[] = [
       "A video and music player: a queue of files, folders and playlists, previews as you seek, tracks and subtitles, and it picks up where you left off.",
   },
   {
+    slug: "riveting",
+    category: "organize",
+    comingSoon: true,
+    page: "riveting/",
+    name: "Riveting",
+    line: "A chat with each of your Rivets.",
+    icon: "riveting.svg",
+    homePoints: [
+      { icon: "smiley", text: "Each Rivet has a name, a title, a face and a soul you write for it" },
+      { icon: "checkbox", text: "Rooms with a lead, and a board everyone shares" },
+      { icon: "floppy", text: "Memory in plain Markdown files you can read" },
+    ],
+    homeShots: [
+      { file: "screenshots/riveting-chat-wide.png", alt: "Riveting with a chat open with a Rivet named Nova: a reply, a side conversation folded into one line, a Needs you card and Nova's details" },
+      { file: "screenshots/riveting-room-wide.png", alt: "A room in Riveting with several Rivets and a lead" },
+      { file: "screenshots/riveting-board-wide.png", alt: "Riveting's board, with cards in To do, Working and Done" },
+    ],
+    tagPrefixes: ["riveting-v"],
+    program: "riveting",
+    nav: false,
+    applicationCategory: "CommunicationApplication",
+    readme: "apps/riveting/README.md",
+    summary:
+      "Riveting is a chat with each of your Rivets, the AI helpers that answer through your own Claude, Codex or Grok.",
+  },
+  {
     slug: "greeter",
     spotlight: "desktop",
     comingSoon: true,
@@ -578,7 +638,7 @@ export const allApps: AppEntry[] = [
     readme: "apps/rivetctl/README.md",
     homePoints: [
       { icon: "pager", text: "A full-screen list of every app, or one command at a time" },
-      { icon: "bolt", text: "The same installs as Rivet Welcome, so they never disagree" },
+      { icon: "bolt", text: "The same installs as Rivet Manager, so they never disagree" },
       { icon: "tamagotchi", text: "Build an app from any branch, tag or commit" },
     ],
     homeShots: [
@@ -586,7 +646,7 @@ export const allApps: AppEntry[] = [
       { file: "screenshots/rivetctl-progress-wide.png", alt: "rivetctl updating Rivet Notes, with the download's progress" },
     ],
     summary:
-      "Installs, updates and removes the Rivet apps from the terminal, on the same engine as Rivet Welcome.",
+      "Installs, updates and removes the Rivet apps from the terminal, on the same engine as Rivet Manager.",
   },
 ];
 
@@ -596,19 +656,25 @@ export const apps: AppEntry[] = allApps.filter((app) => !app.held);
 /** The apps with a page of their own: every listed app but the coming soon ones. */
 export const pageApps = apps.filter((app) => !app.comingSoon);
 
-/** Every app released from rivetsoft/apps, in the order the install guide lists them. */
-export const releaseApps = pageApps.filter((app) => app.tagPrefixes.length > 0 && !app.repo);
+/** Every app released from rivetsoft/apps. */
+export const releaseApps = pageApps.filter((app) => app.tagPrefixes.length > 0);
 
-/** Apps released from a repository of their own (Softcore), each read from its own releases. */
-export const ownRepoApps = pageApps.filter((app) => app.tagPrefixes.length > 0 && app.repo);
+/** The apps the install guide lists, in its order: every released app that installs for one person. */
+export const installApps = releaseApps.filter((app) => !app.systemInstall);
 
-/** "owner/name" of a github.com repository URL. */
-export function repoPath(url: string): string {
-  return new URL(url).pathname.replace(/^\/|\/$/g, "");
+/** The command an app's release installs: the old one, for a renamed app whose newest release is still under the old name. */
+export function programFor(app: { slug: string; program?: string; renamedFrom?: { tagPrefix: string; program: string } }, release?: { tag: string }): string {
+  if (app.renamedFrom && release?.tag.startsWith(app.renamedFrom.tagPrefix)) return app.renamedFrom.program;
+  return app.program ?? `rivet-${app.slug}`;
 }
 
-export function programFor(app: { slug: string; program?: string }): string {
-  return app.program ?? `rivet-${app.slug}`;
+/** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
+ *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell"];
+export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
+
+export function archPackageFor(app: { slug: string; archPackage?: string }): string {
+  return app.archPackage ?? `rivet-${app.slug}`;
 }
 
 export const navApps = pageApps.filter((app) => app.nav);

@@ -1,8 +1,9 @@
 ---
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
-// with Rivet Welcome to install them), Desktop (Rivet Shell, its plugins, and Softcore), Docs and
-// Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
-// Without JavaScript, Apps and Desktop are plain links to their home page sections. On a
+// with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
+// Rivet Cloud microsite, which Riveting's page belongs to), Releases,
+// Docs and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
+// Without JavaScript, Apps and Desktop are plain links to their hubs' pages. On a
 // phone, the menus open in place as sections of the Menu sheet.
 import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
 import { url } from "../paths";
@@ -15,13 +16,14 @@ const { current = "" } = Astro.props;
 const groups = appCategories
   .map((category) => ({ ...category, apps: apps.filter((app) => app.category === category.id) }))
   .filter((group) => group.apps.length > 0);
-const welcome = appBySlug("welcome");
+const welcome = appBySlug("manager");
 const shell = appBySlug("shell");
 const softcore = appBySlug("softcore");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
 const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comingSoon);
-const inApps = groups.some((group) => group.apps.some((app) => app.slug === current)) || current === "welcome";
-const inDesktop = ["shell", "softcore", "plugins"].includes(current);
+// An app with a page of its own elsewhere (Riveting's, with Rivet Cloud) leaves Apps unmarked there.
+const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "apps";
+const inDesktop = ["shell", "softcore", "plugins", "desktop"].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
 ---
 
@@ -35,9 +37,9 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
   </button>
   <nav id="site-nav" class="site-nav" aria-label="Pages">
     <div class="menu-item" data-menu>
-      <a class="menu-top" href={url("#apps-title")} aria-current={inApps ? "true" : undefined} data-menu-link>Apps</a>
-      <button type="button" class="menu-top" aria-expanded="false" aria-controls="menu-apps" data-menu-button hidden aria-current={inApps ? "true" : undefined}>
-        Apps <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
+      <a class="menu-top" href={url("apps/")} aria-current={inApps ? "true" : undefined} data-menu-link>Apps</a>
+      <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-apps" data-menu-button hidden aria-current={inApps ? "true" : undefined}>
+        <span class="menu-arrow-name">Apps</span><span class="vh"> menu</span> <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
       </button>
       <div class="menu-panel menu-panel-apps" id="menu-apps" data-menu-panel hidden>
         <div class="mega" style={`--cols: ${groups.length}`}>
@@ -60,10 +62,10 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
                     );
                     return (
                       <li>
-                        {app.comingSoon ? (
+                        {app.comingSoon && !app.page ? (
                           <div class="mega-app is-soon">{inner}</div>
                         ) : (
-                          <a class="mega-app" href={url(`${app.slug}/`)} aria-current={here(app.slug)}>
+                          <a class="mega-app" href={url(app.page ?? `${app.slug}/`)} aria-current={here(app.slug)}>
                             {inner}
                           </a>
                         )}
@@ -80,7 +82,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
             <p class="mega-name">{welcome.name}</p>
             <p class="mega-line">{welcome.line}</p>
             <a class="mega-btn" href={url("docs/getting-started/install/#get-started")}>Install</a>
-            <a class="mega-more" href={url("welcome/")} aria-current={here("welcome")}>About Rivet Welcome</a>
+            <a class="mega-more" href={url("manager/")} aria-current={here("manager")}>About Rivet Manager</a>
             {welcomeSoon.map((app) => (
               <div class="mega-app is-soon mega-beside">
                 {app.icon && <img src={url(app.icon)} width="32" height="32" alt="" />}
@@ -94,15 +96,18 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
           </section>
         </div>
         <p class="mega-foot">
-          <a href={url("#apps-title")}>Every app on the home page</a>
-          <a href={url("docs/apps/")}>Apps in the docs</a>
+          <a href={url("apps/")} aria-current={here("apps")}>View all Apps</a>
+          <span class="mega-sep" aria-hidden="true">|</span>
+          <a href={url("docs/apps/")}>App Docs</a>
+          <span class="mega-sep" aria-hidden="true">|</span>
+          <a href={url("releases/")}>App Releases</a>
         </p>
       </div>
     </div>
     <div class="menu-item" data-menu>
-      <a class="menu-top" href={url("#desktop-title")} aria-current={inDesktop ? "true" : undefined} data-menu-link>Desktop</a>
-      <button type="button" class="menu-top" aria-expanded="false" aria-controls="menu-desktop" data-menu-button hidden aria-current={inDesktop ? "true" : undefined}>
-        Desktop <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
+      <a class="menu-top" href={url("desktop/")} aria-current={inDesktop ? "true" : undefined} data-menu-link>Desktop</a>
+      <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-desktop" data-menu-button hidden aria-current={inDesktop ? "true" : undefined}>
+        <span class="menu-arrow-name">Desktop</span><span class="vh"> menu</span> <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
       </button>
       <div class="menu-panel menu-panel-desktop" id="menu-desktop" data-menu-panel hidden>
         <div class="desk">
@@ -145,8 +150,15 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
             </section>
           ))}
         </div>
+        <p class="mega-foot">
+          <a href={url("desktop/")} aria-current={here("desktop")}>View the Desktop</a>
+          <span class="mega-sep" aria-hidden="true">|</span>
+          <a href={url("plugins/")}>Plugins</a>
+        </p>
       </div>
     </div>
+    <a href={url("cloud/")} aria-current={current === "cloud" || current === "riveting" ? "true" : undefined}>Cloud</a>
+    <a href={url("releases/")} aria-current={here("releases")}>Releases</a>
     <a href={url("docs/")} aria-current={here("docs")}>Docs</a>
     <a href={url("blog/")} aria-current={here("blog")}>Blog</a>
     <a class="repo" href={repoUrl} aria-label="GitHub repository" title="GitHub repository">
@@ -183,14 +195,29 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     var menuBtn = document.getElementById("menu-toggle");
     var themeBtn = document.getElementById("theme");
     var wide = window.matchMedia("(min-width: 960px) and (hover: hover)");
+    var desk = window.matchMedia("(min-width: 960px)");
     var items = Array.prototype.slice.call(document.querySelectorAll("[data-menu]"));
     var timers = new Map();
 
+    // On a phone the open menu is a sheet that scrolls on its own, from just under the header's
+    // top row to the bottom of the screen, while the page behind it stays put.
+    function fitSheet() {
+      nav.style.setProperty("--menu-top", Math.max(0, nav.getBoundingClientRect().top) + "px");
+    }
+    function setSheet(open) {
+      nav.classList.toggle("is-open", open);
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      document.documentElement.classList.toggle("menu-locked", open && !desk.matches);
+      if (open) fitSheet();
+    }
     if (menuBtn && nav) {
       menuBtn.addEventListener("click", function () {
-        var open = !nav.classList.contains("is-open");
-        nav.classList.toggle("is-open", open);
-        menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        setSheet(!nav.classList.contains("is-open"));
+      });
+      window.addEventListener("resize", function () {
+        if (!nav.classList.contains("is-open")) return;
+        document.documentElement.classList.toggle("menu-locked", !desk.matches);
+        fitSheet();
       });
     }
 
@@ -216,11 +243,21 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
       return Array.prototype.slice.call(parts(item).panel.querySelectorAll("a"));
     }
 
-    // With the script, Apps and Desktop become buttons that open their menus; without it they stay links.
+    // With the script, Apps and Desktop each get a button that opens their menu. On a wide screen
+    // it is the arrow beside the link, which still goes to the hub; in the phone's sheet it takes
+    // the link's place, so the sheet's lists still fold open. Without the script they stay links.
     items.forEach(function (item) {
       var p = parts(item);
-      item.querySelector("[data-menu-link]").hidden = true;
+      var link = item.querySelector("[data-menu-link]");
+      item.classList.add("has-menu");
       p.button.hidden = false;
+      link.addEventListener("keydown", function (event) {
+        if (event.key !== "ArrowDown") return;
+        event.preventDefault();
+        closeAll(item);
+        setOpen(item, true);
+        links(item)[0].focus();
+      });
       p.button.addEventListener("click", function () {
         var open = p.panel.hidden;
         closeAll(item);
@@ -259,7 +296,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
         if (!wide.matches) return;
         later(item, function () {
           if (!item.contains(document.activeElement)) setOpen(item, false);
-        }, 250);
+        }, 350);
       });
     });
 
@@ -425,6 +462,18 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 
   .site-nav.is-open {
     display: flex;
+    max-height: calc(100vh - var(--menu-top, 4rem));
+    max-height: calc(100dvh - var(--menu-top, 4rem));
+    box-sizing: border-box;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Only the root stops scrolling. Hiding the body's overflow too would make it a scroll box of its
+     own, which unsticks the header, so a menu opened after scrolling would open off screen. */
+  :global(html.menu-locked) {
+    overflow: hidden;
   }
 
   .site-nav > a,
@@ -446,6 +495,13 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 
   .menu-item.is-open .menu-caret {
     transform: rotate(180deg);
+  }
+
+  /* In the phone's sheet the menu's button stands in for the link, named and with its arrow. */
+  @media (max-width: 959px) {
+    .menu-item.has-menu > [data-menu-link] {
+      display: none;
+    }
   }
 
   .repo {
@@ -577,7 +633,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     border-top: 2px dashed #24121b;
   }
 
-  /* Rivet Welcome's column is a yellow sticker: the one place to install everything. */
+  /* Rivet Manager's column is a yellow sticker: the one place to install everything. */
   .mega-welcome {
     align-self: start;
     display: flex;
@@ -635,13 +691,34 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     max-width: none;
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem 1.5rem;
+    align-items: center;
+    gap: 0.4rem 0.8rem;
     margin: 0.9rem 0 0;
     padding: 0.75rem 0.45rem 0;
     border-top: 2px solid var(--line);
     font-family: "Space Mono", ui-monospace, monospace;
     font-size: 0.85rem;
     font-weight: 700;
+  }
+
+  .mega-sep {
+    color: var(--muted);
+    font-weight: 400;
+  }
+
+  /* On a phone the three links and their separators stay on one line, like the wide menu. */
+  @media (max-width: 959px) {
+    .mega-foot {
+      flex-wrap: nowrap;
+      gap: 0.35rem;
+      padding-inline: 0;
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+
+    .menu-panel .mega-foot a {
+      padding-inline: 0.15rem;
+    }
   }
 
   .desk-links {
@@ -668,13 +745,16 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
       display: none;
     }
 
-    .site-nav {
+    .site-nav,
+    .site-nav.is-open {
       display: flex;
       flex-basis: auto;
       flex-direction: row;
       align-items: center;
       gap: 0.15rem;
       padding-bottom: 0;
+      max-height: none;
+      overflow: visible;
     }
 
     /* On a wide screen a panel hangs under the header, at the right, over the page. */
@@ -702,6 +782,36 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 
     .desk {
       grid-template-columns: 1fr 1fr;
+    }
+
+    /* On a wide screen the link goes to the hub and the arrow beside it opens the menu; its name
+       is read out but not shown. */
+    .menu-item {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .menu-item.has-menu > [data-menu-link] {
+      padding-right: 0.15rem;
+    }
+
+    .menu-arrow {
+      justify-content: center;
+      min-width: 28px;
+      padding: 0 0.35rem 0 0.2rem;
+    }
+
+    .menu-arrow-name {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    .menu-arrow[aria-current] {
+      text-decoration: none;
     }
   }
 </style>

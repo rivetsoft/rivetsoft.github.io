@@ -7,6 +7,7 @@ import { getImage } from "astro:assets";
 import Screenshot from "./Screenshot.astro";
 import Throwback from "./Throwback.astro";
 import { statusFor, statusLabel, type AppEntry } from "../data/apps";
+import { releasesLink } from "../data/releases";
 import type { AppRelease } from "../data/release-model";
 import { assetShot, screenshot, shotSizes } from "../data/shots";
 import { url } from "../paths";
@@ -15,7 +16,7 @@ interface Props {
   app: AppEntry;
   release?: AppRelease;
   /** Heading level for the name: h3 in the Desktop section, h4 inside an Apps group. */
-  heading: "h3" | "h4";
+  heading: "h2" | "h3" | "h4";
   /** A line above the name, such as "The shell". */
   role?: string;
   /** Lead with the card screenshot, full width. */
@@ -29,9 +30,10 @@ interface Props {
 const { app, release, heading: Heading, role, lead = false, note, links = [] } = Astro.props;
 const status = statusFor(app, release);
 const soon = status === "soon";
-const page = url(`${app.slug}/`);
+const page = url(app.page ?? `${app.slug}/`);
+const linked = !soon || Boolean(app.page);
 const icon = app.icon ?? app.homeIcon;
-const version = !soon && release && (release.prerelease ? `${release.version} pre-release, ${release.dateLabel}` : `${release.version}, ${release.dateLabel}`);
+const version = !soon && release && `Latest: ${release.version}, ${release.dateLabel}`;
 const thumbs = await Promise.all(
   (app.homeShots ?? []).map(async (shot) => {
     const img = assetShot(shot.file);
@@ -52,10 +54,10 @@ const thumbs = await Promise.all(
   <div class="app-card-body">
     {icon && <img class="app-card-icon" src={url(icon)} width="80" height="80" alt="" loading="lazy" />}
     {role && <p class="app-card-role">{role}</p>}
-    <Heading class="app-card-name">{soon ? app.name : <a href={page}>{app.name}</a>}</Heading>
+    <Heading class="app-card-name">{linked ? <a href={page}>{app.name}</a> : app.name}</Heading>
     <p class="app-card-status">
       <span class={`badge badge-${status}`}>{statusLabel[status]}</span>
-      {version && <span class="card-version">{version}</span>}
+      {version && <a class="card-version" href={releasesLink(app.slug)}>{version}<span class="vh">, {app.name} releases</span></a>}
     </p>
     <p class="app-card-line">{app.line}</p>
     {
@@ -71,7 +73,7 @@ const thumbs = await Promise.all(
       )
     }
     {note && <p class="app-card-note">{note}</p>}
-    {!soon && (
+    {linked && (
     <p class="app-card-actions">
       <a class="show-more" href={page}>
         More<span class="vh"> about {app.name}</span> <svg class="show-arrow" viewBox="0 0 24 16" aria-hidden="true">

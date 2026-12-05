@@ -1,0 +1,44 @@
+---
+title: Rivet Cloud
+description: The Rivet server you host yourself, and how each Rivet app connects to it. Coming soon, with an early build for testers.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+Rivet Cloud is the Rivet server you host yourself, on a VPS, a box at home or a Coolify host. The Rivet apps can sync with it, your Rivets can run on it, and your phone reaches it through its web app. Rivetsoft doesn't host Rivet Cloud for anyone. Hosting companies that offer Rivet Cloud in one click may be listed here later as recommended options.
+
+<Aside type="caution" title="Coming soon">
+Rivet Cloud isn't generally available. The early build is for testers: it's built from the main branch as an edge image, it can change from one build to the next, and it comes with no promise of support. [Setting it up](/docs/cloud/self-hosting/) has the steps.
+</Aside>
+
+No Rivet app needs Rivet Cloud, and none connects to one until you add a server. Each app's sync stays off until you turn it on.
+
+## Pairing a computer
+
+Each computer and phone pairs with a code. On a computer that's already paired, or in a browser on one, open **Preferences → Devices** on the server's page and choose **Pair a Device**. You get a six-digit code and a link, which work once, for 2 minutes. Every app below asks for the code the first time, and a computer pairs once for all its apps.
+
+## Connecting the apps
+
+| App | Where | What it does |
+| --- | --- | --- |
+| Rivet Notes | Preferences → Vaults: **Sync with Rivet Cloud** for each vault | Syncs that vault a few seconds after each save. A note changed on two computers is merged line by line; when both changed the same lines, the other copy is saved beside it as `Note (conflict, Laptop, DATE).md`. Files starting with a dot stay on the computer. |
+| Rivet Notes, Edit, Terminal | Preferences → Vaults, Window or Behavior: **Sync settings with Rivet Cloud** | Sends the settings that make sense on another computer: the look, fonts, color scheme, keys and editor choices. The later change wins. |
+| Rivet Calendar | The calendars' **+** menu: **Add a Rivet Cloud Account** | Syncs your calendars both ways, signed in as this computer, with no password. |
+| Rivet Bookmarks | Preferences → Rivet Cloud: **Sync bookmarks** | Syncs every minute and soon after each change, field by field. |
+| Riveting | Preferences → Rivet Cloud: **Move My Rivets** | Moves every Rivet, chat, room, card and memory to the server, which runs them from then on. **Bring Them Back** returns them. Install Claude, Codex or Grok on the server, and sign in, from the same page. |
+
+### Phones and other calendar apps
+
+Rivet Cloud is a CalDAV and CardDAV server at your server's address followed by `/dav`. Most apps find it from the server's address alone. In a computer's browser, open **Preferences → Calendars and contacts** and choose **Make an App Password**, one for each app (your phone's Calendar and Contacts, DAVx5, Thunderbird, GNOME Calendar, vdirsyncer). Sign in with your name as the user name and that password. It opens calendars and contacts and nothing else, and you can revoke it there.
+
+### The web app on your phone
+
+Open your server's address followed by `/app/` on your phone, pair it with a code from **Pair a Device → Phone**, then choose **Add to Home Screen** in your browser. Turn on notifications in **Preferences → Devices**. On iPhone, notifications work only for the app added to the home screen, and only when the server is on HTTPS.
+
+### AI agents
+
+Your server is an MCP server at its address followed by `/mcp`. Turn on **Let AI agents use my data** in **Preferences → AI agents**, then add that address as a connector in Claude, ChatGPT, Claude Code, Codex or another agent. The agent sends you to an approval page, where you tick **Read**, **Change** or both for Notes. For a script, **Make an Agent Token** there instead.
+
+## What isn't built yet
+
+A Rivet on the server has a computer of its own only if the server's owner sets computers up: [System requirements](/docs/cloud/self-hosting/#computers-for-rivets) has what they need. Rooms, calendars, address books and bookmarks groups can't be shared yet, only notes vaults. Calendars have no free and busy times or invitations between people. The [Rivet Cloud README](https://github.com/rivetsoft/apps/tree/main/apps/rivet-cloud) keeps the full list.

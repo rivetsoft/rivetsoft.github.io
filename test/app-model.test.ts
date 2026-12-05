@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { allApps, appCategories, apps, navApps, ownRepoApps, pageApps, releaseApps, statusFor } from "../src/data/apps.ts";
+import { allApps, appCategories, apps, archApps, archPackageFor, installApps, navApps, pageApps, releaseApps, statusFor } from "../src/data/apps.ts";
 
 const categoryIds = new Set<string>(appCategories.map((category) => category.id));
 
-test("every app outside the desktop and Welcome is in a known Apps group", () => {
+test("every app outside the desktop and Rivet Manager is in a known Apps group", () => {
   for (const app of allApps) {
     if (app.spotlight) {
       assert.equal(app.category, undefined, `${app.slug} has a spotlight and a category`);
@@ -28,21 +28,38 @@ test("the desktop section holds Rivet Shell and Softcore, with Rivet Greeter com
 });
 
 test("held apps stay off the site, its menus and the install guide", () => {
-  for (const list of [apps, pageApps, navApps, releaseApps, ownRepoApps]) {
+  for (const list of [apps, pageApps, navApps, releaseApps, installApps, archApps]) {
     assert.ok(list.every((app) => !app.held));
   }
 });
 
+test("the Arch repository's packages are the twelve released apps, with no coming soon app", () => {
+  assert.deepEqual(archApps.map(archPackageFor).sort(), [
+    "rivet-calendar", "rivet-color", "rivet-edit", "rivet-fetch", "rivet-files", "rivet-ftp",
+    "rivet-notes", "rivet-shell", "rivet-snip", "rivet-terminal", "rivet-vice", "rivet-welcome",
+  ]);
+  assert.ok(archApps.every((app) => !app.comingSoon));
+});
+
 test("coming soon apps are listed, but get no page, menu link, download or install line", () => {
   const soon = apps.filter((app) => app.comingSoon).map((app) => app.slug);
-  assert.deepEqual(soon, ["longshot", "reader", "cinema", "greeter", "rivetctl"]);
-  for (const list of [pageApps, navApps, releaseApps, ownRepoApps]) {
+  assert.deepEqual(soon, ["longshot", "reader", "cinema", "riveting", "greeter", "rivetctl"]);
+  for (const list of [pageApps, navApps, releaseApps, installApps]) {
     assert.ok(list.every((app) => !app.comingSoon));
   }
   for (const app of apps.filter((entry) => entry.comingSoon)) {
     assert.equal(statusFor(app, { prerelease: false }), "soon", `${app.slug} shows a release`);
     assert.ok(app.icon && app.homePoints?.length && app.homeShots?.length, `${app.slug} needs an icon, points and screenshots`);
   }
+});
+
+test("Riveting is listed with the apps, coming soon, and links to its own page with no app page of its own", () => {
+  const riveting = apps.find((app) => app.slug === "riveting");
+  assert.ok(riveting, "Riveting is listed");
+  assert.equal(riveting.category, "organize");
+  assert.equal(riveting.comingSoon, true);
+  assert.equal(riveting.page, "riveting/");
+  assert.ok(!pageApps.includes(riveting), "Riveting's page is its own, not an app page");
 });
 
 test("slugs are unique across every app, held ones included", () => {

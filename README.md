@@ -10,6 +10,8 @@ Versions and downloads are read from the [GitHub Releases](https://github.com/ri
 
 Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Shell, Rivet Welcome, Rivet Snip, Rivet Vice, Rivet Calendar, and Rivet Fetch are on the site. The home page leads with the desktop (Rivet Shell and Softcore), then the apps in groups with a filter, then Welcome as the installer. Facts come from the public repository. Screenshots are copied from `docs/screenshots`. The Notes, FTP, Edit, and Terminal pictures are recompressed RGB copies of those files.
 
+The Rivet Cloud microsite is `cloud/` (`src/pages/cloud/`, `src/layouts/Cloud.astro`): the site's header and footer, with its own menu under the header (`src/components/CloudNav.astro`, pages in `src/data/cloud.ts`). What each app gains from Rivet Cloud is `src/data/cloud-works.ts`. Riveting's page is `src/pages/riveting.astro`, outside `src/data/apps.ts` because Riveting is held back from release. Its Rivets are drawn in code (`src/rivets/art.ts`, shown with `src/components/Rivet.astro`, colored by `src/styles/rivets.css`): one set of poses in a few art directions, and `siteRivetStyle` picks the one the site uses. The page's feature pictures are scenes drawn the same way (`src/rivets/scenes.ts`), with the Rivets inside them. Both say Coming soon until they're released. The steps for setting up Rivet Cloud are in the docs (`src/content/docs/docs/cloud/`), not on the microsite.
+
 The Plugins page lists Rivet Shell's plugins. The official ones are the folders of `apps/rivet-shell/data/plugins` in `rivetsoft/apps`, read when the site is built; `src/data/plugins.ts` keeps a saved copy for when GitHub is unreachable. The shared ones are read from [`plugins/registry.json`](https://github.com/rivetsoft/apps/blob/main/plugins/registry.json) in `rivetsoft/apps` when the site is built, so a listing merged there shows on the next build. Each shared plugin's version comes from its author's release file, read at the same time. If the list is unreachable, the build uses `src/data/plugins.fallback.json`.
 
 The docs page Plugins and hooks (`src/content/docs/docs/shell/plugins.md`) is `apps/rivet-shell/PLUGINS.md` from `rivetsoft/apps` with site links. When that file changes, change the page to match.
@@ -37,6 +39,20 @@ npm run build
 
 The build writes `dist/`. `npm run preview` serves that folder, also on port 43123.
 
+### Checking a change
+
+After `npm run build`, run `npm test` and `node scripts/check-links.mjs`, which CI runs too.
+
+For anything that changes how a page looks, also run `npm run test:visual`. It needs Playwright's Chromium once (`npx playwright install chromium`). It compares the whole home page at 1440 and 390 pixels wide, in light and dark, with the saved screenshots in `test/visual/`. A gap between sections, a moved band or a clipped row fails it. It also checks that the footer fits its panel and the window on site and docs pages, from 360 to 1920 pixels wide. When it fails, `test/visual/out/` has the new shot and a diff with the changed pixels in red.
+
+When the change was meant, save new baselines and commit them with the change:
+
+```sh
+npm run test:visual -- --update
+```
+
+The shots are kept at a quarter of their width, so text antialiasing doesn't count. Versions and dates are covered, so a new release doesn't fail it. A new app or a longer blurb does fail it, and that's a meant change: update the baselines. The baselines are made with Playwright's Chromium on Linux. Other systems draw fonts a little differently, so CI doesn't run this check.
+
 ## Add an app
 
 App entries live in `src/data/apps.ts`. A new app needs a `tagPrefixes` entry, for example `rivet-notes-v` for tags `rivet-notes-v0.1.0`. Rivet Files also accepts bare tags such as `v0.6.0`. The badge follows the newest matching release: a final release is Released, a pre-release is Alpha, and no release is "No release yet". Set `laterPhrase` for an idea that should stay "Maybe later" until a tag exists.
@@ -50,6 +66,40 @@ App entries live in `src/data/apps.ts`. A new app needs a `tagPrefixes` entry, f
 The site rebuilds on every push to `main`, from Actions' Run workflow button, from a `repository_dispatch` of type `rivet-release`, and hourly. The build sends `GITHUB_TOKEN` to the GitHub API when Actions provides it.
 
 Put screenshots in `src/assets/screenshots/` and show them with the `Screenshot` component (or `Shot`, for a figure with a caption). The build makes AVIF and WebP copies in a few widths, so a phone loads one about as wide as its screen; the link around a picture opens the original. In the docs, link a picture by its relative path, such as `../../../../assets/screenshots/icons-wide.png`. If you do not have a picture, do not draw a fake window. Say "Screenshot coming".
+
+## Writing a blog post
+
+A post is a Markdown file in `src/content/blog/`; its file name is its address (`shell.md` is `/blog/shell/`). Every post starts like this, and `npm test` fails if a post is missing its description, category, keywords or cover:
+
+```yaml
+---
+title: "What a person would search for, then what's new"
+shortTitle: X vs Y # optional, at most 40 characters: the post's name in the site footer, where the full title would read as a headline
+description: One or two sentences, 50 to 160 characters, that answer the search. Shown in results and link previews.
+date: 2026-11-28
+author: Aaron Mazade
+category: progress # progress, releases, guides, comparisons or behind-the-build (src/data/blog.ts)
+keywords:
+  - the searches this post answers, two to six of them
+cover: ../../assets/screenshots/icons-wide.png # a real screenshot; also the picture in link previews
+coverAlt: What the cover shows, using a keyword where it fits naturally
+shareCover: false # optional: link previews show the site's picture instead, for a cover that shows an older look
+---
+```
+
+Choose the keywords first, then use them where they fit naturally: in the title, the first paragraph, a heading or two, and the pictures' alt text. Never repeat one just to repeat it. Each category has its own page (`/blog/category/progress/`), and the blog's filter links to them. Link to `/releases/` for versions rather than naming one, unless the version is the news.
+
+### Comparisons
+
+Posts in Comparisons put a Rivet app beside other apps. They point out differences; they don't compete.
+
+- **Facts, with links.** Every statement about another project is checked against its current docs, repository or source, with a link beside it. What can't be checked is left out.
+- **Fair to the other app.** Say what each is built with, the choices behind it, where it fits, and plainly when the other app is the better pick. No put-downs, and no adjectives about the other app that its own docs wouldn't use.
+- **Honest about Rivet.** Say what's alpha, what's missing and what's young.
+- **No numbers without a method.** No speed or memory figures unless every app was measured in the same conditions, with the method in the post.
+- **Their pictures stay theirs.** Use real screenshots of Rivet; link to the other projects' own screenshots instead of copying them.
+- **A short title.** Give every comparison a `shortTitle` of the form "X vs Y", such as "Files vs Nautilus, Dolphin, Nemo": the names alone, no verbs or tagline. The site footer lists comparisons by it; the post keeps its full title. `npm test` checks it.
+- **Dated.** Projects change. Say in the post how to report something out of date, and fix it when someone does.
 
 ## Releasing: what the site needs
 

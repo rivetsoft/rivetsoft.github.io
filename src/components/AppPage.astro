@@ -1,13 +1,14 @@
 ---
 // An app's marketing page: a blue band for the pitch, rows of screenshot and claim, then optional
 // bands for facts, a gallery and the download. Each app's body fills it with its own words.
+import PacmanLine from "./PacmanLine.astro";
 import PageBand from "./PageBand.astro";
 import ReleaseBlock from "./ReleaseBlock.astro";
 import Screenshot from "./Screenshot.astro";
 import Throwback from "./Throwback.astro";
 import type { ImageMetadata } from "astro";
-import { appBySlug, repoUrl, statusFor, statusLabel } from "../data/apps";
-import { releaseFor } from "../data/releases";
+import { appBySlug, featureRequestFor, repoUrl, statusFor, statusLabel } from "../data/apps";
+import { releaseFor, releasesLink } from "../data/releases";
 import { shotSizes } from "../data/shots";
 import { url } from "../paths";
 
@@ -42,20 +43,20 @@ const app = appBySlug(slug);
 const release = releaseFor(slug);
 const status = statusFor(app, release);
 const folder = app.readme ? app.readme.replace(/\/README\.md$/, "") : "";
-const codeUrl = app.repo ?? `${repoUrl}/tree/main/${folder}`;
+const codeUrl = `${repoUrl}/tree/main/${folder}`;
 ---
 
 <PageBand>
   <p class="app-kicker">
     {app.icon && <img src={url(app.icon)} width="40" height="40" alt="" />}
     <span class={`badge badge-${status}`}>{statusLabel[status]}</span>
-    {release && <span class="app-version">{release.version}, {release.dateLabel}</span>}
+    {release && <a class="app-version" href={releasesLink(slug)}>Latest: {release.version}, {release.dateLabel}</a>}
   </p>
   <h1>{app.name}</h1>
   <p class="band-page-lead">{lead}</p>
   <p>{text}</p>
   <div class="cta-actions">
-    <a class="btn btn-primary" href="#download">{release ? `Download ${release.version} →` : "Get It →"}</a>
+    <a class="btn btn-primary" href={release ? releasesLink(slug) : "#download"}>{release ? "Download →" : "Get It →"}</a>
     <a class="btn btn-secondary" href={url(`docs/${slug}/`)}>Docs</a>
     <a class="btn btn-secondary" href={codeUrl}>GitHub</a>
   </div>
@@ -137,8 +138,10 @@ const codeUrl = app.repo ?? `${repoUrl}/tree/main/${folder}`;
     <h2 id="download-title">Get {app.name}.</h2>
     <p class="app-band-lead">{download.lead}</p>
     <ReleaseBlock slug={slug} />
+    <PacmanLine slug={slug} />
     <p class="app-download-more">
       {download.links.map((link) => <a href={link.href}>{link.label}</a>)}
+      <a href={featureRequestFor(app)}>Request a Feature</a>
     </p>
     {download.small && <p class="app-download-small">{download.small}</p>}
   </div>

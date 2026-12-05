@@ -1,11 +1,12 @@
 ---
 import PageBand from "../components/PageBand.astro";
+import PacmanLine from "../components/PacmanLine.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
-import { appBySlug, repoUrl, statusFor, statusLabel } from "../data/apps";
+import { appBySlug, featureRequestFor, repoUrl, statusFor, statusLabel } from "../data/apps";
 import { assetByKind, formatBytes } from "../data/release-model";
-import { releaseFor } from "../data/releases";
+import { releaseFor, releasesLink } from "../data/releases";
 import { screenshot, shotSizes } from "../data/shots";
 import { url } from "../paths";
 // Rivet among the papers of an open folder, beside the downloads.
@@ -107,7 +108,7 @@ const numbers = [
   <p class="app-kicker">
     <img src={url(app.icon ?? "rivet-files.svg")} width="40" height="40" alt="" />
     <span class={`badge badge-${status}`}>{statusLabel[status]}</span>
-    {release && <span class="app-version">{release.version}, {release.dateLabel}</span>}
+    {release && <a class="app-version" href={releasesLink("files")}>Latest: {release.version}, {release.dateLabel}</a>}
   </p>
   <h1>Rivet Files</h1>
   <p class="band-page-lead">A Linux file manager with no GTK or Qt.</p>
@@ -116,7 +117,7 @@ const numbers = [
     panel, or keep a short toolbar and the files.
   </p>
   <div class="cta-actions">
-    <a class="btn btn-primary" href="#download">{release ? `Download ${release.version} →` : "Download →"}</a>
+    <a class="btn btn-primary" href={release ? releasesLink("files") : "#download"}>Download →</a>
     <a class="btn btn-secondary" href={url("docs/files/")}>Docs</a>
     <a class="btn btn-secondary" href={`${repoUrl}/tree/main/apps/rivet-files`}>GitHub</a>
   </div>
@@ -194,7 +195,7 @@ const numbers = [
 <section class="band app-numbers" aria-labelledby="numbers-title">
   <h2 id="numbers-title">Fast, and then idle.</h2>
   <p class="app-band-lead">
-    It draws only when something changes, so an open window uses no CPU.
+    Leave it open all day: while nothing in the window changes, it uses no CPU.
     <a href={`${repoUrl}/blob/main/apps/rivet-files/README.md`}>How these were measured</a> is in the README.
   </p>
   <ul class="app-stats">
@@ -217,10 +218,12 @@ const numbers = [
       for your user, with no root.
     </p>
     <ReleaseBlock slug="files" />
+    <PacmanLine slug="files" />
     <p class="app-download-more">
       <a href={url("docs/getting-started/install/")}>Install guide</a>
-      <a href={url("docs/files/#installing")}>Flatpak, Arch and building from source</a>
+      <a href={url("docs/files/#installing")}>Flatpak and building from source</a>
       <a href={`${repoUrl}/blob/main/apps/rivet-files/CHANGELOG.md`}>Changelog</a>
+      <a href={featureRequestFor(appBySlug("files"))}>Request a Feature</a>
     </p>
     <p class="app-download-small">Crash reports stay on your computer. Nothing is sent unless you choose to share it.</p>
   </div>

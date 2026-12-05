@@ -1,0 +1,554 @@
+/* The Rivet Cloud microsite and the Riveting page: the site's bands, with a halftone dot field
+   on the light sections and a soft cloud pattern on the bright ones. Both are still pictures. */
+.cloud-dots {
+  background-image: url("/cloud/texture-halftone.svg");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: min(36rem, 70%) auto;
+}
+
+.cloud-clouds {
+  background-image: url("/cloud/texture-clouds.svg");
+  background-size: 20rem auto;
+}
+
+/* The overview hero's blue, with faint pixel clouds in the open sky at three depths (10, 14 and
+   18% white): clear of the words, some tucked behind the edges of Rivet's cloud, and drawn at whole
+   multiples of their grid so the steps stay sharp. They're still pictures, so nothing moves. */
+.band-page.band-page-sky {
+  background:
+    url("/cloud/pixel-cloud-b-18.svg") right 1rem top 1.5rem / 60px auto no-repeat,
+    url("/cloud/pixel-cloud-a-14.svg") left 55% top 31rem / 96px auto no-repeat,
+    url("/cloud/pixel-cloud-d-10.svg") left -60px top 35rem / 176px auto no-repeat,
+    url("/cloud/pixel-cloud-c-18.svg") right 0.5rem top 39rem / 56px auto no-repeat,
+    linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+    linear-gradient(transparent 50%, var(--bg) 50%);
+}
+@media (min-width: 800px) {
+  .band-page.band-page-sky {
+    background:
+      url("/cloud/pixel-cloud-d-10.svg") left -70px top 0.75rem / 220px auto no-repeat,
+      url("/cloud/pixel-cloud-a-14.svg") left 46% top 2.5rem / 160px auto no-repeat,
+      url("/cloud/pixel-cloud-b-18.svg") right 4rem top 5.5rem / 80px auto no-repeat,
+      url("/cloud/pixel-cloud-c-18.svg") left 58% top 9rem / 56px auto no-repeat,
+      url("/cloud/pixel-cloud-a-18.svg") left 48% top 21rem / 96px auto no-repeat,
+      url("/cloud/pixel-cloud-b-10.svg") right -30px top 26rem / 100px auto no-repeat,
+      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+    linear-gradient(transparent 50%, var(--bg) 50%);
+  }
+}
+@media (min-width: 1100px) {
+  .band-page.band-page-sky {
+    background:
+      url("/cloud/pixel-cloud-d-10.svg") left -70px top 0.75rem / 220px auto no-repeat,
+      url("/cloud/pixel-cloud-a-14.svg") left 46% top 2.5rem / 160px auto no-repeat,
+      url("/cloud/pixel-cloud-c-10.svg") left 81% top 4rem / 56px auto no-repeat,
+      url("/cloud/pixel-cloud-b-18.svg") right 4rem top 5.5rem / 80px auto no-repeat,
+      url("/cloud/pixel-cloud-c-18.svg") left 54% top 10rem / 42px auto no-repeat,
+      url("/cloud/pixel-cloud-a-18.svg") left 48% top 21rem / 96px auto no-repeat,
+      url("/cloud/pixel-cloud-d-10.svg") right -90px top 20.5rem / 264px auto no-repeat,
+      url("/cloud/pixel-cloud-b-14.svg") right 5rem top 29rem / 60px auto no-repeat,
+      url("/cloud/pixel-cloud-a-10.svg") left 45% top 34.5rem / 128px auto no-repeat,
+      url("/cloud/pixel-cloud-b-14.svg") left 23% top 35.75rem / 80px auto no-repeat,
+      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+    linear-gradient(transparent 50%, var(--bg) 50%);
+  }
+}
+
+/* The apps band and the web and phone band read as one area: the purple and its texture belong to
+   the wrapper around both, so the texture runs on with no seam, and the bands inside are clear. */
+.band-apps.cloud-apps-run {
+  padding: 0;
+}
+.cloud-apps-run > .band {
+  background: none;
+}
+
+/* The /cloud/ hero: Rivet's house on its floating island, pixel art drawn at 1x and shown at 3x.
+   On desktop the art takes the wider column. */
+.band-page-art .cloud-hero-art img {
+  display: block;
+  width: min(100%, 744px);
+  height: auto;
+  margin-inline: auto;
+  image-rendering: pixelated;
+}
+@media (min-width: 800px) {
+  .band-page:has(.cloud-hero-art) .cta-layout {
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    gap: 2rem;
+  }
+}
+
+/* The AI note's band: an original 80s sci-fi ruin at night. Near-black, a red and orange glow on
+   the horizon behind a broken skyline, faint scanlines over it all, and embers drifting up. The
+   text sits on a solid dark panel. Embers only fade in place on a phone and stop with reduced motion. */
+.cloud-warzone {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    url("/cloud/warzone-skyline.svg") center bottom / auto 14rem repeat-x,
+    radial-gradient(ellipse 70% 45% at 50% 100%, rgba(255, 122, 48, 0.55), rgba(194, 24, 43, 0.35) 45%, transparent 75%),
+    linear-gradient(#0d0609 0%, #1a0a10 55%, #3a1018 100%);
+  color: #f7f2f4;
+}
+/* Two classes, so the site's own band padding, which loads later, doesn't win. */
+.band.cloud-warzone {
+  padding-top: clamp(7rem, 12vw, 10rem);
+  padding-bottom: clamp(17rem, 26vw, 22rem);
+}
+.cloud-warzone .cloud-split {
+  gap: 4.5rem;
+}
+@media (min-width: 900px) {
+  .cloud-warzone .cloud-split {
+    gap: 8rem;
+  }
+}
+.cloud-warzone::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: repeating-linear-gradient(to bottom, rgba(255, 61, 61, 0.06) 0 2px, transparent 2px 5px);
+}
+.cloud-warzone .cloud-split {
+  position: relative;
+}
+/* The segmented bars: unlit while waiting to be seen, then gaining a block every 0.45s, and the last
+   lit one blinking for good. */
+.hud-wait .hud-on {
+  opacity: 0.12;
+}
+.hud-live .hud-on {
+  animation: cloud-hud-gain 0.45s steps(1, end) calc(var(--n) * 0.45s + 0.3s) both;
+}
+.hud-live .hud-last {
+  animation:
+    cloud-hud-gain 0.45s steps(1, end) calc(var(--n) * 0.45s + 0.3s) both,
+    cloud-hud-blink 1.1s step-end calc(var(--n) * 0.45s + 0.75s) infinite;
+}
+@keyframes cloud-hud-gain {
+  from {
+    opacity: 0.12;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes cloud-hud-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.15;
+  }
+}
+.cloud-warzone .cloud-split-art svg {
+  filter: drop-shadow(0 0 1.5rem rgba(255, 110, 50, 0.35));
+}
+.cloud-warzone-panel {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 2px solid #ff3d3d;
+  box-shadow: 8px 8px 0 #000;
+  background: #170b11;
+  color: #f7f2f4;
+}
+.cloud-warzone-panel h2 {
+  color: #f7f2f4;
+}
+.cloud-warzone-panel a {
+  color: #fff270;
+}
+/* The turn in the AI note: a beat of space before and after, and the word set apart. */
+.cloud-warzone-turn {
+  margin-block: 1.6rem;
+  color: #fff270;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+.cloud-embers {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.cloud-embers span {
+  position: absolute;
+  bottom: 4rem;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #ffb347;
+  box-shadow: 0 0 6px 2px rgba(255, 110, 50, 0.7);
+  opacity: 0;
+  animation: cloud-ember-rise 9s linear infinite;
+}
+.cloud-embers span:nth-child(1) { left: 6%; animation-delay: 0s; }
+.cloud-embers span:nth-child(2) { left: 13%; animation-delay: -3.1s; animation-duration: 11s; }
+.cloud-embers span:nth-child(3) { left: 21%; animation-delay: -6.4s; }
+.cloud-embers span:nth-child(4) { left: 28%; animation-delay: -1.7s; animation-duration: 12s; }
+.cloud-embers span:nth-child(5) { left: 36%; animation-delay: -7.9s; }
+.cloud-embers span:nth-child(6) { left: 44%; animation-delay: -4.2s; animation-duration: 10s; }
+.cloud-embers span:nth-child(7) { left: 51%; animation-delay: -2.5s; }
+.cloud-embers span:nth-child(8) { left: 58%; animation-delay: -8.6s; animation-duration: 13s; }
+.cloud-embers span:nth-child(9) { left: 65%; animation-delay: -5.3s; }
+.cloud-embers span:nth-child(10) { left: 72%; animation-delay: -0.9s; animation-duration: 11s; }
+.cloud-embers span:nth-child(11) { left: 79%; animation-delay: -6.9s; }
+.cloud-embers span:nth-child(12) { left: 86%; animation-delay: -3.8s; animation-duration: 12s; }
+.cloud-embers span:nth-child(13) { left: 92%; animation-delay: -7.2s; }
+.cloud-embers span:nth-child(14) { left: 97%; animation-delay: -1.2s; animation-duration: 10s; }
+@keyframes cloud-ember-rise {
+  0% { opacity: 0; transform: translate(0, 0); }
+  15% { opacity: 0.9; }
+  100% { opacity: 0; transform: translate(1.5rem, -26rem); }
+}
+@keyframes cloud-ember-glow {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 0.8; }
+}
+@media (max-width: 719px) {
+  .cloud-embers span {
+    bottom: auto;
+    top: 30%;
+    animation-name: cloud-ember-glow;
+  }
+  .cloud-embers span:nth-child(odd) { top: 55%; }
+  .cloud-embers span:nth-child(3n) { top: 72%; }
+  .cloud-embers span:nth-child(4n) { top: 40%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cloud-embers span {
+    animation: none;
+    opacity: 0.5;
+  }
+}
+
+/* The overview's "Under construction." band: white, in either theme, over a pale city with cranes on it,
+   the hard-hat scene beside the words on a wide screen and above them on a phone. */
+.band.cloud-soon-band {
+  padding-bottom: clamp(11rem, 16vw, 14rem);
+  background: url("/cloud/city-skyline.svg") center bottom / auto 12rem repeat-x, #f7f2f4;
+  color: #24121b;
+}
+.cloud-soon-band h2 {
+  color: #24121b;
+}
+/* On a light page the site footer under that band takes the buildings' own fill, from the top of its
+   gap down, so the city rises out of it with no seam. The dark footer is left as it is. */
+:root[data-theme="light"] body:has(.cloud-soon-band) .rivet-footer {
+  margin-top: 0;
+  padding-top: 4rem;
+  background: #efe8ec;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) body:has(.cloud-soon-band) .rivet-footer {
+    margin-top: 0;
+    padding-top: 4rem;
+    background: #efe8ec;
+  }
+}
+.cloud-soon-card {
+  box-sizing: border-box;
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  width: 100%;
+  max-width: 64rem;
+  margin-inline: auto;
+}
+@media (min-width: 800px) {
+  .cloud-soon-card {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 2.5rem;
+  }
+}
+.cloud-soon-art svg {
+  display: block;
+  width: min(100%, 26rem);
+  height: auto;
+  margin: 0 auto;
+}
+.cloud-soon-card .app-download-more {
+  justify-content: flex-start;
+}
+.cloud-soon-card a {
+  color: #a3246a;
+}
+.cloud-soon-card .app-download-small {
+  color: #5c4652;
+}
+#coming-soon.app-download {
+  grid-template-columns: 1fr;
+}
+
+/* The badge in a page's blue band, and the quiet line for people who want to try it early. */
+.cloud-early {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}
+.band-page .cloud-early a {
+  color: #fff270;
+}
+
+/* A Memphis pattern of our own (renders/APPS-119/assets/src/memphis.py): the dense one behind a
+   section, with the words on a solid paper panel so they stay readable. It doesn't move. */
+.cloud-memphis {
+  background: #8ad4f6 url("/cloud/memphis-dense.svg") 0 0 / 30rem auto;
+}
+.cloud-memphis-sparse {
+  background-image: url("/cloud/memphis-sparse.svg");
+  background-size: 40rem auto;
+}
+.cloud-panel {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 3px solid #24121b;
+  box-shadow: 8px 8px 0 #24121b;
+  background: #f7f2f4;
+  color: #24121b;
+}
+.cloud-panel .app-band-lead,
+.cloud-panel .show-points span {
+  color: #24121b;
+}
+
+/* The one quiet link beside a hero's button. */
+.band-page .cta-actions {
+  align-items: center;
+}
+.band-page .cta-quiet {
+  color: #f7f2f4;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.band-page .cta-quiet:hover {
+  color: #fff270;
+}
+.band-page.band-page-riveting .cta-quiet,
+.band-page.band-page-riveting .cta-quiet:hover {
+  color: #24121b;
+}
+
+/* A drawing in a row's picture place, and that row's screenshot, smaller, under its points. */
+.cloud-row-art svg {
+  display: block;
+  width: min(100%, 34rem);
+  height: auto;
+  margin-inline: auto;
+}
+/* A phone's screenshot stays phone-sized beside its text, with a phone's rounded corners. */
+.show-row-phone .show-shot-link {
+  width: 100%;
+  max-width: 18rem;
+  justify-self: center;
+}
+.show-row-phone .show-shot {
+  border-radius: 1.75rem;
+}
+
+/* A jump to a section lands below the site's header and the Cloud bar, with room to spare. */
+main section[id],
+.app-rows .show-row[id] {
+  scroll-margin-top: calc(var(--mast-h, 3.5rem) + 3.5rem);
+}
+
+/* The "#" beside a section's heading, for copying its link. */
+.cloud-anchor {
+  margin-left: 0.4em;
+  color: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+h2:hover > .cloud-anchor,
+.cloud-anchor:focus-visible {
+  opacity: 0.55;
+}
+.cloud-anchor:hover {
+  opacity: 1;
+}
+@media (hover: none) {
+  .cloud-anchor {
+    opacity: 0.35;
+  }
+}
+
+/* The Apps page's jump grid, in the hero where a picture would be: each app's icon with its name
+   under it, as on the icon sheet, three across, under the words on a phone. */
+.cloud-icons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.cloud-icons li {
+  margin: 0;
+}
+.band-page .cloud-icons a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  height: 100%;
+  padding: 0.7rem 0.3rem 0.6rem;
+  border: 2px solid #24121b;
+  box-shadow: 4px 4px 0 #24121b;
+  background: #f7f2f4;
+  color: #24121b;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+.band-page .cloud-icons a:hover {
+  background: #fff270;
+}
+.band-page .cloud-icons a:focus-visible {
+  outline: 3px solid #fff270;
+  outline-offset: 2px;
+}
+.band-page-art .cloud-icons img {
+  width: 3rem;
+  height: 3rem;
+  margin: 0;
+}
+
+/* A grid of cards, each an icon, a name and a line, linking to more. */
+.cloud-cards {
+  display: grid;
+  gap: 1.25rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 620px) {
+  .cloud-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1100px) {
+  .cloud-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.cloud-cards li {
+  margin: 0;
+  max-width: none;
+}
+.cloud-card {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: 0.2rem 0.9rem;
+  height: 100%;
+  padding: 1rem 1.1rem;
+  border: 2px solid #24121b;
+  box-shadow: 5px 5px 0 var(--shadow-hard);
+  background: var(--bg-raised);
+  color: var(--fg);
+  text-decoration: none;
+}
+a.cloud-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--shadow-hard);
+}
+@media (prefers-reduced-motion: reduce) {
+  a.cloud-card:hover {
+    transform: none;
+  }
+}
+.cloud-card img {
+  grid-row: span 2;
+  width: 3rem;
+  height: 3rem;
+}
+.cloud-card strong {
+  font-size: 1.1rem;
+}
+.cloud-card span {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.cloud-card .badge {
+  justify-self: start;
+  white-space: nowrap;
+  margin-top: 0.35rem;
+  color: #24121b;
+}
+
+/* A section's own heading and lead, on the plain bands. */
+.cloud-section h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  letter-spacing: -0.03em;
+}
+.cloud-section .app-band-lead {
+  max-width: 44em;
+}
+.cloud-more {
+  margin-top: 1.75rem;
+}
+
+/* Words beside a scene: the picture on one side, a few short paragraphs on the other. */
+.cloud-split {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+.cloud-split-art svg {
+  display: block;
+  width: min(100%, 30rem);
+  height: auto;
+  margin-inline: auto;
+}
+@media (min-width: 900px) {
+  .cloud-split {
+    grid-template-columns: 1fr 1fr;
+    gap: 3.5rem;
+  }
+}
+.cloud-split p {
+  max-width: 34em;
+}
+
+/* "Coming soon" beside a row's title or a point. */
+.cloud-soon {
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+/* The list of plain statements on Privacy: a term, then what it means. */
+.cloud-terms {
+  display: grid;
+  gap: 1.75rem 3rem;
+  margin: 2rem 0 0;
+}
+@media (min-width: 900px) {
+  .cloud-terms {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.cloud-terms div {
+  padding-left: 1rem;
+  border-left: 4px solid var(--accent);
+}
+.cloud-terms dt {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.cloud-terms dd {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+.cloud-terms dd + dd {
+  margin-top: 0.5rem;
+}

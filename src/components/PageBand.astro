@@ -1,10 +1,16 @@
 ---
 // A page header in the home page's style: a blue band, flush under the site header, with a wavy yellow
 // and pink edge along the bottom.
-// The default slot is the words; the "art" slot is a picture beside them.
+// The default slot is the words; the "art" slot is a picture beside them. `tone` gives a page a
+// band of its own (Riveting's dotted paper, the Rivet Cloud overview's pixel clouds).
+interface Props {
+  tone?: "riveting" | "sky";
+}
+
+const { tone } = Astro.props;
 ---
 
-<section class="band band-cta band-page">
+<section class:list={["band band-cta band-page", tone && `band-page-${tone}`]}>
   <div class="cta-layout">
     <div class="cta-copy"><slot /></div>
     <div class="band-page-art"><slot name="art" /></div>
@@ -17,9 +23,15 @@
 </section>
 
 <style is:global>
-  /* Flush under the site header: no wave on top, so less room is needed above the words. */
+  /* Flush under the site header: no wave on top, so less room is needed above the words. With no
+     wave to lay over a band above, it isn't pulled up the way other blue bands are, which would put
+     its top under the sticky header, and its blue starts at its top edge. */
   .band-page {
+    margin-top: 0;
     padding-top: 3.5rem;
+    background:
+      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+      linear-gradient(transparent 50%, var(--bg) 50%);
   }
   .band-page::before {
     content: none;

@@ -6,8 +6,13 @@ import starlight from "@astrojs/starlight";
 import { apps } from "./src/data/apps.ts";
 
 // The docs sidebar's Apps section: every app the site lists that has a docs page, by name. The
+<<<<<<< HEAD
 // shell and Softcore have the Desktop section, and Welcome and rivetctl are with Getting started.
 const notInApps = new Set(["shell", "softcore", "welcome", "rivetctl"]);
+=======
+// shell and Softcore have the Desktop section, and Rivet Manager is with Getting started.
+const notInApps = new Set(["shell", "softcore", "manager"]);
+>>>>>>> origin/main
 const appDocs = apps
   .filter((app) => !notInApps.has(app.slug))
   .filter((app) => existsSync(new URL(`./src/content/docs/docs/${app.slug}/`, import.meta.url)))
@@ -22,6 +27,13 @@ export default defineConfig({
   site: "https://rivetsoft.github.io",
   base: "/",
   trailingSlash: "always",
+  // The Rivet Cloud microsite's Apps page was called Works with.
+  redirects: {
+    "/cloud/works-with/": "/cloud/apps/",
+    // Rivet Manager was Rivet Welcome until December 2026.
+    "/welcome/": "/manager/",
+    "/docs/welcome/": "/docs/manager/",
+  },
   compressHTML: true,
   server: {
     host: "0.0.0.0",
@@ -31,7 +43,7 @@ export default defineConfig({
     starlight({
       title: "Rivetsoft",
       description:
-        "Notes on Rivet Shell, Rivet Welcome, and the apps. Each one also runs on its own.",
+        "Notes on Rivet Shell, Rivet Manager, and the apps. Each one also runs on its own.",
       favicon: "/rivet-mark.svg",
       logo: {
         src: "./public/rivet-files.svg",
@@ -44,13 +56,16 @@ export default defineConfig({
       },
       components: {
         Header: "./src/components/DocsHeader.astro",
-        Footer: "./src/components/DocsFooter.astro",
         Head: "./src/components/DocsHead.astro",
       },
       lastUpdated: false,
       pagefind: true,
       disable404Route: true,
       head: [
+        // Beside the SVG icon: favicon.ico for browsers and services that don't read SVG, and
+        // the icon iOS puts on the home screen.
+        { tag: "link", attrs: { rel: "icon", href: "/favicon.ico", sizes: "16x16 32x32 48x48" } },
+        { tag: "link", attrs: { rel: "apple-touch-icon", href: "/apple-touch-icon.png" } },
         {
           tag: "script",
           attrs: {
@@ -69,8 +84,12 @@ export default defineConfig({
             { label: "Install", link: "/docs/getting-started/install/" },
             { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
             { label: "How colors work", link: "/docs/colors/" },
+<<<<<<< HEAD
             { label: "Rivet Welcome", link: "/docs/welcome/" },
             { label: "rivetctl", link: "/docs/rivetctl/" },
+=======
+            { label: "Rivet Manager", link: "/docs/manager/" },
+>>>>>>> origin/main
           ],
         },
         {
@@ -99,6 +118,28 @@ export default defineConfig({
           ],
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },
+        {
+          label: "Rivet Cloud",
+          items: [
+            { label: "Overview", link: "/docs/cloud/" },
+            { label: "Setting it up", link: "/docs/cloud/self-hosting/" },
+            { label: "Troubleshooting", link: "/docs/cloud/troubleshooting/" },
+          ],
+        },
+        {
+          label: "About Rivet",
+          items: [
+            { label: "Ethos", link: "/docs/contributing/ethos/" },
+            { label: "Privacy", link: "/docs/privacy/" },
+          ],
+        },
+        {
+          label: "Contributing",
+          items: [
+            { label: "Contributing", link: "/docs/contributing/" },
+            { label: "Building an app", link: "/docs/contributing/building-an-app/" },
+          ],
+        },
       ],
     }),
     sitemap(),

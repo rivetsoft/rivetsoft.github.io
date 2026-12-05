@@ -55,11 +55,11 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
       ],
     },
     {
-      pic: await pic(notesMenu, "The Notes panel item: tasks with a due badge, and the latest notes"),
+      pic: await pic(notesMenu, "The Notes panel item: todos with a due badge, and the latest notes"),
       title: "Plugins from the apps.",
       line: "An app joins the shell through a plugin. Other people's plugins do the same.",
       points: [
-        { icon: "checkbox", text: "Notes: tasks and the latest notes on the panel, with a badge when one is due" },
+        { icon: "checkbox", text: "Notes: todos and the latest notes on the panel, with a badge when one is due" },
         { icon: "cd", text: "FTP: saved connections on the panel, opened already connected" },
         { icon: "cassette", text: "Edit: your five most recent folders" },
         { icon: "alien", text: "A plugin can add a panel item, a menu and launcher entries" },
@@ -72,7 +72,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
       points: [
         { icon: "lavalamp", text: "matugen colors the desktop from the picture you choose" },
         { icon: "yinyang", text: "The Rivet apps follow those colors while they are open" },
-        { icon: "hourglass", text: "It paints with its own software renderer, and only on a change. No GPU" },
+        { icon: "hourglass", text: "Sits still when you do: no CPU or GPU while nothing on screen changes" },
       ],
     },
   ]}

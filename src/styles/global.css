@@ -5,79 +5,6 @@
 @import "@fontsource/space-mono/latin-400.css";
 @import "@fontsource/space-mono/latin-700.css";
 
-/* Rivet Style and Accent. Pink #d53f8c and the tinted surfaces are unchanged.
-   Secondary #0084b8 and tertiary #fff270 are the custom swatches in the shell
-   (not in the repo's accent list). Color use "A Lot": blue for selected items
-   and chips, yellow as a badge fill behind dark text. */
-:root {
-  --bg: #e9dee5;
-  --bg-raised: rgba(255, 255, 255, 0.72);
-  --fg: #2a2a2a;
-  --muted: #656264;
-  --line: rgba(42, 18, 27, 0.14);
-  --accent: #d53f8c;
-  --accent-2: #0084b8;
-  --accent-3: #fff270;
-  --rivet-quaternary: #3ecf9a;
-  --plate-rivet: #c96b96;
-  --press: #992f64;
-  --secondary: #006a93;
-  --chip: rgba(0, 132, 184, 0.16);
-  --code: rgba(213, 63, 140, 0.12);
-  --select: #c5e6f4;
-  --shadow: 0 18px 40px -28px rgba(120, 30, 70, 0.4);
-  --frame: 1rem;
-  --hero: radial-gradient(880px 420px at 8% -8%, rgba(213, 63, 140, 0.22), transparent 62%),
-    radial-gradient(640px 360px at 100% 0%, rgba(0, 132, 184, 0.16), transparent 58%);
-  color-scheme: light;
-}
-
-:root[data-theme="dark"] {
-  --bg: #24121b;
-  --bg-raised: rgba(47, 30, 38, 0.78);
-  --fg: #d6d6d6;
-  --muted: #b09aa2;
-  --line: rgba(214, 214, 214, 0.14);
-  --accent: #d53f8c;
-  --accent-2: #0084b8;
-  --accent-3: #fff270;
-  --rivet-quaternary: #3ecf9a;
-  --plate-rivet: #6a3050;
-  --press: #e07aab;
-  --secondary: #40a3ca;
-  --chip: rgba(0, 132, 184, 0.28);
-  --code: rgba(213, 63, 140, 0.2);
-  --select: #0d3d52;
-  --shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.7);
-  --hero: radial-gradient(880px 440px at 8% -10%, rgba(213, 63, 140, 0.32), transparent 62%),
-    radial-gradient(620px 340px at 100% 0%, rgba(0, 132, 184, 0.2), transparent 55%);
-  color-scheme: dark;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #24121b;
-    --bg-raised: rgba(47, 30, 38, 0.78);
-    --fg: #d6d6d6;
-    --muted: #b09aa2;
-    --line: rgba(214, 214, 214, 0.14);
-    --accent: #d53f8c;
-    --accent-2: #0084b8;
-    --accent-3: #fff270;
-    --rivet-quaternary: #3ecf9a;
-    --plate-rivet: #6a3050;
-    --press: #e07aab;
-    --secondary: #40a3ca;
-    --chip: rgba(0, 132, 184, 0.28);
-    --code: rgba(213, 63, 140, 0.2);
-    --select: #0d3d52;
-    --shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.7);
-    --hero: radial-gradient(880px 440px at 8% -10%, rgba(213, 63, 140, 0.32), transparent 62%),
-      radial-gradient(620px 340px at 100% 0%, rgba(0, 132, 184, 0.2), transparent 55%);
-    color-scheme: dark;
-  }
-}
-
 *,
 *::before,
 *::after {
@@ -269,6 +196,13 @@ main.column {
   padding-bottom: 3.5rem;
 }
 
+/* A page with a hub's menu runs the menu from edge to edge; its words keep their own column. */
+main.column:has(> .hub-nav) {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}
+
 main.column:has(.band) {
   width: 100%;
   max-width: none;
@@ -392,6 +326,53 @@ main.column:has(.band) {
 @media (min-width: 800px) {
   .hero-shell {
     width: 7.5rem;
+  }
+}
+
+/* The sticker above the hero's icon that points to Rivet Cloud: an ink-outlined pill in the cloud
+   mark's sky blue, with the site's hard shadow. It tilts a little under the pointer, unless
+   motion is reduced. */
+.hero-cloud-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 1rem;
+  padding: 0.3rem 0.8rem 0.3rem 0.45rem;
+  border: 2px solid #24121b;
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--shadow-hard);
+  background: #8ad4f6;
+  color: #24121b;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.hero-cloud-badge img {
+  flex: none;
+  width: 1.4rem;
+  height: auto;
+}
+
+/* On a wide screen it sits in the room above the hero, so the icon moves down only a little. */
+@media (min-width: 800px) {
+  .hero-cloud-badge {
+    margin: -1.75rem 0 0.9rem;
+    font-size: 0.82rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-cloud-badge {
+    transition: transform 160ms ease;
+  }
+
+  .hero-cloud-badge:hover {
+    transform: rotate(-2deg);
   }
 }
 
@@ -673,44 +654,163 @@ main.column:has(.band) {
   max-width: none;
 }
 
-.fact-icon {
-  width: 2rem;
-  height: 2rem;
-  display: grid;
-  place-items: center;
-  border-radius: var(--radius-card);
-  color: var(--secondary);
-  background: var(--chip);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent-2) 50%, transparent);
+/* The features as a bento of outlined tiles, each with its own pixel picture. The wallpaper
+   feature has the big tile, with a small demo of a wallpaper handing its colors to a window, and
+   "Together or apart" a wide one; on a phone they stack in order. */
+.facts {
+  --fact-card: #f7f2f4;
+  grid-auto-flow: dense;
+}
+:root[data-theme="dark"] .facts {
+  --fact-card: #34222c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .facts {
+    --fact-card: #34222c;
+  }
 }
 
-.fact-icon.pink {
-  color: var(--press);
-  background: var(--code);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 55%, transparent);
+/* On the dark tiles the pictures' ink outlines would vanish, so each sits on a small paper chip. */
+:root[data-theme="dark"] .fact-art {
+  padding: 4px;
+  background: #e9dee5;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .fact-art {
+    padding: 4px;
+    background: #e9dee5;
+  }
 }
 
-.fact-icon.yellow {
-  color: #24121b;
-  background: var(--accent-3);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--accent-3) 75%, transparent);
+.facts li {
+  padding: 1.25rem;
+  border: 3px solid var(--shadow-hard);
+  background: var(--fact-card);
+  box-shadow: 5px 5px 0 var(--shadow-hard);
 }
 
-.fact-icon.mint {
-  color: #24121b;
-  background: var(--rivet-quaternary);
-  box-shadow: 0 0 16px color-mix(in srgb, var(--rivet-quaternary) 60%, transparent);
-}
-
-.fact-icon svg {
-  width: 1.15rem;
-  height: 1.15rem;
+.fact-art {
   display: block;
+  width: 40px;
+  height: 40px;
+  image-rendering: pixelated;
+}
+
+li[data-feature="theme"] .fact-art,
+li[data-feature="together"] .fact-art {
+  width: 64px;
+  height: 64px;
+}
+
+.fact-demo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  align-items: end;
+  margin-top: 1rem;
+  animation: fact-demo 9s steps(1) infinite;
+}
+
+.fact-demo-wall {
+  grid-row: span 2;
+  height: 11rem;
+  border: 3px solid var(--shadow-hard);
+  background: linear-gradient(var(--w1) 0 35%, var(--w2) 35% 60%, var(--w3) 60%);
+}
+
+.fact-demo-win {
+  display: grid;
+  gap: 4px;
+  width: 7rem;
+  padding: 0 0 6px;
+  border: 3px solid var(--shadow-hard);
+  background: var(--fact-card);
+}
+
+.fact-demo-win i {
+  display: block;
+  height: 4px;
+  margin: 0 6px;
+  background: var(--w3);
+}
+
+.fact-demo-win i:first-child {
+  height: 0.75rem;
+  margin: 0;
+  background: var(--w1);
+}
+
+.fact-demo-win i:last-child {
+  width: 50%;
+  background: var(--w2);
+}
+
+.fact-demo-swatches {
+  display: flex;
+  gap: 4px;
+}
+
+.fact-demo-swatches i {
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 2px solid var(--shadow-hard);
+  background: var(--w1);
+}
+
+.fact-demo-swatches i:nth-child(2) {
+  background: var(--w2);
+}
+
+.fact-demo-swatches i:nth-child(3) {
+  background: var(--w3);
+}
+
+.fact-demo-swatches i:nth-child(4) {
+  background: var(--fact-card);
+}
+
+@property --w1 { syntax: "<color>"; inherits: true; initial-value: #ffb3c7; }
+@property --w2 { syntax: "<color>"; inherits: true; initial-value: #ffe1a0; }
+@property --w3 { syntax: "<color>"; inherits: true; initial-value: #e07aab; }
+
+@keyframes fact-demo {
+  0% { --w1: #ffb3c7; --w2: #ffe1a0; --w3: #e07aab; }
+  33% { --w1: #8ad4f6; --w2: #c8e8a0; --w3: #3d9ad3; }
+  66% { --w1: #c3a6ef; --w2: #f3c9a8; --w3: #7a4fb0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fact-demo {
+    animation: none;
+  }
+}
+
+@media (min-width: 800px) {
+  .facts li[data-feature="theme"],
+  .facts li[data-feature="together"] {
+    grid-column: span 2;
+  }
+
+  .facts li[data-feature="together"] {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    column-gap: 1.25rem;
+  }
+
+  .facts li[data-feature="together"] .fact-art {
+    grid-row: span 2;
+  }
+}
+
+@media (min-width: 1100px) {
+  .facts li[data-feature="theme"] {
+    grid-row: span 2;
+  }
 }
 
 .facts h3 {
   font-size: 1.05rem;
-  margin: 1.15rem 0 0.7rem;
+  margin: 0.75rem 0 0.7rem;
 }
 
 .facts p {
@@ -719,11 +819,7 @@ main.column:has(.band) {
 }
 
 @media (min-width: 800px) {
-  :root {
-    --frame: max(1.5rem, calc((100vw - 90rem) / 2));
-  }
-
-  .hero {
+    .hero {
     padding: 2.5rem var(--frame) 3rem;
     min-height: calc(100svh - 4.5rem);
     grid-template-columns: minmax(18rem, 0.8fr) minmax(0, 1.35fr);
@@ -792,6 +888,12 @@ h1 {
 
 .blog-head {
   margin: 0.5rem 0 1.75rem;
+}
+
+/* The blog's titles start well clear of the sticky header, so each one reads as the top of a new page. */
+.blog-head,
+.post {
+  padding-top: clamp(3.5rem, 7vw, 5rem);
 }
 
 .blog-head h1 {
@@ -879,6 +981,46 @@ h1 {
 .post-cover {
   margin: 0.4rem 0 1.5rem;
   box-shadow: var(--shadow);
+}
+
+/* The blog's categories: a row of links, the one shown pressed like the home page's filter. */
+.blog-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 0 0 1.75rem;
+}
+
+.blog-filter .chip {
+  text-decoration: none;
+}
+
+.blog-filter .chip[aria-current="page"] {
+  background: #fff270;
+  color: #24121b;
+  box-shadow: 1px 1px 0 var(--shadow-hard);
+  transform: translate(2px, 2px);
+}
+
+/* A post's category, as a small sticker beside its date. */
+.post-category {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border: 2px solid #24121b;
+  background: #fff270;
+  color: #24121b;
+  font: 700 0.78rem/1.3 "Space Mono", ui-monospace, monospace;
+  text-decoration: none;
+}
+
+a.post-category:hover {
+  background: color-mix(in srgb, #fff270 70%, #ffffff);
+}
+
+@media (forced-colors: active) {
+  .blog-filter .chip[aria-current="page"] {
+    outline: 3px solid Highlight;
+  }
 }
 
 @media (min-width: 800px) {
@@ -1334,6 +1476,199 @@ a.download:hover {
   margin-top: 0.35rem;
 }
 
+a.app-version,
+a.card-version {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.release-go {
+  margin: 0.9rem 0 1rem;
+}
+
+/* The releases page: the filters as a sticker of a panel, then the releases newest first, each a
+   card with its notes, downloads and links. */
+.releases-head {
+  max-width: 46rem;
+}
+
+.rel-filter {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.1rem 1.1rem;
+  border: 2px solid #24121b;
+  background: var(--bg-raised);
+  box-shadow: 4px 4px 0 var(--shadow-hard);
+}
+
+.rel-filter[hidden],
+.rel[hidden],
+.rel-empty[hidden] {
+  display: none;
+}
+
+.rel-set {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.rel-set legend,
+.rel-search label {
+  padding: 0;
+  margin-bottom: 0.45rem;
+  font: 700 0.8rem/1.2 "Space Mono", ui-monospace, monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.rel-search label {
+  display: block;
+}
+
+.rel-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.rel-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.3rem 0.7rem;
+  border: 2px solid #24121b;
+  background: var(--bg);
+  box-shadow: 2px 2px 0 var(--shadow-hard);
+  color: var(--fg);
+  font: 700 0.82rem/1.1 "Space Mono", ui-monospace, monospace;
+  cursor: pointer;
+}
+
+.rel-option:has(input:checked) {
+  background: #fff270;
+  color: #24121b;
+}
+
+.rel-option:has(input:focus-visible) {
+  outline: 3px solid var(--accent-2);
+  outline-offset: 2px;
+}
+
+.rel-option input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: #d53f8c;
+}
+
+.rel-search input {
+  width: min(100%, 26rem);
+  min-height: 44px;
+  padding: 0.4rem 0.7rem;
+  border: 2px solid #24121b;
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+}
+
+.rel-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 0;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.rel-empty {
+  margin: 1.5rem 0 0;
+}
+
+.rel-list {
+  list-style: none;
+  display: grid;
+  gap: 1.5rem;
+  margin: 1.75rem 0 2rem;
+  padding: 0;
+}
+
+main .rel-list > li.rel {
+  max-width: none;
+  margin: 0;
+  padding: 1.1rem 1.2rem 0.6rem;
+  border: 2px solid #24121b;
+  background: var(--bg-raised);
+  box-shadow: 4px 4px 0 var(--shadow-hard);
+  scroll-margin-top: 5.5rem;
+  min-width: 0;
+}
+
+.rel:target {
+  outline: 3px solid #d53f8c;
+  outline-offset: 3px;
+}
+
+.rel-head {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+
+.rel-head img,
+.rel-blank {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+}
+
+.rel-title {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.rel-version {
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.85em;
+}
+
+.rel-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.7rem;
+  margin: 0.35rem 0 0.4rem;
+  color: var(--muted);
+}
+
+.rel-latest {
+  font: 700 0.75rem/1 "Space Mono", ui-monospace, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--fg);
+}
+
+.rel-anchor {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.85rem;
+}
+
+.rel .download-list {
+  max-width: none;
+}
+
 pre {
   max-width: 100%;
   overflow-x: auto;
@@ -1369,40 +1704,6 @@ kbd {
 a {
   color: var(--press);
   text-underline-offset: 0.18em;
-}
-
-.site-footer {
-  margin-top: 3rem;
-  padding-top: 1.25rem;
-  padding-bottom: 2.5rem;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-}
-
-body:has(.band) .site-footer {
-  width: 100%;
-  max-width: none;
-  margin: 40px 0 0;
-  padding: 0 var(--frame) 2.5rem;
-  border-top: 0;
-}
-
-body:has(.band) .site-footer-inner {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1.25rem 2.5rem;
-  border-top: 1px solid var(--line);
-  padding-top: 1.25rem;
-}
-
-.site-footer p {
-  margin: 0;
-}
-
-.site-footer .visits {
-  margin-top: 0.35rem;
-  font-size: 0.82rem;
 }
 
 /* The maker's note, last on the home page: the title and a few honest lines beside Rivet's
@@ -1578,6 +1879,221 @@ body:has(.band) .site-footer-inner {
   .apps-head {
     grid-template-columns: minmax(0, 1fr) minmax(0, 34rem);
     gap: 3rem;
+  }
+}
+
+/* The home page's desktop and apps, at a glance: a head with the hub's button, a few picks with a
+   small screenshot each, and (for the apps) every app's icon and name by group. The full sections
+   are on the hubs' pages. */
+.band-desktop.home-hub {
+  padding-bottom: 2.5rem;
+}
+
+.band-apps.home-hub {
+  padding-top: 3rem;
+  padding-bottom: 4.5rem;
+}
+
+.home-hub-head {
+  display: grid;
+  gap: 0.85rem 2rem;
+  align-items: end;
+}
+
+.home-hub-head h2 {
+  margin: 0;
+  font-size: clamp(2.15rem, 4.4vw, 3.2rem);
+}
+
+.home-hub-head p {
+  max-width: 44rem;
+  margin: 0;
+}
+
+.home-hub-head .btn {
+  justify-self: start;
+}
+
+@media (min-width: 800px) {
+  .home-hub-head {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .home-hub-head h2,
+  .home-hub-head p {
+    grid-column: 1;
+  }
+  .home-hub-head .btn {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: end;
+  }
+}
+
+.home-picks {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 700px) {
+  .home-picks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .home-picks-desktop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.home-picks > li {
+  display: flex;
+  margin: 0;
+}
+
+.home-pick {
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
+  width: 100%;
+  padding: 0.7rem 0.7rem 0.9rem;
+  border: 2px solid #24121b;
+  background: var(--bg-raised);
+  box-shadow: 5px 5px 0 var(--shadow-hard);
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.home-pick:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 6px 6px 0 var(--shadow-hard);
+}
+
+.home-pick:focus-visible,
+.home-shelf a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.home-pick-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top left;
+  border: 1.5px solid #24121b;
+  background: var(--code);
+}
+
+.home-picks-desktop .home-pick-shot {
+  aspect-ratio: 21 / 9;
+}
+
+.home-pick-name {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 0.3rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.home-pick-name img {
+  width: 2rem;
+  height: 2rem;
+}
+
+.home-pick-line {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.home-shelf {
+  display: grid;
+  gap: 1.75rem 2rem;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 700px) {
+  .home-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .home-shelf {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.home-shelf-group h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+}
+
+.home-shelf-group h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--fg);
+}
+
+.home-shelf-group h3 .throwback {
+  flex: none;
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.home-shelf-group ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-shelf-group li {
+  margin: 0;
+}
+
+.home-shelf-app {
+  display: grid;
+  justify-items: center;
+  gap: 0.3rem;
+  padding: 0.45rem 0.15rem;
+  color: var(--fg);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+a.home-shelf-app:hover img {
+  transform: translateY(-2px) rotate(-3deg);
+}
+
+.home-shelf-app img,
+.home-shelf-blank {
+  width: 3rem;
+  height: 3rem;
+}
+
+.home-shelf-app .badge {
+  font-size: 0.65rem;
+}
+
+.home-shelf-app.is-soon img {
+  opacity: 0.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.home-shelf-app:hover img,
+  .home-pick:hover {
+    transform: none;
   }
 }
 
@@ -1787,7 +2303,7 @@ body:has(.band) .site-footer-inner {
   }
 }
 
-/* Coming soon cards under the desktop pair line up with its columns; the one beside Welcome
+/* Coming soon cards under the desktop pair line up with its columns; the one beside Rivet Manager
    fills its column. */
 .app-cards.desktop-soon {
   margin-top: 2rem;
@@ -1799,9 +2315,33 @@ body:has(.band) .site-footer-inner {
   }
 }
 
-.app-cards.welcome-soon {
-  grid-template-columns: minmax(0, 1fr);
-  margin-top: 2rem;
+.welcome-get {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.1rem;
+  margin: 1.4rem 0 0;
+}
+
+.welcome-version {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.welcome-cli {
+  margin-top: 2.4rem;
+}
+
+.welcome-cli h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.welcome-cli p {
+  margin: 0.5rem 0 0;
 }
 
 /* The large screenshot, over the dimmed page. */
@@ -1856,31 +2396,6 @@ body:has(.band) .site-footer-inner {
   margin-left: auto;
 }
 
-.desktop-ways {
-  list-style: none;
-  display: grid;
-  gap: 1.25rem;
-  margin: 2.5rem 0 0;
-  padding: 0;
-}
-
-.desktop-ways li {
-  margin: 0;
-  max-width: none;
-  padding-top: 0.85rem;
-  border-top: 2px solid var(--fg);
-}
-
-.desktop-ways h3 {
-  margin: 0 0 0.35rem;
-  font-size: 1.1rem;
-}
-
-.desktop-ways p {
-  margin: 0;
-  color: var(--muted);
-}
-
 @media (min-width: 800px) {
   .band-desktop {
     padding-top: 4.5rem;
@@ -1890,32 +2405,6 @@ body:has(.band) .site-footer-inner {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 2.6rem;
   }
-
-  .desktop-ways {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.2rem;
-  }
-}
-
-/* The Apps filter: a chip per group. It appears only when the page's script can run it. */
-.app-filter {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.65rem;
-  margin: 1.6rem 0 0;
-}
-
-.app-filter[hidden],
-.app-group[hidden] {
-  display: none;
-}
-
-.app-filter-label {
-  margin-right: 0.2rem;
-  font-family: "Space Mono", ui-monospace, monospace;
-  font-size: 0.85rem;
-  font-weight: 700;
 }
 
 .chip {
@@ -1953,10 +2442,6 @@ body:has(.band) .site-footer-inner {
 }
 
 @media (max-width: 479px) {
-  .app-filter {
-    gap: 0.55rem;
-  }
-
   .chip {
     padding: 0.35rem 0.6rem;
     font-size: 0.78rem;
@@ -2034,8 +2519,9 @@ body:has(.band) .site-footer-inner {
   }
 }
 
+/* Its bottom runs on under the wave of the band after it. */
 .band-colors {
-  padding: 2.5rem var(--frame) 2.75rem;
+  padding: 2.5rem var(--frame) calc(2.75rem + clamp(3.6rem, 8vw, 6rem));
   background-color: #d53f8c;
   background-image:
     radial-gradient(900px 520px at 8% 0%, #fff270 0%, transparent 58%),
@@ -2376,7 +2862,7 @@ body:has(.band) .site-footer-inner {
 
 @media (min-width: 800px) {
   .band-colors {
-    padding-block: 3rem 3.25rem;
+    padding-block: 3rem calc(3.25rem + clamp(3.6rem, 8vw, 6rem));
   }
 
   .colors-layout {
@@ -2440,7 +2926,7 @@ body:has(.band) .site-footer-inner {
   }
 }
 
-/* Rivet on his island, beside the Rivet Welcome band's words: it does the installing. */
+/* Rivet on his island, beside the Rivet Manager band's words: it does the installing. */
 .welcome-rivet {
   width: 100%;
   max-width: 46rem;
@@ -2479,18 +2965,24 @@ body:has(.band) .site-footer-inner {
   to { offset-distance: 100%; }
 }
 
+/* The top wave lies over the bottom of the band above, whichever band that is: the band is pulled
+   up by the wave's height, the wave's cap is left clear so that band shows through, and the
+   wave's own blue fills under its stripes. The band's blue starts where the wave ends. */
 .band-cta {
+  --wave-h: clamp(3.6rem, 8vw, 6rem);
   position: relative;
+  z-index: 1;
   overflow: hidden;
   --shadow-hard: #24121b;
-  /* The blue stops short of the band's top and bottom, where the neighbours' colours take over.
-     A phone rounds the band's edge and the waves' edges separately, and a row of blue between
-     them would show as a line. */
+  margin-top: calc(var(--wave-h) * -1);
+  /* The blue stops short of the band's bottom, where the next band's colour takes over. A phone
+     rounds the band's edge and the wave's edge separately, and a row of blue between them would
+     show as a line. */
   background:
-    linear-gradient(#0084b8, #0084b8) center / 100% calc(100% - 8px) no-repeat,
-    linear-gradient(color-mix(in srgb, var(--accent-2) 8%, var(--bg)) 50%, var(--bg) 50%);
+    linear-gradient(#0084b8, #0084b8) 0 calc(var(--wave-h) - 2px) / 100% calc(100% - var(--wave-h) - 2px) no-repeat,
+    linear-gradient(transparent 50%, var(--bg) 50%);
   color: #e9dee5;
-  padding-top: 5.75rem;
+  padding-top: calc(5.75rem + var(--wave-h));
   padding-bottom: 6rem;
 }
 
@@ -2500,7 +2992,7 @@ body:has(.band) .site-footer-inner {
   z-index: 2;
   display: block;
   width: 100%;
-  height: clamp(3.6rem, 8vw, 6rem);
+  height: var(--wave-h);
   pointer-events: none;
 }
 
@@ -2514,14 +3006,17 @@ body:has(.band) .site-footer-inner {
 }
 
 .cta-wave-top .cta-wave-cap {
-  fill: color-mix(in srgb, var(--accent-2) 8%, var(--bg));
+  fill: none;
+}
+
+.cta-wave-top .cta-wave-sea {
+  fill: #0084b8;
 }
 
 .cta-wave-bottom .cta-wave-cap {
   fill: var(--bg);
 }
 
-.band-cta::before,
 .band-cta::after {
   content: "";
   position: absolute;
@@ -2532,12 +3027,7 @@ body:has(.band) .site-footer-inner {
   pointer-events: none;
 }
 
-/* Each strip starts outside the band, so it reaches the edge however the edge is rounded. */
-.band-cta::before {
-  top: -2px;
-  background: color-mix(in srgb, var(--accent-2) 8%, var(--bg));
-}
-
+/* The strip starts outside the band, so it reaches the edge however the edge is rounded. */
 .band-cta::after {
   bottom: -2px;
   background: var(--bg);
@@ -2657,7 +3147,7 @@ body:has(.band) .site-footer-inner {
 
 @media (min-width: 800px) {
   .band-cta {
-    padding-top: 7.5rem;
+    padding-top: calc(7.5rem + var(--wave-h));
     padding-bottom: 7.75rem;
   }
 
@@ -2921,10 +3411,6 @@ body:has(.band) .site-footer-inner {
 }
 
 @media (min-width: 800px) {
-  body:has(.band) .site-footer {
-    margin-top: 64px;
-  }
-
   .band-facts {
     padding-top: 0;
     padding-bottom: calc(6.5rem + clamp(3.6rem, 8vw, 6rem));
@@ -3346,6 +3832,19 @@ picture {
   gap: 0.5rem 1.5rem;
   margin: 1.5rem 0 0;
   font-weight: 620;
+}
+
+.app-pacman {
+  max-width: 40rem;
+  margin: 1.2rem 0 0;
+}
+
+.app-pacman p {
+  margin: 0;
+}
+
+.app-pacman pre {
+  margin: 0.5rem 0 0;
 }
 
 .app-download-small {

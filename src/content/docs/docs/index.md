@@ -11,12 +11,12 @@ The source is [rivetsoft/apps](https://github.com/rivetsoft/apps), under MIT or 
 
 ## Get started
 
-Download the Welcome AppImage, make it executable, and run it. Welcome then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started).
+Download the Rivet Manager AppImage, make it executable, and run it. Rivet Manager then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started). On Arch, pacman can install the apps from [Rivet's repository](/docs/getting-started/install/#arch-linux) instead.
 
 ## Pieces
 
 - **Rivet Shell** is the Wayland desktop: panel, dock, launcher, widgets, wallpaper.
-- **Rivet Welcome** installs and updates the shell and the apps from GitHub releases.
+- **Rivet Manager** installs and updates the shell and the apps from GitHub releases.
 - **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, and **Calendar** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal.
 
 More coming soon.

@@ -1,8 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
 import Shot from "../components/Shot.astro";
+import PacmanLine from "../components/PacmanLine.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import StatusBadge from "../components/StatusBadge.astro";
+import HubNav from "../components/HubNav.astro";
+import { appsPages, desktopPages, groupPaths } from "../data/hubs";
 import FilesBody from "../bodies/Files.astro";
 import FtpBody from "../bodies/Ftp.astro";
 import NotesBody from "../bodies/Notes.astro";
@@ -10,9 +13,9 @@ import ShellBody from "../bodies/Shell.astro";
 import SoftcoreBody from "../bodies/Softcore.astro";
 import EditBody from "../bodies/Edit.astro";
 import TerminalBody from "../bodies/Terminal.astro";
-import WelcomeBody from "../bodies/Welcome.astro";
+import ManagerBody from "../bodies/Manager.astro";
 import ColorBody from "../bodies/Color.astro";
-import { pageApps, repoUrl, type AppEntry } from "../data/apps";
+import { featureRequestFor, pageApps, repoUrl, type AppEntry } from "../data/apps";
 import { releaseFor } from "../data/releases";
 import { url } from "../paths";
 import { breadcrumb, siteRoot, softwareApplication } from "../seo";
@@ -46,14 +49,18 @@ const bodies = {
   softcore: SoftcoreBody,
   edit: EditBody,
   terminal: TerminalBody,
-  welcome: WelcomeBody,
+  manager: ManagerBody,
   color: ColorBody,
 } as const;
 const Body = app.template ? bodies[app.template] : null;
+// An app's page sits in its hub: the Apps hub under its group, or the Desktop hub.
+const desktopPage = desktopPages.find((page) => page.path === `${app.slug}/`);
 const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
 ---
 
 <Base title={app.name} description={app.summary} current={app.slug} jsonLd={jsonLd}>
+  {app.category && <HubNav name="Apps" icon="rivet-apps.svg" tone="apps" pages={appsPages} current={groupPaths[app.category]} />}
+  {desktopPage && <HubNav name="Desktop" icon="rivet-shell.svg" tone="desktop" pages={desktopPages} current={desktopPage.path} />}
   {
     Body ? (
       <Body />
@@ -76,6 +83,7 @@ const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
           <Shot name={app.cardShot} alt={app.cardAlt} caption={app.cardCaption} eager />
         )}
         <ReleaseBlock slug={app.slug} heading="h2" />
+        <PacmanLine slug={app.slug} />
         {app.source && (
           <>
             <h2>From source</h2>
@@ -86,6 +94,9 @@ const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
             <pre><code>{app.source}</code></pre>
           </>
         )}
+        <p>
+          Missing something? <a href={featureRequestFor(app)}>Request a Feature</a>.
+        </p>
       </>
     )
   }
