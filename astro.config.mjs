@@ -6,13 +6,8 @@ import starlight from "@astrojs/starlight";
 import { apps } from "./src/data/apps.ts";
 
 // The docs sidebar's Apps section: every app the site lists that has a docs page, by name. The
-<<<<<<< HEAD
-// shell and Softcore have the Desktop section, and Welcome and rivetctl are with Getting started.
-const notInApps = new Set(["shell", "softcore", "welcome", "rivetctl"]);
-=======
-// shell and Softcore have the Desktop section, and Rivet Manager is with Getting started.
-const notInApps = new Set(["shell", "softcore", "manager"]);
->>>>>>> origin/main
+// shell and Softcore have the Desktop section, and Rivet Manager and rivetctl are with Getting started.
+const notInApps = new Set(["shell", "softcore", "manager", "rivetctl"]);
 const appDocs = apps
   .filter((app) => !notInApps.has(app.slug))
   .filter((app) => existsSync(new URL(`./src/content/docs/docs/${app.slug}/`, import.meta.url)))
@@ -84,12 +79,8 @@ export default defineConfig({
             { label: "Install", link: "/docs/getting-started/install/" },
             { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
             { label: "How colors work", link: "/docs/colors/" },
-<<<<<<< HEAD
-            { label: "Rivet Welcome", link: "/docs/welcome/" },
-            { label: "rivetctl", link: "/docs/rivetctl/" },
-=======
             { label: "Rivet Manager", link: "/docs/manager/" },
->>>>>>> origin/main
+            { label: "rivetctl", link: "/docs/rivetctl/" },
           ],
         },
         {
