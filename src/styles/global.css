@@ -689,10 +689,6 @@ main.column:has(.band) {
   box-shadow: 5px 5px 0 var(--shadow-hard);
 }
 
-.facts li[data-feature="theme"] {
-  background: linear-gradient(#8ad4f6, #8ad4f6) 0 0 / 100% 0.6rem no-repeat, var(--fact-card);
-}
-
 .fact-art {
   display: block;
   width: 40px;
