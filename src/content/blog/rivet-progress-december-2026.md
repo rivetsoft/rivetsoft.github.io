@@ -10,8 +10,8 @@ keywords:
   - Rivet Recap
   - local meeting transcription
   - Rivet Linux desktop
-cover: ../../assets/screenshots/riveting-chat-wide.png
-coverAlt: Riveting in a chat with Nova, with Give Nova a computer of its own in the side panel
+cover: ../../assets/screenshots/riveting-computer-wide.png
+coverAlt: Riveting in a chat with Nova, with Give Nova a computer of its own checked in the Computer section
 ---
 
 This covers the week of December 7. More can still land before the month is over.
