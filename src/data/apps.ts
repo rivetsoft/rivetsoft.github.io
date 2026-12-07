@@ -37,8 +37,6 @@ export interface AppEntry {
    * first release under the new name, the newest release still installs the old command.
    */
   renamedFrom?: { name: string; tagPrefix: string; program: string };
-  /** Its package in Rivet's Arch repository, when that is not rivet-{slug}. */
-  archPackage?: string;
   /** Included in the header. */
   nav: boolean;
   /** Short header label. Defaults to the name. */
@@ -191,7 +189,6 @@ export const allApps: AppEntry[] = [
     line: "Installs and updates the shell and the apps.",
     tagPrefixes: ["rivet-manager-v", "rivet-welcome-v"],
     renamedFrom: { name: "Rivet Welcome", tagPrefix: "rivet-welcome-v", program: "rivet-welcome" },
-    archPackage: "rivet-welcome",
     nav: true,
     navLabel: "Manager",
     spotlight: "welcome",
@@ -673,8 +670,8 @@ export function programFor(app: { slug: string; program?: string; renamedFrom?: 
 const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
 
-export function archPackageFor(app: { slug: string; archPackage?: string }): string {
-  return app.archPackage ?? `rivet-${app.slug}`;
+export function archPackageFor(app: { slug: string }): string {
+  return `rivet-${app.slug}`;
 }
 
 export const navApps = pageApps.filter((app) => app.nav);
