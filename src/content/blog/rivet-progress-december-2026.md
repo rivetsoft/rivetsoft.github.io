@@ -34,6 +34,6 @@ It is early alpha and not released. You can build it from source. Pieces of it a
 
 ## What is waiting
 
-[Rivet Cinema](/cinema/), [Rivet Color](/color/) and [Rivet Long Shot](/longshot/) need attention. They are not the priority while Riveting and Rivet Cloud are the work in front of us. They stay where they are until that changes.
+[Rivet Cinema](https://github.com/rivetsoft/apps/tree/main/apps/rivet-cinema), [Rivet Color](/color/) and [Rivet Long Shot](https://github.com/rivetsoft/apps/tree/main/apps/rivet-longshot) need attention. They are not the priority while Riveting and Rivet Cloud are the work in front of us. They stay where they are until that changes.
 
 No dates. It is done when it is done.
