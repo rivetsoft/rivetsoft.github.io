@@ -1,5 +1,5 @@
 ---
-title: "Rivet progress, December 2026: Rivets get their own computers"
+title: "Rivet progress, week of December 7: Rivets get their own computers"
 description: "This week's Rivet work is Riveting and Rivet Cloud. A Rivet can have its own computer now, and Rivet Recap is starting as local meeting notes."
 date: 2026-12-07
 author: Aaron Mazade
@@ -10,11 +10,13 @@ keywords:
   - Rivet Recap
   - local meeting transcription
   - Rivet Linux desktop
-cover: ../../assets/blog/rivet-cloud-riveting.jpg
-coverAlt: Riveting open on the Rivet Cloud page, paired with a self-hosted server, with Rivets listed in the sidebar
+cover: ../../assets/screenshots/riveting-computer-wide.png
+coverAlt: Riveting in a chat with Nova, with Give Nova a computer of its own checked in the Computer section
 ---
 
-The work in front of us is [Riveting](/riveting/) and [Rivet Cloud](/cloud/). Both are early alpha, held back from release, and the job this week is to make them usable, not to add another layer of ideas on top.
+This covers the week of December 7. More can still land before the month is over.
+
+The work in front of us is [Riveting](/riveting/) and [Rivet Cloud](/cloud/). Both are early alpha, held back from release, and the job this week is to make them usable.
 
 ## A computer for a Rivet
 
