@@ -32,7 +32,7 @@ An app installed by Flatpak, a distribution package, the AUR or a build in `/usr
 - **Alpha:** every release, alpha versions included. They're newer and less tested.
 - **Edge:** a build of each app's newest code, made every night and shown by its commit and day. An app with no edge build gets its newest release. Going back from Edge replaces the edge builds with the channel's releases, even though their numbers are lower.
 
-![Rivet Manager's settings: the tray, notifications, which versions to install and how often to look](../../../../assets/screenshots/manager-settings-wide.png)
+![Rivet Manager's Settings on the Updates page: the tray, notifications, which versions to install and how often to look](../../../../assets/screenshots/manager-settings-wide.png)
 
 ## What it checks
 
