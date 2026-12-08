@@ -3673,6 +3673,31 @@ picture {
   padding-bottom: 4.75rem;
 }
 
+/* An app's newest release notes, as a card of their own above the download. */
+.app-notes {
+  padding-block: 4rem 4.25rem;
+}
+
+.app-notes-body {
+  max-width: 46rem;
+  border: 2px solid #24121b;
+  border-radius: var(--radius-card);
+  background: var(--bg-raised);
+  box-shadow: 6px 6px 0 var(--app-hard, #24121b);
+  padding: 0.6rem 1.4rem 1rem;
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme="dark"] .app-notes {
+  --app-hard: #d53f8c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .app-notes {
+    --app-hard: #d53f8c;
+  }
+}
+
 .app-grid {
   list-style: none;
   display: grid;
