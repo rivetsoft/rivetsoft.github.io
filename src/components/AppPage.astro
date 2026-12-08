@@ -9,7 +9,7 @@ import Throwback from "./Throwback.astro";
 import type { ImageMetadata } from "astro";
 import { appBySlug, featureRequestFor, repoUrl, statusFor, statusLabel } from "../data/apps";
 import { releaseFor, releasesLink } from "../data/releases";
-import { renderMarkdown, splitRenderedNotes } from "../data/release-model";
+import { renderMarkdown } from "../data/release-model";
 import { shotSizes } from "../data/shots";
 import { url } from "../paths";
 
@@ -48,7 +48,7 @@ const status = statusFor(app, release);
 const folder = app.readme ? app.readme.replace(/\/README\.md$/, "") : "";
 const codeUrl = `${repoUrl}/tree/main/${folder}`;
 // The notes without the screenshot at their top: the page has its pictures.
-const notes = releaseNotes && release ? splitRenderedNotes(renderMarkdown(release.notes.replace(/^\s*!\[[^\]]*\]\([^)]*\)\s*$/gm, ""))) : undefined;
+const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\s*!\[[^\]]*\]\([^)]*\)\s*$/gm, "")) : "";
 ---
 
 <PageBand>
@@ -145,15 +145,7 @@ const notes = releaseNotes && release ? splitRenderedNotes(renderMarkdown(releas
       <p class="app-band-lead">
         From the release notes, {release.dateLabel}. <a href={releasesLink(slug)}>Every version</a>
       </p>
-      <div class="app-notes-body">
-        {notes.lead && <div class="notes-body" set:html={notes.lead} />}
-        {notes.rest && (
-          <details class="notes">
-            <summary>The rest of the notes</summary>
-            <div class="notes-body" set:html={notes.rest} />
-          </details>
-        )}
-      </div>
+      <div class="app-notes-body notes-body" set:html={notes} />
     </section>
   )
 }
