@@ -1,0 +1,83 @@
+---
+title: rivetctl
+description: rivetctl installs, updates, removes and builds the Rivet apps from the terminal, and lets AI assistants do the same over MCP.
+---
+
+`rivetctl` is Rivet Manager for the terminal. It installs, updates, removes and builds the Rivet apps, in a full-screen list or one command at a time, and `rivetctl mcp` lets an AI assistant do the same.
+
+![rivetctl's list of the Rivet apps in Rivet Terminal, with two updates](../../../../assets/screenshots/rivetctl-wide.png)
+
+It runs on the same engine as Rivet Manager: the same releases, channels, kept versions and installs in `~/.local/bin`, and the same lock, so the two never disagree and never work on one app at the same time. Everything it installs is for you alone, with no password, except Softcore's place on the login screen.
+
+## Get it
+
+Rivet Manager installs it: it's under System. Once you have it, `rivetctl install rivetctl` keeps it up to date, even while it's running. Or take the AppImage or the archive from the [rivetctl page](/rivetctl/); the archive's `install.sh` puts `rivetctl` in `~/.local/bin`.
+
+## The full-screen list
+
+Run `rivetctl` on its own. Every app is listed by category, with what's installed and what Stable, Alpha and Edge each offer.
+
+| Key | What it does |
+| --- | --- |
+| Up, Down | Pick an app |
+| Enter | Install it, or install its update |
+| U | Install every update |
+| c | Choose its channel |
+| p | Keep it at this version, or let it update again |
+| r | Remove it (its settings and documents stay) |
+| b | Build it from source, or every app marked with Space |
+| m | The menu of what can be done with it |
+| R | Look for new releases |
+| h | Show or hide the apps held back from release |
+| ? | Every key |
+
+![rivetctl updating Rivet Notes and Rivet Terminal](../../../../assets/screenshots/rivetctl-progress-wide.png)
+
+## Commands
+
+```sh
+rivetctl list                          # every app, installed and offered
+rivetctl install notes edit            # install, or update
+rivetctl install notes@0.4.2           # that version
+rivetctl install notes --channel edge  # from the Edge channel, from now on
+rivetctl update                        # every update (or: update notes)
+rivetctl remove notes                  # its settings and notes stay
+rivetctl channel notes alpha           # stable, alpha, edge, or default
+rivetctl pin notes                     # keep it at its version
+rivetctl unpin notes                   # let it update again
+rivetctl build fetch@main              # from source at a branch, tag or commit
+rivetctl doctor                        # what the installed apps do without here
+```
+
+`--json` prints JSON instead, for scripts. `--held` includes the apps held back from release.
+
+## Channels
+
+- **Stable**: full releases, and the alpha of an app with no full release yet.
+- **Alpha**: every release, alphas included.
+- **Edge**: a build of each app's newest code, made every night. It can break.
+
+Every app follows the channel chosen in Rivet Manager's settings, Stable when there's none. `rivetctl channel notes edge` gives one app its own, and Rivet Manager follows that too. `rivetctl channel notes default` puts it back.
+
+## Building from source
+
+`rivetctl build APP[@REF]` keeps a copy of the source in `~/.cache/rivetctl/source`, checks out the branch, tag or commit (`main` when there's none), builds it and installs it. It needs git and Rust's cargo. In the full-screen list, b does the same from `main`, and Esc stops a build and puts back what was installed. Each app's last build log is in `~/.cache/rivetctl/logs`.
+
+![rivetctl building Rivet Notes from source](../../../../assets/screenshots/rivetctl-build-wide.png)
+
+## For AI assistants
+
+`rivetctl mcp` speaks the Model Context Protocol over standard input and output. Add it to an assistant (Claude, Codex or any MCP client) as a local server whose command is `rivetctl mcp`. For example, in Claude Code:
+
+```sh
+claude mcp add rivet -- rivetctl mcp
+```
+
+Its tools are `list_apps`, `app_status`, `install_app`, `update_apps`, `pin_app`, `remove_app` and `doctor`. Installing, updating, keeping and removing change nothing until they're called with `confirm` set to true; without it, they say what they would do, so the assistant can ask you first.
+
+## When something goes wrong
+
+- **"Rivet Manager is installing or removing it right now"**: Rivet Manager, or another rivetctl, is working on that app. Try again when it's done.
+- **"The download doesn't match its checksum"**: nothing was installed and the app is as it was. Try again; if it keeps happening, tell us on GitHub.
+- **"It came from your system's packages" or "installed some other way"**: that app is from a package, Flatpak or a folder such as `/usr/local/bin`, and rivetctl leaves it as it is. Update it where it came from.
+- **No releases listed**: rivetctl couldn't reach GitHub, and shows the releases from its last check. `rivetctl doctor` checks the rest of the setup.

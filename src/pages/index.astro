@@ -18,8 +18,8 @@ const rows = apps.map((app) => {
 });
 
 const welcome = rows.find((row) => row.app.slug === "manager");
-// Coming soon apps beside Rivet Manager (rivetctl) and under the desktop pair (Rivet Greeter).
-const welcomeSoon = rows.filter((row) => row.app.spotlight === "welcome" && row.app.comingSoon);
+// The apps beside Rivet Manager (rivetctl), released or coming soon.
+const welcomeSoon = rows.filter((row) => row.app.spotlight === "welcome" && row.app.slug !== "manager");
 // The desktop's pair and three apps lead their bands with a small screenshot each.
 const pick = (slug: string) => rows.find((row) => row.app.slug === slug)!;
 const desktopPicks = ["shell", "softcore"].map(pick);
@@ -291,10 +291,10 @@ import islandArt from "../assets/mascot/island.svg?raw";
               <div class="welcome-cli">
                 <h3>
                   {app.icon && <img src={url(app.icon)} width="24" height="24" alt="" loading="lazy" />}
-                  From the terminal
+                  {app.comingSoon ? "From the terminal" : <a href={url(app.slug + "/")}>From the terminal</a>}
                 </h3>
                 <StatusBadge app={app} release={release} />
-                <p>{app.name} does the same from a terminal, and can build an app from source.</p>
+                <p>{app.name} does the same from a terminal, builds an app from source, and lets an AI assistant install and update apps over MCP.</p>
               </div>
             ))}
           </div>

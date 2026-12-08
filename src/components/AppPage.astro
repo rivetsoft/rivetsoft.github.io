@@ -9,6 +9,7 @@ import Throwback from "./Throwback.astro";
 import type { ImageMetadata } from "astro";
 import { appBySlug, featureRequestFor, repoUrl, statusFor, statusLabel } from "../data/apps";
 import { releaseFor, releasesLink } from "../data/releases";
+import { renderMarkdown, splitRenderedNotes } from "../data/release-model";
 import { shotSizes } from "../data/shots";
 import { url } from "../paths";
 
@@ -33,17 +34,21 @@ interface Props {
   facts?: { title: string; lead: string; items: { icon: string; title: string; text: string }[] };
   gallery?: { title: string; lead: string; items: { pic: Pic; name?: string; text?: string }[] };
   download: { lead: string; links: { href: string; label: string }[]; small?: string };
+  /** Show the newest release's notes in a band of their own, above the download. */
+  releaseNotes?: boolean;
   /** The mascot scene beside the downloads, as SVG text, and what it shows. */
   art: string;
   artLabel: string;
 }
 
-const { slug, lead, text, hero, rows = [], facts, gallery, download, art, artLabel } = Astro.props;
+const { slug, lead, text, hero, rows = [], facts, gallery, download, releaseNotes = false, art, artLabel } = Astro.props;
 const app = appBySlug(slug);
 const release = releaseFor(slug);
 const status = statusFor(app, release);
 const folder = app.readme ? app.readme.replace(/\/README\.md$/, "") : "";
 const codeUrl = `${repoUrl}/tree/main/${folder}`;
+// The notes without the screenshot at their top: the page has its pictures.
+const notes = releaseNotes && release ? splitRenderedNotes(renderMarkdown(release.notes.replace(/^\s*!\[[^\]]*\]\([^)]*\)\s*$/gm, ""))) : undefined;
 ---
 
 <PageBand>
@@ -133,6 +138,25 @@ const codeUrl = `${repoUrl}/tree/main/${folder}`;
   )
 }
 
+{
+  notes && release && (
+    <section class="band app-notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">What's in {release.version}</h2>
+      <p class="app-band-lead">
+        From the release notes, {release.dateLabel}. <a href={releasesLink(slug)}>Every version</a>
+      </p>
+      <div class="app-notes-body">
+        {notes.lead && <div class="notes-body" set:html={notes.lead} />}
+        {notes.rest && (
+          <details class="notes">
+            <summary>The rest of the notes</summary>
+            <div class="notes-body" set:html={notes.rest} />
+          </details>
+        )}
+      </div>
+    </section>
+  )
+}
 <section class="band band-apps app-download" id="download" aria-labelledby="download-title">
   <div class="app-download-copy">
     <h2 id="download-title">Get {app.name}.</h2>

@@ -15,6 +15,7 @@ import EditBody from "../bodies/Edit.astro";
 import TerminalBody from "../bodies/Terminal.astro";
 import ManagerBody from "../bodies/Manager.astro";
 import ColorBody from "../bodies/Color.astro";
+import RivetctlBody from "../bodies/Rivetctl.astro";
 import { featureRequestFor, pageApps, repoUrl, type AppEntry } from "../data/apps";
 import { releaseFor } from "../data/releases";
 import { url } from "../paths";
@@ -51,6 +52,7 @@ const bodies = {
   terminal: TerminalBody,
   manager: ManagerBody,
   color: ColorBody,
+  rivetctl: RivetctlBody,
 } as const;
 const Body = app.template ? bodies[app.template] : null;
 // An app's page sits in its hub: the Apps hub under its group, or the Desktop hub.

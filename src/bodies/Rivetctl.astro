@@ -1,0 +1,76 @@
+---
+import AppPage from "../components/AppPage.astro";
+import { repoUrl } from "../data/apps";
+import { shotPic } from "../data/pics";
+import { url } from "../paths";
+import art from "../assets/mascot/rivet-pixel.svg?raw";
+---
+
+<AppPage
+  slug="rivetctl"
+  lead="Rivet Manager for the terminal."
+  text="Install, update, remove and build the Rivet apps in a full-screen list, or one command at a time for scripts. And rivetctl mcp lets an AI assistant do the same, asking first."
+  hero={shotPic("rivetctl-wide.png", "rivetctl's list of the Rivet apps in Rivet Terminal, with updates for Rivet Notes and Rivet Terminal")}
+  rows={[
+    {
+      pic: shotPic("rivetctl-progress-wide.png", "rivetctl updating Rivet Notes and Rivet Terminal, each with its download's progress"),
+      title: "Every app in one list.",
+      line: "What's installed, and what Stable, Alpha and Edge each offer.",
+      points: [
+        { icon: "bolt", text: "Enter installs or updates the app picked, U installs every update" },
+        { icon: "die", text: "m opens a menu of what can be done with it, ? lists the keys" },
+        { icon: "checkbox", text: "Each download is checked against its published sha256 first" },
+        { icon: "peace", text: "No password: programs go in ~/.local/bin, for you alone" },
+      ],
+    },
+    {
+      pic: shotPic("rivetctl-channel-wide.png", "Choosing Rivet Terminal's channel in rivetctl: Stable, Alpha, Edge or Rivet Manager's"),
+      title: "A channel for each app.",
+      line: "Or keep one at the version it has.",
+      points: [
+        { icon: "hourglass", text: "Stable, Alpha, or Edge: a build of the newest code every night" },
+        { icon: "floppy", text: "p keeps an app at its version; its update waits until you let it go" },
+        { icon: "squiggle", text: "Rivet Manager reads the same settings, so the two never disagree" },
+      ],
+    },
+    {
+      pic: shotPic("rivetctl-build-wide.png", "rivetctl building Rivet Notes from source: cargo's progress, 107 of 336 crates, over its log"),
+      title: "Build from source.",
+      line: "Any app, from main or any branch, tag or commit.",
+      points: [
+        { icon: "tamagotchi", text: "b builds the app picked; Space marks several to build in a row" },
+        { icon: "eye", text: "cargo's progress and log as it goes, and its first error if it fails" },
+        { icon: "cd", text: "Esc stops the build and leaves what was installed as it was" },
+      ],
+    },
+  ]}
+  facts={{
+    title: "For scripts, and for AI assistants.",
+    lead: "Every action is a command too, and rivetctl mcp serves them to an assistant.",
+    items: [
+      { icon: "pager", title: "One command at a time", text: "rivetctl install, update, remove, channel, pin and build. --json prints JSON for scripts." },
+      { icon: "eightball", title: "MCP", text: "Add rivetctl mcp to Claude, Codex or any MCP client as a local server: it lists the apps and installs, updates or removes them." },
+      { icon: "sign", title: "Asks first", text: "Nothing changes until the assistant calls again with confirm set, after saying what it would do." },
+      { icon: "globe", title: "Doctor", text: "rivetctl doctor lists what each installed app does without here, and the command that installs it." },
+    ],
+  }}
+  gallery={{
+    title: "Commands, and the menu.",
+    lead: "The same installs, channels and kept versions from a prompt, and every action a key away in the list.",
+    items: [
+      { pic: shotPic("rivetctl-commands-wide.png", "rivetctl update, rivetctl channel edit alpha and rivetctl list in Rivet Terminal"), name: "Commands", text: "rivetctl update, channel and list." },
+      { pic: shotPic("rivetctl-menu-wide.png", "rivetctl's menu for Rivet Notes: Install or Update, Build from Source, Mark, Choose Channel, Keep at This Version, Remove"), name: "The menu", text: "Everything that can be done with an app, with its key." },
+    ],
+  }}
+  releaseNotes
+  download={{
+    lead: "x86_64 builds for Ubuntu 22.04, Debian 12 and newer: an AppImage, and an archive whose install.sh puts rivetctl in ~/.local/bin. Rivet Manager installs it too.",
+    links: [
+      { href: url("docs/rivetctl/"), label: "Docs" },
+      { href: `${repoUrl}/blob/main/apps/rivetctl/README.md`, label: "Commands and keys" },
+      { href: `${repoUrl}/blob/main/apps/rivetctl/CHANGELOG.md`, label: "Changelog" },
+    ],
+  }}
+  art={art}
+  artLabel="Rivet, the mascot, in pixels."
+/>

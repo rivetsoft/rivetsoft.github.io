@@ -50,7 +50,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "rivetctl";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -627,9 +627,9 @@ export const allApps: AppEntry[] = [
   {
     slug: "rivetctl",
     spotlight: "welcome",
-    comingSoon: true,
+    template: "rivetctl",
     name: "rivetctl",
-    line: "Installs and updates the apps from the terminal.",
+    line: "Installs, updates and builds the apps from the terminal, and lets AI assistants do it.",
     tagPrefixes: ["rivetctl-v"],
     program: "rivetctl",
     nav: false,
@@ -642,11 +642,18 @@ export const allApps: AppEntry[] = [
       { icon: "tamagotchi", text: "Build an app from any branch, tag or commit" },
     ],
     homeShots: [
-      { file: "screenshots/rivetctl-wide.png", alt: "rivetctl's list of the Rivet apps in Rivet Terminal" },
-      { file: "screenshots/rivetctl-progress-wide.png", alt: "rivetctl updating Rivet Notes, with the download's progress" },
+      { file: "screenshots/rivetctl-wide.png", alt: "rivetctl's list of the Rivet apps in Rivet Terminal, with two updates" },
+      { file: "screenshots/rivetctl-progress-wide.png", alt: "rivetctl updating Rivet Notes and Rivet Terminal, with the download's progress" },
+      { file: "screenshots/rivetctl-build-wide.png", alt: "rivetctl building Rivet Notes from source, 107 of 336 crates" },
     ],
+    cardShot: "rivetctl-wide.png",
+    cardAlt: "rivetctl's list of the Rivet apps in Rivet Terminal, with two updates",
+    cardCaption: "rivetctl in Rivet Terminal, with two updates.",
     summary:
-      "Installs, updates and removes the Rivet apps from the terminal, on the same engine as Rivet Manager.",
+      "Rivet Manager for the terminal: installs, updates, removes and builds the Rivet apps in a full-screen list or one command at a time, on the same engine as Rivet Manager. rivetctl mcp lets an AI assistant do the same over MCP, asking first.",
+    source: `cargo build --release -p rivetctl
+./target/release/rivetctl
+./target/release/rivetctl mcp`,
   },
 ];
 
