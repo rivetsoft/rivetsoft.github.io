@@ -3859,17 +3859,90 @@ picture {
   font-weight: 620;
 }
 
-.app-pacman {
-  max-width: 40rem;
-  margin: 1.2rem 0 0;
+/* Download and Arch tabs in an app's download band, and the pacman steps with their Copy buttons. */
+.get-tabs {
+  max-width: 44rem;
 }
 
-.app-pacman p {
+.get-tablist {
+  display: flex;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.get-tablist [role="tab"] {
+  margin-bottom: -1px;
+  padding: 0.45rem 0.9rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.get-tablist [role="tab"]:hover {
+  color: var(--fg);
+}
+
+.get-tablist [aria-selected="true"] {
+  border-bottom-color: var(--accent);
+  color: var(--fg);
+}
+
+.get-panel > :first-child {
+  margin-top: 0;
+}
+
+.arch-steps {
+  display: grid;
+  gap: 0.75rem;
   margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.app-pacman pre {
-  margin: 0.5rem 0 0;
+.arch-step {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--bg-raised);
+  overflow: hidden;
+}
+
+.arch-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.6rem 0.5rem 1rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.arch-step pre {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.arch-copy {
+  flex: none;
+  padding: 0.25rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.arch-copy:hover {
+  border-color: var(--fg);
 }
 
 .app-download-small {

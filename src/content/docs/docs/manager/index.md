@@ -22,7 +22,7 @@ An app released after your copy of Rivet Manager shows up too, so nothing waits 
 
 ### Apps installed another way
 
-An app installed by Flatpak, a distribution package, the AUR or a build in `/usr/local/bin` is shown with its version and where it came from, but never updated or removed here. Update it the way you installed it.
+An app installed by Flatpak, Rivet's pacman repository, a distribution package or a build in `/usr/local/bin` is shown with its version and where it came from, but never updated or removed here. Update it the way you installed it.
 
 ## Which versions
 

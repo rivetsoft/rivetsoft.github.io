@@ -191,7 +191,7 @@ export const allApps: AppEntry[] = [
     line: "Installs and updates the shell and the apps.",
     tagPrefixes: ["rivet-manager-v", "rivet-welcome-v"],
     renamedFrom: { name: "Rivet Welcome", tagPrefix: "rivet-welcome-v", program: "rivet-welcome" },
-    archPackage: "rivet-welcome",
+    archPackage: "rivet-manager",
     nav: true,
     navLabel: "Manager",
     spotlight: "welcome",
@@ -206,7 +206,7 @@ export const allApps: AppEntry[] = [
     points: [
       "Lists every Rivet app, with Install, Update, Open or Remove. A later app with a rivet-something-v tag and a Linux archive shows up too.",
       "Downloads the archive for this computer, checks the published sha256, and runs install.sh. The program goes in ~/.local/bin. No password.",
-      "An app installed by a package (AUR, a distribution, a build in /usr/local/bin) is shown and left alone.",
+      "An app installed by a package (pacman, a distribution, a build in /usr/local/bin) is shown and left alone.",
       "A tray icon checks at sign-in and on a schedule. It works with Rivet Shell, KDE, waybar and other StatusNotifierItem trays.",
     ],
     source: `cargo build --release -p rivet-manager
@@ -632,6 +632,7 @@ export const allApps: AppEntry[] = [
     line: "Installs, updates and builds the apps from the terminal, and lets AI assistants do it.",
     tagPrefixes: ["rivetctl-v"],
     program: "rivetctl",
+    archPackage: "rivetctl",
     nav: false,
     applicationCategory: "UtilitiesApplication",
     icon: "rivetctl.svg",
@@ -677,8 +678,30 @@ export function programFor(app: { slug: string; program?: string; renamedFrom?: 
 
 /** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
  *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
-const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell"];
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell", "rivetctl"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
+
+/** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */
+export const archKey = {
+  url: "https://rivetsoft.github.io/rivet.asc",
+  fingerprint: "9D6850C37B9F5792F8B95E9FE72BA066C6912598",
+};
+
+/** The three steps that add the repository and install packages, as the commands to copy. */
+export function archSteps(packages: string[]) {
+  return [
+    {
+      title: "Trust the signing key",
+      code: `curl -fsSLO ${archKey.url}\nsudo pacman-key --add rivet.asc\nsudo pacman-key --lsign-key ${archKey.fingerprint}`,
+    },
+    {
+      title: "Add to the end of",
+      file: "/etc/pacman.conf",
+      code: "[rivet]\nSigLevel = Required DatabaseRequired\nServer = https://github.com/rivetsoft/apps/releases/download/arch",
+    },
+    { title: "Install", code: `sudo pacman -Syu ${packages.join(" ")}` },
+  ];
+}
 
 export function archPackageFor(app: { slug: string; archPackage?: string }): string {
   return app.archPackage ?? `rivet-${app.slug}`;

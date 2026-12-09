@@ -1,0 +1,48 @@
+---
+// The three steps that add Rivet's pacman repository and install from it, each with a Copy button.
+import { archSteps } from "../data/apps";
+
+interface Props {
+  packages: string[];
+}
+
+const steps = archSteps(Astro.props.packages);
+---
+
+<ol class="arch-steps">
+  {
+    steps.map((step, i) => (
+      <li class="arch-step">
+        <div class="arch-step-head">
+          <span>
+            {i + 1}. {step.title}
+            {step.file && (
+              <>
+                {" "}
+                <code>{step.file}</code>
+              </>
+            )}
+          </span>
+          <button type="button" class="arch-copy" data-copy={step.code}>
+            Copy
+          </button>
+        </div>
+        <pre><code>{step.code}</code></pre>
+      </li>
+    ))
+  }
+</ol>
+
+<script>
+  for (const button of document.querySelectorAll<HTMLButtonElement>(".arch-copy")) {
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy ?? "");
+        button.textContent = "Copied";
+      } catch {
+        button.textContent = "Select and copy";
+      }
+      setTimeout(() => (button.textContent = "Copy"), 1600);
+    });
+  }
+</script>

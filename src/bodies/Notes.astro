@@ -1,6 +1,6 @@
 ---
 import PageBand from "../components/PageBand.astro";
-import PacmanLine from "../components/PacmanLine.astro";
+import DownloadTabs from "../components/DownloadTabs.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
@@ -175,8 +175,9 @@ const looks = [
       for your user, with no root.
       {release?.prerelease && " This is a pre-release: try it on notes you have backups of."}
     </p>
-    <ReleaseBlock slug="notes" />
-    <PacmanLine slug="notes" />
+    <DownloadTabs slug="notes">
+      <ReleaseBlock slug="notes" />
+    </DownloadTabs>
     <p class="app-download-more">
       <a href={url("docs/getting-started/install/")}>Install guide</a>
       <a href={url("docs/notes/#installing")}>What it needs, and building from source</a>

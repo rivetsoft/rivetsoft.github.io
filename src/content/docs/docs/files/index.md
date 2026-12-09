@@ -146,7 +146,7 @@ Inside the sandbox, home, other disks, Trash, and the theme files in `~/.config`
 
 ### Arch Linux
 
-Rivet Files is `rivet-files` in Rivet's pacman repository. The [install guide](/docs/getting-started/install/#arch-linux) adds the repository and installs it.
+Rivet Files is `rivet-files` in Rivet's pacman repository. The [install guide](/docs/getting-started/install/#get-started) adds the repository and installs it.
 
 ### From source
 
