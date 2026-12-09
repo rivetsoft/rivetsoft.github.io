@@ -230,7 +230,7 @@ export const allApps: AppEntry[] = [
     name: "Rivet Files",
     line: "A Linux file manager, with no GTK or Qt.",
     tagPrefixes: ["rivet-files-v", "v"],
-    program: "rivet",
+    program: "rivet-files",
     nav: true,
     navLabel: "Files",
     template: "files",
