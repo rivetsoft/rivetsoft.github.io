@@ -1,7 +1,7 @@
 ---
 // An app's marketing page: a blue band for the pitch, rows of screenshot and claim, then optional
 // bands for facts, a gallery and the download. Each app's body fills it with its own words.
-import PacmanLine from "./PacmanLine.astro";
+import DownloadTabs from "./DownloadTabs.astro";
 import PageBand from "./PageBand.astro";
 import ReleaseBlock from "./ReleaseBlock.astro";
 import Screenshot from "./Screenshot.astro";
@@ -153,8 +153,9 @@ const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\
   <div class="app-download-copy">
     <h2 id="download-title">Get {app.name}.</h2>
     <p class="app-band-lead">{download.lead}</p>
-    <ReleaseBlock slug={slug} />
-    <PacmanLine slug={slug} />
+    <DownloadTabs slug={slug}>
+      <ReleaseBlock slug={slug} />
+    </DownloadTabs>
     <p class="app-download-more">
       {download.links.map((link) => <a href={link.href}>{link.label}</a>)}
       <a href={featureRequestFor(app)}>Request a Feature</a>

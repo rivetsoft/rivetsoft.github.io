@@ -37,7 +37,7 @@ Rivet Files is the stable app of the Rivet family: a Linux file manager written 
 - **Keyboard first.** Quick Open (`Ctrl+P`) for folders, Quick Actions for every command, and optional Vim keys.
 - **Four views**, including Miller columns, plus filters, Bulk Rename, Peek previews with video and code, and Custom Actions in the right-click menu.
 - **It can be every app's file picker**, as the Open and Save window, through the desktop portal.
-- **Packaged** as an AppImage, a Flatpak and on the AUR, beside the archive Rivet Manager installs.
+- **Packaged** as an AppImage, a Flatpak and a package in Rivet's pacman repository, beside the archive Rivet Manager installs.
 
 Where it's younger than the others: its words are English only for now, and it has had far fewer years of use. The [Rivet Files docs](/docs/files/) cover the rest.
 

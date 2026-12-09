@@ -11,7 +11,7 @@ The source is [rivetsoft/apps](https://github.com/rivetsoft/apps), under MIT or 
 
 ## Get started
 
-Download the Rivet Manager AppImage, make it executable, and run it. Rivet Manager then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started). On Arch, pacman can install the apps from [Rivet's repository](/docs/getting-started/install/#arch-linux) instead.
+Download the Rivet Manager AppImage, make it executable, and run it. Rivet Manager then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started). On Arch, pacman can install the apps from [Rivet's repository](/docs/getting-started/install/#get-started) instead.
 
 ## Pieces
 

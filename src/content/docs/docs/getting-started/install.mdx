@@ -3,12 +3,13 @@ title: Install
 description: Install the Rivet apps with Rivet Manager, an AppImage, the portable build, or pacman on Arch.
 ---
 
-import { Aside, Steps, TabItem, Tabs } from '@astrojs/starlight/components';
+import { Aside, Code, Steps, TabItem, Tabs } from '@astrojs/starlight/components';
 import InstallDownloads from '../../../../components/InstallDownloads.astro';
-import { archApps, archPackageFor, releaseApps } from '../../../../data/apps';
+import { archApps, archPackageFor, archSteps, releaseApps } from '../../../../data/apps';
 import { releaseFor, releasesLink } from '../../../../data/releases';
 
 export const manager = releaseFor('manager');
+export const arch = archSteps(['rivet-files']);
 
 There are three ways to install a Rivet app, and every app has all three:
 
@@ -16,7 +17,7 @@ There are three ways to install a Rivet app, and every app has all three:
 - **An AppImage** is one file you run. Nothing is installed.
 - **The portable build** is an archive with `install.sh`, which installs the app for your user. It is the same file Rivet Manager installs.
 
-On Arch, pacman can also install them from [Rivet's repository](#arch-linux).
+On Arch, pacman can also install them from Rivet's signed repository: the Arch tab under [Get started](#get-started).
 
 The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, with its downloads, checksums, notes and GitHub's archive of the source code at its tag, is on the [releases page](/releases/).
 
@@ -28,49 +29,40 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
 ## Get started
 
-<Steps>
+<Tabs syncKey="get">
+  <TabItem label="Rivet Manager">
+    <Steps>
 
-1. Download the Rivet Manager AppImage, make it executable, and run it.
+    1. Download the Rivet Manager AppImage, make it executable, and run it.
 
-   <InstallDownloads kind="appimage" slug="manager" />
+       <InstallDownloads kind="appimage" slug="manager" />
 
-2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password.
+    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password.
 
-</Steps>
+    </Steps>
+  </TabItem>
+  <TabItem label="Arch">
+    <Steps>
+
+    1. Trust the signing key.
+
+       <Code code={arch[0].code} lang="sh" />
+
+    2. Add to the end of `/etc/pacman.conf`.
+
+       <Code code={arch[1].code} lang="ini" />
+
+    3. Install.
+
+       <Code code={arch[2].code} lang="sh" />
+
+    </Steps>
+
+    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. Removing an app, and building the packages yourself, are in [Rivet on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
+  </TabItem>
+</Tabs>
 
 What Rivet Manager does after that is on its [docs page](/docs/manager/). The terminal commands are in the [Rivet Manager README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-manager/README.md).
-
-## Arch Linux
-
-The released apps are in Rivet's own pacman repository, which is signed. pacman installs them for everyone on the computer and updates them with the rest of your system.
-
-<Steps>
-
-1. Trust Rivet's signing key. Its fingerprint is `7A4C 976C 3B08 82D9 8950  9FFE 8ADF 8312 2F0C F0B2`.
-
-   ```sh
-   curl -fLO https://raw.githubusercontent.com/rivetsoft/apps/main/packaging/arch/rivet.asc
-   sudo pacman-key --add rivet.asc
-   sudo pacman-key --lsign-key 7A4C976C3B0882D989509FFE8ADF83122F0CF0B2
-   ```
-
-2. Add the repository to the end of `/etc/pacman.conf`. pacman then installs nothing from it that the key didn't sign.
-
-   ```ini
-   [rivet]
-   SigLevel = Required DatabaseRequired
-   Server = https://github.com/rivetsoft/apps/releases/download/arch
-   ```
-
-3. Install an app by its package name.
-
-   ```sh
-   sudo pacman -Syu rivet-files
-   ```
-
-</Steps>
-
-The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. Choose one way per app: an app installed by pacman and by Rivet Manager runs from Rivet Manager's copy. Removing an app, and building the packages yourself, are in [Rivet on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
 
 ## Alternative methods
 

@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Shot from "../components/Shot.astro";
-import PacmanLine from "../components/PacmanLine.astro";
+import DownloadTabs from "../components/DownloadTabs.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import StatusBadge from "../components/StatusBadge.astro";
 import HubNav from "../components/HubNav.astro";
@@ -84,8 +84,10 @@ const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
         {app.cardShot && app.cardAlt && app.cardCaption && (
           <Shot name={app.cardShot} alt={app.cardAlt} caption={app.cardCaption} eager />
         )}
-        <ReleaseBlock slug={app.slug} heading="h2" />
-        <PacmanLine slug={app.slug} />
+        <h2>Download</h2>
+        <DownloadTabs slug={app.slug}>
+          <ReleaseBlock slug={app.slug} />
+        </DownloadTabs>
         {app.source && (
           <>
             <h2>From source</h2>

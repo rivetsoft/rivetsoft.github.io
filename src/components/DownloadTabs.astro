@@ -1,0 +1,74 @@
+---
+// An app's download band: its release, and an Arch tab with the pacman steps when the app is in
+// Rivet's repository. The tab chosen is remembered, so Arch stays open on the next app's page.
+import { archApps, archPackageFor } from "../data/apps";
+import ArchSteps from "./ArchSteps.astro";
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const app = archApps.find((entry) => entry.slug === slug);
+const id = `get-${slug}`;
+---
+
+{
+  app ? (
+    <div class="get-tabs" data-get-tabs>
+      <div class="get-tablist" role="tablist" aria-label="How to install">
+        <button type="button" role="tab" id={`${id}-tab-download`} aria-controls={`${id}-download`} aria-selected="true" data-tab="download">
+          Download
+        </button>
+        <button type="button" role="tab" id={`${id}-tab-arch`} aria-controls={`${id}-arch`} aria-selected="false" tabindex="-1" data-tab="arch">
+          Arch
+        </button>
+      </div>
+      <div class="get-panel" role="tabpanel" id={`${id}-download`} aria-labelledby={`${id}-tab-download`}>
+        <slot />
+      </div>
+      <div class="get-panel" role="tabpanel" id={`${id}-arch`} aria-labelledby={`${id}-tab-arch`} hidden>
+        <ArchSteps packages={[archPackageFor(app)]} />
+      </div>
+    </div>
+  ) : (
+    <slot />
+  )
+}
+
+<script>
+  const KEY = "rivet-get-tab";
+  for (const group of document.querySelectorAll<HTMLElement>("[data-get-tabs]")) {
+    const tabs = [...group.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const show = (tab: HTMLButtonElement, focus = false) => {
+      for (const other of tabs) {
+        const on = other === tab;
+        other.setAttribute("aria-selected", String(on));
+        other.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(other.getAttribute("aria-controls") ?? "");
+        if (panel) panel.hidden = !on;
+      }
+      if (focus) tab.focus();
+    };
+    let saved: string | null = null;
+    try {
+      saved = localStorage.getItem(KEY);
+    } catch {}
+    const start = tabs.find((tab) => tab.dataset.tab === saved);
+    if (start) show(start);
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("click", () => {
+        show(tab);
+        try {
+          localStorage.setItem(KEY, tab.dataset.tab ?? "");
+        } catch {}
+      });
+      tab.addEventListener("keydown", (event) => {
+        const step = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;
+        if (!step) return;
+        event.preventDefault();
+        show(tabs[(i + step + tabs.length) % tabs.length], true);
+      });
+    });
+  }
+</script>
