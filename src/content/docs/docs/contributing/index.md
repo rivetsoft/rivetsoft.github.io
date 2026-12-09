@@ -35,7 +35,7 @@ You need Rust 1.88 or newer and git. Clone the repository and build:
 ```sh
 git clone https://github.com/rivetsoft/apps.git
 cd apps
-cargo build                 # Rivet Files (the program is `rivet`)
+cargo build                 # Rivet Files (the program is `rivet-files`)
 cargo build -p rivet-notes  # any other app, by its package name
 ```
 

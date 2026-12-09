@@ -16,7 +16,7 @@ The current downloads are on the [Files page](/files/). [Installing](#installing
 - **Quick Actions.** Ctrl+Shift+P lists every command and setting. Try "tree", "theme dark", or "zen".
 - **Split view.** F3 shows two folders side by side. Drag between them, or copy or move to the other pane. F6 switches panes.
 - **Filter a folder.** Start typing, or press Ctrl+F. Enter searches the subfolders too.
-- **Filters.** Ctrl+Shift+F limits a folder by type, name, or date: everywhere, for this folder, or for this folder and below. They are kept in `~/.config/rivet/filters`.
+- **Filters.** Ctrl+Shift+F limits a folder by type, name, or date: everywhere, for this folder, or for this folder and below. They are kept in `~/.config/rivet-files/filters`.
 
 ![A filter hiding some of the folder](../../../../assets/screenshots/filters-wide.png)
 
@@ -38,14 +38,14 @@ Select several files and press F2. Bulk Rename can insert text, dates, or number
 Rivet Files can be the window other apps show for Open and Save, through xdg-desktop-portal. Turn it on in Preferences, System, File picker, or from a terminal:
 
 ```sh
-rivet --file-picker on
+rivet-files --file-picker on
 ```
 
 The picker you had stays as the fallback. This is not available inside the Flatpak.
 
 ## Your own actions in the right-click menu
 
-A custom action is one small `.action` file in `~/.local/share/rivet/actions`. Preferences, Modules, Add an Example writes a starter file. An action looks like this:
+A custom action is one small `.action` file in `~/.local/share/rivet-files/actions`. Preferences, Modules, Add an Example writes a starter file. An action looks like this:
 
 ```ini
 [Action]
@@ -112,10 +112,10 @@ The status bar shows `-- VISUAL --` and any half-typed command. While Vim keys a
 
 ## Where things are kept
 
-- Filters: `~/.config/rivet/filters`
-- Actions: `~/.local/share/rivet/actions`
+- Filters: `~/.config/rivet-files/filters`
+- Actions: `~/.local/share/rivet-files/actions`
 - Thumbnails: `~/.cache/thumbnails`, shared with other file managers
-- Crash reports: `~/.local/state/rivet/crashes`. Nothing is sent unless you choose to share it.
+- Crash reports: `~/.local/state/rivet-files/crashes`. Nothing is sent unless you choose to share it.
 
 ## Installing
 
@@ -129,7 +129,9 @@ Rivet Files talks to X11 or Wayland directly. A normal desktop already has the d
 
 ### What install.sh does
 
-It copies the program to `~/.local/bin/rivet`, writes `~/.local/share/applications/rivet-files.desktop`, and installs icons under `~/.local/share/icons`. It has no uninstall flag. In the app, Preferences, System, App launcher, Remove deletes the desktop file and the SVG icon Rivet Files wrote. It leaves the program and the PNG icons `install.sh` copied.
+It copies the program to `~/.local/bin/rivet-files`, writes `~/.local/share/applications/rivet-files.desktop`, and installs icons under `~/.local/share/icons`. It has no uninstall flag. In the app, Preferences, System, App launcher, Remove deletes the desktop file and the SVG icon Rivet Files wrote. It leaves the program and the PNG icons `install.sh` copied.
+
+Before 0.13.0 the program was `rivet`, and its settings were in `~/.config/rivet`. Rivet Files copies them to `~/.config/rivet-files` on its first start. Run over the old version, `install.sh` leaves `rivet` as a link to `rivet-files`, and Rivet Manager and rivetctl take it away when they update Rivet Files.
 
 ### Flatpak
 
@@ -154,5 +156,5 @@ Rivet Files is `rivet-files` in Rivet's pacman repository. The [install guide](/
 
 ```sh
 cargo build --release
-./target/release/rivet
+./target/release/rivet-files
 ```
