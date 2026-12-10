@@ -10,6 +10,7 @@
     "releases:snapshot": "node scripts/releases-snapshot.mjs",
     "developers:sync": "node scripts/developers-sync.mjs",
     "test:visual": "node scripts/visual-check.mjs",
+    "test:contrast": "node scripts/contrast-check.mjs",
     "brand:png": "node --experimental-strip-types scripts/brand-png.mjs"
   },
   "dependencies": {

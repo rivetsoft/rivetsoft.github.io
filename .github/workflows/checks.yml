@@ -57,6 +57,8 @@ jobs:
         run: npx playwright install-deps chromium
       - name: Visual check
         run: npm run test:visual
+      - name: Contrast check
+        run: npm run test:contrast
       # The new shots and the diffs, with changed pixels in red, to see what moved.
       - name: Upload visual differences
         if: failure()

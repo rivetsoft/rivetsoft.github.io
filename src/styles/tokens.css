@@ -1,7 +1,9 @@
 /* Rivet Style and Accent. Pink #d53f8c and the tinted surfaces are unchanged.
    Secondary #0084b8 and tertiary #fff270 are the custom swatches in the shell
    (not in the repo's accent list). Color use "A Lot": blue for selected items
-   and chips, yellow as a badge fill behind dark text. */
+   and chips, yellow as a badge fill behind dark text.
+   Pink text and links use --pink-text (#992f64 on light, #e07aab on dark). The accent #d53f8c is
+   only for fills, the logo and large type, and a pink fill carries only large or bold labels. */
 :root {
   --bg: #e9dee5;
   --bg-raised: rgba(255, 255, 255, 0.72);
@@ -9,6 +11,7 @@
   --muted: #656264;
   --line: rgba(42, 18, 27, 0.14);
   --accent: #d53f8c;
+  --pink-text: #992f64;
   --accent-2: #0084b8;
   --accent-3: #fff270;
   --rivet-quaternary: #3ecf9a;
@@ -32,6 +35,7 @@
   --muted: #b09aa2;
   --line: rgba(214, 214, 214, 0.14);
   --accent: #d53f8c;
+  --pink-text: #e07aab;
   --accent-2: #0084b8;
   --accent-3: #fff270;
   --rivet-quaternary: #3ecf9a;
@@ -55,6 +59,7 @@
     --muted: #b09aa2;
     --line: rgba(214, 214, 214, 0.14);
     --accent: #d53f8c;
+    --pink-text: #e07aab;
     --accent-2: #0084b8;
     --accent-3: #fff270;
     --rivet-quaternary: #3ecf9a;

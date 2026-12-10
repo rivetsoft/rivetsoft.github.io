@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { pageApps } from "./apps";
-import { brandIcons, fonts, links, logos, mascot, palette, pngFor } from "./brand";
+import { brandIcons, fonts, links, logos, mascot, masterFiles, palette, pngFor, usage } from "./brand";
 
 const root = process.cwd();
 const read = (path: string) => new Uint8Array(readFileSync(join(root, path)));
@@ -20,6 +20,8 @@ const readme = `Rivetsoft assets
 From https://rivetsoft.github.io/assets/
 
 logo/          The logo (light and dark), the mark and the site mark, as SVG and PNG.
+masters/       Every logo master: the mark in six versions (svg/, png/ at 16 to 512 px, and
+               the 16 and 24 px pixel masters), the logo in four (lockup/), and web files (web/).
 mascot/        Rivet the mascot, as he appears on the site, as SVG and PNG.
 icons/         Every app's icon, as SVG and 512 px PNG.
 screenshots/   Screenshots of the desktop and the apps.
@@ -31,10 +33,7 @@ Fonts (SIL Open Font License)
 ${fonts.map((font) => `  ${font.name}: ${font.use}. ${font.url}`).join("\n")}
 
 Using them
-  Use the logo as it is: don't recolor, stretch, crop or add effects. Leave space around it.
-  Use the dark logo on dark backgrounds.
-  Use Rivet the mascot as drawn, without changing his face or colors.
-  Show screenshots as they are. Cropping is fine; editing what an app shows is not.
+${usage.map((line) => `  ${line}`).join("\n")}
 
 Links
 ${links.map((link) => `  ${link.name}: ${link.url.startsWith("/") ? `https://rivetsoft.github.io${link.url}` : link.url}`).join("\n")}
@@ -47,6 +46,7 @@ export function brandFiles(): { name: string; data: Uint8Array }[] {
       { name: `logo/${logo.id}.svg`, data: read(`public/${logo.svg}`) },
       { name: `logo/${logo.id}.png`, data: read(`public/${pngFor("logo", logo.svg)}`) },
     ]),
+    ...masterFiles.map((file) => ({ name: file.replace(/^brand\//, ""), data: read(`public/${file}`) })),
     ...mascot.flatMap((art) => [
       { name: `mascot/${art.file}`, data: read(`src/assets/mascot/${art.file}`) },
       { name: `mascot/${art.file.replace(/\.svg$/, ".png")}`, data: read(`public/${pngFor("mascot", art.file)}`) },
