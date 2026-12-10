@@ -58,7 +58,8 @@ export const usage = [
   "At 16 and 24 px, use the pixel masters as drawn. Don't scale the vector below 32 px.",
   "Don't recolor, rotate or stretch it, slant the word (Retro included), space out its letters, set it on a plate, drop the ring or add glows, gradients or effects. Never retype the name in another font.",
   "On a dark background, use the dark versions.",
-  "Use Rivet the mascot as drawn, without changing his face or colors.",
+  "Use Rivet the mascot as drawn, without changing his face or colors. He is never tinted.",
+  "Rivet the mascot is for everything else. The Rivets, with round caps and glasses, appear only for Riveting, Rivet Cloud and AI. Never swap them.",
   "Show screenshots as they are. Cropping is fine; changing what an app shows isn't.",
 ] as const;
 
