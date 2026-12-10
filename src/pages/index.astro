@@ -1,8 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
-import StatusBadge from "../components/StatusBadge.astro";
-import { appCategories, apps, byReleaseStatus, repoUrl, statusFor } from "../data/apps";
+import { appCategories, apps, byReleaseStatus, releaseWord, repoUrl, statusFor } from "../data/apps";
 import { catalog, releaseFor, releasesLink } from "../data/releases";
 import { screenshot, shotSizes } from "../data/shots";
 import Screenshot from "../components/Screenshot.astro";
@@ -274,14 +273,13 @@ import islandArt from "../assets/mascot/island.svg?raw";
               )}
               {welcome.app.name}
             </h2>
-            <StatusBadge app={welcome.app} release={welcome.release} />
             <p>One app installs and updates all of Rivet, and a tray icon tells you when there's something new.</p>
             <p class="welcome-get">
               <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Get Rivet Manager →</a>
               {
                 welcome.release && (
                   <a class="welcome-version" href={releasesLink("manager")}>
-                    {welcome.release.version}, {welcome.release.prerelease ? "pre-release" : "stable"}
+                    {welcome.release.version}, {releaseWord(welcome.release)}
                     <span class="vh">, Rivet Manager releases</span>
                   </a>
                 )
@@ -293,8 +291,15 @@ import islandArt from "../assets/mascot/island.svg?raw";
                   {app.icon && <img src={url(app.icon)} width="24" height="24" alt="" loading="lazy" />}
                   {app.comingSoon ? "From the terminal" : <a href={url(app.slug + "/")}>From the terminal</a>}
                 </h3>
-                <StatusBadge app={app} release={release} />
                 <p>{app.name} does the same from a terminal, builds an app from source, and lets an AI assistant install and update apps over MCP.</p>
+                {release && !app.comingSoon && (
+                  <p>
+                    <a class="welcome-version" href={releasesLink(app.slug)}>
+                      {release.version}, {releaseWord(release)}
+                      <span class="vh">, {app.name} releases</span>
+                    </a>
+                  </p>
+                )}
               </div>
             ))}
           </div>

@@ -781,6 +781,11 @@ export function appBySlug(slug: string): AppEntry {
 }
 
 /** Coming soon wins. Then a published release; a pre-release is alpha. An idea with no release stays "someday". */
+/** How a release reads as quiet text beside a version: "pre-release" or "released". */
+export function releaseWord(release: { prerelease: boolean }): string {
+  return release.prerelease ? "pre-release" : "released";
+}
+
 export function statusFor(app: AppEntry, release: { prerelease: boolean } | undefined): AppStatus {
   if (app.comingSoon) return "soon";
   if (release) return release.prerelease ? "alpha" : "released";
