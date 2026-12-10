@@ -1,13 +1,14 @@
 ---
 // The site's footer, on the site and in the docs: the name and a line about Rivet, then a column
-// each for the apps by group, the desktop, Rivet Cloud, getting Rivet, the docs, the newest
+// each for the apps by group, the desktop, Rivet Cloud, getting Rivet, Resources, the newest
 // comparisons from the blog and the community, then the license. Coming soon apps are listed with
 // a badge, and with no link unless they have a page of their own, as in the header menu. Plain links and no script, so it works without JavaScript.
 import { getCollection } from "astro:content";
-import { appCategories, apps, appBySlug, featureRequestUrl, repoUrl } from "../data/apps";
+import { appCategories, apps, appBySlug, featureRequestUrl, mastodonUrl, repoUrl } from "../data/apps";
 import { url } from "../paths";
 import { groupPaths } from "../data/hubs";
 import { cloudPages } from "../data/cloud";
+import { resources } from "../data/resources";
 
 const groups = appCategories
   .map((category) => ({ ...category, apps: apps.filter((app) => app.category === category.id) }))
@@ -79,21 +80,19 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
         <ul>
           <li><a href={url("docs/getting-started/install/")}>Install</a></li>
           <li><a href={url("manager/")}>Rivet Manager</a></li>
-          <li><a href={url("releases/")}>Releases</a></li>
           {welcomeSoon.map((app) => (
             <li><span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span></li>
           ))}
         </ul>
       </section>
-      <section class="rf-col" aria-labelledby="rf-docs">
-        <h2 id="rf-docs">Docs</h2>
+      <section class="rf-col" aria-labelledby="rf-resources">
+        <h2 id="rf-resources"><a href={url("resources/")}>Resources</a></h2>
         <ul>
-          <li><a href={url("docs/getting-started/install/")}>Getting started</a></li>
-          <li><a href={url("docs/apps/")}>Apps overview</a></li>
+          {resources.map((item) => (
+            <li><a href={url(item.path)}>{item.label}</a></li>
+          ))}
           <li><a href={url("docs/contributing/ethos/")}>Ethos</a></li>
           <li><a href={url("docs/privacy/")}>Privacy</a></li>
-          <li><a href={url("docs/contributing/")}>Contributing</a></li>
-          <li><a href={url("docs/developers/")}>Developers</a></li>
         </ul>
       </section>
       <section class="rf-col" aria-labelledby="rf-compare">
@@ -109,8 +108,10 @@ const githubMark = "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.1
         <h2 id="rf-community">Community</h2>
         <ul>
           <li><a class="rf-repo" href="https://github.com/rivetsoft"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d={githubMark} /></svg>GitHub</a></li>
+          <li><a rel="me" href={mastodonUrl}>Mastodon</a></li>
           <li><a href={`${repoUrl}/issues`}>Report a Bug</a></li>
           <li><a href={featureRequestUrl}>Request a Feature</a></li>
+          <li><a href={url("docs/contributing/")}>Contributing</a></li>
           <li><a href={url("blog/")}>Blog</a></li>
           <li><a href={url("rss.xml")}>RSS feed</a></li>
         </ul>

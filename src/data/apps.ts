@@ -105,6 +105,9 @@ export interface AppEntry {
 export const repoUrl = "https://github.com/rivetsoft/apps";
 
 /** The feature request form in the apps repository, the footer's Request a Feature link. */
+/** Rivetsoft on Mastodon. The footer links it with rel="me", so the profile verifies the site. */
+export const mastodonUrl = "https://mastodon.social/@rivetsoft";
+
 export const featureRequestUrl = `${repoUrl}/issues/new?template=feature_request.yml`;
 
 /** The feature request form for one app. GitHub fills only text fields from a link, so the title
@@ -655,6 +658,59 @@ export const allApps: AppEntry[] = [
     source: `cargo build --release -p rivetctl
 ./target/release/rivetctl
 ./target/release/rivetctl mcp`,
+  },
+  // Held back from release, with docs but no page yet.
+  {
+    slug: "mail",
+    held: true,
+    category: "organize",
+    name: "Rivet Mail",
+    line: "A mail client that reads offline.",
+    icon: "rivet-mail.svg",
+    tagPrefixes: ["rivet-mail-v"],
+    nav: false,
+    applicationCategory: "CommunicationApplication",
+    readme: "apps/rivet-mail/README.md",
+    summary: "A mail client for Google, Microsoft and any IMAP and SMTP account, read as conversations and kept on this computer.",
+  },
+  {
+    slug: "contacts",
+    held: true,
+    category: "organize",
+    name: "Rivet Contacts",
+    line: "Contacts in plain vCard files.",
+    icon: "rivet-contacts.svg",
+    tagPrefixes: ["rivet-contacts-v"],
+    nav: false,
+    applicationCategory: "ProductivityApplication",
+    readme: "apps/rivet-contacts/README.md",
+    summary: "People you write to and meet, kept as vCard files that Rivet Mail and Rivet Calendar read too.",
+  },
+  {
+    slug: "bookmarks",
+    held: true,
+    category: "organize",
+    name: "Rivet Bookmarks",
+    line: "Bookmarks in groups, and a start page drawn from them.",
+    icon: "rivet-bookmarks.svg",
+    tagPrefixes: ["rivet-bookmarks-v"],
+    nav: false,
+    applicationCategory: "UtilitiesApplication",
+    readme: "apps/rivet-bookmarks/README.md",
+    summary: "Your bookmarks in groups, kept in a plain file, and a start page drawn from them for your browser's home page.",
+  },
+  {
+    slug: "recap",
+    held: true,
+    category: "organize",
+    name: "Rivet Recap",
+    line: "Records meetings on this computer, with your notes.",
+    icon: "rivet-recap.svg",
+    tagPrefixes: ["rivet-recap-v"],
+    nav: false,
+    applicationCategory: "BusinessApplication",
+    readme: "apps/rivet-recap/README.md",
+    summary: "Records meetings on this computer, your microphone and what the computer plays, with notes you type as it records.",
   },
 ];
 

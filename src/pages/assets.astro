@@ -1,0 +1,394 @@
+---
+// Rivetsoft's brand and press assets: the logo, Rivet the mascot, the colors, the fonts, every app's
+// icon and screenshots, each to download, and all of it in one zip (rivetsoft-assets.zip.ts). What's
+// listed is src/data/brand.ts; swapping the logo is replacing the files it names.
+import type { ImageMetadata } from "astro";
+import Base from "../layouts/Base.astro";
+import Screenshot from "../components/Screenshot.astro";
+import { brandIcons, fonts, links, logos, mascot, palette, pngFor } from "../data/brand";
+import { screenshotList } from "../data/brand-files";
+import { shotSizes } from "../data/shots";
+import { url } from "../paths";
+import { breadcrumb, siteRoot } from "../seo";
+
+const mascotUrls = import.meta.glob<string>("../assets/mascot/*.svg", { eager: true, query: "?url", import: "default" });
+const mascotUrl = (file: string) => mascotUrls[`../assets/mascot/${file}`];
+const pictures = import.meta.glob<{ default: ImageMetadata }>("../assets/screenshots/*.{png,jpg}", { eager: true });
+const picture = (file: string) => pictures[`../assets/${file}`].default;
+const description = "Rivetsoft's logo, mascot, colors, fonts, app icons and screenshots, to download.";
+const fileName = (path: string) => path.split("/").pop();
+---
+
+<Base
+  title="Assets"
+  description={description}
+  current="assets"
+  jsonLd={[
+    breadcrumb([
+      { name: "Rivetsoft", url: siteRoot },
+      { name: "Assets", url: `${siteRoot}assets/` },
+    ]),
+  ]}
+>
+  <header class="blog-head">
+    <h1>Assets</h1>
+    <p>The logo, Rivet the mascot, colors, fonts, app icons and screenshots, for writing about Rivetsoft.</p>
+    <p class="as-all"><a class="btn btn-secondary" href={url("rivetsoft-assets.zip")} download>Download everything (zip)</a></p>
+  </header>
+
+  <section class="as-section" aria-labelledby="as-use">
+    <h2 id="as-use">Using them</h2>
+    <ul class="as-notes">
+      <li>Use the logo as it is: don't recolor, stretch or crop it, or add effects. Leave space around it.</li>
+      <li>On a dark background, use the dark logo.</li>
+      <li>Use Rivet the mascot as drawn, without changing his face or colors.</li>
+      <li>Show screenshots as they are. Cropping is fine; changing what an app shows isn't.</li>
+    </ul>
+  </section>
+
+  <section class="as-section" aria-labelledby="as-logo">
+    <h2 id="as-logo">Logo</h2>
+    <ul class="as-grid as-grid-wide">
+      {
+        logos.map((logo) => (
+          <li class="as-card">
+            <div class={`as-stage as-on-${logo.on}`}>
+              {(logo.on === "both" ? ["light", "dark"] : [logo.on]).map((bg) => (
+                <div class={`as-bg as-bg-${bg}`}>
+                  <img src={url(logo.svg)} alt={bg === "light" ? `${logo.name}` : ""} loading="lazy" />
+                </div>
+              ))}
+            </div>
+            <h3>{logo.name}</h3>
+            <p>{logo.note}</p>
+            <p class="as-get">
+              <a href={url(logo.svg)} download={`${logo.id}.svg`}>SVG<span class="vh"> of the {logo.name.toLowerCase()}</span></a>
+              <a href={url(pngFor("logo", logo.svg))} download={`${logo.id}.png`}>PNG<span class="vh"> of the {logo.name.toLowerCase()}</span></a>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="as-section" aria-labelledby="as-mascot">
+    <h2 id="as-mascot">Rivet the mascot</h2>
+    <p class="as-lead">Rivet as he appears on this site.</p>
+    <ul class="as-grid">
+      {
+        mascot.map((art) => (
+          <li class="as-card">
+            <div class="as-stage">
+              <div class="as-bg as-bg-light">
+                <img class={art.file === "rivet-pixel.svg" ? "as-pixel" : undefined} src={mascotUrl(art.file)} alt={art.alt} loading="lazy" />
+              </div>
+            </div>
+            <h3>{art.name}</h3>
+            <p class="as-get">
+              <a href={mascotUrl(art.file)} download={art.file}>SVG<span class="vh"> of {art.alt}</span></a>
+              <a href={url(pngFor("mascot", art.file))} download={art.file.replace(/\.svg$/, ".png")}>PNG<span class="vh"> of {art.alt}</span></a>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="as-section" aria-labelledby="as-colors">
+    <h2 id="as-colors">Colors</h2>
+    <p class="as-lead">Pink is the accent. The rest are the Retro colors, as on this site and in the apps' Retro style.</p>
+    <ul class="as-swatches">
+      {
+        palette.map((color) => (
+          <li>
+            <span class="as-chip" style={`background: ${color.hex}`} />
+            <span class="as-swatch-text">
+              <strong>{color.name}</strong>
+              <code>{color.hex}</code>
+              <span>{color.use}</span>
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="as-section" aria-labelledby="as-fonts">
+    <h2 id="as-fonts">Fonts</h2>
+    <p class="as-lead">Both are free under the SIL Open Font License.</p>
+    <ul class="as-grid as-grid-wide">
+      {
+        fonts.map((font) => (
+          <li class="as-card">
+            <p class="as-specimen" style={`font-family: ${font.family}`}>Rivetsoft 0123</p>
+            <h3>{font.name}</h3>
+            <p>{font.use}</p>
+            <p class="as-get"><a href={font.url}>Get {font.name}</a></p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="as-section" aria-labelledby="as-icons">
+    <h2 id="as-icons">App icons</h2>
+    <ul class="as-grid as-grid-icons">
+      {
+        brandIcons.map((icon) => (
+          <li class="as-card as-icon">
+            <img src={url(icon.svg)} width="64" height="64" alt="" loading="lazy" />
+            <h3>{icon.name}</h3>
+            <p class="as-get">
+              <a href={url(icon.svg)} download>SVG<span class="vh"> icon of {icon.name}</span></a>
+              <a href={url(pngFor("icon", icon.svg))} download>PNG<span class="vh"> icon of {icon.name}</span></a>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="as-section" aria-labelledby="as-shots">
+    <h2 id="as-shots">Screenshots</h2>
+    <ul class="as-grid as-grid-wide">
+      {
+        screenshotList.map((shot) => {
+          const img = picture(shot.file);
+          return (
+            <li class="as-card">
+              <Screenshot img={img} alt={shot.alt} sizes={shotSizes.pair} class="as-shot" />
+              <p>{shot.alt}</p>
+              <p class="as-get">
+                <a href={img.src} download={fileName(shot.file)}>
+                  {img.format.toUpperCase()}, {img.width}x{img.height}<span class="vh">: {shot.alt}</span>
+                </a>
+              </p>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </section>
+
+  <section class="as-section" aria-labelledby="as-links">
+    <h2 id="as-links">Social and press</h2>
+    <ul class="as-links">
+      {
+        links.map((link) => (
+          <li>
+            <strong>{link.name}</strong>
+            <a href={link.url.startsWith("/") ? url(link.url.slice(1)) : link.url} rel={link.name === "Mastodon" ? "me" : undefined}>{link.label}</a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .as-all {
+    margin-top: 1.25rem !important;
+  }
+
+  .as-section {
+    margin: 0 0 3rem;
+  }
+
+  .as-section h2 {
+    margin: 0 0 0.6rem;
+  }
+
+  .as-lead {
+    margin: 0 0 1rem;
+    color: var(--muted);
+  }
+
+  .as-notes {
+    max-width: 46rem;
+  }
+
+  :global(main) .as-grid,
+  :global(main) .as-swatches,
+  :global(main) .as-links {
+    list-style: none;
+    display: grid;
+    gap: 1rem;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .as-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  }
+
+  .as-grid-wide {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  }
+
+  .as-grid-icons {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+  }
+
+  :global(main) .as-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    max-width: none;
+    margin: 0;
+    padding: 0.8rem;
+    border: 2px solid #24121b;
+    background: var(--bg-raised);
+    box-shadow: 4px 4px 0 var(--shadow-hard);
+    min-width: 0;
+  }
+
+  .as-card h3 {
+    margin: 0.3rem 0 0;
+    font-size: 1.05rem;
+  }
+
+  .as-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+
+  .as-stage {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    border: 1px solid var(--line);
+  }
+
+  .as-bg {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4 / 3;
+    min-width: 0;
+    padding: 0.8rem;
+    box-sizing: border-box;
+  }
+
+  .as-grid-wide .as-bg {
+    aspect-ratio: 16 / 9;
+  }
+
+  .as-bg-light {
+    background: #e9dee5;
+  }
+
+  .as-bg-dark {
+    background: #24121b;
+  }
+
+  .as-bg img {
+    max-width: 100%;
+    max-height: 100%;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    margin: 0;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .as-pixel {
+    image-rendering: pixelated;
+    width: 40% !important;
+  }
+
+  .as-get {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1rem;
+    margin-top: auto !important;
+    padding-top: 0.3rem;
+    font-family: "Space Mono", ui-monospace, monospace;
+    font-size: 0.85rem !important;
+    font-weight: 700;
+  }
+
+  .as-get a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .as-icon {
+    align-items: flex-start;
+  }
+
+  .as-icon img {
+    width: 4rem;
+    height: 4rem;
+    margin: 0;
+  }
+
+  .as-swatches {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  }
+
+  :global(main) .as-swatches li {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    max-width: none;
+    margin: 0;
+  }
+
+  .as-chip {
+    flex: none;
+    width: 3.5rem;
+    height: 3.5rem;
+    border: 2px solid #24121b;
+    box-shadow: 3px 3px 0 var(--shadow-hard);
+  }
+
+  .as-swatch-text {
+    display: grid;
+    gap: 0.1rem;
+    font-size: 0.92rem;
+    line-height: 1.35;
+  }
+
+  .as-swatch-text span {
+    color: var(--muted);
+  }
+
+  .as-specimen {
+    margin: 0 !important;
+    font-size: clamp(1.6rem, 4vw, 2.2rem) !important;
+    font-weight: 700;
+    line-height: 1.2 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .as-card :global(.as-shot),
+  .as-card :global(.as-shot img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  :global(main) .as-links li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 0.75rem;
+    max-width: none;
+    margin: 0;
+  }
+
+  .as-links strong {
+    min-width: 6rem;
+  }
+
+  .as-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    overflow-wrap: anywhere;
+  }
+</style>

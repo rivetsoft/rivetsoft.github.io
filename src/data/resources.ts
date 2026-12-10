@@ -1,0 +1,7 @@
+/** The header's Resources menu, the footer's Resources column and the Resources page, in this order. */
+export const resources = [
+  { id: "docs", label: "Docs", path: "docs/", line: "How to install and use each app." },
+  { id: "developers", label: "Developers", path: "docs/developers/", line: "Make an app with Rivet's crates." },
+  { id: "releases", label: "Releases", path: "releases/", line: "Every app's versions and downloads." },
+  { id: "assets", label: "Assets", path: "assets/", line: "Logos, icons, colors and screenshots." },
+] as const;

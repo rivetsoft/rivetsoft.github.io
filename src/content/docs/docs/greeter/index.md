@@ -1,0 +1,63 @@
+---
+title: Rivet Greeter
+description: A login screen for greetd that looks like Rivet Shell's lock screen, over each person's own wallpaper and colors.
+---
+
+Rivet Greeter is a login screen for greetd. It has the same clock, picture, password field and power buttons as Rivet Shell's lock screen, over the wallpaper and in the colors each person chose last.
+
+Rivet Greeter isn't released yet. Build it from source, below.
+
+![Rivet Greeter: the time, the person who changed their wallpaper last, and the password field](../../../../assets/screenshots/rivet-greeter-wide.png)
+
+## What it does
+
+- **Everyone's own wallpaper.** It shows whoever changed their wallpaper last, in their colors and with their clock. `Up` or `Down` goes to the next account.
+- **Pick the desktop.** With more than one installed, the end of the password field names the desktop you'll sign in to. Click it, or press `Left` or `Right`, to change it. It remembers each person's choice.
+- **Works without Rivet Shell.** Rivet Shell leaves your wallpaper and look for the greeter whenever they change. On any other desktop, `rivet-greeter sync` does the same.
+- **Signs in through greetd**, which starts the desktop you picked, else the one you used last, else the first Wayland session installed.
+
+![A wrong password: the field turns red and says so](../../../../assets/screenshots/rivet-greeter-error-wide.png)
+
+## Setting it up
+
+You need greetd, and a compositor to show the login screen in: cage, Sway or Softcore.
+
+```sh
+cargo build --release -p rivet-greeter
+sudo install target/release/rivet-greeter /usr/local/bin/
+sudo rivet-greeter --setup
+```
+
+`--setup` makes `/var/lib/rivet-greeter`, where each person's session leaves a copy of their wallpaper, look, name, picture and session, then prints the lines for greetd. Put one of these in `/etc/greetd/config.toml`:
+
+```toml
+[default_session]
+command = "cage -s -- rivet-greeter"
+# command = "softcore --greeter rivet-greeter"
+user = "greeter"
+```
+
+With Sway, put `exec "rivet-greeter; swaymsg exit"` in a file and use `command = "sway --config FILE"`. Then change your wallpaper (or run `rivet-greeter sync`) so yours is there, and restart greetd.
+
+## Your wallpaper without Rivet Shell
+
+```sh
+rivet-greeter sync --wallpaper ~/Pictures/dusk.png
+rivet-greeter sync --wallpaper ~/Pictures/dusk.png --clock "%-I:%M %p" --name "Sam Rivers"
+```
+
+`sync` takes your desktop's colors the way every Rivet app does (`~/.config/rivet/colors.css`, matugen's colors, the GTK theme's) and the picture you give it. Run it again when you change the wallpaper, or from your wallpaper program's hook. Without `--wallpaper` it updates the colors and keeps the picture left before.
+
+## Coming from rivet-shell greeter
+
+Rivet Shell 0.1.2 was its own greeter, and `rivet-shell greeter` still runs one: `rivet-greeter` when it's installed, and the same login screen from Rivet Shell when it isn't. The shared folder hasn't changed, so wallpapers already left there show as before. `sudo rivet-greeter --setup` tells you when greetd's settings still name `rivet-shell greeter`.
+
+## Files and trust
+
+| File | What |
+| --- | --- |
+| `/var/lib/rivet-greeter/` | A folder for each person: wallpaper, look, name, picture and session |
+
+The shared folder works like `/tmp`: anyone can add their own folder, and nobody can change another's. The greeter reads a person's folder, and the files in it, only when that person owns them, so no one can put a wallpaper or a name on someone else's account. Nothing private is kept there: no settings beyond the look, and never a password.
+
+More is in the [Greeter README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-greeter/README.md).
