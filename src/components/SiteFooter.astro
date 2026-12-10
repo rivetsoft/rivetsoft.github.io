@@ -9,6 +9,7 @@ import { url } from "../paths";
 import { groupPaths } from "../data/hubs";
 import { cloudPages } from "../data/cloud";
 import { resources } from "../data/resources";
+import RivetsoftLogo from "./RivetsoftLogo.astro";
 
 const groups = appCategories
   .map((category) => ({ ...category, apps: apps.filter((app) => app.category === category.id) }))
@@ -32,8 +33,7 @@ const social = [
   <div class="rf-inner">
     <div class="rf-brand">
       <a class="rf-name" href={url()}>
-        <img src={url("rivet-mark.svg")} width="34" height="36" alt="" loading="lazy" />
-        Rivetsoft
+        <RivetsoftLogo class="rf-logo" />
       </a>
       <p>Nifty apps and a desktop for Linux, made in Rust and dressed in your wallpaper's colors.</p>
       <ul class="rf-social">
@@ -171,6 +171,12 @@ const social = [
     display: grid;
     gap: 0.5rem;
     max-width: 34rem;
+  }
+
+  .rf-name :global(.rf-logo) {
+    width: auto;
+    height: 2.25rem;
+    display: block;
   }
 
   .rf-name {

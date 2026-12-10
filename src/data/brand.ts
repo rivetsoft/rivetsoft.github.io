@@ -5,10 +5,10 @@ import { allApps } from "./apps.ts";
 
 /** The logo files, each shown on the background it's made for. */
 export const logos = [
-  { id: "rivetsoft-logo", name: "Logo", note: "The mark beside the name, for light backgrounds.", svg: "brand/rivetsoft-logo.svg", on: "light" },
+  { id: "rivetsoft-logo", name: "Logo", note: "The rivet in its ring beside the name, for light backgrounds.", svg: "brand/rivetsoft-logo.svg", on: "light" },
   { id: "rivetsoft-logo-dark", name: "Logo, dark", note: "The same, for dark backgrounds.", svg: "brand/rivetsoft-logo-dark.svg", on: "dark" },
-  { id: "rivetsoft-mark", name: "Mark", note: "Rivet in the yellow badge, for avatars and small spaces. Works on light and dark.", svg: "brand/rivetsoft-mark.svg", on: "both" },
-  { id: "rivet-mark", name: "Site mark", note: "The rivet in the site's header and its tab icon.", svg: "rivet-mark.svg", on: "both" },
+  { id: "rivetsoft-mark", name: "Mark", note: "The mark in the Retro look on paper, for avatars. Works on light and dark.", svg: "brand/rivetsoft-mark.svg", on: "both" },
+  { id: "rivet-mark", name: "Site mark", note: "The mark alone, as in the site's tab icon. Its ring turns light on a dark screen.", svg: "rivet-mark.svg", on: "light" },
 ] as const;
 
 /** Rivet the mascot, as he appears on the site. File names in src/assets/mascot. */

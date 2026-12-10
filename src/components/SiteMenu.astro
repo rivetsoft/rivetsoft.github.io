@@ -8,6 +8,7 @@
 import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
 import { url } from "../paths";
 import { resources } from "../data/resources";
+import RivetsoftLogo from "./RivetsoftLogo.astro";
 
 interface Props {
   current?: string;
@@ -31,8 +32,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 
 <div class="site-menu">
   <a class="brand" href={url()}>
-    <img src={url("rivet-mark.svg")} width="28" height="30" alt="" />
-    Rivetsoft
+    <RivetsoftLogo class="brand-logo" />
   </a>
   <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
     Menu
@@ -401,9 +401,9 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     gap: 0.45rem;
   }
 
-  .brand img {
-    width: 1.65rem;
-    height: auto;
+  .brand :global(.brand-logo) {
+    width: auto;
+    height: 2.1rem;
     display: block;
   }
 
