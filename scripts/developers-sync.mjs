@@ -1,0 +1,410 @@
+#!/usr/bin/env node
+// Writes the docs' Developers pages (src/content/docs/docs/developers/) from rivetsoft/apps, so
+// they say what the repository's own docs say. Each page starts as a template in
+// scripts/developers/: frontmatter and the site's own words, with lines that pull in the repo's
+// docs:
+//
+//   @include docs/cli.md#outside-rivets-repository   one section (or the whole file, with no #)
+//   @include docs/cli.md without=how-its-built        the same, less some sections
+//   @include? docs/components.md                     optional: with no such file, no page
+//   @crates AGENTS.md                                the crate table, shortened
+//
+// Links to pages the site has become site links, the rest point at GitHub. Pictures are copied to
+// src/assets/screenshots/developers/, so they go through the image pipeline, and a dark picture
+// with a -light twin shows the one that matches the docs' theme.
+//
+//   npm run developers:sync                              GitHub, at main
+//   RIVET_APPS_REF=capy/developer-docs npm run developers:sync
+//   RIVET_APPS=../apps npm run developers:sync           a local checkout
+//
+// Commit what it writes. The build reads only the committed pages.
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join, posix } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const templates = join(root, "scripts/developers");
+const pagesDir = join(root, "src/content/docs/docs/developers");
+const picturesDir = join(root, "src/assets/screenshots/developers");
+const local = process.env.RIVET_APPS;
+const ref = process.env.RIVET_APPS_REF || "main";
+const repoUrl = "https://github.com/rivetsoft/apps";
+
+// Repo docs that are pages here. The rest of the repository is linked on GitHub.
+const sitePages = {
+  "docs/cli.md": "/docs/developers/rivet-command/",
+  "docs/cli.md#outside-rivets-repository": "/docs/developers/releasing/",
+  "docs/components.md": "/docs/developers/components/",
+  "docs/new-app.md": "/docs/developers/",
+  "docs/ecosystem.md#anatomy-of-a-rivet-app-window": "/docs/developers/anatomy/",
+  "AGENTS.md": "/docs/developers/crates/",
+  "apps/rivet-shell/PLUGINS.md": "/docs/shell/plugins/",
+};
+
+const cache = new Map();
+/** A file of the apps repository as a Buffer, or null when it isn't there. */
+async function source(path) {
+  if (cache.has(path)) return cache.get(path);
+  let bytes = null;
+  if (local) {
+    const file = join(local, path);
+    bytes = existsSync(file) ? readFileSync(file) : null;
+  } else {
+    const response = await fetch(`https://raw.githubusercontent.com/rivetsoft/apps/${ref}/${path}`, { signal: AbortSignal.timeout(30_000) });
+    if (response.ok) bytes = Buffer.from(await response.arrayBuffer());
+    else if (response.status !== 404) throw new Error(`GitHub HTTP ${response.status} for ${path}`);
+  }
+  cache.set(path, bytes);
+  return bytes;
+}
+
+async function text(path) {
+  const bytes = await source(path);
+  return bytes && bytes.toString("utf8");
+}
+
+/** GitHub's heading anchors, which Starlight's match. */
+export function slug(heading) {
+  return heading
+    .trim()
+    .toLowerCase()
+    .replace(/<[^>]+>/g, "")
+    .replace(/[^\p{L}\p{N}\s_-]/gu, "")
+    .replace(/\s/g, "-");
+}
+
+/** Splits Markdown into code fences and the text between them. */
+function blocks(md) {
+  const out = [];
+  let fence = null;
+  let buf = [];
+  for (const line of md.split("\n")) {
+    const open = line.match(/^\s*(`{3,}|~{3,})(.*)$/);
+    if (!fence && open) {
+      if (buf.length) out.push({ code: false, text: buf.join("\n") });
+      buf = [line];
+      fence = { mark: open[1], lang: open[2].trim() };
+    } else if (fence && line.trim().startsWith(fence.mark) && line.trim().replace(/[`~]/g, "") === "") {
+      buf.push(line);
+      out.push({ code: true, lang: fence.lang, text: buf.join("\n") });
+      buf = [];
+      fence = null;
+    } else buf.push(line);
+  }
+  if (buf.length) out.push({ code: Boolean(fence), lang: fence?.lang, text: buf.join("\n") });
+  return out;
+}
+
+/** The headings outside code, with their line numbers. */
+function headings(md) {
+  const found = [];
+  let line = 0;
+  for (const block of blocks(md)) {
+    if (!block.code) {
+      block.text.split("\n").forEach((l, i) => {
+        const m = l.match(/^(#{1,6})\s+(.*)$/);
+        if (m) found.push({ line: line + i, depth: m[1].length, text: m[2], slug: slug(m[2]) });
+      });
+    }
+    line += block.text.split("\n").length;
+  }
+  return found;
+}
+
+/** One section of a file (its heading left out and the rest raised to fit under the page's title), less some sections. */
+function section(md, from, without = []) {
+  let lines = md.split("\n");
+  let depth = 1;
+  const all = headings(md);
+  if (from) {
+    const start = all.find((h) => h.slug === from);
+    if (!start) throw new Error(`No section #${from}`);
+    const end = all.find((h) => h.line > start.line && h.depth <= start.depth);
+    lines = lines.slice(start.line + 1, end ? end.line : undefined);
+    depth = start.depth;
+  } else {
+    const title = all.find((h) => h.depth === 1);
+    if (title) lines.splice(title.line, 1);
+  }
+  let body = lines.join("\n");
+  for (const skip of without) {
+    const inner = headings(body);
+    const start = inner.find((h) => h.slug === skip);
+    if (!start) throw new Error(`No section #${skip} to leave out`);
+    const end = inner.find((h) => h.line > start.line && h.depth <= start.depth);
+    const rows = body.split("\n");
+    rows.splice(start.line, (end ? end.line : rows.length) - start.line);
+    body = rows.join("\n");
+  }
+  const shift = depth - 1;
+  return blocks(body)
+    .map((b) => (b.code ? b.text : b.text.replace(/^(#{2,6})(\s)/gm, (_, h, s) => "#".repeat(Math.max(2, h.length - shift)) + s)))
+    .join("\n")
+    .trim();
+}
+
+/** Where a link in a repo doc goes on the site: a site page, a heading on this page, or GitHub. */
+function linkTarget(target, from, page) {
+  if (/^[a-z]+:/i.test(target)) return target;
+  if (target.startsWith("/")) return `${repoUrl}/blob/main${target}`;
+  const [path, hash = ""] = target.split("#");
+  const file = path ? posix.normalize(posix.join(posix.dirname(from), path)) : from;
+  if (file.startsWith("../")) return target;
+  const withHash = hash ? `${file}#${hash}` : file;
+  if (sitePages[withHash]) return sitePages[withHash];
+  if (file === from && page.anchors.has(hash)) return `#${hash}`;
+  if (sitePages[file]) {
+    const there = sitePages[file];
+    if (there === page.url && !hash) return "#";
+    return hash ? `${there}#${hash}` : there;
+  }
+  return `${repoUrl}/blob/main/${file}${hash ? "#" + hash : ""}`;
+}
+
+/** Text outside code, made safe for MDX: braces and stray angle brackets escaped, HTML closed. */
+function mdxSafe(prose) {
+  return prose
+    .split(/(`+[^`]*`+)/)
+    .map((part, i) => {
+      if (i % 2) return part;
+      return part
+        .replace(/<(https?:[^>\s]+)>/g, "[$1]($1)")
+        .replace(/<br\s*\/?>/gi, "<br />")
+        .replace(/[{}]/g, (c) => `\\${c}`)
+        .replace(/<(?![a-zA-Z/!])/g, "&lt;");
+    })
+    .join("");
+}
+
+/** Turns a repo doc's Markdown into this page's: links, pictures, MDX. */
+async function adapt(md, from, page) {
+  page.anchors = new Set(headings(md).map((h) => h.slug));
+  const out = [];
+  for (const block of blocks(md)) {
+    if (block.code) {
+      if (block.lang === "mermaid") continue;
+      out.push(block.text);
+      continue;
+    }
+    const paragraphs = [];
+    for (const para of block.text.split(/\n{2,}/)) paragraphs.push(await adaptProse(para, from, page));
+    out.push(paragraphs.join("\n\n"));
+  }
+  return out.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+}
+
+const imagePattern = /!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g;
+
+async function adaptProse(para, from, page) {
+  const pictures = [];
+  for (const m of para.matchAll(imagePattern)) {
+    if (/^[a-z]+:/i.test(m[2])) continue;
+    pictures.push({ whole: m[0], alt: m[1], path: posix.normalize(posix.join(posix.dirname(from), m[2])) });
+  }
+  // A paragraph of only pictures: each dark one with a light twin shows as one picture that
+  // follows the theme.
+  const onlyPictures = pictures.length > 0 && para.replace(imagePattern, "").trim() === "";
+  if (onlyPictures) {
+    const shown = [];
+    const used = new Set();
+    for (const pic of pictures) {
+      if (used.has(pic.path)) continue;
+      const twins = twinPaths(pic.path);
+      let pair = null;
+      if (twins && (await source(twins.dark)) && (await source(twins.light))) pair = twins;
+      if (pair) {
+        used.add(pair.dark).add(pair.light);
+        shown.push(await themed(pair, pic.alt.replace(/,? (in the )?(light|dark)( theme)?$/i, ""), page));
+      } else {
+        used.add(pic.path);
+        shown.push(await plain(pic, page));
+      }
+    }
+    return shown.join("\n\n");
+  }
+  let result = para;
+  for (const pic of pictures) result = result.replace(pic.whole, await plain(pic, page));
+  result = mdxSafe(result);
+  return result.replace(/(?<!!)\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, target) => `[${label}](${linkTarget(target, from, page)})`);
+}
+
+/** The dark and light files of a picture that has both. */
+function twinPaths(path) {
+  if (/-light\.png$/.test(path)) {
+    const dark = path.replace(/-light\.png$/, "-dark.png");
+    return { dark: cache.get(dark) !== null ? dark : path.replace(/-light\.png$/, ".png"), light: path };
+  }
+  if (/-dark\.png$/.test(path)) return { dark: path, light: path.replace(/-dark\.png$/, "-light.png") };
+  if (/\.png$/.test(path)) return { dark: path, light: path.replace(/\.png$/, "-light.png") };
+  return null;
+}
+
+async function copyPicture(path, page) {
+  const bytes = await source(path);
+  if (!bytes) throw new Error(`${path} is linked but not in rivetsoft/apps at ${ref}`);
+  const name = path.replace(/^docs\/screenshots\//, "").replace(/^docs\//, "");
+  const file = join(picturesDir, name);
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, bytes);
+  written.add(file);
+  return posix.relative("src/content/docs/docs/developers", posix.join("src/assets/screenshots/developers", name));
+}
+
+function importName(page, rel) {
+  const id = "shot" + page.imports.size;
+  if (![...page.imports.values()].includes(rel)) page.imports.set(id, rel);
+  return [...page.imports.entries()].find(([, r]) => r === rel)[0];
+}
+
+async function plain(pic, page) {
+  const rel = await copyPicture(pic.path, page);
+  return `![${pic.alt}](${rel})`;
+}
+
+async function themed(pair, alt, page) {
+  const dark = importName(page, await copyPicture(pair.dark, page));
+  const light = importName(page, await copyPicture(pair.light, page));
+  page.usesThemeShot = true;
+  return `<ThemeShot dark={${dark}} light={${light}} alt="${alt.replace(/"/g, "&quot;")}" />`;
+}
+
+/** First sentence, without the parts in brackets, cut at a list item if it runs long. */
+export function shorten(description, limit = 170) {
+  let s = description.replace(/\s*\([^()]*\)/g, "").replace(/\s*\([^()]*\)/g, "");
+  s = s.split(/(?<=\.)\s+(?=[A-Z])/)[0].replace(/\.$/, "");
+  s = s.replace(/,? with no interface( and no dependencies)?/i, "").replace(/\s+,/g, ",").replace(/\s{2,}/g, " ");
+  if (s.length > limit) {
+    const parts = s.split(/(?<=[,;])\s/);
+    let kept = "";
+    for (const part of parts) {
+      if ((kept + " " + part).trim().length > limit) break;
+      kept = (kept + " " + part).trim();
+    }
+    s = kept.replace(/[,;]$/, "");
+  }
+  s = s.replace(/;\s*$/, "").trim();
+  return s.charAt(0).toUpperCase() + s.slice(1) + ".";
+}
+
+/** AGENTS.md's crate table as two shorter tables: crates that draw, and crates with no interface. */
+async function crates(path, page) {
+  const md = await text(path);
+  if (!md) throw new Error(`No ${path}`);
+  const start = md.indexOf("| Crate | What it holds |");
+  if (start < 0) throw new Error(`No crate table in ${path}`);
+  const rows = md
+    .slice(start)
+    .split("\n")
+    .slice(2)
+    .filter((_, i, all) => all.slice(0, i + 1).every((l) => l.startsWith("|")))
+    .map((l) => l.split(/(?<!\\)\|/).map((c) => c.trim()))
+    .map((cells) => ({ name: cells[1].replace(/`/g, ""), holds: cells[2] }));
+  const table = (list) =>
+    ["| Crate | What it's for |", "| --- | --- |", ...list.map((c) => `| [\`${c.name}\`](${repoUrl}/tree/main/crates/${c.name}) | ${mdxSafe(shorten(c.holds))} |`)].join("\n");
+  const headless = (c) => /with no (interface|window)|not a library/i.test(c.holds);
+  return [
+    "## Crates that draw",
+    "",
+    table(rows.filter((c) => !headless(c))),
+    "",
+    "## Crates with no interface",
+    "",
+    "These hold the work behind a window: files, accounts, sync and the rest. An app draws them with the crates above.",
+    "",
+    table(rows.filter(headless)),
+  ].join("\n");
+}
+
+/** docs/icons.json's icons, their pictures copied, as src/data/developer-icons.json for IconGrid. */
+async function iconGrid(icons, page) {
+  if (!Array.isArray(icons) || icons.length === 0) throw new Error("docs/icons.json has no icons");
+  const list = [];
+  for (const icon of icons) {
+    const files = {};
+    for (const [style, path] of Object.entries(icon.files ?? {})) {
+      const rel = await copyPicture(path, page);
+      files[style] = rel.replace(/^.*assets\/screenshots\/developers\//, "");
+    }
+    for (const key of ["set", "name", "call"]) if (typeof icon[key] !== "string") throw new Error(`An icon in docs/icons.json has no ${key}: ${JSON.stringify(icon)}`);
+    list.push({ set: icon.set, name: icon.name, call: icon.call, names: icon.names ?? [], files });
+  }
+  iconData = list;
+  page.extraImports.push("import IconGrid from '../../../../components/IconGrid.astro';");
+  return "<IconGrid />";
+}
+
+let iconData = [];
+const written = new Set();
+
+async function build(templateName) {
+  const template = readFileSync(join(templates, templateName), "utf8");
+  const name = templateName.replace(/\.mdx$/, "");
+  const page = { url: name === "index" ? "/docs/developers/" : `/docs/developers/${name}/`, imports: new Map(), usesThemeShot: false, anchors: new Set(), extraImports: [] };
+  const sources = [];
+  const lines = [];
+  for (const line of template.split("\n")) {
+    const include = line.match(/^@include(\?)?\s+(\S+?)(?:#(\S+))?(?:\s+without=(\S+))?\s*$/);
+    const crateTable = line.match(/^@crates\s+(\S+)\s*$/);
+    const iconList = line.match(/^@icons(\?)?\s+(\S+)\s*$/);
+    if (include) {
+      const [, optional, path, from, without] = include;
+      const md = await text(path);
+      if (!md) {
+        if (optional) return { name, skipped: `${path} is not in rivetsoft/apps at ${ref}` };
+        throw new Error(`${templateName}: ${path} is not in rivetsoft/apps at ${ref}`);
+      }
+      sources.push(from ? `${path}#${from}` : path);
+      lines.push(await adapt(section(md, from, without ? without.split(",") : []), path, page));
+    } else if (iconList) {
+      const [, optional, path] = iconList;
+      const json = await text(path);
+      if (!json) {
+        if (optional) return { name, skipped: `${path} is not in rivetsoft/apps at ${ref}` };
+        throw new Error(`${templateName}: ${path} is not in rivetsoft/apps at ${ref}`);
+      }
+      sources.push(path);
+      lines.push(await iconGrid(JSON.parse(json), page));
+    } else if (crateTable) {
+      sources.push(`${crateTable[1]} (the crate table)`);
+      lines.push(await crates(crateTable[1], page));
+    } else lines.push(line);
+  }
+  const body = lines.join("\n");
+  const end = body.indexOf("\n---", 4) + 4;
+  const front = body.slice(0, end);
+  const rest = body.slice(end).replace(/^\n+/, "");
+  const head = [];
+  const templateImports = rest.match(/^import .*$/gm) ?? [];
+  const content = rest.replace(/^import .*\n/gm, "").replace(/^\n+/, "");
+  if (page.usesThemeShot) head.push("import ThemeShot from '../../../../components/ThemeShot.astro';");
+  head.push(...page.extraImports, ...templateImports);
+  for (const [id, rel] of page.imports) head.push(`import ${id} from '${rel}';`);
+  const note = sources.length ? `{/* Made by npm run developers:sync from rivetsoft/apps ${sources.join(", ")}. Change it there, or in scripts/developers/${templateName}. */}` : "";
+  const out = [front, "", ...head, ...(head.length ? [""] : []), ...(note ? [note, ""] : []), content.trim(), ""].join("\n");
+  const file = join(pagesDir, `${name}.mdx`);
+  writeFileSync(file, out);
+  written.add(file);
+  return { name, sources };
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  mkdirSync(pagesDir, { recursive: true });
+  const results = [];
+  for (const name of readdirSync(templates).filter((f) => f.endsWith(".mdx")).sort()) results.push(await build(name));
+  writeFileSync(join(root, "src/data/developer-icons.json"), JSON.stringify(iconData, null, 1) + "\n");
+  // Pages and pictures this run didn't write are left over from an earlier one.
+  const sweep = (dir) => {
+    if (!existsSync(dir)) return;
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const path = join(dir, entry.name);
+      if (entry.isDirectory()) {
+        sweep(path);
+        if (readdirSync(path).length === 0) rmSync(path, { recursive: true });
+      } else if (!written.has(path)) rmSync(path);
+    }
+  };
+  sweep(pagesDir);
+  sweep(picturesDir);
+  for (const r of results) console.log(r.skipped ? `skipped ${r.name}: ${r.skipped}` : `wrote ${r.name}.mdx from ${r.sources.join(", ") || "the template"}`);
+  console.log(`from ${local ? local : `rivetsoft/apps at ${ref}`}`);
+}

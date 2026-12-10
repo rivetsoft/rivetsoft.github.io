@@ -10,6 +10,8 @@ Rivet is two repositories on GitHub:
 
 Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it explains most of the rules below.
 
+To make an app of your own, start with [Developers](/docs/developers/): the `rivet` command, the parts of an app window, and the crates.
+
 ## What's welcome
 
 - **Bug reports**, with the steps that make it happen. See [Reporting a bug](#reporting-a-bug).
@@ -86,7 +88,7 @@ target/debug/rivet-notes --screenshot out.png
 
 Run `cargo build` first: `cargo check` and `cargo clippy` don't rebuild the program, so the picture would show the old code. Environment variables set the scene: which popup is open, which page, a theme, a search. Rivet Shell's start with `RIVET_SHELL_` (`RIVET_SHELL_POPUP`, `RIVET_SHELL_PAGE`, `RIVET_SHELL_THEME`), and each app has its own, such as `RIVET_LONGSHOT_DETAILS`. `RIVET_SHOT_SIZE=1440x900` and `RIVET_SHOT_SCALE=2` change the picture's size. If a feature can't be reached by an existing variable, add one beside the others.
 
-Screenshot runs use sample data and never save settings. A screenshot proves how something draws, not that it works on a live desktop, so say which one you checked. `utilities/rivet-dev help` lists the scripts that rebuild every README picture.
+Screenshot runs use sample data and never save settings. A screenshot proves how something draws, not that it works on a live desktop, so say which one you checked. `rivet help` lists the commands that rebuild every README picture, and [`rivet shot`](/docs/developers/rivet-command/) draws one app's.
 
 ## Changelogs
 
@@ -102,7 +104,7 @@ Plain, calm and direct. Labels in sentence case, buttons and menu items in Title
 
 - One subject line, `App Name: what changed`, in plain words: `Rivet Shell: notifications get their own panel`. Add a short body when the reason isn't obvious.
 - Commit only the files of your change.
-- CI builds, tests and lints the whole workspace with `--locked`, so commit `Cargo.lock` with any dependency change. A new crate also goes in Rivet Files' Flatpak list: run `utilities/rivet-dev flatpak-sources` and commit what it changes.
+- CI builds, tests and lints the whole workspace with `--locked`, so commit `Cargo.lock` with any dependency change. A new crate also goes in Rivet Files' Flatpak list: run `rivet flatpak-sources` and commit what it changes.
 - CI also builds every app's release program and AppImage, as a release would. Open the pull request against `main` and keep it green.
 - For a change you can see, put a screenshot in the pull request.
 

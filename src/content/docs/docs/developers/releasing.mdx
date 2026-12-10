@@ -1,0 +1,49 @@
+---
+title: Releasing your app
+description: How a Rivet app is released, in Rivet's repository today and from a repository of your own once the crates are tagged.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+{/* Made by npm run developers:sync from rivetsoft/apps docs/cli.md#outside-rivets-repository. Change it there, or in scripts/developers/releasing.mdx. */}
+
+A release is a GitHub release with a source tarball and an AppImage, each with a `.sha256`.
+
+## In Rivet's repository
+
+Start with a dry run. It changes nothing and lists the version, the last tag, the downloads, each step with its command, and the notes.
+
+```sh
+rivet release stopwatch --dry-run
+```
+
+The steps are `rivet release bump`, `ship` and `live`. `ship` pushes the tag and a workflow builds the release as a draft; `live` publishes it. A new app is held back from release until it's ready; [Building an app](/docs/contributing/building-an-app/#11-from-held-to-released) has the steps from held to released, and [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md) has the details.
+
+## From a repository of your own
+
+<Aside type="caution" title="Coming once the crates are tagged">
+Rivet's crates don't have version tags yet, so the dependencies below don't resolve today. Until they do, build your app inside a checkout of Rivet's repository.
+</Aside>
+
+An outside developer's app is one project in a repository of its own: a Cargo.toml with
+`[package.metadata.rivet]` and no `rivet.toml`. Commands take no app name there, and a release ends
+at their own GitHub release with a tarball and an AppImage: there are no targets.
+
+The app depends on Rivet's crates straight from this monorepo, as **git dependencies pinned to
+each crate's own tag**, so nothing is split out of it:
+
+```toml
+[dependencies]
+rivet-look = { git = "https://github.com/rivetsoft/apps", tag = "rivet-look-v0.1.0" }
+rivet-kit = { git = "https://github.com/rivetsoft/apps", tag = "rivet-kit-v0.1.0" }
+rivet-xdg = { git = "https://github.com/rivetsoft/apps", tag = "rivet-xdg-v0.1.0" }
+rivet-menu = { git = "https://github.com/rivetsoft/apps", tag = "rivet-menu-v0.1.0" }
+```
+
+Cargo finds each crate by name inside the repository. crates.io can come later; nothing here needs
+it. Styles for `styles = "all"` come from the `styles` file in the rivet-look checkout Cargo
+fetched.
+
+What works outside the repository today: `rivet dev`, `rivet check` (the metadata), `rivet
+doctor`, `rivet manifest` and `rivet release --dry-run`. The rest say they need Rivet's workspace
+for now, until their scripts are in Rust and the crates have tags.

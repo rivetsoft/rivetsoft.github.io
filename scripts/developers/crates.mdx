@@ -1,0 +1,10 @@
+---
+title: The crates
+description: What each of Rivet's shared Rust crates is for, from the look of a window to mail and calendars.
+---
+
+Rivet's apps share their code through crates in the [apps repository](https://github.com/rivetsoft/apps/tree/main/crates). Most apps start with four: `rivet-look` for the window and its look, `rivet-kit` for screenshots and checks, `rivet-xdg` for the desktop's folders and files, and `rivet-menu` for menus. [`rivet new`](/docs/developers/) adds them for you.
+
+@crates AGENTS.md
+
+Need something an app already has but no crate does? Move it into a crate first, in its own commit, and say so in the crate's README.

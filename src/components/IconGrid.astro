@@ -1,0 +1,188 @@
+---
+// Every icon in Rivet's crates, from rivetsoft/apps' docs/icons.json (copied by npm run
+// developers:sync), with a filter over the grid. Each shows in the docs' theme; a glyph shows its
+// Modern and Retro drawings side by side.
+import type { ImageMetadata } from "astro";
+import icons from "../data/developer-icons.json";
+
+const files = import.meta.glob<{ default: ImageMetadata }>("../assets/screenshots/developers/icons/**/*.png", { eager: true });
+const byPath = new Map(Object.entries(files).map(([path, mod]) => [path.replace("../assets/screenshots/developers/", ""), mod.default]));
+
+function picture(path: string | undefined) {
+  if (!path) return undefined;
+  const image = byPath.get(path);
+  if (!image) throw new Error(`Missing icon picture ${path}`);
+  return image;
+}
+
+const sets = [
+  { id: "glyphs", label: "Glyphs", note: "Rivet's own painted symbols, drawn in the theme's line weight. Modern on the left, Retro on the right." },
+  { id: "symbolic", label: "Symbolic icons", note: "One-color icons that take the text color." },
+  { id: "color", label: "Color icons", note: "Full-color icons for files, folders and apps." },
+]
+  .map((set) => ({ ...set, icons: icons.filter((icon) => icon.set === set.id) }))
+  .filter((set) => set.icons.length > 0);
+
+type Files = Record<string, string | undefined>;
+const styles = (files: Files) =>
+  files["retro-light"] || files["retro-dark"]
+    ? [
+        { label: "Modern", light: picture(files.light), dark: picture(files.dark) },
+        { label: "Retro", light: picture(files["retro-light"]), dark: picture(files["retro-dark"]) },
+      ]
+    : [{ label: "", light: picture(files.light), dark: picture(files.dark) }];
+---
+
+<div class="icon-browser not-content">
+  <label class="icon-filter">
+    <span>Filter</span>
+    <input type="search" placeholder="Name or call" autocomplete="off" spellcheck="false" data-icon-filter />
+  </label>
+  <p class="icon-count" aria-live="polite" data-icon-count>{icons.length} icons</p>
+  {
+    sets.map((set) => (
+      <section class="icon-set" data-icon-set>
+        <h2 id={`icons-${set.id}`}>{set.label}</h2>
+        <p>{set.note}</p>
+        <ul class="icon-grid">
+          {set.icons.map((icon) => (
+            <li class="icon-card" data-icon-text={[icon.name, icon.call, ...(icon.names ?? [])].join(" ").toLowerCase()}>
+              <span class="icon-pics">
+                {styles(icon.files as Files).map((style) => (
+                  <span class="icon-pic" title={style.label || undefined}>
+                    {style.dark && <img class="icon-dark" src={style.dark.src} width={style.dark.width} height={style.dark.height} alt="" loading="lazy" decoding="async" />}
+                    {style.light && <img class="icon-light" src={style.light.src} width={style.light.width} height={style.light.height} alt="" loading="lazy" decoding="async" />}
+                  </span>
+                ))}
+              </span>
+              <span class="icon-name">{icon.name}</span>
+              <code class="icon-call">{icon.call}</code>
+              {icon.names && icon.names.length > 0 && <span class="icon-names">{icon.names.join(", ")}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+  <p class="icon-none" data-icon-none hidden>No icon matches.</p>
+</div>
+
+<script>
+  for (const browser of document.querySelectorAll<HTMLElement>(".icon-browser")) {
+    const input = browser.querySelector<HTMLInputElement>("[data-icon-filter]")!;
+    const count = browser.querySelector<HTMLElement>("[data-icon-count]")!;
+    const none = browser.querySelector<HTMLElement>("[data-icon-none]")!;
+    const cards = [...browser.querySelectorAll<HTMLElement>("[data-icon-text]")];
+    const sets = [...browser.querySelectorAll<HTMLElement>("[data-icon-set]")];
+    const apply = () => {
+      const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      for (const card of cards) {
+        const text = card.dataset.iconText ?? "";
+        const match = words.every((word) => text.includes(word));
+        card.hidden = !match;
+        if (match) shown += 1;
+      }
+      for (const set of sets) set.hidden = !set.querySelector("[data-icon-text]:not([hidden])");
+      count.textContent = words.length ? `${shown} of ${cards.length} icons` : `${cards.length} icons`;
+      none.hidden = shown > 0;
+    };
+    input.addEventListener("input", apply);
+    apply();
+  }
+</script>
+
+<style>
+  .icon-filter {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    font-weight: 600;
+  }
+
+  .icon-filter input {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 24rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--sl-color-gray-4);
+    border-radius: 0.4rem;
+    background: var(--sl-color-bg);
+    color: var(--sl-color-white);
+    font: inherit;
+  }
+
+  .icon-count {
+    margin-top: 0.5rem;
+    color: var(--sl-color-gray-3);
+    font-size: var(--sl-text-sm);
+  }
+
+  .icon-set h2 {
+    margin-top: 2rem;
+  }
+
+  .icon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+    gap: 0.75rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .icon-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0.75rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.5rem;
+  }
+
+  .icon-card[hidden],
+  .icon-set[hidden] {
+    display: none;
+  }
+
+  .icon-pics {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .icon-pic img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: 2.5rem;
+    image-rendering: auto;
+  }
+
+  .icon-light,
+  :global(:root[data-theme="light"]) .icon-dark {
+    display: none !important;
+  }
+
+  :global(:root[data-theme="light"]) .icon-light {
+    display: block !important;
+  }
+
+  .icon-name {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  .icon-call {
+    font-size: var(--sl-text-xs);
+    overflow-wrap: anywhere;
+  }
+
+  .icon-names {
+    color: var(--sl-color-gray-3);
+    font-size: var(--sl-text-xs);
+    overflow-wrap: anywhere;
+  }
+</style>

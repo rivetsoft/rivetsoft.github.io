@@ -1,0 +1,51 @@
+---
+title: The crates
+description: What each of Rivet's shared Rust crates is for, from the look of a window to mail and calendars.
+---
+
+{/* Made by npm run developers:sync from rivetsoft/apps AGENTS.md (the crate table). Change it there, or in scripts/developers/crates.mdx. */}
+
+Rivet's apps share their code through crates in the [apps repository](https://github.com/rivetsoft/apps/tree/main/crates). Most apps start with four: `rivet-look` for the window and its look, `rivet-kit` for screenshots and checks, `rivet-xdg` for the desktop's folders and files, and `rivet-menu` for menus. [`rivet new`](/docs/developers/) adds them for you.
+
+## Crates that draw
+
+| Crate | What it's for |
+| --- | --- |
+| [`rivet-look`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-look) | The shared look: live desktop colors, fonts, icon themes, Rivet's own icons, code colors, the egui theme, in-app windows. |
+| [`rivet-kit`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-kit) | Checks and screenshots: the software renderer that draws a window in memory. |
+| [`rivet-media`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-media) | Previews: pictures, video frames, audio, text, thumbnails, the light box; full-size pictures with their frames and camera details. |
+| [`rivet-term`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-term) | The terminal: a shell in a pseudo-terminal, drawn as an egui widget. |
+| [`rivet-connections`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-connections) | Saved server connections, shared by Rivet FTP's window, its command line and plain `ssh`. |
+| [`rivet-lockscreen`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-lockscreen) | What Rivet Shell's lock screen and Rivet Greeter share: the screen's face and look, the Wayland program that shows it. |
+| [`rivet-menu`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-menu) | An app's menus written once: drawn as its in-window menu bar, or recorded as a tree and served over `com.canonical.dbusmenu`. |
+
+## Crates with no interface
+
+These hold the work behind a window: files, accounts, sync and the rest. An app draws them with the crates above.
+
+| Crate | What it's for |
+| --- | --- |
+| [`rivet-mem`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-mem) | Memory hygiene: the allocator's setup, handing freed memory back, caches kept to a size in bytes, file bytes read once per process, and how much memory a process uses. |
+| [`rivet-xdg`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-xdg) | Desktop plumbing: XDG folders, bookmarks, drives, file types, default apps, launching, the trash, secrets in the keyring. |
+| [`rivet-capture`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-capture) | Recording sound through PipeWire: the microphone and what the computer plays, as tracks in step, by running `pw-record` and `pw-dump`. |
+| [`rivet-transcribe`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-transcribe) | Turning recorded speech into text: whisper.cpp on this computer, and any OpenAI-compatible transcription service. |
+| [`rivet-git`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-git) | Git, by running the `git` program. |
+| [`rivet-cal`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-cal) | Calendars: the `.ics` folders, reading and writing iCalendar without losing what isn't used, repeating events, the occurrences in a span of days, subscribed feeds. |
+| [`rivet-card`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-card) | Address books: contacts in plain vCard files, read and written without losing unused fields, search, merging duplicates and photos. |
+| [`rivet-archive`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-archive) | Archives, by running the system's archive tools: listing, extracting all or some, compressing. |
+| [`rivet-accounts`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-accounts) | Online accounts, shared by Calendar, Mail, Contacts and Riveting: the Google and Microsoft browser sign-in, sign-ins one app makes and the other uses. |
+| [`rivet-mailbox`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-mailbox) | Mail: IMAP, SMTP and TLS, MIME read and written, HTML made into formatted text, conversations, the accounts and finding a provider's servers. |
+| [`rivet-install`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-install) | Installing, updating and removing the apps from their GitHub releases: the catalog, channels, the releases list, downloads checked against their sums. |
+| [`rivet-team`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-team) | Riveting with no window: the Rivets, their chats, rooms and side conversations, the lead's routing and hand-offs, the board, each Rivet's and each room's memory. |
+| [`rivet-computer`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-computer) | A Rivet's own computer: a container through Podman or Docker, with its own home volume, limits, network and an optional shared folder. |
+| [`rivet-computer-session`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-computer-session) | A program inside a Rivet's computer, not a library: it starts the screen on the first call and stops it after 5 minutes unused. |
+| [`rivet-integrations`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-integrations) | What a Rivet can reach outside Riveting: the library, the integrations file, their keys in the keyring, an MCP server at an address through `curl`. |
+| [`rivet-engine`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-engine) | Talking to the `claude`, `codex`, `grok` and `opencode` commands: one process per Rivet that stays up between turns, replies streamed or whole, the token form's hand-off. |
+| [`rivet-merge`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-merge) | A note changed on two devices: the line merge that keeps both sides' changes unless the same lines changed, conflict copies' names, and how a note and its copy compare. |
+| [`rivet-md`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-md) | Markdown read for showing: blocks and inline parts. |
+| [`rivet-marks`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-marks) | Bookmarks: Rivet Bookmarks' file format, the start page drawn from it, and syncing it field by field with Rivet Cloud. |
+| [`rivet-cloud-client`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-cloud-client) | Reaching a Rivet Cloud server from an app: the paired server, pairing with a code, requests through `curl` with the token on standard input. |
+| [`rivet-doc`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-doc) | Page-based documents: PDFs through PDFium, comic archives and pictures, with text, links, the outline, search and dark pages. |
+| [`rivet-usage`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-usage) | AI plan usage: how much of each limit is used and when it resets, for Claude, Codex, Grok, OpenRouter and DeepSeek, and Hermes Agent's last week. |
+
+Need something an app already has but no crate does? Move it into a crate first, in its own commit, and say so in the crate's README.

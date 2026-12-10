@@ -16,6 +16,8 @@ The Plugins page lists Rivet Shell's plugins. The official ones are the folders 
 
 The docs page Plugins and hooks (`src/content/docs/docs/shell/plugins.md`) is `apps/rivet-shell/PLUGINS.md` from `rivetsoft/apps` with site links. When that file changes, change the page to match.
 
+The docs' Developers section (`src/content/docs/docs/developers/`) is written from `rivetsoft/apps` by `npm run developers:sync`: the `rivet` command from `docs/cli.md`, the anatomy from `docs/ecosystem.md`, the gallery from `docs/components.md`, the icons from `docs/icons.json`, and the crates from the table in `AGENTS.md`. Each page starts as a template in `scripts/developers/`, with the site's own words and `@include` lines; the script's header lists them. It copies the pictures to `src/assets/screenshots/developers/` and makes a dark picture with a `-light` twin follow the docs' theme. It reads GitHub at `main`, or `RIVET_APPS_REF=branch`, or a checkout with `RIVET_APPS=../apps`. Run it when those files change and commit what it writes; `npm test` checks the pages are there. Don't edit the pages themselves.
+
 ## What goes where
 
 - **The site's own pages** (home, the app pages, Plugins, blog) are marketing: what each app is and does, with pictures. No how-tos, no key bindings, no commands or file paths.

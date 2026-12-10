@@ -14,6 +14,20 @@ const appDocs = apps
   .map((app) => ({ label: app.name, link: `/docs/${app.slug}/` }))
   .sort((a, b) => a.label.localeCompare(b.label));
 
+// The Developers section's pages are written by npm run developers:sync. Components and Icons
+// show once rivetsoft/apps has them.
+const developerDocs = [
+  { label: "Getting started", link: "/docs/developers/", page: "index" },
+  { label: "Anatomy", link: "/docs/developers/anatomy/", page: "anatomy" },
+  { label: "Components", link: "/docs/developers/components/", page: "components" },
+  { label: "Icons", link: "/docs/developers/icons/", page: "icons" },
+  { label: "The crates", link: "/docs/developers/crates/", page: "crates" },
+  { label: "The rivet command", link: "/docs/developers/rivet-command/", page: "rivet-command" },
+  { label: "Releasing your app", link: "/docs/developers/releasing/", page: "releasing" },
+]
+  .filter((item) => existsSync(new URL(`./src/content/docs/docs/developers/${item.page}.mdx`, import.meta.url)))
+  .map(({ label, link }) => ({ label, link }));
+
 function codeTheme(name) {
   return JSON.parse(readFileSync(new URL(`./src/styles/${name}`, import.meta.url), "utf8"));
 }
@@ -116,6 +130,7 @@ export default defineConfig({
             { label: "Troubleshooting", link: "/docs/cloud/troubleshooting/" },
           ],
         },
+        { label: "Developers", items: developerDocs },
         {
           label: "About Rivet",
           items: [
