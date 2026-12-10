@@ -1,10 +1,12 @@
 ---
 import Search from "@astrojs/starlight/components/Search.astro";
 import SiteMenu from "./SiteMenu.astro";
+
+const current = Astro.url.pathname.startsWith("/docs/developers/") ? "developers" : "docs";
 ---
 
 <div class="docs-bar">
-  <SiteMenu current="docs" />
+  <SiteMenu current={current} />
   <div class="docs-search">
     <Search />
   </div>
@@ -67,6 +69,25 @@ import SiteMenu from "./SiteMenu.astro";
       background: var(--bg);
       box-shadow: 0 16px 28px -14px rgba(0, 0, 0, 0.6);
       z-index: 20;
+    }
+  }
+
+  /* From the width where the site's links sit in the bar to the width where a full search box
+     fits beside them, search is its icon alone, so the links stay on one line. */
+  @media (min-width: 960px) and (max-width: 1279px) {
+    .docs-search {
+      flex: none;
+    }
+
+    .docs-search :global(button[data-open-modal]) {
+      width: auto;
+      max-width: none;
+      padding-inline: 0.75rem;
+    }
+
+    .docs-search :global(button[data-open-modal] > span),
+    .docs-search :global(button[data-open-modal] > kbd) {
+      display: none !important;
     }
   }
 

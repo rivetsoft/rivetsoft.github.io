@@ -1,0 +1,32 @@
+---
+title: Icons
+description: Every icon in Rivet's crates by name, with the call that draws it, in light and dark, and Modern and Retro for glyphs.
+---
+
+import IconGrid from '../../../../components/IconGrid.astro';
+
+{/* Made by npm run developers:sync from rivetsoft/apps docs/icons.md, docs/icons.json. Change it there, or in scripts/developers/icons.mdx. */}
+
+Every icon Rivet draws, by name, with the call that draws it. Each set has its own job:
+
+| Set | For |
+| --- | --- |
+| [Glyphs](/docs/developers/icons/#glyphs) (66) | Controls: toolbar buttons, player controls, close, find, zoom. Painted shapes, sharp at any size, a fifth heavier in Retro |
+| [Symbolic icons](/docs/developers/icons/#symbolic-icons) (97) | Rivet's own icons for an app's toolbar, sidebar and Preferences, by freedesktop icon name, tinted with the text |
+| [Color icons](/docs/developers/icons/#color-icons) (30) | Files, folders, drives and places, colored from the palette |
+
+Three more sets aren't listed here. The desktop's icon theme (`rivet_look::icons::IconTheme`) is
+whatever theme the person chose. Terminal mode's Nerd Font glyphs (`rivet_look::nerd`) stand in for
+the symbolic and color icons by the same names. Rivet Edit's file types are Material Design Icons
+(`rivet_look::mdi`).
+
+Glyphs are for controls. The symbolic icons that draw the same things as glyphs (back, forward, up,
+reload, search, add, trash, info, close, menu, check, sidebar) are a known overlap: older toolbars
+ask for them by name, and a new control uses the glyph.
+
+The pictures are drawn by the crates, so a new or redrawn icon shows up when they're made again
+(`rivet doc-pictures`). [icons.json](https://github.com/rivetsoft/apps/blob/main/docs/icons.json) is the same list for the website.
+
+Type in the filter to find an icon by its name, another name it goes by, or its call. The pictures follow the docs' light or dark theme.
+
+<IconGrid />
