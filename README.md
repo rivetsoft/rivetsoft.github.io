@@ -63,6 +63,8 @@ npm run test:visual -- --update
 
 The shots are kept at a quarter of their width, so text antialiasing doesn't count. Versions and dates are covered, so a new release doesn't fail it. A new app or a longer blurb does fail it, and that's a meant change: update the baselines. The baselines are made with Playwright's Chromium on Linux. Other systems draw fonts a little differently, so CI doesn't run this check.
 
+`npm run test:contrast` opens every built page in light and dark and measures each piece of text against the background behind it, against WCAG AA (4.5:1, or 3:1 for large text). It fails on pink text below AA: pink text and links use `--pink-text` from `src/styles/tokens.css` (#992f64 on light, #e07aab on dark), and the accent #d53f8c is only for fills, the logo and large type. It lists other pairings below AA without failing. `npm run test:contrast -- docs/ blog/` checks only those pages.
+
 ## Add an app
 
 App entries live in `src/data/apps.ts`. A new app needs a `tagPrefixes` entry, for example `rivet-notes-v` for tags `rivet-notes-v0.1.0`. Rivet Files also accepts bare tags such as `v0.6.0`. The badge follows the newest matching release: a final release is Released, a pre-release is Alpha, and no release is "No release yet". Set `laterPhrase` for an idea that should stay "Maybe later" until a tag exists.

@@ -5,7 +5,7 @@
 import type { ImageMetadata } from "astro";
 import Base from "../layouts/Base.astro";
 import Screenshot from "../components/Screenshot.astro";
-import { brandIcons, fonts, links, logos, mascot, palette, pngFor } from "../data/brand";
+import { brandIcons, fonts, links, logos, mascot, masters, palette, pngFor, usage } from "../data/brand";
 import { screenshotList } from "../data/brand-files";
 import { shotSizes } from "../data/shots";
 import { url } from "../paths";
@@ -17,6 +17,7 @@ const pictures = import.meta.glob<{ default: ImageMetadata }>("../assets/screens
 const picture = (file: string) => pictures[`../assets/${file}`].default;
 const description = "Rivetsoft's logo, mascot, colors, fonts, app icons and screenshots, to download.";
 const fileName = (path: string) => path.split("/").pop();
+const kind = (path: string) => path.split(".").pop()!.toUpperCase();
 ---
 
 <Base
@@ -39,10 +40,7 @@ const fileName = (path: string) => path.split("/").pop();
   <section class="as-section" aria-labelledby="as-use">
     <h2 id="as-use">Using them</h2>
     <ul class="as-notes">
-      <li>Use the logo as it is: don't recolor, stretch or crop it, or add effects. Leave space around it.</li>
-      <li>On a dark background, use the dark logo.</li>
-      <li>Use Rivet the mascot as drawn, without changing his face or colors.</li>
-      <li>Show screenshots as they are. Cropping is fine; changing what an app shows isn't.</li>
+      {usage.map((line) => <li>{line}</li>)}
     </ul>
   </section>
 
@@ -65,6 +63,75 @@ const fileName = (path: string) => path.split("/").pop();
               <a href={url(logo.svg)} download={`${logo.id}.svg`}>SVG<span class="vh"> of the {logo.name.toLowerCase()}</span></a>
               <a href={url(pngFor("logo", logo.svg))} download={`${logo.id}.png`}>PNG<span class="vh"> of the {logo.name.toLowerCase()}</span></a>
             </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="as-section" aria-labelledby="as-masters">
+    <h2 id="as-masters">Logo masters</h2>
+    <p class="as-lead">Every version of the mark and the logo, with files for avatars, banners and tabs. The zip has all of them.</p>
+    <h3 class="as-sub">Mark</h3>
+    <ul class="as-grid as-grid-masters">
+      {
+        masters.marks.map((mark) => (
+          <li class="as-card">
+            <div class="as-stage">
+              <div class={`as-bg as-bg-${mark.on}`}>
+                <img src={url(mark.svg)} alt={`The mark, ${mark.name.toLowerCase()}`} loading="lazy" />
+              </div>
+            </div>
+            <h3>{mark.name}</h3>
+            <p class="as-get">
+              <a href={url(mark.svg)} download>SVG<span class="vh"> of the mark, {mark.name.toLowerCase()}</span></a>
+              {mark.pixelSvgs.map((file) => (
+                <a href={url(file.file)} download>{file.size} px SVG<span class="vh"> of the mark, {mark.name.toLowerCase()}</span></a>
+              ))}
+            </p>
+            <p class="as-get as-sizes">
+              PNG
+              {mark.pngs.map((file) => (
+                <a href={url(file.file)} download>{file.size}<span class="vh"> px PNG of the mark, {mark.name.toLowerCase()}</span></a>
+              ))}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+    <h3 class="as-sub">Logo</h3>
+    <ul class="as-grid as-grid-wide as-grid-lockups">
+      {
+        masters.lockups.map((lockup) => (
+          <li class="as-card">
+            <div class="as-stage">
+              <div class={`as-bg as-bg-${lockup.on}`}>
+                <img src={url(lockup.svg)} alt={`The logo, ${lockup.name.toLowerCase()}`} loading="lazy" />
+              </div>
+            </div>
+            <h3>{lockup.name}</h3>
+            <p class="as-get">
+              <a href={url(lockup.svg)} download>SVG<span class="vh"> of the logo, {lockup.name.toLowerCase()}</span></a>
+            </p>
+            <p class="as-get as-sizes">
+              PNG, px tall
+              {lockup.pngs.map((file) => (
+                <a href={url(file.file)} download>{file.size}<span class="vh"> px tall PNG of the logo, {lockup.name.toLowerCase()}</span></a>
+              ))}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+    <h3 class="as-sub">For the web</h3>
+    <ul class="as-links">
+      {
+        masters.web.map((item) => (
+          <li>
+            <strong>{item.name}</strong>
+            {item.files.map((file) => (
+              <a href={url(file)} download>{kind(file)}<span class="vh"> of the {item.name.toLowerCase()}</span></a>
+            ))}
           </li>
         ))
       }
@@ -96,7 +163,7 @@ const fileName = (path: string) => path.split("/").pop();
 
   <section class="as-section" aria-labelledby="as-colors">
     <h2 id="as-colors">Colors</h2>
-    <p class="as-lead">Pink is the accent. The rest are the Retro colors, as on this site and in the apps' Retro style.</p>
+    <p class="as-lead">Pink is the accent, for fills, the logo and large type. Pink text is Press on light and Soft pink on dark. Then the Retro colors, and the grounds.</p>
     <ul class="as-swatches">
       {
         palette.map((color) => (
@@ -115,12 +182,16 @@ const fileName = (path: string) => path.split("/").pop();
 
   <section class="as-section" aria-labelledby="as-fonts">
     <h2 id="as-fonts">Fonts</h2>
-    <p class="as-lead">Both are free under the SIL Open Font License.</p>
+    <p class="as-lead">All three are free under the SIL Open Font License. Barlow Condensed is only the wordmark, and the logo files carry it as outlines.</p>
     <ul class="as-grid as-grid-wide">
       {
         fonts.map((font) => (
           <li class="as-card">
-            <p class="as-specimen" style={`font-family: ${font.family}`}>Rivetsoft 0123</p>
+            {font.specimen ? (
+              <p class="as-specimen as-specimen-logo"><img src={url(font.specimen)} alt="The word rivetsoft in Barlow Condensed Medium, beside the mark" loading="lazy" /></p>
+            ) : (
+              <p class="as-specimen" style={`font-family: ${font.family}`}>Rivetsoft 0123</p>
+            )}
             <h3>{font.name}</h3>
             <p>{font.use}</p>
             <p class="as-get"><a href={font.url}>Get {font.name}</a></p>
@@ -280,6 +351,49 @@ const fileName = (path: string) => path.split("/").pop();
 
   .as-bg-dark {
     background: #24121b;
+  }
+
+  .as-bg-white {
+    background: #fffafc;
+  }
+
+  .as-bg-pink {
+    background: #d53f8c;
+  }
+
+  .as-grid-masters {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  }
+
+  .as-grid-lockups {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  }
+
+  .as-grid-masters .as-bg {
+    aspect-ratio: 3 / 2;
+    padding: 1.4rem;
+  }
+
+  .as-sub {
+    margin: 1.4rem 0 0.7rem;
+    font-size: 1.15rem;
+  }
+
+  .as-sizes {
+    align-items: center;
+    gap: 0 0.7rem !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  .as-specimen-logo img {
+    display: block;
+    height: 2.6rem;
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+    border: 0;
+    box-shadow: none;
   }
 
   .as-bg img {
