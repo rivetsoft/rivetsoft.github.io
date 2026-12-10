@@ -85,6 +85,8 @@
   --radius-card: 3px;
   --radius-shot: 6px;
   --shadow-hard: #24121b;
+  /* The Soon tag's fill: a neutral gray under ink text, the same in both themes. */
+  --soon: #d0d0d0;
 }
 
 :root[data-theme="light"] {
