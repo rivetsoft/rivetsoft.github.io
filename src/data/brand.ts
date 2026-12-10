@@ -50,6 +50,7 @@ export const fonts = [
 export const links = [
   { name: "Mastodon", url: "https://mastodon.social/@rivetsoft", label: "@rivetsoft@mastodon.social" },
   { name: "GitHub", url: "https://github.com/rivetsoft", label: "github.com/rivetsoft" },
+  { name: "YouTube", url: "https://www.youtube.com/@rivetsoft", label: "youtube.com/@rivetsoft" },
   { name: "Blog", url: "/blog/", label: "rivetsoft.github.io/blog" },
   { name: "RSS", url: "/rss.xml", label: "rivetsoft.github.io/rss.xml" },
 ] as const;
