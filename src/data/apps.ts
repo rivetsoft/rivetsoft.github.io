@@ -107,6 +107,7 @@ export const repoUrl = "https://github.com/rivetsoft/apps";
 /** The feature request form in the apps repository, the footer's Request a Feature link. */
 /** Rivetsoft on Mastodon. The footer links it with rel="me", so the profile verifies the site. */
 export const mastodonUrl = "https://mastodon.social/@rivetsoft";
+export const youtubeUrl = "https://www.youtube.com/@rivetsoft";
 
 export const featureRequestUrl = `${repoUrl}/issues/new?template=feature_request.yml`;
 
