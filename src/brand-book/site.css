@@ -1,8 +1,0 @@
-/* The site's changes to the book, drawn after book.css. Small text on a #d53f8c fill is black, which
-   reaches AA (4.9:1) where white (4.3:1) and ink (4.2:1) don't. */
-.bg-pink .folio,
-.lab.dont,
-.vt.bg-pink figcaption,
-.sw[style*="background:#d53f8c"] {
-  color: #000 !important;
-}
