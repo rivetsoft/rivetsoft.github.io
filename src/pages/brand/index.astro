@@ -1,7 +1,7 @@
 ---
 // The brand book, as its own pages: the book's design and text from src/brand-book (book.css and
 // body.html, made from the book's self-contained HTML by scripts/brand-book.py, with its pictures and
-// fonts split out to public/brand/book/), and site.css, the site's few changes to it. Each 1920 × 1080 page is zoomed to the window's width, as the book does.
+// fonts split out to public/brand/book/). Each 1920 × 1080 page is zoomed to the window's width, as the book does.
 // The PDF is public/brand/rivetsoft-brand-book.pdf.
 import { getImage } from "astro:assets";
 import Seo from "../../components/Seo.astro";
@@ -10,12 +10,11 @@ import { breadcrumb, siteRoot } from "../../seo";
 import cover from "../../assets/brand/book-cover.png";
 import bookCss from "../../brand-book/book.css?raw";
 import bookBody from "../../brand-book/body.html?raw";
-import siteCss from "../../brand-book/site.css?raw";
 
 const title = "Rivetsoft Brand Book";
 const description = "How Rivetsoft and Rivet look, sound and show up: the logo, colors, type, styles, Rivet the mascot and how we write.";
 const files = url("brand/book/");
-const css = bookCss.replaceAll("%BOOK%", files) + siteCss;
+const css = bookCss.replaceAll("%BOOK%", files);
 // The Large-only pairs are specimens: each shows its colors on small text on purpose.
 const body = bookBody.replaceAll("%BOOK%", files).replace('class="ptg ptg5"', 'class="ptg ptg5" data-contrast-specimen');
 const share = await getImage({ src: cover, width: 1200, format: "jpg" });
