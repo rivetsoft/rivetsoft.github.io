@@ -1,6 +1,6 @@
 ---
 title: Icons
-description: Every icon in Rivet's crates by name, with the call that draws it, in light and dark, and Modern and Retro for glyphs.
+description: Every icon in Rivet's crates by name, with the call that draws it, in light and dark, Modern and Retro.
 ---
 
 import IconGrid from '../../../../components/IconGrid.astro';
@@ -11,7 +11,8 @@ Every icon Rivet draws, by name, with the call that draws it. Each set has its o
 
 | Set | For |
 | --- | --- |
-| [Glyphs](/docs/developers/icons/#glyphs) (66) | Controls: toolbar buttons, player controls, close, find, zoom. Painted shapes, sharp at any size, a fifth heavier in Retro |
+| [Rivet icons](/docs/developers/icons/#rivet-icons) (386) | The icon family every set is moving to: one source per icon, a thin line with an accent second tone in Modern, a stronger line with a dot screen in larger areas in Retro (crates/rivet-look/icons) |
+| [Glyphs](/docs/developers/icons/#glyphs) (66) | Controls: toolbar buttons, player controls, close, find, zoom. A glyph with a Rivet icon is drawn by it; the rest are painted shapes, a fifth heavier in Retro |
 | [Symbolic icons](/docs/developers/icons/#symbolic-icons) (97) | Rivet's own icons for an app's toolbar, sidebar and Preferences, by freedesktop icon name, tinted with the text |
 | [Color icons](/docs/developers/icons/#color-icons) (30) | Files, folders, drives and places, colored from the palette |
 
@@ -20,13 +21,13 @@ whatever theme the person chose. Terminal mode's Nerd Font glyphs (`rivet_look::
 the symbolic and color icons by the same names. Rivet Edit's file types are Material Design Icons
 (`rivet_look::mdi`).
 
-Glyphs are for controls. The symbolic icons that draw the same things as glyphs (back, forward, up,
-reload, search, add, trash, info, close, menu, check, sidebar) are a known overlap: older toolbars
-ask for them by name, and a new control uses the glyph.
+Rivet icons replace the other sets group by group (plans/icons.md). A glyph or a symbolic icon that
+a Rivet icon stands in for is drawn by it: the glyph's `family()` names it, and a symbolic name
+reaches it through the built-in key in its aliases. New code draws with `icon::paint`.
 
 The pictures are drawn by the crates, so a new or redrawn icon shows up when they're made again
 (`rivet doc-pictures`). [icons.json](https://github.com/rivetsoft/apps/blob/main/docs/icons.json) is the same list for the website.
 
-Type in the filter to find an icon by its name, another name it goes by, or its call. The pictures follow the docs' light or dark theme.
+Type in the filter to find an icon by its name, a freedesktop name it stands in for, or its call. The pictures follow the docs' light or dark theme; the style switch shows Modern, Retro or both.
 
 <IconGrid />
