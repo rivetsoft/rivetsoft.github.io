@@ -1,5 +1,7 @@
 /* Colors for the drawn Rivets (src/rivets/art.ts): one class per Rivet color, and the ink, paper
-   and props, with the hard shadow black in the dark theme as on the site's other stickers. */
+   and props, with the hard shadow black in the dark theme as on the site's other stickers. Each
+   color's fill and shade are the ones rivet-team's bots::tinted gives it (desk::FACE_COLORS), so a
+   Rivet is the same color here as in Riveting and Rivet Cloud. */
 .rv {
   --rv-ink: #24121b;
   --rv-eye: #fffafc;
@@ -20,27 +22,27 @@
 }
 .rv-white {
   --rv-fill: #f7f2f4;
-  --rv-shade: #d3c2cb;
+  --rv-shade: #d5ced1;
 }
 .rv-pink {
-  --rv-fill: #ec8fbb;
-  --rv-shade: #cc6197;
+  --rv-fill: #e07aab;
+  --rv-shade: #c26994;
   --rv-blush: #b8387a;
   --rv-prop-accent: #3ecf9a;
 }
 .rv-yellow {
-  --rv-fill: var(--accent-3, #fff270);
-  --rv-shade: #e2c83c;
+  --rv-fill: #fff270;
+  --rv-shade: #dcce62;
   --rv-prop-accent: #d53f8c;
 }
 .rv-green {
-  --rv-fill: var(--rivet-quaternary, #3ecf9a);
-  --rv-shade: #26a77a;
+  --rv-fill: #3ecf9a;
+  --rv-shade: #3ab186;
   --rv-prop-accent: #d53f8c;
 }
 .rv-blue {
-  --rv-fill: #6fb3de;
-  --rv-shade: #4b8fbf;
+  --rv-fill: #40a3ca;
+  --rv-shade: #3c8cae;
   --rv-prop-accent: #fff270;
   --rv-screen: #d53f8c;
 }
