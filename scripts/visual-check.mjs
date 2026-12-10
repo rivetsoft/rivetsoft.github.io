@@ -185,7 +185,7 @@ async function compare(expected, actual) {
 // small phone to a wide screen, on the site's pages. The docs have none.
 for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   const { context, page } = await open(width, "light", "");
-  for (const path of ["", "releases/", "blog/", "plugins/", "files/"]) {
+  for (const path of ["", "releases/", "blog/", "plugins/", "files/", "resources/", "assets/"]) {
     await page.goto(base + path, { waitUntil: "load" });
     const problem = await page.evaluate(() => {
       const panel = document.querySelector(".rivet-footer .rf-inner");
@@ -204,7 +204,7 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   await context.close();
 }
 
-// The header's Apps and Desktop: on a wide screen a click on the name goes to the hub, the pointer
+// The header's Apps, Desktop and Resources: on a wide screen a click on the name goes to the hub, the pointer
 // resting on it opens the menu, and the keyboard reaches every link in it (Down from the name or the
 // arrow, Escape back to the arrow); on a phone the Menu sheet folds each list open in place.
 {
@@ -212,7 +212,7 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: "reduce" });
   const page = await context.newPage();
   await page.goto(base, { waitUntil: "load" });
-  for (const [name, hub, panel] of [["Apps", "apps/", "#menu-apps"], ["Desktop", "desktop/", "#menu-desktop"]]) {
+  for (const [name, hub, panel] of [["Apps", "apps/", "#menu-apps"], ["Desktop", "desktop/", "#menu-desktop"], ["Resources", "resources/", "#menu-resources"]]) {
     const link = page.locator(".site-nav a.menu-top", { hasText: name });
     const arrow = page.getByRole("button", { name: name + " menu" });
     check(name + " is a link to /" + hub, (await link.getAttribute("href")).endsWith("/" + hub) && (await link.isVisible()));
@@ -244,6 +244,9 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   check("the phone's sheet shows Apps as a button", await apps.isVisible());
   await apps.click();
   check("the phone's sheet folds the Apps list open", await tap.locator("#menu-apps").isVisible());
+  await tap.getByRole("button", { name: "Resources menu" }).click();
+  check("the phone's sheet folds the Resources list open", await tap.locator("#menu-resources").isVisible());
+  check("the Resources list holds Docs, Developers, Releases and Assets", (await tap.locator("#menu-resources .mega-name").allTextContents()).join(",") === "Docs,Developers,Releases,Assets");
   await phone.close();
 }
 

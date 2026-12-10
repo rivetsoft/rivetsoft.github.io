@@ -25,6 +25,8 @@ const releases = catalog.all.flatMap((release) => {
 const filterApps = [...new Map(releases.map(({ app }) => [app.slug, app])).values()].sort((a, b) => a.name.localeCompare(b.name));
 const filterCategories = releaseCategories.filter((category) => releases.some((entry) => entry.category === category.id));
 const latest = new Set(Object.values(catalog.bySlug).map((release) => release.tag));
+// The newest release of each app, by name, for the summary at the top.
+const newest = releases.filter(({ release }) => latest.has(release.tag)).sort((a, b) => a.app.name.localeCompare(b.app.name));
 const description = "Every Rivet app and Softcore release, newest first, with its downloads, checksums and notes.";
 ---
 
@@ -53,6 +55,26 @@ const description = "Every Rivet app and Softcore release, newest first, with it
       )
     }
   </header>
+
+  <section class="rel-newest" aria-labelledby="rel-newest-title">
+    <h2 id="rel-newest-title">Latest of each app</h2>
+    <ul>
+      {
+        newest.map(({ release, app, icon }) => (
+          <li>
+            {icon ? <img src={url(icon)} width="32" height="32" alt="" loading="lazy" /> : <span class="rel-blank" />}
+            <a href={`#${releaseAnchor(release)}`}>
+              {app.name} <span class="rel-version">{release.version}</span>
+            </a>
+            <span class="rel-newest-meta">
+              <span class={`badge ${release.prerelease ? "badge-alpha" : "badge-released"}`}>{release.prerelease ? "Pre-release" : "Stable"}</span>
+              <time datetime={release.publishedAt}>{release.dateLabel}</time>
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
 
   <form class="rel-filter" data-rel-filter hidden aria-label="Filter releases">
     <fieldset class="rel-set">

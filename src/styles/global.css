@@ -1493,6 +1493,60 @@ a.card-version {
   max-width: 46rem;
 }
 
+.rel-newest {
+  margin: 0 0 2rem;
+}
+
+.rel-newest h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.15rem, 2.2vw, 1.35rem);
+}
+
+main .rel-newest ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 0.6rem;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+main .rel-newest li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.1rem 0.7rem;
+  max-width: none;
+  margin: 0;
+  padding: 0.55rem 0.7rem;
+  border: 2px solid #24121b;
+  background: var(--bg-raised);
+  box-shadow: 3px 3px 0 var(--shadow-hard);
+  min-width: 0;
+}
+
+.rel-newest li img,
+.rel-newest li .rel-blank {
+  grid-row: span 2;
+  width: 2rem;
+  height: 2rem;
+}
+
+.rel-newest a {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.rel-newest-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
 .rel-filter {
   display: grid;
   gap: 1rem;

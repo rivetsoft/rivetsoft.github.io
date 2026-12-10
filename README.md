@@ -18,6 +18,14 @@ The docs page Plugins and hooks (`src/content/docs/docs/shell/plugins.md`) is `a
 
 The docs' Developers section (`src/content/docs/docs/developers/`) is written from `rivetsoft/apps` by `npm run developers:sync`: the `rivet` command from `docs/cli.md`, the anatomy from `docs/ecosystem.md`, the gallery from `docs/components.md`, the icons from `docs/icons.json`, and the crates from the table in `AGENTS.md`. Each page starts as a template in `scripts/developers/`, with the site's own words and `@include` lines; the script's header lists them. It copies the pictures to `src/assets/screenshots/developers/` and makes a dark picture with a `-light` twin follow the docs' theme. It reads GitHub at `main`, or `RIVET_APPS_REF=branch`, or a checkout with `RIVET_APPS=../apps`. Run it when those files change and commit what it writes; `npm test` checks the pages are there. Don't edit the pages themselves.
 
+## Resources and Assets
+
+The header's Resources menu, the footer's Resources column and `/resources/` list Docs, Developers, Releases and Assets, from `src/data/resources.ts`.
+
+The Assets page (`/assets/`) is `src/data/brand.ts`: the logo files in `public/brand/`, the mascot art in `src/assets/mascot/`, the colors, the fonts, every app's icon in `public/`, each released app's card screenshot, and the social links. `/rivetsoft-assets.zip` is made from the same files at build time. To swap the logo, replace the SVGs in `public/brand/` under the same names, then run `npm run brand:png` (it needs Playwright's Chromium) and commit the PNGs it writes to `public/brand/png/`. Run it too after adding an app icon.
+
+Apps held back from release (`held: true` in `src/data/apps.ts`) have no page or card, but a docs page under `src/content/docs/docs/SLUG/` shows in the docs sidebar and the Apps overview, marked Built from source.
+
 ## What goes where
 
 - **The site's own pages** (home, the app pages, Plugins, blog) are marketing: what each app is and does, with pictures. No how-tos, no key bindings, no commands or file paths.

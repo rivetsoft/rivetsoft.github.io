@@ -1,12 +1,13 @@
 ---
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
 // with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
-// Rivet Cloud microsite, which Riveting's page belongs to), Releases,
-// Docs, Developers (the docs' section for making apps) and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
-// Without JavaScript, Apps and Desktop are plain links to their hubs' pages. On a
+// Rivet Cloud microsite, which Riveting's page belongs to), Resources (Docs, Developers, the docs'
+// section for making apps, Releases and Assets) and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
+// Without JavaScript, Apps, Desktop and Resources are plain links to their hubs' pages. On a
 // phone, the menus open in place as sections of the Menu sheet.
 import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
 import { url } from "../paths";
+import { resources } from "../data/resources";
 
 interface Props {
   current?: string;
@@ -24,6 +25,7 @@ const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comi
 // An app with a page of its own elsewhere (Riveting's, with Rivet Cloud) leaves Apps unmarked there.
 const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "apps";
 const inDesktop = ["shell", "softcore", "plugins", "desktop"].includes(current);
+const inResources = ["resources", ...resources.map((item) => item.id)].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
 ---
 
@@ -158,9 +160,28 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
       </div>
     </div>
     <a href={url("cloud/")} aria-current={current === "cloud" || current === "riveting" ? "true" : undefined}>Cloud</a>
-    <a href={url("releases/")} aria-current={here("releases")}>Releases</a>
-    <a href={url("docs/")} aria-current={here("docs")}>Docs</a>
-    <a href={url("docs/developers/")} aria-current={here("developers")}>Developers</a>
+    <div class="menu-item" data-menu>
+      <a class="menu-top" href={url("resources/")} aria-current={inResources ? "true" : undefined} data-menu-link>Resources</a>
+      <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-resources" data-menu-button hidden aria-current={inResources ? "true" : undefined}>
+        <span class="menu-arrow-name">Resources</span><span class="vh"> menu</span> <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
+      </button>
+      <div class="menu-panel menu-panel-resources" id="menu-resources" data-menu-panel hidden>
+        <ul class="res-list">
+          {
+            resources.map((item) => (
+              <li>
+                <a class="mega-app" href={url(item.path)} aria-current={here(item.id)}>
+                  <span>
+                    <span class="mega-name">{item.label}</span>
+                    <span class="mega-line">{item.line}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
     <a href={url("blog/")} aria-current={here("blog")}>Blog</a>
     <a class="repo" href={repoUrl} aria-label="GitHub repository" title="GitHub repository">
       <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true">
@@ -346,6 +367,16 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 <style>
   [hidden] {
     display: none !important;
+  }
+
+  /* Read out, not shown. The docs don't load the site's styles, so the menu brings its own. */
+  .vh {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 
   .site-menu {
@@ -567,6 +598,11 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     text-decoration: none;
   }
 
+  .res-list {
+    display: grid;
+    gap: 0.15rem;
+  }
+
   .mega-app img,
   .mega-blank {
     flex: none;
@@ -783,6 +819,10 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 
     .desk {
       grid-template-columns: 1fr 1fr;
+    }
+
+    .menu-panel-resources {
+      width: 20rem;
     }
 
     /* On a wide screen the link goes to the hub and the arrow beside it opens the menu; its name

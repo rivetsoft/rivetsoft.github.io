@@ -3,12 +3,12 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
 
-import { apps } from "./src/data/apps.ts";
+import { allApps, mastodonUrl } from "./src/data/apps.ts";
 
-// The docs sidebar's Apps section: every app the site lists that has a docs page, by name. The
-// shell and Softcore have the Desktop section, and Rivet Manager is with Getting started.
-const notInApps = new Set(["shell", "softcore", "manager"]);
-const appDocs = apps
+// The docs sidebar's Apps section: every app with a docs page, by name, held ones too. The shell,
+// Softcore and Rivet Greeter have the Desktop section, and Rivet Manager is with Getting started.
+const notInApps = new Set(["shell", "softcore", "greeter", "manager"]);
+const appDocs = allApps
   .filter((app) => !notInApps.has(app.slug))
   .filter((app) => existsSync(new URL(`./src/content/docs/docs/${app.slug}/`, import.meta.url)))
   .map((app) => ({ label: app.name, link: `/docs/${app.slug}/` }))
@@ -75,6 +75,7 @@ export default defineConfig({
         // the icon iOS puts on the home screen.
         { tag: "link", attrs: { rel: "icon", href: "/favicon.ico", sizes: "16x16 32x32 48x48" } },
         { tag: "link", attrs: { rel: "apple-touch-icon", href: "/apple-touch-icon.png" } },
+        { tag: "link", attrs: { rel: "me", href: mastodonUrl } },
         {
           tag: "script",
           attrs: {
@@ -119,6 +120,7 @@ export default defineConfig({
                 { label: "What isn't built yet", link: "/docs/softcore/status/" },
               ],
             },
+            { label: "Rivet Greeter", link: "/docs/greeter/" },
           ],
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },
