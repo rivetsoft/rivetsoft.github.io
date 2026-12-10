@@ -1948,6 +1948,30 @@ a {
   padding-bottom: 4.5rem;
 }
 
+/* The apps and Rivet Manager read as one area: the texture belongs to the wrapper around both, so
+   it runs on with no seam, and the bands inside are clear. */
+.band-apps.home-apps-run {
+  padding: 0;
+}
+
+.home-apps-run > .band {
+  background: none;
+}
+
+.home-apps-run > .band-welcome {
+  padding-top: 1rem;
+}
+
+/* On the texture the grain sits behind small words, so they take more of the text color, as the
+   groups' links above do. */
+.home-apps-run .welcome-cli h3 a {
+  color: var(--fg);
+}
+
+.home-apps-run .welcome-version {
+  color: color-mix(in srgb, var(--fg) 55%, var(--muted));
+}
+
 .home-hub-head {
   display: grid;
   gap: 0.85rem 2rem;
@@ -2971,6 +2995,10 @@ a.home-shelf-app:hover img {
   .band-welcome {
     padding-top: 5.5rem;
     padding-bottom: 5.75rem;
+  }
+
+  .home-apps-run > .band-welcome {
+    padding-top: 1.5rem;
   }
 
   .welcome-layout {
