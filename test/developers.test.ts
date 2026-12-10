@@ -5,7 +5,7 @@ import { describe, it } from "node:test";
 import { shorten, slug } from "../scripts/developers-sync.mjs";
 
 const dir = "src/content/docs/docs/developers";
-const required = ["index", "anatomy", "crates", "rivet-command", "releasing"];
+const required = ["index", "anatomy", "components", "icons", "crates", "rivet-command", "releasing"];
 
 describe("the Developers pages", () => {
   for (const name of required) {

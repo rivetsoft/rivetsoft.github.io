@@ -30,16 +30,17 @@ const { dark, light, alt } = Astro.props;
 
   .theme-shot :global(img) {
     display: block;
-    width: 100%;
+    width: auto;
+    max-width: 100%;
     height: auto;
   }
 
-  .theme-shot-light,
-  :global(:root[data-theme="light"]) .theme-shot-dark {
+  .theme-shot .theme-shot-light,
+  :global(:root[data-theme="light"]) .theme-shot .theme-shot-dark {
     display: none;
   }
 
-  :global(:root[data-theme="light"]) .theme-shot-light {
+  :global(:root[data-theme="light"]) .theme-shot .theme-shot-light {
     display: block;
   }
 </style>

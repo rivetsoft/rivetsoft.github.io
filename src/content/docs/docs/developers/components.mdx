@@ -1,0 +1,393 @@
+---
+title: Components
+description: Each shared part of a Rivet app in light and dark, the call that draws it, and when to use it.
+---
+
+import ThemeShot from '../../../../components/ThemeShot.astro';
+import shot0 from '../../../../assets/screenshots/developers/components/menu-bar-dark.png';
+import shot1 from '../../../../assets/screenshots/developers/components/menu-bar-light.png';
+import shot2 from '../../../../assets/screenshots/developers/components/hamburger-dark.png';
+import shot3 from '../../../../assets/screenshots/developers/components/hamburger-light.png';
+import shot4 from '../../../../assets/screenshots/developers/components/context-menu-dark.png';
+import shot5 from '../../../../assets/screenshots/developers/components/context-menu-light.png';
+import shot6 from '../../../../assets/screenshots/developers/components/toolbar-dark.png';
+import shot7 from '../../../../assets/screenshots/developers/components/toolbar-light.png';
+import shot8 from '../../../../assets/screenshots/developers/components/search-dark.png';
+import shot9 from '../../../../assets/screenshots/developers/components/search-light.png';
+import shot10 from '../../../../assets/screenshots/developers/components/tabs-dark.png';
+import shot11 from '../../../../assets/screenshots/developers/components/tabs-light.png';
+import shot12 from '../../../../assets/screenshots/developers/components/sidebar-dark.png';
+import shot13 from '../../../../assets/screenshots/developers/components/sidebar-light.png';
+import shot14 from '../../../../assets/screenshots/developers/components/list-dark.png';
+import shot15 from '../../../../assets/screenshots/developers/components/list-light.png';
+import shot16 from '../../../../assets/screenshots/developers/components/people-dark.png';
+import shot17 from '../../../../assets/screenshots/developers/components/people-light.png';
+import shot18 from '../../../../assets/screenshots/developers/components/status-bar-dark.png';
+import shot19 from '../../../../assets/screenshots/developers/components/status-bar-light.png';
+import shot20 from '../../../../assets/screenshots/developers/components/toast-dark.png';
+import shot21 from '../../../../assets/screenshots/developers/components/toast-light.png';
+import shot22 from '../../../../assets/screenshots/developers/components/empty-page-dark.png';
+import shot23 from '../../../../assets/screenshots/developers/components/empty-page-light.png';
+import shot24 from '../../../../assets/screenshots/developers/components/progress-dark.png';
+import shot25 from '../../../../assets/screenshots/developers/components/progress-light.png';
+import shot26 from '../../../../assets/screenshots/developers/components/dialog-danger-dark.png';
+import shot27 from '../../../../assets/screenshots/developers/components/dialog-danger-light.png';
+import shot28 from '../../../../assets/screenshots/developers/components/dialog-choose-dark.png';
+import shot29 from '../../../../assets/screenshots/developers/components/dialog-choose-light.png';
+import shot30 from '../../../../assets/screenshots/developers/components/dialog-ask-dark.png';
+import shot31 from '../../../../assets/screenshots/developers/components/dialog-ask-light.png';
+import shot32 from '../../../../assets/screenshots/developers/components/dialog-info-dark.png';
+import shot33 from '../../../../assets/screenshots/developers/components/dialog-info-light.png';
+import shot34 from '../../../../assets/screenshots/developers/components/buttons-dark.png';
+import shot35 from '../../../../assets/screenshots/developers/components/buttons-light.png';
+import shot36 from '../../../../assets/screenshots/developers/components/prefs-appearance-dark.png';
+import shot37 from '../../../../assets/screenshots/developers/components/prefs-appearance-light.png';
+import shot38 from '../../../../assets/screenshots/developers/components/prefs-keyboard-dark.png';
+import shot39 from '../../../../assets/screenshots/developers/components/prefs-keyboard-light.png';
+import shot40 from '../../../../assets/screenshots/developers/components/about-dark.png';
+import shot41 from '../../../../assets/screenshots/developers/components/about-light.png';
+import shot42 from '../../../../assets/screenshots/developers/components/glyphs-dark.png';
+import shot43 from '../../../../assets/screenshots/developers/components/glyphs-light.png';
+import shot44 from '../../../../assets/screenshots/developers/components/glyphs-retro-dark.png';
+import shot45 from '../../../../assets/screenshots/developers/components/glyphs-retro-light.png';
+
+{/* Made by npm run developers:sync from rivetsoft/apps docs/components.md. Change it there, or in scripts/developers/components.mdx. */}
+
+Every part a Rivet app shares, as the shared crates draw it, in light and dark. Each section has
+the call that draws it, when to use it, and the `rivet check` rule that finds an app drawing its own
+version instead. If a part you need is here, use its call; if it's missing, add it to the crate
+rather than to one app ([AGENTS.md](https://github.com/rivetsoft/apps/blob/main/AGENTS.md#1-code-through-the-crates)).
+
+The pictures are drawn by the crates themselves through rivet_kit's software renderer, in the Rivet
+scheme, so they change when the crates do. Remake them after changing a shared part:
+
+```sh
+rivet doc-pictures                  # every picture, light, dark and Retro
+rivet doc-pictures --only toolbar   # one of them
+```
+
+(`utilities/rivet-dev doc-pictures` is the same command by its old name.) The program is
+`utilities/gallery`; its scenes use sample data only. How the parts sit together in a window is
+[the anatomy](/docs/developers/anatomy/).
+
+Paths below are in `rivet_look` unless they say otherwise.
+
+- [Menus](#menus): [menu bar](#menu-bar), [hamburger](#hamburger-and-menu-tips), [right-click menu](#right-click-menu)
+- [Along the top](#along-the-top): [toolbar](#toolbar), [search box](#search-box), [tabs](#tabs)
+- [Sidebars and lists](#sidebars-and-lists): [sidebar](#sidebar), [list](#list), [people](#people)
+- [Telling](#telling): [status bar](#status-bar), [toast with Undo](#toast-with-undo), [empty page](#empty-page), [progress and waiting](#progress-and-waiting)
+- [Asking](#asking): [deleting](#a-question-that-deletes), [three answers](#three-answers), [a name](#asking-for-a-name), [facts](#facts-with-one-close)
+- [Controls](#controls)
+- [Preferences](#preferences): [Appearance](#appearance), [Keyboard](#keyboard), [About](#about)
+- [Icons](#icons), and every icon by name on [Icons](/docs/developers/icons/)
+
+## Menus
+
+Write the menus once, as `fn menus(&mut self, m: &mut rivet_menu::Menus)`. The bar, the hamburger,
+the panel's App Menu and right-click menus all draw from it, in `rivet_menu::menu_style`.
+
+### Menu bar
+
+<ThemeShot dark={shot0} light={shot1} alt="The menu bar with the File menu open" />
+```rust
+egui::MenuBar::new().ui(ui, |ui| self.menus(&mut rivet_menu::Menus::draw(ui), ctx));
+```
+
+**When:** Above the toolbar, where the bar is on: by default in Files, Edit, Notes, FTP and Mail. `self.appmenu.placement(show_menubar)` (`rivet_menu::AppMenu`) says whether it's the bar, the hamburger or the panel this frame.
+
+**Check:** `menus` (menus not written through `rivet_menu`), `no-menu` (a window with no menu), `own-menu-style`.
+
+### Hamburger and menu tips
+
+<ThemeShot dark={shot2} light={shot3} alt="The hamburger menu open, with a tip on Report a Problem" />
+```rust
+rivet_menu::hamburger(ui, "Menu", |m| self.menus(m, ctx));
+// a row that needs a line of explanation:
+m.item_tip("Report a Problem", "", true, "Opens the issue page in your web browser");
+```
+
+**When:** At the toolbar's right end in an app with the bar off. Leave it out while Rivet Shell's App Menu shows the menus. A tip is for a row whose name can't say everything; the App Menu shows the row without it.
+
+**Check:** `no-menu`, `own-menu-style`.
+
+### Right-click menu
+
+<ThemeShot dark={shot4} light={shot5} alt="A right-click menu on a list row" />
+```rust
+rivet_menu::context(&response, |m| {
+    if m.item("Rename", "F2", true) { self.rename(); }
+});
+```
+
+**When:** On anything with actions of its own: a row, a tab, a file. Every row in it is also in the menus.
+
+**Check:** `own-context-menu` (egui's `context_menu`).
+
+## Along the top
+
+### Toolbar
+
+<ThemeShot dark={shot6} light={shot7} alt="A toolbar with glyph buttons, a search box and the hamburger" />
+```rust
+toolbar::panel("toolbar", v.panel_fill).show(ui, |ui| {
+    toolbar::icon_button(ui, Glyph::Back, "", "Back", enabled, false, true, toolbar::BUTTON);
+    toolbar::menu_button(ui, "Menu", |ui| …);
+});
+```
+
+**When:** Every window with buttons above its content: always `toolbar::HEIGHT` (50) tall, buttons `toolbar::BUTTON` (34×32), groups `GROUP_GAP` apart. `flex_row` and `editor` make a toolbar the person can arrange.
+
+**Check:** `own-glyphs` for its symbols. No rule finds a toolbar laid out by hand yet; the [target state](https://github.com/rivetsoft/apps/blob/main/docs/ecosystem.md#target-state) lists the apps still doing it.
+
+### Search box
+
+<ThemeShot dark={shot8} light={shot9} alt="An empty search box and one with text" />
+```rust
+let out = search::SearchBox::new(&mut self.query, "search", "Search").width(240.0).show(ui);
+```
+
+**When:** Every search and filter field. `.results(…)` hands Up, Down and Return to a list of results.
+
+**Check:** `own-search` (a text field hinted Search…, Find… or Filter…).
+
+### Tabs
+
+<ThemeShot dark={shot10} light={shot11} alt="A tab strip with three tabs, one with changes not saved" />
+```rust
+let out = tabs::TabStrip::new("tabs", accent).show(ui, &tabs, active);
+```
+
+**When:** Documents or places open side by side (Edit, Terminal, Files). `tabdrag` reorders them and tears them off.
+
+**Check:** None yet.
+
+## Sidebars and lists
+
+### Sidebar
+
+<ThemeShot dark={shot12} light={shot13} alt="A navigation sidebar and a tree sidebar" />
+```rust
+egui::Panel::left("sidebar").exact_size(sidebar::NAV_WIDTH).frame(sidebar::frame(&v)).show(ui, |ui| {
+    sidebar::heading(ui, "Places");
+    sidebar::row(ui, icon.as_ref(), "Documents", "24", selected);
+});
+```
+
+**When:** Navigation: `sidebar::NAV_WIDTH` (220) with `sidebar::row` (32 high). A tree or two-line rows: `sidebar::TREE_WIDTH` (260) with `list::Row::tree`. `sidebar::empty` is a pane with nothing in it.
+
+**Check:** None yet; `own-color` and `own-radius` catch a highlight of the app's own.
+
+### List
+
+<ThemeShot dark={shot14} light={shot15} alt="A list with a sortable header, a folder open and one row selected" />
+```rust
+list::header(ui, &columns, &mut self.sort);
+list::Row::new("Kitchen shelves.svg").detail("84 KB").tree(1, None).selected(true).stripe(i).show(ui);
+```
+
+**When:** Rows of files, messages, tracks or people. The selected row is the tint and border of `theme::paint_selected`. `.tree(depth, Some(&mut open))` adds the disclosure triangle; `list::disclosure` folds a group. A list that draws its own rows (Files') paints each with `list::paint`.
+
+**Check:** None yet; `own-color` catches a selection color of the app's own.
+
+### People
+
+<ThemeShot dark={shot16} light={shot17} alt="Two-line rows with avatars" />
+```rust
+list::Row::new(name).second(address).lead(Lead::Avatar { name, color: widgets::avatar_color(name) }).show(ui);
+```
+
+**When:** Contacts, mail and anything about a person. `widgets::avatar` draws one alone.
+
+**Check:** `own-helper` for initials and avatar colors written again.
+
+## Telling
+
+### Status bar
+
+<ThemeShot dark={shot18} light={shot19} alt="A status bar with work under way and a problem with a fix" />
+```rust
+self.lines.say(ctx, status::Line::working("Copying 3 files"));
+self.lines.panel(ui, "status");   // or status::bar(ui, &lines) in a bar you lay out
+```
+
+**When:** What the app is doing and what went wrong, one line each, with a fix button. `status::Lines` keeps them and takes them down on time: a done line after 6 s, one with Undo after 10 s, a problem when it's fixed or dismissed.
+
+**Check:** None yet.
+
+### Toast with Undo
+
+<ThemeShot dark={shot20} light={shot21} alt="A toast saying files moved to the trash, with Undo" />
+```rust
+self.lines.say(ctx, status::Line::undo("Moved 3 files to the trash"));
+self.lines.toast(ctx, "toast");
+```
+
+**When:** The same lines, floating over the bottom of a window with no status bar. `toast_at` puts them elsewhere, as Cinema does above its controls.
+
+**Check:** None yet.
+
+### Empty page
+
+<ThemeShot dark={shot22} light={shot23} alt="An empty page with an icon, a title, a line and a button" />
+```rust
+if empty::page(ui, icon.as_ref(), "No files here", "Drop files here, or make a folder.", "New Folder") { … }
+```
+
+**When:** A whole page with nothing in it: title 18 pt, 30% from the top, at most one button.
+
+**Check:** None yet.
+
+### Progress and waiting
+
+<ThemeShot dark={shot24} light={shot25} alt="A progress bar, a sound level and two spinners" />
+```rust
+widgets::progress_bar(ui, 0.62, 8.0, "Copying");
+widgets::spinner(ui);       // 14, inline
+widgets::page_spinner(ui);  // 28, a page
+```
+
+**When:** Work with a known end, or waiting. `widgets::level` is a sound meter.
+
+**Check:** `own-spinner` (egui's spinner).
+
+## Asking
+
+Each dialog is called every frame while it's open and gives the answer in the frame it's answered.
+Buttons are named for what they do, never OK.
+
+### A question that deletes
+
+<ThemeShot dark={shot26} light={shot27} alt="A question with an outlined Delete button and Keep It" />
+```rust
+dialog::confirm(ctx, "delete", &dialog::Question::danger("Delete “Old drafts”?", "Delete").line("It can't be undone."))
+```
+
+**When:** Anything that removes or loses something. Return and Esc keep; only a click on Delete deletes. `Question::new` is a plain yes or no, with Cancel.
+
+**Check:** `own-dialog` (an `egui::Modal` of the app's own).
+
+### Three answers
+
+<ThemeShot dark={shot28} light={shot29} alt="Save, Don't Save in red, and Cancel" />
+```rust
+dialog::choose(ctx, "save", &dialog::Question::new("Save changes to “Garden plan”?", "Save"), "Don't Save")
+```
+
+**When:** Closing something with changes not saved. Gives `Choice::Yes`, `Lose` or `Keep`.
+
+**Check:** `own-dialog`.
+
+### Asking for a name
+
+<ThemeShot dark={shot30} light={shot31} alt="A dialog asking for a folder's name" />
+```rust
+dialog::ask(ctx, "name", &dialog::Question::new("New Folder", "Create"), &mut self.name, "Name")
+```
+
+**When:** One line of text: a name, an address. `ask_secret` shows dots for a password.
+
+**Check:** `own-dialog`.
+
+### Facts with one Close
+
+<ThemeShot dark={shot32} light={shot33} alt="An information sheet about a file" />
+```rust
+dialog::info(ctx, "facts", "Garden plan.pdf", |ui| prefs::grid(ui, "facts", |ui| …))
+```
+
+**When:** Properties and details, nothing to answer. `dialog::modal` is a bigger dialog the app lays out itself, in the same frame.
+
+**Check:** `own-dialog`.
+
+## Controls
+
+### Buttons, switches and choices
+
+<ThemeShot dark={shot34} light={shot35} alt="Buttons, a tag, a switch, a check box and a segmented choice" />
+```rust
+widgets::primary_button(ui, "Save");
+widgets::danger_button(ui, "Delete");
+widgets::switch(ui, &mut on, true, "Sync");
+widgets::checkbox(ui, &mut on, None, "Show hidden files");
+widgets::segmented(ui, &mut view, &[(View::Icons, "Icons"), (View::List, "List")]);
+widgets::tag(ui, "Alpha", color);
+```
+
+**When:** One primary button per dialog or page; danger only for what removes something. `segmented` picks one of a few views.
+
+**Check:** `own-color`, `own-radius`, `own-font`, `own-on-color` (text on a fill is `theme::on`).
+
+## Preferences
+
+Every app's Preferences is `prefs::show`: an in-app window with the sidebar of pages the window's
+full height (search from seven pages), each page's title and one line under it, and cards.
+
+### Appearance
+
+<ThemeShot dark={shot36} light={shot37} alt="Preferences on the Appearance page" />
+```rust
+prefs::show(ctx, &mut self.win, &tabs, current, true, |ui| match page {
+    Page::Appearance => { prefs::appearance(ui, palette.as_ref(), &mut self.s.look); }
+    …
+});
+```
+
+**When:** Every app with a window. Pages are `prefs::Tab::new(label, icon).about(line)`; settings sit on `prefs::card(ui, title, |ui| …)`, in two columns with `prefs::grid`.
+
+**Check:** `prefs` (Preferences not drawn by `prefs::show` or `prefs::layout`), `own-accent`.
+
+### Keyboard
+
+<ThemeShot dark={shot38} light={shot39} alt="Preferences on the Keyboard page" />
+```rust
+Page::Keyboard => prefs::card(ui, "Keys", |ui| prefs::keys(ui, "keys", KEYS)),
+```
+
+**When:** Every app: what each key does, kept in step with the menus.
+
+**Check:** `prefs`.
+
+### About
+
+<ThemeShot dark={shot40} light={shot41} alt="Preferences on the About page" />
+```rust
+Page::About => prefs::about(ui, icon.as_ref(), "Rivet Stopwatch", env!("CARGO_PKG_VERSION"), LINE),
+```
+
+**When:** Last in the sidebar, set apart (`Tab::apart`), with no heading.
+
+**Check:** `prefs`.
+
+## Icons
+
+Rivet has five sets of icons, each for its own job. [Icons](/docs/developers/icons/) lists every one by name, with
+the call that draws it, in light and dark, Modern and Retro.
+
+| Set | For | Draw it with |
+| --- | --- | --- |
+| `rivet_look::glyphs` | Controls: toolbar buttons, player controls, close, find, zoom, the Keyboard and About pages' symbols | `toolbar::icon_button(ui, Glyph::…, …)`, `glyphs::paint(painter, rect, glyph, color)`, `glyphs::show(ui, glyph, size)` |
+| `rivet_look::builtin_icons` | Files, folders, drives and places in Rivet's own color icons, colored from the palette; and symbolic icons for toolbars, sidebars and Preferences by freedesktop name | `IconTheme::texture` with the built-in set on (`set_builtin`), `IconTheme::symbol` for its symbolic icons |
+| The desktop's icon theme | Apps and files in the theme the person chose (Papirus, Adwaita and the rest), found through `rivet_look::icons` | `IconTheme::new(name)`, `texture`, `mask` |
+| `rivet_look::mdi` | File types in Rivet Edit's file tree and tabs (Material Design Icons, one color each) | Edit's own code |
+| `rivet_look::nerd` | Terminal mode: every built-in icon name mapped to a Nerd Font glyph | `IconTheme::set_nerd` |
+
+**Known overlap:** builtin_icons' symbolic UI icons (`s:back`, `s:forward`, `s:up`, `s:reload`,
+`s:search`, `s:add`, `s:trash`, `s:info`, `s:close`, `s:menu`, `s:check`, `s:sidebar`) draw the
+same things as glyphs (`Back`, `Forward`, `Up`, `Refresh`, `Find`, `Add`, `Trash`, `Info`,
+`Close`, `Menu`, `Check`, `Sidebar`). Older toolbars still ask for them by icon name. A new
+control uses the glyph.
+
+**Check:** `own-glyphs` finds an icon set painted by the app (`enum Glyph`, `fn …glyph(…)`).
+
+### Every glyph
+
+All of `Glyph::ALL`, by name, drawn by `glyphs::paint`. Retro draws them a fifth heavier
+(`glyphs::weight`), as its ink is.
+
+**Modern**
+
+<ThemeShot dark={shot42} light={shot43} alt="Every glyph, Modern" />
+
+**Retro**
+
+<ThemeShot dark={shot44} light={shot45} alt="Every glyph, Retro" />

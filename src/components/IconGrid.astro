@@ -20,7 +20,7 @@ const sets = [
   { id: "symbolic", label: "Symbolic icons", note: "One-color icons that take the text color." },
   { id: "color", label: "Color icons", note: "Full-color icons for files, folders and apps." },
 ]
-  .map((set) => ({ ...set, icons: icons.filter((icon) => icon.set === set.id) }))
+  .map((set) => ({ ...set, anchor: set.label.toLowerCase().replace(/ /g, "-"), icons: icons.filter((icon) => icon.set === set.id) }))
   .filter((set) => set.icons.length > 0);
 
 type Files = Record<string, string | undefined>;
@@ -42,11 +42,11 @@ const styles = (files: Files) =>
   {
     sets.map((set) => (
       <section class="icon-set" data-icon-set>
-        <h2 id={`icons-${set.id}`}>{set.label}</h2>
+        <h2 id={set.anchor}>{set.label}</h2>
         <p>{set.note}</p>
         <ul class="icon-grid">
           {set.icons.map((icon) => (
-            <li class="icon-card" data-icon-text={[icon.name, icon.call, ...(icon.names ?? [])].join(" ").toLowerCase()}>
+            <li class="icon-card" data-icon-text={[icon.name, icon.call, icon.label, ...(icon.names ?? [])].join(" ").toLowerCase()}>
               <span class="icon-pics">
                 {styles(icon.files as Files).map((style) => (
                   <span class="icon-pic" title={style.label || undefined}>
@@ -57,6 +57,7 @@ const styles = (files: Files) =>
               </span>
               <span class="icon-name">{icon.name}</span>
               <code class="icon-call">{icon.call}</code>
+              {icon.label && icon.label !== icon.name && <span class="icon-names">Read as “{icon.label}”</span>}
               {icon.names && icon.names.length > 0 && <span class="icon-names">{icon.names.join(", ")}</span>}
             </li>
           ))}

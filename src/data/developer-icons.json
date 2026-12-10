@@ -1,1 +1,2654 @@
-[]
+[
+ {
+  "set": "glyphs",
+  "name": "Play",
+  "call": "Glyph::Play",
+  "label": "Play",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Play-light.png",
+   "dark": "icons/glyphs/Play-dark.png",
+   "retro-light": "icons/glyphs/Play-retro-light.png",
+   "retro-dark": "icons/glyphs/Play-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Pause",
+  "call": "Glyph::Pause",
+  "label": "Pause",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Pause-light.png",
+   "dark": "icons/glyphs/Pause-dark.png",
+   "retro-light": "icons/glyphs/Pause-retro-light.png",
+   "retro-dark": "icons/glyphs/Pause-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Stop",
+  "call": "Glyph::Stop",
+  "label": "Stop",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Stop-light.png",
+   "dark": "icons/glyphs/Stop-dark.png",
+   "retro-light": "icons/glyphs/Stop-retro-light.png",
+   "retro-dark": "icons/glyphs/Stop-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Record",
+  "call": "Glyph::Record",
+  "label": "Record",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Record-light.png",
+   "dark": "icons/glyphs/Record-dark.png",
+   "retro-light": "icons/glyphs/Record-retro-light.png",
+   "retro-dark": "icons/glyphs/Record-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Previous",
+  "call": "Glyph::Previous",
+  "label": "Previous",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Previous-light.png",
+   "dark": "icons/glyphs/Previous-dark.png",
+   "retro-light": "icons/glyphs/Previous-retro-light.png",
+   "retro-dark": "icons/glyphs/Previous-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Next",
+  "call": "Glyph::Next",
+  "label": "Next",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Next-light.png",
+   "dark": "icons/glyphs/Next-dark.png",
+   "retro-light": "icons/glyphs/Next-retro-light.png",
+   "retro-dark": "icons/glyphs/Next-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Back",
+  "call": "Glyph::Back",
+  "label": "Back",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Back-light.png",
+   "dark": "icons/glyphs/Back-dark.png",
+   "retro-light": "icons/glyphs/Back-retro-light.png",
+   "retro-dark": "icons/glyphs/Back-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Forward",
+  "call": "Glyph::Forward",
+  "label": "Forward",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Forward-light.png",
+   "dark": "icons/glyphs/Forward-dark.png",
+   "retro-light": "icons/glyphs/Forward-retro-light.png",
+   "retro-dark": "icons/glyphs/Forward-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Up",
+  "call": "Glyph::Up",
+  "label": "Up",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Up-light.png",
+   "dark": "icons/glyphs/Up-dark.png",
+   "retro-light": "icons/glyphs/Up-retro-light.png",
+   "retro-dark": "icons/glyphs/Up-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Down",
+  "call": "Glyph::Down",
+  "label": "Down",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Down-light.png",
+   "dark": "icons/glyphs/Down-dark.png",
+   "retro-light": "icons/glyphs/Down-retro-light.png",
+   "retro-dark": "icons/glyphs/Down-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Close",
+  "call": "Glyph::Close",
+  "label": "Close",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Close-light.png",
+   "dark": "icons/glyphs/Close-dark.png",
+   "retro-light": "icons/glyphs/Close-retro-light.png",
+   "retro-dark": "icons/glyphs/Close-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Add",
+  "call": "Glyph::Add",
+  "label": "Add",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Add-light.png",
+   "dark": "icons/glyphs/Add-dark.png",
+   "retro-light": "icons/glyphs/Add-retro-light.png",
+   "retro-dark": "icons/glyphs/Add-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Remove",
+  "call": "Glyph::Remove",
+  "label": "Remove",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Remove-light.png",
+   "dark": "icons/glyphs/Remove-dark.png",
+   "retro-light": "icons/glyphs/Remove-retro-light.png",
+   "retro-dark": "icons/glyphs/Remove-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Check",
+  "call": "Glyph::Check",
+  "label": "Done",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Check-light.png",
+   "dark": "icons/glyphs/Check-dark.png",
+   "retro-light": "icons/glyphs/Check-retro-light.png",
+   "retro-dark": "icons/glyphs/Check-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "More",
+  "call": "Glyph::More",
+  "label": "More",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/More-light.png",
+   "dark": "icons/glyphs/More-dark.png",
+   "retro-light": "icons/glyphs/More-retro-light.png",
+   "retro-dark": "icons/glyphs/More-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Menu",
+  "call": "Glyph::Menu",
+  "label": "Menu",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Menu-light.png",
+   "dark": "icons/glyphs/Menu-dark.png",
+   "retro-light": "icons/glyphs/Menu-retro-light.png",
+   "retro-dark": "icons/glyphs/Menu-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Find",
+  "call": "Glyph::Find",
+  "label": "Find",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Find-light.png",
+   "dark": "icons/glyphs/Find-dark.png",
+   "retro-light": "icons/glyphs/Find-retro-light.png",
+   "retro-dark": "icons/glyphs/Find-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "ZoomIn",
+  "call": "Glyph::ZoomIn",
+  "label": "Zoom In",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/ZoomIn-light.png",
+   "dark": "icons/glyphs/ZoomIn-dark.png",
+   "retro-light": "icons/glyphs/ZoomIn-retro-light.png",
+   "retro-dark": "icons/glyphs/ZoomIn-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "ZoomOut",
+  "call": "Glyph::ZoomOut",
+  "label": "Zoom Out",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/ZoomOut-light.png",
+   "dark": "icons/glyphs/ZoomOut-dark.png",
+   "retro-light": "icons/glyphs/ZoomOut-retro-light.png",
+   "retro-dark": "icons/glyphs/ZoomOut-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "RotateLeft",
+  "call": "Glyph::RotateLeft",
+  "label": "Turn Left",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/RotateLeft-light.png",
+   "dark": "icons/glyphs/RotateLeft-dark.png",
+   "retro-light": "icons/glyphs/RotateLeft-retro-light.png",
+   "retro-dark": "icons/glyphs/RotateLeft-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "RotateRight",
+  "call": "Glyph::RotateRight",
+  "label": "Turn Right",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/RotateRight-light.png",
+   "dark": "icons/glyphs/RotateRight-dark.png",
+   "retro-light": "icons/glyphs/RotateRight-retro-light.png",
+   "retro-dark": "icons/glyphs/RotateRight-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Flip",
+  "call": "Glyph::Flip",
+  "label": "Flip",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Flip-light.png",
+   "dark": "icons/glyphs/Flip-dark.png",
+   "retro-light": "icons/glyphs/Flip-retro-light.png",
+   "retro-dark": "icons/glyphs/Flip-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Refresh",
+  "call": "Glyph::Refresh",
+  "label": "Refresh",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Refresh-light.png",
+   "dark": "icons/glyphs/Refresh-dark.png",
+   "retro-light": "icons/glyphs/Refresh-retro-light.png",
+   "retro-dark": "icons/glyphs/Refresh-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Undo",
+  "call": "Glyph::Undo",
+  "label": "Undo",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Undo-light.png",
+   "dark": "icons/glyphs/Undo-dark.png",
+   "retro-light": "icons/glyphs/Undo-retro-light.png",
+   "retro-dark": "icons/glyphs/Undo-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Redo",
+  "call": "Glyph::Redo",
+  "label": "Redo",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Redo-light.png",
+   "dark": "icons/glyphs/Redo-dark.png",
+   "retro-light": "icons/glyphs/Redo-retro-light.png",
+   "retro-dark": "icons/glyphs/Redo-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Open",
+  "call": "Glyph::Open",
+  "label": "Open",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Open-light.png",
+   "dark": "icons/glyphs/Open-dark.png",
+   "retro-light": "icons/glyphs/Open-retro-light.png",
+   "retro-dark": "icons/glyphs/Open-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Save",
+  "call": "Glyph::Save",
+  "label": "Save",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Save-light.png",
+   "dark": "icons/glyphs/Save-dark.png",
+   "retro-light": "icons/glyphs/Save-retro-light.png",
+   "retro-dark": "icons/glyphs/Save-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Copy",
+  "call": "Glyph::Copy",
+  "label": "Copy",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Copy-light.png",
+   "dark": "icons/glyphs/Copy-dark.png",
+   "retro-light": "icons/glyphs/Copy-retro-light.png",
+   "retro-dark": "icons/glyphs/Copy-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Trash",
+  "call": "Glyph::Trash",
+  "label": "Move to Trash",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Trash-light.png",
+   "dark": "icons/glyphs/Trash-dark.png",
+   "retro-light": "icons/glyphs/Trash-retro-light.png",
+   "retro-dark": "icons/glyphs/Trash-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Crop",
+  "call": "Glyph::Crop",
+  "label": "Crop",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Crop-light.png",
+   "dark": "icons/glyphs/Crop-dark.png",
+   "retro-light": "icons/glyphs/Crop-retro-light.png",
+   "retro-dark": "icons/glyphs/Crop-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Picture",
+  "call": "Glyph::Picture",
+  "label": "Picture",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Picture-light.png",
+   "dark": "icons/glyphs/Picture-dark.png",
+   "retro-light": "icons/glyphs/Picture-retro-light.png",
+   "retro-dark": "icons/glyphs/Picture-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Info",
+  "call": "Glyph::Info",
+  "label": "Details",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Info-light.png",
+   "dark": "icons/glyphs/Info-dark.png",
+   "retro-light": "icons/glyphs/Info-retro-light.png",
+   "retro-dark": "icons/glyphs/Info-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Sidebar",
+  "call": "Glyph::Sidebar",
+  "label": "Sidebar",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Sidebar-light.png",
+   "dark": "icons/glyphs/Sidebar-dark.png",
+   "retro-light": "icons/glyphs/Sidebar-retro-light.png",
+   "retro-dark": "icons/glyphs/Sidebar-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Fullscreen",
+  "call": "Glyph::Fullscreen",
+  "label": "Full Screen",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Fullscreen-light.png",
+   "dark": "icons/glyphs/Fullscreen-dark.png",
+   "retro-light": "icons/glyphs/Fullscreen-retro-light.png",
+   "retro-dark": "icons/glyphs/Fullscreen-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Windowed",
+  "call": "Glyph::Windowed",
+  "label": "Leave Full Screen",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Windowed-light.png",
+   "dark": "icons/glyphs/Windowed-dark.png",
+   "retro-light": "icons/glyphs/Windowed-retro-light.png",
+   "retro-dark": "icons/glyphs/Windowed-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Volume(0)",
+  "call": "Glyph::Volume(0)",
+  "label": "Volume",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Volume-0-light.png",
+   "dark": "icons/glyphs/Volume-0-dark.png",
+   "retro-light": "icons/glyphs/Volume-0-retro-light.png",
+   "retro-dark": "icons/glyphs/Volume-0-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Volume(1)",
+  "call": "Glyph::Volume(1)",
+  "label": "Volume",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Volume-1-light.png",
+   "dark": "icons/glyphs/Volume-1-dark.png",
+   "retro-light": "icons/glyphs/Volume-1-retro-light.png",
+   "retro-dark": "icons/glyphs/Volume-1-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Volume(2)",
+  "call": "Glyph::Volume(2)",
+  "label": "Volume",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Volume-2-light.png",
+   "dark": "icons/glyphs/Volume-2-dark.png",
+   "retro-light": "icons/glyphs/Volume-2-retro-light.png",
+   "retro-dark": "icons/glyphs/Volume-2-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Muted",
+  "call": "Glyph::Muted",
+  "label": "Muted",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Muted-light.png",
+   "dark": "icons/glyphs/Muted-dark.png",
+   "retro-light": "icons/glyphs/Muted-retro-light.png",
+   "retro-dark": "icons/glyphs/Muted-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Repeat",
+  "call": "Glyph::Repeat",
+  "label": "Repeat",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Repeat-light.png",
+   "dark": "icons/glyphs/Repeat-dark.png",
+   "retro-light": "icons/glyphs/Repeat-retro-light.png",
+   "retro-dark": "icons/glyphs/Repeat-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "RepeatOne",
+  "call": "Glyph::RepeatOne",
+  "label": "Repeat One",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/RepeatOne-light.png",
+   "dark": "icons/glyphs/RepeatOne-dark.png",
+   "retro-light": "icons/glyphs/RepeatOne-retro-light.png",
+   "retro-dark": "icons/glyphs/RepeatOne-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Shuffle",
+  "call": "Glyph::Shuffle",
+  "label": "Shuffle",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Shuffle-light.png",
+   "dark": "icons/glyphs/Shuffle-dark.png",
+   "retro-light": "icons/glyphs/Shuffle-retro-light.png",
+   "retro-dark": "icons/glyphs/Shuffle-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Queue",
+  "call": "Glyph::Queue",
+  "label": "Queue",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Queue-light.png",
+   "dark": "icons/glyphs/Queue-dark.png",
+   "retro-light": "icons/glyphs/Queue-retro-light.png",
+   "retro-dark": "icons/glyphs/Queue-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "OnTop",
+  "call": "Glyph::OnTop",
+  "label": "Keep on Top",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/OnTop-light.png",
+   "dark": "icons/glyphs/OnTop-dark.png",
+   "retro-light": "icons/glyphs/OnTop-retro-light.png",
+   "retro-dark": "icons/glyphs/OnTop-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Music",
+  "call": "Glyph::Music",
+  "label": "Music",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Music-light.png",
+   "dark": "icons/glyphs/Music-dark.png",
+   "retro-light": "icons/glyphs/Music-retro-light.png",
+   "retro-dark": "icons/glyphs/Music-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Subtitles",
+  "call": "Glyph::Subtitles",
+  "label": "Subtitles",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Subtitles-light.png",
+   "dark": "icons/glyphs/Subtitles-dark.png",
+   "retro-light": "icons/glyphs/Subtitles-retro-light.png",
+   "retro-dark": "icons/glyphs/Subtitles-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Print",
+  "call": "Glyph::Print",
+  "label": "Print",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Print-light.png",
+   "dark": "icons/glyphs/Print-dark.png",
+   "retro-light": "icons/glyphs/Print-retro-light.png",
+   "retro-dark": "icons/glyphs/Print-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Settings",
+  "call": "Glyph::Settings",
+  "label": "Preferences",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Settings-light.png",
+   "dark": "icons/glyphs/Settings-dark.png",
+   "retro-light": "icons/glyphs/Settings-retro-light.png",
+   "retro-dark": "icons/glyphs/Settings-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Lock",
+  "call": "Glyph::Lock",
+  "label": "Lock",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Lock-light.png",
+   "dark": "icons/glyphs/Lock-dark.png",
+   "retro-light": "icons/glyphs/Lock-retro-light.png",
+   "retro-dark": "icons/glyphs/Lock-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Power",
+  "call": "Glyph::Power",
+  "label": "Shut Down",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Power-light.png",
+   "dark": "icons/glyphs/Power-dark.png",
+   "retro-light": "icons/glyphs/Power-retro-light.png",
+   "retro-dark": "icons/glyphs/Power-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Moon",
+  "call": "Glyph::Moon",
+  "label": "Suspend",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Moon-light.png",
+   "dark": "icons/glyphs/Moon-dark.png",
+   "retro-light": "icons/glyphs/Moon-retro-light.png",
+   "retro-dark": "icons/glyphs/Moon-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Calendar",
+  "call": "Glyph::Calendar",
+  "label": "Date",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Calendar-light.png",
+   "dark": "icons/glyphs/Calendar-dark.png",
+   "retro-light": "icons/glyphs/Calendar-retro-light.png",
+   "retro-dark": "icons/glyphs/Calendar-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Keyboard",
+  "call": "Glyph::Keyboard",
+  "label": "Keyboard",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Keyboard-light.png",
+   "dark": "icons/glyphs/Keyboard-dark.png",
+   "retro-light": "icons/glyphs/Keyboard-retro-light.png",
+   "retro-dark": "icons/glyphs/Keyboard-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "CheckBox",
+  "call": "Glyph::CheckBox",
+  "label": "Yes or No",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/CheckBox-light.png",
+   "dark": "icons/glyphs/CheckBox-dark.png",
+   "retro-light": "icons/glyphs/CheckBox-retro-light.png",
+   "retro-dark": "icons/glyphs/CheckBox-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Text",
+  "call": "Glyph::Text",
+  "label": "Text",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Text-light.png",
+   "dark": "icons/glyphs/Text-dark.png",
+   "retro-light": "icons/glyphs/Text-retro-light.png",
+   "retro-dark": "icons/glyphs/Text-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "Number",
+  "call": "Glyph::Number",
+  "label": "Number",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/Number-light.png",
+   "dark": "icons/glyphs/Number-dark.png",
+   "retro-light": "icons/glyphs/Number-retro-light.png",
+   "retro-dark": "icons/glyphs/Number-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "List",
+  "call": "Glyph::List",
+  "label": "List",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/List-light.png",
+   "dark": "icons/glyphs/List-dark.png",
+   "retro-light": "icons/glyphs/List-retro-light.png",
+   "retro-dark": "icons/glyphs/List-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "PaneOne",
+  "call": "Glyph::PaneOne",
+  "label": "One Pane",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/PaneOne-light.png",
+   "dark": "icons/glyphs/PaneOne-dark.png",
+   "retro-light": "icons/glyphs/PaneOne-retro-light.png",
+   "retro-dark": "icons/glyphs/PaneOne-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "PaneSplit",
+  "call": "Glyph::PaneSplit",
+  "label": "New Pane",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/PaneSplit-light.png",
+   "dark": "icons/glyphs/PaneSplit-dark.png",
+   "retro-light": "icons/glyphs/PaneSplit-retro-light.png",
+   "retro-dark": "icons/glyphs/PaneSplit-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "PaneTall",
+  "call": "Glyph::PaneTall",
+  "label": "Tall",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/PaneTall-light.png",
+   "dark": "icons/glyphs/PaneTall-dark.png",
+   "retro-light": "icons/glyphs/PaneTall-retro-light.png",
+   "retro-dark": "icons/glyphs/PaneTall-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "PaneFat",
+  "call": "Glyph::PaneFat",
+  "label": "Wide",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/PaneFat-light.png",
+   "dark": "icons/glyphs/PaneFat-dark.png",
+   "retro-light": "icons/glyphs/PaneFat-retro-light.png",
+   "retro-dark": "icons/glyphs/PaneFat-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "PaneGrid",
+  "call": "Glyph::PaneGrid",
+  "label": "Grid",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/PaneGrid-light.png",
+   "dark": "icons/glyphs/PaneGrid-dark.png",
+   "retro-light": "icons/glyphs/PaneGrid-retro-light.png",
+   "retro-dark": "icons/glyphs/PaneGrid-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "PaneColumns",
+  "call": "Glyph::PaneColumns",
+  "label": "Side by Side",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/PaneColumns-light.png",
+   "dark": "icons/glyphs/PaneColumns-dark.png",
+   "retro-light": "icons/glyphs/PaneColumns-retro-light.png",
+   "retro-dark": "icons/glyphs/PaneColumns-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "PaneRows",
+  "call": "Glyph::PaneRows",
+  "label": "Stacked",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/PaneRows-light.png",
+   "dark": "icons/glyphs/PaneRows-dark.png",
+   "retro-light": "icons/glyphs/PaneRows-retro-light.png",
+   "retro-dark": "icons/glyphs/PaneRows-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "SinglePage",
+  "call": "Glyph::SinglePage",
+  "label": "Single Page",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/SinglePage-light.png",
+   "dark": "icons/glyphs/SinglePage-dark.png",
+   "retro-light": "icons/glyphs/SinglePage-retro-light.png",
+   "retro-dark": "icons/glyphs/SinglePage-retro-dark.png"
+  }
+ },
+ {
+  "set": "glyphs",
+  "name": "DarkPage",
+  "call": "Glyph::DarkPage",
+  "label": "Dark Pages",
+  "names": [],
+  "files": {
+   "light": "icons/glyphs/DarkPage-light.png",
+   "dark": "icons/glyphs/DarkPage-dark.png",
+   "retro-light": "icons/glyphs/DarkPage-retro-light.png",
+   "retro-dark": "icons/glyphs/DarkPage-retro-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "drive",
+  "call": "icons.texture(ctx, &[\"drive-harddisk\"], 48)",
+  "label": "",
+  "names": [
+   "drive-harddisk"
+  ],
+  "files": {
+   "light": "icons/color/drive-light.png",
+   "dark": "icons/color/drive-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "emblem-link",
+  "call": "icons.texture(ctx, &[\"emblem-symbolic-link\"], 48)",
+  "label": "",
+  "names": [
+   "emblem-symbolic-link",
+   "emblem-shared"
+  ],
+  "files": {
+   "light": "icons/color/emblem-link-light.png",
+   "dark": "icons/color/emblem-link-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-archive",
+  "call": "icons.texture(ctx, &[\"archive-extract\"], 48)",
+  "label": "",
+  "names": [
+   "archive-extract",
+   "extract-archive",
+   "rivet-archive-new",
+   "archive-new",
+   "s:archive-new",
+   "rivet-archive-add",
+   "archive-insert",
+   "s:archive-add",
+   "mail-archive",
+   "rivet-archive",
+   "s:archive",
+   "package-x-generic",
+   "file-archive",
+   "application-zip"
+  ],
+  "files": {
+   "light": "icons/color/file-archive-light.png",
+   "dark": "icons/color/file-archive-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-audio",
+  "call": "icons.texture(ctx, &[\"audio-volume-high\"], 48)",
+  "label": "",
+  "names": [
+   "audio-volume-high",
+   "audio-speakers",
+   "audio-x-generic"
+  ],
+  "files": {
+   "light": "icons/color/file-audio-light.png",
+   "dark": "icons/color/file-audio-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-code",
+  "call": "icons.texture(ctx, &[\"text-x-script\"], 48)",
+  "label": "",
+  "names": [
+   "text-x-script",
+   "text-rust",
+   "text-x-rust",
+   "text-markdown",
+   "application-toml",
+   "application-x-yaml",
+   "text-html",
+   "text-css",
+   "application-json",
+   "application-xml",
+   "application-javascript",
+   "application-x-shellscript",
+   "text-x-python"
+  ],
+  "files": {
+   "light": "icons/color/file-code-light.png",
+   "dark": "icons/color/file-code-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-doc",
+  "call": "icons.texture(ctx, &[\"document-edit\"], 48)",
+  "label": "",
+  "names": [
+   "document-edit",
+   "document-properties",
+   "document-new",
+   "document-open",
+   "x-office-document"
+  ],
+  "files": {
+   "light": "icons/color/file-doc-light.png",
+   "dark": "icons/color/file-doc-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-exec",
+  "call": "icons.texture(ctx, &[\"application-x-executable\"], 48)",
+  "label": "",
+  "names": [
+   "application-x-executable",
+   "application-x-sharedlib",
+   "application-x-pie-executable"
+  ],
+  "files": {
+   "light": "icons/color/file-exec-light.png",
+   "dark": "icons/color/file-exec-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-font",
+  "call": "icons.texture(ctx, &[\"font-ttf\"], 48)",
+  "label": "",
+  "names": [
+   "font-ttf"
+  ],
+  "files": {
+   "light": "icons/color/file-font-light.png",
+   "dark": "icons/color/file-font-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-image",
+  "call": "icons.texture(ctx, &[\"image-png\"], 48)",
+  "label": "",
+  "names": [
+   "image-png"
+  ],
+  "files": {
+   "light": "icons/color/file-image-light.png",
+   "dark": "icons/color/file-image-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-pdf",
+  "call": "icons.texture(ctx, &[\"application-pdf\"], 48)",
+  "label": "",
+  "names": [
+   "application-pdf"
+  ],
+  "files": {
+   "light": "icons/color/file-pdf-light.png",
+   "dark": "icons/color/file-pdf-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-sheet",
+  "call": "icons.texture(ctx, &[\"text-csv\"], 48)",
+  "label": "",
+  "names": [
+   "text-csv",
+   "x-office-spreadsheet"
+  ],
+  "files": {
+   "light": "icons/color/file-sheet-light.png",
+   "dark": "icons/color/file-sheet-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-slides",
+  "call": "icons.texture(ctx, &[\"x-office-presentation\"], 48)",
+  "label": "",
+  "names": [
+   "x-office-presentation"
+  ],
+  "files": {
+   "light": "icons/color/file-slides-light.png",
+   "dark": "icons/color/file-slides-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-text",
+  "call": "icons.texture(ctx, &[\"text-editor\"], 48)",
+  "label": "",
+  "names": [
+   "text-editor",
+   "text-x-generic",
+   "text-plain",
+   "application-x-zerosize",
+   "text-x-readme"
+  ],
+  "files": {
+   "light": "icons/color/file-text-light.png",
+   "dark": "icons/color/file-text-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-unknown",
+  "call": "icons.texture(ctx, &[\"emblem-unreadable\"], 48)",
+  "label": "",
+  "names": [
+   "emblem-unreadable",
+   "unknown",
+   "application-x-generic",
+   "application-octet-stream"
+  ],
+  "files": {
+   "light": "icons/color/file-unknown-light.png",
+   "dark": "icons/color/file-unknown-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "file-video",
+  "call": "icons.texture(ctx, &[\"video-display\"], 48)",
+  "label": "",
+  "names": [
+   "video-display",
+   "video-mp4"
+  ],
+  "files": {
+   "light": "icons/color/file-video-light.png",
+   "dark": "icons/color/file-video-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder",
+  "call": "icons.texture(ctx, &[\"folder\"], 48)",
+  "label": "",
+  "names": [
+   "folder",
+   "inode-directory",
+   "folder-open",
+   "system-file-manager",
+   "org.gnome.Nautilus"
+  ],
+  "files": {
+   "light": "icons/color/folder-light.png",
+   "dark": "icons/color/folder-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-desktop",
+  "call": "icons.texture(ctx, &[\"user-desktop\"], 48)",
+  "label": "",
+  "names": [
+   "user-desktop"
+  ],
+  "files": {
+   "light": "icons/color/folder-desktop-light.png",
+   "dark": "icons/color/folder-desktop-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-documents",
+  "call": "icons.texture(ctx, &[\"folder-documents\"], 48)",
+  "label": "",
+  "names": [
+   "folder-documents"
+  ],
+  "files": {
+   "light": "icons/color/folder-documents-light.png",
+   "dark": "icons/color/folder-documents-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-download",
+  "call": "icons.texture(ctx, &[\"folder-download\"], 48)",
+  "label": "",
+  "names": [
+   "folder-download"
+  ],
+  "files": {
+   "light": "icons/color/folder-download-light.png",
+   "dark": "icons/color/folder-download-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-home",
+  "call": "icons.texture(ctx, &[\"user-home\"], 48)",
+  "label": "",
+  "names": [
+   "user-home"
+  ],
+  "files": {
+   "light": "icons/color/folder-home-light.png",
+   "dark": "icons/color/folder-home-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-music",
+  "call": "icons.texture(ctx, &[\"folder-music\"], 48)",
+  "label": "",
+  "names": [
+   "folder-music"
+  ],
+  "files": {
+   "light": "icons/color/folder-music-light.png",
+   "dark": "icons/color/folder-music-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-pictures",
+  "call": "icons.texture(ctx, &[\"folder-pictures\"], 48)",
+  "label": "",
+  "names": [
+   "folder-pictures"
+  ],
+  "files": {
+   "light": "icons/color/folder-pictures-light.png",
+   "dark": "icons/color/folder-pictures-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-public",
+  "call": "icons.texture(ctx, &[\"folder-publicshare\"], 48)",
+  "label": "",
+  "names": [
+   "folder-publicshare"
+  ],
+  "files": {
+   "light": "icons/color/folder-public-light.png",
+   "dark": "icons/color/folder-public-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-templates",
+  "call": "icons.texture(ctx, &[\"folder-templates\"], 48)",
+  "label": "",
+  "names": [
+   "folder-templates"
+  ],
+  "files": {
+   "light": "icons/color/folder-templates-light.png",
+   "dark": "icons/color/folder-templates-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "folder-videos",
+  "call": "icons.texture(ctx, &[\"folder-videos\"], 48)",
+  "label": "",
+  "names": [
+   "folder-videos"
+  ],
+  "files": {
+   "light": "icons/color/folder-videos-light.png",
+   "dark": "icons/color/folder-videos-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "network",
+  "call": "icons.texture(ctx, &[\"network-workgroup\"], 48)",
+  "label": "",
+  "names": [
+   "network-workgroup",
+   "network-server",
+   "folder-remote"
+  ],
+  "files": {
+   "light": "icons/color/network-light.png",
+   "dark": "icons/color/network-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "recent",
+  "call": "icons.texture(ctx, &[\"document-open-recent\"], 48)",
+  "label": "",
+  "names": [
+   "document-open-recent",
+   "folder-recent"
+  ],
+  "files": {
+   "light": "icons/color/recent-light.png",
+   "dark": "icons/color/recent-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "trash",
+  "call": "icons.texture(ctx, &[\"user-trash\"], 48)",
+  "label": "",
+  "names": [
+   "user-trash"
+  ],
+  "files": {
+   "light": "icons/color/trash-light.png",
+   "dark": "icons/color/trash-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "trash-full",
+  "call": "icons.texture(ctx, &[\"user-trash-full\"], 48)",
+  "label": "",
+  "names": [
+   "user-trash-full"
+  ],
+  "files": {
+   "light": "icons/color/trash-full-light.png",
+   "dark": "icons/color/trash-full-dark.png"
+  }
+ },
+ {
+  "set": "color",
+  "name": "usb",
+  "call": "icons.texture(ctx, &[\"drive-removable-media\"], 48)",
+  "label": "",
+  "names": [
+   "drive-removable-media",
+   "media-removable"
+  ],
+  "files": {
+   "light": "icons/color/usb-light.png",
+   "dark": "icons/color/usb-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "add",
+  "call": "icons.symbol(ctx, &[\"tab-new-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "tab-new-symbolic",
+   "list-add-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/add-light.png",
+   "dark": "icons/symbolic/add-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "appearance",
+  "call": "icons.symbol(ctx, &[\"preferences-desktop-appearance-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "preferences-desktop-appearance-symbolic",
+   "rivet-appearance-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/appearance-light.png",
+   "dark": "icons/symbolic/appearance-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "archive",
+  "call": "icons.symbol(ctx, &[\"mail-archive-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-archive-symbolic",
+   "rivet-archive-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/archive-light.png",
+   "dark": "icons/symbolic/archive-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "archive-add",
+  "call": "icons.symbol(ctx, &[\"rivet-archive-add-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-archive-add-symbolic",
+   "archive-insert-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/archive-add-light.png",
+   "dark": "icons/symbolic/archive-add-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "archive-new",
+  "call": "icons.symbol(ctx, &[\"rivet-archive-new-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-archive-new-symbolic",
+   "archive-new-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/archive-new-light.png",
+   "dark": "icons/symbolic/archive-new-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "attach",
+  "call": "icons.symbol(ctx, &[\"mail-attachment-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-attachment-symbolic",
+   "rivet-attach-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/attach-light.png",
+   "dark": "icons/symbolic/attach-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "back",
+  "call": "icons.symbol(ctx, &[\"go-previous-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "go-previous-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/back-light.png",
+   "dark": "icons/symbolic/back-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "bell",
+  "call": "icons.symbol(ctx, &[\"preferences-system-notifications-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "preferences-system-notifications-symbolic",
+   "rivet-notifications-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/bell-light.png",
+   "dark": "icons/symbolic/bell-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "bell-off",
+  "call": "icons.symbol(ctx, &[\"notifications-disabled-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "notifications-disabled-symbolic",
+   "rivet-dnd-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/bell-off-light.png",
+   "dark": "icons/symbolic/bell-off-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "bluetooth",
+  "call": "icons.symbol(ctx, &[\"bluetooth-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "bluetooth-symbolic",
+   "bluetooth-active-symbolic",
+   "rivet-bluetooth-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/bluetooth-light.png",
+   "dark": "icons/symbolic/bluetooth-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "board",
+  "call": "icons.symbol(ctx, &[\"rivet-board-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-board-symbolic",
+   "view-columns-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/board-light.png",
+   "dark": "icons/symbolic/board-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "bolt",
+  "call": "icons.symbol(ctx, &[\"rivet-live-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-live-symbolic",
+   "live-mode-symbolic",
+   "power-profile-balanced-symbolic",
+   "rivet-power-profile-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/bolt-light.png",
+   "dark": "icons/symbolic/bolt-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "chat",
+  "call": "icons.symbol(ctx, &[\"rivet-chat-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-chat-symbolic",
+   "chat-symbolic",
+   "user-available-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/chat-light.png",
+   "dark": "icons/symbolic/chat-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "check",
+  "call": "icons.symbol(ctx, &[\"object-select-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "object-select-symbolic",
+   "rivet-check-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/check-light.png",
+   "dark": "icons/symbolic/check-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "chevron-down",
+  "call": "icons.symbol(ctx, &[\"pan-down-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "pan-down-symbolic",
+   "rivet-chevron-down-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/chevron-down-light.png",
+   "dark": "icons/symbolic/chevron-down-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "clipboard",
+  "call": "icons.symbol(ctx, &[\"edit-paste-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "edit-paste-symbolic",
+   "rivet-clipboard-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/clipboard-light.png",
+   "dark": "icons/symbolic/clipboard-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "close",
+  "call": "icons.symbol(ctx, &[\"window-close-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "window-close-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/close-light.png",
+   "dark": "icons/symbolic/close-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "code",
+  "call": "icons.symbol(ctx, &[\"rivet-source-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-source-symbolic",
+   "text-x-script-symbolic",
+   "code-context-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/code-light.png",
+   "dark": "icons/symbolic/code-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "columns",
+  "call": "icons.symbol(ctx, &[\"rivet-columns-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-columns-symbolic",
+   "view-column-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/columns-light.png",
+   "dark": "icons/symbolic/columns-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "compact",
+  "call": "icons.symbol(ctx, &[\"view-compact-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "view-compact-symbolic",
+   "view-more-horizontal-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/compact-light.png",
+   "dark": "icons/symbolic/compact-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "compose",
+  "call": "icons.symbol(ctx, &[\"mail-message-new-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-message-new-symbolic",
+   "rivet-compose-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/compose-light.png",
+   "dark": "icons/symbolic/compose-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "computer",
+  "call": "icons.symbol(ctx, &[\"computer-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "computer-symbolic",
+   "video-display-symbolic",
+   "rivet-displays-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/computer-light.png",
+   "dark": "icons/symbolic/computer-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "cup",
+  "call": "icons.symbol(ctx, &[\"rivet-keep-awake-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-keep-awake-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/cup-light.png",
+   "dark": "icons/symbolic/cup-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "default-apps",
+  "call": "icons.symbol(ctx, &[\"preferences-desktop-default-applications-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "preferences-desktop-default-applications-symbolic",
+   "rivet-default-apps-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/default-apps-light.png",
+   "dark": "icons/symbolic/default-apps-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "dock",
+  "call": "icons.symbol(ctx, &[\"rivet-dock-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-dock-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/dock-light.png",
+   "dark": "icons/symbolic/dock-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "draft",
+  "call": "icons.symbol(ctx, &[\"mail-drafts-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-drafts-symbolic",
+   "rivet-drafts-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/draft-light.png",
+   "dark": "icons/symbolic/draft-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "drive",
+  "call": "icons.symbol(ctx, &[\"drive-harddisk-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "drive-harddisk-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/drive-light.png",
+   "dark": "icons/symbolic/drive-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "edit",
+  "call": "icons.symbol(ctx, &[\"document-edit-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "document-edit-symbolic",
+   "edit-symbolic",
+   "text-editor-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/edit-light.png",
+   "dark": "icons/symbolic/edit-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "eject",
+  "call": "icons.symbol(ctx, &[\"media-eject-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "media-eject-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/eject-light.png",
+   "dark": "icons/symbolic/eject-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "extract",
+  "call": "icons.symbol(ctx, &[\"rivet-extract-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-extract-symbolic",
+   "archive-extract-symbolic",
+   "extract-archive-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/extract-light.png",
+   "dark": "icons/symbolic/extract-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "extract-selected",
+  "call": "icons.symbol(ctx, &[\"rivet-extract-selected-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-extract-selected-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/extract-selected-light.png",
+   "dark": "icons/symbolic/extract-selected-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "eye",
+  "call": "icons.symbol(ctx, &[\"view-reveal-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "view-reveal-symbolic",
+   "view-visible-symbolic",
+   "eye-open-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/eye-light.png",
+   "dark": "icons/symbolic/eye-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "flag",
+  "call": "icons.symbol(ctx, &[\"mail-mark-important-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-mark-important-symbolic",
+   "flag-symbolic",
+   "rivet-flag-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/flag-light.png",
+   "dark": "icons/symbolic/flag-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "folder",
+  "call": "icons.symbol(ctx, &[\"folder-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "folder-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/folder-light.png",
+   "dark": "icons/symbolic/folder-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "folder-new",
+  "call": "icons.symbol(ctx, &[\"folder-new-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "folder-new-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/folder-new-light.png",
+   "dark": "icons/symbolic/folder-new-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "forward",
+  "call": "icons.symbol(ctx, &[\"go-next-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "go-next-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/forward-light.png",
+   "dark": "icons/symbolic/forward-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "gauge",
+  "call": "icons.symbol(ctx, &[\"rivet-usage-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-usage-symbolic",
+   "power-meter-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/gauge-light.png",
+   "dark": "icons/symbolic/gauge-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "grid",
+  "call": "icons.symbol(ctx, &[\"view-grid-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "view-grid-symbolic",
+   "view-app-grid-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/grid-light.png",
+   "dark": "icons/symbolic/grid-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "home",
+  "call": "icons.symbol(ctx, &[\"user-home-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "user-home-symbolic",
+   "go-home-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/home-light.png",
+   "dark": "icons/symbolic/home-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "inbox",
+  "call": "icons.symbol(ctx, &[\"mail-inbox-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-inbox-symbolic",
+   "rivet-inbox-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/inbox-light.png",
+   "dark": "icons/symbolic/inbox-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "info",
+  "call": "icons.symbol(ctx, &[\"document-properties-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "document-properties-symbolic",
+   "dialog-information-symbolic",
+   "help-about-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/info-light.png",
+   "dark": "icons/symbolic/info-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "junk",
+  "call": "icons.symbol(ctx, &[\"mail-mark-junk-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-mark-junk-symbolic",
+   "rivet-junk-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/junk-light.png",
+   "dark": "icons/symbolic/junk-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "link",
+  "call": "icons.symbol(ctx, &[\"insert-link-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "insert-link-symbolic",
+   "link-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/link-light.png",
+   "dark": "icons/symbolic/link-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "link-add",
+  "call": "icons.symbol(ctx, &[\"rivet-link-add-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-link-add-symbolic",
+   "insert-link-add-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/link-add-light.png",
+   "dark": "icons/symbolic/link-add-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "list",
+  "call": "icons.symbol(ctx, &[\"view-list-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "view-list-symbolic",
+   "format-list-bulleted-symbolic",
+   "rivet-list-bulleted-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/list-light.png",
+   "dark": "icons/symbolic/list-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "list-numbered",
+  "call": "icons.symbol(ctx, &[\"format-list-numbered-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "format-list-numbered-symbolic",
+   "rivet-list-numbered-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/list-numbered-light.png",
+   "dark": "icons/symbolic/list-numbered-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "lock",
+  "call": "icons.symbol(ctx, &[\"system-lock-screen-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "system-lock-screen-symbolic",
+   "rivet-lock-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/lock-light.png",
+   "dark": "icons/symbolic/lock-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "mail",
+  "call": "icons.symbol(ctx, &[\"mail-unread-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-unread-symbolic",
+   "mail-message-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/mail-light.png",
+   "dark": "icons/symbolic/mail-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "mail-forward",
+  "call": "icons.symbol(ctx, &[\"mail-forward-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-forward-symbolic",
+   "rivet-forward-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/mail-forward-light.png",
+   "dark": "icons/symbolic/mail-forward-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "max",
+  "call": "icons.symbol(ctx, &[\"window-maximize-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "window-maximize-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/max-light.png",
+   "dark": "icons/symbolic/max-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "memory",
+  "call": "icons.symbol(ctx, &[\"rivet-memory-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-memory-symbolic",
+   "accessories-dictionary-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/memory-light.png",
+   "dark": "icons/symbolic/memory-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "menu",
+  "call": "icons.symbol(ctx, &[\"open-menu-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "open-menu-symbolic",
+   "application-menu-symbolic",
+   "view-more-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/menu-light.png",
+   "dark": "icons/symbolic/menu-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "min",
+  "call": "icons.symbol(ctx, &[\"window-minimize-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "window-minimize-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/min-light.png",
+   "dark": "icons/symbolic/min-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "moon",
+  "call": "icons.symbol(ctx, &[\"weather-clear-night-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "weather-clear-night-symbolic",
+   "night-light-symbolic",
+   "rivet-night-light-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/moon-light.png",
+   "dark": "icons/symbolic/moon-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "network",
+  "call": "icons.symbol(ctx, &[\"network-workgroup-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "network-workgroup-symbolic",
+   "network-server-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/network-light.png",
+   "dark": "icons/symbolic/network-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "note-new",
+  "call": "icons.symbol(ctx, &[\"document-new-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "document-new-symbolic",
+   "note-new-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/note-new-light.png",
+   "dark": "icons/symbolic/note-new-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "open",
+  "call": "icons.symbol(ctx, &[\"document-open-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "document-open-symbolic",
+   "rivet-open-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/open-light.png",
+   "dark": "icons/symbolic/open-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "panel",
+  "call": "icons.symbol(ctx, &[\"rivet-panel-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-panel-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/panel-light.png",
+   "dark": "icons/symbolic/panel-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "plugin",
+  "call": "icons.symbol(ctx, &[\"application-x-addon-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "application-x-addon-symbolic",
+   "rivet-plugins-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/plugin-light.png",
+   "dark": "icons/symbolic/plugin-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "pop-in",
+  "call": "icons.symbol(ctx, &[\"rivet-pop-in-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-pop-in-symbolic",
+   "window-pop-in-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/pop-in-light.png",
+   "dark": "icons/symbolic/pop-in-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "pop-out",
+  "call": "icons.symbol(ctx, &[\"rivet-pop-out-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-pop-out-symbolic",
+   "window-pop-out-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/pop-out-light.png",
+   "dark": "icons/symbolic/pop-out-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "provider-claude",
+  "call": "icons.symbol(ctx, &[\"rivet-provider-claude-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-provider-claude-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/provider-claude-light.png",
+   "dark": "icons/symbolic/provider-claude-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "provider-codex",
+  "call": "icons.symbol(ctx, &[\"rivet-provider-codex-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-provider-codex-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/provider-codex-light.png",
+   "dark": "icons/symbolic/provider-codex-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "provider-grok",
+  "call": "icons.symbol(ctx, &[\"rivet-provider-grok-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-provider-grok-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/provider-grok-light.png",
+   "dark": "icons/symbolic/provider-grok-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "provider-opencode",
+  "call": "icons.symbol(ctx, &[\"rivet-provider-opencode-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-provider-opencode-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/provider-opencode-light.png",
+   "dark": "icons/symbolic/provider-opencode-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "quote",
+  "call": "icons.symbol(ctx, &[\"format-text-blockquote-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "format-text-blockquote-symbolic",
+   "rivet-quote-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/quote-light.png",
+   "dark": "icons/symbolic/quote-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "recent",
+  "call": "icons.symbol(ctx, &[\"document-open-recent-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "document-open-recent-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/recent-light.png",
+   "dark": "icons/symbolic/recent-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "reload",
+  "call": "icons.symbol(ctx, &[\"view-refresh-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "view-refresh-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/reload-light.png",
+   "dark": "icons/symbolic/reload-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "reply",
+  "call": "icons.symbol(ctx, &[\"mail-reply-sender-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-reply-sender-symbolic",
+   "rivet-reply-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/reply-light.png",
+   "dark": "icons/symbolic/reply-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "reply-all",
+  "call": "icons.symbol(ctx, &[\"mail-reply-all-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-reply-all-symbolic",
+   "rivet-reply-all-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/reply-all-light.png",
+   "dark": "icons/symbolic/reply-all-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "restore",
+  "call": "icons.symbol(ctx, &[\"window-restore-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "window-restore-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/restore-light.png",
+   "dark": "icons/symbolic/restore-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "routines",
+  "call": "icons.symbol(ctx, &[\"rivet-routines-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-routines-symbolic",
+   "alarm-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/routines-light.png",
+   "dark": "icons/symbolic/routines-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "search",
+  "call": "icons.symbol(ctx, &[\"edit-find-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "edit-find-symbolic",
+   "system-search-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/search-light.png",
+   "dark": "icons/symbolic/search-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "send",
+  "call": "icons.symbol(ctx, &[\"mail-send-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "mail-send-symbolic",
+   "mail-sent-symbolic",
+   "rivet-send-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/send-light.png",
+   "dark": "icons/symbolic/send-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "settings",
+  "call": "icons.symbol(ctx, &[\"preferences-system-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "preferences-system-symbolic",
+   "emblem-system-symbolic",
+   "settings-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/settings-light.png",
+   "dark": "icons/symbolic/settings-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "sidebar",
+  "call": "icons.symbol(ctx, &[\"sidebar-show-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "sidebar-show-symbolic",
+   "view-sidebar-symbolic",
+   "view-dual-symbolic",
+   "view-left-pane-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/sidebar-light.png",
+   "dark": "icons/symbolic/sidebar-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "sidebar-right",
+  "call": "icons.symbol(ctx, &[\"sidebar-show-right-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "sidebar-show-right-symbolic",
+   "view-right-pane-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/sidebar-right-light.png",
+   "dark": "icons/symbolic/sidebar-right-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "sliders",
+  "call": "icons.symbol(ctx, &[\"rivet-sliders-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-sliders-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/sliders-light.png",
+   "dark": "icons/symbolic/sliders-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "softcore",
+  "call": "icons.symbol(ctx, &[\"rivet-softcore-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-softcore-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/softcore-light.png",
+   "dark": "icons/symbolic/softcore-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "sort",
+  "call": "icons.symbol(ctx, &[\"view-sort-ascending-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "view-sort-ascending-symbolic",
+   "view-sort-descending-symbolic",
+   "rivet-sort-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/sort-light.png",
+   "dark": "icons/symbolic/sort-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "sound",
+  "call": "icons.symbol(ctx, &[\"audio-volume-high-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "audio-volume-high-symbolic",
+   "audio-speakers-symbolic",
+   "rivet-sound-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/sound-light.png",
+   "dark": "icons/symbolic/sound-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "star",
+  "call": "icons.symbol(ctx, &[\"bookmark-new-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "bookmark-new-symbolic",
+   "starred-symbolic",
+   "user-bookmarks-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/star-light.png",
+   "dark": "icons/symbolic/star-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "tag",
+  "call": "icons.symbol(ctx, &[\"tag-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "tag-symbolic",
+   "tag-new-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/tag-light.png",
+   "dark": "icons/symbolic/tag-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "terminal",
+  "call": "icons.symbol(ctx, &[\"utilities-terminal-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "utilities-terminal-symbolic",
+   "terminal-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/terminal-light.png",
+   "dark": "icons/symbolic/terminal-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "themed-apps",
+  "call": "icons.symbol(ctx, &[\"preferences-desktop-theme-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "preferences-desktop-theme-symbolic",
+   "rivet-themed-apps-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/themed-apps-light.png",
+   "dark": "icons/symbolic/themed-apps-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "today",
+  "call": "icons.symbol(ctx, &[\"x-office-calendar-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "x-office-calendar-symbolic",
+   "rivet-today-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/today-light.png",
+   "dark": "icons/symbolic/today-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "trash",
+  "call": "icons.symbol(ctx, &[\"user-trash-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "user-trash-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/trash-light.png",
+   "dark": "icons/symbolic/trash-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "tree",
+  "call": "icons.symbol(ctx, &[\"view-list-tree-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "view-list-tree-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/tree-light.png",
+   "dark": "icons/symbolic/tree-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "up",
+  "call": "icons.symbol(ctx, &[\"go-up-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "go-up-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/up-light.png",
+   "dark": "icons/symbolic/up-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "user",
+  "call": "icons.symbol(ctx, &[\"avatar-default-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "avatar-default-symbolic",
+   "system-users-symbolic",
+   "rivet-user-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/user-light.png",
+   "dark": "icons/symbolic/user-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "vault",
+  "call": "icons.symbol(ctx, &[\"vault-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "vault-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/vault-light.png",
+   "dark": "icons/symbolic/vault-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "vpn",
+  "call": "icons.symbol(ctx, &[\"network-vpn-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "network-vpn-symbolic",
+   "rivet-vpn-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/vpn-light.png",
+   "dark": "icons/symbolic/vpn-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "wallpaper",
+  "call": "icons.symbol(ctx, &[\"preferences-desktop-wallpaper-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "preferences-desktop-wallpaper-symbolic",
+   "rivet-wallpaper-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/wallpaper-light.png",
+   "dark": "icons/symbolic/wallpaper-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "widgets",
+  "call": "icons.symbol(ctx, &[\"rivet-widgets-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-widgets-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/widgets-light.png",
+   "dark": "icons/symbolic/widgets-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "width-center",
+  "call": "icons.symbol(ctx, &[\"rivet-centered-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-centered-symbolic",
+   "format-justify-center-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/width-center-light.png",
+   "dark": "icons/symbolic/width-center-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "width-full",
+  "call": "icons.symbol(ctx, &[\"rivet-full-width-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "rivet-full-width-symbolic",
+   "format-justify-fill-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/width-full-light.png",
+   "dark": "icons/symbolic/width-full-dark.png"
+  }
+ },
+ {
+  "set": "symbolic",
+  "name": "wifi",
+  "call": "icons.symbol(ctx, &[\"network-wireless-symbolic\"], 16.0)",
+  "label": "",
+  "names": [
+   "network-wireless-symbolic",
+   "rivet-wifi-symbolic"
+  ],
+  "files": {
+   "light": "icons/symbolic/wifi-light.png",
+   "dark": "icons/symbolic/wifi-dark.png"
+  }
+ }
+]

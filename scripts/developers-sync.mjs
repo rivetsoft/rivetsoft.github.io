@@ -35,11 +35,15 @@ const sitePages = {
   "docs/cli.md": "/docs/developers/rivet-command/",
   "docs/cli.md#outside-rivets-repository": "/docs/developers/releasing/",
   "docs/components.md": "/docs/developers/components/",
+  "docs/icons.md": "/docs/developers/icons/",
   "docs/new-app.md": "/docs/developers/",
   "docs/ecosystem.md#anatomy-of-a-rivet-app-window": "/docs/developers/anatomy/",
   "AGENTS.md": "/docs/developers/crates/",
   "apps/rivet-shell/PLUGINS.md": "/docs/shell/plugins/",
 };
+
+// Repo docs a page shows only part of: their headings aren't on it, so a link to one goes to GitHub.
+const partial = new Set(["AGENTS.md"]);
 
 const cache = new Map();
 /** A file of the apps repository as a Buffer, or null when it isn't there. */
@@ -153,7 +157,7 @@ function linkTarget(target, from, page) {
   const withHash = hash ? `${file}#${hash}` : file;
   if (sitePages[withHash]) return sitePages[withHash];
   if (file === from && page.anchors.has(hash)) return `#${hash}`;
-  if (sitePages[file]) {
+  if (sitePages[file] && !(hash && partial.has(file))) {
     const there = sitePages[file];
     if (there === page.url && !hash) return "#";
     return hash ? `${there}#${hash}` : there;
@@ -187,7 +191,7 @@ async function adapt(md, from, page) {
       continue;
     }
     const paragraphs = [];
-    for (const para of block.text.split(/\n{2,}/)) paragraphs.push(await adaptProse(para, from, page));
+    for (const para of block.text.replace(/<!--[\s\S]*?-->/g, "").split(/\n{2,}/)) paragraphs.push(await adaptProse(para, from, page));
     out.push(paragraphs.join("\n\n"));
   }
   return out.join("\n").replace(/\n{3,}/g, "\n\n").trim();
@@ -196,6 +200,33 @@ async function adapt(md, from, page) {
 const imagePattern = /!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g;
 
 async function adaptProse(para, from, page) {
+  const picture = para.trim().match(/^<picture>([\s\S]*)<\/picture>$/);
+  if (picture) {
+    const light = picture[1].match(/<source[^>]*prefers-color-scheme:\s*light[^>]*srcset="([^"]+)"/);
+    const img = picture[1].match(/<img[^>]*src="([^"]+)"[^>]*?(?:alt="([^"]*)")?[^>]*>/);
+    const alt = picture[1].match(/alt="([^"]*)"/)?.[1] ?? "";
+    if (!img) throw new Error(`${from}: a <picture> with no <img>`);
+    const at = (p) => posix.normalize(posix.join(posix.dirname(from), p));
+    if (!light) return plain({ alt, path: at(img[1]) }, page);
+    return themed({ dark: at(img[1]), light: at(light[1]) }, alt, page);
+  }
+  const rows = para.trim().split("\n");
+  if (rows.length >= 3 && rows.every((r) => r.startsWith("|")) && /^\|[\s:|-]+\|$/.test(rows[1])) {
+    // A table of pictures (Light | Dark, and a label down the side): each row's pictures as one
+    // that follows the theme, under the row's label.
+    const body = rows.slice(2).map((r) => r.split("|").slice(1, -1).map((c) => c.trim()));
+    const isPicture = (c) => /^!\[[^\]]*\]\([^)]+\)$/.test(c);
+    if (body.every((cells) => cells.filter(Boolean).every((c, i, all) => isPicture(c) || (i === 0 && all.length > 1)))) {
+      const out = [];
+      for (const cells of body) {
+        const label = cells[0] && !isPicture(cells[0]) ? cells[0] : "";
+        const pics = cells.filter(isPicture).join("\n");
+        if (label) out.push(`**${mdxSafe(label)}**`);
+        out.push(await adaptProse(pics, from, page));
+      }
+      return out.join("\n\n");
+    }
+  }
   const pictures = [];
   for (const m of para.matchAll(imagePattern)) {
     if (/^[a-z]+:/i.test(m[2])) continue;
@@ -209,9 +240,7 @@ async function adaptProse(para, from, page) {
     const used = new Set();
     for (const pic of pictures) {
       if (used.has(pic.path)) continue;
-      const twins = twinPaths(pic.path);
-      let pair = null;
-      if (twins && (await source(twins.dark)) && (await source(twins.light))) pair = twins;
+      const pair = await twinPaths(pic.path);
       if (pair) {
         used.add(pair.dark).add(pair.light);
         shown.push(await themed(pair, pic.alt.replace(/,? (in the )?(light|dark)( theme)?$/i, ""), page));
@@ -228,14 +257,13 @@ async function adaptProse(para, from, page) {
   return result.replace(/(?<!!)\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, target) => `[${label}](${linkTarget(target, from, page)})`);
 }
 
-/** The dark and light files of a picture that has both. */
-function twinPaths(path) {
-  if (/-light\.png$/.test(path)) {
-    const dark = path.replace(/-light\.png$/, "-dark.png");
-    return { dark: cache.get(dark) !== null ? dark : path.replace(/-light\.png$/, ".png"), light: path };
-  }
-  if (/-dark\.png$/.test(path)) return { dark: path, light: path.replace(/-dark\.png$/, "-light.png") };
-  if (/\.png$/.test(path)) return { dark: path, light: path.replace(/\.png$/, "-light.png") };
+/** The dark and light files of a picture that has both, or null. */
+async function twinPaths(path) {
+  const candidates = [];
+  if (/-light\.png$/.test(path)) candidates.push({ dark: path.replace(/-light\.png$/, "-dark.png"), light: path }, { dark: path.replace(/-light\.png$/, ".png"), light: path });
+  else if (/-dark\.png$/.test(path)) candidates.push({ dark: path, light: path.replace(/-dark\.png$/, "-light.png") });
+  else if (/\.png$/.test(path)) candidates.push({ dark: path, light: path.replace(/\.png$/, "-light.png") });
+  for (const pair of candidates) if ((await source(pair.dark)) && (await source(pair.light))) return pair;
   return null;
 }
 
@@ -326,7 +354,7 @@ async function iconGrid(icons, page) {
       files[style] = rel.replace(/^.*assets\/screenshots\/developers\//, "");
     }
     for (const key of ["set", "name", "call"]) if (typeof icon[key] !== "string") throw new Error(`An icon in docs/icons.json has no ${key}: ${JSON.stringify(icon)}`);
-    list.push({ set: icon.set, name: icon.name, call: icon.call, names: icon.names ?? [], files });
+    list.push({ set: icon.set, name: icon.name, call: icon.call, label: icon.label ?? "", names: icon.names ?? [], files });
   }
   iconData = list;
   page.extraImports.push("import IconGrid from '../../../../components/IconGrid.astro';");
@@ -343,18 +371,24 @@ async function build(templateName) {
   const sources = [];
   const lines = [];
   for (const line of template.split("\n")) {
-    const include = line.match(/^@include(\?)?\s+(\S+?)(?:#(\S+))?(?:\s+without=(\S+))?\s*$/);
+    const include = line.match(/^@include(\?)?\s+(\S+?)(?:#(\S+))?(?:\s+without=(\S+))?(?:\s+until=(\S+))?\s*$/);
     const crateTable = line.match(/^@crates\s+(\S+)\s*$/);
     const iconList = line.match(/^@icons(\?)?\s+(\S+)\s*$/);
     if (include) {
-      const [, optional, path, from, without] = include;
+      const [, optional, path, from, without, until] = include;
       const md = await text(path);
       if (!md) {
         if (optional) return { name, skipped: `${path} is not in rivetsoft/apps at ${ref}` };
         throw new Error(`${templateName}: ${path} is not in rivetsoft/apps at ${ref}`);
       }
       sources.push(from ? `${path}#${from}` : path);
-      lines.push(await adapt(section(md, from, without ? without.split(",") : []), path, page));
+      let part = section(md, from, without ? without.split(",") : []);
+      if (until) {
+        const stop = headings(part).find((h) => h.slug === until);
+        if (!stop) throw new Error(`${templateName}: no #${until} in ${path}`);
+        part = part.split("\n").slice(0, stop.line).join("\n");
+      }
+      lines.push(await adapt(part, path, page));
     } else if (iconList) {
       const [, optional, path] = iconList;
       const json = await text(path);
