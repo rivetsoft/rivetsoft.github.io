@@ -108,6 +108,7 @@ export const repoUrl = "https://github.com/rivetsoft/apps";
 /** Rivetsoft on Mastodon. The footer links it with rel="me", so the profile verifies the site. */
 export const mastodonUrl = "https://mastodon.social/@rivetsoft";
 export const youtubeUrl = "https://www.youtube.com/@rivetsoft";
+export const xUrl = "https://x.com/rivetsoft";
 
 export const featureRequestUrl = `${repoUrl}/issues/new?template=feature_request.yml`;
 
