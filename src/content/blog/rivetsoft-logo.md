@@ -1,7 +1,6 @@
 ---
-title: "Settling on the Rivetsoft logo: a rivet that slips its ring"
-shortTitle: Settling on the Rivetsoft logo
-description: "Rivetsoft has a real logo now: a rivet slipping out of a thin ring, the wordmark in Barlow Condensed, and app icons in both Modern and Retro."
+title: "Settling on the Rivetsoft logo"
+description: "Rivetsoft has a real logo now: a rivet breaking out of a thin ring, the wordmark in Barlow Condensed, and app icons in both Modern and Retro."
 date: 2026-12-10
 author: Aaron Mazade
 category: behind-the-build
@@ -12,7 +11,7 @@ keywords:
   - Linux app icons
   - Modern and Retro icons
 cover: ../../assets/blog/brand-mastodon-header.png
-coverAlt: The Rivetsoft logo, a pink rivet slipping out of a thin ring, beside the lowercase wordmark rivetsoft on a pale pink banner with halftone dots
+coverAlt: The Rivetsoft logo, a pink rivet breaking out of a thin ring, beside the lowercase wordmark rivetsoft on a pale pink banner with halftone dots
 ---
 
 Until today, Rivetsoft didn't really have a logo. We had a rivet, three of them actually, and a word typed in whatever font the page happened to use. Vibe-coded with sloppy ❤️, as the Mastodon bio says. This post is about how we settled on something better, and where it shows up now.
@@ -23,9 +22,9 @@ The site's header had a pink rivet with a 3D gradient, cut out of Rivet Files' i
 
 ## The search
 
-The first ideas leaned on the apps: tiles held together by a rivet, since Rivet is a set of apps that work as one. We liked the meaning. Then we backed up and drew ten fresh directions from scratch, and still nothing felt like ours. Then Aaron had an idea, in one sentence: a rivet in a thin ring, escaping it slightly.
+The first ideas leaned on the apps: tiles held together by a rivet, since Rivet is a set of apps that work as one. We liked the meaning. Then we backed up and drew ten fresh directions from scratch, and still nothing felt like ours. Then Aaron had an idea, in one sentence: a rivet in a thin ring, breaking out of it a little.
 
-We drew eight versions of that. The winner is R3 Slip: the same rivet, at the same angle people already knew from the site, with its head slipping out of the ring at the top left. The ring breaks around the head, and that gap matters. Close it and the mark reads as a "no" sign.
+We drew eight versions of that. The one we picked is the same rivet, at the same angle people already knew from the site, with its head breaking out of the ring at the top left. The ring breaks around the head, and that gap matters. Close it and the mark reads as a "no" sign.
 
 ![Four logo directions that didn't win, drawn as a tile grid, a ring of tiles, a split disc called Seam, and a rivet poking out the bottom of a ring called Tail](../../assets/blog/brand-explored.png)
 
