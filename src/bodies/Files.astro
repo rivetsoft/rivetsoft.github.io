@@ -4,7 +4,7 @@ import DownloadTabs from "../components/DownloadTabs.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
-import { appBySlug, featureRequestFor, repoUrl, statusFor, statusLabel } from "../data/apps";
+import { appBySlug, featureRequestFor, releaseWord, repoUrl, statusFor, statusLabel } from "../data/apps";
 import { assetByKind, formatBytes } from "../data/release-model";
 import { releaseFor, releasesLink } from "../data/releases";
 import { screenshot, shotSizes } from "../data/shots";
@@ -107,8 +107,11 @@ const numbers = [
 <PageBand>
   <p class="app-kicker">
     <img src={url(app.icon ?? "rivet-files.svg")} width="40" height="40" alt="" />
-    <span class={`badge badge-${status}`}>{statusLabel[status]}</span>
-    {release && <a class="app-version" href={releasesLink("files")}>Latest: {release.version}, {release.dateLabel}</a>}
+    {release && status !== "soon" ? (
+      <a class="app-version" href={releasesLink("files")}>Latest: {release.version}, {releaseWord(release)}, {release.dateLabel}</a>
+    ) : (
+      <span class="app-version">{statusLabel[status]}</span>
+    )}
   </p>
   <h1>Rivet Files</h1>
   <p class="band-page-lead">A Linux file manager with no GTK or Qt.</p>
