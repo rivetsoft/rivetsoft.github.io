@@ -1,0 +1,65 @@
+---
+// The brand book, as its own pages: the book's design and text from src/brand-book (book.css and
+// body.html, made from the book's self-contained HTML by scripts/brand-book.py, with its pictures and
+// fonts split out to public/brand/book/), and site.css, the site's few changes to it. Each 1920 × 1080 page is zoomed to the window's width, as the book does.
+// The PDF is public/brand/rivetsoft-brand-book.pdf.
+import { getImage } from "astro:assets";
+import Seo from "../../components/Seo.astro";
+import { url } from "../../paths";
+import { breadcrumb, siteRoot } from "../../seo";
+import cover from "../../assets/brand/book-cover.png";
+import bookCss from "../../brand-book/book.css?raw";
+import bookBody from "../../brand-book/body.html?raw";
+import siteCss from "../../brand-book/site.css?raw";
+
+const title = "Rivetsoft Brand Book";
+const description = "How Rivetsoft and Rivet look, sound and show up: the logo, colors, type, styles, Rivet the mascot and how we write.";
+const files = url("brand/book/");
+const css = bookCss.replaceAll("%BOOK%", files) + siteCss;
+// The Large-only pairs are specimens: each shows its colors on small text on purpose.
+const body = bookBody.replaceAll("%BOOK%", files).replace('class="ptg ptg5"', 'class="ptg ptg5" data-contrast-specimen');
+const share = await getImage({ src: cover, width: 1200, format: "jpg" });
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <Seo
+      title={title}
+      description={description}
+      image={{ url: new URL(share.src, siteRoot).href, width: 1200, height: 675, alt: "The cover of the Rivetsoft Brand Book" }}
+      jsonLd={[
+        breadcrumb([
+          { name: "Rivetsoft", url: siteRoot },
+          { name: "Assets", url: `${siteRoot}assets/` },
+          { name: "Brand Book", url: `${siteRoot}brand/` },
+        ]),
+      ]}
+    />
+    <link rel="icon" href={url("favicon.ico")} sizes="16x16 32x32 48x48" />
+    <link rel="icon" href={url("rivet-mark.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url("apple-touch-icon.png")} />
+    <link rel="alternate" type="application/pdf" title="Rivetsoft Brand Book (PDF)" href={url("brand/rivetsoft-brand-book.pdf")} />
+    <script
+      is:inline
+      defer
+      src="https://analytics.stevenswebhosting.com/script.js"
+      data-website-id="6e7cbc54-64b7-4cc5-9304-d5c2dc7a08a0"
+      data-domains="rivetsoft.github.io"></script>
+    <style is:inline set:html={css}></style>
+    <script is:inline>
+      (function () {
+        function z() {
+          document.documentElement.style.setProperty("--z", Math.min(1, (window.innerWidth - 48) / 1920));
+        }
+        z();
+        window.addEventListener("resize", z);
+      })();
+    </script>
+  </head>
+  <body set:html={body} />
+</html>

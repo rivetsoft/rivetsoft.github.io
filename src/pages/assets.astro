@@ -10,6 +10,7 @@ import { screenshotList } from "../data/brand-files";
 import { shotSizes } from "../data/shots";
 import { url } from "../paths";
 import { breadcrumb, siteRoot } from "../seo";
+import bookCover from "../assets/brand/book-cover.png";
 
 const mascotUrls = import.meta.glob<string>("../assets/mascot/*.svg", { eager: true, query: "?url", import: "default" });
 const mascotUrl = (file: string) => mascotUrls[`../assets/mascot/${file}`];
@@ -36,6 +37,20 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
     <p>The logo, Rivet the mascot, colors, fonts, app icons and screenshots, for writing about Rivetsoft.</p>
     <p class="as-all"><a class="btn btn-secondary" href={url("rivetsoft-assets.zip")} download>Download everything (zip)</a></p>
   </header>
+
+  <section class="as-section as-book" aria-labelledby="as-book">
+    <a class="as-book-cover" href={url("brand/")} tabindex="-1" aria-hidden="true">
+      <Screenshot img={bookCover} alt="" sizes="(min-width: 50rem) 26rem, 100vw" eager />
+    </a>
+    <div class="as-book-text">
+      <h2 id="as-book">Brand book</h2>
+      <p>How Rivetsoft and Rivet look, sound and show up: the logo, colors, type, the two styles, Rivet the mascot and how we write. 75 pages.</p>
+      <p class="as-book-get">
+        <a class="btn btn-primary" href={url("brand/")}>Read online</a>
+        <a class="btn btn-secondary" href={url("brand/rivetsoft-brand-book.pdf")} download>Download PDF<span class="as-book-size">5.7 MB</span></a>
+      </p>
+    </div>
+  </section>
 
   <section class="as-section" aria-labelledby="as-use">
     <h2 id="as-use">Using them</h2>
@@ -263,6 +278,51 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
 
   .as-section {
     margin: 0 0 3rem;
+  }
+
+  .as-book {
+    display: grid;
+    grid-template-columns: minmax(0, 26rem) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: center;
+    padding: 1rem;
+    border: 2px solid #24121b;
+    background: var(--bg-raised);
+    box-shadow: 6px 6px 0 var(--shadow-hard);
+  }
+
+  .as-book-cover {
+    display: block;
+    border: 2px solid #24121b;
+    line-height: 0;
+  }
+
+  .as-book-cover :global(img) {
+    width: 100%;
+    height: auto;
+  }
+
+  .as-book-text p {
+    margin: 0 0 1rem;
+    max-width: 34rem;
+  }
+
+  :global(main) .as-book-get {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 0;
+  }
+
+  .as-book-size {
+    margin-left: 0.5rem;
+    font-weight: 400;
+  }
+
+  @media (max-width: 50rem) {
+    .as-book {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 
   .as-section h2 {
