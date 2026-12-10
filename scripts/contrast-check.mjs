@@ -4,7 +4,9 @@
 // picture or a gradient, and text drawn by CSS (::before), can't be measured this way and is skipped.
 // It fails on pink text or text on a pink fill below AA: the brand guide's rule is pink text in
 // --pink-text and #d53f8c only for fills, the logo and large type. Every other pairing below AA is
-// listed too, without failing, until those are fixed. Run after npm run build:
+// listed too, without failing, until those are fixed. A color specimen that shows a pairing on small
+// text on purpose, such as the brand book's Large-only pairs, is marked data-contrast-specimen and
+// skipped. Run after npm run build:
 //   npm run test:contrast              every page
 //   npm run test:contrast -- blog/ assets/   only pages whose path starts with one of these
 // Needs Playwright's Chromium once: npx playwright install chromium.
@@ -137,7 +139,7 @@ function measure() {
     const rect = el.getBoundingClientRect();
     if (!rect.width || !rect.height) continue;
     const style = getComputedStyle(el);
-    if (style.visibility !== "visible" || el.closest("[hidden], [inert], .vh, .sr-only, .sr-only-focusable")) continue;
+    if (style.visibility !== "visible" || el.closest("[hidden], [inert], .vh, .sr-only, .sr-only-focusable, [data-contrast-specimen]")) continue;
     if (style.clipPath !== "none" && style.clip !== "auto") continue;
     let hidden = false;
     for (let node = el; node; node = node.parentElement) if (Number(getComputedStyle(node).opacity) < 0.1) hidden = true;
