@@ -356,12 +356,41 @@ async function iconGrid(icons, page) {
     for (const key of ["set", "name", "call"]) if (typeof icon[key] !== "string") throw new Error(`An icon in docs/icons.json has no ${key}: ${JSON.stringify(icon)}`);
     list.push({ set: icon.set, name: icon.name, call: icon.call, label: icon.label ?? "", names: icon.names ?? [], files });
   }
-  iconData = list;
+  // The Rivet icons' groups and what each stands in for come from their index, the symbolic
+  // icons' freedesktop names from the list itself.
+  const index = (await text("crates/rivet-look/icons/index.tsv")) ?? "";
+  const rows = new Map();
+  for (const line of index.split("\n")) {
+    if (!line.trim() || line.startsWith("#")) continue;
+    const [name, group = "", , aliases = ""] = line.split("\t");
+    rows.set(name, { group, aliases: aliases.split(",").map((a) => a.trim()).filter(Boolean) });
+  }
+  const symbolic = new Map(list.filter((i) => i.set === "symbolic").map((i) => [i.name, i]));
+  for (const icon of list.filter((i) => i.set === "family")) {
+    const row = rows.get(icon.name);
+    if (!row) continue;
+    icon.group = row.group;
+    const names = [];
+    for (const alias of row.aliases) {
+      const stood = alias.startsWith("s:") ? symbolic.get(alias.slice(2)) : undefined;
+      if (stood) stood.drawnBy = icon.name;
+      names.push(...(stood ? stood.names : [alias.replace(/^s:/, "")]));
+    }
+    icon.names = [...new Set([...icon.names, ...names])];
+  }
+  // Each set's heading and lead from docs/icons.md, less the sentence naming the gallery's pictures.
+  const md = (await text("docs/icons.md")) ?? "";
+  const sets = [];
+  for (const h of headings(md).filter((h) => h.depth === 2)) {
+    const lead = section(md, h.slug).split(/\n\s*\n/).map((p) => p.trim()).find((p) => p && !p.startsWith("|") && !p.startsWith("<")) ?? "";
+    sets.push({ anchor: h.slug, label: h.text, note: lead.replace(/\s*\n\s*/g, " ").replace(/^Light[^.]*\.\s*/, "") });
+  }
+  iconData = { sets, icons: list };
   page.extraImports.push("import IconGrid from '../../../../components/IconGrid.astro';");
   return "<IconGrid />";
 }
 
-let iconData = [];
+let iconData = { sets: [], icons: [] };
 const written = new Set();
 
 async function build(templateName) {
