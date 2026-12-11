@@ -1,6 +1,7 @@
 ---
 import BurrowBubbleMark from "../../components/BurrowBubbleMark.astro";
 import BurrowBubble from "../../layouts/BurrowBubble.astro";
+import BurrowBubbleEdge from "../../components/BurrowBubbleEdge.astro";
 import PageBand from "../../components/PageBand.astro";
 import Screenshot from "../../components/Screenshot.astro";
 import Throwback from "../../components/Throwback.astro";
@@ -153,6 +154,7 @@ const rows: (Picture & { id: string; title: string; line: string; points: Point[
         ))
       }
     </ul>
+    <BurrowBubbleEdge slot="edge" />
   </PageBand>
 
   <section class="band band-apps app-rows" id="what-each-app-gains" aria-label="What each app gains">

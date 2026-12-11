@@ -1,6 +1,7 @@
 ---
 import BurrowBubbleMark from "../../components/BurrowBubbleMark.astro";
 import BurrowBubble from "../../layouts/BurrowBubble.astro";
+import BurrowBubbleEdge from "../../components/BurrowBubbleEdge.astro";
 import PageBand from "../../components/PageBand.astro";
 import Throwback from "../../components/Throwback.astro";
 import { cloudReadme } from "../../data/burrow-bubble";
@@ -47,6 +48,7 @@ const promises = [
         alt="Rivet leaning out of the open door of a little house on a floating island, the server glowing behind him, a laptop and a phone tied to the house on clouds of their own."
       />
     </div>
+    <BurrowBubbleEdge slot="edge" />
   </PageBand>
 
   <section class="band app-modes cloud-section cloud-dots" id="yours" aria-labelledby="promise-title">

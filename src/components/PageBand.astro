@@ -2,7 +2,8 @@
 // A page header in the home page's style: a blue band, flush under the site header, with a wavy yellow
 // and pink edge along the bottom.
 // The default slot is the words; the "art" slot is a picture beside them. `tone` gives a page a
-// band of its own (Riveting's dotted paper, the Burrow Bubble overview's pixel clouds).
+// band of its own (Riveting's dotted paper, the Burrow Bubble overview's pixel clouds). The "edge"
+// slot replaces the wave along the bottom (the Burrow Bubble microsite's BurrowBubbleEdge).
 interface Props {
   tone?: "riveting" | "sky";
 }
@@ -15,11 +16,13 @@ const { tone } = Astro.props;
     <div class="cta-copy"><slot /></div>
     <div class="band-page-art"><slot name="art" /></div>
   </div>
-  <svg class="cta-wave cta-wave-bottom" viewBox="-20 -28 1240 268" preserveAspectRatio="none" aria-hidden="true">
-    <path class="cta-wave-cap" d="M-60 66C40 8 160 8 260 66S480 124 580 66 800 8 900 66 1120 124 1220 66L1220 -28L-60 -28Z" />
-    <path transform="translate(28 36)" fill="#fff270" d="M-60 66C40 8 160 8 260 66S480 124 580 66 800 8 900 66 1120 124 1220 66L1220 128C1120 186 1000 186 900 128S680 70 580 128 360 186 260 128 40 70-60 128Z" />
-    <path fill="#d53f8c" stroke="#24121b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" d="M-60 66C40 8 160 8 260 66S480 124 580 66 800 8 900 66 1120 124 1220 66L1220 128C1120 186 1000 186 900 128S680 70 580 128 360 186 260 128 40 70-60 128Z" />
-  </svg>
+  <slot name="edge">
+    <svg class="cta-wave cta-wave-bottom" viewBox="-20 -28 1240 268" preserveAspectRatio="none" aria-hidden="true">
+      <path class="cta-wave-cap" d="M-60 66C40 8 160 8 260 66S480 124 580 66 800 8 900 66 1120 124 1220 66L1220 -28L-60 -28Z" />
+      <path transform="translate(28 36)" fill="#fff270" d="M-60 66C40 8 160 8 260 66S480 124 580 66 800 8 900 66 1120 124 1220 66L1220 128C1120 186 1000 186 900 128S680 70 580 128 360 186 260 128 40 70-60 128Z" />
+      <path fill="#d53f8c" stroke="#24121b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" d="M-60 66C40 8 160 8 260 66S480 124 580 66 800 8 900 66 1120 124 1220 66L1220 128C1120 186 1000 186 900 128S680 70 580 128 360 186 260 128 40 70-60 128Z" />
+    </svg>
+  </slot>
 </section>
 
 <style is:global>
