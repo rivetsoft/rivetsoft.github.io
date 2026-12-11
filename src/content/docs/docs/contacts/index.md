@@ -48,7 +48,7 @@ Address books and groups are in the sidebar. The list has search and a letter ju
 
 ## Not yet
 
-Rivet Cloud address books, and a history of when you were last in touch.
+Burrow Bubble address books, and a history of when you were last in touch.
 
 ## Get it
 

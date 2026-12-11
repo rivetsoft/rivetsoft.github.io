@@ -1,9 +1,9 @@
 ---
-import Cloud from "../../layouts/Cloud.astro";
+import BurrowBubble from "../../layouts/BurrowBubble.astro";
 import PageBand from "../../components/PageBand.astro";
 import Screenshot from "../../components/Screenshot.astro";
 import Throwback from "../../components/Throwback.astro";
-import { cloudShot } from "../../data/cloud-shots";
+import { cloudShot } from "../../data/burrow-bubble-shots";
 import { shotSizes } from "../../data/shots";
 import { url } from "../../paths";
 
@@ -12,7 +12,7 @@ const hero = cloudShot("blog/rivet-cloud-chat.jpg");
 const rows = [
   {
     shot: "screenshots/riveting-cloud-wide.png",
-    alt: "Riveting's Preferences on the Rivet Cloud page: paired with a server, Move My Rivets, and Claude signed in on the server",
+    alt: "Riveting's Preferences on the Burrow Bubble page: paired with a server, Move My Rivets, and Claude signed in on the server",
     title: "Move them once.",
     line: "Pair Riveting with your server, then Move My Rivets.",
     points: [
@@ -23,7 +23,7 @@ const rows = [
   },
   {
     shot: "blog/rivet-cloud-phone.jpg",
-    alt: "Rivet Cloud's web app on a phone, with a Rivet named Nova planning a trip",
+    alt: "Burrow Bubble's web app on a phone, with a Rivet named Nova planning a trip",
     phone: true,
     title: "Talk to them from your phone.",
     line: "Open your server on your phone and add it to the home screen.",
@@ -43,17 +43,17 @@ const facts = [
 ];
 ---
 
-<Cloud
-  title="Riveting on Rivet Cloud"
-  description="Run your Rivets on your own Rivet Cloud server, so they keep working while your laptop sleeps, and talk to them from your phone."
-  page="cloud/riveting/"
+<BurrowBubble
+  title="Riveting on Burrow Bubble"
+  description="Run your Rivets on your own Burrow Bubble server, so they keep working while your laptop sleeps, and talk to them from your phone."
+  page="burrow-bubble/riveting/"
 >
   <PageBand>
     <p class="app-kicker">
       <img src={url("riveting.svg")} width="40" height="40" alt="" />
       <span class="badge badge-soon">Coming soon</span>
     </p>
-    <h1>Riveting on Rivet Cloud</h1>
+    <h1>Riveting on Burrow Bubble</h1>
     <p class="band-page-lead">Your Rivets, awake while your laptop sleeps.</p>
     <p>
       Move your Rivets to your server and they live and run there: the same chats, rooms, board and
@@ -61,7 +61,7 @@ const facts = [
     </p>
     <div class="cta-actions">
       <a class="btn btn-primary" href={url("riveting/")}>About Riveting →</a>
-      <a class="btn btn-secondary" href={url("cloud/apps/")}>The Other Apps</a>
+      <a class="btn btn-secondary" href={url("burrow-bubble/apps/")}>The Other Apps</a>
     </div>
     <a slot="art" class="app-hero-shot" href={hero.src}>
       <Screenshot img={hero} alt="Riveting with a Rivet named Nova open, its details beside the chat, and Chat, Board, Memory and Files at the top of the sidebar" sizes={shotSizes.hero} eager />
@@ -119,9 +119,9 @@ const facts = [
       </p>
       <p class="app-download-more">
         <a href={url("riveting/")}>Riveting</a>
-        <a href={url("cloud/self-hosting/")}>Self-hosting</a>
-        <a href={url("cloud/privacy/")}>Privacy</a>
+        <a href={url("burrow-bubble/self-hosting/")}>Self-hosting</a>
+        <a href={url("burrow-bubble/privacy/")}>Privacy</a>
       </p>
     </div>
   </section>
-</Cloud>
+</BurrowBubble>

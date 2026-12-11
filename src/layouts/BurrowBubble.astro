@@ -1,11 +1,11 @@
 ---
-// A page of the Rivet Cloud microsite: the site's own header and footer, with the microsite's
+// A page of the Burrow Bubble microsite: the site's own header and footer, with the microsite's
 // menu under the header.
 import "../styles/cloud.css";
 import "../styles/cloud-pages.css";
 import Base from "./Base.astro";
 import HubNav from "../components/HubNav.astro";
-import { cloudPages, type CloudPage } from "../data/cloud";
+import { cloudPages, type CloudPage } from "../data/burrow-bubble";
 
 interface Props {
   title: string;
@@ -17,7 +17,8 @@ const { title, description, page } = Astro.props;
 ---
 
 <Base title={title} description={description} current="cloud">
-  <HubNav name="Rivet Cloud" icon="rivet-cloud.svg" tone="cloud" badge="Coming soon" pages={cloudPages} current={page} />
+  {/* TODO: the new icon id is "burrow-bubble"; swap it in when the new icon lands. */}
+  <HubNav name="Burrow Bubble" icon="rivet-cloud.svg" tone="cloud" badge="Coming soon" pages={cloudPages} current={page} />
   <slot />
   <script is:inline>
     // A "#" beside each section's heading, showing on hover or focus, so a section's link can be copied.

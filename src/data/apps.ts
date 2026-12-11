@@ -94,7 +94,7 @@ export interface AppEntry {
   comingSoon?: boolean;
   /**
    * A page of its own outside the app pages, under public paths such as riveting/ (Riveting's
-   * page belongs with Rivet Cloud). A coming soon app with one links there in the menus and lists,
+   * page belongs with Burrow Bubble). A coming soon app with one links there in the menus and lists,
    * still with no download or install line.
    */
   page?: string;

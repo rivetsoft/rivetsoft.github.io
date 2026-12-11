@@ -1,5 +1,5 @@
 ---
-title: Troubleshooting Rivet Cloud
+title: Troubleshooting Burrow Bubble
 description: What to do when a computer can't reach its server, you're locked out, the server moved, pairing stops working or integration keys won't open.
 ---
 
@@ -15,17 +15,19 @@ You see this when you try to change the server's address, or a computer keeps tr
 
 **Fix.** Forget the old server on the computer, then pair it again.
 
-1. In the app's Preferences, under **Rivet Cloud**, choose **Forget This Server…**. One app forgets it for every app on this computer. If your apps don't have that button yet, do it by hand in a terminal on the computer:
+1. In the app's Preferences, under **Burrow Bubble**, choose **Forget This Server…**. One app forgets it for every app on this computer. If your apps don't have that button yet, do it by hand in a terminal on the computer:
 
    ```sh
-   rm -f ~/.config/rivet-cloud/connection ~/.config/rivet-cloud/moved
-   secret-tool clear service rivet-cloud kind device-token \
+   rm -f ~/.config/burrow-bubble/connection ~/.config/burrow-bubble/moved
+   secret-tool clear service burrow-bubble kind device-token \
      server 'OLD_SERVER_ADDRESS'
    ```
 
    Replace `OLD_SERVER_ADDRESS` with the exact address the computer was paired with, such as `https://cloud.example.com`, with no slash at the end.
+
+   Apps from before the rename to Burrow Bubble keep it in `~/.config/rivet-cloud` and the keyring service `rivet-cloud`: use those names in the same commands.
 2. On a device that's paired with the server, open the server's address in a browser and go to **Preferences**, then **Devices**, then **Pair a Device**, then **Computer**. You get a code that works once, for 2 minutes.
-3. On the computer, open an app's Preferences and, under **Rivet Cloud**, enter the server's address, the code and a name for this computer.
+3. On the computer, open an app's Preferences and, under **Burrow Bubble**, enter the server's address, the code and a name for this computer.
 
 Forgetting removes only the pairing. The notes, bookmarks, calendars and settings on this computer stay where they are, and sync again once it's paired.
 
@@ -39,9 +41,9 @@ Rivets that ran on the server stay there, with their chats and memory. The copy 
 
 **Fix.** Make an owner pairing code on the server itself. It's printed in the terminal, works for 10 minutes and pairs a new computer as yours. Your other devices stay paired.
 
-- **Coolify:** open the resource, choose **Terminal**, and run `rivet-cloud reset-owner-pairing`.
-- **Docker:** `docker exec -it CONTAINER rivet-cloud reset-owner-pairing`, with the container's name in place of `CONTAINER`.
-- **Docker Compose:** `docker compose exec rivet-cloud rivet-cloud reset-owner-pairing`.
+- **Coolify:** open the resource, choose **Terminal**, and run `burrow-bubble reset-owner-pairing`.
+- **Docker:** `docker exec -it CONTAINER burrow-bubble reset-owner-pairing`, with the container's name in place of `CONTAINER`.
+- **Docker Compose:** `docker compose exec burrow-bubble burrow-bubble reset-owner-pairing`.
 
 Then open the server's address on the computer and enter the code under **Pair this device**.
 
@@ -49,7 +51,7 @@ Then open the server's address on the computer and enter the code under **Pair t
 
 **Why.** A server that moved is still the same server, with the same data, and it still knows your devices. A server at a new address with a fresh data folder is a different server, so it doesn't know them.
 
-**Fix.** If it's the same server, choose **Change Address…** under **Rivet Cloud** in an app's Preferences and enter the new address. The pairing moves with it, so nothing needs pairing again.
+**Fix.** If it's the same server, choose **Change Address…** under **Burrow Bubble** in an app's Preferences and enter the new address. The pairing moves with it, so nothing needs pairing again.
 
 If the new address is a fresh install with a new data volume, it's a different server: [forget the old one and pair again](#the-server-at-that-address-doesnt-know-this-computer). In Coolify, a resource you create again gets a new volume unless you attach the old `rivet-cloud-data` volume to it.
 
@@ -57,10 +59,10 @@ If the new address is a fresh install with a new data volume, it's a different s
 
 **Why.** Five wrong codes from one address stop pairing from that address for 15 minutes. Behind a reverse proxy, the server sees every visitor at the proxy's address unless it's told the proxy is there, so a few wrong codes from anyone lock out everyone.
 
-**Fix.** Set `RIVET_CLOUD_TRUSTED_PROXIES` to the number of proxies in front of the server. Coolify's `compose.yaml` sets it to 1. With a second proxy in front, such as Cloudflare, set it to 2 under **Environment Variables**. Leave it unset when nothing stands in front of the server, or a client could claim any address.
+**Fix.** Set `BURROW_BUBBLE_TRUSTED_PROXIES` to the number of proxies in front of the server. Coolify's `compose.yaml` sets it to 1. With a second proxy in front, such as Cloudflare, set it to 2 under **Environment Variables**. Leave it unset when nothing stands in front of the server, or a client could claim any address.
 
 ## "Integration keys are off", or the key changed
 
-**Why.** The server encrypts the keys your integrations use with `RIVET_CLOUD_SECRET_KEY`. If it isn't set, or is shorter than 16 characters, integrations that need a key can't be added. If it changes, the keys already saved can't be opened.
+**Why.** The server encrypts the keys your integrations use with `BURROW_BUBBLE_SECRET_KEY`. If it isn't set, or is shorter than 16 characters, integrations that need a key can't be added. If it changes, the keys already saved can't be opened.
 
-**Fix.** Set `RIVET_CLOUD_SECRET_KEY` to a long random string, keep it out of the data folder, and keep it the same across deploys. Coolify's `compose.yaml` makes one and keeps it with the resource, so a resource you create again gets a new one. If it changed, set it back to the key the integration keys were saved with. If you no longer have that key, open **Preferences**, then **Integrations**, choose **Forget Old Keys**, and add each key again.
+**Fix.** Set `BURROW_BUBBLE_SECRET_KEY` to a long random string, keep it out of the data folder, and keep it the same across deploys. Coolify's `compose.yaml` makes one and keeps it with the resource, so a resource you create again gets a new one. If it changed, set it back to the key the integration keys were saved with. If you no longer have that key, open **Preferences**, then **Integrations**, choose **Forget Old Keys**, and add each key again.

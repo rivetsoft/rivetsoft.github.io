@@ -15,6 +15,8 @@ cover: ../../assets/blog/rivet-cloud-riveting.jpg
 coverAlt: Riveting's Preferences on the Rivet Cloud page, paired with a self-hosted cloud server, with the Rivets ready to move there
 ---
 
+_Rivet Cloud is now called [Burrow Bubble](/burrow-bubble/)._
+
 Most clouds are a business built on holding your data. Rivet Cloud goes the other way. It's a self-hosted cloud you run on your own server, with your AI agents connected to it, and your data never reaches our servers, because we don't have any.
 
 This post is about where Rivet is heading, not a release. Rivet Cloud is early alpha, held back from release, and you can build it from source today. Here's what it is, what already works, and what comes next.
@@ -76,7 +78,7 @@ In this order:
 2. **Rivet computers.** A computer for your Rivets to work on, in a container on your server and later in a virtual machine. It stays off until you turn it on.
 3. **A first release**, so Rivet Cloud can be installed without building it from source.
 
-The [Rivet Cloud README](https://github.com/rivetsoft/apps/tree/main/apps/rivet-cloud) has the details of what's built and how it works.
+The [Rivet Cloud README](https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble) has the details of what's built and how it works.
 
 The end goal is simple to say: manage your Rivets and all of your desktop apps' data from your own private cloud, on as many devices as you want, with room for the people you'd host. Rivet, the mascot, has already claimed the spare room on the server.
 

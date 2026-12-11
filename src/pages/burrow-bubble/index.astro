@@ -1,9 +1,9 @@
 ---
-import Cloud from "../../layouts/Cloud.astro";
+import BurrowBubble from "../../layouts/BurrowBubble.astro";
 import PageBand from "../../components/PageBand.astro";
 import Throwback from "../../components/Throwback.astro";
-import { cloudReadme } from "../../data/cloud";
-import { cloudWorks } from "../../data/cloud-works";
+import { cloudReadme } from "../../data/burrow-bubble";
+import { cloudWorks } from "../../data/burrow-bubble-works";
 import { featureRequestFor } from "../../data/apps";
 import { url } from "../../paths";
 import aiArt from "../../assets/cloud/scene-ai.svg?raw";
@@ -14,31 +14,32 @@ const promises = [
   { icon: "globe", title: "Self-hosted", text: "Run it on a VPS, a box at home or a Coolify host. There's no account with us and nothing phones home." },
   { icon: "checkbox", title: "Only the apps you want", text: "Use it with only the apps you'd like. Nothing connects until you add a server, and each app's sync stays off until you turn it on." },
   { icon: "floppy", title: "Plain files", text: "Notes stay Markdown, calendars stay .ics and contacts .vcf, in the folders the desktop apps use. A backup is a copy of one folder." },
-  { icon: "smiley", title: "Room for friends", text: "Host it for your household or a few friends. Each person gets a Rivet Cloud of their own, kept apart from yours." },
+  { icon: "smiley", title: "Room for friends", text: "Host it for your household or a few friends. Each person gets a Burrow of their own, kept apart from yours." },
 ];
 ---
 
-<Cloud
-  title="Rivet Cloud"
-  description="Rivet Cloud is a self-hosted cloud for the Rivet apps and your Rivets. Your data stays on your server and never reaches ours. We don't have any."
-  page="cloud/"
+<BurrowBubble
+  title="Burrow Bubble"
+  description="Burrow Bubble is a self-hosted cloud for the Rivet apps and your Rivets. Your data stays on your server and never reaches ours. We don't have any."
+  page="burrow-bubble/"
 >
   <PageBand tone="sky">
     <p class="app-kicker">
+      {/* TODO: the new icon id is "burrow-bubble"; swap it in when the new icon lands. */}
       <img src={url("rivet-cloud.svg")} width="40" height="40" alt="" />
       <span class="badge badge-soon">Coming soon</span>
     </p>
-    <h1>Rivet Cloud</h1>
+    <h1>Burrow Bubble</h1>
     <p class="band-page-lead">Your own cloud, on your own server.</p>
     <p>
       A server for the Rivet apps and your Rivets that you run yourself. Your data never reaches our
       servers, because we don't have any.
     </p>
     <div class="cta-actions">
-      <a class="btn btn-primary" href={url("cloud/apps/")}>See the Apps →</a>
+      <a class="btn btn-primary" href={url("burrow-bubble/apps/")}>See the Apps →</a>
       <a class="cta-quiet" href={url("blog/rivet-cloud-self-hosted/")}>Read the post</a>
     </div>
-    <p class="cloud-early">Not released yet. Testers can set up the early build: <a href={url("cloud/self-hosting/")}>Self-hosting</a>.</p>
+    <p class="cloud-early">Not released yet. Testers can set up the early build: <a href={url("burrow-bubble/self-hosting/")}>Self-hosting</a>.</p>
     <div slot="art" class="cloud-hero-art">
       <img
         src={url("cloud/hero-house-door.png")}
@@ -73,7 +74,7 @@ const promises = [
       {
         cloudWorks.filter((work) => !work.worksWithOnly).map((work) => (
           <li>
-            <a class="cloud-card" href={url(`cloud/apps/#${work.id}`)}>
+            <a class="cloud-card" href={url(`burrow-bubble/apps/#${work.id}`)}>
               <img src={url(work.icon)} width="48" height="48" alt="" />
               <strong>{work.name}</strong>
               <span>{work.line}</span>
@@ -83,7 +84,7 @@ const promises = [
         ))
       }
     </ul>
-    <p class="cloud-more"><a class="btn btn-primary" href={url("cloud/apps/")}>See the Apps →</a></p>
+    <p class="cloud-more"><a class="btn btn-primary" href={url("burrow-bubble/apps/")}>See the Apps →</a></p>
   </section>
 
   <section class="band app-modes cloud-section" id="web-and-phone" aria-labelledby="web-title">
@@ -91,13 +92,13 @@ const promises = [
       <div>
         <h2 id="web-title">In your browser, or on your phone.</h2>
         <p>
-          Your server's address opens Rivet Cloud's web app: your Rivets, the board, notes, calendar and
+          Your server's address opens your Burrow's web app: your Rivets, the board, notes, calendar and
           bookmarks. Add it to your phone's home screen and it opens full screen, with notifications sent
           by your own server.
         </p>
-        <p><a href={url("cloud/apps/#web")}>The web app and the phone →</a></p>
+        <p><a href={url("burrow-bubble/apps/#web")}>The web app and the phone →</a></p>
       </div>
-      <div class="cloud-split-art" role="img" aria-label="A cream 90s computer and an old candybar phone, both showing Rivet Cloud's web app, with the blue cloud between them." set:html={retroArt} />
+      <div class="cloud-split-art" role="img" aria-label="A cream 90s computer and an old candybar phone, both showing Burrow Bubble's web app, with the blue cloud between them." set:html={retroArt} />
     </div>
   </section>
   </div>
@@ -116,12 +117,12 @@ const promises = [
         </p>
         <p class="cloud-warzone-turn">Kidding.</p>
         <p>
-          We don't host your Rivet Cloud, and our apps don't collect a thing. Your Rivets run on Claude,
+          We don't host your Burrow, and our apps don't collect a thing. Your Rivets run on Claude,
           Codex or Grok with your own account. AI sees only what you ask, its own memories notebook, and
           what you choose to share: no other vault, calendar or bookmark group is open to it until you
           turn it on. Everything else stays on your server.
         </p>
-        <p><a href={url("cloud/privacy/")}>What goes where →</a></p>
+        <p><a href={url("burrow-bubble/privacy/")}>What goes where →</a></p>
       </div>
     </div>
   </section>
@@ -132,17 +133,17 @@ const promises = [
       <div class="cloud-soon-text">
         <h2 id="status-title">Under construction.</h2>
         <p class="app-band-lead">
-          Rivet Cloud isn't released yet. Next comes a computer on the server for your Rivets, then a
+          Burrow Bubble isn't released yet. Next comes a computer on the server for your Rivets, then a
           first release. No dates.
         </p>
         <p class="app-download-more">
-          <a href={url("blog/rivet-cloud-self-hosted/")}>Where Rivet Cloud is going</a>
-          <a href={cloudReadme}>Rivet Cloud on GitHub</a>
-          <a href={featureRequestFor({ name: "Rivet Cloud" })}>Request a Feature</a>
+          <a href={url("blog/rivet-cloud-self-hosted/")}>Where Burrow Bubble is going</a>
+          <a href={cloudReadme}>Burrow Bubble on GitHub</a>
+          <a href={featureRequestFor({ name: "Burrow Bubble" })}>Request a Feature</a>
         </p>
         <p class="app-download-small">
           Want to try it early? The edge image and the steps are in the docs:
-          <a href={url("docs/cloud/self-hosting/")}>Set up Rivet Cloud</a>.
+          <a href={url("docs/burrow-bubble/self-hosting/")}>Set up Burrow Bubble</a>.
         </p>
       </div>
     </div>
@@ -167,4 +168,4 @@ const promises = [
       });
     })();
   </script>
-</Cloud>
+</BurrowBubble>

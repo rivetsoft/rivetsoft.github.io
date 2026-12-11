@@ -1,4 +1,4 @@
-/** What each Rivet app gains with Rivet Cloud, read from the apps' READMEs and changelogs. The
+/** What each Rivet app gains with Burrow Bubble, read from the apps' READMEs and changelogs. The
  *  overview's cards and the Apps page both read this list; `soon` marks what isn't on main yet. */
 export interface CloudWork {
   id: string;
@@ -22,6 +22,6 @@ export const cloudWorks: CloudWork[] = [
   { id: "riveting", name: "Riveting", short: "Riveting", icon: "riveting.svg", line: "Your Rivets keep working while your laptop sleeps." },
   { id: "web", name: "Web and phone", short: "Web and phone", icon: "cloud/icons/phone.svg", line: "Rivets, notes, calendar and bookmarks in a browser." },
   { id: "agents", name: "AI agents", short: "AI agents", icon: "cloud/icons/agents.svg", line: "Let Claude, ChatGPT and others into your notes, one by one." },
-  { id: "people", name: "People", short: "People", icon: "cloud/icons/people.svg", line: "Teammates on your server, each with a Rivet Cloud of their own.", worksWithOnly: true },
+  { id: "people", name: "People", short: "People", icon: "cloud/icons/people.svg", line: "Teammates on your server, each with a Burrow of their own.", worksWithOnly: true },
   { id: "integrations", name: "Integrations", short: "Integrations", icon: "cloud/icons/integrations.svg", line: "Services your Rivets can reach, from one library.", soon: true },
 ];

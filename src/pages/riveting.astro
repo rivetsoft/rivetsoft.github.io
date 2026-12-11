@@ -1,15 +1,15 @@
 ---
 // Riveting's page: the app on your own computer, told by its Rivets. The drawn Rivets
 // (src/rivets/art.ts, through Rivet.astro) stand beside every section, live in the drawn scenes
-// and mark the points, each in a pose for what the section says. Rivet Cloud is one short
-// section near the end; its own page is cloud/riveting/.
+// and mark the points, each in a pose for what the section says. Burrow Bubble is one short
+// section near the end; its own page is burrow-bubble/riveting/.
 import "../styles/cloud.css";
 import "../styles/rivets.css";
 import Base from "../layouts/Base.astro";
 import PageBand from "../components/PageBand.astro";
 import Rivet from "../components/Rivet.astro";
 import { featureRequestFor } from "../data/apps";
-import { rivetingReadme } from "../data/cloud";
+import { rivetingReadme } from "../data/burrow-bubble";
 import { url } from "../paths";
 import type { RivetColor, RivetPose } from "../rivets/art";
 import { sceneSvg, type SceneName } from "../rivets/scenes";
@@ -118,13 +118,13 @@ const plans: { name: string; price: string; per: string; color: RivetColor; pose
     cta: { label: "Build It from Source", href: rivetingReadme },
   },
   {
-    name: "Rivet Cloud",
+    name: "Burrow Bubble",
     price: "$0",
     per: "on a server you provide",
     color: "blue",
     pose: "wave",
     points: ["Your Rivets keep working while your laptop sleeps", "Check on them from your phone, like a responsible adult", "We don't host it and we don't want your data. We have enough problems"],
-    cta: { label: "Riveting on Rivet Cloud", href: url("cloud/riveting/") },
+    cta: { label: "Riveting on Burrow Bubble", href: url("burrow-bubble/riveting/") },
   },
   {
     name: "Your AI",
@@ -252,9 +252,9 @@ const plans: { name: string; price: string; per: string; color: RivetColor; pose
       <li class="show-row rv-flip">
         <figure class="rv-scene-wrap" set:html={sceneSvg("phone")} />
         <div class="show-copy">
-          <h2 class="app-row-title" id="cloud-title">From your phone, on Rivet Cloud.</h2>
-          <span class="card-summary">Riveting needs no server. If you run your own Rivet Cloud, move your Rivets there and they keep working while your laptop sleeps.</span>
-          <p class="rv-more"><a href={url("cloud/riveting/")}>Riveting on Rivet Cloud →</a></p>
+          <h2 class="app-row-title" id="cloud-title">From your phone, on Burrow Bubble.</h2>
+          <span class="card-summary">Riveting needs no server. If you run your own Burrow Bubble, move your Rivets there and they keep working while your laptop sleeps.</span>
+          <p class="rv-more"><a href={url("burrow-bubble/riveting/")}>Riveting on Burrow Bubble →</a></p>
         </div>
       </li>
     </ul>
@@ -381,7 +381,7 @@ const plans: { name: string; price: string; per: string; color: RivetColor; pose
       color-mix(in srgb, var(--accent) 7%, var(--bg));
   }
 
-  /* The words sit on a plain panel, as on the Rivet Cloud pages, so the shapes never run under them. */
+  /* The words sit on a plain panel, as on the Burrow Bubble pages, so the shapes never run under them. */
   .rv-rows .show-copy {
     position: relative;
     padding: clamp(1.1rem, 2.5vw, 1.75rem);

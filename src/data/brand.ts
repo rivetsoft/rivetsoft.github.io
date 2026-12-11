@@ -59,7 +59,7 @@ export const usage = [
   "Don't recolor, rotate or stretch it, slant the word (Retro included), space out its letters, set it on a plate, drop the ring or add glows, gradients or effects. Never retype the name in another font.",
   "On a dark background, use the dark versions.",
   "Use Rivet the mascot as drawn, without changing his face or colors. He is never tinted.",
-  "Rivet the mascot is for everything else. The Rivets, with round caps and glasses, appear only for Riveting, Rivet Cloud and AI. Never swap them.",
+  "Rivet the mascot is for everything else. The Rivets, with round caps and glasses, appear only for Riveting, Burrow Bubble and AI. Never swap them.",
   "Show screenshots as they are. Cropping is fine; changing what an app shows isn't.",
 ] as const;
 
@@ -114,13 +114,14 @@ export const links = [
   { name: "RSS", url: "/rss.xml", label: "rivetsoft.github.io/rss.xml" },
 ] as const;
 
-/** Every app's icon, by name, held apps too, with Rivet Cloud's. SVGs in public/. */
+/** Every app's icon, by name, held apps too, with Burrow Bubble's. SVGs in public/. */
 export const brandIcons = [
   ...allApps.flatMap((app) => {
     const svg = app.icon ?? app.homeIcon;
     return svg ? [{ name: app.name, svg }] : [];
   }),
-  { name: "Rivet Cloud", svg: "rivet-cloud.svg" },
+  // TODO: the new icon id is "burrow-bubble"; swap it in when the new icon lands.
+  { name: "Burrow Bubble", svg: "rivet-cloud.svg" },
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 /** The PNG copy of a logo, mascot picture or icon, written by npm run brand:png. */

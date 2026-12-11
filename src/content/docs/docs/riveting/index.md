@@ -61,11 +61,11 @@ A Rivet can have a computer of its own: a Linux container through Podman or Dock
 
 Preferences, Integrations is a library of services your Rivets can reach, such as GitHub, Stripe and Hugging Face, plus any MCP server at an address. Pick one, then paste its key or sign in in your browser. Keys go in your keyring, and Riveting asks before a Rivet changes something.
 
-## Rivet Cloud
+## Burrow Bubble
 
-Preferences, Rivet Cloud pairs Riveting with your own [Rivet Cloud](/docs/cloud/) server and moves your Rivets there, so they keep working while this computer sleeps. Rivet Cloud's web app reaches them from a phone.
+Preferences, Burrow Bubble pairs Riveting with your own [Burrow Bubble](/docs/burrow-bubble/) server and moves your Rivets there, so they keep working while this computer sleeps. Your Burrow's web app reaches them from a phone.
 
-![Riveting's Preferences on the Rivet Cloud page, paired with a server, with Move My Rivets](../../../../assets/screenshots/riveting-cloud-wide.png)
+![Riveting's Preferences on the Burrow Bubble page, paired with a server, with Move My Rivets](../../../../assets/screenshots/riveting-cloud-wide.png)
 
 ## From a terminal
 
@@ -74,7 +74,7 @@ riveting say --to Nova "What's on the board today?"
 riveting say --room Launch "Who has the release notes?"
 ```
 
-`riveting say` sends a message and prints the answers and the board. `--server ADDRESS` sends it to your Rivet Cloud server's Rivets.
+`riveting say` sends a message and prints the answers and the board. `--server ADDRESS` sends it to your Burrow's Rivets.
 
 ## Keys
 
