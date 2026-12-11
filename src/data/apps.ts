@@ -243,7 +243,7 @@ export const allApps: AppEntry[] = [
     cardShot: "icons-wide.png",
     icon: "rivet-files.svg",
     readme: "apps/rivet-files/README.md",
-    summary: "The file manager your friends will want. Find any folder in a few keystrokes, preview files without opening them, and undo anything.",
+    summary: "The file manager your friends will want. Find any folder in a few keystrokes, preview files without opening them, and undo almost anything.",
   },
   {
     slug: "ftp",
