@@ -618,7 +618,7 @@ utilities/rivet-dev install reader`,
     applicationCategory: "CommunicationApplication",
     readme: "apps/riveting/README.md",
     summary:
-      "Riveting is a chat with each of your Rivets, the AI helpers that answer through your own Claude, Codex or Grok.",
+      "Riveting is a chat with each of your Rivets, the AI helpers that answer through your own Claude, Codex, Grok or OpenCode.",
   },
   {
     slug: "greeter",

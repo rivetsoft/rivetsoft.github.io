@@ -63,6 +63,6 @@ If the new address is a fresh install with a new data volume, it's a different s
 
 ## "Integration keys are off", or the key changed
 
-**Why.** The server encrypts the keys your integrations use with `BURROW_BUBBLE_SECRET_KEY`. If it isn't set, or is shorter than 16 characters, integrations that need a key can't be added. If it changes, the keys already saved can't be opened.
+**Why.** The server encrypts the keys and sign-ins it keeps (integrations, a Boat key, OpenRouter keys, the Composio key, calendar accounts) with `BURROW_BUBBLE_SECRET_KEY`. If it isn't set, or is shorter than 16 characters, integrations that need a key can't be added. If it changes, the keys already saved can't be opened.
 
 **Fix.** Set `BURROW_BUBBLE_SECRET_KEY` to a long random string, keep it out of the data folder, and keep it the same across deploys. Coolify's `compose.yaml` makes one and keeps it with the resource, so a resource you create again gets a new one. If it changed, set it back to the key the integration keys were saved with. If you no longer have that key, open **Preferences**, then **Integrations**, choose **Forget Old Keys**, and add each key again.
