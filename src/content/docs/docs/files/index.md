@@ -3,7 +3,7 @@ title: Rivet Files
 description: How to get around, work with files, add your own actions, and the keys in Rivet Files.
 ---
 
-Rivet Files is a file manager in the same family as Dolphin, Nemo, Thunar, and Caja. It is a Rust and egui app, with no GTK or Qt. It also runs on its own, and the shell can use it as the Open and Save picker.
+Rivet Files is the file manager your friends will want: find any folder in a few keystrokes, preview files without opening them, and undo almost anything. It runs on its own, and the shell can use it as the Open and Save picker. It is a Rust and egui app, with no GTK or Qt, in the same family as Dolphin, Nemo, Thunar, and Caja.
 
 The current downloads are on the [Files page](/files/). [Installing](#installing), below, has what each one needs.
 
