@@ -169,7 +169,7 @@ export const allApps: AppEntry[] = [
     ],
     template: "softcore",
     name: "Softcore",
-    line: "Open way too many windows. They all fit.",
+    line: "Open way too many windows. Keep scrolling.",
     tagPrefixes: ["softcore-v"],
     program: "softcore",
     nav: true,

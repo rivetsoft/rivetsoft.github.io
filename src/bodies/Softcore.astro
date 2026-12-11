@@ -22,14 +22,14 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
 
 <AppPage
   slug="softcore"
-  lead="Open way too many windows. They all fit."
-  text="Your windows sit in columns on a strip that runs off both sides of the screen, and you scroll through them, side to side or up and down. None of them get squeezed. Workspaces for each display, tabs, floating windows, and an overview for when you lose track of them all."
+  lead="Open way too many windows. Keep scrolling."
+  text="Your windows sit in columns on a strip that runs off both sides of the screen, and you scroll through them, side to side or up and down. Workspaces for each display, tabs, floating windows, and an overview for when you lose track of them all."
   hero={await pic(strip, "Softcore with Rivet Files, Rivet Terminal over Rivet Notes, and Rivet Edit in three columns, the outer two cut off by the edges of the screen")}
   rows={[
     {
       pic: await pic(tabs, "A column in Softcore shown as tabs, with a strip across its top"),
       title: "Zip across the plane",
-      line: "Fit all the windows you want to scroll through",
+      line: "As many windows as you want, on one strip.",
       points: [
         { icon: "die", text: "Workspaces are assigned per display" },
         { icon: "cassette", text: "Supports tab stacked windows" },
