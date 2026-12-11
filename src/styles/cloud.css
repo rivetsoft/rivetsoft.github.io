@@ -553,35 +553,14 @@ a.cloud-card:hover {
   margin-top: 0.5rem;
 }
 
-/* The overview's heading is Burrow Bubble's Retro lockup, on a plate in the theme's ground with the
-   site's ink outline and hard shadow, so its colors sit on what they're drawn for. */
-.band-page .cta-copy h1.bb-hero-lockup {
-  display: inline-block;
-  max-width: 100%;
-  box-sizing: border-box;
-  padding: 0.75rem 1.1rem;
-  border: 2px solid #24121b;
-  border-radius: 1rem;
-  box-shadow: 4px 4px 0 #24121b;
-  background: var(--bb-ground);
-  text-shadow: none;
-  line-height: 0;
+/* The overview's heading: the name, with Burrow Bubble's mark beside it at the heading's height. */
+.band-page .cta-copy h1.bb-hero-title {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
 }
-.bb-hero-lockup img {
+.bb-hero-title .bb-hero-mark {
   width: auto;
-  max-width: 100%;
-  height: 64px;
-}
-:root[data-theme="dark"] .band-page .cta-copy h1.bb-hero-lockup {
-  background: var(--bb-dark);
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .band-page .cta-copy h1.bb-hero-lockup {
-    background: var(--bb-dark);
-  }
-}
-@media (min-width: 800px) {
-  .bb-hero-lockup img {
-    height: 80px;
-  }
+  height: 1.1em;
+  flex: none;
 }
