@@ -50,7 +50,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "rivetctl";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "rivetctl";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -513,9 +513,9 @@ export const allApps: AppEntry[] = [
   {
     slug: "longshot",
     category: "media",
-    comingSoon: true,
+    template: "longshot",
     name: "Rivet Long Shot",
-    line: "A picture viewer that steps through the folder in Rivet Files' order.",
+    line: "Open one picture, then arrow through the whole folder.",
     icon: "rivet-longshot.svg",
     homePoints: [
       { icon: "eye", text: "Zoom with the wheel, a pinch or a double-click" },
@@ -524,13 +524,21 @@ export const allApps: AppEntry[] = [
     ],
     homeShots: [
       { file: "screenshots/rivet-longshot-wide.png", alt: "Rivet Long Shot with a photo of a lake and its camera details" },
+      { file: "screenshots/rivet-longshot-zoom-wide.png", alt: "Rivet Long Shot zoomed to 100% on a photo of a coast at dusk" },
+      { file: "screenshots/rivet-longshot-turn-wide.png", alt: "Rivet Long Shot with a picture turned, offering to save it" },
     ],
     tagPrefixes: ["rivet-longshot-v"],
     nav: false,
     applicationCategory: "MultimediaApplication",
+    cardShot: "rivet-longshot-wide.png",
+    cardAlt: "Rivet Long Shot with a photo of a lake and its camera details",
+    cardCaption: "Rivet Long Shot with a photo and its camera details.",
     readme: "apps/rivet-longshot/README.md",
     summary:
-      "A picture viewer: open a picture and step through its folder in Rivet Files' order, with zoom, turning, slideshows, camera details and animations.",
+      "A picture viewer: open one picture, then arrow through the whole folder in Rivet Files' order. Zoom with the wheel, a pinch or a double-click, turn a JPEG without losing a pixel, and play slideshows and animations.",
+    source: `cargo build --release -p rivet-longshot
+./target/release/rivet-longshot ~/Pictures
+./target/release/rivet-longshot --install-desktop-entry`,
   },
   {
     slug: "reader",
@@ -710,7 +718,7 @@ export const allApps: AppEntry[] = [
     homePoints: [
       { icon: "globe", text: "Your browser's home page, in your desktop's colors" },
       { icon: "floppy", text: "Groups of links in one plain file" },
-      { icon: "cd", text: "Imports any browser's bookmarks" },
+      { icon: "cd", text: "Imports the bookmarks file any browser exports" },
     ],
     homeShots: [{ file: "screenshots/rivet-bookmarks-wide.png", alt: "Rivet Bookmarks with links in four groups" }],
     tagPrefixes: ["rivet-bookmarks-v"],
