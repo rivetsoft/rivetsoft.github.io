@@ -50,7 +50,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "greeter" | "rivetctl";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "greeter" | "rivetctl";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -543,7 +543,7 @@ export const allApps: AppEntry[] = [
   {
     slug: "reader",
     category: "files",
-    comingSoon: true,
+    template: "reader",
     name: "Rivet Reader",
     line: "A reader for PDFs, comic books and pictures.",
     icon: "rivet-reader.svg",
@@ -560,9 +560,15 @@ export const allApps: AppEntry[] = [
     tagPrefixes: ["rivet-reader-v"],
     nav: false,
     applicationCategory: "UtilitiesApplication",
+    cardShot: "rivet-reader-wide.png",
+    cardAlt: "Rivet Reader reading a field guide, with the page thumbnails beside it",
+    cardCaption: "Rivet Reader with a field guide open.",
     readme: "apps/rivet-reader/README.md",
     summary:
-      "A document reader for PDFs, comic books and pictures, continuous or a page at a time, with thumbnails, the outline, search, links, dark pages and the last page you read in each file.",
+      "A document reader that opens every PDF and comic on the page you left it at: one long scroll or a page at a time, with thumbnails, the outline, search, links and dark pages.",
+    source: `cargo build --release -p rivet-reader
+utilities/rivet-dev pdfium
+./target/release/rivet-reader --install-desktop-entry`,
   },
   {
     slug: "cinema",
