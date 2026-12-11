@@ -1,5 +1,6 @@
 ---
 import BurrowBubble from "../../layouts/BurrowBubble.astro";
+import BurrowBubbleEdge from "../../components/BurrowBubbleEdge.astro";
 import PageBand from "../../components/PageBand.astro";
 import Screenshot from "../../components/Screenshot.astro";
 import Throwback from "../../components/Throwback.astro";
@@ -66,6 +67,7 @@ const facts = [
     <a slot="art" class="app-hero-shot" href={hero.src}>
       <Screenshot img={hero} alt="Riveting with a Rivet named Nova open, its details beside the chat, and Chat, Board, Memory and Files at the top of the sidebar" sizes={shotSizes.hero} eager />
     </a>
+    <BurrowBubbleEdge slot="edge" />
   </PageBand>
 
   <section class="band band-apps app-rows" id="rivets" aria-label="Your Rivets on your server">

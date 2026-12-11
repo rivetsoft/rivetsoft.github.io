@@ -1,6 +1,7 @@
 ---
 import BurrowBubbleMark from "../../components/BurrowBubbleMark.astro";
 import BurrowBubble from "../../layouts/BurrowBubble.astro";
+import BurrowBubbleEdge from "../../components/BurrowBubbleEdge.astro";
 import PageBand from "../../components/PageBand.astro";
 import { url } from "../../paths";
 import emptyArt from "../../assets/cloud/scene-empty.svg?raw";
@@ -73,6 +74,7 @@ const terms = [
     <p class="band-page-lead">Your data never sees our servers. We don't have any.</p>
     <p>Burrow Bubble is yours to run. Here's what stays on your server, and the few things that leave it.</p>
     <div slot="art" role="img" aria-label="Rivet, the mascot, shining a flashlight from a doorway into a dim room, where the beam finds a row of empty server racks with loose cables hanging off them." set:html={emptyArt} />
+    <BurrowBubbleEdge slot="edge" />
   </PageBand>
 
   <section class="band app-modes cloud-section" id="what-goes-where" aria-labelledby="where-title">

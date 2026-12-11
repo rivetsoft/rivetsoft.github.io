@@ -2,7 +2,8 @@
    BurrowBubble layout wraps its menu bar and pages in [data-product="burrow-bubble"], so the site's
    tokens take Sheen's values there and nowhere else: the site's header and footer keep Rivetsoft's
    colors, and so do the bot Rivets, whose colors are fixed in their art. Pink text is Press on light
-   and Soft orchid on dark; Orchid is only for fills, shapes and large type. */
+   and Soft orchid on dark; Orchid is only for fills, shapes and large type. Hard shadows are Night
+   plum ink on light and Deep on dark, where cards are Deep raised in a 2 px ink frame so they read. */
 [data-product="burrow-bubble"] {
   --bg: var(--bb-light);
   --bg-raised: rgba(252, 250, 255, 0.86);
@@ -38,8 +39,8 @@
   --chip: rgba(180, 164, 240, 0.22);
   --code: rgba(196, 74, 156, 0.2);
   --select: #3a2d63;
-  --shadow-hard: #000;
-  --throwback-shadow: rgba(0, 0, 0, 0.55);
+  --shadow-hard: var(--bb-dark);
+  --throwback-shadow: var(--bb-dark);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) [data-product="burrow-bubble"] {
@@ -55,17 +56,20 @@
     --chip: rgba(180, 164, 240, 0.22);
     --code: rgba(196, 74, 156, 0.2);
     --select: #3a2d63;
-    --shadow-hard: #000;
-    --throwback-shadow: rgba(0, 0, 0, 0.55);
+    --shadow-hard: var(--bb-dark);
+    --throwback-shadow: var(--bb-dark);
   }
 }
 
 /* The menu bar under the header: Sheen's lavender, with the current page in ink and Orchid. */
 [data-product="burrow-bubble"] .hub-nav-cloud {
   --hub-bg: var(--bb-accent);
-  --hub-mark: var(--bb-primary);
+  --hub-mark: var(--bb-ink);
   border-color: var(--bb-ink);
   color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .hub-nav-cloud .hub-nav-soon {
+  box-shadow: 1px 1px 0 var(--bb-ink);
 }
 [data-product="burrow-bubble"] .hub-nav-cloud.is-stuck {
   background: var(--bb-ground);
@@ -93,9 +97,9 @@
 }
 
 /* Each page's top band: the night sky, the heading in Soft orchid, links in Pearl and Soft orchid,
-   and the wave under it in lavender and Orchid. */
+   and BurrowBubbleEdge under it in place of the wave. */
 [data-product="burrow-bubble"] .band-page {
-  --shadow-hard: #000;
+  --shadow-hard: var(--bb-ink);
   --page-band-sky: linear-gradient(var(--bb-sky-top), var(--bb-sky-bottom));
   color: var(--bb-light);
 }
@@ -106,7 +110,7 @@
 }
 [data-product="burrow-bubble"] .band-page .cta-copy h1 {
   color: var(--bb-soft);
-  text-shadow: 4px 4px 0 #000;
+  text-shadow: 4px 4px 0 var(--bb-ink);
 }
 [data-product="burrow-bubble"] .band-page .cta-copy p {
   color: var(--bb-light);
@@ -118,16 +122,9 @@
 [data-product="burrow-bubble"] .band-page .cta-quiet {
   color: var(--bb-light);
 }
-[data-product="burrow-bubble"] .cta-wave path:nth-of-type(2) {
-  fill: var(--bb-accent);
-}
-[data-product="burrow-bubble"] .cta-wave path:nth-of-type(3) {
-  fill: var(--bb-primary);
-  stroke: var(--bb-ink);
-}
 [data-product="burrow-bubble"] .band-page .cloud-icons a {
   border-color: var(--bb-ink);
-  box-shadow: 4px 4px 0 #000;
+  box-shadow: 4px 4px 0 var(--bb-ink);
   background: var(--bb-ground);
   color: var(--bb-ink);
 }
@@ -170,13 +167,21 @@
   color: var(--bb-press);
 }
 
-/* Cards: the ink frame with an Orchid shadow. */
+/* Cards: the ink frame with an ink shadow, and on dark Deep raised inside the frame. */
 [data-product="burrow-bubble"] .cloud-card {
-  border-color: var(--bb-ink);
-  box-shadow: 5px 5px 0 var(--bb-primary);
+  border: 2px solid var(--bb-ink);
+  box-shadow: 5px 5px 0 var(--shadow-hard);
 }
 [data-product="burrow-bubble"] a.cloud-card:hover {
-  box-shadow: 7px 7px 0 var(--bb-primary);
+  box-shadow: 7px 7px 0 var(--shadow-hard);
+}
+:root[data-theme="dark"] [data-product="burrow-bubble"] .cloud-card {
+  background: var(--bb-dark-raised);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-product="burrow-bubble"] .cloud-card {
+    background: var(--bb-dark-raised);
+  }
 }
 [data-product="burrow-bubble"] .cloud-card .badge {
   color: var(--bb-ink);

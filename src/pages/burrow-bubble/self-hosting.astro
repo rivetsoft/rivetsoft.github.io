@@ -1,6 +1,7 @@
 ---
 import BurrowBubbleMark from "../../components/BurrowBubbleMark.astro";
 import BurrowBubble from "../../layouts/BurrowBubble.astro";
+import BurrowBubbleEdge from "../../components/BurrowBubbleEdge.astro";
 import PageBand from "../../components/PageBand.astro";
 import Screenshot from "../../components/Screenshot.astro";
 import Throwback from "../../components/Throwback.astro";
@@ -51,6 +52,7 @@ const people = [
       from one build to the next, and it comes with no promise of support.
     </p>
     <div slot="art" role="img" aria-label="Rivet, the mascot, leaning on his server, with a pink cloud parked over it." set:html={serverArt} />
+    <BurrowBubbleEdge slot="edge" />
   </PageBand>
 
   <section class="band app-modes cloud-section cloud-dots" id="what-it-needs" aria-labelledby="needs-title">
