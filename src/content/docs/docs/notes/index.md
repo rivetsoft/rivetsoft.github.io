@@ -183,7 +183,7 @@ The program is a portable x86_64 build, linked against glibc 2.31. The window ne
 
 ### From source
 
-Rust 1.88 or newer. From the top of the repository, this builds a release, puts it in `~/.local/bin` and adds the launcher entry:
+It needs Rust 1.88 or newer. From the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps), this builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install notes

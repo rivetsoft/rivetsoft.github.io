@@ -106,7 +106,7 @@ Accepting invitations and PGP.
 
 ## Get it
 
-Rivet Mail is in early alpha and isn't released yet. Build it from a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps): this builds a release, puts the program in `~/.local/bin`, adds it to the app launcher and makes it the app for email links.
+Rivet Mail is in early alpha and isn't released yet. To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin`, adds it to the app launcher and makes it the app for email links:
 
 ```sh
 utilities/rivet-dev install mail

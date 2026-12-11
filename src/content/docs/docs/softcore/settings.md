@@ -100,7 +100,7 @@ border_angle=135
 
 `border_active_to` is for the focused window and `border_inactive_to` for the others. `border_angle` is in degrees: 0 upwards, 90 to the right, 180 downwards. The first color of each is still Rivet's unless the settings name one, so a gradient can start from the accent of the day.
 
-When the desktop's style is Retro (`style=retro` in `~/.config/rivet/look`, which Rivet Shell's Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline round the border, a hard shadow down and to the right in place of the soft one, and Retro's corners unless `radius` names another. `retro_outline=false` leaves the outline off and keeps the rest.
+When the desktop's style is Retro (`style=retro` in `~/.config/rivet/look`, which Rivet Shell's Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline around the border, a hard shadow down and to the right in place of the soft one, and Retro's corners unless `radius` names another. `retro_outline=false` leaves the outline off and keeps the rest.
 
 ## Motion
 
