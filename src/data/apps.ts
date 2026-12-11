@@ -632,7 +632,7 @@ export const allApps: AppEntry[] = [
       { file: "screenshots/rivet-greeter-error-wide.png", alt: "Rivet Greeter after a wrong password, with the field outlined in red" },
     ],
     summary:
-      "A login screen in the wallpaper and colors you chose last, with Rivet Shell's lock screen as its face. Pick the desktop to start at the end of the password field, and it remembers.",
+      "A login screen in the wallpaper and colors you chose last, with Rivet Shell's lock screen as its face. The end of the password field names the desktop to start. Change it, and it remembers.",
   },
   {
     slug: "rivetctl",
