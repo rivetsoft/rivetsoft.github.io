@@ -11,7 +11,7 @@ It runs on the same engine as Rivet Manager: the same releases, channels, kept v
 
 ## Get it
 
-Rivet Manager installs it: it's under System. Once you have it, `rivetctl install rivetctl` keeps it up to date, even while it's running. Or take the AppImage or the archive from the [rivetctl page](/rivetctl/); the archive's `install.sh` puts `rivetctl` in `~/.local/bin`.
+Rivet Manager installs it: find rivetctl under Get more apps. Once you have it, `rivetctl install rivetctl` keeps it up to date, even while it's running. Or take the AppImage or the archive from the [rivetctl page](/rivetctl/); the archive's `install.sh` puts `rivetctl` in `~/.local/bin`.
 
 ## The full-screen list
 

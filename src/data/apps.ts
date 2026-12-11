@@ -779,7 +779,7 @@ export function programFor(app: { slug: string; program?: string; renamedFrom?: 
 
 /** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
  *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
-const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell", "rivetctl"];
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell", "reader", "longshot", "rivetctl"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
 
 /** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */

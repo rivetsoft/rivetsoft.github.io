@@ -11,18 +11,25 @@ It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Ma
 
 ## The apps
 
-Every Rivet app has a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Updates, Installed, Get More Apps and Coming Soon. Its badge says Stable or Alpha, from the release.
+Every Rivet app has a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Updates, Installed, Get more apps and Coming soon; Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.
 
-- **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password.
+- **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password, except when it adds Softcore to the login screen.
 - **Update All** installs every update in turn.
 - **Remove** (in the card's menu) takes the program, its launcher entry and its icon. Its settings and your documents stay.
 - **What's New** (in the card's menu) shows the release notes.
+- **Keep This Version** (in the card's menu) holds an app where it is, and **Allow Updates** lets it move on again.
 
 An app released after your copy of Rivet Manager shows up too, so nothing waits for Rivet Manager to learn its name.
 
 ### Apps installed another way
 
 An app installed by Flatpak, Rivet's pacman repository, a distribution package or a build in `/usr/local/bin` is shown with its version and where it came from, but never updated or removed here. Update it the way you installed it.
+
+## The other views
+
+- **Doctor** lists what the installed apps need from the system and don't have here, such as a library or a tool, with the command that installs it.
+- **Burrow Bubble** pairs this computer with your own [Burrow Bubble](/docs/burrow-bubble/) server, and shows each installed app that syncs with its switches, its last sync and what AI may read.
+- **Settings** has pages for Updates, Appearance, Where apps go, AI Tools (what AI assistants may do with the Rivet apps) and About.
 
 ## Which versions
 
@@ -47,7 +54,7 @@ One app is worked on by one Rivet Manager at a time, so the window, the tray and
 
 ## The tray
 
-The tray icon starts when you sign in. It looks for new versions then and every few hours, shows a dot when there are some, and sends a notification once. Click it to open the window. Its menu has Check for Updates and Install Updates.
+The tray icon starts when you sign in. It looks for new versions then and every few hours, shows a dot when there are some, and sends a notification once. Click it to open the window. Its menu has Open Rivet Manager, Check for Updates, Install the Update (or Install N Updates) and Quit.
 
 It works in Rivet Shell's panel and in any tray that speaks StatusNotifierItem, such as KDE's and waybar's. In Settings you can turn it off, turn off the notification, and choose how often it looks: every 3, 6 or 12 hours, every day, or only when you sign in.
 
@@ -58,7 +65,7 @@ It works in Rivet Shell's panel and in any tray that speaks StatusNotifierItem, 
 - **Not enough space, or the folder isn't yours to change.** Free some space, or fix the owner of `~/.local/bin`, and try again. Nothing was downloaded.
 - **The installer failed.** The version you had is put back, and the message ends with the installer's last line of output.
 - **GitHub's limit on checks is used up.** Without a token, GitHub answers 60 requests an hour from one address, and the message says when you can check again. To raise the limit to 5,000, set `GITHUB_TOKEN` to any GitHub token; it needs no scopes.
-- **"Another Rivet Manager is installing it".** Wait for the other one (the tray, the window or a terminal) to finish, then try again.
+- **"Another Rivet Manager is installing or removing it right now".** Wait for the other one (the tray, the window or a terminal) to finish, then try again.
 
 ## From a terminal
 
@@ -70,6 +77,8 @@ rivet-manager check          # look for updates (exit status 2 when there are so
 rivet-manager install notes edit
 rivet-manager update         # install every update
 rivet-manager remove ftp
+rivet-manager remove-welcome # remove a Rivet Welcome still here from before the rename
+rivet-manager --install-desktop-entry
 ```
 
 It needs `curl`, `tar` and `sha256sum`, which nearly every Linux system has.
