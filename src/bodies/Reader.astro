@@ -1,0 +1,66 @@
+---
+import AppPage from "../components/AppPage.astro";
+import { repoUrl } from "../data/apps";
+import { shotPic } from "../data/pics";
+import { url } from "../paths";
+import art from "../assets/mascot/reader.svg?raw";
+---
+
+<AppPage
+  slug="reader"
+  lead="Every PDF and comic opens on the page you left it at."
+  text="Read a long document as one scroll of pages or a comic a page at a time. Thumbnails, the outline and search get you where you're going, and dark pages turn white pages dark for reading at night."
+  hero={shotPic("rivet-reader-wide.png", "Rivet Reader reading a field guide, with the page thumbnails beside it")}
+  rows={[
+    {
+      pic: shotPic("rivet-reader-find-wide.png", "Rivet Reader finding a word in a field guide, with the outline beside the page"),
+      title: "Find your way around.",
+      line: "The sidebar shows where you are, and search shows every match.",
+      points: [
+        { icon: "eye", text: "Thumbnails of every page, and the document's outline, with the section you're in marked" },
+        { icon: "burst", text: "Find lights up every match on the pages, and Enter goes to the next" },
+        { icon: "globe", text: "Links go to their page, and Alt+Left comes back. Links to websites open in the browser" },
+        { icon: "bolt", text: "Quick Actions: every command, every section and any page number, from Ctrl+Shift+P" },
+      ],
+    },
+    {
+      pic: shotPic("rivet-reader-comic-wide.png", "Rivet Reader showing a comic a page at a time, with its pages down the side"),
+      title: "Comics, a page at a time.",
+      line: "Or any document, in one long scroll.",
+      points: [
+        { icon: "cd", text: "cbz comics, and cbr and cb7 when the computer has unrar or 7z, and single pictures" },
+        { icon: "die", text: "Fit Width, Fit Page or any zoom from 10 to 800 %, held still under the pointer" },
+        { icon: "cassette", text: "Rotate a quarter turn at a time" },
+      ],
+    },
+    {
+      pic: shotPic("rivet-reader-dark-wide.png", "Rivet Reader with dark pages: a field guide's page on colors and wallpaper"),
+      title: "Dark pages.",
+      line: "Light text on dark, in your desktop's colors.",
+      points: [
+        { icon: "yinyang", text: "Follows the desktop's light or dark choice, or stays on or off" },
+        { icon: "lavalamp", text: "Colored text keeps its color, and pictures stay as they are" },
+      ],
+    },
+  ]}
+  facts={{
+    title: "It keeps your place.",
+    lead: "Close a file halfway through, and it opens there next time.",
+    items: [
+      { icon: "hourglass", title: "Where you left off", text: "The page, zoom, view and rotation of each file, for the last 1,000 files you opened." },
+      { icon: "cursor", title: "Select and copy", text: "Drag over text, double-click a word or triple-click a line, and copy it with Ctrl+C." },
+      { icon: "floppy", title: "Print", text: "Print a PDF through the desktop's print dialog." },
+      { icon: "smiley", title: "One of the family", text: "Rivet's colors, fonts, menus and Preferences, Modern or Retro. Built in Rust and egui, with no GTK or Qt." },
+    ],
+  }}
+  download={{
+    lead: "x86_64 builds for Ubuntu 22.04, Debian 12 and newer, with PDFium, the PDF engine it uses, inside. They install for your user, with no root.",
+    links: [
+      { href: url("docs/getting-started/install/"), label: "Install guide" },
+      { href: url("docs/reader/"), label: "Keys, settings and building from source" },
+      { href: `${repoUrl}/blob/main/apps/rivet-reader/CHANGELOG.md`, label: "Changelog" },
+    ],
+  }}
+  art={art}
+  artLabel="Rivet, the mascot, peeking over an open book with a bookmark in it."
+/>
