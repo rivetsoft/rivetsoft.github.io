@@ -3117,65 +3117,6 @@ a.home-shelf-app:hover img {
   pointer-events: none;
 }
 
-/* Pixel Rivet behind the wave at the bottom of the band. He is drawn under the wave (which is
-   one layer up), so rising shows him over its top edge and sinking hides him behind it. The
-   moves go in steps, like an old game's. */
-.cta-rivet {
-  position: absolute;
-  left: 50%;
-  bottom: clamp(1.4rem, 3.4vw, 2.6rem);
-  z-index: 1;
-  width: clamp(4.5rem, 8vw, 7rem);
-  margin-left: calc(clamp(4.5rem, 8vw, 7rem) / -2);
-  pointer-events: none;
-  animation: rivet-rise 9s steps(7) infinite;
-}
-
-.cta-rivet svg {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.cta-rivet .pixel-lids {
-  animation: rivet-pixel-blink 2.7s steps(1) infinite;
-}
-
-/* On a narrow screen the windows fill the middle, so he comes up to their left. */
-@media (max-width: 799px) {
-  .cta-rivet {
-    left: 20%;
-  }
-}
-
-@keyframes rivet-rise {
-  0%,
-  10% { transform: translateY(105%); }
-  20% { transform: translateY(0); }
-  38% { transform: translateY(12%); }
-  54% { transform: translateY(0); }
-  66% { transform: translateY(12%); }
-  78%,
-  100% { transform: translateY(105%); }
-}
-
-/* Shut for about a tenth of a second, twice in each 2.7 s. */
-@keyframes rivet-pixel-blink {
-  0% { opacity: 0; }
-  40% { opacity: 1; }
-  45% { opacity: 0; }
-  52% { opacity: 1; }
-  57% { opacity: 0; }
-  100% { opacity: 0; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cta-rivet,
-  .cta-rivet .pixel-lids {
-    animation: none;
-  }
-}
-
 .cta-layout {
   position: relative;
   display: grid;
@@ -4020,6 +3961,14 @@ picture {
   height: auto;
   margin-inline: auto;
   overflow: visible;
+}
+
+/* An app with no scene of its own: its icon, at twice the 128 px grid it's drawn on. */
+.app-download-icon img {
+  display: block;
+  width: min(100%, 256px);
+  height: auto;
+  margin-inline: auto;
 }
 
 @media (min-width: 900px) {

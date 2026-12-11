@@ -40,8 +40,6 @@ const description = "A whole Linux desktop in Rust and egui: one look, one set o
 const lede =
   "Nifty apps and tools for Linux. Like a dope file manager, note-taking, FTP client, code editor, terminal, calendar and color picker, all in your wallpaper's colors. On top of that we got rad tools for a desktop shell, compositor and adding squiglies to your screenshots, plus one app that installs the lot. How badass is that!?!? Not only that, but we use robots to do our bidding — under the guise of human direction.";
 
-// Rivet in pixels, for the grid floor of the last band.
-import pixelArt from "../assets/mascot/rivet-pixel.svg?raw";
 // Rivet on his island, for the Rivet Manager band.
 import Throwback from "../components/Throwback.astro";
 // Rivet in the maker's note, owning up to how it was all made.
@@ -433,9 +431,6 @@ import islandArt from "../assets/mascot/island.svg?raw";
         <line x1="0" y1="330" x2="1200" y2="330" />
       </g>
     </svg>
-    {/* Rivet, pulled into the computer: he rises from behind the wave at the bottom of the band,
-        blinks, and sinks back. */}
-    <div class="cta-rivet" aria-hidden="true" set:html={pixelArt} />
     <div class="cta-layout">
       <div class="cta-copy">
         <h2 id="cta-title">Get Ready for a Riveting Experience Like Never Before!</h2>

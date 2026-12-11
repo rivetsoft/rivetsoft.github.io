@@ -532,9 +532,12 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
     box-shadow: none;
   }
 
+  /* The pixel art is shown at twice the 34 by 39 px it's drawn at, never stretched to fill. */
   .as-pixel {
     image-rendering: pixelated;
-    width: 40% !important;
+    width: 68px !important;
+    height: 78px !important;
+    max-width: none !important;
   }
 
   .as-get {
