@@ -718,7 +718,7 @@ export const allApps: AppEntry[] = [
     homePoints: [
       { icon: "globe", text: "Your browser's home page, in your desktop's colors" },
       { icon: "floppy", text: "Groups of links in one plain file" },
-      { icon: "cd", text: "Imports any browser's bookmarks" },
+      { icon: "cd", text: "Imports the bookmarks file any browser exports" },
     ],
     homeShots: [{ file: "screenshots/rivet-bookmarks-wide.png", alt: "Rivet Bookmarks with links in four groups" }],
     tagPrefixes: ["rivet-bookmarks-v"],

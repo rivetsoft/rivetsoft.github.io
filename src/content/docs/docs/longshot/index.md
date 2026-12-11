@@ -5,7 +5,7 @@ description: A picture viewer that steps through a folder in Rivet Files' order,
 
 Rivet Long Shot opens a picture and steps through the rest of its folder, in the order Rivet Files shows it.
 
-Rivet Long Shot is an alpha: its releases are pre-releases. See [Get it](#get-it).
+Rivet Long Shot is an alpha: its releases are pre-releases. There's no cropping or editing yet, and GIF, SVG, HEIC, AVIF, JPEG XL and camera raw pictures turn for viewing only. See [Get it](#get-it).
 
 ![Rivet Long Shot with a photo of a lake and its camera details](../../../../assets/screenshots/rivet-longshot-wide.png)
 
