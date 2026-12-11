@@ -433,22 +433,16 @@ main.column:has(.band) {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  perspective: 1200px;
-  transform-style: preserve-3d;
 }
 
 .hero-layer {
   position: absolute;
-  transform: translate3d(var(--nx, 0px), var(--ny, 0px), var(--nz, 0px)) rotateX(var(--rx)) rotateY(var(--ry));
-  transform-origin: 50% 55%;
+  transform: translate(var(--nx, 0px), var(--ny, 0px));
   will-change: transform;
 }
 
 .hero-layer-back {
   inset: -2%;
-  --rx: 3.5deg;
-  --ry: -6deg;
-  --nz: 0px;
 }
 
 .hero-layer-front {
@@ -456,9 +450,6 @@ main.column:has(.band) {
   left: 28%;
   top: 13%;
   z-index: 1;
-  --rx: 5.5deg;
-  --ry: -8deg;
-  --nz: 70px;
 }
 
 .hero-layer img {
@@ -3344,7 +3335,6 @@ a.home-shelf-app:hover img {
 
 .show-shot-link {
   display: block;
-  perspective: 1400px;
 }
 
 .show-copy .card-name {
@@ -3359,15 +3349,8 @@ a.home-shelf-app:hover img {
   border-radius: var(--radius-shot);
   background: var(--code);
   box-shadow: var(--shadow);
-  transform: translateY(var(--lift, 0px)) rotateX(calc(var(--tilt, 0) * 4deg))
-    rotateY(calc(var(--tilt, 0) * var(--lean, 9deg)));
+  transform: translateY(var(--lift, 0px));
   transition: transform 180ms ease;
-}
-
-/* Each window leans toward its own text, as the hero's do, and the page's script sets --tilt
-   from how far it is from the middle of the screen, so it straightens as it scrolls into place. */
-.show-row:nth-child(even) .show-shot {
-  --lean: -9deg;
 }
 
 .show-shot-link:hover .show-shot {
@@ -3375,7 +3358,7 @@ a.home-shelf-app:hover img {
 }
 
 /* The apps' windows are the same dark plum as the page, so on dark they get a soft pink glow
-   to stand off it. No hairline edge: tilted, a one-pixel line breaks up. */
+   to stand off it. */
 :root[data-theme="dark"] .show-shot {
   box-shadow: 0 24px 70px -20px rgba(213, 63, 140, 0.55);
 }
@@ -3545,15 +3528,14 @@ html.motion .reveal.is-in {
 }
 
 /* No motion on a phone or for anyone who asks for less of it: nothing moves with the scroll or
-   the pointer. The windows keep their resting lean or lie flat, and what animates in place (the
-   accent ring, the colors, hovers and taps) stays. */
+   the pointer. What animates in place (the accent ring, the colors, hovers and taps) stays. */
 @media (max-width: 799px), (prefers-reduced-motion: reduce) {
   .show-shot {
     transform: translateY(var(--lift, 0px));
   }
 
   .hero-layer {
-    transform: translateZ(var(--nz, 0px)) rotateX(var(--rx)) rotateY(var(--ry));
+    transform: none;
     will-change: auto;
   }
 
@@ -3716,7 +3698,6 @@ picture {
   max-width: none;
   border: 3px solid #24121b;
   box-shadow: 12px 12px 0 #24121b;
-  transform: rotate(1.2deg);
 }
 
 /* On a phone the picture reaches the edge of the screen, so it leaves room for its shadow. */
