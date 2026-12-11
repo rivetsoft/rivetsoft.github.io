@@ -16,7 +16,8 @@ Download the Rivet Manager AppImage, make it executable, and run it. Rivet Manag
 ## Pieces
 
 - **Rivet Shell** is the Wayland desktop: panel, dock, launcher, widgets, wallpaper.
-- **Rivet Manager** installs and updates the shell and the apps from GitHub releases.
-- **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, and **Calendar** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal.
+- **Softcore** is the compositor: windows in columns on a strip you scroll through. Rivet Shell runs on it, or on niri, Hyprland or Sway.
+- **Rivet Manager** installs and updates the shell and the apps from GitHub releases, and **rivetctl** does the same in the terminal.
+- **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader** and **Long Shot** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal.
 
-More coming soon.
+[Every app](/apps/) has its own page, with the ones still coming.

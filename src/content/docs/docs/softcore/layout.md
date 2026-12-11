@@ -8,7 +8,7 @@ Windows sit in columns on a strip. The strip runs off both sides of the screen a
 ## Columns
 
 - `Mod+R` goes through the column widths in `column_widths`. `Mod+Minus` and `Mod+Equal` change the width by a tenth.
-- `Mod+F` makes the column as wide as the screen. `Mod+C` centres it.
+- `Mod+F` makes the column as wide as the screen. `Mod+C` centers it.
 - `Mod+[` and `Mod+]` take a window into the column on that side, or out into a column of its own.
 - `Mod+Shift+Minus` and `Mod+Shift+Equal` make a window shorter or taller. It sits in the middle of the height. `Mod+Ctrl+R` gives it all the height back.
 - `default_width` is the width a new column starts at.
@@ -104,7 +104,7 @@ The bindings all go on working, so windows can be moved between workspaces with 
 
 ## Moving a window with the pointer
 
-Mod and the left button picks a window up out of its column. It is drawn small by the pointer, and a mark in the accent colour shows where it would go:
+Mod and the left button picks a window up out of its column. It is drawn small by the pointer, and a mark in the accent color shows where it would go:
 
 - A bar between two columns, for a column of its own there.
 - The upper or lower half of a window, for a place above or below it in that window's column. That adds a tab to a tabbed one.

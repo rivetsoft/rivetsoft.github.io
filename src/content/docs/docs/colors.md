@@ -65,7 +65,7 @@ With qt6ct installed, Rivet Shell writes a color scheme from the colors above to
 
 ## Accents
 
-Style and Accent has nine accents: Blue, Green, Teal, Purple, Pink, Yellow, Orange, Red, Grey. Style is Follow System, Light, or Dark.
+Style and Accent has nine accents: Blue, Green, Teal, Purple, Pink, Yellow, Orange, Red, Gray. Style is Follow System, Light, or Dark.
 
 ## Presets
 
