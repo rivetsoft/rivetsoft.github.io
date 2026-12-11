@@ -34,4 +34,4 @@ On the next start the app shows the report once and says so. From there you can 
 
 ## The website
 
-This website is separate from the apps. It counts visits with Umami, which Rivetsoft runs itself. It sets no cookies and keeps no personal data.
+This website is separate from the apps, and it counts visits with a counter we host ourselves, as [its privacy page](/privacy/) explains.

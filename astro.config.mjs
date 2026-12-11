@@ -33,7 +33,7 @@ function codeTheme(name) {
 }
 
 export default defineConfig({
-  site: "https://rivetsoft.github.io",
+  site: "https://rivetsoft.org",
   base: "/",
   trailingSlash: "always",
   redirects: {
@@ -91,7 +91,8 @@ export default defineConfig({
             defer: true,
             src: "https://analytics.stevenswebhosting.com/script.js",
             "data-website-id": "6e7cbc54-64b7-4cc5-9304-d5c2dc7a08a0",
-            "data-domains": "rivetsoft.github.io",
+            "data-domains": "rivetsoft.org",
+            "data-do-not-track": "true",
           },
         },
       ],

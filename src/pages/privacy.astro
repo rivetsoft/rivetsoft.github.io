@@ -1,0 +1,82 @@
+---
+// What this website records: the visit counter, the host, what stays in the browser and what isn't
+// here. The apps' privacy is in the docs (/docs/privacy/) and Burrow Bubble's on its own page.
+import Base from "../layouts/Base.astro";
+import { url } from "../paths";
+import { breadcrumb, siteRoot } from "../seo";
+
+const description = "What this website records when you visit: a visit counter with no cookies, and not much else.";
+---
+
+<Base
+  title="Privacy"
+  description={description}
+  current="privacy"
+  jsonLd={[
+    breadcrumb([
+      { name: "Rivetsoft", url: siteRoot },
+      { name: "Privacy", url: `${siteRoot}privacy/` },
+    ]),
+  ]}
+>
+  <article class="post">
+    <h1>We count visits. That's about it.</h1>
+    <p>
+      This page is about this website. The apps are a different story, and a shorter one: they send us nothing. <a href={url("docs/privacy/")}>Privacy in the apps</a> has the details, and Burrow Bubble has <a href={url("burrow-bubble/privacy/")}>its own page</a>.
+    </p>
+    <p>Last changed: <time datetime="2026-12-11">December 11, 2026</time>.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>No cookies. Not one.</li>
+      <li>No accounts, no sign-up, no newsletter, no ads.</li>
+      <li>No videos, fonts or widgets pulled in from other companies.</li>
+      <li>A visit counter we host ourselves.</li>
+      <li>GitHub hosts the pages, so GitHub sees the request.</li>
+    </ul>
+
+    <h2>The visit counter</h2>
+    <p>
+      We count visits with <a href="https://umami.is/">Umami</a>, an open source counter, on a server we run ourselves (analytics.stevenswebhosting.com). It's there so we know which pages get read and whether anyone found the download button.
+    </p>
+    <p>When you open a page, your browser sends the counter:</p>
+    <ul>
+      <li>the page's address and title, including anything after a <code>?</code>, such as the filters you pick on the Releases page</li>
+      <li>the page you came from, if your browser says</li>
+      <li>your screen's size and your browser's language</li>
+    </ul>
+    <p>
+      Like any web server, ours also sees your IP address and what browser you use while it answers. Umami uses those to work out a country, a browser, an operating system and a kind of device, and to tell one visit from another for a while. It doesn't keep the IP address.
+    </p>
+    <p>It sets no cookies and stores nothing in your browser. We can't tell who you are, and we haven't tried.</p>
+    <p><strong>To opt out,</strong> turn on Do Not Track in your browser and the counter stays quiet. Blocking it in an ad blocker works too.</p>
+
+    <h2>The host</h2>
+    <p>
+      The pages are served by GitHub Pages. GitHub keeps its own logs of requests, IP addresses included, for security. That part is GitHub's, and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> covers it.
+    </p>
+    <p>Downloads come from GitHub Releases, so GitHub sees those too.</p>
+
+    <h2>What stays in your browser</h2>
+    <p>Two small things, kept in your browser's local storage and never sent to us:</p>
+    <ul>
+      <li>light or dark, once you've picked one</li>
+      <li>which download tab you chose last</li>
+    </ul>
+    <p>Clear the site's data in your browser and they're gone.</p>
+
+    <h2>What isn't here</h2>
+    <ul>
+      <li><strong>Embeds.</strong> No YouTube players, no social widgets. The links to GitHub, Mastodon, X and YouTube are plain links: nothing loads from them until you click, and then you're on their site with their rules.</li>
+      <li><strong>Outside fonts and scripts.</strong> The fonts and pictures come from this site. The only script from another address is the counter above.</li>
+      <li><strong>Forms.</strong> The search and filter boxes work inside the page. Docs search runs in your browser, and what you type isn't sent anywhere.</li>
+      <li><strong>Calls to GitHub from your browser.</strong> The release lists are fetched when we build the site, not when you read it.</li>
+    </ul>
+
+    <h2>If you write to us</h2>
+    <p>Mail to <a href="mailto:hello@rivetsoft.org">hello@rivetsoft.org</a> gives us your address and whatever you wrote. We use it to answer you. That's the whole plan.</p>
+
+    <h2>Changes</h2>
+    <p>If what the site records changes, this page changes first and the date at the top moves. Questions go to <a href="mailto:hello@rivetsoft.org">hello@rivetsoft.org</a>.</p>
+  </article>
+</Base>

@@ -10,7 +10,7 @@ export async function GET(context) {
   return rss({
     title: "Rivetsoft",
     description: "Notes from Rivetsoft: progress, releases, guides and comparisons for the Rivet Linux desktop and its apps.",
-    site: "https://rivetsoft.github.io",
+    site: "https://rivetsoft.org",
     items: posts.map((post) => ({
       title: post.data.title,
       description: post.data.description,

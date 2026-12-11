@@ -17,7 +17,7 @@ export const screenshotList = [
 const readme = `Rivetsoft assets
 ================
 
-From https://rivetsoft.github.io/assets/
+From https://rivetsoft.org/assets/
 
 logo/          The logo (light and dark), the mark and the site mark, as SVG and PNG.
 masters/       Every logo master: the mark in six versions (svg/, png/ at 16 to 512 px, and
@@ -38,7 +38,7 @@ Using them
 ${usage.map((line) => `  ${line}`).join("\n")}
 
 Links
-${links.map((link) => `  ${link.name}: ${link.url.startsWith("/") ? `https://rivetsoft.github.io${link.url}` : link.url}`).join("\n")}
+${links.map((link) => `  ${link.name}: ${link.url.startsWith("/") ? `https://rivetsoft.org${link.url}` : link.url}`).join("\n")}
 `;
 
 export function brandFiles(): { name: string; data: Uint8Array }[] {
