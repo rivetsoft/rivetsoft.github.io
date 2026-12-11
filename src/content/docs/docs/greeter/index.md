@@ -5,7 +5,7 @@ description: A login screen in the wallpaper and colors you chose last, with Riv
 
 Rivet Greeter is a login screen for greetd. It has the same clock, picture, password field and power buttons as Rivet Shell's lock screen, over the wallpaper and in the colors each person chose last.
 
-Rivet Greeter is an alpha: its releases are pre-releases. There's no keyboard layout switch yet, sign-ins that ask for a second code after the password don't work, and Rivet Manager and rivetctl don't install it. See [Setting it up](#setting-it-up).
+Rivet Greeter is an alpha: its releases are pre-releases. Not there yet: a keyboard layout switch, sign-ins that ask for a second code after the password, accounts that aren't on this computer's own list, such as network logins, and installing it from Rivet Manager or rivetctl. See [Setting it up](#setting-it-up).
 
 ![Rivet Greeter: the time, Sam Rivers and the password field over a blurred wallpaper](../../../../assets/screenshots/rivet-greeter-wide.png)
 
