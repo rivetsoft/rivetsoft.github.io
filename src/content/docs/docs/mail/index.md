@@ -104,11 +104,10 @@ Rich text in the composer, accepting invitations and PGP.
 
 ## Get it
 
-Rivet Mail is in early alpha and isn't released yet. Build it from source:
+Rivet Mail is in early alpha and isn't released yet. Build it from a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps): this builds a release, puts the program in `~/.local/bin`, adds it to the app launcher and makes it the app for email links.
 
 ```sh
-cargo build --release -p rivet-mail
-./target/release/rivet-mail --install-desktop-entry
+utilities/rivet-dev install mail
 ```
 
 A build without Rivet's Google and Microsoft client IDs, which aren't in the repository, asks for your own the first time you add one of those accounts. More is in the [Mail README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-mail/README.md).

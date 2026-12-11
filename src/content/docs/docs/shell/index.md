@@ -3,40 +3,94 @@ title: Rivet Shell
 description: A Wayland desktop shell with a panel, dock, launcher, and wallpaper.
 ---
 
-Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), quick settings, notifications, an on-screen display, a dock, a launcher, widgets, and the wallpaper.
+Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), quick settings, notifications, an on-screen display, a dock, a launcher, widgets, the HUD, a lock screen, and the wallpaper.
 
 ![Rivet Shell: the panel, widgets and dock over a wallpaper](../../../../assets/screenshots/shell-wide.jpg)
 
 The launcher also evaluates a sum. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.
 
-It talks to the compositor with the layer-shell protocol. That covers niri, Hyprland, Sway, river, labwc, Wayfire, and COSMIC. GNOME is not one of them.
+It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire, and COSMIC. GNOME is not one of them. Under Softcore, `spawn=rivet-shell` in its settings starts the shell, and its default keys already open the launcher and the rest.
+
+## Get it
+
+Rivet Shell is an alpha: its releases are pre-releases. Install it with Rivet Manager or `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivet's repository](/docs/getting-started/install/). [Shell or standalone](/docs/getting-started/on-your-own/) has the line that starts it with your compositor.
+
+To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts it in `~/.local/bin` with the plugins that come with it, and adds Rivet Shell Settings to the app launcher:
+
+```sh
+utilities/rivet-dev install shell
+```
+
+A build run from the `target` folder doesn't add a launcher entry or a service.
 
 ## Commands
 
 ```sh
-rivet-shell
-rivet-shell settings
-rivet-shell msg launcher
-rivet-shell msg control-center
-rivet-shell msg clipboard
-rivet-shell msg volume up
-rivet-shell msg wallpaper next
-rivet-shell msg quit
+rivet-shell                        # start it in this Wayland session
+rivet-shell settings               # the Settings window
+rivet-shell colors PICTURE         # the desktop's colors from a picture, with matugen
+rivet-shell palette                # the built-in palettes; palette NAME uses one, palette none stops
+rivet-shell plugin list            # also available, install NAME, remove NAME
+rivet-shell ai                     # AI plan usage, as the panel's AI item reads it
+rivet-shell lock                   # lock the screen; lock --preview shows it without locking
+rivet-shell greeter                # the login screen for greetd (see Rivet Greeter)
 rivet-shell --install-desktop-entry
+rivet-shell --install-service      # start it with your session; --remove-service takes it out
 ```
 
-`volume` also takes `down` and `mute`. `wallpaper` also takes `random`, `previous`, and a path. `clipboard` opens the [clipboard history](/docs/shell/clipboard/).
+`rivet-shell msg COMMAND` tells the running shell what to do. Bind keys to the ones you use: Softcore's default keys already use several.
 
-Settings live in `~/.config/rivet-shell/settings`. Open the window with `rivet-shell settings`.
+| Command | What it does |
+| --- | --- |
+| `launcher` | Opens or closes the launcher |
+| `hud`, `hud edit` | Opens or closes the HUD, or arranges it |
+| `widgets edit` | Arranges the desktop's widgets |
+| `control-center` | Quick settings |
+| `notifications` | The notifications |
+| `calendar`, `power`, `network`, `bluetooth`, `sound`, `media`, `weather`, `ai` | Opens or closes that popup |
+| `app-menu` | The App Menu item's first menu, with the keyboard in it |
+| `clipboard` | The [clipboard history](/docs/shell/clipboard/); `clipboard N` copies the Nth copy again, `clipboard clear` clears the ones not pinned |
+| `volume up`, `down`, `mute`, or a number | The volume |
+| `mic mute` | Mutes or unmutes the microphone |
+| `brightness up`, `down`, or a number | The screen's brightness |
+| `media play-pause`, `next`, `previous`, `raise` | The player in Now Playing; `raise` brings its window forward |
+| `dnd`, `night-light`, `keep-awake` | Turns that on or off |
+| `subpanel NAME` | Opens or closes that sub panel; add `open`, `close` or `stay` |
+| `wallpaper next`, `previous`, `random`, or a picture's path | The wallpaper, from the wallpaper folder |
+| `lock`, `unlock` | Locks or unlocks the screen |
+| `settings` | The Settings window |
+| `reload` | Reads the settings file again |
+| `quit` | Stops the shell |
 
-If a tool is missing, that control simply does not show. The list includes `wpctl`, `brightnessctl`, `nmcli`, `bluetoothctl`, `playerctl`, `powerprofilesctl`, `gammastep`, `hyprsunset`, `wlsunset`, `loginctl`, and `systemctl`.
+## Lock screen and idle
+
+As the computer sits untouched, the shell dims the screen, locks it, turns the screens off and suspends, each after its own time in Settings, Idle & Lock. Out of the box that's 4 minutes to dim, 5 to lock and 10 to turn the screens off; suspend is off. An app keeping the screen awake, Keep Awake, or music or a video playing holds them off.
+
+It also locks before the computer sleeps, and on `loginctl lock-session` or `rivet-shell msg lock`. The lock screen checks your password with PAM. On the Idle & Lock page you choose its layout, whether it shows the date, your picture and name, the battery and what's playing, how much it darkens the wallpaper, and a message such as who to call if the computer is found. Try It (or `rivet-shell lock --preview`) shows it without locking anything.
+
+To use another locker, choose Lock with, Another Program and give its command (hyprlock or swaylock is filled in when it's installed). Rivet Greeter shows the same lock screen at login.
+
+## Style
+
+Settings, Appearance, Style picks Modern or Retro for the shell and every Rivet app. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. The choice is kept in `~/.config/rivet/look` (`style=retro`, and `retro=loud` for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. [Desktop colors](/docs/colors/) covers the colors.
+
+## Files
+
+| Path | What |
+| --- | --- |
+| `~/.config/rivet-shell/settings` | Every setting, as `key=value` lines. Settings writes it, and the shell reads it again when it changes |
+| `~/.config/rivet/look` | The desktop's style, Modern or Retro |
+| `~/.config/rivet-shell/ai.env` | Keys for the AI item's providers |
+| `~/.local/state/rivet-shell/crash.log` | What went wrong, when the shell stopped |
+
+## What it needs
+
+If a tool is missing, that control simply does not show. The list includes `wpctl`, `pactl` (the Sound popup and page), `brightnessctl`, `nmcli`, `bluetoothctl`, `powerprofilesctl`, `gammastep`, `hyprsunset`, `wlsunset`, `loginctl`, and `systemctl`. Music and video need only a player that speaks MPRIS.
 
 ## Plugins
 
-A plugin adds an item to a panel and entries to the launcher. Notes, FTP, Edit and Disk Space come with the shell, and other people can share theirs. [Plugins and hooks](/docs/shell/plugins/) covers installing one, writing one, and running your own commands on the shell's events.
+A plugin adds an item to a panel and entries to the launcher. Notes, FTP, Edit, Calendar, Color, Mail, Bookmarks, Contacts, Recap, 1Password and Disk Space come with the shell; turn each one on in Settings, Plugins. Other people can share theirs. [Plugins and hooks](/docs/shell/plugins/) covers installing one, writing one, and running your own commands on the shell's events.
 
 The shell sits still when you do: while nothing on screen changes, it uses no CPU and no GPU. It paints with Rivet's own software renderer (`rivet_kit::soft`) into shared memory, and paints again only when something moves: the clock each minute, a status, a hover.
 
-There is no GitHub release yet. Build it from the [Shell README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-shell/README.md). Startup snippets for niri, Hyprland, and Sway are there too.
-
-More coming soon.
+Panels, the launcher, widgets, the HUD and colors for other apps don't have pages of their own yet. The [Shell README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-shell/README.md) and its [changelog](https://github.com/rivetsoft/apps/blob/main/apps/rivet-shell/CHANGELOG.md) have the full list.

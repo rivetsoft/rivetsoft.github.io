@@ -59,7 +59,8 @@ playerctl -p rivet_cinema status
 | Compositor | Rule |
 | --- | --- |
 | Softcore | `rule.pip=app-id=rivet-cinema-pip floating` |
-| Hyprland | `windowrulev2 = float, class:^(rivet-cinema-pip)$` and `windowrulev2 = pin, class:^(rivet-cinema-pip)$` |
+| Hyprland 0.57 and later | In `hyprland.lua`: `hl.window_rule({ match = { class = "^(rivet-cinema-pip)$" }, float = true, pin = true })` |
+| Hyprland 0.53 to 0.56 | In `hyprland.conf`: `windowrule = match:class ^(rivet-cinema-pip)$, float on, pin on` |
 | niri | `window-rule { match app-id="^rivet-cinema-pip$"; open-floating true; }` |
 | Sway | `for_window [app_id="rivet-cinema-pip"] floating enable, sticky enable` |
 
@@ -108,11 +109,10 @@ Streams and web addresses, a saved queue between runs, an equalizer, and a menu 
 
 ## Get it
 
-Rivet Cinema isn't released yet. Rivet Manager and rivetctl install its nightly builds on the Edge channel, or build it from source:
+Rivet Cinema isn't released yet. Rivet Manager and rivetctl install its nightly builds on the Edge channel. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p rivet-cinema
-./target/release/rivet-cinema --install-desktop-entry
+utilities/rivet-dev install cinema
 ```
 
 More is in the [Cinema README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-cinema/README.md).

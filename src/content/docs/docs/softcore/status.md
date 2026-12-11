@@ -8,7 +8,7 @@ Softcore is early. This page is the honest list.
 ## Checked by tests
 
 - Running in a window of another desktop, and headless with a display in memory.
-- The layout's rules and slides, the settings file both ways, and the bindings, by `cargo test --workspace`.
+- The layout's rules and slides, the settings file both ways, and the bindings, by `cargo test -p softcore -p softcore-settings`.
 - Bindings, typing and click-to-focus, through virtual devices (`wtype`, `wlrctl`), which take the same path as real ones.
 - Pointer lock and keeping the pointer inside a window.
 - Each part of screen sharing on its own: the D-Bus service called by hand, the picker, and the stream read by GStreamer.
@@ -35,9 +35,8 @@ Softcore is early. This page is the honest list.
 - Animations for floating windows. They jump, as a floating window going to full screen does.
 - Regular expressions in rules, and a rule for keeping a window out of screen sharing.
 - Titles on the tabs. The strip shows how many there are and which is showing.
-- In the overview: dragging a window to another workspace, a corner of the screen that opens it, and a touchpad gesture for it.
+- In the overview: dragging a window to another workspace, and a corner of the screen that opens it.
 - A dialog opening over its parent. It opens in the middle of the screen.
 - Taking a window carried by the pointer to a workspace out of view, or letting go of it as a floating window.
 - Clipping a window's own corners. The border is drawn over them, which reads as rounded, but a window with no border has square corners.
-- A settings window. Rivet Shell's can depend on `softcore-settings` and edit the file through the code that owns the format, but that window isn't built.
 - Asking a Softcore outside for its key bindings. `Mod+Shift+Escape` does it by hand.

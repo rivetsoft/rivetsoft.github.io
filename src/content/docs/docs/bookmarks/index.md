@@ -108,11 +108,12 @@ Syncing between computers, and a browser extension.
 
 ## Get it
 
-Rivet Bookmarks is in early alpha and isn't released yet. Build it from source:
+Rivet Bookmarks is in early alpha and isn't released yet. Build it from a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps): this builds a release, puts the program in `~/.local/bin` and adds it to the app launcher.
 
 ```sh
-cargo build --release -p rivet-bookmarks
-./target/release/rivet-bookmarks --install-desktop-entry
+utilities/rivet-dev install bookmarks
 ```
+
+The start page's service needs that installed copy: a build run from the `target` folder doesn't add it.
 
 More is in the [Bookmarks README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-bookmarks/README.md).

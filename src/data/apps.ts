@@ -149,8 +149,8 @@ export const allApps: AppEntry[] = [
     summary:
       "A Wayland desktop shell: panel, dock, launcher, quick settings, notifications, widgets and wallpaper. It colors the desktop from the wallpaper with matugen. Needs a layer-shell compositor (niri, Hyprland, Sway and others, not GNOME).",
     points: [
-      "A panel with workspaces, the focused window, clock, volume, battery, notifications and a power menu. Top or bottom, floating or edge to edge.",
-      "A dock of pinned apps, then open ones. A dot shows when a window is open. Files, Terminal, Edit and Notes start pinned.",
+      "A panel with workspaces, the focused window, clock, volume, battery, notifications and a power menu. On any edge: floating, edge to edge or as islands.",
+      "A dock of pinned apps, then open ones. A dot shows when a window is open. Files, Terminal, Edit, Notes and Firefox start pinned.",
       "A launcher that searches installed apps.",
       "Wallpaper on every screen. matugen colors the desktop from that picture, and the Rivet apps follow it.",
       "A settings window for wallpaper, colors, panels, dock, widgets and notifications.",
@@ -158,7 +158,7 @@ export const allApps: AppEntry[] = [
     source: `cargo build --release -p rivet-shell
 ./target/release/rivet-shell
 ./target/release/rivet-shell settings
-./target/release/rivet-shell --install-desktop-entry`,
+utilities/rivet-dev install shell`,
   },
   {
     slug: "softcore",
@@ -215,8 +215,8 @@ export const allApps: AppEntry[] = [
       "A tray icon checks at sign-in and on a schedule. It works with Rivet Shell, KDE, waybar and other StatusNotifierItem trays.",
     ],
     source: `cargo build --release -p rivet-manager
-./target/release/rivet-manager --install-desktop-entry
-./target/release/rivet-manager`,
+./target/release/rivet-manager
+utilities/rivet-dev install manager`,
   },
   {
     slug: "files",
@@ -328,7 +328,7 @@ export const allApps: AppEntry[] = [
       "A lightweight code editor: open a folder or single files, tree-sitter colors for a dozen languages, and Go to File and Commands on the same quick panel as the other apps.",
     source: `cargo build --release -p rivet-edit
 ./target/release/rivet-edit [FOLDER] [FILE...]
-./target/release/rivet-edit --install-desktop-entry`,
+utilities/rivet-dev install edit`,
   },
   {
     slug: "terminal",
@@ -357,7 +357,7 @@ export const allApps: AppEntry[] = [
     source: `cargo build --release -p rivet-terminal
 ./target/release/rivet-terminal
 ./target/release/rivet-terminal -d ~/projects
-./target/release/rivet-terminal --install-desktop-entry`,
+utilities/rivet-dev install terminal`,
   },
   {
     slug: "color",
@@ -387,7 +387,7 @@ export const allApps: AppEntry[] = [
     source: `cargo build --release -p rivet-color
 ./target/release/rivet-color
 ./target/release/rivet-color pick
-./target/release/rivet-color --install-desktop-entry`,
+utilities/rivet-dev install color`,
   },
   {
     slug: "snip",
@@ -538,7 +538,7 @@ export const allApps: AppEntry[] = [
       "A picture viewer: open one picture, then arrow through the whole folder in Rivet Files' order. Zoom with the wheel, a pinch or a double-click, turn a JPEG without losing a pixel, and play slideshows and animations.",
     source: `cargo build --release -p rivet-longshot
 ./target/release/rivet-longshot ~/Pictures
-./target/release/rivet-longshot --install-desktop-entry`,
+utilities/rivet-dev install longshot`,
   },
   {
     slug: "reader",
@@ -568,7 +568,7 @@ export const allApps: AppEntry[] = [
       "A document reader that opens every PDF and comic on the page you left it at: one long scroll or a page at a time, with thumbnails, the outline, search, links and dark pages.",
     source: `cargo build --release -p rivet-reader
 utilities/rivet-dev pdfium
-./target/release/rivet-reader --install-desktop-entry`,
+utilities/rivet-dev install reader`,
   },
   {
     slug: "cinema",

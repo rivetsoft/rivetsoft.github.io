@@ -23,16 +23,16 @@ Softcore is early. It runs on real hardware, started from a TTY or a login scree
 
 ## Build
 
-Build it from [rivetsoft/apps](https://github.com/rivetsoft/apps), where it is `apps/softcore`. It needs Rust 1.88 or newer and the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libxkbcommon, EGL, PipeWire and libdisplay-info.
+Build it from [rivetsoft/apps](https://github.com/rivetsoft/apps), where it is `apps/softcore`. It needs Rust 1.88 or newer, clang (libclang, for the PipeWire bindings) and the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libdrm, libxkbcommon, EGL, Wayland, PipeWire and libdisplay-info.
 
 ```sh
 git clone https://github.com/rivetsoft/apps.git
 cd apps/apps/softcore
 ./install.sh                     # builds Softcore, then installs it for everyone
-cargo build --release -p softcore  # or only build it, to run it from target/release
+cargo build --release -p softcore  # or only build it, to run it from ../../target/release
 ```
 
-`rivetctl build softcore` does the same and adds it to the login screen. Softcore uses the shared Rivet crates (`rivet-look`, `rivet-kit`, `rivet-xdg`) from the same checkout.
+`rivetctl build softcore` builds it too, installs it for you in `~/.local/bin`, and adds it to the login screen. Softcore uses the shared Rivet crates (`rivet-look`, `rivet-kit`, `rivet-xdg`) from the same checkout.
 
 ## Run
 
@@ -41,11 +41,14 @@ softcore                # from a desktop: opens in a window. From a TTY: takes t
 softcore --headless     # a display in memory, for checks and screenshots
 softcore --spawn foot   # run something once started
 softcore --size 1600x900 --headless
+softcore --headless --size 1280x800,1024x768   # two displays side by side
 ```
+
+With no GPU, in a container for example, `--headless` draws in software with Mesa's llvmpipe; `SOFTCORE_SOFTWARE=1` does that even with a GPU.
 
 `--tty` and `--winit` choose the backend by hand. `--portal` also runs Softcore's portal service (screen sharing, screenshots, dark or light, and [more](/docs/softcore/msg/#what-apps-that-arent-rivets-get)), which is always on when Softcore has displays of its own.
 
-Softcore prints `WAYLAND_DISPLAY` and `SOFTCORE_SOCKET` in its first lines, and sets both for everything it starts. It puts itself on the `PATH` of what it starts, so `softcore msg` is found wherever Softcore was started from.
+Softcore prints `WAYLAND_DISPLAY` and `SOFTCORE_SOCKET` in its first lines, and sets both for everything it starts. It puts itself on the `PATH` of what it starts, so `softcore msg` is found wherever Softcore was started from. It also sets `XDG_CURRENT_DESKTOP` and `XDG_SESSION_DESKTOP` to `softcore`, `XDG_SESSION_TYPE=wayland`, `DISPLAY` when X11 programs can open (printed in its first lines too), and `QT_QPA_PLATFORMTHEME` while Rivet Shell keeps a [color scheme for Qt apps](/docs/colors/#qt-apps).
 
 ### In a window
 
@@ -55,13 +58,21 @@ To try a new build inside a running Softcore, start it from a terminal there and
 
 ### As a session
 
-`install.sh` puts these files in place, through `softcore install --system`. They make Softcore a session a login manager can start, and let apps reach its screen sharing. `softcore install` without `--system` writes the portal's files under your home instead.
+`install.sh` puts these files in place, through `softcore install --system`. They make Softcore a session a login manager can start, and let apps reach its screen sharing.
 
-| File | Where |
+| What | Where |
 | --- | --- |
-| `softcore.desktop` | `/usr/share/wayland-sessions/` |
-| `softcore.portal` | `/usr/share/xdg-desktop-portal/portals/` or `~/.local/share/xdg-desktop-portal/portals/` |
-| `softcore-portals.conf` | `/usr/share/xdg-desktop-portal/` or `~/.config/xdg-desktop-portal/` |
+| The program | `/usr/local/bin/softcore` |
+| The entry login managers list | `/usr/share/wayland-sessions/softcore.desktop` |
+| What that entry starts: your own Softcore from `~/.local/bin` (Rivet Manager's), else this one | `/usr/local/bin/softcore-session` |
+| What makes the session one to systemd | `/usr/lib/systemd/user/softcore-session.target` |
+| The portal's files | `/usr/share/xdg-desktop-portal/portals/softcore.portal`, `/usr/share/xdg-desktop-portal/softcore-portals.conf` |
+
+`softcore install` without `--system` writes the session target and the portal's files under your home instead (`~/.config`, `~/.local/share`). That's enough for the file picker and screen sharing when you start Softcore from a TTY yourself, but a login manager won't list it. `softcore uninstall`, with `--system` or without, takes away what the matching install wrote, and `DESTDIR=/some/root softcore install --system` writes the same files under that folder, for a package.
+
+`softcore doctor` says which Softcore the login screen's session starts, and whether it's this one.
+
+`softcore --greeter COMMAND` shows one program, such as greetd's login screen, and stops when it ends, with no session around it. [Rivet Greeter](/docs/greeter/) uses it.
 
 ## First keys
 
@@ -73,7 +84,7 @@ To try a new build inside a running Softcore, start it from a terminal there and
 | `Mod+Space` | The launcher |
 | `Mod+Q` | Close the window |
 | `Mod+arrows` | Move the focus |
-| `Mod+Ctrl+arrows` | Move the window |
+| `Mod+Shift+arrows` | Move the window |
 | `Mod+R` | The next column width |
 | `Mod+F` | A column as wide as the screen |
 | `Mod+Page Up`, `Mod+Page Down` | The workspaces |
@@ -101,7 +112,7 @@ The shell's Displays page and window look settings write into `rivet-shell.setti
 ## Checks
 
 ```sh
-cargo test --workspace
+cargo test -p softcore -p softcore-settings
 softcore --headless --size 1600x900 --spawn rivet-terminal &
 softcore msg screenshot /tmp/softcore.png
 wtype -M alt -k Return -m alt

@@ -8,6 +8,9 @@ description: softcore msg, the socket, screen sharing, what apps get through the
 ```sh
 softcore msg windows            # also: outputs, workspaces, layers, focused-window, focused-output
 softcore msg -j workspaces      # as one line of JSON
+softcore msg workspace-homes    # each workspace's display, and the display it belongs on
+softcore msg lid                # whether the lid is closed, and the laptop's screen is on
+softcore msg switcher           # whether the window switcher is open, and which window is selected
 softcore msg action focus-workspace 2
 softcore msg action close-window --id 4
 softcore msg overview-state
@@ -18,7 +21,11 @@ softcore msg version
 
 The socket is `$SOFTCORE_SOCKET`, set for everything Softcore starts. A request is one line, a JSON array of words. The answer is `{"ok": …}` or `{"error": "…"}`.
 
-`softcore msg action NAME` runs any action a binding can. The event stream says `OverviewOpenedOrClosed` when the overview opens or shuts, as niri's does.
+`softcore msg action NAME` runs any [action](/docs/softcore/keys/#actions) a binding can. The event stream says `OverviewOpenedOrClosed` when the overview opens or shuts, as niri's does.
+
+`windows` says where each window shown now is, in `on_screen`: its display, and its place and size in that display's pixels, as in a screenshot of it (`null` when it isn't shown). A script that clicks through a virtual pointer can aim with it.
+
+With `--headless`, `softcore msg debug plug NAME WIDTHxHEIGHT [MAKE MODEL SERIAL]`, `debug unplug NAME` and `debug lid closed|open` plug displays in memory in and out, and close the lid, to try what they do.
 
 ## Sharing the screen
 
@@ -34,7 +41,7 @@ Softcore draws the picker itself, so no program can cover it, imitate it or answ
 The same without an app, which is also how to check it:
 
 ```sh
-softcore msg pick-cast                         # shows the picker, prints the choice
+softcore msg pick-cast                         # shows the picker, prints the choice; --types output,window and --app NAME narrow it
 softcore msg cast start output DP-5 --cursor   # prints the PipeWire node; shares until stopped (Ctrl+C)
 softcore msg cast start window 4
 softcore msg casts                             # what is being shared now
@@ -44,13 +51,13 @@ gst-launch-1.0 pipewiresrc path=NODE ! videoconvert ! autovideosink
 
 Programs that capture the screen directly (`grim`, and screenshots from a shell) work too, through ext-image-copy-capture.
 
-For apps to reach the portal, `softcore.portal` and `softcore-portals.conf` need installing. [Softcore](/docs/softcore/#as-a-session) says where. On displays of its own, Softcore runs `softcore portal` itself. In a window, `--portal` does.
+For apps to reach the portal, `softcore.portal`, `softcore-portals.conf` and `softcore-session.target` need installing: xdg-desktop-portal waits for the graphical session, which that target brings up. [Softcore](/docs/softcore/#as-a-session) says where. On displays of its own, Softcore runs `softcore portal` itself. In a window, `--portal` does.
 
 Frames are copied through memory. That works everywhere, and costs more than it should on a 4K display.
 
 ## What apps that aren't Rivet's get
 
-In Softcore built from the source code, and in the release after 0.1.0, `softcore portal` answers more of xdg-desktop-portal's questions, so GTK, libadwaita, Qt, Firefox, Chromium and Electron apps fit in without settings of their own.
+`softcore portal` answers several of xdg-desktop-portal's questions, so GTK, libadwaita, Qt, Firefox, Chromium and Electron apps fit in without settings of their own.
 
 - **Dark or light, the accent and the contrast.** They come from where Rivet's apps take theirs: Softcore's `theme` setting (with `system`, the desktop's GTK settings), and the desktop's colors when they are followed, else the `accent` setting. Running apps change with them.
 - **Screenshots.** An app that lets you choose gets Softcore's own chooser: drag out an area, click a window, or press Enter for the whole display. One that asks for the screen at once gets the focused display, after you have allowed that app once. The picture is saved with your other screenshots.

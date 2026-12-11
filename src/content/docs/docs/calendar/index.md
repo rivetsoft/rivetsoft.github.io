@@ -50,11 +50,12 @@ rivet-calendar sync
 
 ## Get it
 
-The current downloads are on the [Calendar page](/calendar/). Build from the repo with:
+Rivet Calendar is an alpha: its releases are pre-releases. The current downloads are on the [Calendar page](/calendar/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p rivet-calendar
-./target/release/rivet-calendar --install-desktop-entry
+utilities/rivet-dev install calendar
 ```
+
+A build of your own doesn't have Rivet's Google and Microsoft client IDs, which aren't in the repository, so it asks for your own the first time you add one of those accounts (`rivet-calendar account add google --client-id ID`). The downloads have them.
 
 More is in the [Calendar README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-calendar/README.md).

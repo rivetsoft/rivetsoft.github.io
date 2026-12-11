@@ -169,13 +169,13 @@ The program is a portable x86_64 build, linked against glibc 2.31. The window ne
 
 ### From source
 
-Rust 1.88 or newer. From the top of the repository, `utilities/rivet-dev install notes` builds a release and adds the launcher entry. Or:
+Rust 1.88 or newer. From the top of the repository, this builds a release, puts it in `~/.local/bin` and adds the launcher entry:
 
 ```sh
-cargo build --release -p rivet-notes
-./target/release/rivet-notes
-./target/release/rivet-notes --install-desktop-entry
+utilities/rivet-dev install notes
 ```
+
+To try a build without installing it, run `cargo build --release -p rivet-notes`, then `./target/release/rivet-notes`. A build run from the `target` folder doesn't add a launcher entry.
 
 ### What is next
 

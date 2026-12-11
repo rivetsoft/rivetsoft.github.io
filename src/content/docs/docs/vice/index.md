@@ -54,11 +54,10 @@ Adding to a compressed tar, deleting from an archive, opening a file straight fr
 
 ## Get it
 
-The current downloads are on the [Vice page](/vice/). Build from the repo with:
+Rivet Vice is an alpha: its releases are pre-releases. The current downloads are on the [Vice page](/vice/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p rivet-vice
-./target/release/rivet-vice --install-desktop-entry
+utilities/rivet-dev install vice
 ```
 
 More is in the [Vice README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-vice/README.md).

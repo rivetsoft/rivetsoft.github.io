@@ -39,6 +39,7 @@ Lines that can't be read are listed in a panel on screen, and the rest still app
 
 ```sh
 softcore settings                    # every setting and its value; a star marks ones in the file
+softcore settings get gaps           # one value
 softcore settings set gaps 16        # checked first, then one line changed
 softcore settings set bind.Mod+T spawn kitty
 softcore settings unset gaps         # back to the default
@@ -46,15 +47,19 @@ softcore settings describe           # the table of settings, as JSON
 softcore validate                    # what couldn't be read, without starting anything
 ```
 
+`set` takes the plain settings and `bind.`, `output.` and `env.` lines. Write rules, named workspaces, scratchpads, chords' names and `spawn` in the file.
+
+Under Softcore, Rivet Shell's Settings has a Softcore page with these settings and the key bindings. It changes one line at a time through `softcore settings`.
+
 ## The plain settings
 
 `softcore settings` says what each one is.
 
 | Group | Keys |
 | --- | --- |
-| Windows | `gaps`, `gaps_out`, `border`, `radius`, `border_active`, `border_inactive`, `border_active_to`, `border_inactive_to`, `border_angle`, `inactive_opacity`, `shadows`, `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`, `xwayland`, `blur`, `blur_strength`, `blur_layers` |
-| Columns | `scroll`, `column_widths`, `default_width`, `center_short_columns`, `overview_zoom`, `tab_bar`, `scratchpad_size` |
-| Look | `theme`, `accent`, `follow_desktop_colors`, `background` |
+| Windows | `gaps`, `gaps_out`, `border`, `radius`, `retro_outline`, `border_active`, `border_inactive`, `border_active_to`, `border_inactive_to`, `border_angle`, `inactive_opacity`, `shadows`, `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`, `title_bars`, `title_bar_height`, `title_bar_active`, `title_bar_inactive`, `title_bar_text`, `title_bar_buttons`, `snap`, `xwayland`, `blur`, `blur_strength`, `blur_layers`, `lid_off_when_docked` |
+| Columns | `layout`, `scroll`, `column_widths`, `default_width`, `center_short_columns`, `overview_zoom`, `tab_bar`, `scratchpad_size` |
+| Look | `theme`, `accent`, `follow_desktop_colors`, `background`, `screenshot_dir`, `screenshot_edit` |
 | Motion | `animations`, `animation_speed` |
 | Keyboard | `mod`, `chord_panel`, `chord_vim`, `default_binds`, `xkb_layout`, `xkb_variant`, `xkb_options`, `repeat_delay`, `repeat_rate` |
 | Pointer | `tap_to_click`, `natural_scroll`, `cursor_theme`, `cursor_size` |
@@ -71,12 +76,15 @@ output.eDP-1=off
 
 - `mode` is a resolution and, after `@`, a refresh rate. The nearest the display has is used.
 - `transform` is `normal`, `90`, `180`, `270`, or `flipped` with or without a turn (`flipped-90`).
-- `scroll=vertical` on a display's line sets which way its workspaces scroll.
+- `scale` is from 0.5 to 4, and `position` is the display's top left corner, `X,Y`.
+- `scroll=vertical` on a display's line sets which way its workspaces scroll, and `layout=floating` makes its workspaces float their windows.
 - Anything left out stays the display's own choice.
 
 A change applies as the file is saved. A display whose resolution changes, or that is turned off or on, is taken down and set up again, and its workspaces come straight back. A display turned off is still listed by `softcore msg outputs`, so it can be turned on again.
 
-When a display is unplugged, its workspaces move to another display and go back when it returns. With no display left, they wait for the next one.
+When a display goes away (unplugged, turned off, or a laptop's dock pulled out), its workspaces move to another display and go back when it returns, even on another connector: each workspace remembers its display by make, model and serial number. With no display left, they wait for the next one. `softcore msg workspace-homes` lists where each one belongs.
+
+Closing a laptop's lid with another display connected turns the laptop's screen off, the same as unplugging it, and its workspaces come back when the lid opens. With no other display, closing the lid leaves the screen alone, and suspending is logind's to do. `lid_off_when_docked=false` turns this off.
 
 Rivet Shell's Displays page and its window look settings write these lines, and the look's own (`gaps`, `border`, `radius` and so on), into `rivet-shell.settings` next to the settings file. The settings file includes it with one line at its end: `include=rivet-shell.settings`. What you write after that line still wins.
 
@@ -91,6 +99,8 @@ border_angle=135
 ```
 
 `border_active_to` is for the focused window and `border_inactive_to` for the others. `border_angle` is in degrees: 0 upwards, 90 to the right, 180 downwards. The first color of each is still Rivet's unless the settings name one, so a gradient can start from the accent of the day.
+
+When the desktop's style is Retro (`style=retro` in `~/.config/rivet/look`, which Rivet Shell's Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline round the border, a hard shadow down and to the right in place of the soft one, and Retro's corners unless `radius` names another. `retro_outline=false` leaves the outline off and keeps the rest.
 
 ## Motion
 
