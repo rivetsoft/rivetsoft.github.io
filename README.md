@@ -2,7 +2,7 @@
 
 A small static site for [Rivetsoft](https://github.com/rivetsoft/apps), Aaron Mazade's family of Linux desktop apps.
 
-The built site is served at [https://rivetsoft.github.io/](https://rivetsoft.github.io/). Astro's `base` is `/`.
+The built site is served at [https://rivetsoft.org/](https://rivetsoft.org/). Astro's `base` is `/`.
 
 Versions and downloads are read from the [GitHub Releases](https://github.com/rivetsoft/apps/releases) of `rivetsoft/apps` when the site is built. Drafts are skipped. The newest release for each app is kept, including pre-releases. Every app page's download block, the badges, and the install guide's links and commands come from that data; no page names a version. If the API is unreachable, the build uses `src/data/releases.fallback.json` and still succeeds. It holds only published releases, so it never links to a file that is not up.
 

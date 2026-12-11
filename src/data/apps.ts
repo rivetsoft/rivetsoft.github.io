@@ -779,7 +779,7 @@ export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug)
 
 /** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */
 export const archKey = {
-  url: "https://rivetsoft.github.io/rivet.asc",
+  url: "https://rivetsoft.org/rivet.asc",
   fingerprint: "9D6850C37B9F5792F8B95E9FE72BA066C6912598",
 };
 
