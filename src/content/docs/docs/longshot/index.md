@@ -5,7 +5,7 @@ description: A picture viewer that steps through a folder in Rivet Files' order,
 
 Rivet Long Shot opens a picture and steps through the rest of its folder, in the order Rivet Files shows it.
 
-Rivet Long Shot isn't released yet. See [Get it](#get-it).
+Rivet Long Shot is an alpha: its releases are pre-releases. There's no cropping or editing yet, and GIF, SVG, HEIC, AVIF, JPEG XL and camera raw pictures turn for viewing only. See [Get it](#get-it).
 
 ![Rivet Long Shot with a photo of a lake and its camera details](../../../../assets/screenshots/rivet-longshot-wide.png)
 
@@ -88,7 +88,7 @@ xdg-mime default rivet-longshot.desktop image/png image/jpeg image/webp image/gi
 
 ## Get it
 
-Rivet Long Shot isn't released yet. Rivet Manager and rivetctl install its nightly builds on the Edge channel, or build it from source:
+The current downloads are on the [Long Shot page](/longshot/), and Rivet Manager and rivetctl install and update it. Build from the repo with:
 
 ```sh
 cargo build --release -p rivet-longshot
