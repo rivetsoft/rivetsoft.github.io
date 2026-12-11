@@ -1,0 +1,28 @@
+---
+// Burrow Bubble's mark or its lockup, from the masters in public/brand/burrow-bubble/, in the light
+// or dark version to match the theme. Small marks use the pixel masters drawn for 16, 24 and 32 px,
+// so the full mark is never scaled below 32 px. Retro is drawn only from 64 px up.
+import { url } from "../paths";
+
+interface Props {
+  /** The mark alone, or the lockup with the name. */
+  kind?: "mark" | "lockup";
+  /** Height in px. */
+  size: number;
+  retro?: boolean;
+  alt?: string;
+  class?: string;
+}
+
+const { kind = "mark", size, retro = false, alt = "", class: className } = Astro.props;
+if (retro && size < 64) throw new Error("Burrow Bubble's Retro mark starts at 64 px");
+const style = retro ? "retro-" : "";
+const pixel = kind === "mark" && !retro ? ([16, 24, 32] as const).find((px) => size <= px) : undefined;
+if (pixel !== undefined && pixel !== size) throw new Error(`Use Burrow Bubble's ${pixel} px mark at ${pixel} px`);
+const file = (theme: "light" | "dark") =>
+  url(`brand/burrow-bubble/${kind}/burrow-bubble-${kind}-${style}${theme}${pixel ? `-${pixel}px` : ""}.svg`);
+const width = kind === "lockup" ? Math.round((size * (retro ? 485 : 481)) / 128) : size;
+---
+
+<img class:list={["bb-when-light", className]} src={file("light")} width={width} height={size} alt={alt} />
+<img class:list={["bb-when-dark", className]} src={file("dark")} width={width} height={size} alt={alt} />

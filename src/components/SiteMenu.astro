@@ -1,7 +1,7 @@
 ---
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
 // with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
-// Rivet Cloud microsite, which Riveting's page belongs to), Resources (Docs, Developers, the docs'
+// Burrow Bubble microsite, which Riveting's page belongs to), Resources (Docs, Developers, the docs'
 // section for making apps, Releases and Assets) and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
 // Without JavaScript, Apps, Desktop and Resources are plain links to their hubs' pages. On a
 // phone, the menus open in place as sections of the Menu sheet.
@@ -23,7 +23,7 @@ const shell = appBySlug("shell");
 const softcore = appBySlug("softcore");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
 const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comingSoon);
-// An app with a page of its own elsewhere (Riveting's, with Rivet Cloud) leaves Apps unmarked there.
+// An app with a page of its own elsewhere (Riveting's, with Burrow Bubble) leaves Apps unmarked there.
 const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "apps";
 const inDesktop = ["shell", "softcore", "plugins", "desktop"].includes(current);
 const inResources = ["resources", ...resources.map((item) => item.id)].includes(current);
@@ -159,7 +159,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
         </p>
       </div>
     </div>
-    <a href={url("cloud/")} aria-current={current === "cloud" || current === "riveting" ? "true" : undefined}>Cloud</a>
+    <a href={url("burrow-bubble/")} aria-current={current === "cloud" || current === "riveting" ? "true" : undefined}>Cloud</a>
     <div class="menu-item" data-menu>
       <a class="menu-top" href={url("resources/")} aria-current={inResources ? "true" : undefined} data-menu-link>Resources</a>
       <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-resources" data-menu-button hidden aria-current={inResources ? "true" : undefined}>

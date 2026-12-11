@@ -38,7 +38,7 @@ The table names the crate and module behind each part, and which apps still draw
 | 4 | **Sidebar rows** | `rivet_look::sidebar`: `frame`, `heading`, `row` (32 high), `empty`; two widths, `NAV_WIDTH` (220) for navigation and `TREE_WIDTH` (260) for trees and two-line rows | Contacts, FTP and Mail use `sidebar::row` so far |
 | 5 | **Sortable header** | `list::header` with `list::Column` and `list::Sort` | |
 | 6 | **List rows** | `list::Row`: the tint-and-border selection of `theme::paint_selected`, stripes, `.tree(depth, open)` for disclosure; `list::paint` for an app that draws its own rows | Edit's and Notes' own rows, and Files' views |
-| 7 | **Status bar with Undo** | `rivet_look::status`: `bar`, `panel`, a line each for work and problems, with a fix button; `Lines` keeps them and takes finished ones down on time. Rivet Cloud's `sync_status` sits at its end | Calendar, Notes, Snip and Manager |
+| 7 | **Status bar with Undo** | `rivet_look::status`: `bar`, `panel`, a line each for work and problems, with a fix button; `Lines` keeps them and takes finished ones down on time. Burrow Bubble's `sync_status` sits at its end | Calendar, Notes, Snip and Manager |
 | 8 | **Preferences sidebar** | `rivet_look::prefs::show`: pages the window's full height, groups, search from seven pages | |
 | 9 | **Page title** | `prefs::Tab::about`: the page's title and one-line subtitle | |
 | 10 | **Keyboard page** | `prefs::card` with `prefs::keys` | Manager has no Keyboard page |

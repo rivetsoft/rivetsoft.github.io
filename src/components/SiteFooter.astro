@@ -1,13 +1,13 @@
 ---
 // The site's footer, on the site and in the docs: the name and a line about Rivet, then a column
-// each for the apps by group, the desktop, Rivet Cloud, getting Rivet, Resources, the newest
+// each for the apps by group, the desktop, Burrow Bubble, getting Rivet, Resources, the newest
 // comparisons from the blog and the community, then the license. Coming soon apps are listed with
 // a badge, and with no link unless they have a page of their own, as in the header menu. Plain links and no script, so it works without JavaScript.
 import { getCollection } from "astro:content";
 import { appCategories, apps, appBySlug, featureRequestUrl, mastodonUrl, repoUrl, xUrl, youtubeUrl } from "../data/apps";
 import { url } from "../paths";
 import { groupPaths } from "../data/hubs";
-import { cloudPages } from "../data/cloud";
+import { cloudPages } from "../data/burrow-bubble";
 import { resources } from "../data/resources";
 import RivetsoftLogo from "./RivetsoftLogo.astro";
 
@@ -83,9 +83,9 @@ const social = [
         </ul>
       </section>
       <section class="rf-col" aria-labelledby="rf-cloud">
-        <h2 id="rf-cloud"><a href={url("cloud/")}>Cloud</a></h2>
+        <h2 id="rf-cloud"><a href={url("burrow-bubble/")}>Cloud</a></h2>
         <ul>
-          <li><span class="rf-soon"><a href={url("cloud/")}>Rivet Cloud</a> <span class="badge badge-soon">Soon</span></span></li>
+          <li><span class="rf-soon"><a href={url("burrow-bubble/")}>Burrow Bubble</a> <span class="badge badge-soon">Soon</span></span></li>
           {cloudPages.slice(1).map((page) => (
             <li><a href={url(page.path)}>{page.label}</a></li>
           ))}

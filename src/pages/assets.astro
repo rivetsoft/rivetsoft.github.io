@@ -5,7 +5,7 @@
 import type { ImageMetadata } from "astro";
 import Base from "../layouts/Base.astro";
 import Screenshot from "../components/Screenshot.astro";
-import { brandIcons, fonts, links, logos, mascot, masters, palette, pngFor, usage } from "../data/brand";
+import { brandIcons, burrowBubbleMasters, fonts, links, logos, mascot, masters, palette, pngFor, usage } from "../data/brand";
 import { screenshotList } from "../data/brand-files";
 import { shotSizes } from "../data/shots";
 import { url } from "../paths";
@@ -34,7 +34,7 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
 >
   <header class="blog-head">
     <h1>Assets</h1>
-    <p>The logo, Rivet the mascot, colors, fonts, app icons and screenshots, for writing about Rivetsoft.</p>
+    <p>The logo, Burrow Bubble's logo, Rivet the mascot, colors, fonts, app icons and screenshots, for writing about Rivetsoft.</p>
     <p class="as-all"><a class="btn btn-secondary" href={url("rivetsoft-assets.zip")} download>Download everything (zip)</a></p>
   </header>
 
@@ -153,6 +153,62 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
     </ul>
   </section>
 
+  <section class="as-section" aria-labelledby="as-bb">
+    <h2 id="as-bb">Burrow Bubble</h2>
+    <p class="as-lead">Burrow Bubble's mark and its logo with the name, in six versions each. At 16, 24 and 32 px, use the small masters as drawn; don't scale the full mark below 32 px. Retro starts at 64 px.</p>
+    <h3 class="as-sub">Mark</h3>
+    <ul class="as-grid as-grid-masters">
+      {
+        burrowBubbleMasters.marks.map((mark) => (
+          <li class="as-card">
+            <div class="as-stage">
+              <div class={`as-bg as-bg-${mark.on}`}>
+                <img src={url(mark.svg)} alt={`Burrow Bubble's mark, ${mark.name.toLowerCase()}`} loading="lazy" />
+              </div>
+            </div>
+            <h3>{mark.name}</h3>
+            <p class="as-get">
+              <a href={url(mark.svg)} download>SVG<span class="vh"> of Burrow Bubble's mark, {mark.name.toLowerCase()}</span></a>
+              {mark.pixelSvgs.map((file) => (
+                <a href={url(file.file)} download>{file.size} px SVG<span class="vh"> of Burrow Bubble's mark, {mark.name.toLowerCase()}</span></a>
+              ))}
+            </p>
+            <p class="as-get as-sizes">
+              PNG
+              {mark.pngs.map((file) => (
+                <a href={url(file.file)} download>{file.size}<span class="vh"> px PNG of Burrow Bubble's mark, {mark.name.toLowerCase()}</span></a>
+              ))}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+    <h3 class="as-sub">Logo</h3>
+    <ul class="as-grid as-grid-wide as-grid-lockups">
+      {
+        burrowBubbleMasters.lockups.map((lockup) => (
+          <li class="as-card">
+            <div class="as-stage">
+              <div class={`as-bg as-bg-${lockup.on}`}>
+                <img src={url(lockup.svg)} alt={`Burrow Bubble's logo, ${lockup.name.toLowerCase()}`} loading="lazy" />
+              </div>
+            </div>
+            <h3>{lockup.name}</h3>
+            <p class="as-get">
+              <a href={url(lockup.svg)} download>SVG<span class="vh"> of Burrow Bubble's logo, {lockup.name.toLowerCase()}</span></a>
+            </p>
+            <p class="as-get as-sizes">
+              PNG, px tall
+              {lockup.pngs.map((file) => (
+                <a href={url(file.file)} download>{file.size}<span class="vh"> px tall PNG of Burrow Bubble's logo, {lockup.name.toLowerCase()}</span></a>
+              ))}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
   <section class="as-section" aria-labelledby="as-mascot">
     <h2 id="as-mascot">Rivet the mascot</h2>
     <p class="as-lead">Rivet as he appears on this site.</p>
@@ -226,7 +282,7 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
             <h3>{icon.name}</h3>
             <p class="as-get">
               <a href={url(icon.svg)} download>SVG<span class="vh"> icon of {icon.name}</span></a>
-              <a href={url(pngFor("icon", icon.svg))} download>PNG<span class="vh"> icon of {icon.name}</span></a>
+              <a href={url(icon.png ?? pngFor("icon", icon.svg))} download>PNG<span class="vh"> icon of {icon.name}</span></a>
             </p>
           </li>
         ))
@@ -419,6 +475,14 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
 
   .as-bg-pink {
     background: #d53f8c;
+  }
+
+  .as-bg-bb-light {
+    background: #fcfaff;
+  }
+
+  .as-bg-bb-dark {
+    background: #17112a;
   }
 
   .as-grid-masters {

@@ -1,4 +1,4 @@
-/* The Rivet Cloud microsite and the Riveting page: the site's bands, with a halftone dot field
+/* The Burrow Bubble microsite and the Riveting page: the site's bands, with a halftone dot field
    on the light sections and a soft cloud pattern on the bright ones. Both are still pictures. */
 .cloud-dots {
   background-image: url("/cloud/texture-halftone.svg");
@@ -21,7 +21,7 @@
     url("/cloud/pixel-cloud-a-14.svg") left 55% top 31rem / 96px auto no-repeat,
     url("/cloud/pixel-cloud-d-10.svg") left -60px top 35rem / 176px auto no-repeat,
     url("/cloud/pixel-cloud-c-18.svg") right 0.5rem top 39rem / 56px auto no-repeat,
-    linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+    var(--page-band-sky, linear-gradient(#0084b8, #0084b8)) 0 0 / 100% calc(100% - 4px) no-repeat,
     linear-gradient(transparent 50%, var(--bg) 50%);
 }
 @media (min-width: 800px) {
@@ -33,7 +33,7 @@
       url("/cloud/pixel-cloud-c-18.svg") left 58% top 9rem / 56px auto no-repeat,
       url("/cloud/pixel-cloud-a-18.svg") left 48% top 21rem / 96px auto no-repeat,
       url("/cloud/pixel-cloud-b-10.svg") right -30px top 26rem / 100px auto no-repeat,
-      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+      var(--page-band-sky, linear-gradient(#0084b8, #0084b8)) 0 0 / 100% calc(100% - 4px) no-repeat,
     linear-gradient(transparent 50%, var(--bg) 50%);
   }
 }
@@ -50,7 +50,7 @@
       url("/cloud/pixel-cloud-b-14.svg") right 5rem top 29rem / 60px auto no-repeat,
       url("/cloud/pixel-cloud-a-10.svg") left 45% top 34.5rem / 128px auto no-repeat,
       url("/cloud/pixel-cloud-b-14.svg") left 23% top 35.75rem / 80px auto no-repeat,
-      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+      var(--page-band-sky, linear-gradient(#0084b8, #0084b8)) 0 0 / 100% calc(100% - 4px) no-repeat,
     linear-gradient(transparent 50%, var(--bg) 50%);
   }
 }
@@ -539,7 +539,7 @@ a.cloud-card:hover {
 }
 .cloud-terms div {
   padding-left: 1rem;
-  border-left: 4px solid var(--accent);
+  border-left: 4px solid var(--bb-primary, var(--accent));
 }
 .cloud-terms dt {
   font-weight: 700;
@@ -551,4 +551,16 @@ a.cloud-card:hover {
 }
 .cloud-terms dd + dd {
   margin-top: 0.5rem;
+}
+
+/* The overview's heading: the name, with Burrow Bubble's mark beside it at the heading's height. */
+.band-page .cta-copy h1.bb-hero-title {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+}
+.bb-hero-title .bb-hero-mark {
+  width: auto;
+  height: 1.1em;
+  flex: none;
 }

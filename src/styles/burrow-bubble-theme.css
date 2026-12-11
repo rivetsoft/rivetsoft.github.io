@@ -1,0 +1,198 @@
+/* The Burrow Bubble microsite in its own Sheen colors (src/styles/burrow-bubble-sheen.css). The
+   BurrowBubble layout wraps its menu bar and pages in [data-product="burrow-bubble"], so the site's
+   tokens take Sheen's values there and nowhere else: the site's header and footer keep Rivetsoft's
+   colors, and so do the bot Rivets, whose colors are fixed in their art. Pink text is Press on light
+   and Soft orchid on dark; Orchid is only for fills, shapes and large type. */
+[data-product="burrow-bubble"] {
+  --bg: var(--bb-light);
+  --bg-raised: rgba(252, 250, 255, 0.86);
+  --fg: var(--bb-ink);
+  --muted: var(--bb-muted);
+  --line: rgba(33, 20, 50, 0.14);
+  --accent: var(--bb-primary);
+  --pink-text: var(--bb-press);
+  --press: var(--bb-press);
+  --accent-2: #7a62d6;
+  --secondary: var(--bb-press);
+  --chip: rgba(180, 164, 240, 0.28);
+  --code: rgba(196, 74, 156, 0.12);
+  --select: #e3dcf7;
+  --shadow-hard: var(--bb-ink);
+  --throwback-shadow: var(--bb-ink);
+  /* The hero's night sky, deep at the top and lavender toward the ground, in both themes. */
+  --bb-sky-top: #1c1535;
+  --bb-sky-bottom: #352a5e;
+  background: var(--bg);
+  color: var(--fg);
+}
+:root[data-theme="dark"] [data-product="burrow-bubble"] {
+  --bg: var(--bb-dark);
+  --bg-raised: rgba(38, 29, 61, 0.9);
+  --fg: var(--bb-light);
+  --muted: var(--bb-muted-dark);
+  --line: rgba(242, 238, 246, 0.14);
+  --pink-text: var(--bb-soft);
+  --press: var(--bb-soft);
+  --accent-2: var(--bb-accent);
+  --secondary: var(--bb-soft);
+  --chip: rgba(180, 164, 240, 0.22);
+  --code: rgba(196, 74, 156, 0.2);
+  --select: #3a2d63;
+  --shadow-hard: #000;
+  --throwback-shadow: rgba(0, 0, 0, 0.55);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-product="burrow-bubble"] {
+    --bg: var(--bb-dark);
+    --bg-raised: rgba(38, 29, 61, 0.9);
+    --fg: var(--bb-light);
+    --muted: var(--bb-muted-dark);
+    --line: rgba(242, 238, 246, 0.14);
+    --pink-text: var(--bb-soft);
+    --press: var(--bb-soft);
+    --accent-2: var(--bb-accent);
+    --secondary: var(--bb-soft);
+    --chip: rgba(180, 164, 240, 0.22);
+    --code: rgba(196, 74, 156, 0.2);
+    --select: #3a2d63;
+    --shadow-hard: #000;
+    --throwback-shadow: rgba(0, 0, 0, 0.55);
+  }
+}
+
+/* The menu bar under the header: Sheen's lavender, with the current page in ink and Orchid. */
+[data-product="burrow-bubble"] .hub-nav-cloud {
+  --hub-bg: var(--bb-accent);
+  --hub-mark: var(--bb-primary);
+  border-color: var(--bb-ink);
+  color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .hub-nav-cloud.is-stuck {
+  background: var(--bb-ground);
+}
+[data-product="burrow-bubble"] .hub-nav-cloud .hub-nav-home {
+  color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .hub-nav-cloud ul a[aria-current="page"] {
+  background: var(--bb-ink);
+  border-color: var(--bb-ink);
+  color: var(--bb-ground);
+}
+
+/* Buttons: Press with a white label, and Pearl for the second one, both in the site's ink frame. */
+[data-product="burrow-bubble"] .btn {
+  border-color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .btn-primary {
+  background: var(--bb-press);
+  color: #fff;
+}
+[data-product="burrow-bubble"] .btn-secondary {
+  background: var(--bb-ground);
+  color: var(--bb-ink);
+}
+
+/* Each page's top band: the night sky, the heading in Soft orchid, links in Pearl and Soft orchid,
+   and the wave under it in lavender and Orchid. */
+[data-product="burrow-bubble"] .band-page {
+  --shadow-hard: #000;
+  --page-band-sky: linear-gradient(var(--bb-sky-top), var(--bb-sky-bottom));
+  color: var(--bb-light);
+}
+[data-product="burrow-bubble"] .band-page:not(.band-page-sky) {
+  background:
+    var(--page-band-sky) 0 0 / 100% calc(100% - 4px) no-repeat,
+    linear-gradient(transparent 50%, var(--bg) 50%);
+}
+[data-product="burrow-bubble"] .band-page .cta-copy h1 {
+  color: var(--bb-soft);
+  text-shadow: 4px 4px 0 #000;
+}
+[data-product="burrow-bubble"] .band-page .cta-copy p {
+  color: var(--bb-light);
+}
+[data-product="burrow-bubble"] .band-page .cloud-early a,
+[data-product="burrow-bubble"] .band-page .cta-quiet:hover {
+  color: var(--bb-soft);
+}
+[data-product="burrow-bubble"] .band-page .cta-quiet {
+  color: var(--bb-light);
+}
+[data-product="burrow-bubble"] .cta-wave path:nth-of-type(2) {
+  fill: var(--bb-accent);
+}
+[data-product="burrow-bubble"] .cta-wave path:nth-of-type(3) {
+  fill: var(--bb-primary);
+  stroke: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .band-page .cloud-icons a {
+  border-color: var(--bb-ink);
+  box-shadow: 4px 4px 0 #000;
+  background: var(--bb-ground);
+  color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .band-page .cloud-icons a:hover {
+  background: var(--bb-accent);
+}
+[data-product="burrow-bubble"] .band-page .cloud-icons a:focus-visible {
+  outline-color: var(--bb-accent);
+}
+
+/* Section grounds: Sheen's textures in place of the site's blue ones, and Pearl and Deep under them. */
+[data-product="burrow-bubble"] .band-apps:not(.cloud-apps-run > .band) {
+  background: url("/cloud/texture-dither-light-sheen.svg") left bottom / 16px 70px repeat-x, var(--apps-bg);
+}
+:root[data-theme="dark"] [data-product="burrow-bubble"] .band-apps:not(.cloud-apps-run > .band) {
+  background-image: url("/cloud/texture-dither-dark-sheen.svg");
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-product="burrow-bubble"] .band-apps:not(.cloud-apps-run > .band) {
+    background-image: url("/cloud/texture-dither-dark-sheen.svg");
+  }
+}
+[data-product="burrow-bubble"] .cloud-dots {
+  background-image: url("/cloud/texture-halftone-sheen.svg");
+}
+[data-product="burrow-bubble"] .cloud-memphis {
+  background: var(--bb-accent) url("/cloud/memphis-dense-sheen.svg") 0 0 / 30rem auto;
+}
+[data-product="burrow-bubble"] .cloud-panel {
+  border-color: var(--bb-ink);
+  box-shadow: 8px 8px 0 var(--bb-ink);
+  background: var(--bb-ground);
+  color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .cloud-panel .app-band-lead,
+[data-product="burrow-bubble"] .cloud-panel .show-points span {
+  color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .cloud-panel a {
+  color: var(--bb-press);
+}
+
+/* Cards: the ink frame with an Orchid shadow. */
+[data-product="burrow-bubble"] .cloud-card {
+  border-color: var(--bb-ink);
+  box-shadow: 5px 5px 0 var(--bb-primary);
+}
+[data-product="burrow-bubble"] a.cloud-card:hover {
+  box-shadow: 7px 7px 0 var(--bb-primary);
+}
+[data-product="burrow-bubble"] .cloud-card .badge {
+  color: var(--bb-ink);
+}
+
+/* The overview's "Under construction." band stays light in both themes, in Pearl white. */
+[data-product="burrow-bubble"] .band.cloud-soon-band {
+  background-color: var(--bb-ground);
+  color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .cloud-soon-band h2 {
+  color: var(--bb-ink);
+}
+[data-product="burrow-bubble"] .cloud-soon-card a {
+  color: var(--bb-press);
+}
+[data-product="burrow-bubble"] .cloud-soon-card .app-download-small {
+  color: var(--bb-muted);
+}

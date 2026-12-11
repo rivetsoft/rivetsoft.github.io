@@ -16,7 +16,7 @@ coverAlt: Riveting in a chat with Nova, with Give Nova a computer of its own che
 
 This covers the week of December 7. More can still land before the month is over.
 
-The work in front of us is [Riveting](/riveting/) and [Rivet Cloud](/cloud/). Both are early alpha, held back from release, and the job this week is to make them usable.
+The work in front of us is [Riveting](/riveting/) and [Rivet Cloud](/burrow-bubble/). Both are early alpha, held back from release, and the job this week is to make them usable.
 
 ## A computer for a Rivet
 

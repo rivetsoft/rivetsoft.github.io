@@ -1,0 +1,94 @@
+---
+import BurrowBubbleMark from "../../components/BurrowBubbleMark.astro";
+import BurrowBubble from "../../layouts/BurrowBubble.astro";
+import PageBand from "../../components/PageBand.astro";
+import { url } from "../../paths";
+import emptyArt from "../../assets/cloud/scene-empty.svg?raw";
+
+const terms = [
+  {
+    term: "What Rivetsoft sees",
+    lines: [
+      "Yeah, we've got some website analytics. All the apps are telemetry-free.",
+      "This website counts visits with Umami, which Rivetsoft runs itself, with no cookies and no personal data. The apps and Burrow Bubble send us nothing: there's no account, no sign-up and no billing, and nothing phones home.",
+      "Rivetsoft doesn't host Burrow Bubble for anyone, so there's no copy of your data for us to keep safe, sell or lose.",
+    ],
+  },
+  {
+    term: "What your server keeps",
+    lines: [
+      "Each person's notes, calendars, contacts, bookmarks, settings and Rivets, as plain files in a folder of their own.",
+      "One small database for the server's own records: people, devices, pairings, the activity log, and recent versions of notes so two changes can be merged.",
+    ],
+  },
+  {
+    term: "Your AI provider",
+    lines: [
+      "What goes to your AI provider: your messages to a Rivet, the Rivets' memories notebook, and anything a Rivet reads from items you've opened to AI.",
+      "What never does: anything you haven't opened to AI; that's off for every item until you switch it on.",
+      "What Rivetsoft sees: none of it.",
+    ],
+  },
+  {
+    term: "Your phone's push service",
+    lines: ["Apple's, Google's or Mozilla's push service carries your notifications. Each one is encrypted for your phone, so the service sees that one was sent, never what it says."],
+  },
+  {
+    term: "Whoever runs the machine",
+    lines: [
+      "Can read the files on its disk, as with any server. The owner's page shows each person's name, devices and how much they keep, never what's in it.",
+    ],
+  },
+  {
+    term: "Devices, apps and agents",
+    lines: [
+      "Each device has its own token, and the server keeps only a fingerprint of it. Forgetting a device ends its token at once.",
+      "An app password opens calendars and contacts and nothing else. An AI agent gets only what you ticked for it, and nothing at all until you turn agents on.",
+    ],
+  },
+  {
+    term: "Leaving",
+    lines: [
+      "A teammate can export what they keep as one file and leave. What a removed person kept stays 30 days for export, then it's deleted.",
+    ],
+  },
+  {
+    term: "Turning it off",
+    lines: ["Each app's sync stays off until you turn it on. Turn it off, or forget the server, and every app carries on with the files on your computer."],
+  },
+];
+---
+
+<BurrowBubble
+  title="Burrow Bubble privacy"
+  description="Your Burrow Bubble data never reaches Rivetsoft's servers, because we don't have any. Here's what stays on your server and what goes elsewhere."
+  page="burrow-bubble/privacy/"
+>
+  <PageBand>
+    <p class="app-kicker">
+      <BurrowBubbleMark size={40} />
+      <span class="badge badge-soon">Coming soon</span>
+    </p>
+    <h1>Privacy</h1>
+    <p class="band-page-lead">Your data never sees our servers. We don't have any.</p>
+    <p>Burrow Bubble is yours to run. Here's what stays on your server, and the few things that leave it.</p>
+    <div slot="art" role="img" aria-label="Rivet, the mascot, shining a flashlight from a doorway into a dim room, where the beam finds a row of empty server racks with loose cables hanging off them." set:html={emptyArt} />
+  </PageBand>
+
+  <section class="band app-modes cloud-section" id="what-goes-where" aria-labelledby="where-title">
+    <h2 id="where-title">What goes where.</h2>
+    <dl class="cloud-terms">
+      {
+        terms.map((item) => (
+          <div>
+            <dt>{item.term}</dt>
+            {item.lines.map((line) => (
+              <dd>{line}</dd>
+            ))}
+          </div>
+        ))
+      }
+    </dl>
+    <p class="cloud-more">The Rivet apps themselves: <a href={url("docs/privacy/")}>Privacy in the docs</a>.</p>
+  </section>
+</BurrowBubble>

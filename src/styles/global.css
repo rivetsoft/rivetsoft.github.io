@@ -329,7 +329,7 @@ main.column:has(.band) {
   }
 }
 
-/* The sticker above the hero's icon that points to Rivet Cloud: an ink-outlined pill in the cloud
+/* The sticker above the hero's icon that points to Burrow Bubble: an ink-outlined pill in the cloud
    mark's sky blue, with the site's hard shadow. It tilts a little under the pointer, unless
    motion is reduced. */
 .hero-cloud-badge {
@@ -354,8 +354,8 @@ main.column:has(.band) {
 
 .hero-cloud-badge img {
   flex: none;
-  width: 1.4rem;
-  height: auto;
+  width: 24px;
+  height: 24px;
 }
 
 /* On a wide screen it sits in the room above the hero, so the icon moves down only a little. */
@@ -4113,4 +4113,22 @@ picture {
 .app-themes .app-grid p,
 .app-themes .app-band-lead {
   color: #24121b;
+}
+
+/* Burrow Bubble's mark and lockup come as a light and a dark picture; only the theme's one shows. */
+:root[data-theme="light"] .bb-when-dark,
+:root[data-theme="dark"] .bb-when-light {
+  display: none !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .bb-when-light {
+    display: none !important;
+  }
+}
+
+@media not (prefers-color-scheme: dark) {
+  :root:not([data-theme="dark"]) .bb-when-dark {
+    display: none !important;
+  }
 }

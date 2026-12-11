@@ -1,5 +1,5 @@
 ---
-// A hub's own menu, shared by the Rivet Cloud microsite, the Apps hub and the Desktop hub: a bar from
+// A hub's own menu, shared by the Burrow Bubble microsite, the Apps hub and the Desktop hub: a bar from
 // edge to edge, under the site's header and stuck under it while the page scrolls, with the hub's
 // name (and a status, where it has one), then its pages, the current one inked in. Each hub has its
 // own color. Once it sticks it shrinks to a thin bar; an observer on a line just above it says
@@ -10,8 +10,8 @@ import { url } from "../paths";
 interface Props {
   /** The hub's name, which also labels the menu for screen readers. */
   name: string;
-  /** The hub's mark, a file under public/. */
-  icon: string;
+  /** The hub's mark, a file under public/, unless the "icon" slot draws it. */
+  icon?: string;
   /** The hub's color. */
   tone: "cloud" | "apps" | "desktop";
   pages: readonly { path: string; label: string }[];
@@ -27,7 +27,7 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
 <nav class={"hub-nav hub-nav-" + tone} aria-label={name}>
   <div class="hub-nav-inner">
     <a class="hub-nav-home" href={url(pages[0].path)}>
-      <img src={url(icon)} width="22" height="22" alt="" />
+      {Astro.slots.has("icon") ? <slot name="icon" /> : <img src={url(icon!)} width="22" height="22" alt="" />}
       <span>{name}</span>
     </a>
     {badge && <span class="badge badge-soon hub-nav-soon">{badge}</span>}
@@ -82,7 +82,7 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
   /* Each hub's color, and the color of the current page's shadow on it. */
   .hub-nav-cloud {
     --hub-bg: #fff270;
-    --hub-mark: #d53f8c;
+    --hub-mark: var(--bb-primary, #c44a9c);
   }
   .hub-nav-apps {
     --hub-bg: #3ecf9a;
@@ -157,6 +157,11 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
     width: var(--mark);
     height: var(--mark);
   }
+  /* Burrow Bubble's 24 px pixel mark stays at the size it's drawn for. */
+  .hub-nav-cloud .hub-nav-home img {
+    width: 24px;
+    height: 24px;
+  }
   .hub-nav .hub-nav-soon {
     flex: none;
     min-height: 1.15rem;
@@ -210,6 +215,10 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
   .hub-nav ul a:focus-visible {
     outline: 2px solid #d53f8c;
     outline-offset: 1px;
+  }
+  .hub-nav-cloud .hub-nav-home:focus-visible,
+  .hub-nav-cloud ul a:focus-visible {
+    outline-color: var(--bb-press, #8d2f73);
   }
   /* On a phone: the mark alone, and taller links for a thumb, with the bar a little taller too. */
   @media (max-width: 719px) {

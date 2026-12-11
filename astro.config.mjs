@@ -36,9 +36,18 @@ export default defineConfig({
   site: "https://rivetsoft.github.io",
   base: "/",
   trailingSlash: "always",
-  // The Rivet Cloud microsite's Apps page was called Works with.
   redirects: {
-    "/cloud/works-with/": "/cloud/apps/",
+    // Burrow Bubble was Rivet Cloud until December 2026, at /cloud/ and /docs/cloud/. Its Apps page
+    // was called Works with.
+    "/cloud/": "/burrow-bubble/",
+    "/cloud/apps/": "/burrow-bubble/apps/",
+    "/cloud/riveting/": "/burrow-bubble/riveting/",
+    "/cloud/self-hosting/": "/burrow-bubble/self-hosting/",
+    "/cloud/privacy/": "/burrow-bubble/privacy/",
+    "/cloud/works-with/": "/burrow-bubble/apps/",
+    "/docs/cloud/": "/docs/burrow-bubble/",
+    "/docs/cloud/self-hosting/": "/docs/burrow-bubble/self-hosting/",
+    "/docs/cloud/troubleshooting/": "/docs/burrow-bubble/troubleshooting/",
     // Rivet Manager was Rivet Welcome until December 2026.
     "/welcome/": "/manager/",
     "/docs/welcome/": "/docs/manager/",
@@ -125,11 +134,11 @@ export default defineConfig({
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },
         {
-          label: "Rivet Cloud",
+          label: "Burrow Bubble",
           items: [
-            { label: "Overview", link: "/docs/cloud/" },
-            { label: "Setting it up", link: "/docs/cloud/self-hosting/" },
-            { label: "Troubleshooting", link: "/docs/cloud/troubleshooting/" },
+            { label: "Overview", link: "/docs/burrow-bubble/" },
+            { label: "Setting it up", link: "/docs/burrow-bubble/self-hosting/" },
+            { label: "Troubleshooting", link: "/docs/burrow-bubble/troubleshooting/" },
           ],
         },
         { label: "Developers", items: developerDocs },
