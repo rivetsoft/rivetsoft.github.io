@@ -43,7 +43,7 @@ test("the Arch repository's packages are the thirteen released apps, with no com
 
 test("coming soon apps are listed, but get no page, menu link, download or install line", () => {
   const soon = apps.filter((app) => app.comingSoon).map((app) => app.slug);
-  assert.deepEqual(soon, ["longshot", "cinema", "riveting", "greeter", "mail", "contacts", "bookmarks", "recap"]);
+  assert.deepEqual(soon, ["cinema", "riveting", "greeter", "mail", "contacts", "bookmarks", "recap"]);
   for (const list of [pageApps, navApps, releaseApps, installApps]) {
     assert.ok(list.every((app) => !app.comingSoon));
   }
