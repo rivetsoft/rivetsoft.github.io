@@ -21,7 +21,7 @@
     url("/cloud/pixel-cloud-a-14.svg") left 55% top 31rem / 96px auto no-repeat,
     url("/cloud/pixel-cloud-d-10.svg") left -60px top 35rem / 176px auto no-repeat,
     url("/cloud/pixel-cloud-c-18.svg") right 0.5rem top 39rem / 56px auto no-repeat,
-    linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+    var(--page-band-sky, linear-gradient(#0084b8, #0084b8)) 0 0 / 100% calc(100% - 4px) no-repeat,
     linear-gradient(transparent 50%, var(--bg) 50%);
 }
 @media (min-width: 800px) {
@@ -33,7 +33,7 @@
       url("/cloud/pixel-cloud-c-18.svg") left 58% top 9rem / 56px auto no-repeat,
       url("/cloud/pixel-cloud-a-18.svg") left 48% top 21rem / 96px auto no-repeat,
       url("/cloud/pixel-cloud-b-10.svg") right -30px top 26rem / 100px auto no-repeat,
-      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+      var(--page-band-sky, linear-gradient(#0084b8, #0084b8)) 0 0 / 100% calc(100% - 4px) no-repeat,
     linear-gradient(transparent 50%, var(--bg) 50%);
   }
 }
@@ -50,7 +50,7 @@
       url("/cloud/pixel-cloud-b-14.svg") right 5rem top 29rem / 60px auto no-repeat,
       url("/cloud/pixel-cloud-a-10.svg") left 45% top 34.5rem / 128px auto no-repeat,
       url("/cloud/pixel-cloud-b-14.svg") left 23% top 35.75rem / 80px auto no-repeat,
-      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+      var(--page-band-sky, linear-gradient(#0084b8, #0084b8)) 0 0 / 100% calc(100% - 4px) no-repeat,
     linear-gradient(transparent 50%, var(--bg) 50%);
   }
 }

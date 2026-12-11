@@ -4,6 +4,7 @@
 import "../styles/cloud.css";
 import "../styles/cloud-pages.css";
 import "../styles/burrow-bubble-sheen.css";
+import "../styles/burrow-bubble-theme.css";
 import Base from "./Base.astro";
 import BurrowBubbleMark from "../components/BurrowBubbleMark.astro";
 import HubNav from "../components/HubNav.astro";
@@ -19,10 +20,12 @@ const { title, description, page } = Astro.props;
 ---
 
 <Base title={title} description={description} current="cloud">
-  <HubNav name="Burrow Bubble" tone="cloud" badge="Coming soon" pages={cloudPages} current={page}>
-    <BurrowBubbleMark slot="icon" size={24} />
-  </HubNav>
-  <slot />
+  <div class="bb-site" data-product="burrow-bubble">
+    <HubNav name="Burrow Bubble" tone="cloud" badge="Coming soon" pages={cloudPages} current={page}>
+      <BurrowBubbleMark slot="icon" size={24} />
+    </HubNav>
+    <slot />
+  </div>
   <script is:inline>
     // A "#" beside each section's heading, showing on hover or focus, so a section's link can be copied.
     // A section with an id gets one on its first heading; a row with an id gets one on its own.

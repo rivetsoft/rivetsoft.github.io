@@ -30,7 +30,7 @@ const { tone } = Astro.props;
     margin-top: 0;
     padding-top: 3.5rem;
     background:
-      linear-gradient(#0084b8, #0084b8) 0 0 / 100% calc(100% - 4px) no-repeat,
+      var(--page-band-sky, linear-gradient(#0084b8, #0084b8)) 0 0 / 100% calc(100% - 4px) no-repeat,
       linear-gradient(transparent 50%, var(--bg) 50%);
   }
   .band-page::before {
