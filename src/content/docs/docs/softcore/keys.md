@@ -37,7 +37,7 @@ bind.Mod+Shift+P=title="" spawn some-script
 | `Mod+Shift+Minus`, `Mod+Shift+Equal` | A shorter or taller window |
 | `Mod+Ctrl+R` | The window as tall as there is room |
 | `Mod+F` | A column as wide as the screen |
-| `Mod+C` | Centre the column |
+| `Mod+C` | Center the column |
 | `Mod+W` | The column's windows as tabs, or all showing |
 | `Mod+Shift+W` | This workspace scrolls the other way |
 | `Mod+Shift+F` | Full screen |
@@ -83,7 +83,7 @@ The first keys open the chord, and a panel shows what can come next: each key wi
 
 ## The pointer
 
-- Mod and the left button picks a window up out of its column. A window's own title bar does too. A mark in the accent colour shows where it would go: a bar between two columns for a column of its own, or the upper or lower half of a window for a place in that window's column.
+- Mod and the left button picks a window up out of its column. A window's own title bar does too. A mark in the accent color shows where it would go: a bar between two columns for a column of its own, or the upper or lower half of a window for a place in that window's column.
 - On a floating window, Mod and the left button moves it, and Mod and the right button resizes it from the nearest corner.
 - Let go where it started and nothing moves.
 

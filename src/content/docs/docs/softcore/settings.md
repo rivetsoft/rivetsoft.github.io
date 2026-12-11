@@ -30,7 +30,7 @@ env.MOZ_ENABLE_WAYLAND=1
 - **Every plain setting is one key with one typed value.** They are listed with type, range, default, label and group in one table (`SETTINGS` in `crates/softcore-settings`). The reader checks values against it. `softcore settings describe` prints it as JSON.
 - **Things there are many of have a name in their key**: `bind.KEYS`, `output.NAME`, `env.NAME`, `rule.NAME`, `layer.NAME`, `workspace.NAME`, `scratchpad.NAME`, `chord.KEYS`. Each is one line. `spawn` is a plain list, in order.
 - **A change touches one line.** The writer puts the new value where the old one stood. Comments, blank lines, the order, and keys it doesn't know are left alone.
-- **Order doesn't matter** between different keys. An empty value means "follow": the edges follow `gaps`, colours and the radius follow Rivet.
+- **Order doesn't matter** between different keys. An empty value means "follow": the edges follow `gaps`, colors and the radius follow Rivet.
 - **Softcore reads the file again the moment it changes**, whoever changed it.
 
 Lines that can't be read are listed in a panel on screen, and the rest still applies. Keys Softcore doesn't know are skipped, so a newer file still loads. `include=FILE` reads another file in place.
@@ -82,7 +82,7 @@ Rivet Shell's Displays page and its window look settings write these lines, and 
 
 ## Borders
 
-A border is one colour, or a gradient. Give it a second colour to run to, and the way it runs.
+A border is one color, or a gradient. Give it a second color to run to, and the way it runs.
 
 ```
 border=4
@@ -90,7 +90,7 @@ border_active_to=#00c8ff
 border_angle=135
 ```
 
-`border_active_to` is for the focused window and `border_inactive_to` for the others. `border_angle` is in degrees: 0 upwards, 90 to the right, 180 downwards. The first colour of each is still Rivet's unless the settings name one, so a gradient can start from the accent of the day.
+`border_active_to` is for the focused window and `border_inactive_to` for the others. `border_angle` is in degrees: 0 upwards, 90 to the right, 180 downwards. The first color of each is still Rivet's unless the settings name one, so a gradient can start from the accent of the day.
 
 ## Motion
 
@@ -102,7 +102,7 @@ A window changing size on its way is never stretched. It is drawn as it is and c
 
 ## Shadows and blur
 
-Shadows have a size (larger is softer), an offset below the window, a strength and a colour: `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`.
+Shadows have a size (larger is softer), an offset below the window, a strength and a color: `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`.
 
 What shows through a window that isn't solid is blurred: `blur`, and `blur_strength` from 1 to 10. That covers a see-through terminal, and an unfocused window with `inactive_opacity` below 1. A window is blurred against the wallpaper, not the windows under it, so the blur is made once and kept until the wallpaper changes.
 

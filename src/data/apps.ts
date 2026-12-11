@@ -169,7 +169,7 @@ export const allApps: AppEntry[] = [
     ],
     template: "softcore",
     name: "Softcore",
-    line: "A scrolling Wayland compositor that feels oh so good.",
+    line: "Open way too many windows. They all fit.",
     tagPrefixes: ["softcore-v"],
     program: "softcore",
     nav: true,
@@ -353,7 +353,7 @@ export const allApps: AppEntry[] = [
     icon: "rivet-terminal.svg",
     readme: "apps/rivet-terminal/README.md",
     summary:
-      "A terminal with tabs and split panes in layouts (Tall, Fat, Grid, Side by Side, Stacked), in the desktop's colors or any of Rivet Edit's color themes. Its keys use Ctrl+Shift, so plain Ctrl+letters reach your programs.",
+      "A terminal with tabs and split panes in six layouts, from Tall to One at a Time, in the desktop's colors or any of Rivet Edit's color themes. Its keys use Ctrl+Shift, so plain Ctrl+letters reach your programs.",
     source: `cargo build --release -p rivet-terminal
 ./target/release/rivet-terminal
 ./target/release/rivet-terminal -d ~/projects
