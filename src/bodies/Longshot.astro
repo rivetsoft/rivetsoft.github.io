@@ -1,0 +1,53 @@
+---
+import AppPage from "../components/AppPage.astro";
+import { repoUrl } from "../data/apps";
+import { shotPic } from "../data/pics";
+import { url } from "../paths";
+---
+
+<AppPage
+  slug="longshot"
+  lead="Open one picture, then arrow through the whole folder."
+  text="Zoom with the wheel, a pinch or a double-click, turn a JPEG without losing a pixel, and play slideshows and animations."
+  hero={shotPic("rivet-longshot-wide.png", "Rivet Long Shot with a photo of a lake and its camera details")}
+  rows={[
+    {
+      pic: shotPic("rivet-longshot-zoom-wide.png", "Rivet Long Shot zoomed to 100% on a photo of a coast at dusk"),
+      title: "The whole folder, in Files' order.",
+      line: "The next picture is read ahead, so it's there the moment you press the arrow.",
+      points: [
+        { icon: "floppy", text: "Steps through the folder sorted the way Rivet Files shows it" },
+        { icon: "eye", text: "Zoom to fit, to 100%, or anywhere between, around the pointer" },
+        { icon: "cursor", text: "Drag to move around a picture bigger than the window" },
+      ],
+    },
+    {
+      pic: shotPic("rivet-longshot-turn-wide.png", "Rivet Long Shot with a picture turned, offering to save it"),
+      title: "Turn it without losing a pixel.",
+      line: "Turning a JPEG changes only the note that says which way is up.",
+      points: [
+        { icon: "cd", text: "Asks before saving a picture you turned or flipped" },
+        { icon: "checkbox", text: "Writes the new file beside the old one, then swaps them in" },
+        { icon: "die", text: "PNG, WebP, TIFF and the rest keep the same pixels too" },
+      ],
+    },
+  ]}
+  facts={{
+    title: "Everything a picture viewer should do.",
+    lead: "PNG, JPEG, WebP, GIF, TIFF, SVG and more, and the preview inside camera raw files.",
+    items: [
+      { icon: "cassette", title: "Slideshows", text: "F5 fills the screen and moves on every 3, 5, 10 or 20 seconds. Animated GIF, WebP and PNG pictures play." },
+      { icon: "pager", title: "Camera details", text: "The picture's size and kind, and the camera, lens, exposure, date and place, when the camera wrote them down." },
+      { icon: "squiggle", title: "Copy, Open With, Wallpaper", text: "Copy it, open it in another app, make it the wallpaper in Rivet Shell, or move it to the trash with Undo." },
+      { icon: "lavalamp", title: "Your desktop's look", text: "Modern or Retro, light or dark, in your desktop's colors, like every Rivet app." },
+    ],
+  }}
+  download={{
+    lead: "x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root.",
+    links: [
+      { href: url("docs/getting-started/install/"), label: "Install guide" },
+      { href: url("docs/longshot/"), label: "Keys, saving and building from source" },
+      { href: `${repoUrl}/blob/main/apps/rivet-longshot/CHANGELOG.md`, label: "Changelog" },
+    ],
+  }}
+/>
