@@ -468,4 +468,56 @@ table.t td{padding:18px 28px 18px 0;border-top:2px solid rgba(36,18,27,.16);vert
 .mchat-row{display:flex;align-items:center;gap:16px;font-size:30px}
 .mchat-row img{height:64px}
 .mchat .mchat-b{margin-top:16px;background:var(--pink);color:#000 !important;font-size:24px;padding:14px 20px;border-radius:14px;display:inline-block}
-.ht-d53f8c{background-image:url(%BOOK%dd57dff35068.png)}.ht-24121b{background-image:url(%BOOK%6f4378530b7c.png)}
+
+/* 09 Burrow Bubble, in Sheen */
+.bg-bbw{background:#fcfaff}.bg-bbp{background:#f2eef6}.bg-bbd{background:#17112a;color:#f2eef6}
+.bg-bbd .folio{color:#aca3bd}.bg-bbd .div-num{color:#e38cc6}.bg-bbd .div-title{color:#f2eef6}.s-sheen{background:#b4a4f0}
+.bg-bbd .sticker{border-color:#000;box-shadow:6px 6px 0 #000}
+.bb{color:#211432}.bb .kicker{color:#8d2f73}.bb .lede{color:#3a2d4a}.bb .note{color:#625a6e}
+.bb .rules li::before{background:#c44a9c;box-shadow:3px 3px 0 #211432}
+.bb .card,.bb .shot{border-color:#211432;box-shadow:8px 8px 0 #211432}
+.bb table.t th,.bb .cons-t td.k{color:#8d2f73}
+.bb .stage.bg-bbw{background:#fcfaff}.bb .stage.bg-bbd{background:#17112a}
+.bb .wr.dont span{text-decoration-color:rgba(196,74,156,.75)}
+.bb-what{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:center;flex:1}
+.bb-what-art img{width:100%}
+.bb-what .big{margin-bottom:40px}
+.bb-eg{margin-top:auto;border-left:8px solid #c44a9c;padding:8px 0 8px 36px;max-width:1500px}
+.bb-eg .kicker{margin-bottom:16px}
+.mh-art img{max-width:760px}
+.bb-vs{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:28px;flex:1}
+.bb-v,.bb-lt{border:3px solid #211432;display:flex;align-items:center;justify-content:center;position:relative}
+.bb-v img{height:62%}
+.bb-v span,.bb-lt span{position:absolute;left:22px;bottom:16px;font:700 16px/1 "Space Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:#625a6e}
+.bg-bbd.bb-v span,.bg-bbd.bb-lt span{color:#aca3bd}
+.bb-lts{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:22px 28px;flex:1}
+.bb-lt img{height:66%}
+.bb-pxs{display:flex;flex-direction:column;gap:26px}
+.bb-pxrow{border:3px solid #211432;display:grid;grid-template-columns:repeat(4,1fr);align-items:end;padding:30px 30px 22px;height:236px}
+.bb-px{display:grid;grid-template-columns:auto auto;align-items:end;gap:6px 22px}
+.bb-px span{grid-column:1/3;font:700 16px/1 "Space Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:#625a6e;margin-top:12px}
+.bg-bbd .bb-px span{color:#aca3bd}
+.bb-pal{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:22px;flex:1;margin-bottom:10px}
+.bb-sw{border-color:#211432;box-shadow:6px 6px 0 #211432;padding:24px 22px}
+.bb-sw .nm{font-size:30px}.bb-sw .vals{font-size:17px}.bb-sw .vals b{font-size:22px}.bb-sw .role{font-size:18px}
+.bb-sw-big{grid-row:1/3}.bb-sw-big .nm{font-size:64px}
+.bb-ic{padding:34px 40px;display:flex;flex-direction:column}
+.bb-ic-main{display:flex;align-items:flex-end;gap:40px}
+.bb-ic-main>img{width:210px;height:210px}
+.bb-ic-sm{display:flex;align-items:flex-end;gap:22px;padding-bottom:12px}
+.bb-ic-l{font-size:23px;line-height:1.4;margin:22px 0 24px}
+.bb-ic-sib{display:flex;gap:26px;margin-top:auto;padding:22px 26px;background:#e9dee5;border:2px solid #211432}
+.bb-ic-sib img{width:76px;height:76px}
+.bb-side{display:grid;grid-template-columns:1fr 1fr;gap:34px;height:330px;margin-bottom:50px}
+.bb-sd{border:3px solid #211432;display:flex;align-items:center;justify-content:center;gap:50px}
+.bb-sd img{height:72px}.bb-sd i{width:2px;height:84px}
+.bb-sd{gap:36px}
+.bb-say{font-size:30px;font-weight:500;line-height:1.3;padding:0 34px;text-align:center}
+.bb-pun{font-family:"Barlow Condensed";font-size:46px;color:#c44a9c}
+.bb-faces{display:flex;gap:10px}.bb-faces img{width:66px}
+.bb-mz{display:flex;align-items:flex-end;gap:16px}.bb-mz img:first-child{width:150px}.bb-mz img:last-child{height:190px}
+.bb-ringed{position:relative;width:190px;height:190px}.bb-ringed img{width:190px}
+.bb-ringed .bb-badge{position:absolute;width:84px;right:-26px;bottom:-14px;background:#fffafc;border-radius:50%}
+
+.p-bbpairs .ph{margin-bottom:30px}.p-bbpairs .pt{height:150px}
+.ht-d53f8c{background-image:url(%BOOK%dd57dff35068.png)}.ht-24121b{background-image:url(%BOOK%6f4378530b7c.png)}.ht-c44a9c{background-image:url(%BOOK%939383bb8e8a.png)}
