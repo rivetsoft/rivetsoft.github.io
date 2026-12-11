@@ -1,7 +1,7 @@
 import type { AppEntry } from "./data/apps";
 import type { AppRelease } from "./data/release-model";
 
-export const siteRoot = "https://rivetsoft.github.io/";
+export const siteRoot = "https://rivetsoft.org/";
 export const person = {
   "@type": "Person",
   name: "Aaron Mazade",

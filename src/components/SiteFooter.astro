@@ -108,7 +108,7 @@ const social = [
             <li><a href={url(item.path)}>{item.label}</a></li>
           ))}
           <li><a href={url("docs/contributing/ethos/")}>Ethos</a></li>
-          <li><a href={url("docs/privacy/")}>Privacy</a></li>
+          <li><a href={url("privacy/")}>Privacy</a></li>
         </ul>
       </section>
       <section class="rf-col" aria-labelledby="rf-compare">
@@ -126,6 +126,7 @@ const social = [
           <li><a class="rf-repo" href="https://github.com/rivetsoft"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d={githubMark} /></svg>GitHub</a></li>
           <li><a rel="me" href={mastodonUrl}>Mastodon</a></li>
           <li><a href={xUrl}>X</a></li>
+          <li><a href="mailto:hello@rivetsoft.org">hello@rivetsoft.org</a></li>
           <li><a href={`${repoUrl}/issues`}>Report a Bug</a></li>
           <li><a href={featureRequestUrl}>Request a Feature</a></li>
           <li><a href={url("docs/contributing/")}>Contributing</a></li>
@@ -139,7 +140,7 @@ const social = [
         <a href={`${repoUrl}/blob/main/LICENSE-MIT`}>MIT</a> or <a href={`${repoUrl}/blob/main/LICENSE-APACHE`}>Apache-2.0</a>.
         <span class="rf-vibe">Proudly vibe-coded with sloppy love.</span>
       </p>
-      <p class="rf-visits">Visits are counted with self-hosted Umami. No cookies, no personal data.</p>
+      <p class="rf-visits">Visits are counted with a counter we host ourselves. No cookies. <a href={url("privacy/")}>What that means</a></p>
     </div>
   </div>
 </footer>

@@ -52,7 +52,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "rivetctl";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "greeter" | "rivetctl";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -590,21 +590,26 @@ utilities/rivet-dev pdfium
   {
     slug: "greeter",
     spotlight: "desktop",
-    comingSoon: true,
+    template: "greeter",
     name: "Rivet Greeter",
     tagPrefixes: ["rivet-greeter-v"],
     nav: false,
     applicationCategory: "DesktopApplication",
     icon: "rivet-greeter.svg",
     readme: "apps/rivet-greeter/README.md",
+    systemInstall: true,
+    cardShot: "rivet-greeter-wide.png",
+    cardAlt: "Rivet Greeter: the time, Sam Rivers and the password field over a blurred wallpaper",
+    cardCaption: "Rivet Greeter, waiting for Sam's password.",
     homePoints: [
       { icon: "lavalamp", text: "Your wallpaper and colors before you sign in" },
       { icon: "smiley", text: "Opens on whoever changed their wallpaper last" },
       { icon: "globe", text: "Runs in cage, Sway or Softcore" },
     ],
     homeShots: [
-      { file: "screenshots/rivet-greeter-wide.png", alt: "Rivet Greeter: the time, who's signing in and the password field over a wallpaper" },
-      { file: "screenshots/rivet-greeter-error-wide.png", alt: "Rivet Greeter after a wrong password, saying Caps Lock is on" },
+      { file: "screenshots/rivet-greeter-wide.png", alt: "Rivet Greeter: the time, Sam Rivers and the password field over a blurred wallpaper" },
+      { file: "screenshots/rivet-greeter-retro-wide.png", alt: "Rivet Greeter in the Retro style, with the clock as a tilted orange sticker" },
+      { file: "screenshots/rivet-greeter-error-wide.png", alt: "Rivet Greeter after a wrong password, with the field outlined in red" },
     ],
   },
   {
@@ -735,7 +740,7 @@ export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug)
 
 /** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */
 export const archKey = {
-  url: "https://rivetsoft.github.io/rivet.asc",
+  url: "https://rivetsoft.org/rivet.asc",
   fingerprint: "9D6850C37B9F5792F8B95E9FE72BA066C6912598",
 };
 

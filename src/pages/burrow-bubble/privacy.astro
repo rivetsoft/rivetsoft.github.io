@@ -11,7 +11,8 @@ const terms = [
     term: "What Rivetsoft sees",
     lines: [
       "Yeah, we've got some website analytics. All the apps are telemetry-free.",
-      "This website counts visits with Umami, which Rivetsoft runs itself, with no cookies and no personal data. The apps and Burrow Bubble send us nothing: there's no account, no sign-up and no billing, and nothing phones home.",
+      `This website counts visits with a counter we host ourselves, as <a href="${url("privacy/")}">its privacy page</a> explains.`,
+      "The apps and Burrow Bubble send us nothing: there's no account, no sign-up and no billing, and nothing phones home.",
       "Rivetsoft doesn't host Burrow Bubble for anyone, so there's no copy of your data for us to keep safe, sell or lose.",
     ],
   },
@@ -85,7 +86,7 @@ const terms = [
           <div>
             <dt>{item.term}</dt>
             {item.lines.map((line) => (
-              <dd>{line}</dd>
+              <dd set:html={line} />
             ))}
           </div>
         ))

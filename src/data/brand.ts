@@ -144,8 +144,8 @@ export const links = [
   { name: "GitHub", url: "https://github.com/rivetsoft", label: "github.com/rivetsoft" },
   { name: "YouTube", url: "https://www.youtube.com/@rivetsoft", label: "youtube.com/@rivetsoft" },
   { name: "X", url: "https://x.com/rivetsoft", label: "x.com/rivetsoft" },
-  { name: "Blog", url: "/blog/", label: "rivetsoft.github.io/blog" },
-  { name: "RSS", url: "/rss.xml", label: "rivetsoft.github.io/rss.xml" },
+  { name: "Blog", url: "/blog/", label: "rivetsoft.org/blog" },
+  { name: "RSS", url: "/rss.xml", label: "rivetsoft.org/rss.xml" },
 ] as const;
 
 /** Every app's icon, by name, held apps too, with Burrow Bubble's mark. SVGs in public/; a `png`
