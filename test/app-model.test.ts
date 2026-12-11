@@ -15,16 +15,18 @@ test("every app outside the desktop and Rivet Manager is in a known Apps group",
   }
 });
 
-test("the desktop section holds Rivet Shell and Softcore, with Rivet Greeter coming soon", () => {
+test("the desktop section holds Rivet Shell, Softcore and Rivet Greeter", () => {
   const desktop = apps.filter((app) => app.spotlight === "desktop");
   assert.deepEqual(
-    desktop.filter((app) => !app.comingSoon).map((app) => app.slug),
-    ["shell", "softcore"],
+    desktop.map((app) => app.slug),
+    ["shell", "softcore", "greeter"],
   );
-  assert.deepEqual(
-    desktop.filter((app) => app.comingSoon).map((app) => app.slug),
-    ["greeter"],
-  );
+  assert.ok(desktop.every((app) => !app.comingSoon));
+});
+
+test("Rivet Greeter installs for everyone, so the apps' install guide leaves it out", () => {
+  assert.ok(releaseApps.some((app) => app.slug === "greeter"));
+  assert.equal(installApps.find((app) => app.slug === "greeter"), undefined);
 });
 
 test("held apps stay off the site, its menus and the install guide", () => {
@@ -43,7 +45,7 @@ test("the Arch repository's packages are the thirteen released apps, with no com
 
 test("coming soon apps are listed, but get no page, menu link, download or install line", () => {
   const soon = apps.filter((app) => app.comingSoon).map((app) => app.slug);
-  assert.deepEqual(soon, ["longshot", "reader", "cinema", "riveting", "greeter", "mail", "contacts", "bookmarks", "recap"]);
+  assert.deepEqual(soon, ["longshot", "reader", "cinema", "riveting", "mail", "contacts", "bookmarks", "recap"]);
   for (const list of [pageApps, navApps, releaseApps, installApps]) {
     assert.ok(list.every((app) => !app.comingSoon));
   }

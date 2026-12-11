@@ -15,6 +15,7 @@ import EditBody from "../bodies/Edit.astro";
 import TerminalBody from "../bodies/Terminal.astro";
 import ManagerBody from "../bodies/Manager.astro";
 import ColorBody from "../bodies/Color.astro";
+import GreeterBody from "../bodies/Greeter.astro";
 import RivetctlBody from "../bodies/Rivetctl.astro";
 import { featureRequestFor, pageApps, repoUrl, type AppEntry } from "../data/apps";
 import { releaseFor } from "../data/releases";
@@ -52,6 +53,7 @@ const bodies = {
   terminal: TerminalBody,
   manager: ManagerBody,
   color: ColorBody,
+  greeter: GreeterBody,
   rivetctl: RivetctlBody,
 } as const;
 const Body = app.template ? bodies[app.template] : null;

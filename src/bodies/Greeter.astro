@@ -1,0 +1,52 @@
+---
+import AppPage from "../components/AppPage.astro";
+import { repoUrl } from "../data/apps";
+import { shotPic } from "../data/pics";
+import { url } from "../paths";
+---
+
+<AppPage
+  slug="greeter"
+  lead="Look good before you log in."
+  text="The login screen in the wallpaper and colors you chose last, with Rivet Shell's lock screen as its face. Pick the desktop to start at the end of the password field, and it remembers."
+  hero={shotPic("rivet-greeter-wide.png", "Rivet Greeter: the time, Sam Rivers and the password field over a blurred wallpaper")}
+  rows={[
+    {
+      pic: shotPic("rivet-greeter-retro-wide.png", "Rivet Greeter in the Retro style, with the clock as a tilted orange sticker"),
+      title: "Your lock screen, at the door.",
+      line: "It takes the look you chose for Rivet Shell's lock screen, Modern or Retro.",
+      points: [
+        { icon: "lavalamp", text: "Your wallpaper, accent and clock format" },
+        { icon: "squiggle", text: "The Modern card or the Retro sticker clock" },
+        { icon: "globe", text: "rivet-greeter sync leaves your look from any other desktop" },
+      ],
+    },
+    {
+      pic: shotPic("rivet-greeter-error-wide.png", "Rivet Greeter after a wrong password, with the field outlined in red"),
+      title: "Typos get a red card.",
+      line: "A wrong password turns the field red and says so, and you type it again.",
+      points: [
+        { icon: "smiley", text: "Up or Down goes to the next account" },
+        { icon: "cursor", text: "Click the desktop's name, or press Left or Right, to change it" },
+        { icon: "checkbox", text: "Orca reads the field and buttons, and Tab reaches the power buttons" },
+      ],
+    },
+  ]}
+  facts={{
+    title: "A login screen, and that's it.",
+    lead: "With more than one screen, it sits on one and the others show your wallpaper.",
+    items: [
+      { icon: "floppy", title: "Signs in through greetd", text: "greetd checks the password and starts the desktop you picked, else the one you used last." },
+      { icon: "cassette", title: "cage, Sway or Softcore", text: "It runs in any of them. sudo rivet-greeter --setup prints the lines for greetd's settings." },
+      { icon: "eye", title: "Everyone's own wallpaper", text: "It opens on whoever changed their wallpaper last, in their colors and with their clock." },
+      { icon: "pager", title: "Nothing private left out", text: "The shared folder holds each person's look and wallpaper, never a password, and only they can change theirs." },
+    ],
+  }}
+  download={{
+    lead: "Rivet Greeter is an alpha. Not there yet: a keyboard layout switch, and sign-ins that ask for a code after the password. It installs for everyone with the install.sh in its download, then you point greetd at it.",
+    links: [
+      { href: url("docs/greeter/"), label: "Setting it up with greetd" },
+      { href: `${repoUrl}/blob/main/apps/rivet-greeter/CHANGELOG.md`, label: "Changelog" },
+    ],
+  }}
+/>
