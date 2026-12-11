@@ -36,9 +36,10 @@ interface Props {
   download: { lead: string; links: { href: string; label: string }[]; small?: string };
   /** Show the newest release's notes in a band of their own, above the download. */
   releaseNotes?: boolean;
-  /** The mascot scene beside the downloads, as SVG text, and what it shows. */
-  art: string;
-  artLabel: string;
+  /** The mascot scene beside the downloads, as SVG text, and what it shows. An app with no scene
+      of its own shows its icon there instead. */
+  art?: string;
+  artLabel?: string;
 }
 
 const { slug, lead, text, hero, rows = [], facts, gallery, download, releaseNotes = false, art, artLabel } = Astro.props;
@@ -165,5 +166,13 @@ const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\
     </p>
     {download.small && <p class="app-download-small">{download.small}</p>}
   </div>
-  <div class="app-download-rivet" role="img" aria-label={artLabel} set:html={art} />
+  {
+    art ? (
+      <div class="app-download-rivet" role="img" aria-label={artLabel} set:html={art} />
+    ) : (
+      <div class="app-download-icon">
+        <img src={url(app.icon)} width="256" height="256" alt="" />
+      </div>
+    )
+  }
 </section>
