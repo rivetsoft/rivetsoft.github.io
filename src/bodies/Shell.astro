@@ -29,8 +29,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
 
 <AppPage
   slug="shell"
-  lead="A Wayland desktop shell."
-  text={`Panels, a dock, a launcher, quick settings, notifications, widgets and the wallpaper. For compositors with layer-shell: niri, Hyprland, Sway and others, not GNOME.${release ? "" : " There is no release yet, so you build it from source."}`}
+  more={release ? undefined : "There is no release yet, so you build it from source."}
   hero={await pic(desktop, "Rivet Shell with a floating top panel, a clock and system readings, and a dock, over a wallpaper of Rivet at dusk")}
   rows={[
     {

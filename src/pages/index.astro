@@ -2,7 +2,7 @@
 import BurrowBubbleMark from "../components/BurrowBubbleMark.astro";
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
-import { appCategories, apps, byReleaseStatus, releaseWord, repoUrl, statusFor } from "../data/apps";
+import { appCategories, apps, byReleaseStatus, releaseWord, repoUrl, statusFor, words } from "../data/apps";
 import { catalog, releaseFor, releasesLink } from "../data/releases";
 import { screenshot, shotSizes } from "../data/shots";
 import Screenshot from "../components/Screenshot.astro";
@@ -34,9 +34,9 @@ const appGroups = appCategories
   .filter((group) => group.rows.length > 0);
 const heroAlt = "Rivet Shell over a wallpaper of Rivet at dusk, with a Rivet Files window in front";
 
-// The canonical one-line description, word for word, for search results and link previews. The hero
-// keeps its own words.
-const description = "A whole Linux desktop in Rust and egui: one look, one set of apps and one installer.";
+// The canonical one-line description, word for word, for search results and link previews: the line
+// under the home page's headline (src/data/copy.json). The hero keeps its own words.
+const description = words.home.line!;
 const lede =
   "Nifty apps and tools for Linux. Like a dope file manager, note-taking, FTP client, code editor, terminal, calendar and color picker, all in your wallpaper's colors. On top of that we got rad tools for a desktop shell, compositor and adding squiglies to your screenshots, plus one app that installs the lot. How badass is that!?!? Not only that, but we use robots to do our bidding — under the guise of human direction.";
 
@@ -433,7 +433,7 @@ import islandArt from "../assets/mascot/island.svg?raw";
     </svg>
     <div class="cta-layout">
       <div class="cta-copy">
-        <h2 id="cta-title">Get Ready for a Riveting Experience Like Never Before!</h2>
+        <h2 id="cta-title">{words.cta.headline}</h2>
         <div class="cta-actions">
           <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Getting Started →</a>
           <a class="btn btn-secondary" href={repoUrl}>GitHub</a>

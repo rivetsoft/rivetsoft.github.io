@@ -91,11 +91,8 @@ const looks = [
     )}
   </p>
   <h1>Rivet Notes</h1>
-  <p class="band-page-lead">Markdown notes in plain folders.</p>
-  <p>
-    A vault is any folder of Markdown files. Nothing to import, nothing locked in, and any other
-    Markdown app can open the same notes.
-  </p>
+  <p class="band-page-lead">{app.line}</p>
+  <p>{app.summary} Nothing to import, and nothing locked in.</p>
   <div class="cta-actions">
     <a class="btn btn-primary" href={release ? releasesLink("notes") : "#download"}>Download →</a>
     <a class="btn btn-secondary" href={url("docs/notes/")}>Docs</a>

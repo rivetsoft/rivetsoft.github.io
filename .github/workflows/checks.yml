@@ -41,6 +41,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Test
         run: npm test
+      # Every app's words come from src/data/copy.json (vendored from rivetsoft/apps); this fails on
+      # a page that writes its own, or a lead that breaks the words rules (scripts/copy-check.mjs).
+      - name: Words check
+        run: npm run copy:check
       - name: Link check
         run: node scripts/check-links.mjs
       - name: Cache Playwright's Chromium

@@ -1,3 +1,5 @@
+import copy from "./copy.json" with { type: "json" };
+
 export type AppStatus = "released" | "alpha" | "unreleased" | "someday" | "soon";
 
 /**
@@ -43,9 +45,9 @@ export interface AppEntry {
   nav: boolean;
   /** Short header label. Defaults to the name. */
   navLabel?: string;
-  /** One line for the Apps menu. */
+  /** One line for the Apps menu and the cards: the app's headline, from src/data/copy.json. */
   line: string;
-  /** Home index and generic page. Also the meta description. */
+  /** Home index and generic page. Also the meta description. The line under the headline, from src/data/copy.json. */
   summary: string;
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
@@ -119,8 +121,23 @@ export function featureRequestFor(app: { name: string }): string {
   return `${repoUrl}/issues/new?${params}`;
 }
 
-/** Every app, held ones included. The site reads apps. */
-export const allApps: AppEntry[] = [
+/**
+ * Each app's public words, from rivetsoft/apps: its headline, the line under it and its short
+ * summary, written there by `rivet copy sync` and vendored here by `npm run copy:sync`. Change them
+ * in the app's Cargo.toml, never here (docs/copy.md in rivetsoft/apps).
+ */
+export type Words = { name?: string; headline: string; line?: string; short?: string; promo?: string; pending?: boolean };
+export const words = copy as { home: Words; cta: Words; apps: Record<string, Words> };
+
+/** An app's words, by its slug. */
+export function wordsFor(slug: string): Words {
+  const found = words.apps[slug];
+  if (!found) throw new Error(`No words for ${slug} in src/data/copy.json: run npm run copy:sync`);
+  return found;
+}
+
+/** The apps as listed, before their words are added. */
+const listed: Omit<AppEntry, "line" | "summary">[] = [
   {
     slug: "shell",
     homeShots: [
@@ -129,7 +146,6 @@ export const allApps: AppEntry[] = [
       { file: "shell/settings-appearance.jpg", alt: "Rivet Shell settings, Appearance page, with style, accent, and color use" },
     ],
     name: "Rivet Shell",
-    line: "A Wayland desktop shell: panel, dock, launcher and wallpaper.",
     tagPrefixes: ["rivet-shell-v"],
     nav: true,
     navLabel: "Shell",
@@ -146,8 +162,6 @@ export const allApps: AppEntry[] = [
       { icon: "globe", text: "Runs on niri, Hyprland and Sway too" },
       { icon: "cassette", text: "Plugins put apps on the panel and in the launcher" },
     ],
-    summary:
-      "A Wayland desktop shell: panel, dock, launcher, quick settings, notifications, widgets and wallpaper. It colors the desktop from the wallpaper with matugen. Needs a layer-shell compositor (niri, Hyprland, Sway and others, not GNOME).",
     points: [
       "A panel with workspaces, the focused window, clock, volume, battery, notifications and a power menu. Top or bottom, floating or edge to edge.",
       "A dock of pinned apps, then open ones. A dot shows when a window is open. Files, Terminal, Edit and Notes start pinned.",
@@ -169,7 +183,6 @@ export const allApps: AppEntry[] = [
     ],
     template: "softcore",
     name: "Softcore",
-    line: "A scrolling Wayland compositor that feels oh so good.",
     tagPrefixes: ["softcore-v"],
     program: "softcore",
     nav: true,
@@ -186,14 +199,11 @@ export const allApps: AppEntry[] = [
       { icon: "cassette", text: "Tabs, floats and scratchpads" },
       { icon: "yinyang", text: "Built in Rust with Smithay" },
     ],
-    summary:
-      "A scrolling Wayland compositor for the Rivet desktop, built in Rust with Smithay. Scroll side to side or up and down, with workspaces per display, tabs, floating windows, an overview and chords. It is early, and its releases are pre-releases.",
   },
   {
     slug: "manager",
     template: "manager",
     name: "Rivet Manager",
-    line: "Installs and updates the shell and the apps.",
     tagPrefixes: ["rivet-manager-v", "rivet-welcome-v"],
     renamedFrom: { name: "Rivet Welcome", tagPrefix: "rivet-welcome-v", program: "rivet-welcome" },
     archPackage: "rivet-manager",
@@ -206,8 +216,6 @@ export const allApps: AppEntry[] = [
     cardCaption: "Rivet Manager, with two updates ready.",
     icon: "rivet-manager.svg",
     readme: "apps/rivet-manager/README.md",
-    summary:
-      "Optional. Installs and updates Rivet Shell and the apps from their GitHub releases, and looks for new versions from a tray icon. Every app can still be installed from its own release.",
     points: [
       "Lists every Rivet app, with Install, Update, Open or Remove. A later app with a rivet-something-v tag and a Linux archive shows up too.",
       "Downloads the archive for this computer, checks the published sha256, and runs install.sh. The program goes in ~/.local/bin. No password.",
@@ -233,7 +241,6 @@ export const allApps: AppEntry[] = [
       { icon: "alien", text: "A file picker for the whole desktop, over xdg-desktop-portal" },
     ],
     name: "Rivet Files",
-    line: "The file manager your friends will want.",
     tagPrefixes: ["rivet-files-v", "v"],
     program: "rivet-files",
     nav: true,
@@ -243,7 +250,6 @@ export const allApps: AppEntry[] = [
     cardShot: "icons-wide.png",
     icon: "rivet-files.svg",
     readme: "apps/rivet-files/README.md",
-    summary: "The file manager your friends will want. Find any folder in a few keystrokes, preview files without opening them, and undo almost anything.",
   },
   {
     slug: "ftp",
@@ -258,7 +264,6 @@ export const allApps: AppEntry[] = [
       { icon: "eightball", text: "Bring your GUI connections into the terminal" },
     ],
     name: "Rivet FTP",
-    line: "Dual-pane SFTP, with a transfer queue.",
     tagPrefixes: ["rivet-ftp-v"],
     nav: true,
     navLabel: "FTP",
@@ -267,8 +272,6 @@ export const allApps: AppEntry[] = [
     cardShot: "ftp-connected-wide.png",
     icon: "rivet-ftp.svg",
     readme: "apps/rivet-ftp/README.md",
-    summary:
-      "Dual-pane SFTP, with a transfer queue and saved connections the command line can use. FTP and FTPS are not built yet.",
   },
   {
     slug: "notes",
@@ -285,7 +288,6 @@ export const allApps: AppEntry[] = [
       { icon: "checkbox", text: "Todos as a list or a kanban board" },
     ],
     name: "Rivet Notes",
-    line: "Markdown notes in plain folders.",
     tagPrefixes: ["rivet-notes-v"],
     nav: true,
     navLabel: "Notes",
@@ -294,8 +296,6 @@ export const allApps: AppEntry[] = [
     cardShot: "notes-live-wide.png",
     icon: "rivet-notes.svg",
     readme: "apps/rivet-notes/README.md",
-    summary:
-      "Markdown notes in plain folders: live editing, links, properties, and a todos list or board.",
   },
   {
     slug: "edit",
@@ -313,7 +313,6 @@ export const allApps: AppEntry[] = [
       { icon: "flame", text: "Vim key bindings, optional" },
     ],
     name: "Rivet Edit",
-    line: "A lightweight code editor for folders and files.",
     tagPrefixes: ["rivet-edit-v"],
     nav: true,
     navLabel: "Edit",
@@ -324,8 +323,6 @@ export const allApps: AppEntry[] = [
     cardCaption: "Rivet Edit with a Rust project open.",
     icon: "rivet-edit.svg",
     readme: "apps/rivet-edit/README.md",
-    summary:
-      "A lightweight code editor: open a folder or single files, tree-sitter colors for a dozen languages, and Go to File and Commands on the same quick panel as the other apps.",
     source: `cargo build --release -p rivet-edit
 ./target/release/rivet-edit [FOLDER] [FILE...]
 ./target/release/rivet-edit --install-desktop-entry`,
@@ -342,7 +339,6 @@ export const allApps: AppEntry[] = [
       { icon: "squiggle", text: "Tabs, panes, detach and re-attach" },
     ],
     name: "Rivet Terminal",
-    line: "A terminal with tabs and split panes.",
     tagPrefixes: ["rivet-terminal-v"],
     nav: true,
     navLabel: "Terminal",
@@ -352,8 +348,6 @@ export const allApps: AppEntry[] = [
     cardCaption: "Rivet Terminal with three panes.",
     icon: "rivet-terminal.svg",
     readme: "apps/rivet-terminal/README.md",
-    summary:
-      "A terminal with tabs and split panes in layouts (Tall, Fat, Grid, Side by Side, Stacked), in the desktop's colors or any of Rivet Edit's color themes. Its keys use Ctrl+Shift, so plain Ctrl+letters reach your programs.",
     source: `cargo build --release -p rivet-terminal
 ./target/release/rivet-terminal
 ./target/release/rivet-terminal -d ~/projects
@@ -372,7 +366,6 @@ export const allApps: AppEntry[] = [
       { icon: "floppy", text: "Palettes GIMP, Inkscape and Krita open" },
     ],
     name: "Rivet Color",
-    line: "A color picker, with shades, harmonies and palettes.",
     tagPrefixes: ["rivet-color-v"],
     nav: true,
     navLabel: "Color",
@@ -382,8 +375,6 @@ export const allApps: AppEntry[] = [
     cardCaption: "Rivet Color with a picked color.",
     icon: "rivet-color.svg",
     readme: "apps/rivet-color/README.md",
-    summary:
-      "A color picker: pick a color from anywhere on the screen with a loupe, and it's copied in hex, RGB, HSL or OKLCH. Its shades, harmonies and contrast, a history, and palettes kept as GIMP palette files.",
     source: `cargo build --release -p rivet-color
 ./target/release/rivet-color
 ./target/release/rivet-color pick
@@ -401,7 +392,6 @@ export const allApps: AppEntry[] = [
     ],
     category: "media",
     name: "Rivet Snip",
-    line: "Clip and mark up a screenshot.",
     tagPrefixes: ["rivet-snip-v"],
     nav: false,
     applicationCategory: "GraphicsApplication",
@@ -410,8 +400,6 @@ export const allApps: AppEntry[] = [
     cardCaption: "Rivet Snip with a marked-up screenshot.",
     icon: "rivet-snip.svg",
     readme: "apps/rivet-snip/README.md",
-    summary:
-      "Clip and mark up a screenshot, then copy or save it: crop, arrows, boxes, text, numbered steps, and blur for what shouldn't be read.",
     points: [
       "Crop, then draw arrows, lines, boxes, ovals and freehand, highlight, type text and place numbered steps.",
       "Blur what shouldn't be read. The saved picture has squares of averaged color there, not a cover that could be lifted off.",
@@ -431,7 +419,6 @@ export const allApps: AppEntry[] = [
     ],
     category: "files",
     name: "Rivet Vice",
-    line: "An archive manager.",
     tagPrefixes: ["rivet-vice-v"],
     nav: false,
     applicationCategory: "UtilitiesApplication",
@@ -440,8 +427,6 @@ export const allApps: AppEntry[] = [
     cardCaption: "Rivet Vice, looking inside an archive.",
     icon: "rivet-vice.svg",
     readme: "apps/rivet-vice/README.md",
-    summary:
-      "An archive manager: open an archive and walk through it folder by folder, take out all of it or some, and make new ones.",
     points: [
       "Zip, tar of every kind, 7z and more, using the archive tools the computer already has.",
       "Extract All into a folder you choose, or Extract Selected for only some rows. Nothing already there is written over.",
@@ -461,7 +446,6 @@ export const allApps: AppEntry[] = [
     ],
     category: "organize",
     name: "Rivet Calendar",
-    line: "A calendar in plain .ics folders.",
     tagPrefixes: ["rivet-calendar-v"],
     nav: false,
     applicationCategory: "ProductivityApplication",
@@ -470,8 +454,6 @@ export const allApps: AppEntry[] = [
     cardCaption: "Rivet Calendar's month view.",
     icon: "rivet-calendar.svg",
     readme: "apps/rivet-calendar/README.md",
-    summary:
-      "A calendar kept in plain .ics folders, by month, week, day or as a list, with CalDAV, Google and Microsoft accounts and feeds to subscribe to.",
     points: [
       "Make, change and delete events, whole-day and repeating ones too, and change one occurrence or all of them.",
       "Plain folders that vdirsyncer and khal share.",
@@ -493,7 +475,6 @@ export const allApps: AppEntry[] = [
     homeIcon: "rivet-fetch.svg",
     category: "development",
     name: "Rivet Fetch",
-    line: "rivetfetch: this computer at a glance in the terminal, beside the mascot.",
     tagPrefixes: ["rivet-fetch-v"],
     program: "rivetfetch",
     nav: false,
@@ -502,8 +483,6 @@ export const allApps: AppEntry[] = [
     cardAlt: "rivetfetch in Rivet Terminal: the mascot beside the computer's OS, kernel, CPU, memory and Rivet apps",
     cardCaption: "rivetfetch in Rivet Terminal.",
     readme: "apps/rivet-fetch/README.md",
-    summary:
-      "A system summary in the terminal, beside Rivet the mascot, in the desktop's accent: OS, host, kernel, uptime, packages, shell, window manager, CPU, GPU and memory.",
     points: [
       "Screens, theme, disk, battery and the Rivet apps installed are there to add.",
       "Choose what to show and in what order, and the picture beside it: the mascot, none, or a fastfetch logo file.",
@@ -515,7 +494,6 @@ export const allApps: AppEntry[] = [
     category: "media",
     template: "longshot",
     name: "Rivet Long Shot",
-    line: "Open one picture, then arrow through the whole folder.",
     icon: "rivet-longshot.svg",
     homePoints: [
       { icon: "eye", text: "Zoom with the wheel, a pinch or a double-click" },
@@ -534,8 +512,6 @@ export const allApps: AppEntry[] = [
     cardAlt: "Rivet Long Shot with a photo of a lake and its camera details",
     cardCaption: "Rivet Long Shot with a photo and its camera details.",
     readme: "apps/rivet-longshot/README.md",
-    summary:
-      "A picture viewer: open one picture, then arrow through the whole folder in Rivet Files' order. Zoom with the wheel, a pinch or a double-click, turn a JPEG without losing a pixel, and play slideshows and animations.",
     source: `cargo build --release -p rivet-longshot
 ./target/release/rivet-longshot ~/Pictures
 ./target/release/rivet-longshot --install-desktop-entry`,
@@ -545,7 +521,6 @@ export const allApps: AppEntry[] = [
     category: "files",
     template: "reader",
     name: "Rivet Reader",
-    line: "A reader for PDFs, comic books and pictures.",
     icon: "rivet-reader.svg",
     homePoints: [
       { icon: "floppy", text: "One long scroll or a page at a time" },
@@ -564,8 +539,6 @@ export const allApps: AppEntry[] = [
     cardAlt: "Rivet Reader reading a field guide, with the page thumbnails beside it",
     cardCaption: "Rivet Reader with a field guide open.",
     readme: "apps/rivet-reader/README.md",
-    summary:
-      "A document reader that opens every PDF and comic on the page you left it at: one long scroll or a page at a time, with thumbnails, the outline, search, links and dark pages.",
     source: `cargo build --release -p rivet-reader
 utilities/rivet-dev pdfium
 ./target/release/rivet-reader --install-desktop-entry`,
@@ -575,7 +548,6 @@ utilities/rivet-dev pdfium
     category: "media",
     comingSoon: true,
     name: "Rivet Cinema",
-    line: "A video and music player.",
     icon: "rivet-cinema.svg",
     homePoints: [
       { icon: "cd", text: "Files, folders and playlists in one queue" },
@@ -591,8 +563,6 @@ utilities/rivet-dev pdfium
     nav: false,
     applicationCategory: "MultimediaApplication",
     readme: "apps/rivet-cinema/README.md",
-    summary:
-      "A video and music player: a queue of files, folders and playlists, previews as you seek, tracks and subtitles, and it picks up where you left off.",
   },
   {
     slug: "riveting",
@@ -600,7 +570,6 @@ utilities/rivet-dev pdfium
     comingSoon: true,
     page: "riveting/",
     name: "Riveting",
-    line: "A chat with each of your Rivets.",
     icon: "riveting.svg",
     homePoints: [
       { icon: "smiley", text: "Each Rivet has a name, a title, a face and a soul you write for it" },
@@ -617,15 +586,12 @@ utilities/rivet-dev pdfium
     nav: false,
     applicationCategory: "CommunicationApplication",
     readme: "apps/riveting/README.md",
-    summary:
-      "Riveting is a chat with each of your Rivets, the AI helpers that answer through your own Claude, Codex or Grok.",
   },
   {
     slug: "greeter",
     spotlight: "desktop",
     comingSoon: true,
     name: "Rivet Greeter",
-    line: "The login screen: Rivet Shell's lock screen, for greetd.",
     tagPrefixes: ["rivet-greeter-v"],
     nav: false,
     applicationCategory: "DesktopApplication",
@@ -640,15 +606,12 @@ utilities/rivet-dev pdfium
       { file: "screenshots/rivet-greeter-wide.png", alt: "Rivet Greeter: the time, who's signing in and the password field over a wallpaper" },
       { file: "screenshots/rivet-greeter-error-wide.png", alt: "Rivet Greeter after a wrong password, saying Caps Lock is on" },
     ],
-    summary:
-      "A login screen for greetd that looks like Rivet Shell's lock screen, over the wallpaper and in the colors each person chose last.",
   },
   {
     slug: "rivetctl",
     spotlight: "welcome",
     template: "rivetctl",
     name: "rivetctl",
-    line: "Installs, updates and builds the apps from the terminal, and lets AI assistants do it.",
     tagPrefixes: ["rivetctl-v"],
     program: "rivetctl",
     archPackage: "rivetctl",
@@ -669,8 +632,6 @@ utilities/rivet-dev pdfium
     cardShot: "rivetctl-wide.png",
     cardAlt: "rivetctl's list of the Rivet apps in Rivet Terminal, with two updates",
     cardCaption: "rivetctl in Rivet Terminal, with two updates.",
-    summary:
-      "Rivet Manager for the terminal: installs, updates, removes and builds the Rivet apps in a full-screen list or one command at a time, on the same engine as Rivet Manager. rivetctl mcp lets an AI assistant do the same over MCP, asking first.",
     source: `cargo build --release -p rivetctl
 ./target/release/rivetctl
 ./target/release/rivetctl mcp`,
@@ -681,7 +642,6 @@ utilities/rivet-dev pdfium
     comingSoon: true,
     category: "organize",
     name: "Rivet Mail",
-    line: "Mail that opens at once and reads offline.",
     icon: "rivet-mail.svg",
     homePoints: [
       { icon: "cassette", text: "Mail kept on this computer, so it reads offline" },
@@ -693,14 +653,12 @@ utilities/rivet-dev pdfium
     nav: false,
     applicationCategory: "CommunicationApplication",
     readme: "apps/rivet-mail/README.md",
-    summary: "A mail client for Google, Microsoft and any IMAP and SMTP account, read as conversations and kept on this computer.",
   },
   {
     slug: "contacts",
     comingSoon: true,
     category: "organize",
     name: "Rivet Contacts",
-    line: "Everyone you know, in one address book your apps share.",
     icon: "rivet-contacts.svg",
     homePoints: [
       { icon: "floppy", text: "Plain vCard files that khard and vdirsyncer share" },
@@ -712,14 +670,12 @@ utilities/rivet-dev pdfium
     nav: false,
     applicationCategory: "ProductivityApplication",
     readme: "apps/rivet-contacts/README.md",
-    summary: "People you write to and meet, kept as vCard files that Rivet Mail and Rivet Calendar read too.",
   },
   {
     slug: "bookmarks",
     comingSoon: true,
     category: "organize",
     name: "Rivet Bookmarks",
-    line: "A start page made from your own bookmarks.",
     icon: "rivet-bookmarks.svg",
     homePoints: [
       { icon: "globe", text: "Your browser's home page, in your desktop's colors" },
@@ -731,14 +687,12 @@ utilities/rivet-dev pdfium
     nav: false,
     applicationCategory: "UtilitiesApplication",
     readme: "apps/rivet-bookmarks/README.md",
-    summary: "Your bookmarks in groups, kept in a plain file, and a start page drawn from them for your browser's home page.",
   },
   {
     slug: "recap",
     comingSoon: true,
     category: "organize",
     name: "Rivet Recap",
-    line: "Record any meeting without inviting a bot.",
     icon: "rivet-recap.svg",
     homePoints: [
       { icon: "cassette", text: "Your microphone and the meeting, as two tracks" },
@@ -750,9 +704,11 @@ utilities/rivet-dev pdfium
     nav: false,
     applicationCategory: "BusinessApplication",
     readme: "apps/rivet-recap/README.md",
-    summary: "Records meetings on this computer, your microphone and what the computer plays, with notes you type as it records.",
   },
 ];
+
+/** Every app, held ones included, with its words: the headline as its line, and the plain line under it as its summary. The site reads apps. */
+export const allApps: AppEntry[] = listed.map((app) => ({ ...app, line: wordsFor(app.slug).headline, summary: wordsFor(app.slug).line ?? "" }));
 
 /** The apps the site shows: every app but the held ones. Coming soon ones are listed too. */
 export const apps: AppEntry[] = allApps.filter((app) => !app.held);

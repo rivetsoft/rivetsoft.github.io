@@ -6,12 +6,14 @@ import PageBand from "../../components/PageBand.astro";
 import Throwback from "../../components/Throwback.astro";
 import { cloudReadme } from "../../data/burrow-bubble";
 import { cloudWorks } from "../../data/burrow-bubble-works";
-import { featureRequestFor } from "../../data/apps";
+import { featureRequestFor, wordsFor } from "../../data/apps";
 import { url } from "../../paths";
 import aiArt from "../../assets/cloud/scene-ai.svg?raw";
 import buildArt from "../../assets/cloud/scene-build.svg?raw";
 import retroArt from "../../assets/cloud/scene-retro.svg?raw";
 
+// Its headline and the line under it (src/data/copy.json).
+const bb = wordsFor("burrow-bubble");
 const promises = [
   { icon: "globe", title: "Self-hosted", text: "Run it on a VPS, a box at home or a Coolify host. There's no account with us and nothing phones home." },
   { icon: "checkbox", title: "Only the apps you want", text: "Use it with only the apps you'd like. Nothing connects until you add a server, and each app's sync stays off until you turn it on." },
@@ -30,11 +32,8 @@ const promises = [
       <span class="badge badge-soon">Coming soon</span>
     </p>
     <h1 class="bb-hero-title"><BurrowBubbleMark size={64} class="bb-hero-mark" />Burrow Bubble</h1>
-    <p class="band-page-lead">Your own cloud, on your own server.</p>
-    <p>
-      A server for the Rivet apps and your Rivets that you run yourself. Your data never reaches our
-      servers, because we don't have any.
-    </p>
+    <p class="band-page-lead">{bb.headline}</p>
+    <p>{bb.line}</p>
     <div class="cta-actions">
       <a class="btn btn-primary" href={url("burrow-bubble/apps/")}>See the Apps →</a>
       <a class="cta-quiet" href={url("blog/rivet-cloud-self-hosted/")}>Read the post</a>
