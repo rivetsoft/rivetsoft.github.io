@@ -78,7 +78,7 @@ const release = releaseFor("ftp");
     ],
   }}
   download={{
-    lead: `x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root.${release?.prerelease ? " This is a pre-release: try it on servers and files you have backups of." : ""}`,
+    lead: `x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root.${release?.prerelease ? " This is a pre-release. The bits we haven't built yet are listed above." : ""}`,
     links: [
       { href: url("docs/getting-started/install/"), label: "Install guide" },
       { href: url("docs/ftp/#installing"), label: "What it needs, and building from source" },
