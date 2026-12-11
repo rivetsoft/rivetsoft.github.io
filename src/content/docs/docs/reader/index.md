@@ -5,8 +5,6 @@ description: A reader for PDFs, comic books and pictures, with thumbnails, the o
 
 Rivet Reader reads PDFs, comic books and pictures, as one long scroll of pages or a page at a time. It keeps the page you left each file at.
 
-Rivet Reader isn't released yet. See [Get it](#get-it).
-
 ![Rivet Reader reading a field guide, with the page thumbnails beside it](../../../../assets/screenshots/rivet-reader-wide.png)
 
 ## Getting started
@@ -75,7 +73,7 @@ EPUB books (planned next), filling in forms, adding notes or highlights to a PDF
 
 ## Get it
 
-Rivet Reader isn't released yet. Rivet Manager and rivetctl install its nightly builds on the Edge channel, which carry PDFium, the PDF engine it uses. To build it from source:
+The current downloads are on the [Reader page](/reader/), and Rivet Manager and rivetctl install it too. Its AppImage and archive carry PDFium, the PDF engine it uses, so there's nothing else to install. To build it from source:
 
 ```sh
 cargo build --release -p rivet-reader
