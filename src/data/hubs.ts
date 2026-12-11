@@ -13,7 +13,7 @@ export const groupLines: Record<AppCategory, string> = {
   files: "Find, open, pack and read your files.",
   development: "Write code, run a shell, reach your servers and size up your computer.",
   media: "Pick colors, mark up screenshots, look at pictures and play video.",
-  organize: "Notes and a calendar, kept in plain files you can open anywhere.",
+  organize: "Notes, calendars, mail, contacts, bookmarks and meetings, kept in plain files you can open anywhere.",
 };
 
 /** The Apps hub's pages, in the order its sub nav shows them. */

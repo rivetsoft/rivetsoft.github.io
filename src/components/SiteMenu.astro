@@ -57,13 +57,12 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
                         {icon ? <img src={url(icon)} width="32" height="32" alt="" /> : <span class="mega-blank" />}
                         <span>
                           <span class="mega-name">{app.name}</span>
-                          {app.comingSoon && <span class="badge badge-soon mega-soon">Coming soon</span>}
-                          <span class="mega-line">{app.line}</span>
+                          {app.comingSoon ? <span class="badge badge-soon mega-soon">Coming soon</span> : <span class="mega-line">{app.line}</span>}
                         </span>
                       </>
                     );
                     return (
-                      <li>
+                      <li title={app.comingSoon ? app.line : undefined}>
                         {app.comingSoon && !app.page ? (
                           <div class="mega-app is-soon">{inner}</div>
                         ) : (
