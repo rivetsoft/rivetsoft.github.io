@@ -23,7 +23,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
 <AppPage
   slug="softcore"
   lead="Open way too many windows. They all fit."
-  text="Your windows sit in columns on a strip that runs off both sides of the screen, and you scroll through them, side to side or up and down. None of them get squeezed. Workspaces for each display, tabs, floating windows and an overview."
+  text="Your windows sit in columns on a strip that runs off both sides of the screen, and you scroll through them, side to side or up and down. None of them get squeezed. Workspaces for each display, tabs, floating windows, and an overview for when you lose track of them all."
   hero={await pic(strip, "Softcore with Rivet Files, Rivet Terminal over Rivet Notes, and Rivet Edit in three columns, the outer two cut off by the edges of the screen")}
   rows={[
     {
@@ -46,7 +46,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
     {
       pic: await pic(chords, "A chord in Softcore: after Mod+G, a panel lists Terminal, Files, Edit, Notes and Internet with their keys"),
       title: "Bind anything to anything",
-      line: "One settings file of plain lines. If you know niri's actions, you already know ours.",
+      line: "One plain text file runs the lot. If you know niri's actions, you already know ours.",
       points: [
         { icon: "tamagotchi", text: "Chords: hit one key, then another. A panel tells you what comes next. No pressure." },
         { icon: "globe", text: "Forgot a binding? There's a panel for that too." },
@@ -55,7 +55,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
     },
     {
       pic: await pic(picker, "Softcore's screen sharing picker, with a card for the display and for each window"),
-      title: "Share your screen",
+      title: "Yes, everyone can see your screen",
       line: "Screen sharing is built in. Pick a window or a display and go.",
       points: [
         { icon: "alien", text: "Every display and window gets a card with a live preview" },
@@ -74,7 +74,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
     ],
   }}
   gallery={{
-    title: "Two more pictures.",
+    title: "Two more pictures, since you scrolled this far.",
     lead: "Both pictures are from a headless Softcore, with Rivet Shell and the Rivet apps running in it.",
     items: [
       { pic: await pic(keys, "The Softcore keys panel, listing every binding in two columns"), name: "Every binding", text: "All of them, on one panel." },
