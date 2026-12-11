@@ -56,6 +56,8 @@ The full key table is in the [Edit README](https://github.com/rivetsoft/apps/blo
 
 ## Build from source
 
+To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It puts the program in `~/.local/bin` and adds it to the app launcher:
+
 ```sh
-cargo build --release -p rivet-edit
+utilities/rivet-dev install edit
 ```

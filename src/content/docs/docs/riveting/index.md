@@ -106,11 +106,10 @@ Keys and sign-ins are kept in your system keyring.
 
 ## Get it
 
-Riveting is in early alpha and isn't released yet. Build it from source:
+Riveting is in early alpha and isn't released yet. To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p riveting
-./target/release/riveting
+utilities/rivet-dev install riveting
 ```
 
 More is on the [Riveting page](/riveting/) and in the [README](https://github.com/rivetsoft/apps/blob/main/apps/riveting/README.md).

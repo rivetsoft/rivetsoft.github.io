@@ -102,9 +102,13 @@ tags=internal, daily
 favorite=no
 ```
 
+## Sync
+
+Preferences, Burrow Bubble pairs this computer with your own [Burrow Bubble](/docs/burrow-bubble/) server. Turn on Sync bookmarks and they stay the same on every paired computer and in the server's web app. Sync is off until you turn it on.
+
 ## Not yet
 
-Syncing between computers, and a browser extension.
+A browser extension.
 
 ## Get it
 

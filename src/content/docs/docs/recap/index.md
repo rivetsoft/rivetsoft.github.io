@@ -71,11 +71,10 @@ Deleting a meeting in Recap removes its folder and leaves the note in your vault
 
 ## Get it
 
-Rivet Recap is in early alpha and isn't released yet. Build it from source:
+Rivet Recap is in early alpha and isn't released yet. To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p rivet-recap
-./target/release/rivet-recap
+utilities/rivet-dev install recap
 ```
 
 More is in the [Recap README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-recap/README.md).

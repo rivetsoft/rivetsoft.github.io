@@ -52,11 +52,10 @@ Burrow Bubble address books, and a history of when you were last in touch.
 
 ## Get it
 
-Rivet Contacts is in early alpha and isn't released yet. Build it from source:
+Rivet Contacts is in early alpha and isn't released yet. To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p rivet-contacts
-./target/release/rivet-contacts
+utilities/rivet-dev install contacts
 ```
 
 More is in the [Contacts README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-contacts/README.md).
