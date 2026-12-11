@@ -610,7 +610,7 @@ utilities/rivet-dev install reader`,
     homeShots: [
       { file: "screenshots/riveting-chat-wide.png", alt: "Riveting with a chat open with a Rivet named Nova: a reply, a side conversation folded into one line, a Needs you card and Nova's details" },
       { file: "screenshots/riveting-room-wide.png", alt: "A room in Riveting with several Rivets and a lead" },
-      { file: "screenshots/riveting-board-wide.png", alt: "Riveting's board, with cards in To do, Working and Done" },
+      { file: "screenshots/riveting-board-wide.png", alt: "Riveting's board, with cards in To do, Working, Needs you and Done" },
     ],
     tagPrefixes: ["riveting-v"],
     program: "riveting",

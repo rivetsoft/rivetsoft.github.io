@@ -27,7 +27,7 @@ Each Rivet's process is kept apart from your own MCP servers, plugins, hooks and
 
 ## The board
 
-The board holds everyone's cards in To do, Working and Done. Each Rivet moves its own cards, and a card that needs you says so.
+The board holds everyone's cards in To do, Working, Needs you and Done. Each Rivet moves its own cards, and a card in Needs you shows the question it's waiting on.
 
 ![Riveting's board, with cards in To do, Working and Done](../../../../assets/screenshots/riveting-board-wide.png)
 
@@ -49,7 +49,7 @@ OpenCode reaches models the others don't offer, through OpenRouter with your own
 
 You pay OpenRouter for what your Rivets use, at its prices. Nothing goes through Rivetsoft.
 
-The toolbar shows how much of your most-used plan limit is gone, read from your own sign-ins.
+The foot of the sidebar shows how much of your most-used plan limit is gone, read from your own sign-ins. Click it for each provider's limits and when they reset.
 
 ## A computer for a Rivet
 

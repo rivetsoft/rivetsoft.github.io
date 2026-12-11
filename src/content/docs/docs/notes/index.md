@@ -136,6 +136,20 @@ Ctrl+P finds a note from part of its title or folder. Letters in order are enoug
 
 The button at the far right of the toolbar, F11, or View, Peek opens a panel about the open note: how it is shown, the file's name, folder, size, words, characters, lines, and reading time, its dates, and its properties. A width chosen in Peek belongs to that note. Preferences, Appearance, Default note width sets it for every other note.
 
+## AI tools
+
+`rivet-notes mcp` is a tool server for AI assistants (MCP, over standard input and output). It opens no window, so it works with Notes closed.
+
+| Tool | What |
+| --- | --- |
+| `notes_list_vaults` | The vaults, with how many notes each has |
+| `notes_search` | Notes by words or a tag, with the lines the words are on |
+| `notes_open_note` | A note's Markdown, with its tags and todos |
+| `notes_write_note` | Writes a note whole, new or replacing one |
+| `notes_tick_todo` | Ticks or unticks a todo |
+
+Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivetctl mcp` offers the same tools with the other apps'.
+
 ## Keys
 
 | Keys | What |

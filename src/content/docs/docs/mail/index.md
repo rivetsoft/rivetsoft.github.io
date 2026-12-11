@@ -46,6 +46,8 @@ Search covers the mail kept on this computer, with filters:
 
 Write, reply, reply to all and forward, with attachments, from any of your accounts. Email links open here once Rivet Mail is the app for them (`rivet-mail --install-desktop-entry` sets that).
 
+Format with bold, italic, links, lists and quotes from the bar under the text, or `Ctrl+B`, `Ctrl+I` and `Ctrl+K`. Messages go as HTML with a plain-text copy; Plain Text in the composer's menu sends plain text alone.
+
 ## On Rivet Shell's panel
 
 Turn on the Mail plugin in Rivet Shell's Settings, Plugins. The panel shows the unread count, and its menu the newest unread messages. The launcher has **Write a Message**, and `@mail` finds messages by subject and sender. The plugin brings new mail down while the window is closed too.
@@ -100,7 +102,7 @@ Passwords and sign-ins are kept in your system keyring.
 
 ## Not yet
 
-Rich text in the composer, accepting invitations and PGP.
+Accepting invitations and PGP.
 
 ## Get it
 

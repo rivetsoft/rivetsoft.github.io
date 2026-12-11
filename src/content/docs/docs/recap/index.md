@@ -13,11 +13,16 @@ Rivet Recap is in early alpha and isn't released yet. See [Get it](#get-it).
 
 Recording needs PipeWire's tools (`pw-record` and `pw-dump`): `pipewire-utils` on Fedora, `pipewire` on Arch.
 
+Transcribing on this computer needs whisper.cpp's `whisper-cli` (the `whisper-cpp` package) and two models, which Preferences, Transcription downloads into `~/.local/share/rivet-recap/models/`: Base, English while it records and Small, English after it stops. Or choose a service there instead.
+
 ```sh
 rivet-recap                # the window
 rivet-recap --tray         # the tray icon, which records
 rivet-recap record         # start recording
+rivet-recap record Standup # with a title
 rivet-recap stop           # stop
+rivet-recap status         # is a meeting recording?
+rivet-recap list           # the meetings kept, a line each
 ```
 
 The tray starts when you log in when that's on in Preferences. On Rivet Shell, the Recap plugin is a recording light on the panel, and `@recap` in the launcher.
@@ -40,12 +45,14 @@ Then it writes a note into a Rivet Notes vault: a summary when a summary model i
 
 | Page | What |
 | --- | --- |
-| Recording | Ask when an app uses the microphone, apps never asked about, stopping when the meeting app lets go, the microphone and output, and the recording light in the tray |
-| Transcription | Provider, model, language and words to listen for |
-| Summaries | Provider and model, and what to include |
+| Recording | The microphone and the output the call plays on, starting Recap in the tray when you log in, asking when an app uses the microphone, and stopping when the meeting app lets go |
+| Transcription | Where it's transcribed, the language, words to listen for, and the models |
+| Summaries | Summarize a meeting after it stops, and the server, model and key that do it |
 | Notes | The vault, the folder (`Meetings`), and keeping or deleting the audio |
 | People | Your name, separating speakers, and recognizing voices (off unless you turn it on) |
-| Privacy | The recording notice, and Delete All Meetings |
+| Privacy | The recording notice to copy, and the folder meetings are kept in |
+
+Apps Recap never asks about again are the `ignored=` line of `~/.config/rivet-recap/settings`.
 
 ## Keys
 

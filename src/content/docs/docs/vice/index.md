@@ -25,7 +25,7 @@ Select rows and **Extract Selected** takes out only those, keeping the folders t
 
 ## Adding to an archive
 
-**Add**, or dropping files on an open archive, puts them into the folder shown. This works for zip, 7z and plain tar. A name already in the archive gets a number after it. Adding is built from source and comes in the next release.
+**Add**, or dropping files on an open archive, puts them into the folder shown. This works for zip, 7z and plain tar. A name already in the archive gets a number after it.
 
 ## Keys
 

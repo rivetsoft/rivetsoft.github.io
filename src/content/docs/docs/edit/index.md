@@ -40,7 +40,7 @@ The sidebar's Git tab shows the branch, a commit message, conflicts, staged chan
 
 ## Vim keys
 
-Off until you turn them on in Preferences.
+Off until you turn them on in Preferences, Editor.
 
 ## Keys
 
@@ -53,6 +53,18 @@ Off until you turn them on in Preferences.
 | F12 | Go to Definition. |
 
 The full key table is in the [Edit README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-edit/README.md).
+
+## AI tools
+
+`rivet-edit mcp` is a tool server for AI assistants (MCP, over standard input and output). It opens no window.
+
+| Tool | What |
+| --- | --- |
+| `edit_open_file` | A text file, or some of its lines |
+| `edit_apply_edit` | Replaces a piece of text in a file |
+| `edit_save` | Writes a file whole |
+
+Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivetctl mcp` offers the same tools with the other apps'.
 
 ## Build from source
 
