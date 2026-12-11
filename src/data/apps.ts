@@ -233,7 +233,7 @@ export const allApps: AppEntry[] = [
       { icon: "alien", text: "A file picker for the whole desktop, over xdg-desktop-portal" },
     ],
     name: "Rivet Files",
-    line: "A Linux file manager, with no GTK or Qt.",
+    line: "The file manager your friends will want.",
     tagPrefixes: ["rivet-files-v", "v"],
     program: "rivet-files",
     nav: true,
@@ -243,7 +243,7 @@ export const allApps: AppEntry[] = [
     cardShot: "icons-wide.png",
     icon: "rivet-files.svg",
     readme: "apps/rivet-files/README.md",
-    summary: "A Linux file manager in Rust and egui, with no GTK or Qt.",
+    summary: "The file manager your friends will want. Find any folder in a few keystrokes, preview files without opening them, and undo anything.",
   },
   {
     slug: "ftp",
