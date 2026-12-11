@@ -45,11 +45,10 @@ bind.Mod+P=spawn rivet-color pick
 
 ## Get it
 
-The current downloads are on the [Color page](/color/). Build from the repo with:
+Rivet Color is an alpha: its releases are pre-releases. The current downloads are on the [Color page](/color/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p rivet-color
-./target/release/rivet-color --install-desktop-entry
+utilities/rivet-dev install color
 ```
 
 More is in the [Color README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-color/README.md).

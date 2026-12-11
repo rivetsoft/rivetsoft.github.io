@@ -23,5 +23,5 @@ export const cloudWorks: CloudWork[] = [
   { id: "web", name: "Web and phone", short: "Web and phone", icon: "cloud/icons/phone.svg", line: "Rivets, notes, calendar and bookmarks in a browser." },
   { id: "agents", name: "AI agents", short: "AI agents", icon: "cloud/icons/agents.svg", line: "Let Claude, ChatGPT and others into your notes, one by one." },
   { id: "people", name: "People", short: "People", icon: "cloud/icons/people.svg", line: "Teammates on your server, each with a Burrow of their own.", worksWithOnly: true },
-  { id: "integrations", name: "Integrations", short: "Integrations", icon: "cloud/icons/integrations.svg", line: "Services your Rivets can reach, from one library.", soon: true },
+  { id: "integrations", name: "Integrations", short: "Integrations", icon: "cloud/icons/integrations.svg", line: "Services your Rivets can reach, from one library." },
 ];

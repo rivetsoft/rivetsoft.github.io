@@ -46,6 +46,8 @@ Search covers the mail kept on this computer, with filters:
 
 Write, reply, reply to all and forward, with attachments, from any of your accounts. Email links open here once Rivet Mail is the app for them (`rivet-mail --install-desktop-entry` sets that).
 
+Format with bold, italic, links, lists and quotes from the bar under the text, or `Ctrl+B`, `Ctrl+I` and `Ctrl+K`. Messages go as HTML with a plain-text copy; Plain Text in the composer's menu sends plain text alone.
+
 ## On Rivet Shell's panel
 
 Turn on the Mail plugin in Rivet Shell's Settings, Plugins. The panel shows the unread count, and its menu the newest unread messages. The launcher has **Write a Message**, and `@mail` finds messages by subject and sender. The plugin brings new mail down while the window is closed too.
@@ -100,15 +102,14 @@ Passwords and sign-ins are kept in your system keyring.
 
 ## Not yet
 
-Rich text in the composer, accepting invitations and PGP.
+Accepting invitations and PGP.
 
 ## Get it
 
-Rivet Mail is in early alpha and isn't released yet. Build it from source:
+Rivet Mail is in early alpha and isn't released yet. To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin`, adds it to the app launcher and makes it the app for email links:
 
 ```sh
-cargo build --release -p rivet-mail
-./target/release/rivet-mail --install-desktop-entry
+utilities/rivet-dev install mail
 ```
 
 A build without Rivet's Google and Microsoft client IDs, which aren't in the repository, asks for your own the first time you add one of those accounts. More is in the [Mail README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-mail/README.md).

@@ -88,11 +88,10 @@ xdg-mime default rivet-longshot.desktop image/png image/jpeg image/webp image/gi
 
 ## Get it
 
-The current downloads are on the [Long Shot page](/longshot/), and Rivet Manager and rivetctl install and update it. Build from the repo with:
+The current downloads are on the [Long Shot page](/longshot/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p rivet-longshot
-./target/release/rivet-longshot --install-desktop-entry
+utilities/rivet-dev install longshot
 ```
 
 More is in the [Long Shot README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-longshot/README.md).

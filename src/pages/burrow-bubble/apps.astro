@@ -28,12 +28,12 @@ const rows: (Picture & { id: string; title: string; line: string; points: Point[
     shot: "cloud/notes-cloud.png",
     alt: "Rivet Notes Preferences on the Burrow Bubble page, with Sync vaults and Sync settings on",
     title: "Your vaults, on every computer.",
-    line: "In Rivet Notes, turn on Sync with Burrow Bubble for each vault you want there.",
+    line: "In Rivet Notes, turn on Sync vaults and tick each vault you want there.",
     points: [
       { icon: "yinyang", text: "Two computers changed one note? The changes merge line by line. When both changed the same lines, you keep both copies" },
       { icon: "peace", text: "Share a vault with someone, to read or to change, and they see that vault and nothing else of yours" },
       { icon: "floppy", text: "Files whose names start with a dot, such as .git and .obsidian, stay on the computer" },
-      { icon: "alien", text: "Your Rivets' memories as a vault of their own, to read and change in Notes", soon: true },
+      { icon: "alien", text: "Your Rivets' memories as a vault of their own, to read and change in Notes" },
     ],
   },
   {
@@ -66,7 +66,7 @@ const rows: (Picture & { id: string; title: string; line: string; points: Point[
     shot: "cloud/edit-cloud.png",
     alt: "Rivet Edit Preferences on the Burrow Bubble page, with Sync settings on",
     title: "Your settings, on every computer.",
-    line: "Rivet Edit, Rivet Terminal and Rivet Notes each have a Sync settings with Burrow Bubble switch.",
+    line: "Rivet Edit, Rivet Terminal and Rivet Notes each have a Sync settings switch on the Burrow Bubble page of their Preferences.",
     points: [
       { icon: "lavalamp", text: "The look, fonts, color scheme, keys and editor choices follow you" },
       { icon: "floppy", text: "Window sizes, folders, recent files and the shell to run stay on each computer" },
@@ -81,7 +81,7 @@ const rows: (Picture & { id: string; title: string; line: string; points: Point[
     line: "In Riveting's Preferences, pair with your server and move your Rivets there.",
     points: [
       { icon: "flame", text: "Chats, rooms, the board and memory run on your server while your laptop sleeps" },
-      { icon: "cassette", text: "Install Claude, Codex or Grok on the server and sign in from any computer" },
+      { icon: "cassette", text: "Install Claude, Codex, Grok or OpenCode on the server and sign in from any computer" },
       { icon: "yinyang", text: "Bring Them Back returns them to this computer" },
     ],
     more: { href: url("burrow-bubble/riveting/"), label: "Riveting on Burrow Bubble →" },
@@ -104,7 +104,7 @@ const rows: (Picture & { id: string; title: string; line: string; points: Point[
     title: "AI agents, on your terms.",
     line: "Your server is an MCP server too, so Claude, ChatGPT, Claude Code, Codex and others can read and change your notes once you let them in.",
     points: [
-      { icon: "checkbox", text: "Nothing gets in until you turn on Let AI agents use my data" },
+      { icon: "checkbox", text: "Nothing is open to an agent until you turn on AI access for a vault" },
       { icon: "cursor", text: "Each agent asks to come in, and you tick Read, Change or both for Notes" },
       { icon: "yinyang", text: "A change an agent makes syncs to Rivet Notes like an edit from another computer" },
       { icon: "peace", text: "Forget an agent and its access ends at once. Its token reaches your notes and nothing else" },
@@ -198,7 +198,6 @@ const rows: (Picture & { id: string; title: string; line: string; points: Point[
   <section class="band cloud-section cloud-memphis" id="integrations" aria-labelledby="integrations-title">
     <div class="cloud-split">
       <div class="cloud-panel">
-        <p><span class="badge badge-soon">Coming soon</span></p>
         <h2 id="integrations-title">Riveting's integrations library.</h2>
         <p class="app-band-lead">
           The services your Rivets can reach, in one library. Pick one, sign in to it in your
@@ -206,9 +205,9 @@ const rows: (Picture & { id: string; title: string; line: string; points: Point[
         </p>
         <ul class="show-points">
           <li><Throwback name="globe" /><span>Services' own sign-in, such as Linear, Notion, Sentry, Stripe and Figma, and any other MCP server by its address</span></li>
-          <li><Throwback name="cd" /><span>Keys stay in your keyring, and your Rivets never see them</span></li>
+          <li><Throwback name="cd" /><span>Keys stay in your keyring, or encrypted on your Burrow, and your Rivets never see them</span></li>
           <li><Throwback name="burst" /><span>A Rivet asks before it changes anything, unless you tell it not to</span></li>
-          <li><Throwback name="floppy" /><span>Your Burrow is in the library too, and 1Password comes next</span></li>
+          <li><Throwback name="floppy" /><span>Your Burrow and 1Password are in the library too</span></li>
         </ul>
       </div>
       <div class="cloud-split-art" role="img" aria-label="A Rivet with a checklist beside a shelf of services." set:html={libraryArt} />

@@ -3,11 +3,11 @@ title: Clipboard history
 description: Copy something again from the panel, the launcher or a key, with pins, and passwords left out.
 ---
 
-Rivet Shell keeps the text and pictures you copy, so you can copy them again later. Open the list from the panel's Clipboard item, type `@clip` in the launcher, or bind a key to `rivet-shell msg clipboard`.
+Rivet Shell keeps the text and pictures you copy, so you can copy them again later. Add the Clipboard item to a panel in Settings, Panels, and open the list from it. Or type `@clip` in the launcher, or bind a key to `rivet-shell msg clipboard`.
 
 ![The Clipboard popup: copies of text and a picture, newest first under a pinned one](../../../../assets/shell/clipboard.jpg)
 
-Choose a copy and it is on the clipboard again, ready to paste. Hover a copy to pin it or remove it. Pinned copies stay at the top, and Clear All leaves them in place. In the popup, the arrow keys choose a copy, Enter copies it and Delete removes it.
+Choose a copy and it is on the clipboard again, ready to paste. Hover a copy to pin it or remove it. A picture also has Edit Image, where Rivet Snip, Satty or Swappy is installed. Pinned copies stay at the top, and Clear All leaves them in place. In the popup, the arrow keys choose a copy, Enter copies it and Delete removes it.
 
 ## In the launcher
 
@@ -35,7 +35,7 @@ The Clipboard page in Settings turns the history on or off, sets how many copies
 
 ## What is kept
 
-- Text, and pictures copied as PNG, JPEG or WebP. Files copied in a file manager, and rich text with no plain text alongside it, are left out.
+- Text, and pictures copied as PNG, JPEG or WebP. Files copied in a file manager are kept as their paths, as text, when the file manager offers them that way (Rivet Files does). Rich text with no plain text alongside it is left out.
 - A text copy larger than 1 MB, or a picture larger than 16 MB, is skipped. Pictures that aren't pinned share 64 MB; past that the oldest go.
 - Copying the same thing again moves it to the top instead of adding it twice.
 
@@ -43,4 +43,4 @@ Password managers such as KeePassXC mark a password they copy as secret. Rivet S
 
 ## Where it works
 
-The shell reads the clipboard through the compositor's data-control protocol (`ext-data-control-v1`, or the older `zwlr-data-control-v1`). Softcore, niri, Hyprland, Sway, river, labwc and Wayfire have it. Where it is missing, the Clipboard item, `@clip` and `rivet-shell msg clipboard` don't show.
+The shell reads the clipboard through the compositor's data-control protocol (`ext-data-control-v1`, or the older `zwlr-data-control-v1`). Softcore, niri, Hyprland, Sway, river, labwc and Wayfire have it. Where it is missing, the Clipboard item and `@clip` don't show, and `rivet-shell msg clipboard` does nothing. The same goes while the history is turned off.

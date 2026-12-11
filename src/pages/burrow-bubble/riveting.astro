@@ -39,7 +39,7 @@ const rows = [
 const facts = [
   { icon: "pager", title: "Notifications", text: "Your phone shows one when a Rivet answers you or needs you, with the app closed. It names the Rivet, never what it wrote." },
   { icon: "cd", title: "Sent by your server", text: "Each one is encrypted for the one phone it's for, so your phone's push service sees that it was sent, not what it says." },
-  { icon: "globe", title: "Your own sign-in", text: "The server installs Claude, Codex or Grok, and you sign in with your own account from any computer. The server never reads the sign-in." },
+  { icon: "globe", title: "Your own sign-in", text: "The server installs Claude, Codex, Grok or OpenCode. You sign in with your own account from any computer, or add your own OpenRouter key for OpenCode. The server never reads the sign-in." },
   { icon: "smiley", title: "Teammates too", text: "A teammate's Rivets answer only on the teammate's own sign-ins, never on yours." },
 ];
 ---
@@ -116,8 +116,9 @@ const facts = [
     <div class="app-download-copy">
       <h2 id="next-title">Not there yet.</h2>
       <p class="app-band-lead">
-        Rivets on the server have no computer of their own yet, so there they can't run commands, and
-        rooms can't be shared. Both are next.
+        A Rivet on the server gets a computer of its own once the server's owner sets computers up,
+        and you can share a room from Preferences, Shares. Both are early. The web app watches a
+        Rivet's screen, but its terminal and files open only in Riveting on a computer for now.
       </p>
       <p class="app-download-more">
         <a href={url("riveting/")}>Riveting</a>

@@ -20,7 +20,7 @@ Add an account from + beside Calendars:
 - **CalDAV:** Nextcloud, Fastmail, iCloud (with an app password), Radicale and others. The password is kept in the keyring.
 - **Google** and **Microsoft:** sign in in your browser. Calendars shared with you to look at stay read-only.
 
-Their calendars sync both ways, every 5 minutes and a few seconds after you change something. When an event changed on both sides, the server's is kept. Right-click one of its calendars to sync now or remove the account.
+Their calendars sync both ways, every 5 minutes and a few seconds after you change something. When an event changed on both sides, both changes are kept: a new time here and a new place there both stay. If both changed the same thing, the event keeps the server's, and this computer's version becomes a second event, named as a conflict copy, for you to keep or delete. Right-click one of its calendars to sync now or remove the account.
 
 Subscribe to a feed (holidays, a shared calendar, a `webcal://` link) from the same + menu, or by opening the link with Rivet Calendar. It's read again every 6 hours. Opening an `.ics` file adds its events to a calendar you choose.
 
@@ -48,13 +48,26 @@ rivet-calendar account add google
 rivet-calendar sync
 ```
 
+## AI tools
+
+`rivet-calendar mcp` is a tool server for AI assistants (MCP, over standard input and output). It reads the calendar folders, so it works with Calendar closed.
+
+| Tool | What |
+| --- | --- |
+| `calendar_list_events` | The events in a span of days |
+| `calendar_add_event` | Adds an event, repeating or not |
+| `calendar_change_event` | Changes an event |
+
+Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivetctl mcp` offers the same tools with the other apps'.
+
 ## Get it
 
-The current downloads are on the [Calendar page](/calendar/). Build from the repo with:
+Rivet Calendar is an alpha: its releases are pre-releases. The current downloads are on the [Calendar page](/calendar/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
-cargo build --release -p rivet-calendar
-./target/release/rivet-calendar --install-desktop-entry
+utilities/rivet-dev install calendar
 ```
+
+A build of your own doesn't have Rivet's Google and Microsoft client IDs, which aren't in the repository, so it asks for your own the first time you add one of those accounts (`rivet-calendar account add google --client-id ID`). The downloads have them.
 
 More is in the [Calendar README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-calendar/README.md).

@@ -12,34 +12,49 @@ Rivet Shell draws a panel, dock, launcher, widgets, and wallpaper on a Wayland c
 | What you get | Panel, dock, launcher, widgets, wallpaper | That app's window |
 | Where it runs | Wayland, on a compositor with the layer-shell protocol | The desktop you already use |
 | How you start it | `rivet-shell`, from the session | The app's command, or your launcher |
-| A download | None yet. Build it | Its own release |
+| A download | A pre-release: Rivet Manager, an AppImage or an archive | Its own release |
 
 ## Use Rivet Shell
 
-<Aside type="caution" title="Build it, and one bar only">
-There is no Shell release. It needs niri, Hyprland, Sway, river, labwc, Wayfire, or COSMIC. GNOME does not speak this protocol. Quit Waybar, Noctalia, or any other bar first, or both stay on screen.
+<Aside type="caution" title="An alpha, and one bar only">
+Rivet Shell is an alpha. It runs on Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire, and COSMIC. GNOME does not speak this protocol. Quit Waybar, Noctalia, or any other bar first, or both stay on screen.
 </Aside>
 
 <Steps>
 
-1. Build it from a checkout of the repository.
+1. Install it with Rivet Manager or `rivetctl install shell`, or from the [releases page](/releases/?app=shell). To build it instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps):
 
    ```sh
-   cargo build --release -p rivet-shell
+   utilities/rivet-dev install shell
    ```
 
 2. Run it in that Wayland session.
 
    ```sh
-   ./target/release/rivet-shell
+   rivet-shell
    ```
 
-3. Add one line to the compositor config, once `rivet-shell` is on your `PATH`.
+3. Start it with the session, and bind a key to the launcher, in the compositor's config.
 
    <Tabs syncKey="compositor">
+     <TabItem label="Softcore">
+       In `~/.config/softcore/settings`:
+
+       ```text
+       spawn=rivet-shell
+       ```
+
+       Softcore's default keys already open the launcher on `Mod+Space`.
+     </TabItem>
      <TabItem label="niri">
        ```text
        spawn-at-startup "rivet-shell"
+       ```
+
+       In `binds`:
+
+       ```text
+       Mod+Space { spawn "rivet-shell" "msg" "launcher"; }
        ```
      </TabItem>
      <TabItem label="Hyprland">
@@ -49,17 +64,20 @@ There is no Shell release. It needs niri, Hyprland, Sway, river, labwc, Wayfire,
        hl.on("hyprland.start", function()
            hl.exec_cmd("rivet-shell")
        end)
+       hl.bind("SUPER + SPACE", hl.dsp.exec_cmd("rivet-shell msg launcher"))
        ```
 
        Before 0.57, in `hyprland.conf`:
 
        ```text
        exec-once = rivet-shell
+       bind = SUPER, SPACE, exec, rivet-shell msg launcher
        ```
      </TabItem>
      <TabItem label="Sway">
        ```text
        exec rivet-shell
+       bindsym $mod+space exec rivet-shell msg launcher
        ```
      </TabItem>
    </Tabs>
@@ -68,9 +86,9 @@ There is no Shell release. It needs niri, Hyprland, Sway, river, labwc, Wayfire,
 
 The dock starts with Files, Terminal, Edit, Notes, and Firefox pinned. Open settings with `rivet-shell settings`.
 
-`rivet-shell --install-service` starts it with the graphical session and again if it stops. Take the shell line out of the compositor config when you use that. `--remove-service` removes it. This fits `niri-session` and uwsm.
+`rivet-shell --install-service` starts it with the graphical session and again if it stops. Take the shell line out of the compositor config when you use that. `--remove-service` removes it. This fits `niri-session` and uwsm. It needs the installed copy: a build run from the `target` folder doesn't add a service.
 
-Launcher keys and the rest of the commands are in the [Shell README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-shell/README.md) and on the [Shell page](/docs/shell/).
+The rest of the commands are on the [Shell page](/docs/shell/).
 
 ## Run an app on its own
 
@@ -120,4 +138,4 @@ Launcher keys and the rest of the commands are in the [Shell README](https://git
 
 </Steps>
 
-Same binaries if you built them: `./target/release/rivet-files`, and `rivet-notes`, `rivet-edit`, `rivet-terminal`, `rivet-ftp` beside it.
+Built from source with `utilities/rivet-dev install APP`, they're the same commands.

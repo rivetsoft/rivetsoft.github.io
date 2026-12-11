@@ -12,7 +12,7 @@ bind.Mod+Shift+P=title="" spawn some-script
 ```
 
 - `Mod` is Super on displays of its own and Alt in a window. `mod=super` or `mod=alt` says otherwise (`auto` is the default).
-- An action is named as niri names it: `focus-column-left`, `move-column-to-workspace 3`, `set-column-width +10%`, `set-window-height 60%`.
+- An action is named as niri names it: `focus-column-left`, `move-column-to-workspace 3`, `set-column-width +10%`, `set-window-height 60%`. [Actions](#actions) lists them all.
 - An empty binding takes a default away. `default_binds=false` takes them all away.
 - `allow-when-locked` before the action lets the keys work on the lock screen.
 - `title="…"` before the action is what the keys panel shows for it. `title=""` leaves it out of the panel.
@@ -29,8 +29,8 @@ bind.Mod+Shift+P=title="" spawn some-script
 | `Mod+Q` | Close the window |
 | `Mod+Left`, `Right`, `Up`, `Down` (or `H`, `L`, `K`, `J`) | Move the focus |
 | `Mod+Home`, `Mod+End` | The first or last column |
-| `Mod+Ctrl+Left`, `Right` | Move the column |
-| `Mod+Ctrl+Up`, `Down` | Move the window in its column |
+| `Mod+Shift+Left`, `Right` (or `H`, `L`) | Move the column |
+| `Mod+Shift+Up`, `Down` (or `K`, `J`) | Move the window in its column |
 | `Mod+[`, `Mod+]` | Into or out of the column on that side |
 | `Mod+R` | The next column width |
 | `Mod+Minus`, `Mod+Equal` | A narrower or wider column |
@@ -44,20 +44,66 @@ bind.Mod+Shift+P=title="" spawn some-script
 | `Mod+Ctrl+Shift+F` | Full screen as the program sees it, in its place |
 | `Mod+V` | Float the window, or put it back |
 | `Mod+Shift+V` | Between floating windows and columns |
-| `Mod+Ctrl+V` | This workspace floats its windows, or puts them back in columns (built from source and the release after 0.1.0) |
-| `Mod+S` | Show the scratchpad, or put it away |
-| `Mod+Shift+S` | Put the window away in the scratchpad |
+| `Mod+Ctrl+V` | This workspace floats its windows, or puts them back in columns |
+| ``Mod+` `` | Show the scratchpad, or put it away |
+| ``Mod+Shift+` `` | Put the window away in the scratchpad |
 | `Mod+O` | The overview |
+| `Super+Tab`, `Super+Shift+Tab` | [Switch windows](/docs/softcore/layout/#the-window-switcher) on this workspace |
+| `Ctrl+Tab`, `Ctrl+Shift+Tab` | Switch windows of the app in front |
 | `Mod+Page Down`, `Mod+Page Up` (or `U`, `I`) | The workspace below or above |
 | `Mod+Ctrl+Page Down`, `Page Up` | Move the column to that workspace |
 | `Mod+1` to `Mod+9` | A workspace by number |
 | `Mod+Ctrl+1` to `9` | Move the column to a workspace by number |
-| `Mod+Shift+Left`, `Right` | The previous or next display |
+| `Mod+Ctrl+Left`, `Right` | The previous or next display |
 | `Mod+Shift+Ctrl+Left`, `Right` | Move the column to that display |
+| `Print`, `Mod+S` | [Take a screenshot](/docs/softcore/layout/#screenshots) |
+| `Ctrl+Print`, `Alt+Print` | A picture of the display, or of the window, at once |
 | `Mod+Shift+/` | Show these keys |
 | `Mod+Shift+Escape` | Give this window every key, or take them back |
 | `Mod+Escape` | Lock the screen |
+| Volume, mute, microphone, brightness and media keys | Through Rivet Shell, on the lock screen too |
 | `Mod+Shift+E` | Leave Softcore |
+| `Ctrl+Alt+F1` to `F12` | Another TTY |
+
+The switcher and screenshot keys are Super, Ctrl and Alt, not Mod.
+
+## Actions
+
+Any of these can follow the keys. Anything else is an error, which the panel on screen names.
+
+| Action | What it does |
+| --- | --- |
+| `spawn COMMAND`, `spawn-sh COMMAND` | Runs a command |
+| `close-window` | Closes the window |
+| `quit` | Leaves Softcore, after asking; `quit --skip-confirmation` or `quit now` leaves at once |
+| `focus-column-left`, `focus-column-right`, `focus-window-up`, `focus-window-down` | Moves the focus |
+| `focus-column-first`, `focus-column-last` | The first or last column |
+| `move-column-left`, `move-column-right`, `move-window-up`, `move-window-down` | Moves the column, or the window in its column |
+| `consume-or-expel-window-left`, `consume-or-expel-window-right` | Into or out of the column on that side |
+| `switch-preset-column-width` | The next column width |
+| `set-column-width W`, `set-window-height H` | `60%`, `+10%`, `-10%` or pixels |
+| `reset-window-height` | The window as tall as there is room |
+| `maximize-column`, `center-column` | A column as wide as the screen, or centered |
+| `toggle-column-tabbed-display` | Tabs, or all showing |
+| `toggle-workspace-scroll`, `set-workspace-scroll horizontal\|vertical\|auto\|default` | Which way the workspace scrolls |
+| `toggle-workspace-floating`, `set-workspace-layout scrolling\|floating\|default` | Whether the workspace floats its windows |
+| `fullscreen-window`, `toggle-windowed-fullscreen` | Full screen, or full screen in its place |
+| `toggle-window-floating`, `switch-focus-between-floating-and-tiling` | Floating windows |
+| `toggle-scratchpad [NAME]`, `move-window-to-scratchpad [NAME]` | The scratchpad, or a [named one](/docs/softcore/rules/) |
+| `focus-workspace N\|NAME`, `focus-workspace-down`, `focus-workspace-up` | Another workspace |
+| `move-column-to-workspace N\|NAME`, `move-window-to-workspace N\|NAME` | Moves the column or only the window there |
+| `move-column-to-workspace-down`, `-up`, `move-window-to-workspace-down`, `-up` | The same, a workspace down or up |
+| `focus-monitor-left`, `-right` (or `-previous`, `-next`) | Another display |
+| `move-column-to-monitor-left`, `-right` (or `-previous`, `-next`) | Moves the column to another display |
+| `toggle-overview`, `open-overview`, `close-overview` | The overview |
+| `switch-windows`, `switch-windows-previous`, `switch-app-windows`, `switch-app-windows-previous` | The window switcher |
+| `screenshot`, `screenshot-screen [FILE]`, `screenshot-window [FILE]` | Screenshots; with a file, saved there and nothing else |
+| `show-hotkey-overlay` | Shows the keys |
+| `toggle-keyboard-shortcuts-inhibit` | Gives this window every key, or takes them back |
+| `power-off-monitors`, `power-on-monitors` | Turns the screens off or on |
+| `reload-config` | Reads the settings file again |
+| `change-vt N` | Another TTY |
+| `app-shortcut APP ID` | Gives the keys to an app's [global shortcut](/docs/softcore/msg/) |
 
 ## Chords
 
@@ -85,6 +131,8 @@ The first keys open the chord, and a panel shows what can come next: each key wi
 
 - Mod and the left button picks a window up out of its column. A window's own title bar does too. A mark in the accent color shows where it would go: a bar between two columns for a column of its own, or the upper or lower half of a window for a place in that window's column.
 - On a floating window, Mod and the left button moves it, and Mod and the right button resizes it from the nearest corner.
+- On a window in a column, Mod and the right button makes the column wider or narrower; the edge nearer the pointer is the one that moves.
+- Mod and the wheel goes through the workspaces, and with Shift along the strip.
 - Let go where it started and nothing moves.
 
 ## Touchpads, touchscreens and pens

@@ -15,17 +15,20 @@ No Rivet app needs Burrow Bubble, and none connects to one until you add a serve
 
 ## Pairing a computer
 
-Each computer and phone pairs with a code. On a computer that's already paired, or in a browser on one, open **Preferences → Devices** on the server's page and choose **Pair a Device**. You get a six-digit code and a link, which work once, for 2 minutes. Every app below asks for the code the first time, and a computer pairs once for all its apps.
+Each computer and phone pairs with a code. On a computer that's already paired, or in a browser on one, open **Preferences → Devices** on the server's page and choose **Pair a Device**. You get a six-digit code and a link, which work once, for 2 minutes. Every app below asks for the code the first time, and a computer pairs once for all its apps. A paired app can make a code itself: **Pair a Device…** on the Burrow Bubble page of its Preferences.
+
+Pairing sends this desktop's colors to the server whenever they change, so the web app can follow them (**Preferences → Look**). Everything else waits until you turn on an app's sync.
 
 ## Connecting the apps
 
 | App | Where | What it does |
 | --- | --- | --- |
-| Rivet Notes | Preferences → Vaults: **Sync with Burrow Bubble** for each vault | Syncs that vault a few seconds after each save. A note changed on two computers is merged line by line; when both changed the same lines, the other copy is saved beside it as `Note (conflict, Laptop, DATE).md`. Files starting with a dot stay on the computer. |
-| Rivet Notes, Edit, Terminal | Preferences → Vaults, Window or Behavior: **Sync settings with Burrow Bubble** | Sends the settings that make sense on another computer: the look, fonts, color scheme, keys and editor choices. The later change wins. |
-| Rivet Calendar | The calendars' **+** menu: **Add a Burrow Bubble Account** | Syncs your calendars both ways, signed in as this computer, with no password. |
+| Rivet Notes | Preferences → Burrow Bubble: **Sync vaults**, then tick each vault you want on the server | Syncs that vault a few seconds after each save. A note changed on two computers is merged line by line; when both changed the same lines, the other copy is saved beside it as `Note (conflict, Laptop, DATE).md`. Files starting with a dot stay on the computer. |
+| Rivet Notes, Edit, Terminal | Preferences → Burrow Bubble: **Sync settings** | Sends the settings that make sense on another computer: the look, fonts, color scheme, keys and editor choices. The later change wins. |
+| Rivet Calendar | The **Accounts** menu: **Add a Burrow Bubble Account…**, or Preferences → Burrow Bubble: **Add Its Calendars** | Syncs your calendars both ways, signed in as this computer, with no password. **Move to Burrow Bubble…** on a Google, Microsoft or CalDAV calendar hands that account to the server, which then syncs it even when Rivet Calendar isn't open. |
 | Rivet Bookmarks | Preferences → Burrow Bubble: **Sync bookmarks** | Syncs every minute and soon after each change, field by field. |
-| Riveting | Preferences → Burrow Bubble: **Move My Rivets** | Moves every Rivet, chat, room, card and memory to the server, which runs them from then on. **Bring Them Back** returns them. Install Claude, Codex or Grok on the server, and sign in, from the same page. |
+| Riveting | Preferences → Burrow Bubble: **Move My Rivets** | Moves every Rivet, chat, room, card and memory to the server, which runs them from then on. **Bring Them Back** returns them. Install Claude, Codex, Grok or OpenCode on the server, and sign in, from the same page. |
+| Rivet Manager | The **Burrow Bubble** view | Pairs this computer, and turns each installed app's sync on or off, with when it last synced. |
 
 ### Phones and other calendar apps
 
@@ -37,8 +40,25 @@ Open your server's address followed by `/app/` on your phone, pair it with a cod
 
 ### AI agents
 
-Your server is an MCP server at its address followed by `/mcp`. Turn on **Let AI agents use my data** in **Preferences → AI agents**, then add that address as a connector in Claude, ChatGPT, Claude Code, Codex or another agent. The agent sends you to an approval page, where you tick **Read**, **Change** or both for Notes. For a script, **Make an Agent Token** there instead.
+Your server is an MCP server at its address followed by `/mcp`. In a computer's browser, open **Preferences → AI access** and turn on **Allow AI providers to access my data** under Notes, or the switch of each vault an agent may read. Nothing is open to AI until you do. Then add the `/mcp` address as a connector in Claude, ChatGPT, Claude Code, Codex or another agent. The agent sends you to an approval page, where you tick **Read**, **Change** or both for Notes. For a script, choose **Make an Agent Token** under AI agents on the same page.
+
+## What AI can read
+
+**Preferences → AI access** decides what your Rivets on the server and the AI agents you let in may read. Each vault, calendar, address book and bookmark group has a switch, and each app has **Allow AI providers to access my data**, which the items without a switch of their own follow. All of them are off until you turn them on, from a paired computer. The same card is on the Burrow Bubble page of Rivet Notes, Calendar and Bookmarks. Rivet memories is the exception: your Rivets always read it, and AI agents never do.
+
+## Teammates, guests and shares
+
+A household or a small team can share one server, each with a Burrow Bubble of their own, kept apart. In **Preferences → People**, the owner or an admin chooses **Invite a Teammate**, sets limits (storage, devices, Rivets, and which providers they may sign in to) and sends the link, or reads out its eight-letter code, entered at `/join`. An invite works once, for 1 to 7 days. The owner sees everyone's name, devices and how much they keep, never what's in it. Removing someone signs their devices out at once; what they kept stays for 30 days, to export as a `.tar.gz` or delete sooner.
+
+**Preferences → Shares** shares one vault, room, calendar, address book or bookmark group with one person, to read or to change (for a room, to write in it). Someone new joins with an invite and is a guest: they see what's shared with them, their devices and their own activity, nothing else. A room shared to write answers on your provider sign-ins, which the form says before you share.
+
+## More on the server
+
+- **Routines and webhooks.** Your Rivets run their routines on the server when each is due, whether your computers are on or not, and a webhook address wakes a Rivet when another service sends to it. Both are in the web app's Routines, and in Riveting on any paired computer.
+- **A note shared by link.** **Share…** on a note in Rivet Notes, or Share Note in the web app, makes a link anyone can read, for good or for 1, 7 or 30 days.
+- **The start page.** Rivet Bookmarks' start page is at your server's address followed by `/start` for a paired browser. **Preferences → Start page → Make a Link** gives a read-only link for a browser that isn't paired.
+- **Integrations.** **Preferences → Integrations** adds what your Rivets on the server can reach, from the same library as Riveting: 1Password, GitHub, an MCP server by its address and the rest. Keys are kept on the server, encrypted with `BURROW_BUBBLE_SECRET_KEY`.
 
 ## What isn't built yet
 
-A Rivet on the server has a computer of its own only if the server's owner sets computers up: [System requirements](/docs/burrow-bubble/self-hosting/#computers-for-rivets) has what they need. Rooms, calendars, address books and bookmarks groups can't be shared yet, only notes vaults. Calendars have no free and busy times or invitations between people. The [Burrow Bubble README](https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble) keeps the full list.
+A Rivet on the server has a computer of its own only if the server's owner sets computers up: [System requirements](/docs/burrow-bubble/self-hosting/#computers-for-rivets) has what they need. Rivet Bookmarks on a computer doesn't list bookmark groups shared with you yet (the web app and the start page do). Calendars have no free and busy times or invitations between people. Restoring an export on another Burrow Bubble isn't built. The [Burrow Bubble README](https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble) keeps the full list.

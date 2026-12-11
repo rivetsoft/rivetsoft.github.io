@@ -17,6 +17,9 @@
 //   RIVET_APPS_REF=capy/developer-docs npm run developers:sync
 //   RIVET_APPS=../apps npm run developers:sync           a local checkout
 //
+// A template in scripts/synced/ makes a page outside Developers: scripts/synced/shell/plugins.mdx
+// writes src/content/docs/docs/shell/plugins.mdx.
+//
 // Commit what it writes. The build reads only the committed pages.
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, posix } from "node:path";
@@ -25,6 +28,8 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const templates = join(root, "scripts/developers");
 const pagesDir = join(root, "src/content/docs/docs/developers");
+const syncedTemplates = join(root, "scripts/synced");
+const docsDir = join(root, "src/content/docs/docs");
 const picturesDir = join(root, "src/assets/screenshots/developers");
 const local = process.env.RIVET_APPS;
 const ref = process.env.RIVET_APPS_REF || "main";
@@ -65,6 +70,19 @@ async function source(path) {
 async function text(path) {
   const bytes = await source(path);
   return bytes && bytes.toString("utf8");
+}
+
+const posixPath = (p) => p.split("\\").join("/");
+
+/** The templates under scripts/synced/, as paths inside it (shell/plugins.mdx). */
+export function syncedPages(dir = syncedTemplates, prefix = "") {
+  if (!existsSync(dir)) return [];
+  const found = [];
+  for (const entry of readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+    if (entry.isDirectory()) found.push(...syncedPages(join(dir, entry.name), `${prefix}${entry.name}/`));
+    else if (entry.name.endsWith(".mdx")) found.push(`${prefix}${entry.name}`);
+  }
+  return found;
 }
 
 /** GitHub's heading anchors, which Starlight's match. */
@@ -393,18 +411,18 @@ async function iconGrid(icons, page) {
 let iconData = { sets: [], icons: [] };
 const written = new Set();
 
-async function build(templateName) {
-  const template = readFileSync(join(templates, templateName), "utf8");
+async function build(templateName, from = templates, into = pagesDir, base = "/docs/developers/") {
+  const template = readFileSync(join(from, templateName), "utf8");
   const name = templateName.replace(/\.mdx$/, "");
-  const page = { url: name === "index" ? "/docs/developers/" : `/docs/developers/${name}/`, imports: new Map(), usesThemeShot: false, anchors: new Set(), extraImports: [] };
+  const page = { url: name === "index" ? base : `${base}${name}/`, imports: new Map(), usesThemeShot: false, anchors: new Set(), extraImports: [] };
   const sources = [];
   const lines = [];
   for (const line of template.split("\n")) {
-    const include = line.match(/^@include(\?)?\s+(\S+?)(?:#(\S+))?(?:\s+without=(\S+))?(?:\s+until=(\S+))?\s*$/);
+    const include = line.match(/^@include(\?)?\s+(\S+?)(?:#(\S+))?(?:\s+without=(\S+))?(?:\s+since=(\S+))?(?:\s+until=(\S+))?\s*$/);
     const crateTable = line.match(/^@crates\s+(\S+)\s*$/);
     const iconList = line.match(/^@icons(\?)?\s+(\S+)\s*$/);
     if (include) {
-      const [, optional, path, from, without, until] = include;
+      const [, optional, path, from, without, since, until] = include;
       const md = await text(path);
       if (!md) {
         if (optional) return { name, skipped: `${path} is not in rivetsoft/apps at ${ref}` };
@@ -412,6 +430,11 @@ async function build(templateName) {
       }
       sources.push(from ? `${path}#${from}` : path);
       let part = section(md, from, without ? without.split(",") : []);
+      if (since) {
+        const start = headings(part).find((h) => h.slug === since);
+        if (!start) throw new Error(`${templateName}: no #${since} in ${path}`);
+        part = part.split("\n").slice(start.line).join("\n");
+      }
       if (until) {
         const stop = headings(part).find((h) => h.slug === until);
         if (!stop) throw new Error(`${templateName}: no #${until} in ${path}`);
@@ -442,9 +465,11 @@ async function build(templateName) {
   if (page.usesThemeShot) head.push("import ThemeShot from '../../../../components/ThemeShot.astro';");
   head.push(...page.extraImports, ...templateImports);
   for (const [id, rel] of page.imports) head.push(`import ${id} from '${rel}';`);
-  const note = sources.length ? `{/* Made by npm run developers:sync from rivetsoft/apps ${sources.join(", ")}. Change it there, or in scripts/developers/${templateName}. */}` : "";
+  const templatePath = posixPath(from === templates ? `scripts/developers/${templateName}` : `scripts/synced/${templateName}`);
+  const note = sources.length ? `{/* Made by npm run developers:sync from rivetsoft/apps ${[...new Set(sources)].join(", ")}. Change it there, or in ${templatePath}. */}` : "";
   const out = [front, "", ...head, ...(head.length ? [""] : []), ...(note ? [note, ""] : []), content.trim(), ""].join("\n");
-  const file = join(pagesDir, `${name}.mdx`);
+  const file = join(into, `${name}.mdx`);
+  mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, out);
   written.add(file);
   return { name, sources };
@@ -454,6 +479,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   mkdirSync(pagesDir, { recursive: true });
   const results = [];
   for (const name of readdirSync(templates).filter((f) => f.endsWith(".mdx")).sort()) results.push(await build(name));
+  for (const name of syncedPages()) results.push(await build(name, syncedTemplates, docsDir, "/docs/"));
   writeFileSync(join(root, "src/data/developer-icons.json"), JSON.stringify(iconData, null, 1) + "\n");
   // Pages and pictures this run didn't write are left over from an earlier one.
   const sweep = (dir) => {

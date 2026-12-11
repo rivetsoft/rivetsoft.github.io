@@ -11,13 +11,15 @@ import { releaseFor, releasesLink } from '../../../../data/releases';
 export const manager = releaseFor('manager');
 export const arch = archSteps(['rivet-files']);
 
-There are three ways to install a Rivet app, and every app has all three:
+There are three ways to install a Rivet app, and every app but Softcore and Rivet Greeter has all three:
 
 - **Rivet Manager** installs and updates the apps for you. This is the usual way.
 - **An AppImage** is one file you run. Nothing is installed.
 - **The portable build** is an archive with `install.sh`, which installs the app for your user. It is the same file Rivet Manager installs.
 
 On Arch, pacman can also install them from Rivet's signed repository: the Arch tab under [Get started](#get-started).
+
+Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see [Softcore](/docs/softcore/) and [Rivet Greeter](/docs/greeter/). Rivet Manager installs Softcore too; Greeter only comes from its archive.
 
 The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, with its downloads, checksums, notes and GitHub's archive of the source code at its tag, is on the [releases page](/releases/).
 
@@ -37,7 +39,7 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
        <InstallDownloads kind="appimage" slug="manager" />
 
-    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password.
+    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password, except for Softcore's place on the login screen.
 
     </Steps>
   </TabItem>
@@ -58,7 +60,7 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
     </Steps>
 
-    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. Removing an app, and building the packages yourself, are in [Rivet on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
+    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. `rivet-cli` is there too, with [the `rivet` command](/docs/developers/rivet-command/) for making apps. Removing an app, and building the packages yourself, are in [Rivet on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
   </TabItem>
 </Tabs>
 
@@ -69,7 +71,7 @@ What Rivet Manager does after that is on its [docs page](/docs/manager/). The te
 Each app also has its own release, with an AppImage and a portable build.
 
 <Aside type="note" title="Libraries for the portable build">
-The AppImage already includes the keyboard libraries. The portable build needs them on a minimal system. A full desktop usually has them. The builds are linked against glibc 2.31, so Ubuntu 22.04 and Debian 12 are fine. `install.sh` does not ask for a password.
+The AppImage already includes the keyboard libraries. The portable build needs them on a minimal system. A full desktop usually has them. The builds are linked against glibc 2.31 (2.33 for Rivet Shell), so Ubuntu 22.04 and Debian 12 are fine. `install.sh` does not ask for a password.
 </Aside>
 
 <Tabs syncKey="distro">
@@ -85,7 +87,7 @@ The AppImage already includes the keyboard libraries. The portable build needs t
   </TabItem>
   <TabItem label="Arch">
     ```sh
-    sudo pacman -S libxkbcommon
+    sudo pacman -S libxkbcommon libxkbcommon-x11
     ```
   </TabItem>
   <TabItem label="openSUSE">
@@ -99,7 +101,7 @@ The AppImage already includes the keyboard libraries. The portable build needs t
 
 <InstallDownloads kind="appimage" />
 
-In the app, Preferences, System, Add Rivet to the app launcher puts that AppImage in your menus.
+Run the AppImage with `--install-desktop-entry` to put it in your menus. In Rivet Files it's also Preferences, System, App launcher, Add.
 
 ### Portable build
 
@@ -111,4 +113,4 @@ Rivet Manager checks for new versions from its tray icon and updates the apps it
 
 ## From source
 
-Every app builds from a checkout of [rivetsoft/apps](https://github.com/rivetsoft/apps) with `cargo build --release -p` and the app's package name. The [README](https://github.com/rivetsoft/apps#readme) has the details.
+Every app builds from a checkout of [rivetsoft/apps](https://github.com/rivetsoft/apps). From the top of the checkout, `utilities/rivet-dev install APP` (`files`, `notes`, `shell` and so on) builds it, puts the program in `~/.local/bin` and adds it to the app launcher. The [README](https://github.com/rivetsoft/apps#readme) has the details.

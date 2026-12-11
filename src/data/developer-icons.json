@@ -1456,8 +1456,10 @@
    "set": "family",
    "name": "launcher",
    "call": "icon::paint(painter, rect, Icon::Launcher, color, active)",
-   "label": "Apps",
-   "names": [],
+   "label": "Launcher",
+   "names": [
+    "rivet-launcher-symbolic"
+   ],
    "files": {
     "light": "icons/family/launcher-light.png",
     "dark": "icons/family/launcher-dark.png",
@@ -2602,7 +2604,9 @@
    "name": "contrast",
    "call": "icon::paint(painter, rect, Icon::Contrast, color, active)",
    "label": "Contrast",
-   "names": [],
+   "names": [
+    "rivet-dark-style-symbolic"
+   ],
    "files": {
     "light": "icons/family/contrast-light.png",
     "dark": "icons/family/contrast-dark.png",
@@ -2617,6 +2621,8 @@
    "call": "icon::paint(painter, rect, Icon::Displays, color, active)",
    "label": "Displays",
    "names": [
+    "video-display-symbolic",
+    "rivet-displays-symbolic",
     "video-display"
    ],
    "files": {
@@ -7620,14 +7626,26 @@
    "call": "icons.symbol(ctx, &[\"computer-symbolic\"], 16.0)",
    "label": "",
    "names": [
-    "computer-symbolic",
-    "video-display-symbolic",
-    "rivet-displays-symbolic"
+    "computer-symbolic"
    ],
    "files": {
     "light": "icons/symbolic/computer-light.png",
     "dark": "icons/symbolic/computer-dark.png"
    }
+  },
+  {
+   "set": "symbolic",
+   "name": "contrast",
+   "call": "icons.symbol(ctx, &[\"rivet-dark-style-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-dark-style-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/contrast-light.png",
+    "dark": "icons/symbolic/contrast-dark.png"
+   },
+   "drawnBy": "contrast"
   },
   {
    "set": "symbolic",
@@ -7657,6 +7675,21 @@
     "dark": "icons/symbolic/default-apps-dark.png"
    },
    "drawnBy": "default-apps"
+  },
+  {
+   "set": "symbolic",
+   "name": "displays",
+   "call": "icons.symbol(ctx, &[\"video-display-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "video-display-symbolic",
+    "rivet-displays-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/displays-light.png",
+    "dark": "icons/symbolic/displays-dark.png"
+   },
+   "drawnBy": "displays"
   },
   {
    "set": "symbolic",
@@ -7922,6 +7955,20 @@
     "dark": "icons/symbolic/junk-dark.png"
    },
    "drawnBy": "junk"
+  },
+  {
+   "set": "symbolic",
+   "name": "launcher",
+   "call": "icons.symbol(ctx, &[\"rivet-launcher-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-launcher-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/launcher-light.png",
+    "dark": "icons/symbolic/launcher-dark.png"
+   },
+   "drawnBy": "launcher"
   },
   {
    "set": "symbolic",

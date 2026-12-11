@@ -39,7 +39,24 @@ rivet-kit = { path = "../../crates/rivet-kit" }
 rivet-look = { path = "../../crates/rivet-look" }
 rivet-xdg = { path = "../../crates/rivet-xdg" }
 eframe = { version = "0.37.0", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "wayland", "x11"] }
+
+[package.metadata.rivet]
+id = "hello"
+name = "Rivet Hello"
+program = "rivet-hello"
+icon = "rivet-hello"
+desktop = "rivet-hello.desktop"
+launcher = true
+kind = "gui"
+
+[package.metadata.rivet.release]
+channel = "alpha"
+tag = "rivet-hello-v"
+dist = "rivet-hello"
+held = true
 ```
+
+`[package.metadata.rivet]` says what the app is, for the [rivet command](/docs/developers/rivet-command/) and the release scripts. Every folder in `apps/` needs it, and CI checks that it matches `utilities/lib/apps.sh`. `rivet new` writes it for you.
 
 Use the same eframe version and features as the other apps. Default features are off, so `accesskit` has to be named for screen readers to work. Every other dependency gets a comment saying what it is for.
 
@@ -231,7 +248,7 @@ Settings live in `~/.config/rivet-hello/settings` (`rivet_xdg::places::config_ho
 
 ## 6. Screenshots
 
-`--screenshot FILE.png` runs the app through `rivet_kit::headless::run`, with sample data, and never saves settings. Add environment variables that set up each scene, named `RIVET_HELLO_*` and read only in screenshot runs, with a comment saying what each does. `RIVET_SHOT_SIZE`, `RIVET_SHOT_SCALE` and `RIVET_SHOT_AFTER` work in every app.
+`--screenshot FILE.png` runs the app through `rivet_kit::headless::run`, with sample data, and never saves settings. Add environment variables that set up each scene, named `RIVET_HELLO_*` and read only in screenshot runs, with a comment saying what each does. `RIVET_SHOT_SIZE`, `RIVET_SHOT_SCALE` and `RIVET_SHOT_AFTER` work in every app that runs through `rivet_kit::app::run`; the `main.rs` above calls `headless::run` with a fixed size instead.
 
 Make the sample data with a script in `utilities/lib/` (Rivet Cinema's makes its own sample media), add the app to `utilities/lib/app-screenshots.sh` or a script of its own, and save the README picture as `docs/screenshots/rivet-hello-wide.png`. Match the other apps' pictures: the same size and theme, tidy sample data, nothing personal.
 
@@ -242,19 +259,20 @@ Every app has to work with a screen reader and the keyboard alone. egui's own wi
 ## 8. README and CHANGELOG
 
 - **README.md**: the icon and name, one line on what it does, its status (**Just started**: not released yet; build it from source), the screenshot, what it does in short bullets, how to build and run it, where its files are kept, and what it's built from with each library's license.
-- **CHANGELOG.md**: `# Changelog`, then `## Unreleased` with bullets written for the person using it, starting with "Rivet Hello, a new app".
+- **CHANGELOG.md**: `# Changelog` and nothing else yet. What's new goes in `changes/`: a first fragment, `changes/new-app.md`, with bullets written for the person using it, starting with "Rivet Hello, a new app". A release writes the fragments into the changelog.
 
 ## 9. Register it, held back
 
 A new app stays held until it's ready: built and checked like the others, but never released.
 
 1. **`utilities/lib/apps.sh`**: add it to `ALL_APPS` and give it a line in `app_select` with `HOLD=1`. Release commands that go through every app pass over a held one.
-2. **CI**: add it to the `portable-release` list in `.github/workflows/ci.yml`, and to the list in `release.yml`'s description. CI then builds its release program and AppImage on every pull request.
-3. **Rivet Manager**: add it to `known()` in `crates/rivet-install/src/catalog.rs` with `held: true`, and a line in Rivet Manager's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
-4. **AGENTS.md**: a row in the table of apps, and in the "used by" table for each crate it uses.
-5. **The top README**: an entry under Coming soon, with its screenshot.
-6. **Flatpak crate list**: if the app brought new crates into `Cargo.lock`, run `rivet flatpak-sources` and commit the result. CI checks it.
-7. **docs/**: a line in `docs/shared-crates.md` for anything added to a crate, and notes for the user docs in `docs/guide-backlog.md`.
+2. **Cargo.toml**: `[package.metadata.rivet]`, with `held = true` under `[package.metadata.rivet.release]`, matching that line. [The rivet command](/docs/developers/rivet-command/) has every key.
+3. **CI**: add it to the `portable-release` list in `.github/workflows/ci.yml`, and to the list in `release.yml`'s description. CI then builds its release program and AppImage on every pull request.
+4. **Rivet Manager**: add it to `known()` in `crates/rivet-install/src/catalog.rs` with `held: true`, and a line in Rivet Manager's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
+5. **AGENTS.md**: a row in the table of apps, and in the "used by" table for each crate it uses.
+6. **The top README**: an entry under Not released yet, with its screenshot.
+7. **Flatpak crate list**: if the app brought new crates into `Cargo.lock`, run `rivet flatpak-sources` and commit the result. CI checks it.
+8. **docs/**: a line in `docs/shared-crates.md` for anything added to a crate, and notes for the user docs in `docs/guide-backlog.md`.
 
 ## 10. A Shell plugin, if it fits
 

@@ -110,6 +110,19 @@ Off until you turn them on in Preferences, Behavior.
 
 The status bar shows `-- VISUAL --` and any half-typed command. While Vim keys are on, typing letters does not filter the folder; `/` does.
 
+## AI tools
+
+`rivet-files mcp` is a tool server for AI assistants (MCP, over standard input and output). It opens no window.
+
+| Tool | What |
+| --- | --- |
+| `files_list` | What is in a folder |
+| `files_move`, `files_copy` | Moves (or renames) or copies a file or folder, never over another |
+| `files_trash` | Moves something to the trash |
+| `files_open_with` | Lists the apps for a file, or opens it in one |
+
+Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivetctl mcp` offers the same tools with the other apps'.
+
 ## Where things are kept
 
 - Filters: `~/.config/rivet-files/filters`
@@ -129,7 +142,7 @@ Rivet Files talks to X11 or Wayland directly. A normal desktop already has the d
 
 ### What install.sh does
 
-It copies the program to `~/.local/bin/rivet-files`, writes `~/.local/share/applications/rivet-files.desktop`, and installs icons under `~/.local/share/icons`. It has no uninstall flag. In the app, Preferences, System, App launcher, Remove deletes the desktop file and the SVG icon Rivet Files wrote. It leaves the program and the PNG icons `install.sh` copied.
+It copies the program to `~/.local/bin/rivet-files`, writes `~/.local/share/applications/rivet-files.desktop`, and installs icons under `~/.local/share/icons`. `./install.sh --uninstall` takes it off again: the program, the desktop file and the icons. `./install.sh --default` also makes Rivet Files the default file manager. In the app, Preferences, System, App launcher, Remove deletes only the desktop file and the SVG icon Rivet Files wrote.
 
 Before 0.13.0 the program was `rivet`, and its settings were in `~/.config/rivet`. Rivet Files copies them to `~/.config/rivet-files` on its first start. Run over the old version, `install.sh` leaves `rivet` as a link to `rivet-files`, and Rivet Manager and rivetctl take it away when they update Rivet Files.
 
