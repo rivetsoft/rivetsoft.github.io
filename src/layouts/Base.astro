@@ -18,7 +18,7 @@ interface Props {
 
 const { title, description, current = "", jsonLd = [], ogType = "website", image, article } = Astro.props;
 // The home page's title is its headline (src/data/copy.json).
-const documentTitle = current === "home" ? `Rivetsoft: ${words.home.headline.replace(/[.!…]$/, "")}` : `${title} | Rivetsoft`;
+const documentTitle = current === "home" ? `Rivetsoft: ${words.home.headline.replace(/[.!…]$/, "").replace(/^./, (c) => c.toLowerCase())}` : `${title} | Rivetsoft`;
 ---
 
 <!doctype html>

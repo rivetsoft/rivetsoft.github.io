@@ -434,6 +434,7 @@ import islandArt from "../assets/mascot/island.svg?raw";
     <div class="cta-layout">
       <div class="cta-copy">
         <h2 id="cta-title">{words.cta.headline}</h2>
+        {words.cta.note && <p class="cta-note">{words.cta.note}</p>}
         <div class="cta-actions">
           <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Getting Started →</a>
           <a class="btn btn-secondary" href={repoUrl}>GitHub</a>

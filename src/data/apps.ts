@@ -126,7 +126,7 @@ export function featureRequestFor(app: { name: string }): string {
  * summary, written there by `rivet copy sync` and vendored here by `npm run copy:sync`. Change them
  * in the app's Cargo.toml, never here (docs/copy.md in rivetsoft/apps).
  */
-export type Words = { name?: string; headline: string; line?: string; short?: string; promo?: string; pending?: boolean };
+export type Words = { name?: string; headline: string; line?: string; short?: string; promo?: string; note?: string; pending?: boolean };
 export const words = copy as { home: Words; cta: Words; apps: Record<string, Words> };
 
 /** An app's words, by its slug. */
