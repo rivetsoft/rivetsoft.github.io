@@ -1,4 +1,5 @@
 ---
+import BurrowBubbleMark from "../../components/BurrowBubbleMark.astro";
 import BurrowBubble from "../../layouts/BurrowBubble.astro";
 import PageBand from "../../components/PageBand.astro";
 import { url } from "../../paths";
@@ -65,8 +66,7 @@ const terms = [
 >
   <PageBand>
     <p class="app-kicker">
-      {/* TODO: the new icon id is "burrow-bubble"; swap it in when the new icon lands. */}
-      <img src={url("rivet-cloud.svg")} width="40" height="40" alt="" />
+      <BurrowBubbleMark size={40} />
       <span class="badge badge-soon">Coming soon</span>
     </p>
     <h1>Privacy</h1>

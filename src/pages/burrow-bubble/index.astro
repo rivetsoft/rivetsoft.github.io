@@ -1,4 +1,5 @@
 ---
+import BurrowBubbleMark from "../../components/BurrowBubbleMark.astro";
 import BurrowBubble from "../../layouts/BurrowBubble.astro";
 import PageBand from "../../components/PageBand.astro";
 import Throwback from "../../components/Throwback.astro";
@@ -25,11 +26,9 @@ const promises = [
 >
   <PageBand tone="sky">
     <p class="app-kicker">
-      {/* TODO: the new icon id is "burrow-bubble"; swap it in when the new icon lands. */}
-      <img src={url("rivet-cloud.svg")} width="40" height="40" alt="" />
       <span class="badge badge-soon">Coming soon</span>
     </p>
-    <h1>Burrow Bubble</h1>
+    <h1 class="bb-hero-lockup"><BurrowBubbleMark kind="lockup" retro size={64} alt="Burrow Bubble" /></h1>
     <p class="band-page-lead">Your own cloud, on your own server.</p>
     <p>
       A server for the Rivet apps and your Rivets that you run yourself. Your data never reaches our

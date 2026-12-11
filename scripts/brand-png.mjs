@@ -21,7 +21,7 @@ for (const kind of ["mascot", "icon"]) mkdirSync(join(out, kind), { recursive: t
 const jobs = [
   ...logos.map((logo) => ({ file: join(root, "public", logo.svg), kind: "logo", name: logo.svg, long: 1024 })),
   ...mascot.map((art) => ({ file: join(root, "src/assets/mascot", art.file), kind: "mascot", name: art.file, long: 1024, pixel: art.file === "rivet-pixel.svg" })),
-  ...brandIcons.map((icon) => ({ file: join(root, "public", icon.svg), kind: "icon", name: icon.svg, long: 512 })),
+  ...brandIcons.filter((icon) => !icon.png).map((icon) => ({ file: join(root, "public", icon.svg), kind: "icon", name: icon.svg, long: 512 })),
 ];
 
 const browser = await chromium.launch();

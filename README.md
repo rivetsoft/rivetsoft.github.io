@@ -22,7 +22,7 @@ The docs' Developers section (`src/content/docs/docs/developers/`) is written fr
 
 The header's Resources menu, the footer's Resources column and `/resources/` list Docs, Developers, Releases and Assets, from `src/data/resources.ts`.
 
-The Assets page (`/assets/`) is `src/data/brand.ts`: the logo files in `public/brand/`, the mascot art in `src/assets/mascot/`, the colors, the fonts, every app's icon in `public/`, each released app's card screenshot, and the social links. `/rivetsoft-assets.zip` is made from the same files at build time. To swap the logo, replace the SVGs in `public/brand/` under the same names, then run `npm run brand:png` (it needs Playwright's Chromium) and commit the PNGs it writes to `public/brand/png/`. Run it too after adding an app icon.
+The Assets page (`/assets/`) is `src/data/brand.ts`: the logo files in `public/brand/`, Burrow Bubble's mark and lockup masters in `public/brand/burrow-bubble/` (shown on its pages by `src/components/BurrowBubbleMark.astro`, with its colors in `src/styles/burrow-bubble-sheen.css`), the mascot art in `src/assets/mascot/`, the colors, the fonts, every app's icon in `public/`, each released app's card screenshot, and the social links. `/rivetsoft-assets.zip` is made from the same files at build time. To swap the logo, replace the SVGs in `public/brand/` under the same names, then run `npm run brand:png` (it needs Playwright's Chromium) and commit the PNGs it writes to `public/brand/png/`. Run it too after adding an app icon.
 
 Apps held back from release (`held: true` in `src/data/apps.ts`) have no page or card, but a docs page under `src/content/docs/docs/SLUG/` shows in the docs sidebar and the Apps overview, marked Built from source.
 

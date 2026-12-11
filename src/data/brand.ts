@@ -104,6 +104,40 @@ export const masterFiles = [
   ...masters.web.flatMap((item) => item.files),
 ];
 
+/** Burrow Bubble's own masters in public/brand/burrow-bubble/: the mark and the lockup, each in six versions. */
+const bbDir = "brand/burrow-bubble";
+const bbVersions = [
+  { id: "light", name: "Light", on: "bb-light", pixel: [16, 24, 32], pngs: [16, 24, 32, 48, 64, 128, 256, 512] },
+  { id: "dark", name: "Dark", on: "bb-dark", pixel: [16, 24, 32], pngs: [16, 24, 32, 48, 64, 128, 256, 512] },
+  { id: "retro-light", name: "Retro, light", on: "bb-light", pixel: [], pngs: [64, 128, 256, 512] },
+  { id: "retro-dark", name: "Retro, dark", on: "bb-dark", pixel: [], pngs: [64, 128, 256, 512] },
+  { id: "ink", name: "One color, ink", on: "bb-light", pixel: [16, 24], pngs: [16, 24, 48, 64, 128, 256, 512] },
+  { id: "white", name: "One color, white", on: "bb-dark", pixel: [16, 24], pngs: [16, 24, 48, 64, 128, 256, 512] },
+] as const;
+export const burrowBubbleMasters = {
+  marks: bbVersions.map((version) => ({
+    id: version.id,
+    name: version.name,
+    on: version.on,
+    svg: `${bbDir}/mark/burrow-bubble-mark-${version.id}.svg`,
+    pixelSvgs: version.pixel.map((size) => ({ size, file: `${bbDir}/mark/burrow-bubble-mark-${version.id}-${size}px.svg` })),
+    pngs: version.pngs.map((size) => ({ size, file: `${bbDir}/mark/png/burrow-bubble-mark-${version.id}-${size}.png` })),
+  })),
+  lockups: bbVersions.map((version) => ({
+    id: version.id,
+    name: version.name,
+    on: version.on,
+    svg: `${bbDir}/lockup/burrow-bubble-lockup-${version.id}.svg`,
+    pngs: [64, 128, 256].map((size) => ({ size, file: `${bbDir}/lockup/png/burrow-bubble-lockup-${version.id}-${size}.png` })),
+  })),
+};
+
+/** Every file in public/brand/burrow-bubble/, for the zip. */
+export const burrowBubbleFiles = [
+  ...burrowBubbleMasters.marks.flatMap((mark) => [mark.svg, ...mark.pixelSvgs.map((f) => f.file), ...mark.pngs.map((f) => f.file)]),
+  ...burrowBubbleMasters.lockups.flatMap((lockup) => [lockup.svg, ...lockup.pngs.map((f) => f.file)]),
+];
+
 /** Where to find Rivetsoft. */
 export const links = [
   { name: "Mastodon", url: "https://mastodon.social/@rivetsoft", label: "@rivetsoft@mastodon.social" },
@@ -114,14 +148,14 @@ export const links = [
   { name: "RSS", url: "/rss.xml", label: "rivetsoft.github.io/rss.xml" },
 ] as const;
 
-/** Every app's icon, by name, held apps too, with Burrow Bubble's. SVGs in public/. */
-export const brandIcons = [
+/** Every app's icon, by name, held apps too, with Burrow Bubble's mark. SVGs in public/; a `png`
+ * is a ready-made copy that npm run brand:png leaves alone. */
+export const brandIcons: { name: string; svg: string; png?: string }[] = [
   ...allApps.flatMap((app) => {
     const svg = app.icon ?? app.homeIcon;
     return svg ? [{ name: app.name, svg }] : [];
   }),
-  // TODO: the new icon id is "burrow-bubble"; swap it in when the new icon lands.
-  { name: "Burrow Bubble", svg: "rivet-cloud.svg" },
+  { name: "Burrow Bubble", svg: `${bbDir}/mark/burrow-bubble-mark-light.svg`, png: `${bbDir}/mark/png/burrow-bubble-mark-light-512.png` },
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 /** The PNG copy of a logo, mascot picture or icon, written by npm run brand:png. */
