@@ -29,12 +29,12 @@ Windows sit in columns on a strip. The strip runs off both sides of the screen a
 Dialogs and windows of a fixed size float over the columns. `Mod+V` floats any window, or puts it back. A floating window starts in the middle at the size it chose.
 
 - Mod and the left button moves it. Mod and the right button resizes it from the nearest corner. Its own title bar and edges work too, when it draws them.
-- The keys that move and size columns do the same to it: `Mod+Ctrl+arrows` move it, `Mod+Minus` and `Mod+Equal` change its width, `Mod+Shift+Minus` and `Mod+Shift+Equal` its height. `Mod+C` puts it back in the middle, and `Mod+Ctrl+R` back to the size it chooses itself.
+- The keys that move and size columns do the same to it: `Mod+Shift+arrows` move it (and `Mod+Shift+Ctrl+Left` and `Right` take it to the next display), `Mod+Minus` and `Mod+Equal` change its width, `Mod+Shift+Minus` and `Mod+Shift+Equal` its height. `Mod+C` puts it back in the middle, and `Mod+Ctrl+R` back to the size it chooses itself.
 - It stays where it was put, at the size it was given, through being put in a column and floated again. Enough of it always stays on the display to take hold of.
 
 ### Snapping
 
-In Softcore built from the source code, and in the release after 0.1.0, a floating window snaps. With `snap=true` (the default), a floating window moved with the pointer lines its edges up with the edges of the screen and of other floating windows when they come within a few pixels, a gap away from a neighbor or flush with it.
+A floating window snaps. With `snap=true` (the default), a floating window moved with the pointer lines its edges up with the edges of the screen and of other floating windows when they come within a few pixels, a gap away from a neighbor or flush with it.
 
 - Carry it to an edge of the screen and a mark shows where it will go: half the screen by the left or right edge, a quarter by a corner, all of it at the top. Let go and it fills that part.
 - Carried away again, it has its own size back. The Maximize button or a double click on its title bar puts it back where it was before it snapped.
@@ -42,12 +42,15 @@ In Softcore built from the source code, and in the release after 0.1.0, a floati
 
 ## Floating workspaces
 
-In Softcore built from the source code, and in the release after 0.1.0, a whole workspace can float its windows. Columns are the usual way, and floating is the other: `layout=floating` makes every workspace float its windows, the way most desktops do. Each window opens at the size it asks for in the middle of the screen, and stays where it is put. Scrolling stays the default; the choice can be made for everything, for one display, or for one workspace:
+A whole workspace can float its windows. Columns are the usual way, and floating is the other: `layout=floating` makes every workspace float its windows, the way most desktops do. Each window opens at the size it asks for in the middle of the screen, and stays where it is put. Scrolling stays the default; the choice can be made for everything, for one display, or for one workspace:
 
 ```
-layout=floating                         # every workspace
-output.HDMI-A-1=layout=scrolling        # but this display's workspaces scroll
-workspace.mail=layout=floating          # and so does this named workspace
+# every workspace
+layout=floating
+# but this display's workspaces scroll
+output.HDMI-A-1=layout=scrolling
+# and so does this named workspace
+workspace.mail=layout=floating
 ```
 
 - `Mod+Ctrl+V` (`toggle-workspace-floating`) turns the workspace in view to floating or back, and `set-workspace-layout scrolling|floating|default` says which; `default` is as its display does again. A workspace told this keeps it wherever it goes, until it is empty and gone.
@@ -59,7 +62,7 @@ workspace.mail=layout=floating          # and so does this named workspace
 
 ## Title bars
 
-In Softcore built from the source code, and in the release after 0.1.0, Softcore can draw title bars of its own. `title_bars=floating` gives floating windows one, and `on` gives every window one; `off` (the default) leaves the border as all there is.
+Softcore can draw title bars of its own. `title_bars=floating` gives floating windows one, and `on` gives every window one; `off` (the default) leaves the border as all there is.
 
 - A bar shows the window's name and three buttons: float it or put it back in a column, fill the screen with it (a column as wide as the screen), and close it.
 - Dragging the bar moves a floating window and picks up a window in a column, as Mod and the left button do; a double click fills the screen.
@@ -79,7 +82,7 @@ Programs are asked to leave their own title bars off, as before, so a window has
 
 ## The scratchpad
 
-`Mod+Shift+S` puts a window away in the scratchpad. `Mod+S` shows it floating over whatever is in view, and puts it away again. A window shown from the scratchpad is a floating window.
+``Mod+Shift+` `` puts a window away in the scratchpad. ``Mod+` `` shows it floating over whatever is in view, and puts it away again. A window shown from the scratchpad is a floating window.
 
 [Rules](/docs/softcore/rules/#scratchpads-with-names) covers scratchpads with names, each with its own key.
 
@@ -101,6 +104,38 @@ One window a workspace has it at a time. It ends when the focus goes to another 
 - Return or Escape shuts it where the focus is.
 
 The bindings all go on working, so windows can be moved between workspaces with the view drawn back. Nothing is typed into a window, and the windows hear nothing from the pointer. The shell's panels stay as they are and can be used.
+
+## The window switcher
+
+`Super+Tab` (`switch-windows`) draws the windows on the workspace in view, most recently focused first, with the previous one selected. Tap Tab again to move along, and let go of Super to switch to the one selected. `Super+Shift+Tab` goes the other way. Escape, or a click outside the row, leaves the focus where it was, and a click on a window switches to it.
+
+`Ctrl+Tab` and `Ctrl+Shift+Tab` (`switch-app-windows`) do the same for the windows of the app in front, on this workspace. When that app has only one window, nothing is drawn and the app gets the key, so a browser still changes its own tabs.
+
+These are Super and Ctrl, not Mod. To use other keys, take the defaults away and bind your own:
+
+```
+bind.Super+Tab=
+bind.Alt+Tab=switch-windows
+bind.Alt+Shift+Tab=switch-windows-previous
+```
+
+## Screenshots
+
+`Print` or `Mod+S` (`screenshot`) dims the screen and waits to be told what the picture is of. Drag out an area, or click a window for exactly that window, then press Enter. With nothing chosen, Enter takes the whole display.
+
+| Key | What it does |
+| --- | --- |
+| Enter, Space | Saves the picture and puts it on the clipboard |
+| `Ctrl+C` | Puts it on the clipboard without saving |
+| `E` | Saves it and opens it in Rivet Snip, to clip and mark up |
+| `S` | The whole display the pointer is on, at once |
+| `W` | The window under the pointer, at once, without its border |
+| `P` | Whether the pointer is in the picture (it's left out unless asked for) |
+| Escape | Stops without a picture |
+
+`Ctrl+Print` (`screenshot-screen`) and `Alt+Print` (`screenshot-window`) take the display and the focused window without asking. Softcore draws the chooser itself, so it works over an open menu or a full-screen window, and none of it is in the picture.
+
+A picture is saved as `Screenshot from 2026-11-23 10-22-33.png` in `Pictures/Screenshots`, or in the folder `screenshot_dir` names, and a notification says where. `screenshot_edit` is the program `E` opens it in: `rivet-snip --replace` unless you name another (`swappy -f`, say), and empty for none. `screenshot-screen FILE` and `softcore msg screenshot FILE` save to that file and do nothing else, for scripts.
 
 ## Moving a window with the pointer
 

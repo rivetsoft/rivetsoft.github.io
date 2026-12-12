@@ -92,7 +92,7 @@ Screenshot runs use sample data and never save settings. A screenshot proves how
 
 ## Changelogs
 
-Each app's `CHANGELOG.md` starts with a `## Unreleased` section. Add a bullet there for anything a person would notice, written for that person: what they can now do, not what the code does. Check that the section is there before adding one, and never make a second. Releases turn that section into a version, so don't change version numbers or tag by hand.
+For anything a person would notice, add a new file `apps/<app>/changes/<short-name>.md` with one or more bullets, written for that person: what they can now do, not what the code does. Don't edit `CHANGELOG.md`: a release writes the fragments into it, so two pull requests never touch the same file. `rivet changes APP` shows what the next release will say. Don't change version numbers or tag by hand either.
 
 Use American spelling everywhere: color, behavior, canceled. A test fails if Rivet Files' README or changelog has the British forms.
 
@@ -129,7 +129,7 @@ cargo build --release -p softcore
 cargo test -p softcore -p softcore-settings
 ```
 
-It uses `rivet-look`, `rivet-kit` and `rivet-xdg` from the same checkout, so a change to a shared crate reaches Softcore in the same pull request. CI checks it in a job of its own whenever it or a crate it uses changes; without the compositor libraries, add `--exclude softcore --exclude softcore-settings` to `--workspace` commands. A change you can see goes under `## Unreleased` in its `CHANGELOG.md`, and [the manual](https://github.com/rivetsoft/apps/blob/main/apps/softcore/docs/manual.md) explains every setting.
+It uses `rivet-look`, `rivet-kit` and `rivet-xdg` from the same checkout, so a change to a shared crate reaches Softcore in the same pull request. CI checks it in a job of its own whenever it or a crate it uses changes; without the compositor libraries, add `--exclude softcore --exclude softcore-settings` to `--workspace` commands. A change you can see goes in a fragment in `apps/softcore/changes/`, and [the manual](https://github.com/rivetsoft/apps/blob/main/apps/softcore/docs/manual.md) explains every setting.
 
 ## This website
 

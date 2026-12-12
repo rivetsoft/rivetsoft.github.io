@@ -9,7 +9,7 @@ Rivet FTP is a dual-pane SFTP client with a transfer queue. Saved connections ar
 
 ## Connect
 
-The quick-connect bar takes `user@server` or `sftp://user@server:port/folder`. `user@server` alone means SFTP. To keep a connection, use New Connection (Ctrl+N); it shows in the sidebar, where connections sit in groups that fold.
+The quick-connect bar takes `user@server` or `sftp://user@server:port/folder`. `user@server` alone means SFTP. To keep a connection, use New Connection (Ctrl+Shift+K); it shows in the sidebar, where connections sit in groups that fold.
 
 ![The New Connection window](../../../../assets/screenshots/ftp-new-connection-wide.png)
 
@@ -31,7 +31,7 @@ The files open for editing are listed above the transfers. Stop ends it and dele
 
 ## Permissions
 
-Info shows a file's size, date, owner, and permissions, and changes the permissions (chmod), for one file or for everything in a folder.
+Properties (Ctrl+I, or the right-click menu) shows a file's size, date, owner, and permissions, and changes the permissions (chmod), for one file or for everything in a folder.
 
 ![Info for a file on the server](../../../../assets/screenshots/ftp-info-wide.png)
 
@@ -45,7 +45,7 @@ Preferences, SSH Keys lists the keys in `~/.ssh`. From there you can:
 - copy a public key;
 - add a key to a server, which runs `ssh-copy-id` in a terminal.
 
-Each connection's settings pick its key. With no key chosen, ssh tries the agent and its usual keys. A key with a passphrase needs to be in your ssh agent (`ssh-add`) before connecting. Private keys stay in `~/.ssh`.
+Each connection's settings pick its key. With no key chosen, ssh tries the agent and its usual keys. A key with a passphrase asks for it when you connect, and can keep it in the keyring; a key already in your ssh agent (`ssh-add`) is never asked for. Private keys stay in `~/.ssh`.
 
 ![Preferences, SSH Keys](../../../../assets/screenshots/ftp-keys-wide.png)
 
@@ -70,7 +70,7 @@ rivet-ftp open work-site              # open the window, connected
 
 `ssh` and `sftp` use the key chosen for the connection. Add `--print` to see the command instead of running it. These two need an SFTP connection.
 
-Passwords are not in the connections file. A connection that logs in with a password asks for it in the terminal. A key with a passphrase needs to be in your ssh agent first (`ssh-add`).
+Passwords are not in the connections file. A connection that logs in with a password asks for it in the terminal. A key with a passphrase asks for it in the terminal, unless it's in your ssh agent (`ssh-add`).
 
 ### Plain ssh, scp, rsync and git
 
@@ -96,11 +96,12 @@ git clone work-site:repos/project.git
 ```sh
 rivet-ftp add "Work site" sftp://me@example.com:2222/var/www --key id_ed25519 --local ~/Sites/work
 rivet-ftp add Pi pi@192.168.1.4       # user@server alone means SFTP
+rivet-ftp add Pi pi@192.168.1.4 --category Home --note "Under the TV" --replace
 rivet-ftp keys                        # your SSH keys, and which connections use them
 rivet-ftp remove Pi
 ```
 
-A connection added this way shows in the window the next time it opens. `rivet-ftp --help` lists every command.
+`--category` puts it in a group in the sidebar, `--note` keeps a note with it, and `--replace` writes over a connection with the same name. A connection added this way shows in the window the next time it opens. `rivet-ftp --help` lists every command.
 
 ## The connections file
 
@@ -115,6 +116,8 @@ user=me
 key=~/.ssh/id_ed25519
 remote=/var/www
 local=~/Sites/work
+category=Clients
+note=Staging, not production
 ```
 
 ## Keys
@@ -125,25 +128,35 @@ These are also in the menus, and in Help, Keyboard Shortcuts.
 | --- | --- |
 | Tab | Switch between the panes. |
 | Enter | Open a folder, or send a file to the other side. |
-| Backspace, Alt+Up | Up a folder. Alt+Home is the home folder. |
+| Backspace, Alt+Up | Up a folder. Alt+Home is this computer's home folder; the server's is Server Home in the Go menu. |
 | Up, Down | Move through the list. Shift extends the selection. |
 | Ctrl+A | Select everything. |
 | F4 | Open a server file in an editor. |
 | Ctrl+U, Ctrl+D | Upload or download the selection. |
 | F2 | Rename. |
 | Delete | Delete on the server, after a confirmation. |
-| Ctrl+Shift+N | New folder. |
+| Space | Preview a file. |
+| Ctrl+I | Properties. |
+| Ctrl+N | New folder. |
+| Ctrl+Shift+N | New window. |
 | Ctrl+L | Type a path. |
-| Ctrl+N, Ctrl+K | New connection, quick connect. |
+| Ctrl+Shift+K, Ctrl+K | New connection, quick connect. |
 | Ctrl+Shift+D | Disconnect. |
 | Ctrl+H | Show hidden files. |
 | Ctrl+M, F9, F8 | Show or hide the menu bar, connections, transfers. |
 | F5 | Refresh. |
 | Ctrl+T, Ctrl+W | New tab, close the tab. |
-| Ctrl+Tab | Next or previous tab. Ctrl+Page Down and Ctrl+Page Up do this too. |
+| Ctrl+Tab, Ctrl+Shift+Tab | Next, previous tab. Ctrl+Page Down and Ctrl+Page Up do this too. |
 | Ctrl+, | Preferences. |
+| F1 | Keyboard Shortcuts. |
+| Ctrl+Q | Close the window. |
 
 ## More
+
+- A filter field above each pane's list narrows it as you type, and files dropped on the window are uploaded.
+- The transfer list has Retry Failed and Clear Finished.
+- With Rivet Shell's App Menu item, the menus sit on the panel.
+- Rivet Shell's FTP plugin puts the saved connections on the panel and under `@ftp` in the launcher; turn it on in Settings, Plugins. [Plugins and hooks](/docs/shell/plugins/) has more.
 
 The current downloads are on the [FTP page](/ftp/). More is in the [FTP README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-ftp/README.md).
 
@@ -155,15 +168,22 @@ The program is a portable x86_64 build, linked against glibc 2.31. The window ne
 
 ### From source
 
-Rust 1.88 or newer. From the top of the repository, `utilities/rivet-dev install ftp` builds a release and adds the launcher entry. Or:
+It needs Rust 1.88 or newer. From the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps), this builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+
+```sh
+utilities/rivet-dev install ftp
+```
+
+To try a build without installing it:
 
 ```sh
 cargo build --release -p rivet-ftp
 ./target/release/rivet-ftp
 ./target/release/rivet-ftp open work-site
 ./target/release/rivet-ftp --help
-./target/release/rivet-ftp --install-desktop-entry
 ```
+
+A build run from the `target` folder doesn't add a launcher entry.
 
 ### What is next
 

@@ -26,7 +26,7 @@ rule.notes=title="* - Notes" width=30% border=off shadow=off
 | `scratchpad=NAME` | Opens put away in that scratchpad. |
 | `opacity=0.9` | How solid it is, with the focus or without. Without this, `inactive_opacity` applies. |
 | `border=off`, `shadow=off`, `blur=off` | Drawn without one. |
-| `title-bar=on`, `title-bar=off` | Has [Softcore's title bar](/docs/softcore/layout/#title-bars), or doesn't, whatever `title_bars` says. Built from source and in the release after 0.1.0. |
+| `title-bar=on`, `title-bar=off` | Has [Softcore's title bar](/docs/softcore/layout/#title-bars), or doesn't, whatever `title_bars` says. |
 
 When several lines fit a window, each word is taken from the last line that has it. The words about where and how it opens are used once, as the window opens. `opacity`, `border`, `shadow`, `blur` and `title-bar` follow the window, so a title that changes can change how it looks.
 
@@ -54,7 +54,7 @@ A named workspace is always there, empty or not, first in its display's stack in
 
 - `output=` says which display it is made on, and goes back to when that display returns.
 - `scroll=` says which way it scrolls.
-- `layout=` says whether its windows sit in columns or float (see [Floating workspaces](/docs/softcore/layout/#floating-workspaces)). Built from source and in the release after 0.1.0.
+- `layout=` says whether its windows sit in columns or float (see [Floating workspaces](/docs/softcore/layout/#floating-workspaces)).
 - A display with nothing on it yet starts on its first named workspace.
 
 Anywhere a workspace is given by number it can be given by name: `focus-workspace chat`, `move-column-to-workspace mail`, `workspace=chat` in a rule. A name is found on whichever display it is, and going to it takes the focus there. `softcore msg workspaces` and ext-workspace give the name.
@@ -62,12 +62,12 @@ Anywhere a workspace is given by number it can be given by name: `focus-workspac
 ## Scratchpads with names
 
 ```
-scratchpad.term=app-id=scratch-term command="rivet-terminal --class scratch-term" size=0.6
+scratchpad.term=app-id=scratch-term command="foot --app-id scratch-term" size=0.6
 bind.Mod+N=toggle-scratchpad term
 bind.Mod+Shift+N=move-window-to-scratchpad term
 ```
 
-Each named scratchpad has its own key and its own windows. The scratchpad without a name (`Mod+S`) is separate from them all.
+Each named scratchpad has its own key and its own windows. The scratchpad without a name (``Mod+` ``) is separate from them all.
 
 - `app-id=` and `title=` say which windows go into it as they open.
 - `command=` is run when the scratchpad is asked for and holds nothing. The window is shown as soon as it opens, so one key starts the program the first time and shows and hides it after that.

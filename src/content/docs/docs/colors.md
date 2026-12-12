@@ -9,10 +9,12 @@ The apps follow a color file. Matugen can write it, and so can any other tool. R
 
 Both Rivet files are CSS, in your config home (usually `~/.config`):
 
-- `rivet/palette.css` is written by Rivet when you pick a preset in the shell. While it is there, it comes first.
+- `rivet/palette.css` is written by Rivet Shell when the colors come from A Palette or An Accent. While it is there, it comes first. It's removed when the colors come from the wallpaper.
 - `rivet/colors.css` is the file matugen, or anything else, can write.
 
 After those, the apps read the GTK files, in this order: `gtk-4.0/gtk.css`, `gtk-4.0/colors.css`, `gtk-3.0/gtk.css`, `gtk-3.0/colors.css`. `@import`s are followed.
+
+The apps also read the templates and outputs named in `~/.config/matugen/config.toml`, so colors matugen made for other programs are followed too. The newer of those and the GTK files wins; Rivet's own two files always come first.
 
 The lines look like this:
 
@@ -35,7 +37,7 @@ The apps check those files about every 2 seconds. If a modification time changed
 
 ## Matugen
 
-In Rivet Shell settings, Colors, From the Wallpaper, the button "Add Rivet's Colors to matugen" writes a template and a config block:
+In Rivet Shell's Settings, Appearance, Colors, From the Wallpaper, with "Make colors with matugen when the wallpaper changes" on, the button "Add Rivet's Colors to matugen" writes a template and a config block:
 
 ```toml
 [templates.rivet]
@@ -43,7 +45,7 @@ input_path = '~/.config/matugen/templates/rivet-colors.css'
 output_path = '~/.config/rivet/colors.css'
 ```
 
-The template file is `~/.config/matugen/templates/rivet-colors.css`. After that, matugen's output lands in `rivet/colors.css`.
+The template file is `~/.config/matugen/templates/rivet-colors.css`. After that, matugen's output lands in `rivet/colors.css`. Without Rivet Shell, Rivet Files has the same button in its Preferences, Add Template to matugen, and Copy Template beside it.
 
 ## Qt apps
 
@@ -65,10 +67,12 @@ With qt6ct installed, Rivet Shell writes a color scheme from the colors above to
 
 ## Accents
 
-Style and Accent has nine accents: Blue, Green, Teal, Purple, Pink, Yellow, Orange, Red, Gray. Style is Follow System, Light, or Dark.
+In Rivet Shell's Settings, Appearance, Colors, choose An Accent. It has nine accents: Blue, Green, Teal, Purple, Pink, Yellow, Orange, Red, Gray. Light or dark is Follow System, Light, or Dark.
+
+Style, on the same page, is something else: Modern or Retro, for the shell and every Rivet app. [Rivet Shell](/docs/shell/#style) has more.
 
 ## Presets
 
-The preset list is the same set Rivet Edit uses for code and Rivet Terminal uses for its colors. Picking one in the shell writes `palette.css`. The names are:
+The preset list is the same set Rivet Edit uses for code and Rivet Terminal uses for its colors. Picking one under A Palette in the shell writes `palette.css`. There are 40:
 
-One Dark, One Light, Dracula, Monokai, Monokai Pro, Solarized Dark, Solarized Light, Nord, Gruvbox Dark, Gruvbox Light, Catppuccin Latte, Catppuccin Frappé, Catppuccin Macchiato, Catppuccin Mocha, Tokyo Night, Tokyo Night Day, GitHub Light, GitHub Dark, GitHub Dark Dimmed, Rosé Pine, Rosé Pine Moon, Rosé Pine Dawn, Everforest, Everforest Light, Ayu Dark, Ayu Mirage, Ayu Light, Material, Palenight, Kanagawa, Night Owl, Light Owl, VS Code Dark Modern, VS Code Light Modern, JetBrains Darcula, Xcode Light, Xcode Dark, High Contrast Dark, High Contrast Light.
+Rivet, One Dark, One Light, Dracula, Monokai, Monokai Pro, Solarized Dark, Solarized Light, Nord, Gruvbox Dark, Gruvbox Light, Catppuccin Latte, Catppuccin Frappé, Catppuccin Macchiato, Catppuccin Mocha, Tokyo Night, Tokyo Night Day, GitHub Light, GitHub Dark, GitHub Dark Dimmed, Rosé Pine, Rosé Pine Moon, Rosé Pine Dawn, Everforest, Everforest Light, Ayu Dark, Ayu Mirage, Ayu Light, Material, Palenight, Kanagawa, Night Owl, Light Owl, VS Code Dark Modern, VS Code Light Modern, JetBrains Darcula, Xcode Light, Xcode Dark, High Contrast Dark, High Contrast Light.

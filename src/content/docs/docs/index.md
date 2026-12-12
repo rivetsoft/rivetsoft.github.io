@@ -19,5 +19,6 @@ Download the Rivet Manager AppImage, make it executable, and run it. Rivet Manag
 - **Softcore** is the compositor: windows in columns on a strip you scroll through. Rivet Shell runs on it, or on niri, Hyprland or Sway.
 - **Rivet Manager** installs and updates the shell and the apps from GitHub releases, and **rivetctl** does the same in the terminal.
 - **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader** and **Long Shot** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal.
+- **Rivet Greeter** is the login screen for greetd, in the wallpaper and colors you chose last.
 
 [Every app](/apps/) has its own page, with the ones still coming.
