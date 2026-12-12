@@ -528,10 +528,20 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     transform: rotate(180deg);
   }
 
-  /* In the phone's sheet the menu's button stands in for the link, named and with its arrow. */
+  /* In the phone's sheet the menu's button stands in for the link, named and with its arrow. The
+     sheet is one column that scrolls: it never wraps a second column past the screen's edge when
+     an open list makes it taller than the screen. */
   @media (max-width: 959px) {
     .menu-item.has-menu > [data-menu-link] {
       display: none;
+    }
+
+    .site-nav.is-open {
+      flex-wrap: nowrap;
+    }
+
+    .site-nav > * {
+      flex: none;
     }
   }
 
@@ -754,6 +764,15 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 
     .menu-panel .mega-foot a {
       padding-inline: 0.15rem;
+    }
+
+    /* Every link in an open list is a thumb's height. */
+    .menu-panel .mega-foot a,
+    .menu-panel .mega-more,
+    .menu-panel .desk-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
     }
   }
 

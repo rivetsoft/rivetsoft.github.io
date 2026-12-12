@@ -7,8 +7,8 @@
 // Needs Playwright's Chromium once: npx playwright install chromium. Differences are written to
 // test/visual/out/ (ignored by git) as the new shot and a diff with changed pixels in red.
 import { createServer } from "node:http";
-import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
-import { extname, join, normalize } from "node:path";
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { extname, join, normalize, relative, sep } from "node:path";
 import { chromium } from "playwright";
 
 const dist = "dist";
@@ -248,6 +248,91 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   check("the phone's sheet folds the Resources list open", await tap.locator("#menu-resources").isVisible());
   check("the Resources list holds Docs, Developers, Releases and Assets", (await tap.locator("#menu-resources .mega-name").allTextContents()).join(",") === "Docs,Developers,Releases,Assets");
   await phone.close();
+}
+
+// Every page on a phone, upright and on its side: nothing scrolls the page sideways, and every link in a page's sub menus
+// (a hub's bar, the blog's categories, tabs) can be reached by touch: the current one is in view
+// when the page opens, a bar that runs past the screen shows an arrow at the edge with more, and
+// each link is at least 44 px tall. Then the header's Menu with each of its lists open in turn:
+// every link in the sheet inside the screen's width, 44 px tall, and reached by scrolling the
+// sheet. The brand book's contents is a printed page drawn to scale, so it isn't one of these.
+{
+  const pages = [];
+  (function walk(folder) {
+    for (const name of readdirSync(folder)) {
+      const path = join(folder, name);
+      if (statSync(path).isDirectory()) walk(path);
+      else if (name === "index.html" && !/http-equiv="refresh"/i.test(readFileSync(path, "utf8"))) pages.push(relative(dist, folder).split(sep).join("/").replace(/(.)$/, "$1/"));
+    }
+  })(dist);
+  for (const [width, height] of [[390, 844], [844, 390]]) {
+    const context = await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true, reducedMotion: "reduce" });
+    const page = await context.newPage();
+    for (const path of pages.sort()) {
+      await page.goto(base + path, { waitUntil: "load" });
+      await page.evaluate(() => document.fonts.ready);
+      const problems = await page.evaluate(async () => {
+        const found = [];
+        const width = document.documentElement.clientWidth;
+        if (document.documentElement.scrollWidth > width) found.push(`the page scrolls sideways (${document.documentElement.scrollWidth}px wide)`);
+        const menus = [...document.querySelectorAll("nav, [role=tablist]")].filter((el) => !el.closest(".site-menu, .rivet-footer, .sidebar, .right-sidebar, mobile-starlight-toc, .pagination-links, nav.toc") && el.getClientRects().length);
+        const inside = (el) => {
+          const r = el.getBoundingClientRect();
+          let left = 0;
+          let right = width;
+          for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) {
+            if (getComputedStyle(p).overflowX === "visible") continue;
+            const box = p.getBoundingClientRect();
+            left = Math.max(left, box.left);
+            right = Math.min(right, box.right);
+          }
+          return r.left >= left - 1 && r.right <= right + 1;
+        };
+        for (const menu of menus) {
+          const name = menu.getAttribute("aria-label") || menu.className;
+          const items = [...menu.querySelectorAll("a, [role=tab]")].filter((el) => el.getClientRects().length);
+          const current = items.find((el) => el.matches("[aria-current=page], [aria-selected=true]"));
+          if (current && !inside(current)) found.push(`${name}: the current "${current.textContent.trim()}" is out of view`);
+          const hidden = items.filter((el) => !inside(el));
+          if (hidden.length && !menu.querySelector(".hub-nav-more:not([hidden])")) found.push(`${name}: ${hidden.map((el) => `"${el.textContent.trim()}"`).join(", ")} past the edge with no arrow`);
+          for (const el of items) {
+            const label = el.textContent.trim();
+            if (el.getBoundingClientRect().height < 43.5) found.push(`${name}: "${label}" is ${Math.round(el.getBoundingClientRect().height)}px tall`);
+            el.scrollIntoView({ block: "center", inline: "center" });
+            await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+            const r = el.getBoundingClientRect();
+            const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+            if (!inside(el) || !hit || !(el === hit || el.contains(hit))) found.push(`${name}: "${label}" can't be reached`);
+          }
+        }
+        return found;
+      });
+      for (const problem of problems) failures.push(`phone ${width}×${height} /${path}: ${problem}`);
+    }
+    for (const path of ["", "docs/files/"]) {
+      for (const list of ["Apps menu", "Desktop menu", "Resources menu"]) {
+        await page.goto(base + path, { waitUntil: "load" });
+        await page.locator("#menu-toggle").click();
+        await page.getByRole("button", { name: list }).click();
+        const problems = await page.evaluate(() => {
+          const found = [];
+          const width = document.documentElement.clientWidth;
+          if (document.documentElement.scrollWidth > width) found.push("the page scrolls sideways");
+          for (const el of [...document.querySelectorAll("#site-nav a, #site-nav button")].filter((el) => el.getClientRects().length)) {
+            const label = el.textContent.trim().replace(/\s+/g, " ").slice(0, 30) || el.getAttribute("aria-label");
+            el.scrollIntoView({ block: "center" });
+            const r = el.getBoundingClientRect();
+            const hit = document.elementFromPoint(r.left + Math.min(r.width / 2, 20), r.top + r.height / 2);
+            if (r.left < -1 || r.right > width + 1 || !hit || !(el === hit || el.contains(hit))) found.push(`"${label}" can't be reached`);
+            if (r.height < 43.5) found.push(`"${label}" is ${Math.round(r.height)}px tall`);
+          }
+          return found;
+        });
+        for (const problem of problems) failures.push(`phone ${width}×${height} Menu on /${path} with ${list} open: ${problem}`);
+      }
+    }
+    await context.close();
+  }
 }
 
 await browser.close();

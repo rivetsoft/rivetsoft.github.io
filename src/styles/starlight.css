@@ -400,3 +400,28 @@ h4 {
 .sl-steps > li::after {
   background: color-mix(in srgb, #d53f8c 45%, transparent);
 }
+
+/* On a touch screen, phones in either orientation, every link in the sidebar and in the page's
+   contents is a thumb's height. A mouse keeps Starlight's tighter rows. */
+@media (pointer: coarse) {
+  .sidebar-content a,
+  .sidebar-content summary,
+  mobile-starlight-toc nav a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* A docs page's tabs on a phone or a touch screen wrap onto more rows rather than running past
+   the edge, so every tab shows, and each is a thumb's height. */
+@media (max-width: 50rem), (pointer: coarse) {
+  starlight-tabs [role="tablist"] {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+
+  starlight-tabs [role="tab"] {
+    min-height: 44px;
+  }
+}

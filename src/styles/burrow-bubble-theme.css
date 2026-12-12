@@ -72,7 +72,7 @@
   box-shadow: 1px 1px 0 var(--bb-ink);
 }
 [data-product="burrow-bubble"] .hub-nav-cloud.is-stuck {
-  background: var(--bb-ground);
+  --hub-bg: var(--bb-ground);
 }
 [data-product="burrow-bubble"] .hub-nav-cloud .hub-nav-home {
   color: var(--bb-ink);
