@@ -79,6 +79,7 @@ const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
           {app.name}
         </h1>
         <StatusBadge app={app} release={release} />
+        <p class="band-page-lead">{app.line}</p>
         <p>{app.summary}</p>
         {app.points && (
           <ul>

@@ -27,8 +27,8 @@ interface Point {
 
 interface Props {
   slug: string;
-  lead: string;
-  text: string;
+  /** A sentence or two after the app's line under the headline, for what only this page says. The headline and line are the app's words (src/data/copy.json). */
+  more?: string;
   hero: Pic;
   rows?: { pic: Pic; title: string; line: string; points: Point[] }[];
   facts?: { title: string; lead: string; items: { icon: string; title: string; text: string }[] };
@@ -42,8 +42,10 @@ interface Props {
   artLabel?: string;
 }
 
-const { slug, lead, text, hero, rows = [], facts, gallery, download, releaseNotes = false, art, artLabel } = Astro.props;
+const { slug, more, hero, rows = [], facts, gallery, download, releaseNotes = false, art, artLabel } = Astro.props;
 const app = appBySlug(slug);
+const lead = app.line;
+const text = more ? `${app.summary} ${more}` : app.summary;
 const release = releaseFor(slug);
 const status = statusFor(app, release);
 const folder = app.readme ? app.readme.replace(/\/README\.md$/, "") : "";

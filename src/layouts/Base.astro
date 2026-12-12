@@ -4,7 +4,7 @@ import Seo from "../components/Seo.astro";
 import SiteMenu from "../components/SiteMenu.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import { url } from "../paths";
-import { mastodonUrl } from "../data/apps";
+import { mastodonUrl, words } from "../data/apps";
 
 interface Props {
   title: string;
@@ -17,7 +17,8 @@ interface Props {
 }
 
 const { title, description, current = "", jsonLd = [], ogType = "website", image, article } = Astro.props;
-const documentTitle = current === "home" ? "Rivetsoft: a Linux desktop shell and apps in Rust" : `${title} | Rivetsoft`;
+// The home page's title is its headline (src/data/copy.json).
+const documentTitle = current === "home" ? `Rivetsoft: ${words.home.headline.replace(/[.!…]$/, "").replace(/^./, (c) => c.toLowerCase())}` : `${title} | Rivetsoft`;
 ---
 
 <!doctype html>

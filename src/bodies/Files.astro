@@ -114,11 +114,8 @@ const numbers = [
     )}
   </p>
   <h1>Rivet Files</h1>
-  <p class="band-page-lead">The file manager your friends will want.</p>
-  <p>
-    Find any folder in a few keystrokes, preview files without opening them, and undo almost anything.
-    Fill the window with every bar and panel, or keep a short toolbar and the files.
-  </p>
+  <p class="band-page-lead">{app.line}</p>
+  <p>{app.summary} Fill the window with every bar and panel, or keep a short toolbar and the files.</p>
   <div class="cta-actions">
     <a class="btn btn-primary" href={release ? releasesLink("files") : "#download"}>Download →</a>
     <a class="btn btn-secondary" href={url("docs/files/")}>Docs</a>
