@@ -4,7 +4,7 @@
 // name (and a status, where it has one), then its pages, the current one inked in. Each hub has its
 // own color. Once it sticks it shrinks to a thin bar; an observer on a line just above it says
 // when, so nothing runs on scroll. On a phone the name shrinks to its mark and the pages scroll
-// sideways.
+// sideways, with the current one scrolled into view and an arrow at each edge that has more past it.
 import { url } from "../paths";
 
 interface Props {
@@ -31,17 +31,25 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
       <span>{name}</span>
     </a>
     {badge && <span class="badge badge-soon hub-nav-soon">{badge}</span>}
-    <ul>
-      {
-        pages.map((page) => (
-          <li>
-            <a href={url(page.path)} aria-current={page.path === current ? "page" : undefined}>
-              {page.label}
-            </a>
-          </li>
-        ))
-      }
-    </ul>
+    <div class="hub-nav-pages">
+      <ul>
+        {
+          pages.map((page) => (
+            <li>
+              <a href={url(page.path)} aria-current={page.path === current ? "page" : undefined}>
+                {page.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <button type="button" class="hub-nav-more hub-nav-more-back" tabindex="-1" aria-hidden="true" data-step="-1" hidden>
+        <svg viewBox="0 0 8 12" aria-hidden="true"><path d="M6.5 1 1.5 6l5 5" /></svg>
+      </button>
+      <button type="button" class="hub-nav-more hub-nav-more-next" tabindex="-1" aria-hidden="true" data-step="1" hidden>
+        <svg viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1l5 5-5 5" /></svg>
+      </button>
+    </div>
   </div>
 </nav>
 
@@ -71,6 +79,39 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
     watch();
     if (window.ResizeObserver) new ResizeObserver(watch).observe(mast);
     else window.addEventListener("resize", watch);
+
+    // When the pages don't fit, as on a phone: the current page is scrolled into view, and each
+    // edge with more past it shows an arrow over a fade, which a tap moves a screenful along. The
+    // arrows are for touch and the pointer; the keyboard reaches every link with Tab.
+    var list = nav.querySelector(".hub-nav-pages ul");
+    var back = nav.querySelector(".hub-nav-more-back");
+    var next = nav.querySelector(".hub-nav-more-next");
+    if (!list || !back || !next) return;
+    function edges() {
+      var room = list.scrollWidth - list.clientWidth;
+      back.hidden = list.scrollLeft <= 1;
+      next.hidden = list.scrollLeft >= room - 1;
+    }
+    var here = list.querySelector('[aria-current="page"]');
+    function reveal() {
+      if (!here || list.scrollWidth <= list.clientWidth) return;
+      var a = here.getBoundingClientRect();
+      var box = list.getBoundingClientRect();
+      if (a.left < box.left || a.right > box.right) list.scrollLeft += a.left - box.left - (box.width - a.width) / 2;
+      edges();
+    }
+    reveal();
+    // The site's font arrives after this runs and changes the links' widths, so look again then.
+    if (document.fonts) document.fonts.ready.then(reveal);
+    [back, next].forEach(function (button) {
+      button.addEventListener("click", function () {
+        list.scrollLeft += Number(button.dataset.step) * list.clientWidth * 0.7;
+      });
+    });
+    list.addEventListener("scroll", edges, { passive: true });
+    if (window.ResizeObserver) new ResizeObserver(edges).observe(list);
+    else window.addEventListener("resize", edges);
+    edges();
   })();
 </script>
 
@@ -188,6 +229,13 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
     flex: none;
     margin: 0;
   }
+  /* The pages and their arrows: a box of their own only on a phone. */
+  .hub-nav-pages {
+    display: contents;
+  }
+  .hub-nav-more {
+    display: none;
+  }
   .hub-nav ul a {
     display: flex;
     align-items: center;
@@ -220,28 +268,100 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
   .hub-nav-cloud ul a:focus-visible {
     outline-color: var(--bb-press, #8d2f73);
   }
-  /* On a phone: the mark alone, and taller links for a thumb, with the bar a little taller too. */
-  @media (max-width: 719px) {
+  /* On a touch screen, a phone in either orientation: links a thumb can hit (44 px, stuck or not),
+     with the bar a little taller than them for the current page's shadow. */
+  @media (pointer: coarse) {
+    .hub-nav,
+    .hub-nav.is-stuck {
+      --link-h: 2.75rem;
+    }
     .hub-nav {
-      --bar-h: 2.75rem;
-      --link-h: 2.25rem;
+      --bar-h: 3.25rem;
     }
     .hub-nav.is-stuck {
-      --bar-h: 2.25rem;
-      --link-h: 1.75rem;
+      --bar-h: 3rem;
+    }
+    .hub-nav-home {
+      min-height: 2.75rem;
+    }
+  }
+  /* On a narrow screen: the mark alone, the same thumb-sized links, and the pages scrolling
+     sideways, with an edge that has more past it fading into an inked arrow. */
+  @media (max-width: 719px) {
+    .hub-nav {
+      --bar-h: 3.25rem;
+      --link-h: 2.75rem;
+    }
+    .hub-nav.is-stuck {
+      --bar-h: 3rem;
+      --link-h: 2.75rem;
     }
     .hub-nav-inner {
-      gap: 0.5rem;
+      gap: 0.25rem;
+    }
+    .hub-nav-home {
+      justify-content: center;
+      min-width: 2.75rem;
+      min-height: 2.75rem;
     }
     .hub-nav-home span,
     .hub-nav .hub-nav-soon {
       display: none;
     }
+    .hub-nav-pages {
+      position: relative;
+      display: flex;
+      flex: 1 1 auto;
+      align-self: stretch;
+      min-width: 0;
+    }
     .hub-nav ul {
+      flex: 1 1 auto;
       margin-left: 0;
     }
     .hub-nav ul a {
       padding: 0 0.7rem;
+    }
+    .hub-nav-more {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      width: 3rem;
+      padding: 0;
+      border: 0;
+      color: #24121b;
+      cursor: pointer;
+    }
+    .hub-nav-more[hidden] {
+      display: none;
+    }
+    .hub-nav-more-back {
+      left: 0;
+      justify-content: flex-start;
+      background: linear-gradient(to right, var(--hub-bg) 55%, transparent);
+    }
+    .hub-nav-more-next {
+      right: 0;
+      justify-content: flex-end;
+      background: linear-gradient(to left, var(--hub-bg) 55%, transparent);
+    }
+    .hub-nav-more svg {
+      display: block;
+      box-sizing: border-box;
+      width: 1.75rem;
+      height: 1.75rem;
+      padding: 0.35rem 0.45rem;
+      border: 2px solid #24121b;
+      background: #f7f2f4;
+      box-shadow: 2px 2px 0 #24121b;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
   }
 </style>
