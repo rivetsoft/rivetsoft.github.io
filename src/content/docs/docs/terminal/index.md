@@ -81,7 +81,7 @@ visual_bell=true
 confirm_close=true
 ```
 
-With a [Burrow Bubble](/docs/burrow-bubble/) server paired and settings sync on, everything but `shell` follows you to your other computers. The cloud icon on the tab bar shows how sync is going.
+With a [Burrow Bubble](/docs/burrow-bubble/) server paired and settings sync on, everything but `shell` follows you to your other computers. The Burrow Bubble page of Preferences shows how sync is going, and a note says so when a sync fails.
 
 ## Installing
 
