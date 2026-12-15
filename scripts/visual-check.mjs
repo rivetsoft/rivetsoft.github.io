@@ -219,7 +219,7 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
     await link.hover();
     await page.waitForTimeout(400);
     check(name + "'s menu opens when the pointer rests on it", await page.locator(panel).isVisible());
-    await page.mouse.move(700, 800);
+    await page.mouse.move(100, 850);
     await page.waitForTimeout(600);
     check(name + "'s menu closes when the pointer leaves", !(await page.locator(panel).isVisible()));
     await link.focus();
