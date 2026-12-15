@@ -112,7 +112,8 @@ nav[aria-label="Pages"] {
   padding-bottom: 0.45rem;
 }
 
-nav[aria-label="Pages"] a {
+nav[aria-label="Pages"] > a,
+nav[aria-label="Pages"] > .menu-item > a {
   color: var(--fg);
   text-decoration: none;
   min-height: 44px;

@@ -3,7 +3,7 @@
 // with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
 // Burrow Bubble microsite, which Riveting's page belongs to), Resources (Docs, Developers, the docs'
 // section for making apps, Releases and Assets) and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
-// Without JavaScript, Apps, Desktop and Resources are plain links to their hubs' pages. On a
+// Rivet Manager sits in a row of its own under the Apps columns. Without JavaScript, Apps, Desktop and Resources are plain links to their hubs' pages. On a
 // phone, the menus open in place as sections of the Menu sheet.
 import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
 import { url } from "../paths";
@@ -77,25 +77,29 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
               </section>
             ))
           }
-          <section class="mega-col mega-welcome" aria-labelledby="menu-welcome">
+        </div>
+        <section class="mega-welcome" aria-labelledby="menu-welcome">
+          {welcome.icon && <img class="mega-welcome-icon" src={url(welcome.icon)} width="48" height="48" alt="" />}
+          <div class="mega-welcome-text">
             <h2 class="mega-head" id="menu-welcome">Install them all</h2>
-            {welcome.icon && <img class="mega-welcome-icon" src={url(welcome.icon)} width="48" height="48" alt="" />}
             <p class="mega-name">{welcome.name}</p>
             <p class="mega-line">{welcome.line}</p>
+          </div>
+          <div class="mega-welcome-go">
             <a class="mega-btn" href={url("docs/getting-started/install/#get-started")}>Install</a>
             <a class="mega-more" href={url("manager/")} aria-current={here("manager")}>About Rivet Manager</a>
-            {welcomeSoon.map((app) => (
-              <div class="mega-app is-soon mega-beside">
-                {app.icon && <img src={url(app.icon)} width="32" height="32" alt="" />}
-                <span>
-                  <span class="mega-name">{app.name}</span>
-                  <span class="badge badge-soon mega-soon">Coming soon</span>
-                  <span class="mega-line">{app.line}</span>
-                </span>
-              </div>
-            ))}
-          </section>
-        </div>
+          </div>
+          {welcomeSoon.map((app) => (
+            <div class="mega-app is-soon mega-beside">
+              {app.icon && <img src={url(app.icon)} width="32" height="32" alt="" />}
+              <span>
+                <span class="mega-name">{app.name}</span>
+                <span class="badge badge-soon mega-soon">Coming soon</span>
+                <span class="mega-line">{app.line}</span>
+              </span>
+            </div>
+          ))}
+        </section>
         <p class="mega-foot">
           <a href={url("apps/")} aria-current={here("apps")}>View all Apps</a>
           <span class="mega-sep" aria-hidden="true">|</span>
@@ -597,6 +601,32 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     color: var(--fg);
   }
 
+  .menu-panel .mega-foot a,
+  .menu-panel .desk-links a,
+  .menu-panel .mega-more {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 0.55rem;
+    text-decoration: none;
+  }
+
+  .menu-panel .mega-foot a:hover,
+  .menu-panel .desk-links a:hover {
+    color: var(--pink-text);
+  }
+
+  .menu-panel .mega-more:hover {
+    text-decoration: underline;
+  }
+
+  /* Every item's highlight is the list's full width, so its focus ring sits inside it rather than
+     over the item beside it. */
+  .menu-panel .mega-app:focus-visible {
+    outline: 3px solid var(--fg);
+    outline-offset: -3px;
+  }
+
   .mega-app {
     display: flex;
     align-items: flex-start;
@@ -641,15 +671,15 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     color: var(--muted);
   }
 
-  .menu-panel .mega-app:hover,
+  .menu-panel a.mega-app:hover,
   .menu-panel .mega-app:focus-visible,
   .menu-panel .mega-app[aria-current="page"] {
     background: #0084b8;
     color: #e9dee5;
   }
 
-  .menu-panel .mega-app:hover .mega-name,
-  .menu-panel .mega-app:hover .mega-line,
+  .menu-panel a.mega-app:hover .mega-name,
+  .menu-panel a.mega-app:hover .mega-line,
   .menu-panel .mega-app:focus-visible .mega-name,
   .menu-panel .mega-app:focus-visible .mega-line,
   .menu-panel .mega-app[aria-current="page"] .mega-name,
@@ -673,24 +703,40 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
   }
 
   .mega-beside {
-    align-self: stretch;
-    margin-top: 0.5rem;
+    flex-basis: 100%;
     padding: 0.6rem 0 0;
     border-top: 2px dashed #24121b;
   }
 
-  /* Rivet Manager's column is a yellow sticker: the one place to install everything. */
+  /* Rivet Manager's row is a yellow sticker under the app columns, the one place to install
+     everything: its icon and name at the left, Install and its page at the right. On a phone the
+     two links drop under the name. */
   .mega-welcome {
-    align-self: start;
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.35rem;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 1rem;
+    margin-top: 1.1rem;
     padding: 0.85rem;
     border: 2px solid #24121b;
     background: #fff270;
     color: #24121b;
     box-shadow: 3px 3px 0 #24121b;
+  }
+
+  .mega-welcome-text {
+    flex: 1 1 12rem;
+    min-width: 0;
+    display: grid;
+    gap: 0.2rem;
+  }
+
+  .mega-welcome-go {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 1.1rem;
+    margin-left: auto;
   }
 
   .mega-welcome .mega-head,
@@ -702,6 +748,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
   }
 
   .mega-welcome-icon {
+    flex: none;
     width: 3rem;
     height: 3rem;
   }
@@ -710,7 +757,6 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    margin-top: 0.4rem;
     padding: 0.4rem 0.8rem;
     border: 2px solid #24121b;
     background: #3ecf9a;
@@ -828,7 +874,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     }
 
     .mega {
-      grid-template-columns: repeat(var(--cols), minmax(0, 1fr)) minmax(14.5rem, 1fr);
+      grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
     }
 
     .menu-panel-desktop {
