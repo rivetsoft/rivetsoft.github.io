@@ -246,7 +246,7 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   check("the phone's sheet folds the Apps list open", await tap.locator("#menu-apps").isVisible());
   await tap.getByRole("button", { name: "Resources menu" }).click();
   check("the phone's sheet folds the Resources list open", await tap.locator("#menu-resources").isVisible());
-  check("the Resources list holds Docs, Developers, Releases and Assets", (await tap.locator("#menu-resources .mega-name").allTextContents()).join(",") === "Docs,Developers,Releases,Assets");
+  check("the Resources list holds Docs, Developers, Releases, Roadmap and Assets", (await tap.locator("#menu-resources .mega-name").allTextContents()).join(",") === "Docs,Developers,Releases,Roadmap,Assets");
   await phone.close();
 }
 

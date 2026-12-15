@@ -1,0 +1,271 @@
+---
+// The public roadmap: open issues in rivetsoft/apps labeled roadmap, in Now, Next and Later, read
+// when the site is built (src/data/roadmap.ts). Ideas start as posts in the Ideas category of the
+// repository's Discussions, where people upvote them.
+import Base from "../layouts/Base.astro";
+import { allApps, pageApps } from "../data/apps";
+import { roadmap } from "../data/roadmap";
+import { columns, count, ideasUrl, inColumn, newIdeaUrl } from "../data/roadmap-model";
+import { url } from "../paths";
+import { breadcrumb, siteRoot } from "../seo";
+
+const description = "What we're building now, what's next and what's further off, and where to suggest an idea.";
+const key = (text: string) => text.toLowerCase().replace(/^rivet[\s-]+/, "").replace(/[\s_-]+/g, "");
+const onPage = new Set(pageApps.map((app) => app.slug));
+/** An `app: X` label as the app's name, linked to its page when it has one. */
+function appTag(label: string) {
+  const app = allApps.find((entry) => key(entry.slug) === key(label) || key(entry.name) === key(label));
+  if (!app) return { name: label, href: undefined };
+  return { name: app.name, href: onPage.has(app.slug) ? url(app.page ?? `${app.slug}/`) : undefined };
+}
+const board = columns.map((column) => ({ ...column, items: inColumn(roadmap.items, column.id) }));
+---
+
+<Base
+  title="Roadmap"
+  description={description}
+  current="roadmap"
+  jsonLd={[
+    breadcrumb([
+      { name: "Rivetsoft", url: siteRoot },
+      { name: "Roadmap", url: `${siteRoot}roadmap/` },
+    ]),
+  ]}
+>
+  <header class="blog-head road-head">
+    <h1>Roadmap</h1>
+    <p>What we're building now, what's next, and what's further off. Plans change, and this page changes with them.</p>
+    {
+      roadmap.source !== "github" && (
+        <p class="notice">GitHub was unreachable when this page was built, so this is the last saved roadmap.</p>
+      )
+    }
+  </header>
+
+  <section class="road-how" aria-labelledby="road-how-title">
+    <div>
+      <h2 id="road-how-title">Got an idea?</h2>
+      <ol>
+        <li>Post it in Ideas on GitHub Discussions: what you'd like, which app, and why.</li>
+        <li>Upvote the ideas you want too. The upvotes help us pick.</li>
+        <li>When we take one on, it lands here in Now, Next or Later, linked to its idea.</li>
+      </ol>
+    </div>
+    <p class="road-actions">
+      <a class="btn btn-primary" href={newIdeaUrl}>Suggest an idea</a>
+      <a class="btn btn-secondary" href={ideasUrl}>Browse ideas</a>
+    </p>
+  </section>
+
+  <div class="road-board">
+    {
+      board.map((column) => (
+        <section class={`road-col road-${column.id}`} aria-labelledby={`road-${column.id}-title`}>
+          <h2 id={`road-${column.id}-title`} class="road-col-title">
+            {column.label} <span class="road-col-count">{column.items.length}</span>
+          </h2>
+          {column.items.length === 0 ? (
+            <p class="road-empty">Nothing here yet.</p>
+          ) : (
+            <ul class="road-cards">
+              {column.items.map((item) => (
+                <li class="road-card">
+                  <h3>
+                    <a href={item.url}>{item.title}</a>
+                  </h3>
+                  {item.summary && <p class="road-summary">{item.summary}</p>}
+                  {item.apps.length > 0 && (
+                    <ul class="road-apps" aria-label="Apps">
+                      {item.apps.map((label) => {
+                        const tag = appTag(label);
+                        return <li>{tag.href ? <a href={tag.href}>{tag.name}</a> : <span>{tag.name}</span>}</li>;
+                      })}
+                    </ul>
+                  )}
+                  <p class="road-meta">
+                    <span>{count(item.upvotes, "upvote")}</span>
+                    <span>{count(item.comments, "comment")}</span>
+                    <a href={item.url}>Issue #{item.number}</a>
+                  </p>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))
+    }
+  </div>
+</Base>
+
+<style>
+  .road-head p {
+    max-width: 40rem;
+  }
+
+  .road-how {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin: 0 0 2.5rem;
+    padding: 1.1rem 1.3rem;
+    border: 2px solid #24121b;
+    background: var(--bg-raised);
+    box-shadow: 4px 4px 0 var(--shadow-hard);
+  }
+
+  .road-how h2 {
+    margin: 0 0 0.35rem;
+    font-size: 1.3rem;
+  }
+
+  .road-how ol {
+    margin: 0;
+    padding-left: 1.3rem;
+    max-width: 38rem;
+  }
+
+  .road-how li {
+    margin: 0.15rem 0;
+  }
+
+  .road-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 0;
+  }
+
+  .road-board {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    align-items: start;
+    margin: 0 0 3rem;
+  }
+
+  .road-col-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin: 0 0 1rem;
+    padding: 0.35rem 0.75rem;
+    border: 2px solid #24121b;
+    box-shadow: 4px 4px 0 var(--shadow-hard);
+    color: #24121b;
+    font-size: 1.15rem;
+  }
+
+  .road-now .road-col-title {
+    background: #3ecf9a;
+  }
+
+  .road-next .road-col-title {
+    background: #fff270;
+  }
+
+  .road-later .road-col-title {
+    background: #e9dee5;
+  }
+
+  .road-col-count {
+    font-family: "Space Mono", ui-monospace, monospace;
+    font-size: 0.95rem;
+  }
+
+  .road-empty {
+    margin: 0;
+    padding: 0.9rem 1rem;
+    border: 2px dashed var(--line);
+    color: var(--muted);
+  }
+
+  :global(main) .road-cards,
+  :global(main) .road-apps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: none;
+  }
+
+  :global(main) .road-cards {
+    display: grid;
+    gap: 1rem;
+  }
+
+  :global(main) .road-card {
+    max-width: none;
+    margin: 0;
+    padding: 0.9rem 1rem 0.8rem;
+    border: 2px solid #24121b;
+    background: var(--bg-raised);
+    box-shadow: 4px 4px 0 var(--shadow-hard);
+    overflow-wrap: anywhere;
+  }
+
+  .road-card h3 {
+    margin: 0 0 0.3rem;
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+
+  .road-card h3 a {
+    color: var(--fg);
+  }
+
+  .road-summary {
+    margin: 0 0 0.6rem;
+    color: var(--muted);
+    font-size: 0.98rem;
+    line-height: 1.5;
+  }
+
+  :global(main) .road-apps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.6rem;
+  }
+
+  :global(main) .road-apps li {
+    margin: 0;
+  }
+
+  .road-apps a,
+  .road-apps span {
+    display: inline-block;
+    padding: 0.05rem 0.5rem;
+    background: var(--chip);
+    color: var(--fg);
+    font-size: 0.85rem;
+    text-decoration: none;
+  }
+
+  .road-apps a:hover,
+  .road-apps a:focus-visible {
+    text-decoration: underline;
+  }
+
+  .road-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.9rem;
+    margin: 0;
+    color: var(--muted);
+    font-family: "Space Mono", ui-monospace, monospace;
+    font-size: 0.82rem;
+  }
+
+  .road-meta a {
+    margin-left: auto;
+  }
+
+  @media (max-width: 860px) {
+    .road-board {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2rem;
+    }
+  }
+</style>
