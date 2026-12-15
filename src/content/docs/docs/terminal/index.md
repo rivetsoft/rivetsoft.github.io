@@ -40,11 +40,11 @@ Programs that use kitty's graphics protocol show real pictures: `kitten icat`, c
 
 | Keys | What |
 | --- | --- |
-| Ctrl+Shift+T, Ctrl+Shift+Q | New tab, close the tab. |
-| Ctrl+Shift+Enter, Ctrl+Shift+W | New pane, close the pane. |
-| Ctrl+Shift+N | New window. |
+| Ctrl+Shift+T | New tab. |
+| Ctrl+Shift+Enter, Ctrl+Shift+W | New pane, close the pane. Closing the last pane closes the tab. |
+| Ctrl+Shift+N, Ctrl+Shift+Q | New window, close the window. |
 | Ctrl+Shift+Right, Ctrl+Shift+Left | Next, previous tab. Ctrl+Tab and Ctrl+Shift+Tab do this too. |
-| Ctrl+Shift+., Ctrl+Shift+, | Move the tab right, left. |
+| Ctrl+Shift+Page Down, Ctrl+Shift+Page Up | Move the tab right, left. Ctrl+Shift+. and Ctrl+Shift+, do this too. |
 | Ctrl+Alt+Shift+., Ctrl+Alt+Shift+, | Move the pane. |
 | Ctrl+Shift+], Ctrl+Shift+[ | Next, previous pane. |
 | Ctrl+Shift+L | Next layout. |
@@ -52,9 +52,10 @@ Programs that use kitty's graphics protocol show real pictures: `kitten icat`, c
 | Ctrl+Shift+C, Ctrl+Shift+V | Copy, paste. Shift+Insert pastes too. |
 | Ctrl+Shift+A | Select everything. |
 | Ctrl+Shift+F, Ctrl+Shift+K | Find in the scrollback, clear it. |
-| Shift+Page Up, Shift+Page Down | Scroll. Ctrl+Shift with Up, Down, Page Up, Page Down, Home and End scrolls too. |
+| Shift+Page Up, Shift+Page Down | Scroll. Ctrl+Shift with Up, Down, Home and End scrolls too. |
 | Ctrl+Shift+=, Ctrl+Shift+-, Ctrl+Shift+Backspace | Bigger, smaller, usual text. |
 | Ctrl+Shift+P | Every command. |
+| Ctrl+Shift+? | Keyboard Shortcuts, where you can change any of these. |
 | Ctrl+Shift+M | Show or hide the menu bar. |
 | Ctrl+Shift+F11 | Full screen. |
 | Ctrl+, | Preferences. |

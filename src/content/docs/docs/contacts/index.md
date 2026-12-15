@@ -35,6 +35,7 @@ Address books and groups are in the sidebar. The list has search and a letter ju
 | `Down`, `J` | Next contact |
 | `Up`, `K` | Previous contact |
 | `Esc` | Clear the search, or go back to the list |
+| `F9` | Show or hide the sidebar |
 | `Ctrl+M` | Show or hide the menu bar |
 | `Ctrl+,` | Preferences |
 | `Ctrl+Q` | Quit |

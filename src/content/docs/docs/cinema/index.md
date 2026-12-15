@@ -37,7 +37,7 @@ Rivet Cinema plays nearly every video and audio format mpv plays, with hardware 
 - **Audio and subtitles** have menus of their own. **Add Subtitle File…** loads one, and a subtitle file named like the video (`film.srt`, `film.en.srt`) loads by itself.
 - **Resume:** a file over a minute long starts where you left it. Press `Home` to start over.
 - **Music** shows its cover (from the file, or a `cover.jpg` beside it), title, artist and album, in a smaller window.
-- **Fullscreen** hides the controls and the pointer after two seconds of playing.
+- **Full screen** hides the controls and the pointer after two seconds of playing.
 - **The screen stays awake** while a video plays. Music doesn't keep it awake.
 
 ![Rivet Cinema with its queue open beside the video](../../../../assets/screenshots/rivet-cinema-queue-wide.png)
@@ -86,7 +86,7 @@ Softcore draws floating windows over the columns of their workspace. It doesn't 
 | `A` | Next audio track |
 | `S` | Next subtitles |
 | `Z`, `X` | Subtitles earlier or later |
-| `F`, double-click | Fullscreen |
+| `F`, `F11`, double-click | Full screen |
 | `T` | Keep on top in a small window |
 | `Q` | Queue |
 | `I` | Details |

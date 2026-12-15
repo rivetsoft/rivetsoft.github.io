@@ -74,7 +74,7 @@ xdg-mime default rivet-longshot.desktop image/png image/jpeg image/webp image/gi
 | `Ctrl+Shift+S` | Save a copy |
 | `I` | Details |
 | `F5` | Slideshow, or stop it |
-| `F11`, `F` | Fill the screen |
+| `F11`, `F` | Full screen |
 | `Ctrl+C` | Copy the picture |
 | `Delete` | Move to the trash |
 | `Ctrl+O`, `Ctrl+Shift+O` | Open a picture, open a folder |

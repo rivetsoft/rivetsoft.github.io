@@ -109,9 +109,9 @@ The bindings all go on working, so windows can be moved between workspaces with 
 
 `Super+Tab` (`switch-windows`) draws the windows on the workspace in view, most recently focused first, with the previous one selected. Tap Tab again to move along, and let go of Super to switch to the one selected. `Super+Shift+Tab` goes the other way. Escape, or a click outside the row, leaves the focus where it was, and a click on a window switches to it.
 
-`Ctrl+Tab` and `Ctrl+Shift+Tab` (`switch-app-windows`) do the same for the windows of the app in front, on this workspace. When that app has only one window, nothing is drawn and the app gets the key, so a browser still changes its own tabs.
+``Alt+` `` and ``Alt+Shift+` `` (`switch-app-windows`, the key above Tab) do the same for the windows of the app in front, on this workspace; let go of Alt to switch. When that app has only one window, nothing is drawn and the app gets the key. Ctrl+Tab is left to the apps, for their tabs.
 
-These are Super and Ctrl, not Mod. To use other keys, take the defaults away and bind your own:
+These are Super and Alt, not Mod. To use other keys, take the defaults away and bind your own:
 
 ```
 bind.Super+Tab=

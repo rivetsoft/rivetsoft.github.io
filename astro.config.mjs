@@ -104,6 +104,7 @@ export default defineConfig({
             { label: "Install", link: "/docs/getting-started/install/" },
             { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
             { label: "How colors work", link: "/docs/colors/" },
+            { label: "Keyboard shortcuts", link: "/docs/keys/" },
             { label: "Rivet Manager", link: "/docs/manager/" },
           ],
         },

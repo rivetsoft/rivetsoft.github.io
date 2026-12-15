@@ -72,17 +72,21 @@ The full list of codes is in the [Files README](https://github.com/rivetsoft/app
 
 ## Keys
 
-F1 lists every shortcut inside the app. A short set:
+F1 opens the Keyboard page, which lists every shortcut and lets you change any of them; the keys every Rivet app shares are in [Keyboard shortcuts](/docs/keys/). A short set:
 
 | Keys | What |
 | --- | --- |
 | Ctrl+L | Type a location. Tab completes the suggested folder. |
 | Ctrl+F | Filter this folder. Typing does this too, unless Vim keys are on. |
+| Ctrl+N, Ctrl+Shift+N | New window, new folder. |
 | Ctrl+T, Ctrl+W | New tab, close tab. |
+| Alt+Left or Backspace, Alt+Right | Back, forward. |
+| Alt+Up | The parent folder. |
 | Ctrl+H | Show hidden files. |
-| Ctrl+1, Ctrl+2, Ctrl+3 | Icon, list, or compact view. |
+| Ctrl+1, Ctrl+2, Ctrl+3, Ctrl+4 | Icon, list, compact, or columns view. |
 | F2 | Rename. With several selected, Bulk Rename. |
 | Delete | Move to Trash. |
+| Ctrl+I, Alt+Enter | Properties. |
 | Ctrl+Z, Ctrl+Shift+Z | Undo, redo. |
 | Ctrl+P | Quick Open. |
 | Ctrl+Shift+P | Quick Actions. |

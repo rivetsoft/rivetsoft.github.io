@@ -46,11 +46,15 @@ Off until you turn them on in Preferences, Editor.
 
 | Keys | What |
 | --- | --- |
+| Ctrl+N | New file. |
+| Ctrl+S, Ctrl+Shift+S, Ctrl+Alt+S | Save, Save As, Save All. |
 | Ctrl+P | Go to File. |
 | Shift+Ctrl+P | Commands. |
 | Ctrl+O | Open a folder. |
 | Ctrl+G | Go to Line. |
 | F12 | Go to Definition. |
+| Alt+1 to Alt+9 | Go to a tab. |
+| F1 | Keyboard Shortcuts, where you can change any key. |
 
 The full key table is in the [Edit README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-edit/README.md).
 

@@ -49,7 +49,7 @@ bind.Mod+Shift+P=title="" spawn some-script
 | ``Mod+Shift+` `` | Put the window away in the scratchpad |
 | `Mod+O` | The overview |
 | `Super+Tab`, `Super+Shift+Tab` | [Switch windows](/docs/softcore/layout/#the-window-switcher) on this workspace |
-| `Ctrl+Tab`, `Ctrl+Shift+Tab` | Switch windows of the app in front |
+| ``Alt+` ``, ``Alt+Shift+` `` | Switch windows of the app in front |
 | `Mod+Page Down`, `Mod+Page Up` (or `U`, `I`) | The workspace below or above |
 | `Mod+Ctrl+Page Down`, `Page Up` | Move the column to that workspace |
 | `Mod+1` to `Mod+9` | A workspace by number |
