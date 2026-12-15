@@ -122,7 +122,7 @@ note=Staging, not production
 
 ## Keys
 
-These are also in the menus, and in Help, Keyboard Shortcuts.
+These are also in the menus. Help, Keyboard Shortcuts (F1) lists them all and lets you change any of them; the keys every Rivet app shares are in [Keyboard shortcuts](/docs/keys/).
 
 | Keys | What |
 | --- | --- |
@@ -136,9 +136,9 @@ These are also in the menus, and in Help, Keyboard Shortcuts.
 | F2 | Rename. |
 | Delete | Delete on the server, after a confirmation. |
 | Space | Preview a file. |
-| Ctrl+I | Properties. |
-| Ctrl+N | New folder. |
-| Ctrl+Shift+N | New window. |
+| Ctrl+I, Alt+Enter | Properties. |
+| Ctrl+N | New window. |
+| Ctrl+Shift+N | New folder. |
 | Ctrl+L | Type a path. |
 | Ctrl+Shift+K, Ctrl+K | New connection, quick connect. |
 | Ctrl+Shift+D | Disconnect. |
@@ -148,7 +148,6 @@ These are also in the menus, and in Help, Keyboard Shortcuts.
 | Ctrl+T, Ctrl+W | New tab, close the tab. |
 | Ctrl+Tab, Ctrl+Shift+Tab | Next, previous tab. Ctrl+Page Down and Ctrl+Page Up do this too. |
 | Ctrl+, | Preferences. |
-| F1 | Keyboard Shortcuts. |
 | Ctrl+Q | Close the window. |
 
 ## More

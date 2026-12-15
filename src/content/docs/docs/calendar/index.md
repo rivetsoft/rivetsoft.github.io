@@ -37,7 +37,7 @@ Turn on **Calendar** in Settings, Plugins. Days with events get a dot in each ca
 
 ## Keys
 
-`T` today, `Left` and `Right` back and on, `D` `W` `M` `A` for the views, `N` a new event, `Esc` closes the editor.
+`T` today, `Left` and `Right` or `K` and `J` earlier and later, `D` `W` `M` `A` for the views, `N` or `Ctrl+N` a new event, `Esc` closes the editor. `F1` lists them all, and you can change any of them there.
 
 ## In the terminal
 

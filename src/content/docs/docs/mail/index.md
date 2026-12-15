@@ -78,17 +78,20 @@ Preferences, AI Tools turns them on or off, one by one, and whether a change wai
 | `Ctrl+A` | Select all |
 | `Ctrl+R` | Reply |
 | `Ctrl+Shift+R` | Reply to all |
-| `Ctrl+L` | Forward |
+| `Ctrl+L`, `Ctrl+Shift+F` | Forward |
 | `Ctrl+Enter` | Send the message |
 | `J`, `K` | Next or previous conversation |
-| `E` | Archive |
-| `#` | Delete |
+| `E`, `A` | Archive |
+| `#`, `Delete` | Delete |
+| `Space`, `X` | Pick a conversation, or unpick it |
 | `V` | Move to a folder |
 | `S` | Star or unstar |
 | `Shift+I`, `Shift+U` | Mark as read, mark as unread |
 | `!` | Junk or not junk |
+| `Alt+1` to `Alt+9` | Go to a tab |
 | `Ctrl+M` | Show or hide the menu bar |
 | `Ctrl+,` | Preferences |
+| `F1` | Keyboard Shortcuts, where you can change any key |
 | `Ctrl+Q` | Quit |
 
 ## Files

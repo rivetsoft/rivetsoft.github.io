@@ -36,7 +36,7 @@ Tags come from the frontmatter (`tags: [a, b]` or a list) and from `#tags` in th
 
 Browse by folder, in a tree that folds, or by tag. Each tag lists its notes, and there is an Untagged group.
 
-Drag a panel's title onto another panel to make them tabs, or to its top or bottom edge to stack them. The same choices are in the menu, in View, and in Preferences, Sidebar. Ctrl+T switches tabs, or folds the last pane when they are stacked.
+Drag a panel's title onto another panel to make them tabs, or to its top or bottom edge to stack them. The same choices are in the menu, in View, and in Preferences, Sidebar. Shift+F9 switches tabs, or folds the last pane when they are stacked.
 
 Ctrl+F opens search. It looks at titles, paths, the first line, and tags. `#name` searches tags only.
 
@@ -159,12 +159,15 @@ Preferences, AI Tools turns them on or off, one by one, and whether a change wai
 | Ctrl+Space | Reading view. Esc closes it. |
 | F11 | Peek. |
 | Ctrl+F | Search. |
-| Ctrl+T | Switch folders and tags, or fold the pane when they are stacked. |
+| Shift+F9 | Switch folders and tags, or fold the pane when they are stacked. |
+| Ctrl+[, Ctrl+] | Back, forward. |
 | Ctrl+P | Quick Open. |
 | Shift+Ctrl+P | Quick Actions. |
 | Ctrl+D | Daily note, when that module is on. |
 | F9, Ctrl+M | Show or hide the sidebar, the menu bar. |
 | Ctrl+, | Preferences. |
+| F1 | Keyboard Shortcuts, where you can change any key. |
+| Ctrl+Q | Close the window. |
 
 ## From a terminal
 
