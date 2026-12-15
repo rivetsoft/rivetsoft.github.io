@@ -3,11 +3,11 @@ title: Keyboard shortcuts
 description: The keys every Rivet app shares, the few that differ, and how to change any of them.
 ---
 
-Every Rivet app reads its keys from one list, so Ctrl+P, F9 or Alt+Left does the same thing in Files as in Notes or Mail. The menus, Quick Actions and the Keyboard page all show the same keys.
+The Rivet apps read their keys from one list, so Ctrl+P, F9 or Alt+Left does the same thing in Files as in Notes or Mail. The menus, Quick Actions and the Keyboard page all show the same keys.
 
 ## Change a key
 
-Press F1 (or Ctrl+?) in any app to open the Keyboard page in its Preferences. Click a row's Change and press the keys you want, or Esc to leave it as it was. If those keys already do something else, the page names it, and Replace moves them over. Right-click a row to give it a second key or take its keys away. Reset puts one row back, and Reset All puts them all back.
+Press F1 (or Ctrl+?) in a Rivet app to open the Keyboard page in its Preferences. Click a row's Change and press the keys you want, or Esc to leave it as it was. If those keys already do something else, the page names it, and Replace moves them over. Right-click a row to give it a second key or take its keys away. Reset puts one row back, and Reset All puts them all back.
 
 Keys your desktop or Softcore already uses can't be picked.
 

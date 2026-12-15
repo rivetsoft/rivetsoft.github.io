@@ -82,7 +82,7 @@ Programs are asked to leave their own title bars off, as before, so a window has
 
 ## The scratchpad
 
-``Mod+Shift+` `` puts a window away in the scratchpad. ``Mod+` `` shows it floating over whatever is in view, and puts it away again. A window shown from the scratchpad is a floating window.
+`` Mod+Shift+` `` puts a window away in the scratchpad. `` Mod+` `` shows it floating over whatever is in view, and puts it away again. A window shown from the scratchpad is a floating window.
 
 [Rules](/docs/softcore/rules/#scratchpads-with-names) covers scratchpads with names, each with its own key.
 
@@ -109,7 +109,7 @@ The bindings all go on working, so windows can be moved between workspaces with 
 
 `Super+Tab` (`switch-windows`) draws the windows on the workspace in view, most recently focused first, with the previous one selected. Tap Tab again to move along, and let go of Super to switch to the one selected. `Super+Shift+Tab` goes the other way. Escape, or a click outside the row, leaves the focus where it was, and a click on a window switches to it.
 
-``Alt+` `` and ``Alt+Shift+` `` (`switch-app-windows`, the key above Tab) do the same for the windows of the app in front, on this workspace; let go of Alt to switch. When that app has only one window, nothing is drawn and the app gets the key. Ctrl+Tab is left to the apps, for their tabs.
+`` Alt+` `` and `` Alt+Shift+` `` (`switch-app-windows`, above Tab on a US keyboard) do the same for the windows of the app in front, on this workspace; let go of Alt to switch. When that app has only one window, nothing is drawn and the app gets the key. Ctrl+Tab is left to the apps, for their tabs.
 
 These are Super and Alt, not Mod. To use other keys, take the defaults away and bind your own:
 
