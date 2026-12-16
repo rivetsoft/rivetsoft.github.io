@@ -5,7 +5,7 @@ description: A login screen in the wallpaper and colors you chose last, with Riv
 
 Rivet Greeter is a login screen for greetd. It has the same clock, picture, password field and power buttons as Rivet Shell's lock screen, over the wallpaper and in the colors each person chose last.
 
-Rivet Greeter is an alpha: its releases are pre-releases. Not there yet: a keyboard layout switch, sign-ins that ask for a second code after the password, accounts that aren't on this computer's own list, such as network logins, and installing it from Rivet Manager or rivetctl. See [Setting it up](#setting-it-up).
+Rivet Greeter has stable releases. Not there yet: a keyboard layout switch, sign-ins that ask for a second code after the password, and accounts that aren't on this computer's own list, such as network logins. Rivet Manager and rivetctl don't install it; see [Setting it up](#setting-it-up).
 
 ![Rivet Greeter: the time, Sam Rivers and the password field over a blurred wallpaper](../../../../assets/screenshots/rivet-greeter-wide.png)
 
@@ -63,5 +63,13 @@ Rivet Shell 0.1.2 was its own greeter, and `rivet-shell greeter` still runs one:
 | `/var/lib/rivet-greeter/` | A folder for each person: wallpaper, look, name, picture and session |
 
 The shared folder works like `/tmp`: anyone can add their own folder, and nobody can change another's. The greeter reads a person's folder, and the files in it, only when that person owns them, so no one can put a wallpaper or a name on someone else's account. Nothing private is kept there: no settings beyond the look, and never a password.
+
+## When something goes wrong
+
+- **It says the account is locked.** After too many wrong passwords, the system locks the account for a while, and the login screen shows how long. Wait it out, or sign in as someone else and run `sudo faillock --user NAME --reset`.
+- **A dark screen instead of your wallpaper.** Nobody has left a wallpaper yet. Change yours in Rivet Shell, or run `rivet-greeter sync --wallpaper PICTURE`. If `/var/lib/rivet-greeter` isn't there, run `sudo rivet-greeter --setup` first.
+- **It doesn't remember the desktop you picked.** Run `sudo rivet-greeter --setup` again: it gives the folder it keeps those choices in back to greetd's account.
+- **A desktop is missing from the list.** It lists the sessions in `/usr/share/wayland-sessions`, and X11 ones too when `startx` is installed. A session whose program isn't installed is left out.
+- **The login screen doesn't come up at all.** Press `Ctrl+Alt+F2`, sign in there, and run `journalctl -u greetd -b` to see what greetd said. Check that the compositor in `/etc/greetd/config.toml` is installed.
 
 More is in the [Greeter README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-greeter/README.md).
