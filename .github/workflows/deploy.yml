@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
   repository_dispatch:
     types: [rivet-release]
+  # Hourly, so the release lists and the roadmap (src/data/roadmap.ts) follow GitHub without a push.
   schedule:
     - cron: "0 * * * *"
 
