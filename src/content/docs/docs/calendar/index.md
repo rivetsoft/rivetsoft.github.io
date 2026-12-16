@@ -20,6 +20,8 @@ Add an account from + beside Calendars:
 - **CalDAV:** Nextcloud, Fastmail, iCloud (with an app password), Radicale and others. The password is kept in the keyring.
 - **Google** and **Microsoft:** sign in in your browser. Calendars shared with you to look at stay read-only.
 
+To add a Google or Microsoft account with your own app, or an iCloud, Yahoo or Fastmail account with an app password, see [Connect Google and Microsoft accounts](/docs/accounts/).
+
 Their calendars sync both ways, every 5 minutes and a few seconds after you change something. When an event changed on both sides, both changes are kept: a new time here and a new place there both stay. If both changed the same thing, the event keeps the server's, and this computer's version becomes a second event, named as a conflict copy, for you to keep or delete. Right-click one of its calendars to sync now or remove the account.
 
 Subscribe to a feed (holidays, a shared calendar, a `webcal://` link) from the same + menu, or by opening the link with Rivet Calendar. It's read again every 6 hours. Opening an `.ics` file adds its events to a calendar you choose.

@@ -13,6 +13,8 @@ Rivet Mail is in early alpha and isn't released yet. See [Get it](#get-it).
 
 Open Rivet Mail and add an account. Google and Microsoft sign in in your browser, and the sign-in is shared with Rivet Calendar, so an account used in both signs in once. Any other address signs in with a password, kept in the keyring. Its servers are found from the address, and **Server settings** shows them to check or change.
 
+Gmail takes an app password, and Microsoft and Google can sign in with your own app: [Connect Google and Microsoft accounts](/docs/accounts/) has the steps, and an account added there is ready in every Rivet app.
+
 ```sh
 rivet-mail                                 # the window
 rivet-mail mailto:sam@example.org          # write to someone
