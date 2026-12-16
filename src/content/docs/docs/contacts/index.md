@@ -24,7 +24,7 @@ Address books and groups are in the sidebar. The list has search and a letter ju
 - **Opening someone.** An email starts a new message in Rivet Mail when it's installed, and otherwise in your mail app. A phone number and an address open in the app set for them.
 - **Import and export** a `.vcf` file, with one contact or many.
 - **Duplicates.** Find two contacts that share an email or a phone, and merge them. Both sides' emails, phones and notes are kept.
-- **Accounts.** Sync both ways with a CardDAV server, Google or Microsoft. This is new and has only been tested against stand-in servers. [Connect Google and Microsoft accounts](/docs/accounts/) has the steps for each provider.
+- **Accounts.** Sync both ways with a CardDAV server, Google or Microsoft. This is new and has only been tested against stand-in servers. [Connect your accounts](/docs/accounts/) has the steps for each provider.
 - **On Rivet Shell's panel.** Turn on Contacts in Settings, Plugins. People are listed under `@contacts` in the launcher, and choosing one opens them here.
 
 ## Keys

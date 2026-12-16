@@ -61,7 +61,7 @@ A Rivet can have a computer of its own: a Linux container through Podman or Dock
 
 Preferences, Integrations is a library of services your Rivets can reach, such as GitHub, Stripe and Hugging Face, plus any MCP server at an address. Pick one, then paste its key or sign in in your browser. Keys go in your keyring, and Riveting asks before a Rivet changes something.
 
-Google Calendar uses a Google account from this computer's accounts, or one you add there: see [Connect Google and Microsoft accounts](/docs/accounts/).
+Google Calendar uses a Google account from this computer's accounts, or one you add there: see [Connect your accounts](/docs/accounts/).
 
 ## Burrow Bubble
 
