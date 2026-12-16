@@ -29,7 +29,8 @@ An app installed by Flatpak, Rivet's pacman repository, a distribution package o
 
 - **Doctor** lists what the installed apps need from the system and don't have here, such as a library or a tool, with the command that installs it.
 - **Burrow Bubble** pairs this computer with your own [Burrow Bubble](/docs/burrow-bubble/) server, and shows each installed app that syncs with its switches, its last sync and what AI may read.
-- **Settings** has pages for Updates, Appearance, Where apps go, AI Tools (what AI assistants may do with the Rivet apps) and About.
+- **Settings** has pages for Updates, Appearance, Where apps go, Accounts, AI Tools (what AI assistants may do with the Rivet apps) and About.
+- **Accounts** in Settings lists the Google, Microsoft and other accounts every Rivet app shares, with Add Account, Reconnect and Remove. See [Connect your accounts](/docs/accounts/).
 
 ## Which versions
 
