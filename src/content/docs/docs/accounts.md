@@ -15,7 +15,7 @@ Most providers take an app password and you're done in a minute. Google and Micr
 
 ![Rivet Calendar's Add an Account window: an iCloud and a Google account already on this computer, each with Use, then buttons for Google, Microsoft, iCloud, Yahoo, Fastmail, Other Server and Burrow Bubble](../../../assets/screenshots/accounts-add-an-account.png)
 
-<!-- TODO: add a screenshot of the Accounts page in Rivet Manager or Rivet Shell when its render is ready. -->
+![Rivet Manager's Accounts page: a Gmail account used by Calendar, Mail and Contacts with Reconnect and Remove, an iCloud account with New Password and Remove, Add Account, and your own Google app's client ID](../../../assets/screenshots/accounts-page.png)
 
 ## Which way to pick
 
