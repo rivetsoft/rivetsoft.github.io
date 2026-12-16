@@ -3,19 +3,19 @@ title: Connect your accounts
 description: Add a Google, Microsoft, iCloud, Yahoo, Fastmail, AOL or other account once, and Rivet Mail, Calendar, Contacts and Riveting can all use it.
 ---
 
-Add your account once in Rivet Manager → Accounts (or in any Rivet app), and every Rivet app can use it.
+Add your account once in Rivet Manager → Online Accounts (or in any Rivet app), and every Rivet app can use it.
 
 There are three ways in, and they all lead to the same list:
 
-- **Rivet Manager:** Settings, Accounts.
-- **Rivet Shell:** Settings, Accounts, in the Account group beside User.
+- **Rivet Manager:** Settings, Online Accounts.
+- **Rivet Shell:** Settings, Online Accounts, in the Account group beside System User.
 - **Any app that uses accounts:** the account setup in Rivet Mail, Rivet Calendar, Rivet Contacts and Riveting.
 
 Most providers take an app password and you're done in a minute. Google and Microsoft want a little more paperwork, and most of this page is that paperwork.
 
 ![Rivet Calendar's Add an Account window: an iCloud and a Google account already on this computer, each with Use, then buttons for Google, Microsoft, iCloud, Yahoo, Fastmail, Other Server and Burrow Bubble](../../../assets/screenshots/accounts-add-an-account.png)
 
-![Rivet Manager's Accounts page: a Gmail account used by Calendar, Mail and Contacts with Reconnect and Remove, an iCloud account with New Password and Remove, Add Account, and your own Google app's client ID](../../../assets/screenshots/accounts-page.png)
+![Rivet Manager's Online Accounts page: a Gmail account used by Calendar, Mail and Contacts with Reconnect and Remove, an iCloud account with New Password and Remove, Add Account, and your own Google app's client ID](../../../assets/screenshots/accounts-page.png)
 
 ## Which way to pick
 
@@ -47,7 +47,7 @@ Open the account setup from any of the three places above. It's called **Add an 
 
 Rivet checks an app password with the server before it keeps it, so a typo tells you right away.
 
-On the Accounts page, **Add Account…** opens the same setup. For Google and Microsoft it also asks **Use it for**: tick **Mail**, **Calendar** and **Contacts**, and one sign-in in the browser covers all of them.
+On the Online Accounts page, **Add Account…** opens the same setup. For Google and Microsoft it also asks **Use it for**: tick **Mail**, **Calendar** and **Contacts**, and one sign-in in the browser covers all of them.
 
 ### Google
 
@@ -74,7 +74,7 @@ Enter your **Address** and an **App password**: one you made for Rivet at the pr
 
 - **In Rivet Mail:** your **Address** and **Password**. Rivet looks up the servers from your address. Tick **Server settings** to check or change them: **Incoming (IMAP)** and **Outgoing (SMTP)**, each with its port and **TLS**, **STARTTLS** or **None**.
 - **In Rivet Calendar and Rivet Contacts:** the **Server** (your CalDAV or CardDAV address), **User name** and **Password**.
-- **On the Accounts page:** the mail fields and both servers, and an optional **Calendars** server for calendars and contacts.
+- **On the Online Accounts page:** the mail fields and both servers, and an optional **Calendars** server for calendars and contacts.
 
 ## App passwords
 
@@ -87,7 +87,7 @@ An app password is a separate password you make at your provider for one app. Ri
 3. Give it a name, such as Rivet Mail, and create it.
 4. Copy the 16-character code into **App password** in Rivet.
 
-Google app passwords aren't available when your 2-Step Verification uses only security keys, or with Advanced Protection. They're revoked when you change your Google password, so make a new one then and enter it with **New Password…** on the Accounts page.
+Google app passwords aren't available when your 2-Step Verification uses only security keys, or with Advanced Protection. They're revoked when you change your Google password, so make a new one then and enter it with **New Password…** on the Online Accounts page.
 
 A Google app password works in Rivet Mail only. Calendar and Contacts need a sign-in.
 
@@ -228,9 +228,9 @@ Your own app is just as private as ours would be:
 
 A desktop app's client ID isn't really a secret, and neither is the "secret" Google gives a desktop app: anyone can read them out of the program. PKCE is what protects the sign-in.
 
-## The Accounts page
+## The Online Accounts page
 
-Rivet Manager's and Rivet Shell's Accounts pages list every account on this computer, each with a line such as "Used by Mail and Calendar, signs in with your own app".
+Rivet Manager's and Rivet Shell's Online Accounts pages list every account on this computer, each with a line such as "Used by Mail and Calendar, signs in with your own app".
 
 - **Reconnect** signs a Google or Microsoft account in again, when it stopped working or after a Testing app's 7 days.
 - **New Password…** replaces an account's app password, after you changed your real one or made a new one.
