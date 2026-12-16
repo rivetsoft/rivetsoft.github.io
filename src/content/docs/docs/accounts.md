@@ -13,7 +13,9 @@ There are three ways in, and they all lead to the same list:
 
 Most providers take an app password and you're done in a minute. Google and Microsoft want a little more paperwork, and most of this page is that paperwork.
 
-<!-- TODO: add a screenshot of Rivet's Add an Account window and one of the Accounts page, from Rivet's own renders, in src/assets/screenshots/. -->
+![Rivet Calendar's Add an Account window: an iCloud and a Google account already on this computer, each with Use, then buttons for Google, Microsoft, iCloud, Yahoo, Fastmail, Other Server and Burrow Bubble](../../../assets/screenshots/accounts-add-an-account.png)
+
+<!-- TODO: add a screenshot of the Accounts page in Rivet Manager or Rivet Shell when its render is ready. -->
 
 ## Which way to pick
 
@@ -40,7 +42,7 @@ Why the gaps:
 Open the account setup from any of the three places above. It's called **Add an Account**.
 
 1. If you've already added the account somewhere else, it's under **Already on this computer**. Click its **Use**. A Google or Microsoft sign-in that doesn't reach this app yet opens your browser once, to add this app to the same sign-in.
-2. Otherwise, pick the provider under **Add another**: **Google**, **Microsoft**, **iCloud**, **Yahoo**, **Fastmail**, **AOL** or **Other Server**. An app shows only the providers it can use.
+2. Otherwise, pick the provider under **Add another**: **Google**, **Microsoft**, **iCloud**, **Yahoo**, **Fastmail**, **AOL** or **Other Server**. An app shows only the providers it can use, and Rivet Calendar adds **Burrow Bubble**, for [your own server](/docs/burrow-bubble/).
 3. Fill in what it asks for, below, and click **Add Account** or **Sign In**.
 
 Rivet checks an app password with the server before it keeps it, so a typo tells you right away.
@@ -54,6 +56,8 @@ Google has up to three choices across the top:
 - **Quick Sign-In:** Rivet's own Google app. It's limited to 100 people, and Google shows a warning before you sign in. See [Why isn't Rivet's own sign-in enough?](#why-isnt-rivets-own-sign-in-enough) Builds without Rivet's app don't show it.
 - **Your Own App:** paste your app's **Client ID** and **Client secret**. Paste the text of the JSON file Google gives you into **Client ID**, and both fields fill in. You set it up once, and every Rivet app uses it. See [Make your own Google app](#make-your-own-google-app).
 - **App Password:** Mail only. Enter your Gmail **Address** and the **App password**. It needs 2-Step Verification on your Google Account. See [Gmail app passwords](#gmail).
+
+![Adding a Google account in Rivet Calendar with Your Own App: Client ID and Client secret filled in, and Sign In](../../../assets/screenshots/accounts-google-own-app.png)
 
 ### Microsoft
 
