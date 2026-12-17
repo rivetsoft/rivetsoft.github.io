@@ -10,5 +10,5 @@ export const cloudPages = [
 export type CloudPage = (typeof cloudPages)[number]["path"];
 
 /** Where the source and the server's own README live. */
-export const cloudReadme = "https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble";
+export const cloudReadme = "https://github.com/rivetsoft/burrow-bubble";
 export const rivetingReadme = "https://github.com/rivetsoft/apps/tree/main/apps/riveting";

@@ -8,7 +8,7 @@ import { Aside, Steps } from '@astrojs/starlight/components';
 Burrow Bubble runs as one Docker image on a server you run: a VPS, a box at home or a Coolify host, on x86_64 or ARM. Rivetsoft doesn't host Burrow Bubble for anyone. Hosting companies that offer Burrow Bubble in one click may be listed here later as recommended options.
 
 <Aside type="caution" title="Coming soon: an early build for testers">
-Burrow Bubble isn't generally available. The only image is `ghcr.io/rivetsoft/burrow-bubble:edge`, which GitHub builds from the main branch of [rivetsoft/apps](https://github.com/rivetsoft/apps). It can change from one build to the next, and it comes with no promise of support. Report what you find in the [issues](https://github.com/rivetsoft/apps/issues).
+Burrow Bubble isn't generally available. The only image is `ghcr.io/rivetsoft/burrow-bubble:edge`, which GitHub builds from the main branch of [rivetsoft/burrow-bubble](https://github.com/rivetsoft/burrow-bubble). It can change from one build to the next, and it comes with no promise of support. Report what you find in the [issues](https://github.com/rivetsoft/burrow-bubble/issues).
 </Aside>
 
 ## Before you start
@@ -56,20 +56,20 @@ Boat is the one we recommend, because a computer there takes none of the server'
 - **Limits.** Four computers run at Boat at once by default, at Boat's small size; `BURROW_BUBBLE_BOAT_RUNNING` and `BURROW_BUBBLE_BOAT_SIZE` change them. A computer at Boat stops after an hour unused.
 - **Boat's 14 days.** Boat may remove a computer unused for 14 days, with its files. With **Keep unused computers** on, as it is unless you turn it off, the server wakes each one for about a minute every 10 days, which Boat bills for.
 
-The steps are in the README's [At Boat](https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble#at-boat).
+The steps are in the README's [At Boat](https://github.com/rivetsoft/burrow-bubble#at-boat).
 
 #### On this server
 
 - **A rootless Podman** on the machine Burrow Bubble runs on, reached over its socket. Never give your Burrow a Docker socket, or the socket of a Podman that runs as root: whoever reaches either is root on the machine. Burrow Bubble checks, and gives Rivets no computers if it runs as root.
 - **A user for computers and nothing else**, with the id the server runs as in its image, 10001, lingering so its Podman socket stays up.
-- **A firewall rule for that user**, so its computers can't reach your network or this machine. The rule is in the README's [Computers for Rivets](https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble#computers-for-rivets). At start the server checks from a throwaway computer, and gives Rivets no computers here while one can reach a private address.
+- **A firewall rule for that user**, so its computers can't reach your network or this machine. The rule is in the README's [Computers for Rivets](https://github.com/rivetsoft/burrow-bubble#computers-for-rivets). At start the server checks from a throwaway computer, and gives Rivets no computers here while one can reach a private address.
 - **Memory and processors on top of the server's.** Computers run outside the server's own limits, so count them against the machine. Each gets up to two processors (`BURROW_BUBBLE_COMPUTER_CPUS`). Unless you set `BURROW_BUBBLE_COMPUTERS_RUNNING` or `BURROW_BUBBLE_COMPUTER_MEMORY_MB`, the server sizes computers to the memory the machine has free when it starts: two at a time with up to 2 GB each when that fits, otherwise one with what's free less 256 MB (up to 2 GB, in steps of 256 MB), and none when less than 1280 MB is free. The log says what it chose. What you set yourself always stands, and the log warns when it's more than the machine has free. A limit is a ceiling, not a reservation: a computer takes what its programs use.
 - **Disk.** A computer stops after 10 minutes with nothing to do, and a stopped one takes only disk, for its home folder. Each home folder can grow to 20 GB (`BURROW_BUBBLE_COMPUTER_DISK_GB`; set it to 4096 to let each Rivet's own size stand). The server measures it while the computer runs and stops one that's over, keeping its files and telling the Rivet to delete some. `/tmp` and `/var/tmp` live in memory, so what a Rivet leaves there counts toward its memory instead.
 - **A disk of its own for Podman's storage.** Measuring finds a full home folder after the fact, so keep the computers' user's Podman storage on a different filesystem from the server's data, or give that user a quota. Then a Rivet that writes fast fills only that, and the server keeps working.
 - **The computer image.** `ghcr.io/rivetsoft/rivet-computer`, Debian with the Rivet apps, built for amd64 and arm64. It's about 500 to 700 MB to download, depending on its version, and the server fetches it when it starts. It brings its own init program, so the machine needs only Podman; a custom image set with `BURROW_BUBBLE_COMPUTER_IMAGE` that has no init of its own uses Podman's, catatonit, which then has to be installed on the machine.
 - **Linux 7.1 or later**, for the wall around providers to cover the Podman socket too. On an older kernel it covers files but not sockets, and the log says so at start.
 
-To turn them on with Docker Compose, add [`compose.computers.yaml`](https://github.com/rivetsoft/apps/blob/main/apps/burrow-bubble/deploy/compose.computers.yaml) and set `RIVET_COMPUTERS_RUN` to the folder with the Podman socket (`/run/user/10001/podman`). Without Docker, set `BURROW_BUBBLE_COMPUTERS_SOCKET` to the socket. The steps for this server are in the README's [Computers for Rivets](https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble#computers-for-rivets).
+To turn them on with Docker Compose, add [`compose.computers.yaml`](https://github.com/rivetsoft/burrow-bubble/blob/main/deploy/compose.computers.yaml) and set `RIVET_COMPUTERS_RUN` to the folder with the Podman socket (`/run/user/10001/podman`). Without Docker, set `BURROW_BUBBLE_COMPUTERS_SOCKET` to the socket. The steps for this server are in the README's [Computers for Rivets](https://github.com/rivetsoft/burrow-bubble#computers-for-rivets).
 
 #### In Incus (early)
 
@@ -90,7 +90,7 @@ The image is built for you, so nothing compiles on your server. Building Burrow 
 <Steps>
 
 1. In your project, add a new resource: **Docker Compose Empty**.
-2. Paste in [`compose.yaml`](https://github.com/rivetsoft/apps/blob/main/apps/burrow-bubble/deploy/compose.yaml) and save.
+2. Paste in [`compose.yaml`](https://github.com/rivetsoft/burrow-bubble/blob/main/deploy/compose.yaml) and save.
 3. Give the `burrow-bubble` service a domain. Coolify's proxy adds HTTPS.
 4. Deploy. Coolify pulls the edge image; nothing is compiled on your server.
 5. Open the service's **Logs** and find the line with the setup code. Then [set up the server](#first-start).
@@ -103,7 +103,7 @@ Your data lives in the `rivet-cloud-data` volume. To change the memory or proces
 
 <Steps>
 
-1. Get the two compose files, [`compose.yaml`](https://github.com/rivetsoft/apps/blob/main/apps/burrow-bubble/deploy/compose.yaml) and [`compose.local.yaml`](https://github.com/rivetsoft/apps/blob/main/apps/burrow-bubble/deploy/compose.local.yaml), from `apps/burrow-bubble/deploy` in the repository.
+1. Get the two compose files, [`compose.yaml`](https://github.com/rivetsoft/burrow-bubble/blob/main/deploy/compose.yaml) and [`compose.local.yaml`](https://github.com/rivetsoft/burrow-bubble/blob/main/deploy/compose.local.yaml), from `deploy` in the repository.
 
 2. Make the secret key: put `BURROW_BUBBLE_SECRET_KEY=` and a long random string (the output of `openssl rand -hex 32`, say) in a file named `.env` beside the compose files, and keep it.
 
@@ -166,4 +166,4 @@ cargo build --release -p burrow-bubble
 target/release/burrow-bubble serve --data ~/burrow-bubble --listen 127.0.0.1:8080
 ```
 
-Behind Caddy or another proxy, add `--trusted-proxies 1`. `burrow-bubble health` checks a running server. `burrow-bubble --help` lists the commands. `BURROW_BUBBLE_DATA` and `BURROW_BUBBLE_LISTEN` do what `--data` and `--listen` do. The [Burrow Bubble README](https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble) has the rest, including its API.
+Behind Caddy or another proxy, add `--trusted-proxies 1`. `burrow-bubble health` checks a running server. `burrow-bubble --help` lists the commands. `BURROW_BUBBLE_DATA` and `BURROW_BUBBLE_LISTEN` do what `--data` and `--listen` do. The [Burrow Bubble README](https://github.com/rivetsoft/burrow-bubble) has the rest, including its API.
