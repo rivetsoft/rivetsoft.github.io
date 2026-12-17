@@ -78,7 +78,7 @@ In this order:
 2. **Rivet computers.** A computer for your Rivets to work on, in a container on your server and later in a virtual machine. It stays off until you turn it on.
 3. **A first release**, so Rivet Cloud can be installed without building it from source.
 
-The [Rivet Cloud README](https://github.com/rivetsoft/apps/tree/main/apps/burrow-bubble) has the details of what's built and how it works.
+The [Rivet Cloud README](https://github.com/rivetsoft/burrow-bubble) has the details of what's built and how it works.
 
 The end goal is simple to say: manage your Rivets and all of your desktop apps' data from your own private cloud, on as many devices as you want, with room for the people you'd host. Rivet, the mascot, has already claimed the spare room on the server.
 
