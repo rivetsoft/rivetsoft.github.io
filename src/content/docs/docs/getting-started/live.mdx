@@ -1,0 +1,74 @@
+---
+title: Try Rivet live
+description: Start the whole Rivet desktop from a USB stick or a virtual machine, with nothing installed.
+---
+
+import { Aside, Steps } from '@astrojs/starlight/components';
+
+The live ISO is the whole Rivet desktop on one disk image. Start it in a virtual machine or from a USB stick: nothing gets installed, and a restart puts everything back.
+
+It starts straight into Softcore with Rivet Shell, signed in as `liveuser`, who can use `sudo` without a password. Rivet Files, Rivet Edit, Rivet Terminal, Rivet Snip, Rivet Reader, Rivet Notes and Rivet Calendar come with it, and Rivet Greeter is the login screen if you log out. Underneath is CachyOS, with the Rivet packages from [Rivet's repository](/docs/getting-started/install/).
+
+<Aside type="caution" title="Pre-release">
+Softcore and Rivet Shell are pre-releases, so the ISO is one too. It has no installer yet, so it only runs live. Softcore's [What isn't built yet](/docs/softcore/status/) lists the rest.
+</Aside>
+
+It needs an x86_64 processor with AVX2, because CachyOS builds its packages for x86-64-v3.
+
+## Download
+
+Download the `.iso` file from the [latest release](https://github.com/rivetsoft/rivet-iso/releases/latest). It's about 1 GB. A new ISO comes out within a day of a Rivet package inside it changing, and its release notes list each package's version.
+
+GitHub shows each file's SHA-256 checksum beside it on the release. To compare yours:
+
+```sh
+sha256sum rivet-cachyos-*-x86_64.iso
+```
+
+## In a virtual machine
+
+### QEMU
+
+Put the ISO's file name in place of `FILE`:
+
+```sh
+qemu-system-x86_64 -enable-kvm -cpu host -smp 2 -m 4G -cdrom FILE -vga std -display gtk -usb -device usb-tablet
+```
+
+That's two processor cores and 4 GB of memory, in a window on your desktop. `-enable-kvm` needs access to `/dev/kvm`, which members of the `kvm` group usually have. `usb-tablet` keeps the pointer in the window in step with yours. Close the window to turn the machine off.
+
+### GNOME Boxes
+
+<Steps>
+
+1. Click **+** in the top left corner and choose to make a box from a file. The label for it differs between versions of Boxes.
+
+2. Pick the ISO.
+
+3. On the review page, give it 4 GB of memory, like the QEMU line above, and click **Create**.
+
+</Steps>
+
+## From a USB stick
+
+Writing the ISO replaces everything on the stick.
+
+<Steps>
+
+1. Plug in the stick and find its name with `lsblk`. It's the disk of the stick's size, such as `/dev/sdb`, not one of its partitions such as `/dev/sdb1`.
+
+2. Write the ISO to it, with the stick's name in place of `/dev/sdX`. `dd` writes to whatever disk you name, so check it twice.
+
+   ```sh
+   sudo dd if=FILE of=/dev/sdX bs=4M status=progress oflag=sync
+   ```
+
+   GNOME Disks does the same: select the stick, open its menu and choose **Restore Disk Image**.
+
+3. Restart the computer and choose the stick in its boot menu. Which key opens that menu depends on the computer. The ISO's boot loader isn't signed for Secure Boot, so turn Secure Boot off in the firmware settings first.
+
+</Steps>
+
+---
+
+The live ISO began as [grigio](https://github.com/grigio)'s [rivet-iso](https://github.com/rivetsoft/rivet-iso).

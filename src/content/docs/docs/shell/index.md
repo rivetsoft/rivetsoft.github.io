@@ -13,7 +13,7 @@ It talks to the compositor with the layer-shell protocol. That covers Softcore, 
 
 ## Get it
 
-Rivet Shell is an alpha: its releases are pre-releases. Install it with Rivet Manager or `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivet's repository](/docs/getting-started/install/). [Shell or standalone](/docs/getting-started/on-your-own/) has the line that starts it with your compositor.
+Rivet Shell is an alpha: its releases are pre-releases. Install it with Rivet Manager or `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivet's repository](/docs/getting-started/install/). [Shell or standalone](/docs/getting-started/on-your-own/) has the line that starts it with your compositor. To try it on Softcore without installing anything, [start the live ISO](/docs/getting-started/live/).
 
 To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts it in `~/.local/bin` with the plugins that come with it, and adds Rivet Shell Settings to the app launcher:
 
