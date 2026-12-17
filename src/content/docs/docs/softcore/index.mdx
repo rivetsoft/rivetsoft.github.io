@@ -21,6 +21,8 @@ Softcore is early. It runs on real hardware, started from a TTY or a login scree
 
 `./install.sh --uninstall` takes it all away again. The portable build needs glibc 2.39 or newer (Ubuntu 24.04, Fedora 40, Debian 13 and later) and the libraries a Wayland desktop usually has: libseat, libinput, libgbm, EGL, libxkbcommon and PipeWire.
 
+To try Softcore and Rivet Shell without installing either, [start the live ISO](/docs/getting-started/live/).
+
 ## Build
 
 Build it from [rivetsoft/apps](https://github.com/rivetsoft/apps), where it is `apps/softcore`. It needs Rust 1.88 or newer, clang (libclang, for the PipeWire bindings) and the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libdrm, libxkbcommon, EGL, Wayland, PipeWire and libdisplay-info.

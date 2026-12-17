@@ -102,6 +102,7 @@ export default defineConfig({
           items: [
             { label: "What Rivetsoft is", link: "/docs/" },
             { label: "Install", link: "/docs/getting-started/install/" },
+            { label: "Try Rivet live", link: "/docs/getting-started/live/" },
             { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
             { label: "How colors work", link: "/docs/colors/" },
             { label: "Keyboard shortcuts", link: "/docs/keys/" },
