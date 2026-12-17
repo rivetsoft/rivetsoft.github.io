@@ -1,28 +1,28 @@
 ---
-title: Try Rivet live
-description: Start the whole Rivet desktop from a USB stick or a virtual machine, with nothing installed.
+title: Rivet Mixtape
+description: The Rivet desktop and a dozen of its apps on one disc. Start it from a USB stick or a virtual machine, with nothing installed.
 ---
 
 import { Aside, Steps } from '@astrojs/starlight/components';
 
-The live ISO is the whole Rivet desktop on one disk image. Start it in a virtual machine or from a USB stick: nothing gets installed, and a restart puts everything back.
+Rivet Mixtape is the whole Rivet desktop on one disc: a live ISO to start in a virtual machine or from a USB stick. Nothing gets installed, and a restart puts everything back.
 
-It starts straight into Softcore with Rivet Shell, signed in as `liveuser`, who can use `sudo` without a password. Rivet Files, Rivet Edit, Rivet Terminal, Rivet Snip, Rivet Reader, Rivet Notes and Rivet Calendar come with it, and Rivet Greeter is the login screen if you log out. Underneath is CachyOS, with the Rivet packages from [Rivet's repository](/docs/getting-started/install/).
+It starts straight into Softcore with Rivet Shell, signed in as `liveuser`, who can use `sudo` without a password. Every released Rivet app but Rivet Manager comes with it: Rivet Files, Rivet Edit, Rivet Terminal, Rivet Notes, Rivet FTP, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Color, Rivet Long Shot, Rivet Reader and Rivet Fetch, with rivetctl. Rivet Greeter is the login screen if you log out. Underneath is CachyOS, with the Rivet packages from [Rivet's repository](/docs/getting-started/install/).
 
 <Aside type="caution" title="Pre-release">
-Softcore and Rivet Shell are pre-releases, so the ISO is one too. It has no installer yet, so it only runs live. Softcore's [What isn't built yet](/docs/softcore/status/) lists the rest.
+Softcore and Rivet Shell are pre-releases, so Rivet Mixtape is one too. It has no installer yet, so it only runs live. Softcore's [What isn't built yet](/docs/softcore/status/) lists the rest.
 </Aside>
 
 It needs an x86_64 processor with AVX2, because CachyOS builds its packages for x86-64-v3.
 
 ## Download
 
-Download the `.iso` file from the [latest release](https://github.com/rivetsoft/rivet-iso/releases/latest). It's about 1 GB. A new ISO comes out within a day of a Rivet package inside it changing, and its release notes list each package's version.
+Download the `.iso` file from the [latest release](https://github.com/rivetsoft/rivet-mixtape/releases/latest). It's about 1.2 GB. A new ISO comes out within a day of a Rivet package inside it changing, and its release notes list each package's version.
 
 GitHub shows each file's SHA-256 checksum beside it on the release. To compare yours:
 
 ```sh
-sha256sum rivet-cachyos-*-x86_64.iso
+sha256sum rivet-mixtape-*-x86_64.iso
 ```
 
 ## In a virtual machine
@@ -71,4 +71,4 @@ Writing the ISO replaces everything on the stick.
 
 ---
 
-The live ISO began as [grigio](https://github.com/grigio)'s [rivet-iso](https://github.com/rivetsoft/rivet-iso).
+Rivet Mixtape began as [grigio](https://github.com/grigio)'s rivet-iso. Its source is [rivetsoft/rivet-mixtape](https://github.com/rivetsoft/rivet-mixtape).

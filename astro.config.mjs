@@ -51,6 +51,8 @@ export default defineConfig({
     // Rivet Manager was Rivet Welcome until December 2026.
     "/welcome/": "/manager/",
     "/docs/welcome/": "/docs/manager/",
+    // Rivet Mixtape was the Rivet live ISO, at /docs/getting-started/live/, until December 2026.
+    "/docs/getting-started/live/": "/docs/getting-started/mixtape/",
   },
   compressHTML: true,
   server: {
@@ -102,7 +104,7 @@ export default defineConfig({
           items: [
             { label: "What Rivetsoft is", link: "/docs/" },
             { label: "Install", link: "/docs/getting-started/install/" },
-            { label: "Try Rivet live", link: "/docs/getting-started/live/" },
+            { label: "Rivet Mixtape", link: "/docs/getting-started/mixtape/" },
             { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
             { label: "How colors work", link: "/docs/colors/" },
             { label: "Keyboard shortcuts", link: "/docs/keys/" },
