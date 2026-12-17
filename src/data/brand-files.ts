@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { pageApps } from "./apps";
-import { brandIcons, burrowBubbleFiles, fonts, links, logos, mascot, masterFiles, palette, pngFor, usage } from "./brand";
+import { brandIcons, burrowBubbleFiles, fonts, links, logos, mascot, masterFiles, palette, pngFor, rivetMixtapeFiles, usage } from "./brand";
 
 const root = process.cwd();
 const read = (path: string) => new Uint8Array(readFileSync(join(root, path)));
@@ -24,6 +24,8 @@ masters/       Every logo master: the mark in six versions (svg/, png/ at 16 to 
                the 16 and 24 px pixel masters), the logo in four (lockup/), and web files (web/).
 burrow-bubble/ Burrow Bubble's mark (mark/) and its logo with the name (lockup/), each in six
                versions, as SVG and PNG, with the 16, 24 and 32 px pixel masters.
+rivet-mixtape/ Rivet Mixtape's mark (mark/) and its logo with the name (lockup/), each in six
+               versions, as SVG and PNG, with the 64 and 32 px masters for small sizes.
 mascot/        Rivet the mascot, as he appears on the site, as SVG and PNG.
 icons/         Every app's icon, as SVG and 512 px PNG.
 screenshots/   Screenshots of the desktop and the apps.
@@ -48,7 +50,7 @@ export function brandFiles(): { name: string; data: Uint8Array }[] {
       { name: `logo/${logo.id}.svg`, data: read(`public/${logo.svg}`) },
       { name: `logo/${logo.id}.png`, data: read(`public/${pngFor("logo", logo.svg)}`) },
     ]),
-    ...[...masterFiles, ...burrowBubbleFiles].map((file) => ({ name: file.replace(/^brand\//, ""), data: read(`public/${file}`) })),
+    ...[...masterFiles, ...burrowBubbleFiles, ...rivetMixtapeFiles].map((file) => ({ name: file.replace(/^brand\//, ""), data: read(`public/${file}`) })),
     ...mascot.flatMap((art) => [
       { name: `mascot/${art.file}`, data: read(`src/assets/mascot/${art.file}`) },
       { name: `mascot/${art.file.replace(/\.svg$/, ".png")}`, data: read(`public/${pngFor("mascot", art.file)}`) },

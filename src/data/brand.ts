@@ -138,6 +138,43 @@ export const burrowBubbleFiles = [
   ...burrowBubbleMasters.lockups.flatMap((lockup) => [lockup.svg, ...lockup.pngs.map((f) => f.file)]),
 ];
 
+/** Rivet Mixtape's masters in public/brand/rivet-mixtape/: a burned CD with the name in Aaron's
+ * hand. The full SVGs draw the wear with filters and masks, so the PNGs are the copies for places
+ * that skip them. The 64 px masters drop the scratches; the 32 px ones also swap the writing for a squiggle. */
+const mxDir = "brand/rivet-mixtape";
+const mxVersions = [
+  { id: "light", name: "Light", on: "white", pixel: [32, 64], pngs: [16, 24, 32, 48, 64, 128, 256, 512] },
+  { id: "dark", name: "Dark", on: "dark", pixel: [32, 64], pngs: [16, 24, 32, 48, 64, 128, 256, 512] },
+  { id: "retro-light", name: "Retro, light", on: "light", pixel: [64], pngs: [64, 128, 256, 512] },
+  { id: "retro-dark", name: "Retro, dark", on: "dark", pixel: [64], pngs: [64, 128, 256, 512] },
+  { id: "ink", name: "One color, ink", on: "white", pixel: [32, 64], pngs: [16, 24, 48, 64, 128, 256, 512] },
+  { id: "white", name: "One color, white", on: "dark", pixel: [32, 64], pngs: [16, 24, 48, 64, 128, 256, 512] },
+] as const;
+export const rivetMixtapeMasters = {
+  marks: mxVersions.map((version) => ({
+    id: version.id,
+    name: version.name,
+    on: version.on,
+    svg: `${mxDir}/mark/rivet-mixtape-mark-${version.id}.svg`,
+    pixelSvgs: version.pixel.map((size) => ({ size, file: `${mxDir}/mark/rivet-mixtape-mark-${version.id}-${size}px.svg` })),
+    pngs: version.pngs.map((size) => ({ size, file: `${mxDir}/mark/png/rivet-mixtape-mark-${version.id}-${size}.png` })),
+  })),
+  lockups: mxVersions.map((version) => ({
+    id: version.id,
+    name: version.name,
+    on: version.on,
+    svg: `${mxDir}/lockup/rivet-mixtape-lockup-${version.id}.svg`,
+    pixelSvgs: version.pixel.map((size) => ({ size, file: `${mxDir}/lockup/rivet-mixtape-lockup-${version.id}-${size}px.svg` })),
+    pngs: [64, 128, 256].map((size) => ({ size, file: `${mxDir}/lockup/png/rivet-mixtape-lockup-${version.id}-${size}.png` })),
+  })),
+};
+
+/** Every file in public/brand/rivet-mixtape/, for the zip. */
+export const rivetMixtapeFiles = [
+  ...rivetMixtapeMasters.marks.flatMap((mark) => [mark.svg, ...mark.pixelSvgs.map((f) => f.file), ...mark.pngs.map((f) => f.file)]),
+  ...rivetMixtapeMasters.lockups.flatMap((lockup) => [lockup.svg, ...lockup.pixelSvgs.map((f) => f.file), ...lockup.pngs.map((f) => f.file)]),
+];
+
 /** Where to find Rivetsoft. */
 export const links = [
   { name: "Mastodon", url: "https://mastodon.social/@rivetsoft", label: "@rivetsoft@mastodon.social" },
@@ -148,7 +185,7 @@ export const links = [
   { name: "RSS", url: "/rss.xml", label: "rivetsoft.org/rss.xml" },
 ] as const;
 
-/** Every app's icon, by name, held apps too, with Burrow Bubble's mark. SVGs in public/; a `png`
+/** Every app's icon, by name, held apps too, with Burrow Bubble's and Rivet Mixtape's marks. SVGs in public/; a `png`
  * is a ready-made copy that npm run brand:png leaves alone. */
 export const brandIcons: { name: string; svg: string; png?: string }[] = [
   ...allApps.flatMap((app) => {
@@ -156,6 +193,7 @@ export const brandIcons: { name: string; svg: string; png?: string }[] = [
     return svg ? [{ name: app.name, svg }] : [];
   }),
   { name: "Burrow Bubble", svg: `${bbDir}/mark/burrow-bubble-mark-light.svg`, png: `${bbDir}/mark/png/burrow-bubble-mark-light-512.png` },
+  { name: "Rivet Mixtape", svg: `${mxDir}/mark/rivet-mixtape-mark-light.svg`, png: `${mxDir}/mark/png/rivet-mixtape-mark-light-512.png` },
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 /** The PNG copy of a logo, mascot picture or icon, written by npm run brand:png. */
