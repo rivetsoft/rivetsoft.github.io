@@ -1984,6 +1984,12 @@ a {
   justify-self: start;
 }
 
+.home-hub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 @media (min-width: 800px) {
   .home-hub-head {
     grid-template-columns: minmax(0, 1fr) auto;
@@ -1992,7 +1998,8 @@ a {
   .home-hub-head p {
     grid-column: 1;
   }
-  .home-hub-head .btn {
+  .home-hub-head > .btn,
+  .home-hub-actions {
     grid-column: 2;
     grid-row: 1 / span 2;
     align-self: end;
