@@ -2,7 +2,7 @@ import { repoUrl } from "./apps";
 import fallback from "./plugins.fallback.json";
 import { readPluginConf, releaseVersion, selectPlugins, type PluginEntry } from "./plugin-model";
 
-const REGISTRY = "https://raw.githubusercontent.com/rivetsoft/apps/main/plugins/registry.json";
+const REGISTRY = "https://raw.githubusercontent.com/rivetsoft/plugins/main/shell/registry.json";
 
 function registryUrl(): string {
   const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env;

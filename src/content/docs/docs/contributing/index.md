@@ -3,10 +3,11 @@ title: Contributing
 description: Set up a computer, find your way around the code, and send a change to Rivet.
 ---
 
-Rivet is two repositories on GitHub:
+Rivet is three repositories on GitHub:
 
 - [rivetsoft/apps](https://github.com/rivetsoft/apps): Softcore, Rivet Shell, the apps, Rivet Manager and the crates they share.
 - [rivetsoft/rivetsoft.github.io](https://github.com/rivetsoft/rivetsoft.github.io): this website and these docs.
+- [rivetsoft/plugins](https://github.com/rivetsoft/plugins): the lists of plugins other people make for the apps, and where you submit yours.
 
 Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it explains most of the rules below.
 
@@ -18,7 +19,7 @@ To make an app of your own, start with [Developers](/docs/developers/): the `riv
 - **Feature requests.** Ask with the [feature request form](https://github.com/rivetsoft/apps/issues/new?template=feature_request.yml) for the apps, the shell and Softcore. Every app's page has a Request a Feature link that fills in the app's name.
 - **Fixes and features** for an app, the shell or a shared crate. For anything big, open an issue first so we can agree on the shape.
 - **New apps.** [Building a Rivet app](/docs/contributing/building-an-app/) is the outline.
-- **Shell plugins.** A plugin is its own program in any language. Share yours by adding it to [`plugins/registry.json`](https://github.com/rivetsoft/apps/blob/main/plugins/registry.json) in a pull request; Rivet Shell's Get Plugins list and the [Plugins page](/plugins/) read it. [Plugins and hooks](/docs/shell/plugins/) covers writing one.
+- **Shell plugins.** A plugin is its own program in any language. Share yours by adding it to [`shell/registry.json`](https://github.com/rivetsoft/plugins/blob/main/shell/registry.json) in a pull request on [rivetsoft/plugins](https://github.com/rivetsoft/plugins); Rivet Shell's Get Plugins list and the [Plugins page](/plugins/) read it. [Plugins and hooks](/docs/shell/plugins/) covers writing one.
 - **Docs fixes** on this site.
 - **Translations** aren't set up yet. The apps' words are English for now.
 

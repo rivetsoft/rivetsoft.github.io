@@ -14,7 +14,7 @@ export interface PluginEntry {
 }
 
 /**
- * The shared plugins from `plugins/registry.json` in rivet-apps. The rules match Rivet Shell's
+ * The shared plugins from `shell/registry.json` in rivetsoft/plugins. The rules match Rivet Shell's
  * own (`plugin_store.rs`): a listing the shell would refuse to install is not shown here either.
  */
 export function selectPlugins(raw: unknown): PluginEntry[] {
