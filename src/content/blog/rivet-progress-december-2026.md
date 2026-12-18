@@ -2,7 +2,7 @@
 title: "Rivet progress, week of December 7: Rivets get their own computers"
 description: "This week's Rivet work is Riveting and Rivet Cloud. A Rivet can have its own computer now, and Rivet Recap is starting as local meeting notes."
 date: 2026-12-07
-author: Aaron Mazade
+author: ulinaaron
 category: progress
 keywords:
   - Riveting

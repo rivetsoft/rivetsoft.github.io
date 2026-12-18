@@ -4,8 +4,7 @@ import type { AppRelease } from "./data/release-model";
 export const siteRoot = "https://rivetsoft.org/";
 export const person = {
   "@type": "Person",
-  name: "Aaron Mazade",
-  alternateName: "ulinaaron",
+  name: "ulinaaron",
   url: "https://github.com/ulinaaron",
 };
 

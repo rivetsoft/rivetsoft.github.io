@@ -1,6 +1,6 @@
 # Rivetsoft
 
-A small static site for [Rivetsoft](https://github.com/rivetsoft/apps), Aaron Mazade's family of Linux desktop apps.
+A small static site for [Rivetsoft](https://github.com/rivetsoft/apps), ulinaaron's family of Linux desktop apps.
 
 The built site is served at [https://rivetsoft.org/](https://rivetsoft.org/). Astro's `base` is `/`.
 
@@ -89,7 +89,7 @@ title: "What a person would search for, then what's new"
 shortTitle: X vs Y # optional, at most 40 characters: the post's name in the site footer, where the full title would read as a headline
 description: One or two sentences, 50 to 160 characters, that answer the search. Shown in results and link previews.
 date: 2026-11-28
-author: Aaron Mazade
+author: ulinaaron
 category: progress # progress, releases, guides, comparisons or behind-the-build (src/data/blog.ts)
 keywords:
   - the searches this post answers, two to six of them

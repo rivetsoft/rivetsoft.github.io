@@ -3,7 +3,7 @@ title: "Rivet Files vs Nautilus, Dolphin and Nemo: four Linux file managers side
 shortTitle: Files vs Nautilus, Dolphin, Nemo
 description: How Rivet Files, GNOME Files (Nautilus), KDE's Dolphin and Cinnamon's Nemo differ in toolkit, design and fit, and when each Linux file manager is the better pick.
 date: 2026-11-28
-author: Aaron Mazade
+author: ulinaaron
 category: comparisons
 keywords:
   - Linux file manager

@@ -3,7 +3,7 @@ title: "Rivet Shell vs DankMaterialShell and Noctalia: three Wayland desktop she
 shortTitle: Shell vs DMS, Noctalia
 description: How Rivet Shell, DankMaterialShell and Noctalia differ in toolkit, compositors, theming and plugins, and when each Wayland shell is the better pick.
 date: 2026-11-28
-author: Aaron Mazade
+author: ulinaaron
 category: comparisons
 keywords:
   - Wayland desktop shell
