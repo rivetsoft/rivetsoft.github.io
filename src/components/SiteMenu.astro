@@ -8,6 +8,7 @@
 import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
 import { url } from "../paths";
 import { resources } from "../data/resources";
+import { mixtape } from "../data/mixtape";
 import RivetsoftLogo from "./RivetsoftLogo.astro";
 
 interface Props {
@@ -21,11 +22,12 @@ const groups = appCategories
 const welcome = appBySlug("manager");
 const shell = appBySlug("shell");
 const softcore = appBySlug("softcore");
+const greeter = appBySlug("greeter");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
 const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comingSoon);
 // An app with a page of its own elsewhere (Riveting's, with Burrow Bubble) leaves Apps unmarked there.
 const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "apps";
-const inDesktop = ["shell", "softcore", "plugins", "desktop"].includes(current);
+const inDesktop = ["shell", "softcore", "greeter", "plugins", "desktop"].includes(current);
 const inResources = ["resources", ...resources.map((item) => item.id)].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
 ---
@@ -141,6 +143,35 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
               </section>
             ))
           }
+          {!greeter.comingSoon && (
+            <section class="desk-col" aria-labelledby="menu-greeter">
+              <p class="mega-head">The login screen</p>
+              <a class="mega-app desk-app" href={url("greeter/")} aria-current={here("greeter")}>
+                {greeter.icon && <img src={url(greeter.icon)} width="48" height="48" alt="" />}
+                <span>
+                  <span class="mega-name" id="menu-greeter">{greeter.name}</span>
+                  <span class="mega-line">{greeter.line}</span>
+                </span>
+              </a>
+              <ul class="desk-links">
+                <li><a href={url("docs/greeter/")}>{greeter.name} docs</a></li>
+              </ul>
+            </section>
+          )}
+          <section class="desk-col" aria-labelledby="menu-mixtape">
+            <p class="mega-head">{mixtape.role}</p>
+            <a class="mega-app desk-app" href={url(mixtape.docs)}>
+              <img src={url(mixtape.icon)} width="48" height="48" alt="" />
+              <span>
+                <span class="mega-name" id="menu-mixtape">{mixtape.name}</span>
+                <span class="mega-line">{mixtape.headline}</span>
+              </span>
+            </a>
+            <ul class="desk-links">
+              <li><a href={url(mixtape.live)}>Try it live</a></li>
+              <li><a href={url(mixtape.install)}>Install it</a></li>
+            </ul>
+          </section>
           {desktopSoon.map((app) => (
             <section class="desk-col" aria-labelledby={`menu-${app.slug}`}>
               <p class="mega-head">The login screen</p>
