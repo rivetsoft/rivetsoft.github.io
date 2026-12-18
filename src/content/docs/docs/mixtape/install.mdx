@@ -43,7 +43,8 @@ A plain CachyOS system, with the Rivet desktop as its desktop:
 - **The Rivet desktop.** The `rivet-desktop` package, which brings Softcore, Rivet Shell, Rivet Greeter and every app that was on the live session, and `rivet-keyring`, the key Rivet's packages are signed with. Rivet's `[rivet]` repository is added to pacman, so the Rivet apps update with everything else ([Keeping it up to date](/docs/mixtape/updates/)).
 - **Rivet Greeter as the login screen**, through greetd, signing you in to Softcore and Rivet Shell.
 - **The live session's look for your account:** the Dusk wallpaper, its colors and the Retro style. Rivet Greeter shows the same from the first start.
+- **Firefox and the rest of the live session's basics,** with fish as your shell, Noto's fuller Chinese, Japanese and Korean fonts, OpenVPN for NetworkManager, and CachyOS's package installer for more software. Unticking Firefox or the shell configuration on the **Packages** page doesn't leave them out: the Rivet desktop step installs them either way.
 
 ![Rivet Greeter on the installed system, in the Retro style over a blurred Dusk wallpaper, waiting for Tess Tape's password](../../../../assets/screenshots/mixtape-installed-greeter-wide.png)
 
-Nothing else from the live session comes along. There's no `liveuser` and no automatic login: you sign in as the account you made, and `sudo` asks for your password.
+Nothing live-only comes along. There's no `liveuser` and no automatic login: you sign in as the account you made, and `sudo` asks for your password.
