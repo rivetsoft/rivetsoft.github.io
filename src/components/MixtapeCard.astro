@@ -1,0 +1,62 @@
+---
+// Rivet Mixtape on the Desktop hub, drawn like the app cards beside it: its live session, its mark,
+// the badge, its points and links to its docs. It has no page or release here, so every link goes
+// to its docs section or its releases on GitHub.
+import { getImage } from "astro:assets";
+import Screenshot from "./Screenshot.astro";
+import Throwback from "./Throwback.astro";
+import { mixtape } from "../data/mixtape";
+import { assetShot, screenshot, shotSizes } from "../data/shots";
+import { url } from "../paths";
+
+interface Props {
+  heading: "h2" | "h3";
+}
+
+const { heading: Heading } = Astro.props;
+const thumbs = await Promise.all(
+  mixtape.thumbs.map(async (shot) => {
+    const img = assetShot(shot.file);
+    const full = await getImage({ src: img, format: "webp" });
+    return { img, alt: shot.alt, full: full.src };
+  }),
+);
+---
+
+<article class="app-card app-card-lead mixtape-card">
+  <a class="app-card-hero" href={url(mixtape.docs)}>
+    <Screenshot img={screenshot(mixtape.shot)} alt={mixtape.shotAlt} sizes={shotSizes.pair} />
+  </a>
+  <div class="app-card-body">
+    <img class="app-card-icon" src={url(mixtape.icon)} width="80" height="80" alt="" loading="lazy" />
+    <p class="app-card-role">{mixtape.role}</p>
+    <Heading class="app-card-name"><a href={url(mixtape.docs)}>{mixtape.name}</a></Heading>
+    <p class="app-card-status"><span class="badge badge-alpha">Pre-release</span></p>
+    <p class="app-card-line">{mixtape.headline}</p>
+    <ul class="show-points">
+      {mixtape.points.map((point) => (
+        <li>
+          <Throwback name={point.icon} />
+          <span>{point.text}</span>
+        </li>
+      ))}
+    </ul>
+    <p class="app-card-actions">
+      <a class="show-more" href={url(mixtape.docs)}>
+        More<span class="vh"> about {mixtape.name}</span> <svg class="show-arrow" viewBox="0 0 24 16" aria-hidden="true"><path d="M1 8h20M14 1.5 21.5 8 14 14.5" /></svg>
+      </a>
+      <a class="app-card-link" href={url(mixtape.live)}>Try it live</a>
+      <a class="app-card-link" href={mixtape.download}>Download<span class="vh"> Rivet Mixtape</span></a>
+    </p>
+    <ul class="thumbs" aria-label={`${mixtape.name} screenshots`}>
+      {thumbs.map((thumb, index) => (
+        <li>
+          <a class="thumb" href={thumb.full} data-full={thumb.full} data-alt={thumb.alt}>
+            <Screenshot img={thumb.img} alt={thumb.alt} sizes={shotSizes.thumb} />
+            <span class="vh">, open large, {index + 1} of {thumbs.length}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</article>

@@ -1,0 +1,49 @@
+---
+title: Install it
+description: Install Rivet Mixtape from its live session. You get CachyOS with the Rivet desktop, Rivet's repository and Rivet Greeter as the login screen.
+---
+
+import { Aside, Steps } from '@astrojs/starlight/components';
+
+Liked it live? Open **Install Rivet Mixtape**, first in the dock and in the launcher too, to put it on the computer. It's CachyOS's own installer, Calamares, set up for the Rivet desktop.
+
+<Aside type="caution" title="It needs an internet connection">
+The installer downloads a fresh CachyOS from CachyOS's repositories and the Rivet desktop from Rivet's, so connect to a network first. Installing from the ISO alone isn't built yet.
+</Aside>
+
+## The installer
+
+![The installer's first page, with its steps down the left side and Rivet Mixtape's lockup, opened from the dock](../../../../assets/screenshots/mixtape-installer-start-wide.png)
+
+<Steps>
+
+1. Start Rivet Mixtape [live](/docs/mixtape/live/), connect to the internet, and open **Install Rivet Mixtape**.
+
+2. Go through the pages on the left: the language, where you are, the keyboard, the boot loader, the disk, the packages and your account. They're CachyOS's own pages, without the one that picks a desktop, because the Rivet desktop is the desktop.
+
+   On the **Bootloader** page, pick **Limine** or **systemd-boot**.
+
+   The **Partitions** page decides what happens to the disk. Erasing it removes everything on it, so check which disk is picked.
+
+3. Check the **Summary** and click **Install**. It downloads CachyOS, then installs the Rivet desktop on top, which takes a while on a slow connection.
+
+4. When it says **All done**, tick **Restart now**, click **Done**, and take out the USB stick when the computer restarts.
+
+</Steps>
+
+![The installer's last page: All done, with a box to restart now](../../../../assets/screenshots/mixtape-installer-finished-wide.png)
+
+The last page says CachyOS has been installed, and that's right: what you get is CachyOS, with the Rivet desktop on it.
+
+## What you get
+
+A plain CachyOS system, with the Rivet desktop as its desktop:
+
+- **CachyOS, as CachyOS installs it.** Its repositories, mirrors and keys, its kernel, and its name: the system calls itself CachyOS, not Rivet Mixtape.
+- **The Rivet desktop.** The `rivet-desktop` package, which brings Softcore, Rivet Shell, Rivet Greeter and every app that was on the live session, and `rivet-keyring`, the key Rivet's packages are signed with. Rivet's `[rivet]` repository is added to pacman, so the Rivet apps update with everything else ([Keeping it up to date](/docs/mixtape/updates/)).
+- **Rivet Greeter as the login screen**, through greetd, signing you in to Softcore and Rivet Shell.
+- **The live session's look for your account:** the Dusk wallpaper, its colors and the Retro style. Rivet Greeter shows the same from the first start.
+
+![Rivet Greeter on the installed system, in the Retro style over a blurred Dusk wallpaper, waiting for Tess Tape's password](../../../../assets/screenshots/mixtape-installed-greeter-wide.png)
+
+Nothing else from the live session comes along. There's no `liveuser` and no automatic login: you sign in as the account you made, and `sudo` asks for your password.

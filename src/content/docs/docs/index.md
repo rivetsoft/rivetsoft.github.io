@@ -13,7 +13,7 @@ The source is [rivetsoft/apps](https://github.com/rivetsoft/apps), under MIT or 
 
 Download the Rivet Manager AppImage, make it executable, and run it. Rivet Manager then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started). On Arch, pacman can install the apps from [Rivet's repository](/docs/getting-started/install/#get-started) instead.
 
-To try the whole desktop before installing anything, [start Rivet Mixtape](/docs/getting-started/mixtape/) from a USB stick or a virtual machine.
+To try the whole desktop before installing anything, [start Rivet Mixtape](/docs/mixtape/live/) from a USB stick or a virtual machine. It installs too, as CachyOS with the Rivet desktop.
 
 ## Pieces
 
@@ -22,5 +22,6 @@ To try the whole desktop before installing anything, [start Rivet Mixtape](/docs
 - **Rivet Manager** installs and updates the shell and the apps from GitHub releases, and **rivetctl** does the same in the terminal.
 - **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader** and **Long Shot** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal.
 - **Rivet Greeter** is the login screen for greetd, in the wallpaper and colors you chose last.
+- **[Rivet Mixtape](/docs/mixtape/)** is the whole desktop on one disc, based on CachyOS: try it live, then install it.
 
 [Every app](/apps/) has its own page, with the ones still coming.

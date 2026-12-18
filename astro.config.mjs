@@ -51,8 +51,10 @@ export default defineConfig({
     // Rivet Manager was Rivet Welcome until December 2026.
     "/welcome/": "/manager/",
     "/docs/welcome/": "/docs/manager/",
-    // Rivet Mixtape was the Rivet live ISO, at /docs/getting-started/live/, until December 2026.
-    "/docs/getting-started/live/": "/docs/getting-started/mixtape/",
+    // Rivet Mixtape was the Rivet live ISO, at /docs/getting-started/live/, until December 2026,
+    // then one page at /docs/getting-started/mixtape/ until it had a section of its own.
+    "/docs/getting-started/live/": "/docs/mixtape/live/",
+    "/docs/getting-started/mixtape/": "/docs/mixtape/",
   },
   compressHTML: true,
   server: {
@@ -104,7 +106,6 @@ export default defineConfig({
           items: [
             { label: "What Rivetsoft is", link: "/docs/" },
             { label: "Install", link: "/docs/getting-started/install/" },
-            { label: "Rivet Mixtape", link: "/docs/getting-started/mixtape/" },
             { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
             { label: "How colors work", link: "/docs/colors/" },
             { label: "Keyboard shortcuts", link: "/docs/keys/" },
@@ -136,6 +137,15 @@ export default defineConfig({
               ],
             },
             { label: "Rivet Greeter", link: "/docs/greeter/" },
+          ],
+        },
+        {
+          label: "Rivet Mixtape",
+          items: [
+            { label: "Overview", link: "/docs/mixtape/" },
+            { label: "Try it live", link: "/docs/mixtape/live/" },
+            { label: "Install it", link: "/docs/mixtape/install/" },
+            { label: "Keeping it up to date", link: "/docs/mixtape/updates/" },
           ],
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },

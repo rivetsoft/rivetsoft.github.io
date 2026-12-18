@@ -1,22 +1,11 @@
 ---
-title: Rivet Mixtape
-description: The Rivet desktop and a dozen of its apps on one disc. Start it from a USB stick or a virtual machine, with nothing installed.
+title: Try it live
+description: Download Rivet Mixtape, check it, and start it in a virtual machine or from a USB stick, with nothing installed.
 ---
 
-import { Aside, Steps } from '@astrojs/starlight/components';
+import { Steps } from '@astrojs/starlight/components';
 
-<p class="mixtape-lockup">
-  <img class="dark:sl-hidden" src="/brand/rivet-mixtape/lockup/rivet-mixtape-lockup-light.svg" width="342" height="96" alt="Rivet Mixtape by Rivetsoft" />
-  <img class="light:sl-hidden" src="/brand/rivet-mixtape/lockup/rivet-mixtape-lockup-dark.svg" width="342" height="96" alt="Rivet Mixtape by Rivetsoft" />
-</p>
-
-Rivet Mixtape is the whole Rivet desktop on one disc: a live ISO to start in a virtual machine or from a USB stick. Nothing gets installed, and a restart puts everything back.
-
-It starts straight into Softcore with Rivet Shell, signed in as `liveuser`, who can use `sudo` without a password. Every released Rivet app but Rivet Manager comes with it: Rivet Files, Rivet Edit, Rivet Terminal, Rivet Notes, Rivet FTP, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Color, Rivet Long Shot, Rivet Reader and Rivet Fetch, with rivetctl. Rivet Greeter is the login screen if you log out. Underneath is CachyOS, with the Rivet packages from [Rivet's repository](/docs/getting-started/install/).
-
-<Aside type="caution" title="Pre-release">
-Softcore and Rivet Shell are pre-releases, so Rivet Mixtape is one too. It has no installer yet, so it only runs live. Softcore's [What isn't built yet](/docs/softcore/status/) lists the rest.
-</Aside>
+Rivet Mixtape runs live: it starts from the ISO with nothing installed, and a restart puts everything back. It starts straight into Softcore with Rivet Shell, signed in as `liveuser`, who can use `sudo` without a password. Rivet Greeter is the login screen if you log out.
 
 It needs an x86_64 processor with AVX2, because CachyOS builds its packages for x86-64-v3.
 
@@ -74,6 +63,17 @@ Writing the ISO replaces everything on the stick.
 
 </Steps>
 
----
+## The boot menu
 
-Rivet Mixtape began as [grigio](https://github.com/grigio)'s rivet-iso. Its source is [rivetsoft/rivet-mixtape](https://github.com/rivetsoft/rivet-mixtape).
+The ISO's own menu starts Rivet Mixtape by itself after 10 seconds. The other entries are for computers that need a hand:
+
+| Entry | When to pick it |
+| --- | --- |
+| Rivet Mixtape | Most computers. |
+| Intel Panther Lake fixes | A laptop with an Intel Panther Lake processor. It turns off the graphics' and the Wi-Fi's power saving, which can upset the screen and the Wi-Fi on those. |
+| safe graphics (nomodeset) | The screen stays black or garbled after the menu. |
+| copied to memory (for slow USB sticks) | A slow stick. It copies the whole system into memory first, so it takes longer to start and needs more memory. |
+
+![Rivet Mixtape's boot menu, with its four entries and the lockup underneath](../../../../assets/screenshots/mixtape-live-boot-menu-wide.png)
+
+When you've seen enough, [install it](/docs/mixtape/install/) from the dock, or restart and take the stick out.
