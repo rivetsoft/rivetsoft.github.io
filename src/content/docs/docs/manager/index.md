@@ -15,7 +15,7 @@ Every Rivet app has a card: what's installed, what's out, and Install, Update, O
 
 - **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password, except when it adds Softcore to the login screen.
 - **Update All** installs every update in turn.
-- **Remove** (in the card's menu) takes the program, its launcher entry and its icon. Its settings and your documents stay. Removing Rivet Files first stops it being the Open and Save window, so other apps' file pickers keep working.
+- **Remove** (in the card's menu) takes the program, its launcher entry and its icon. Its settings and your documents stay. Removing Rivet Files first stops it from being the Open and Save window, so other apps' file pickers keep working.
 - **What's New** (in the card's menu) shows the release notes.
 - **Keep This Version** (in the card's menu) holds an app where it is, and **Allow Updates** lets it move on again.
 
