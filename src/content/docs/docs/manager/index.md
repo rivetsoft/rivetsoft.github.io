@@ -15,11 +15,11 @@ Every Rivet app has a card: what's installed, what's out, and Install, Update, O
 
 - **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password, except when it adds Softcore to the login screen.
 - **Update All** installs every update in turn.
-- **Remove** (in the card's menu) takes the program, its launcher entry and its icon. Its settings and your documents stay.
+- **Remove** (in the card's menu) takes the program, its launcher entry and its icon. Its settings and your documents stay. Removing Rivet Files first stops it from being the Open and Save window, so other apps' file pickers keep working.
 - **What's New** (in the card's menu) shows the release notes.
 - **Keep This Version** (in the card's menu) holds an app where it is, and **Allow Updates** lets it move on again.
 
-An app released after your copy of Rivet Manager shows up too, so nothing waits for Rivet Manager to learn its name.
+An app released after your copy of Rivet Manager shows up too, so nothing waits for Rivet Manager to learn its name. What the tray, [rivetctl](/docs/rivetctl/) or a terminal installs, updates or removes shows in the window a moment later.
 
 ### Apps installed another way
 
@@ -29,8 +29,8 @@ An app installed by Flatpak, Rivet's pacman repository, a distribution package o
 
 - **Doctor** lists what the installed apps need from the system and don't have here, such as a library or a tool, with the command that installs it.
 - **Burrow Bubble** pairs this computer with your own [Burrow Bubble](/docs/burrow-bubble/) server, and shows each installed app that syncs with its switches, its last sync and what AI may read.
-- **Settings** has pages for Updates, Appearance, Where apps go, Accounts, AI Tools (what AI assistants may do with the Rivet apps) and About.
-- **Accounts** in Settings lists the Google, Microsoft and other accounts every Rivet app shares, with Add Account, Reconnect and Remove. See [Connect your accounts](/docs/accounts/).
+- **Settings** has pages for Updates, Appearance, Where apps go, Online Accounts, AI Tools (what AI assistants may do with the Rivet apps), Keyboard and About. Ctrl+, opens it, and F1 opens its Keyboard page, where any key can be changed.
+- **Online Accounts** in Settings lists the Google, Microsoft and other accounts every Rivet app shares, with Add Account, Reconnect and Remove. See [Connect your accounts](/docs/accounts/).
 
 ## Which versions
 
@@ -39,6 +39,8 @@ An app installed by Flatpak, Rivet's pacman repository, a distribution package o
 - **Stable:** each app's stable releases, or its alpha versions while it has no stable release yet.
 - **Alpha:** every release, alpha versions included. They're newer and less tested.
 - **Edge:** a build of each app's newest code, made every night and shown by its commit and day. An app with no edge build gets its newest release. Going back from Edge replaces the edge builds with the channel's releases, even though their numbers are lower.
+
+One app can follow a channel of its own, set with `rivetctl channel APP CHANNEL` (`default` puts it back on Rivet Manager's). Its badge shows that channel.
 
 ![Rivet Manager's Settings on the Updates page: the tray, notifications, which versions to install and how often to look](../../../../assets/screenshots/manager-settings-wide.png)
 
@@ -49,7 +51,7 @@ Rivet Manager changes nothing until a download is complete and checked, so a fai
 1. It looks for the archive with the app's exact name for this computer, and refuses a release that has no SHA-256 sum published beside it.
 2. Before downloading, it checks there's room on the disk and that it can write to the folder the programs go in.
 3. It downloads, carrying on from where it stopped if the connection drops (up to four tries), and checks the archive against its sum.
-4. It runs the installer that comes in the archive, then asks the new program its version. If either fails, the version you had before is put back.
+4. It runs the installer that comes in the archive, then asks the new program its version. If either fails, the version you had before is put back, file by file, so the app is never missing, even if the window closes halfway.
 
 One app is worked on by one Rivet Manager at a time, so the window, the tray and the terminal never install the same app at once.
 
