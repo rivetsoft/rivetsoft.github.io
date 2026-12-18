@@ -4068,3 +4068,389 @@ picture {
     display: none !important;
   }
 }
+
+/* The home page's statement: centered over the sunburst, one download, and the strip of everything
+   it leads to. It reads the same on light and dark; only the text colors change. */
+.home-statement {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 3rem var(--frame) 3.5rem;
+}
+.home-statement > *:not(.hero-plate) {
+  position: relative;
+  z-index: 1;
+}
+.home-statement .hero-plate {
+  --burst-at: 50% 46%;
+}
+.statement-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 1.4rem;
+  padding: 0.3rem 0.85rem 0.3rem 0.45rem;
+  border: 2px solid #24121b;
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--shadow-hard);
+  background: #fff270;
+  color: #24121b;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.home-statement h1 {
+  max-width: 24ch;
+  margin: 0 0 1.1rem;
+  color: #24121b;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  font-size: clamp(2.6rem, 6.4vw, 5.6rem);
+  line-height: 1;
+}
+.home-statement h1 span {
+  color: var(--pink-text);
+}
+@media (min-width: 800px) {
+  .home-statement h1 span {
+    display: block;
+  }
+}
+.statement-lede {
+  max-width: 44rem;
+  margin: 0;
+  color: #5c4650;
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  line-height: 1.55;
+}
+:root[data-theme="dark"] .home-statement h1 {
+  color: #e9dee5;
+}
+:root[data-theme="dark"] .statement-lede {
+  color: #b09aa2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .home-statement h1 {
+    color: #e9dee5;
+  }
+  :root:not([data-theme="light"]) .statement-lede {
+    color: #b09aa2;
+  }
+}
+.statement-get {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 2rem;
+}
+.statement-download {
+  min-height: 56px;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.15rem;
+  --shadow-hard: #8b8231;
+  border-color: #8b8231;
+}
+.statement-small {
+  margin: 0.3rem 0 0;
+  text-wrap: balance;
+  color: var(--muted);
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+}
+.statement-other {
+  color: var(--pink-text);
+  font-weight: 700;
+}
+.statement-strip {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem 1.1rem;
+  max-width: 76rem;
+  margin: 2.8rem 0 0;
+  padding: 0;
+}
+.statement-strip img {
+  display: block;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+}
+@media (max-width: 560px) {
+  .statement-strip {
+    gap: 0.6rem 0.7rem;
+  }
+  .statement-strip img {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+/* The four parts of Rivet as stickers, two by two on a wide screen. */
+.home-callouts {
+  position: relative;
+  z-index: 1;
+  padding: 1rem var(--frame) 3rem;
+}
+.home-callouts > h2 {
+  margin: 0 0 1.6rem;
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+}
+.callouts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.6rem;
+}
+@media (min-width: 900px) {
+  .callouts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.callout {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #24121b;
+  box-shadow: 6px 6px 0 var(--shadow-hard);
+  background: var(--callout);
+  color: #24121b;
+}
+.callout-apps { --callout: #fff270; }
+.callout-desktop { --callout: #e07aab; }
+.callout-mixtape { --callout: #3ecf9a; }
+.callout-burrow-bubble { --callout: #8ad4f6; }
+.callout-pic {
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-bottom: 2px solid #24121b;
+  background: #24121b;
+}
+.callout-pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+  border: 0;
+  border-radius: 0;
+}
+.callout-icons {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  align-content: center;
+  gap: 0.6rem;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 1rem 1.4rem;
+  background: #e9dee5;
+}
+.callout-icons img {
+  width: 100%;
+  height: auto;
+}
+.callout-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem 1.2rem 1.2rem;
+  flex: 1;
+}
+.callout-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.callout-name img {
+  border: 0;
+  background: transparent;
+}
+.callout h3 {
+  margin: 0.2rem 0 0;
+  font-size: clamp(1.3rem, 2vw, 1.6rem);
+}
+.callout-body p:not(.callout-name) {
+  margin: 0;
+}
+.callout-more {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  color: inherit;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-weight: 700;
+}
+
+/* Docs and developers, side by side. */
+.home-learn {
+  display: grid;
+  gap: 1.6rem;
+  padding: 3rem var(--frame) 7rem;
+}
+@media (min-width: 900px) {
+  .home-learn {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.learn-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.4rem 1.5rem;
+  border: 2px solid #24121b;
+  box-shadow: 6px 6px 0 var(--shadow-hard);
+  background: var(--bg-raised);
+}
+.learn-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+}
+.learn-card p {
+  margin: 0;
+  color: var(--muted);
+}
+.learn-card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.learn-card li a {
+  display: inline-block;
+  padding: 0.3rem 0.7rem;
+  border: 2px solid #24121b;
+  background: #e9dee5;
+  color: #24121b;
+  box-shadow: 3px 3px 0 var(--shadow-hard);
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.learn-card .callout-more {
+  color: var(--pink-text);
+}
+
+/* The Colors band's slideshow: Rivet apps recolored, stacked and faded one at a time, each for an
+   equal share of the cycle (the keyframes are written beside it for the number of slides). It
+   fades in place, so it runs on phones too; with reduced motion the slides sit in a row to swipe. */
+.recolor-show {
+  position: relative;
+  display: grid;
+  gap: 0.6rem;
+}
+.recolor-pause {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.recolor-slides {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.recolor-slides li {
+  grid-area: 1 / 1;
+  margin: 0;
+  opacity: 0;
+}
+.recolor-slides li:first-child {
+  opacity: 1;
+}
+.recolor-slides figure {
+  margin: 0;
+  padding: 0.45rem 0.45rem 0.6rem;
+  border: 1px solid rgba(233, 222, 229, 0.14);
+  border-radius: var(--radius-card);
+  background: #321c28;
+}
+.recolor-slides img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-shot);
+}
+.recolor-slides figcaption {
+  margin-top: 0.45rem;
+  color: #e9dee5;
+  font-size: 0.92rem;
+  font-weight: 640;
+  letter-spacing: -0.02em;
+}
+.recolor-toggle {
+  justify-self: center;
+  padding: 0.2rem 0.75rem;
+  border: 1px solid rgba(233, 222, 229, 0.4);
+  border-radius: 999px;
+  color: #e9dee5;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.recolor-pause:focus-visible + .recolor-slides + .recolor-toggle {
+  outline: 2px solid #9ad7ef;
+  outline-offset: 2px;
+}
+.recolor-toggle .when-paused,
+.recolor-pause:checked ~ .recolor-toggle .when-playing {
+  display: none;
+}
+.recolor-pause:checked ~ .recolor-toggle .when-paused {
+  display: inline;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .recolor-slides li {
+    animation: recolor-fade calc(var(--n) * 5s) linear infinite;
+    animation-delay: calc((var(--i) - var(--n)) * 5s);
+  }
+  .recolor-show:hover .recolor-slides li,
+  .recolor-pause:checked ~ .recolor-slides li {
+    animation-play-state: paused;
+  }
+  .ring-mark img + img {
+    opacity: 0;
+  }
+  .ring-mark img {
+    animation: hub-fade calc(var(--n) * 3.5s) linear infinite;
+    animation-delay: calc((var(--i) - var(--n)) * 3.5s);
+  }
+}
+.ring-mark img {
+  grid-area: 1 / 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ring-mark img + img {
+    display: none;
+  }
+  .recolor-slides {
+    display: flex;
+    gap: 0.7rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  .recolor-slides li {
+    flex: 0 0 85%;
+    opacity: 1;
+    scroll-snap-align: start;
+  }
+  .recolor-toggle {
+    display: none;
+  }
+}

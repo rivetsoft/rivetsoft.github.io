@@ -282,6 +282,22 @@ export function assetByKind(release: AppRelease, kind: AssetKind): ReleaseAsset 
   return release.assets.find((asset) => asset.kind === kind);
 }
 
+/**
+ * The newest full release of an app that has a file of this kind, with that file: what the home page's
+ * Download button links to. Pre-releases and edge builds are skipped, and so is a release without
+ * the file, so the link always points at a file that exists.
+ */
+export function newestFullAsset(releases: readonly AppRelease[], slug: string, kind: AssetKind): { release: AppRelease; asset: ReleaseAsset } | undefined {
+  const newest = [...releases]
+    .filter((release) => release.slug === slug && !release.prerelease && !isEdge(release.tag))
+    .sort((a, b) => compareVersions(b.version, a.version) || Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+  for (const release of newest) {
+    const asset = assetByKind(release, kind);
+    if (asset) return { release, asset };
+  }
+  return undefined;
+}
+
 /** GitHub's automatic archives of the repository at a release's tag. */
 /** The repository a release is on, from its page: rivetsoft/apps, or rivetsoft/softcore for Softcore 0.1.0. */
 export function releaseRepo(htmlUrl: string): string {

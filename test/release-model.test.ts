@@ -7,6 +7,7 @@ import {
   compareVersions,
   listReleases,
   matchSlug,
+  newestFullAsset,
   releaseRepo,
   renderMarkdown,
   selectReleases,
@@ -241,5 +242,27 @@ describe("Softcore", () => {
     assert.equal(selected.version, "0.2.0");
     assert.equal(assetByKind(selected, "archive")?.checksumUrl, download + "softcore-0.2.0-x86_64-linux.tar.gz.sha256");
     assert.equal(releaseRepo(selected.htmlUrl), "https://github.com/rivetsoft/apps");
+  });
+});
+
+describe("newestFullAsset", () => {
+  const download = "https://github.com/rivetsoft/apps/releases/download/";
+  const asset = (tag: string, name: string) => ({ name, browser_download_url: `${download}${tag}/${name}` });
+  const raw = [
+    release({ tag_name: "rivet-manager-edge", prerelease: true, published_at: "2026-12-18T00:00:00Z", assets: [asset("rivet-manager-edge", "Rivet_Manager-0.6.1-edge.20261218.gabc1234-x86_64.AppImage")] }),
+    release({ tag_name: "rivet-manager-v0.7.0", prerelease: true, published_at: "2026-12-17T00:00:00Z", assets: [asset("rivet-manager-v0.7.0", "Rivet_Manager-0.7.0-x86_64.AppImage")] }),
+    release({ tag_name: "rivet-manager-v0.6.1", published_at: "2026-12-16T00:00:00Z", assets: [asset("rivet-manager-v0.6.1", "rivet-manager-0.6.1-x86_64-linux.tar.gz")] }),
+    release({ tag_name: "rivet-manager-v0.6.0", published_at: "2026-12-15T00:00:00Z", assets: [asset("rivet-manager-v0.6.0", "Rivet_Manager-0.6.0-x86_64.AppImage")] }),
+    release({ tag_name: "rivet-files-v0.20.0", published_at: "2026-12-18T01:00:00Z", assets: [asset("rivet-files-v0.20.0", "Rivet_Files-0.20.0-x86_64.AppImage")] }),
+  ];
+
+  it("takes the newest full release of the app that has the file, skipping pre-releases, edge builds and other apps", () => {
+    const found = newestFullAsset(listReleases(raw, tagApps), "manager", "appimage");
+    assert.equal(found?.release.version, "0.6.0");
+    assert.equal(found?.asset.url, `${download}rivet-manager-v0.6.0/Rivet_Manager-0.6.0-x86_64.AppImage`);
+  });
+
+  it("finds nothing when no full release has the file", () => {
+    assert.equal(newestFullAsset(listReleases(raw.slice(0, 3), tagApps), "manager", "appimage"), undefined);
   });
 });
