@@ -3,7 +3,7 @@ title: "Obsidian vs Logseq vs Rivet Notes: files, outliners and where your notes
 shortTitle: Notes vs Obsidian, Logseq
 description: "Obsidian vs Logseq in 2026: Markdown files or a database, sync, phones, plugins and price, and where Rivet Notes, a notes app for Linux, fits beside them."
 date: 2026-12-18
-author: Aaron Mazade
+author: ulinaaron
 category: comparisons
 keywords:
   - Obsidian vs Logseq

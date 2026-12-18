@@ -3,7 +3,7 @@ title: "Rivet Cloud: a self-hosted cloud for your apps and your AI agents, on yo
 shortTitle: Where Rivet Cloud is going
 description: Rivet Cloud is a self-hosted cloud for the Rivet apps and your AI agents. Your data stays on your server and never reaches ours. We don't have any.
 date: 2026-12-02
-author: Aaron Mazade
+author: ulinaaron
 category: progress
 keywords:
   - self-hosted cloud

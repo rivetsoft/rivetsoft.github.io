@@ -2,7 +2,7 @@
 title: "Settling on the Rivetsoft logo"
 description: "Rivetsoft has a real logo now: a rivet breaking out of a thin ring, the wordmark in Barlow Condensed, and app icons in both Modern and Retro."
 date: 2026-12-10
-author: Aaron Mazade
+author: ulinaaron
 category: behind-the-build
 keywords:
   - Rivetsoft logo

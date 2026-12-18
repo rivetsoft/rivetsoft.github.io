@@ -34,7 +34,7 @@ const json = JSON.stringify({ "@context": "https://schema.org", "@graph": jsonLd
     <>
       <meta property="article:published_time" content={article.published.toISOString()} />
       <meta property="article:modified_time" content={(article.modified ?? article.published).toISOString()} />
-      <meta property="article:author" content="Aaron Mazade" />
+      <meta property="article:author" content="ulinaaron" />
       <meta property="article:section" content={article.section} />
       {article.tags.map((tag) => <meta property="article:tag" content={tag} />)}
       <meta name="keywords" content={article.tags.join(", ")} />

@@ -2,7 +2,7 @@
 title: "Rivet progress, November 2026: Softcore 0.1.0, screen readers and three new apps"
 description: Ten days of the Rivet Linux desktop. Softcore's first release, screen reader support in every app, clipboard history, Qt colors, and three new apps on the way.
 date: 2026-11-28
-author: Aaron Mazade
+author: ulinaaron
 category: progress
 keywords:
   - Rivet Linux desktop
