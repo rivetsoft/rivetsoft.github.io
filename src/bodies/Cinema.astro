@@ -1,0 +1,61 @@
+---
+import AppPage from "../components/AppPage.astro";
+import { repoUrl } from "../data/apps";
+import { shotPic } from "../data/pics";
+import { url } from "../paths";
+---
+
+<AppPage
+  slug="cinema"
+  hero={shotPic("rivet-cinema-wide.png", "Rivet Cinema showing a video with its controls, the seek bar and the subtitles menu")}
+  rows={[
+    {
+      pic: shotPic("rivet-cinema-seek-wide.png", "Rivet Cinema showing a frame from further along the seek bar, with the chapter's name"),
+      title: "Peek ahead without skipping ahead.",
+      line: "Move along the seek bar and a frame from that moment shows above it, with the chapter's name.",
+      points: [
+        { icon: "eye", text: "A frame from wherever the pointer is" },
+        { icon: "hourglass", text: "Anything over a minute starts where you left it" },
+        { icon: "die", text: "Chapters marked along the bar" },
+      ],
+    },
+    {
+      pic: shotPic("rivet-cinema-retro-wide.png", "Rivet Cinema in the Retro style, with its queue open beside the video"),
+      title: "Queue up the whole weekend.",
+      line: "Files, folders and playlists go in one queue, in the order you drag them.",
+      points: [
+        { icon: "floppy", text: "A folder plays everything in it, by name" },
+        { icon: "cd", text: ".m3u and .pls playlists, with repeat and shuffle" },
+        { icon: "cursor", text: "Opening more files while it plays adds them to the queue" },
+      ],
+    },
+    {
+      pic: shotPic("rivet-cinema-music-wide.png", "Rivet Cinema playing music, with the cover beside the queue"),
+      title: "Music gets the good seat too.",
+      line: "A song shows its cover, title, artist and album, in a smaller window.",
+      points: [
+        { icon: "cassette", text: "The cover from the file, or a cover.jpg beside it" },
+        { icon: "pager", text: "Media keys and the panel's player controls work" },
+        { icon: "smiley", text: "Music doesn't keep the screen awake. Videos do." },
+      ],
+    },
+  ]}
+  facts={{
+    title: "Everything a player should do.",
+    lead: "Nearly every video and audio format, through the libmpv your system already has.",
+    items: [
+      { icon: "globe", title: "Tracks and subtitles", text: "Pick the audio language and subtitles from menus, add a subtitle file, and nudge subtitles earlier or later." },
+      { icon: "eye", title: "Keep on Top", text: "The video in a small window of its own, with a rule for Softcore, Hyprland, niri or Sway." },
+      { icon: "bolt", title: "Keys like other players", text: "Space, the arrows, F and [ ] do what you expect, and any key can be changed in Preferences." },
+      { icon: "lavalamp", title: "Your desktop's look", text: "Modern, Retro or Glass, light or dark, in your desktop's colors, like every Rivet app." },
+    ],
+  }}
+  download={{
+    lead: "x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root, and play through your system's libmpv.",
+    links: [
+      { href: url("docs/getting-started/install/"), label: "Install guide" },
+      { href: url("docs/cinema/"), label: "libmpv, keys and building from source" },
+      { href: `${repoUrl}/blob/main/apps/rivet-cinema/CHANGELOG.md`, label: "Changelog" },
+    ],
+  }}
+/>

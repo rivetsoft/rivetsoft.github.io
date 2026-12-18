@@ -5,21 +5,22 @@ description: A video and music player with a queue, previews as you seek, tracks
 
 Rivet Cinema plays video and music from a queue of files, folders and playlists. It shows a frame from anywhere on the seek bar and starts each file where you left it.
 
-Rivet Cinema isn't released yet. See [Get it](#get-it).
+Rivet Cinema is an alpha: its releases are pre-releases. There are no streams or web addresses yet, and the queue isn't kept between runs. See [Get it](#get-it).
 
 ![Rivet Cinema showing a video with its controls, the seek bar and the subtitles menu](../../../../assets/screenshots/rivet-cinema-wide.png)
 
 ## Getting started
 
-Rivet Cinema plays through libmpv, the library behind the mpv player. Install it with your system's packages:
+Rivet Cinema plays through libmpv, the library behind the mpv player. Its downloads don't carry it: it uses your system's, so it plays with your system's codecs and video drivers. Install it with your system's packages:
 
 | System | Package |
 | --- | --- |
 | Fedora | `mpv-libs` |
-| Debian, Ubuntu | `libmpv2` |
-| Arch | `mpv` |
+| Debian, Ubuntu 24.04 and later | `libmpv2` |
+| Ubuntu 22.04, Linux Mint 21 | `libmpv1` |
+| Arch | `mpv` (Rivet's Arch package brings it) |
 
-On Fedora, the `mpv` package doesn't bring `mpv-libs` with it, so install `mpv-libs` too. Without it the window still opens and says what to install. The seek bar's frames come from `ffmpeg` when it's installed.
+On Fedora, the `mpv` package doesn't bring `mpv-libs` with it, so install `mpv-libs` too. Without it the window still opens, says what to install and why libmpv didn't load, and the Doctor in Rivet Manager and rivetctl gives the command for your system. The seek bar's frames come from `ffmpeg` when it's installed.
 
 Open a file or a folder from the window, or from a terminal:
 
@@ -93,7 +94,12 @@ Softcore draws floating windows over the columns of their workspace. It doesn't 
 | `Ctrl+O`, `Ctrl+Shift+O` | Open a file, open a folder |
 | `Ctrl+M` | Show or hide the menu bar |
 | `Ctrl+,` | Preferences |
+| `Ctrl+Shift+P` | Quick Actions |
+| `F1`, `Ctrl+?` | Keyboard shortcuts |
+| `Ctrl+W` | Close the window |
 | `Ctrl+Q` | Quit |
+
+Any key but `0` to `9` and `Escape` can be changed on the Keyboard page in Preferences.
 
 ## Files
 
@@ -109,7 +115,7 @@ Streams and web addresses, a saved queue between runs, an equalizer, and a menu 
 
 ## Get it
 
-Rivet Cinema isn't released yet. Rivet Manager and rivetctl install its nightly builds on the Edge channel. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+The current downloads are on the [Cinema page](/cinema/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install cinema

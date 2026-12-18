@@ -52,7 +52,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "greeter" | "rivetctl";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "rivetctl";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -546,7 +546,7 @@ utilities/rivet-dev install reader`,
   {
     slug: "cinema",
     category: "media",
-    comingSoon: true,
+    template: "cinema",
     name: "Rivet Cinema",
     icon: "rivet-cinema.svg",
     homePoints: [
@@ -555,14 +555,20 @@ utilities/rivet-dev install reader`,
       { icon: "hourglass", text: "Each file starts where you left it" },
     ],
     homeShots: [
-      { file: "screenshots/rivet-cinema-wide.png", alt: "Rivet Cinema showing a video with its controls and the seek bar" },
-      { file: "screenshots/rivet-cinema-queue-wide.png", alt: "Rivet Cinema with its queue open beside the video" },
+      { file: "screenshots/rivet-cinema-wide.png", alt: "Rivet Cinema showing a video with its controls, the seek bar and the subtitles menu" },
+      { file: "screenshots/rivet-cinema-retro-wide.png", alt: "Rivet Cinema in the Retro style, with its queue open beside the video" },
       { file: "screenshots/rivet-cinema-music-wide.png", alt: "Rivet Cinema playing music, with the cover beside the queue" },
     ],
     tagPrefixes: ["rivet-cinema-v"],
     nav: false,
     applicationCategory: "MultimediaApplication",
+    cardShot: "rivet-cinema-wide.png",
+    cardAlt: "Rivet Cinema showing a video with its controls, the seek bar and the subtitles menu",
+    cardCaption: "Rivet Cinema with the subtitles menu open.",
     readme: "apps/rivet-cinema/README.md",
+    source: `cargo build --release -p rivet-cinema
+./target/release/rivet-cinema ~/Videos
+utilities/rivet-dev install cinema`,
   },
   {
     slug: "riveting",
@@ -735,7 +741,7 @@ export function programFor(app: { slug: string; program?: string; renamedFrom?: 
 
 /** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
  *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
-const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell", "reader", "longshot", "rivetctl"];
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell", "reader", "longshot", "cinema", "rivetctl"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
 
 /** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */
