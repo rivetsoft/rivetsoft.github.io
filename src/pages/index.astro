@@ -1,50 +1,99 @@
 ---
-import BurrowBubbleMark from "../components/BurrowBubbleMark.astro";
-import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
-import { appCategories, apps, byReleaseStatus, releaseWord, repoUrl, statusFor, words } from "../data/apps";
-import { catalog, releaseFor, releasesLink } from "../data/releases";
+import { apps, repoUrl, words } from "../data/apps";
+import { catalog, managerDownload, releasesLink } from "../data/releases";
+import { mixtape } from "../data/mixtape";
 import { screenshot, shotSizes } from "../data/shots";
 import Screenshot from "../components/Screenshot.astro";
-import { groupPaths } from "../data/hubs";
 import { url } from "../paths";
 import { breadcrumb, siteRoot, websiteAndPerson } from "../seo";
-import heroDesktop from "../assets/hero/hero-desktop.jpg";
-import heroFiles from "../assets/hero/hero-files.png";
-
-const rows = apps.map((app) => {
-  const release = releaseFor(app.slug);
-  return { app, release, status: statusFor(app, release), shot: app.cardShot ? screenshot(app.cardShot) : undefined };
-});
-
-const welcome = rows.find((row) => row.app.slug === "manager");
-// The apps beside Rivet Manager (rivetctl), released or coming soon.
-const welcomeSoon = rows.filter((row) => row.app.spotlight === "welcome" && row.app.slug !== "manager");
-// The desktop's pair and three apps lead their bands with a small screenshot each.
-const pick = (slug: string) => rows.find((row) => row.app.slug === slug)!;
-const desktopPicks = ["shell", "softcore"].map(pick);
-const appPicks = ["files", "notes", "edit"].map(pick);
-const homePickSizes = "(min-width: 1100px) 22rem, (min-width: 700px) 30vw, 92vw";
-// The Apps band's groups, in the order appCategories gives them. A group with nothing listed yet is left out.
-const appGroups = appCategories
-  .map((category) => ({
-    ...category,
-    rows: byReleaseStatus(rows.filter((row) => !row.app.spotlight && row.app.category === category.id)),
-  }))
-  .filter((group) => group.rows.length > 0);
-const heroAlt = "Rivet Shell over a wallpaper of Rivet at dusk, with a Rivet Files window in front";
+import Throwback from "../components/Throwback.astro";
+import webNotes from "../assets/cloud/web-notes.png";
+import { fadeKeyframes, recolorCaption, recolors } from "../data/recolors";
+// Rivet in the maker's note, owning up to how it was all made.
+import vibesArt from "../assets/mascot/vibes.svg?raw";
 
 // The canonical one-line description, word for word, for search results and link previews: the line
 // under the home page's headline (src/data/copy.json). The hero keeps its own words.
 const description = words.home.line!;
-const lede =
-  "Nifty apps and tools for Linux. Like a dope file manager, note-taking, FTP client, code editor, terminal, calendar and color picker, all in your wallpaper's colors. On top of that we got rad tools for a desktop shell, compositor and adding squiglies to your screenshots, plus one app that installs the lot. How badass is that!?!? Not only that, but we use robots to do our bidding — under the guise of human direction.";
 
-// Rivet on his island, for the Rivet Manager band.
-import Throwback from "../components/Throwback.astro";
-// Rivet in the maker's note, owning up to how it was all made.
-import vibesArt from "../assets/mascot/vibes.svg?raw";
-import islandArt from "../assets/mascot/island.svg?raw";
+// The apps that are out, in the order the site lists them, for the hero's strip and the Apps callout.
+const outApps = apps.filter((app) => app.category && !app.comingSoon && (app.icon ?? app.homeIcon));
+const appNames = outApps.map((app) => app.name.replace(/^Rivet /, ""));
+const appList = appNames.length > 1 ? `${appNames.slice(0, -1).join(", ")} and ${appNames.at(-1)}` : appNames.join("");
+const strip = [
+  ...outApps.map((app) => ({ name: app.name, icon: (app.icon ?? app.homeIcon)! })),
+  { name: "Rivet Shell", icon: "rivet-shell.svg" },
+  { name: "Softcore", icon: "softcore.svg" },
+  { name: "Rivet Greeter", icon: "rivet-greeter.svg" },
+  { name: "Rivet Manager", icon: "rivet-manager.svg" },
+  { name: "Rivet Mixtape", icon: mixtape.icon },
+  { name: "Burrow Bubble", icon: "brand/burrow-bubble/mark/burrow-bubble-mark-light.svg" },
+];
+// The middle of the color ring fades through the apps' icons, Rivet Shell first: the one shown
+// without motion.
+const hubIcons = ["rivet-shell.svg", ...outApps.map((app) => (app.icon ?? app.homeIcon)!)];
+const install = url("docs/getting-started/install/#get-started");
+const calloutSizes = shotSizes.pair;
+const callouts = [
+  {
+    id: "apps",
+    name: "The apps",
+    icon: "rivet-apps.svg",
+    headline: words.home.headline,
+    line: `${appList}, each great on its own.`,
+    href: "apps/",
+    more: "See the apps",
+  },
+  {
+    id: "desktop",
+    name: "The desktop",
+    icon: "rivet-shell.svg",
+    badge: ["badge-alpha", "Pre-release"],
+    headline: words.apps.shell.headline,
+    line: "Rivet Shell draws the panel, dock, launcher and wallpaper. Softcore places your windows on a strip you scroll through. They're made for each other, and each one works without the other.",
+    href: "desktop/",
+    more: "See the desktop",
+    shot: screenshot("softcore-wide.jpg"),
+    alt: "Rivet Shell's panel and dock on Softcore, with Rivet Files, Terminal, Notes and Edit in columns",
+  },
+  {
+    id: "mixtape",
+    name: mixtape.name,
+    icon: mixtape.icon,
+    badge: ["badge-alpha", "Pre-release"],
+    headline: mixtape.headline,
+    line: "Runs live from a USB stick or a virtual machine, and installs as CachyOS with the Rivet desktop.",
+    href: mixtape.docs,
+    more: "Try Rivet Mixtape",
+    shot: screenshot(mixtape.shot),
+    alt: mixtape.shotAlt,
+  },
+  {
+    id: "burrow-bubble",
+    name: "Burrow Bubble",
+    icon: "brand/burrow-bubble/mark/burrow-bubble-mark-light.svg",
+    badge: ["badge-soon", "Coming soon"],
+    headline: words.apps["burrow-bubble"].headline,
+    line: words.apps["burrow-bubble"].line!,
+    href: "burrow-bubble/",
+    more: "Meet Burrow Bubble",
+    shot: webNotes,
+    alt: "Burrow Bubble's web app showing a note with its tasks",
+  },
+];
+const docs = [
+  { label: "Install", href: "docs/getting-started/install/" },
+  { label: "How colors work", href: "docs/colors/" },
+  { label: "Keyboard shortcuts", href: "docs/keys/" },
+  { label: "The apps", href: "docs/apps/" },
+];
+const developers = [
+  { label: "The rivet command", href: "docs/developers/rivet-command/" },
+  { label: "The crates", href: "docs/developers/crates/" },
+  { label: "Components", href: "docs/developers/components/" },
+  { label: "Plugins", href: "plugins/" },
+];
 ---
 
 <Base
@@ -54,206 +103,73 @@ import islandArt from "../assets/mascot/island.svg?raw";
   jsonLd={[...websiteAndPerson(description), breadcrumb([{ name: "Rivetsoft", url: siteRoot }])]}
 >
   <div class="home-grid">
-  <header class="hero">
-  {/* A sunburst behind the screenshot: rays fanning out from where the desktop sits and fading
-      before they reach the edges. The wallpaper has the halftone now, so the page doesn't. */}
-  <div class="hero-plate" aria-hidden="true"></div>
-    <div class="hero-copy">
-      <a class="hero-cloud-badge" href={url("burrow-bubble/")}>
-        <BurrowBubbleMark size={24} />
-        We’re building a cloud, because why not?
+  {/* The statement: why try Rivet, one button that downloads Rivet Manager's AppImage straight from
+      GitHub, and a strip of everything it leads to. The sunburst sits behind it. */}
+  <header class="hero home-statement">
+    <div class="hero-plate" aria-hidden="true"></div>
+    {
+      managerDownload && (
+        <a class="statement-pill" href={releasesLink("manager")}>
+          <img src={url("rivet-manager.svg")} width="20" height="20" alt="" />
+          Rivet Manager {managerDownload.release.version} · Out now
+        </a>
+      )
+    }
+    <h1>Linux apps and a desktop <span>that actually get along.</span></h1>
+    <p class="statement-lede">
+      They share one look, one set of keys and your wallpaper's colors. Use any one of them on the desktop you already have, or
+      try the whole desktop from a USB stick.
+    </p>
+    <div class="statement-get">
+      <a class="btn btn-primary statement-download" href={managerDownload ? managerDownload.asset.url : install} download={managerDownload ? managerDownload.asset.name : undefined}>
+        Download Rivet Manager
       </a>
-      <img class="hero-shell" src={url("rivet-shell.svg")} width="128" height="128" alt="Rivet Shell" />
-      <h1>Rivetsoft</h1>
-      <p class="lede">{lede}</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Getting Started →</a>
-        <a class="btn btn-secondary" href={url("docs/")}>Docs</a>
-      </div>
-      {
-        catalog.source === "fallback" && (
-          <p class="notice">GitHub was unreachable when this page was built. Versions below are the last saved release info.</p>
-        )
-      }
+      <p class="statement-small">AppImage · x86_64 Linux · Installs and updates the rest</p>
+      <a class="statement-other" href={install}>Other ways to get started →</a>
     </div>
-    <figure class="hero-visual">
-      <div class="hero-stage" role="img" aria-label={heroAlt}>
-        <div class="hero-layer hero-layer-back">
-          <Image
-            src={heroDesktop}
-            alt=""
-            widths={[640, 960, 1280, 1600, 1920]}
-            sizes="(min-width: 800px) 58vw, 100vw"
-            loading="eager"
-            fetchpriority="high"
-            decoding="async"
-          />
-        </div>
-        <div class="hero-layer hero-layer-front">
-          <Image
-            src={heroFiles}
-            alt=""
-            format="webp"
-            widths={[480, 720, 1080, 1440]}
-            sizes="(min-width: 800px) 36vw, 64vw"
-            loading="eager"
-            decoding="async"
-          />
-        </div>
-      </div>
-    </figure>
+    {
+      catalog.source === "fallback" && (
+        <p class="notice">GitHub was unreachable when this page was built. Versions below are the last saved release info.</p>
+      )
+    }
+    <ul class="statement-strip">
+      {strip.map((item) => (
+        <li><img src={url(item.icon)} width="44" height="44" alt={item.name} title={item.name} loading="lazy" /></li>
+      ))}
+    </ul>
   </header>
 
-  <section class="band band-facts reveal">
-  <ul class="facts">
-    <li data-feature="together">
-      <img class="fact-art" src={url("home/feature-together.svg")} width="64" height="64" alt="" />
-      <h3>Together or apart</h3>
-      <p>Use one Rivet app on its own, or use them all! We've designed the entire Rivet ecosystem to be as little or as encompassing as you'd like.</p>
-    </li>
-    <li data-feature="theme">
-      <img class="fact-art" src={url("home/feature-theme.svg")} width="64" height="64" alt="" />
-      <h3>Your entire desktop look fueled by your wallpaper's colors.</h3>
-      <p>New wallpaper, new colors, live in every app with no restart. Rivet Shell hands them on to Qt apps and terminals like kitty and Ghostty too.</p>
-      <div class="fact-demo" aria-hidden="true"><span class="fact-demo-wall"></span><span class="fact-demo-win"><i></i><i></i><i></i></span><span class="fact-demo-swatches"><i></i><i></i><i></i><i></i></span></div>
-    </li>
-    <li data-feature="desktop">
-      <img class="fact-art" src={url("home/feature-desktop.svg")} width="40" height="40" alt="" />
-      <h3>A Full Desktop Experience</h3>
-      <p>Rivet Shell works seamlessly with our own Softcore Wayland compositor. Or mix it up and use Rivet Shell with most Wayland compositors like Hyprland, niri, Sway, and mango.</p>
-    </li>
-    <li data-feature="install">
-      <img class="fact-art" src={url("home/feature-install.svg")} width="40" height="40" alt="" />
-      <h3>Unified Install</h3>
-      <p>Rivet Manager installs and updates the lot, checks each sha256, and waves from the tray when there's something new.</p>
-    </li>
-    <li data-feature="plays">
-      <img class="fact-art" src={url("home/feature-plays.svg")} width="40" height="40" alt="" />
-      <h3>Plays nice</h3>
-      <p>Use Rivet Files as your file picker for opening and saving in most applications. Interact easily with your core Linux features like notifications, media devices, and so on.</p>
-    </li>
-    <li data-feature="plugins">
-      <img class="fact-art" src={url("home/feature-plugins.svg")} width="40" height="40" alt="" />
-      <h3>Plugins</h3>
-      <p>An extensible desktop shell with third-party tool support for unlimited potential.</p>
-    </li>
-    <li data-feature="rust">
-      <img class="fact-art" src={url("home/feature-rust.svg")} width="40" height="40" alt="" />
-      <h3>Built with Rust</h3>
-      <p>Written from scratch in Rust and drawn with egui. Open source under MIT or Apache-2.0, at your option.</p>
-    </li>
-    <li data-feature="telemetry">
-      <img class="fact-art" src={url("home/feature-telemetry.svg")} width="40" height="40" alt="" />
-      <h3>Zero telemetry</h3>
-      <p>Nothing about you or how you use the apps is collected or sent. Crash reports stay on your computer unless you choose to share one. <a href={url("docs/privacy/")}>See what does go online.</a></p>
-    </li>
-  </ul>
+  {/* The four parts of Rivet, each with its own headline from the rest of the site. */}
+  <section class="band home-callouts reveal" aria-labelledby="callouts-title">
+    <h2 id="callouts-title">Pick your piece.</h2>
+    <ul class="callouts">
+      {callouts.map((item) => (
+        <li class={"callout callout-" + item.id}>
+          <a class="callout-pic" href={url(item.href)} tabindex="-1" aria-hidden="true">
+            {item.shot ? (
+              <Screenshot img={item.shot} alt="" sizes={calloutSizes} />
+            ) : (
+              <span class="callout-icons">{outApps.map((app) => <img src={url((app.icon ?? app.homeIcon)!)} width="48" height="48" alt="" loading="lazy" />)}</span>
+            )}
+          </a>
+          <div class="callout-body">
+            <p class="callout-name">
+              <img src={url(item.icon)} width="32" height="32" alt="" loading="lazy" />
+              {item.name}
+              {item.badge && <span class={"badge " + item.badge[0]}>{item.badge[1]}</span>}
+            </p>
+            <h3>{item.headline}</h3>
+            <p>{item.line}</p>
+            <a class="callout-more" href={url(item.href)}>{item.more} →</a>
+          </div>
+        </li>
+      ))}
+    </ul>
   </section>
   <svg class="grid-wave" viewBox="-20 -28 1240 268" preserveAspectRatio="none" aria-hidden="true">
     <path fill="currentColor" d="M-60 66C40 8 160 8 260 66S480 124 580 66 800 8 900 66 1120 124 1220 66L1220 280L-60 280Z" />
   </svg>
   </div>
-
-  {/* The desktop and the apps, at a glance: each hub's few lines, its apps' icons and names, and
-      a way to the hub. The full sections are on the hubs' own pages. */}
-  <section class="band band-desktop home-hub reveal" aria-labelledby="desktop-title">
-    <div class="home-hub-head">
-      <h2 id="desktop-title">Desktop</h2>
-      <p>
-        Rivet Shell draws the panel, dock, launcher and wallpaper. Softcore places your windows on a
-        strip you scroll through. They're made for each other, and each one works without the other.
-      </p>
-      <div class="home-hub-actions">
-        <a class="btn btn-primary" href={url("desktop/")}>See the Desktop →</a>
-        <a class="btn btn-secondary" href={url("docs/mixtape/")}>Try Rivet Mixtape</a>
-      </div>
-    </div>
-    <ul class="home-picks home-picks-desktop">
-      {
-        desktopPicks.map(({ app, shot }) => (
-          <li>
-            <a class="home-pick" href={url(app.slug + "/")}>
-              {shot && <Screenshot class="home-pick-shot" img={shot} alt="" sizes={homePickSizes} />}
-              <span class="home-pick-name">
-                {app.icon && <img src={url(app.icon)} width="40" height="40" alt="" loading="lazy" />}
-                {app.name}
-              </span>
-              <span class="home-pick-line">{app.line}</span>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-  </section>
-
-  <div class="band-apps home-apps-run">
-  <section class="band band-apps home-hub reveal" aria-labelledby="apps-title">
-    <div class="home-hub-head">
-      <h2 id="apps-title">Apps</h2>
-      <p>Each app runs on its own, with or without Rivet Shell and Softcore.</p>
-      <a class="btn btn-primary" href={url("apps/")}>See All the Apps →</a>
-    </div>
-    <ul class="home-picks">
-      {
-        appPicks.map(({ app, shot }) => (
-          <li>
-            <a class="home-pick" href={url(app.slug + "/")}>
-              {shot && <Screenshot class="home-pick-shot" img={shot} alt="" sizes={homePickSizes} />}
-              <span class="home-pick-name">
-                {app.icon && <img src={url(app.icon)} width="40" height="40" alt="" loading="lazy" />}
-                {app.name}
-              </span>
-              <span class="home-pick-line">{app.line}</span>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-    <div class="home-shelf">
-      {
-        appGroups.map((group) => (
-          <section class="home-shelf-group" aria-labelledby={"home-" + group.id}>
-            <h3 id={"home-" + group.id}>
-              <a href={url(groupPaths[group.id])}>
-                <Throwback name={group.icon} />
-                {group.label}
-              </a>
-            </h3>
-            <ul>
-              {group.rows.map(({ app, status }) => {
-                const icon = app.icon ?? app.homeIcon;
-                const inner = (
-                  <>
-                    {icon ? <img src={url(icon)} width="48" height="48" alt="" loading="lazy" /> : <span class="home-shelf-blank" />}
-                    <span class="home-shelf-name">{app.name.replace(/^Rivet /, "")}</span>
-                  </>
-                );
-                return (
-                  <li>
-                    {status === "soon" && !app.page ? (
-                      <span class="home-shelf-app is-soon" title={app.name + ", coming soon"}>
-                        {inner}
-                        <span class="badge badge-soon">Soon</span>
-                      </span>
-                    ) : status === "soon" ? (
-                      <a class="home-shelf-app is-soon" href={url(app.page!)} title={app.name + ", coming soon"}>
-                        {inner}
-                        <span class="badge badge-soon">Soon</span>
-                      </a>
-                    ) : (
-                      <a class="home-shelf-app" href={url(app.slug + "/")} title={app.name}>
-                        {inner}
-                      </a>
-                    )}
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        ))
-      }
-    </div>
-  </section>
 
   <script is:inline>
     // The apps used to be listed here, with a group's link at #apps-development or ?type=development.
@@ -266,62 +182,6 @@ import islandArt from "../assets/mascot/island.svg?raw";
       if (id) window.location.replace(new URL(paths[id], document.baseURI).href);
     })();
   </script>
-
-  {
-    welcome && (
-      <section class="band band-welcome reveal" aria-labelledby="welcome-title">
-        <div class="welcome-layout">
-          <div class="welcome-copy">
-            <p class="welcome-kicker">Get the apps</p>
-            <h2 id="welcome-title" class="spot-title">
-              {welcome.app.icon && (
-                <img src={url(welcome.app.icon)} width="40" height="40" alt="" />
-              )}
-              {welcome.app.name}
-            </h2>
-            <p>One app installs and updates all of Rivet, and a tray icon tells you when there's something new.</p>
-            <p class="welcome-get">
-              <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Get Rivet Manager →</a>
-              {
-                welcome.release && (
-                  <a class="welcome-version" href={releasesLink("manager")}>
-                    {welcome.release.version}, {releaseWord(welcome.release)}
-                    <span class="vh">, Rivet Manager releases</span>
-                  </a>
-                )
-              }
-            </p>
-            {welcomeSoon.map(({ app, release }) => (
-              <div class="welcome-cli">
-                <h3>
-                  {app.icon && <img src={url(app.icon)} width="24" height="24" alt="" loading="lazy" />}
-                  {app.comingSoon ? "From the terminal" : <a href={url(app.slug + "/")}>From the terminal</a>}
-                </h3>
-                <p>{app.name} does the same from a terminal, builds an app from source, and lets an AI assistant install and update apps over MCP.</p>
-                {release && !app.comingSoon && (
-                  <p>
-                    <a class="welcome-version" href={releasesLink(app.slug)}>
-                      {release.version}, {releaseWord(release)}
-                      <span class="vh">, {app.name} releases</span>
-                    </a>
-                  </p>
-                )}
-              </div>
-            ))}
-          </div>
-          {/* Rivet on his island stands where the screenshot was: the home page has plenty of
-              those, and the app's own page still shows it. */}
-          <div
-            class="welcome-rivet"
-            role="img"
-            aria-label="Rivet, the mascot, lies on a lounge chair on a tiny island in sunglasses, under a palm tree, sipping from a coconut. Shark fins circle in the water."
-            set:html={islandArt}
-          />
-        </div>
-      </section>
-    )
-  }
-  </div>
 
   <section class="band band-colors scheme reveal" aria-labelledby="scheme-title">
     <div class="colors-layout">
@@ -340,13 +200,13 @@ import islandArt from "../assets/mascot/island.svg?raw";
     </ul>
     <div class="ring-hub" aria-hidden="true">
       <span class="ring-glow"></span>
-      <span class="ring-mark"><img src={url("rivet-files.svg")} alt="" width="96" height="96" /></span>
+      <span class="ring-mark" style={`--n:${hubIcons.length}`}>{hubIcons.map((icon, i) => <img src={url(icon)} alt="" width="96" height="96" style={`--i:${i}`} loading={i === 0 ? undefined : "lazy"} />)}</span>
     </div>
     </div>
       <div class="colors-lead">
           <h2 id="scheme-title">Colors Galore!</h2>
           <p>
-            The apps follow your wallpaper colors as they change, through matugen or any other tool that
+            The apps follow your wallpaper's colors as they change, through matugen or any other tool that
             writes the color file. Or pick one of nine accents, or a code theme such as Tokyo Night,
             Catppuccin, Dracula, Nord, or Gruvbox.
           </p>
@@ -354,24 +214,21 @@ import islandArt from "../assets/mascot/island.svg?raw";
       </div>
     </div>
     <div class="colors-side">
-    <ul class="scheme-grid">
-      <li>
-        <Screenshot img={screenshot("theme-rose-wide.png")} alt="Rivet Files in the rose theme, on a light pink page" sizes={shotSizes.swatch} />
-        <span>Rose</span>
-      </li>
-      <li>
-        <Screenshot img={screenshot("theme-ember-wide.png")} alt="The same Files window in the ember accent" sizes={shotSizes.swatch} />
-        <span>Ember</span>
-      </li>
-      <li>
-        <Screenshot img={screenshot("theme-moss-wide.png")} alt="The same Files window in the moss accent" sizes={shotSizes.swatch} />
-        <span>Moss</span>
-      </li>
-      <li>
-        <Screenshot img={screenshot("theme-violet-wide.png")} alt="The same Files window in the violet accent" sizes={shotSizes.swatch} />
-        <span>Violet</span>
-      </li>
-    </ul>
+    <div class="recolor-show" style={`--n:${recolors.length}`}>
+      <input type="checkbox" id="recolor-pause" class="recolor-pause" />
+      <ul class="recolor-slides" aria-label="Rivet apps in different colors">
+        {recolors.map((slide, i) => (
+          <li style={`--i:${i}`}>
+            <figure>
+              <Screenshot img={slide.img} alt="" sizes={shotSizes.pair} />
+              <figcaption>{recolorCaption(slide)}</figcaption>
+            </figure>
+          </li>
+        ))}
+      </ul>
+      <label class="recolor-toggle" for="recolor-pause"><span class="when-playing">Pause</span><span class="when-paused">Play</span></label>
+    </div>
+    <Fragment set:html={`<style>${fadeKeyframes("recolor-fade", recolors.length)}${fadeKeyframes("hub-fade", hubIcons.length)}</style>`} />
       <ul class="preset-row" aria-label="A few code themes">
       <li class="preset" style="--bg:#1a1b26;--fg:#a9b1d6">
         <span>Tokyo Night</span>
@@ -404,6 +261,21 @@ import islandArt from "../assets/mascot/island.svg?raw";
       <li class="preset preset-more">and more!</li>
       </ul>
     </div>
+    </div>
+  </section>
+
+  {/* Where to read more: the docs, and making things for Rivet. */}
+  <section class="band home-learn reveal" aria-label="Docs and developers">
+    <div class="learn-card">
+      <h2><Throwback name="floppy" />Docs</h2>
+      <p>How to install, how colors and keys work, and a page for each app that's out.</p>
+      <ul>{docs.map((link) => <li><a href={url(link.href)}>{link.label}</a></li>)}</ul>
+      <a class="callout-more" href={url("docs/")}>Browse the docs →</a>
+    </div>
+    <div class="learn-card">
+      <h2><Throwback name="pager" />For developers</h2>
+      <p>Make your own Rivet app with the crates ours are built on, or a plugin for Rivet Shell.</p>
+      <ul>{developers.map((link) => <li><a href={url(link.href)}>{link.label}</a></li>)}</ul>
     </div>
   </section>
 

@@ -2,7 +2,7 @@ import { releaseApps } from "./apps";
 import fallback from "./releases.fallback.json";
 import softcoreRepo from "./releases.softcore-repo.json";
 import { url } from "../paths";
-import { listReleases, releaseAnchor, selectReleases, type AppRelease, type RawRelease } from "./release-model";
+import { listReleases, newestFullAsset, releaseAnchor, selectReleases, type AppRelease, type RawRelease } from "./release-model";
 
 const APPS_API = "https://api.github.com/repos/rivetsoft/apps/releases?per_page=100";
 
@@ -103,3 +103,9 @@ export function releasesLink(slug?: string): string {
   const release = releaseFor(slug);
   return url(`releases/?app=${encodeURIComponent(slug)}`) + (release ? `#${releaseAnchor(release)}` : "");
 }
+
+/**
+ * Rivet Manager's AppImage from its newest full release, for the home page's Download button. The
+ * site is built every hour and on every release (deploy.yml), so the link follows new releases.
+ */
+export const managerDownload = newestFullAsset(catalog.all, "manager", "appimage");
