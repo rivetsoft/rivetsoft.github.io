@@ -31,9 +31,10 @@ interface Props {
   more?: string;
   hero: Pic;
   rows?: { pic: Pic; title: string; line: string; points: Point[] }[];
-  facts?: { title: string; lead: string; items: { icon: string; title: string; text: string }[] };
+  /** Without a title, the facts band is labelled for screen readers only, as the short pages' list of points. */
+  facts?: { title?: string; lead?: string; items: { icon: string; title?: string; text: string }[] };
   gallery?: { title: string; lead: string; items: { pic: Pic; name?: string; text?: string }[] };
-  download: { lead: string; links: { href: string; label: string }[]; small?: string };
+  download: { lead?: string; links: { href: string; label: string }[]; small?: string };
   /** Show the newest release's notes in a band of their own, above the download. */
   releaseNotes?: boolean;
   /** The mascot scene beside the downloads, as SVG text, and what it shows. An app with no scene
@@ -51,12 +52,13 @@ const status = statusFor(app, release);
 const folder = app.readme ? app.readme.replace(/\/README\.md$/, "") : "";
 const codeUrl = `${repoUrl}/tree/main/${folder}`;
 // The notes without the screenshot at their top: the page has its pictures.
+const icon = app.icon ?? app.homeIcon;
 const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\s*!\[[^\]]*\]\([^)]*\)\s*$/gm, "")) : "";
 ---
 
 <PageBand>
   <p class="app-kicker">
-    {app.icon && <img src={url(app.icon)} width="40" height="40" alt="" />}
+    {icon && <img src={url(icon)} width="40" height="40" alt="" />}
     {release && status !== "soon" ? (
       <a class="app-version" href={releasesLink(slug)}>Latest: {release.version}, {releaseWord(release)}, {release.dateLabel}</a>
     ) : (
@@ -108,14 +110,14 @@ const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\
 
 {
   facts && (
-    <section class="band app-modes" aria-labelledby="facts-title">
-      <h2 id="facts-title">{facts.title}</h2>
-      <p class="app-band-lead">{facts.lead}</p>
+    <section class="band app-modes" aria-labelledby={facts.title ? "facts-title" : undefined} aria-label={facts.title ? undefined : "What it does"}>
+      {facts.title && <h2 id="facts-title">{facts.title}</h2>}
+      {facts.lead && <p class="app-band-lead">{facts.lead}</p>}
       <ul class={`app-facts app-facts-${Math.min(facts.items.length, 4)}`}>
         {facts.items.map((fact) => (
           <li>
             <Throwback name={fact.icon} />
-            <h3>{fact.title}</h3>
+            {fact.title && <h3>{fact.title}</h3>}
             <p>{fact.text}</p>
           </li>
         ))}
@@ -158,7 +160,7 @@ const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\
 <section class="band band-apps app-download" id="download" aria-labelledby="download-title">
   <div class="app-download-copy">
     <h2 id="download-title">Get {app.name}.</h2>
-    <p class="app-band-lead">{download.lead}</p>
+    {download.lead && <p class="app-band-lead">{download.lead}</p>}
     <DownloadTabs slug={slug}>
       <ReleaseBlock slug={slug} />
     </DownloadTabs>
@@ -172,9 +174,11 @@ const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\
     art ? (
       <div class="app-download-rivet" role="img" aria-label={artLabel} set:html={art} />
     ) : (
-      <div class="app-download-icon">
-        <img src={url(app.icon)} width="256" height="256" alt="" />
-      </div>
+      icon && (
+        <div class="app-download-icon">
+          <img src={url(icon)} width="256" height="256" alt="" />
+        </div>
+      )
     )
   }
 </section>

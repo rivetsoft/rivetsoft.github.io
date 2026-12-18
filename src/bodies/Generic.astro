@@ -1,0 +1,30 @@
+---
+// The page of an app with no body of its own, built from its entry in src/data/apps.ts: its
+// screenshot in the band, its points as facts, and the download.
+import AppPage from "../components/AppPage.astro";
+import { appBySlug, repoUrl } from "../data/apps";
+import { shotPic } from "../data/pics";
+import { url } from "../paths";
+
+interface Props {
+  slug: string;
+}
+
+const app = appBySlug(Astro.props.slug);
+if (!app.cardShot || !app.cardAlt) throw new Error(`${app.name} needs a cardShot and cardAlt for its page`);
+const links = [
+  { href: url("docs/getting-started/install/"), label: "Install guide" },
+  { href: url(`docs/${app.slug}/`), label: "Docs" },
+  ...(app.readme ? [{ href: `${repoUrl}/blob/main/${app.readme.replace(/README\.md$/, "CHANGELOG.md")}`, label: "Changelog" }] : []),
+];
+---
+
+<AppPage
+  slug={app.slug}
+  hero={shotPic(app.cardShot, app.cardAlt)}
+  facts={app.points && { items: app.points.map((text) => ({ icon: "checkbox", text })) }}
+  download={{
+    lead: app.systemInstall ? undefined : "x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root.",
+    links,
+  }}
+/>

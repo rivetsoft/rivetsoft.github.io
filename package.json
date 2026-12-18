@@ -12,6 +12,7 @@
     "copy:sync": "node scripts/copy-sync.mjs",
     "copy:check": "node --experimental-strip-types --no-warnings scripts/copy-check.mjs",
     "test:visual": "node scripts/visual-check.mjs",
+    "test:layout": "node scripts/layout-check.mjs",
     "test:contrast": "node scripts/contrast-check.mjs",
     "brand:png": "node --experimental-strip-types scripts/brand-png.mjs"
   },

@@ -63,6 +63,10 @@ jobs:
         run: npm run test:visual
       - name: Contrast check
         run: npm run test:contrast
+      # Every page under the Apps and Desktop menus at a phone's width and a desktop's: no page wider
+      # than the window, no sections run together, no text at the window's edge.
+      - name: Layout check
+        run: npm run test:layout
       # The new shots and the diffs, with changed pixels in red, to see what moved.
       - name: Upload visual differences
         if: failure()

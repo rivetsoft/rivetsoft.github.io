@@ -2,8 +2,9 @@
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
 // with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
 // Burrow Bubble microsite, which Riveting's page belongs to), Resources (Docs, Developers, the docs'
-// section for making apps, Releases and Assets) and Blog. Coming soon apps are listed with a badge and no link, since they have no page yet.
-// Rivet Manager sits in a row of its own under the Apps columns. Without JavaScript, Apps, Desktop and Resources are plain links to their hubs' pages. On a
+// section for making apps, Releases and Assets) and Blog. Apps not released yet sit in a Coming soon row of
+// their own at the bottom of Apps, with no link unless they have a page elsewhere (Riveting's). Rivet Manager
+// sits in a row of its own under the Apps columns. Without JavaScript, Apps, Desktop and Resources are plain links to their hubs' pages. On a
 // phone, the menus open in place as sections of the Menu sheet.
 import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
 import { url } from "../paths";
@@ -17,14 +18,15 @@ interface Props {
 
 const { current = "" } = Astro.props;
 const groups = appCategories
-  .map((category) => ({ ...category, apps: apps.filter((app) => app.category === category.id) }))
+  .map((category) => ({ ...category, apps: apps.filter((app) => app.category === category.id && !app.comingSoon) }))
   .filter((group) => group.apps.length > 0);
+// In the order of the groups, then the apps that sit by Rivet Manager.
+const appsSoon = [...appCategories.flatMap((category) => apps.filter((app) => app.category === category.id && app.comingSoon)), ...apps.filter((app) => app.spotlight === "welcome" && app.comingSoon)];
 const welcome = appBySlug("manager");
 const shell = appBySlug("shell");
 const softcore = appBySlug("softcore");
 const greeter = appBySlug("greeter");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
-const welcomeSoon = apps.filter((app) => app.spotlight === "welcome" && app.comingSoon);
 // An app with a page of its own elsewhere (Riveting's, with Burrow Bubble) leaves Apps unmarked there.
 const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "apps";
 const inDesktop = ["shell", "softcore", "greeter", "plugins", "desktop"].includes(current);
@@ -54,24 +56,15 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
                 <ul>
                   {group.apps.map((app) => {
                     const icon = app.icon ?? app.homeIcon;
-                    const inner = (
-                      <>
-                        {icon ? <img src={url(icon)} width="32" height="32" alt="" /> : <span class="mega-blank" />}
-                        <span>
-                          <span class="mega-name">{app.name}</span>
-                          {app.comingSoon ? <span class="badge badge-soon mega-soon">Coming soon</span> : <span class="mega-line">{app.line}</span>}
-                        </span>
-                      </>
-                    );
                     return (
-                      <li title={app.comingSoon ? app.line : undefined}>
-                        {app.comingSoon && !app.page ? (
-                          <div class="mega-app is-soon">{inner}</div>
-                        ) : (
-                          <a class="mega-app" href={url(app.page ?? `${app.slug}/`)} aria-current={here(app.slug)}>
-                            {inner}
-                          </a>
-                        )}
+                      <li>
+                        <a class="mega-app" href={url(app.page ?? `${app.slug}/`)} aria-current={here(app.slug)}>
+                          {icon ? <img src={url(icon)} width="32" height="32" alt="" /> : <span class="mega-blank" />}
+                          <span>
+                            <span class="mega-name">{app.name}</span>
+                            <span class="mega-line">{app.line}</span>
+                          </span>
+                        </a>
                       </li>
                     );
                   })}
@@ -91,17 +84,36 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
             <a class="mega-btn" href={url("docs/getting-started/install/#get-started")}>Install</a>
             <a class="mega-more" href={url("manager/")} aria-current={here("manager")}>About Rivet Manager</a>
           </div>
-          {welcomeSoon.map((app) => (
-            <div class="mega-app is-soon mega-beside">
-              {app.icon && <img src={url(app.icon)} width="32" height="32" alt="" />}
-              <span>
-                <span class="mega-name">{app.name}</span>
-                <span class="badge badge-soon mega-soon">Coming soon</span>
-                <span class="mega-line">{app.line}</span>
-              </span>
-            </div>
-          ))}
         </section>
+        {
+          appsSoon.length > 0 && (
+            <section class="mega-soon-row" aria-labelledby="menu-soon">
+              <h2 class="mega-head" id="menu-soon">Coming soon</h2>
+              <ul>
+                {appsSoon.map((app) => {
+                  const icon = app.icon ?? app.homeIcon;
+                  const inner = (
+                    <>
+                      {icon ? <img src={url(icon)} width="32" height="32" alt="" /> : <span class="mega-blank" />}
+                      <span class="mega-name">{app.name}</span>
+                    </>
+                  );
+                  return (
+                    <li title={app.line}>
+                      {app.page ? (
+                        <a class="mega-app" href={url(app.page)} aria-current={here(app.slug)}>
+                          {inner}
+                        </a>
+                      ) : (
+                        <div class="mega-app is-soon">{inner}</div>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          )
+        }
         <p class="mega-foot">
           <a href={url("apps/")} aria-current={here("apps")}>View all Apps</a>
           <span class="mega-sep" aria-hidden="true">|</span>
@@ -733,10 +745,22 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
     line-height: 1.1;
   }
 
-  .mega-beside {
-    flex-basis: 100%;
-    padding: 0.6rem 0 0;
-    border-top: 2px dashed #24121b;
+  /* The apps not released yet, in one row under Rivet Manager's with one label for all of them:
+     the icon and name, one under the other on a phone and side by side on a wide screen. */
+  .mega-soon-row {
+    margin-top: 1.1rem;
+  }
+
+  @media (min-width: 960px) {
+    .mega-soon-row ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.1rem 1.1rem;
+    }
+  }
+
+  .mega-soon-row .mega-app {
+    align-items: center;
   }
 
   /* Rivet Manager's row is a yellow sticker under the app columns, the one place to install
