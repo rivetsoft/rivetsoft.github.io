@@ -127,7 +127,7 @@ const social = [
           <li><a rel="me" href={mastodonUrl}>Mastodon</a></li>
           <li><a href={xUrl}>X</a></li>
           <li><a href={youtubeUrl}>YouTube</a></li>
-          <li><a href="mailto:hello@rivetsoft.org">hello@rivetsoft.org</a></li>
+          <li><a class="rf-mail" href={url("privacy/#write-to-us")} data-u="olleh" data-d="gro.tfostevir">Email Us</a></li>
           <li><a href={`${repoUrl}/issues`}>Report a Bug</a></li>
           <li><a href={featureRequestUrl}>Request a Feature</a></li>
           <li><a href={url("docs/contributing/")}>Contributing</a></li>
@@ -145,6 +145,13 @@ const social = [
     </div>
   </div>
 </footer>
+
+<script>
+  const flip = (text = "") => [...text].reverse().join("");
+  for (const link of document.querySelectorAll<HTMLAnchorElement>("a.rf-mail")) {
+    link.href = ["mail", "to:"].join("") + flip(link.dataset.u) + "@" + flip(link.dataset.d);
+  }
+</script>
 
 <style>
   /* The footer sets its own type rather than taking the page's, so it reads the same below the
