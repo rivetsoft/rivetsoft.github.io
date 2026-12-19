@@ -28,6 +28,22 @@ export function breadcrumb(items: { name: string; url: string }[]) {
   };
 }
 
+/** Rivetsoft itself, with the accounts that are its own. */
+export const organization = {
+  "@type": "Organization",
+  "@id": `${siteRoot}#organization`,
+  name: "Rivetsoft",
+  url: siteRoot,
+  logo: `${siteRoot}rivet-mark.svg`,
+  sameAs: [
+    "https://github.com/rivetsoft",
+    "https://mastodon.social/@rivetsoft",
+    "https://bsky.app/profile/rivetsoft.org",
+    "https://www.youtube.com/@rivetsoft",
+    "https://x.com/rivetsoft",
+  ],
+};
+
 export function websiteAndPerson(description: string) {
   return [
     {
@@ -40,6 +56,7 @@ export function websiteAndPerson(description: string) {
       publisher: person,
     },
     person,
+    organization,
   ];
 }
 

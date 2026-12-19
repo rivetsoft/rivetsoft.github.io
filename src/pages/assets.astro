@@ -378,7 +378,7 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
         links.map((link) => (
           <li>
             <strong>{link.name}</strong>
-            <a href={link.url.startsWith("/") ? url(link.url.slice(1)) : link.url} rel={link.name === "Mastodon" ? "me" : undefined}>{link.label}</a>
+            <a href={link.url.startsWith("/") ? url(link.url.slice(1)) : link.url} rel={link.name === "Mastodon" || link.name === "Bluesky" ? "me" : undefined}>{link.label}</a>
           </li>
         ))
       }

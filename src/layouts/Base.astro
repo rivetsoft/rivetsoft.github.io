@@ -4,7 +4,7 @@ import Seo from "../components/Seo.astro";
 import SiteMenu from "../components/SiteMenu.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import { url } from "../paths";
-import { mastodonUrl, words } from "../data/apps";
+import { blueskyUrl, mastodonUrl, words } from "../data/apps";
 
 interface Props {
   title: string;
@@ -34,6 +34,7 @@ const documentTitle = current === "home" ? `Rivetsoft: ${words.home.headline.rep
     <link rel="apple-touch-icon" href={url("apple-touch-icon.png")} />
     <link rel="alternate" type="application/rss+xml" title="Rivetsoft blog" href={url("rss.xml")} />
     <link rel="me" href={mastodonUrl} />
+    <link rel="me" href={blueskyUrl} />
     <script
       is:inline
       defer
