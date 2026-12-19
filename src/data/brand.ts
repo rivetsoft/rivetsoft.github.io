@@ -178,6 +178,7 @@ export const rivetMixtapeFiles = [
 /** Where to find Rivetsoft. */
 export const links = [
   { name: "Mastodon", url: "https://mastodon.social/@rivetsoft", label: "@rivetsoft@mastodon.social" },
+  { name: "Bluesky", url: "https://bsky.app/profile/rivetsoft.org", label: "@rivetsoft.org" },
   { name: "GitHub", url: "https://github.com/rivetsoft", label: "github.com/rivetsoft" },
   { name: "YouTube", url: "https://www.youtube.com/@rivetsoft", label: "youtube.com/@rivetsoft" },
   { name: "X", url: "https://x.com/rivetsoft", label: "x.com/rivetsoft" },
