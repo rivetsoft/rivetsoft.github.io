@@ -133,7 +133,15 @@ const developers = [
   {/* The statement: why try Rivet, one button that downloads Rivet Manager's AppImage straight from
       GitHub, and a strip of everything it leads to. The sunburst sits behind it. */}
   <header class="hero home-statement">
+    {/* Preview only: ?bg=a, b or c picks one of the background options Aaron is choosing between. */}
+    <script is:inline>
+      (function () {
+        var bg = new URLSearchParams(window.location.search).get("bg");
+        if (bg === "a" || bg === "b" || bg === "c") document.documentElement.setAttribute("data-hero-bg", bg);
+      })();
+    </script>
     <div class="hero-plate" aria-hidden="true"></div>
+    <div class="statement-glow" aria-hidden="true"></div>
     <div class="statement-float" aria-hidden="true">
       {floaters.map((item) => (
         <img
@@ -142,7 +150,7 @@ const developers = [
           width="64"
           height="64"
           alt=""
-          style={`--x:${item.x}%;--y:${item.y}%;--px:${item.px ?? item.x}%;--py:${item.py ?? item.y}%;--s:${item.size};--dx:${item.dx}px;--dy:${item.dy}px;--t:${item.t}s;--d:${item.d}s;--r:${item.r}deg`}
+          style={`--x:${item.x}%;--y:${item.y}%;--px:${item.px ?? item.x}%;--py:${item.py ?? item.y}%;--s:${item.size};--dx:${item.dx}px;--dy:${item.dy}px;--t:${item.t}s;--d:${item.d}s;--r:${item.r}deg;--b:${item.size >= 70 ? 9 : item.size >= 56 ? 4 : 0}`}
         />
       ))}
     </div>
