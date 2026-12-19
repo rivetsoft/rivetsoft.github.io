@@ -44,7 +44,7 @@ const slots = [
   { x: 24, y: 8, size: 48, dx: 12, dy: 8, t: 22, d: -9, r: -5 },
   { x: 92, y: 10, size: 76, dx: -12, dy: 12, t: 20, d: -5, r: 6, phone: { px: 90, py: 7 } },
   { x: 90, y: 30, size: 58, dx: 10, dy: -12, t: 24, d: -13, r: -6 },
-  { x: 94, y: 50, size: 80, dx: -14, dy: 10, t: 22, d: -1, r: 5, phone: { px: 97, py: 38 } },
+  { x: 94, y: 50, size: 80, dx: -14, dy: 10, t: 22, d: -1, r: 5, phone: { px: 97, py: 63 } },
   { x: 84, y: 72, size: 62, dx: 12, dy: 12, t: 19, d: -8, r: -4 },
   { x: 93, y: 92, size: 54, dx: -10, dy: -12, t: 26, d: -17, r: 6, phone: { px: 88, py: 94 } },
   { x: 75, y: 8, size: 50, dx: -12, dy: 10, t: 21, d: -6, r: 4 },
@@ -59,6 +59,7 @@ const floaters = slots.map((slot, i) => ({
   py: slot.phone?.py,
   phone: Boolean(slot.phone),
   icon: strip[i % strip.length].icon,
+  blur: slot.size >= 70 ? 9 : slot.size >= 56 ? 4 : 0,
 }));
 const install = url("docs/getting-started/install/#get-started");
 const calloutSizes = shotSizes.pair;
@@ -131,16 +132,9 @@ const developers = [
 >
   <div class="home-grid">
   {/* The statement: why try Rivet, one button that downloads Rivet Manager's AppImage straight from
-      GitHub, and a strip of everything it leads to. The sunburst sits behind it. */}
+      GitHub, and a strip of everything it leads to. The apps float behind it at different depths:
+      the big ones near and out of focus, the small ones far and sharp. */}
   <header class="hero home-statement">
-    {/* Preview only: ?bg=a, b or c picks one of the background options Aaron is choosing between. */}
-    <script is:inline>
-      (function () {
-        var bg = new URLSearchParams(window.location.search).get("bg");
-        if (bg === "a" || bg === "b" || bg === "c") document.documentElement.setAttribute("data-hero-bg", bg);
-      })();
-    </script>
-    <div class="hero-plate" aria-hidden="true"></div>
     <div class="statement-glow" aria-hidden="true"></div>
     <div class="statement-float" aria-hidden="true">
       {floaters.map((item) => (
@@ -150,7 +144,7 @@ const developers = [
           width="64"
           height="64"
           alt=""
-          style={`--x:${item.x}%;--y:${item.y}%;--px:${item.px ?? item.x}%;--py:${item.py ?? item.y}%;--s:${item.size};--dx:${item.dx}px;--dy:${item.dy}px;--t:${item.t}s;--d:${item.d}s;--r:${item.r}deg;--b:${item.size >= 70 ? 9 : item.size >= 56 ? 4 : 0}`}
+          style={`--x:${item.x}%;--y:${item.y}%;--px:${item.px ?? item.x}%;--py:${item.py ?? item.y}%;--s:${item.size};--dx:${item.dx}px;--dy:${item.dy}px;--t:${item.t}s;--d:${item.d}s;--r:${item.r}deg;--b:${item.blur}px;--k:${item.blur ? 1.35 : 0.7};--o:${item.blur ? 0.62 - item.blur * 0.02 : 0.4}`}
         />
       ))}
     </div>

@@ -4078,15 +4078,17 @@ picture {
   text-align: center;
   padding: 3rem var(--frame) 3.5rem;
 }
-.home-statement > *:not(.hero-plate):not(.statement-float):not(.statement-glow):not(script) {
+.home-statement > *:not(.statement-float):not(.statement-glow) {
   position: relative;
   z-index: 1;
 }
-/* Here the rays run all the way down and stop at the hero's bottom edge, fading only at the sides. */
-.home-statement .hero-plate {
-  --burst-at: 50% 46%;
-  --burst-fade: radial-gradient(circle at var(--burst-at), #000 0, transparent 80%),
-    linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+/* A dim pool of light in the middle, under the icons. */
+.statement-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(48% 52% at 50% 44%, rgba(213, 63, 140, 0.16), transparent 72%);
 }
 .statement-pill {
   display: inline-flex;
@@ -4177,20 +4179,13 @@ picture {
   position: absolute;
   left: var(--x);
   top: var(--y);
-  width: calc(var(--s) * 1px);
+  width: calc(var(--s) * var(--k) * 1px);
   height: auto;
   border: 0;
   background: transparent;
-  opacity: 0.16;
+  opacity: var(--o);
+  filter: blur(var(--b)) saturate(1.1);
   transform: translate(-50%, -50%) rotate(var(--r));
-}
-:root[data-theme="dark"] .statement-float img {
-  opacity: 0.13;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .statement-float img {
-    opacity: 0.13;
-  }
 }
 @keyframes statement-drift {
   from {
@@ -4209,7 +4204,8 @@ picture {
   .statement-float img {
     left: var(--px);
     top: var(--py);
-    width: 40px;
+    width: 48px;
+    filter: blur(calc(var(--b) / 3)) saturate(1.1);
   }
   .statement-float img:not(.on-phone) {
     display: none;
@@ -4478,70 +4474,5 @@ picture {
   }
   .recolor-toggle {
     display: none;
-  }
-}
-
-/* Background options for the hero, picked with ?bg=a, b or c while Aaron chooses. */
-.statement-glow {
-  display: none;
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-}
-
-/* A: no rays; a soft glow in the site's colors, with the faint icons over it. */
-[data-hero-bg="a"] .home-statement .hero-plate,
-[data-hero-bg="b"] .home-statement .statement-float,
-[data-hero-bg="c"] .home-statement .hero-plate {
-  display: none;
-}
-[data-hero-bg="a"] .statement-glow {
-  display: block;
-  background:
-    radial-gradient(42% 46% at 50% 38%, rgba(213, 63, 140, 0.28), transparent 70%),
-    radial-gradient(30% 36% at 22% 72%, rgba(64, 163, 202, 0.22), transparent 70%),
-    radial-gradient(30% 36% at 78% 70%, rgba(62, 207, 154, 0.2), transparent 70%),
-    radial-gradient(26% 30% at 70% 18%, rgba(255, 242, 112, 0.22), transparent 70%);
-  filter: blur(24px);
-}
-:root[data-theme="dark"][data-hero-bg="a"] .statement-glow {
-  opacity: 0.85;
-}
-
-/* B: the rays, fewer and wider, faint, fading out from the middle. No icons. */
-[data-hero-bg="b"] .home-statement .hero-plate {
-  opacity: 0.1;
-  --burst-at: 50% 44%;
-  background: repeating-conic-gradient(from 6deg at var(--burst-at), var(--plate-rivet) 0 14deg, transparent 14deg 40deg);
-  --burst-fade: radial-gradient(circle at var(--burst-at), #000 0, rgba(0, 0, 0, 0.6) 22%, transparent 62%);
-}
-:root[data-theme="dark"][data-hero-bg="b"] .home-statement .hero-plate {
-  opacity: 0.38;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"])[data-hero-bg="b"] .home-statement .hero-plate {
-    opacity: 0.38;
-  }
-}
-
-/* C: depth of field. The icons sit at different distances: the big ones close and out of focus,
-   the small ones far away and sharp, over a dim pool of light in the middle. */
-[data-hero-bg="c"] .statement-glow {
-  display: block;
-  background: radial-gradient(48% 52% at 50% 44%, rgba(213, 63, 140, 0.16), transparent 72%);
-}
-:root[data-hero-bg="c"] .statement-float img {
-  width: calc(var(--s) * 1.35px);
-  opacity: calc(0.62 - var(--b) * 0.02);
-  filter: blur(calc(var(--b) * 1px)) saturate(1.1);
-}
-:root[data-hero-bg="c"] .statement-float img[style*="--b:0"] {
-  width: calc(var(--s) * 0.7px);
-  opacity: 0.4;
-}
-@media (max-width: 799px) {
-  :root[data-hero-bg="c"] .statement-float img {
-    width: 48px;
   }
 }
