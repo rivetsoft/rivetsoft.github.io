@@ -22,7 +22,7 @@ const base = `http://127.0.0.1:${server.address().port}/`;
 
 // The pages the Apps and Desktop menus link to, on this site.
 const home = readFileSync(join(dist, "index.html"), "utf8");
-const paths = new Set(["apps/", "desktop/"]);
+const paths = new Set(["", "apps/", "desktop/"]);
 for (const id of ["menu-apps", "menu-desktop"]) {
   const start = home.indexOf(`id="${id}"`);
   if (start < 0) throw new Error(`No #${id} in the home page's menu`);
@@ -59,7 +59,9 @@ for (const width of [390, 1440]) {
       for (let i = 1; i < sections.length; i++) {
         const above = sections[i - 1].getBoundingClientRect();
         const below = sections[i].getBoundingClientRect();
-        if (below.top < above.bottom - 2) problems.push(`${name(sections[i])} runs ${Math.round(above.bottom - below.top)}px into ${name(sections[i - 1])}`);
+        // A band pulled up on purpose, under its own wave, is drawn over the one above.
+        const pulled = parseFloat(getComputedStyle(sections[i]).marginTop) < 0;
+        if (!pulled && below.top < above.bottom - 2) problems.push(`${name(sections[i])} runs ${Math.round(above.bottom - below.top)}px into ${name(sections[i - 1])}`);
       }
       // Inside a band, its parts side by side or one under the other, never on top of each other.
       for (const band of main.querySelectorAll(".band, .band-page")) {
@@ -75,9 +77,48 @@ for (const width of [390, 1440]) {
           }
         }
       }
+      // A wave painted over a card: its edge or its hard shadow under a wave's fill. The waves don't
+      // take the pointer, so let their filled shapes take it for a moment and ask what's on top.
+      const waves = [...main.querySelectorAll("svg[class*='wave']")];
+      const hold = waves.map((svg) => [svg, svg.style.pointerEvents]);
+      for (const svg of waves) {
+        svg.style.pointerEvents = "none";
+        for (const shape of svg.querySelectorAll("path")) shape.style.pointerEvents = "visibleFill";
+      }
+      for (const el of main.querySelectorAll("*")) {
+        const s = getComputedStyle(el);
+        if (s.boxShadow === "none" || s.boxShadow.includes("inset") || !shown(el)) continue;
+        const box = el.getBoundingClientRect();
+        if (box.width < 40 || box.height < 24) continue;
+        const [dx = 0, dy = 0] = (s.boxShadow.match(/-?[\d.]+px/g) ?? []).map(parseFloat);
+        const left = box.left + Math.max(dx, 0);
+        const bottom = box.bottom + window.scrollY;
+        window.scrollTo({ top: Math.max(0, bottom - innerHeight / 2), behavior: "instant" });
+        const y0 = bottom - window.scrollY;
+        for (let k = 1; k < 12; k++) {
+          const x = left + ((box.width - Math.max(dx, 0)) * k) / 12;
+          const hit = [y0 - 2, y0 + Math.max(dy, 0) - 1].some((y) => {
+            const top = document.elementFromPoint(x, y);
+            return top && top.closest("svg[class*='wave']") && !el.contains(top);
+          });
+          if (hit) {
+            problems.push(`a wave covers the bottom of ${name(el)}`);
+            break;
+          }
+        }
+      }
+      window.scrollTo({ top: 0, behavior: "instant" });
+      for (const [svg, was] of hold) {
+        svg.style.pointerEvents = was;
+        for (const shape of svg.querySelectorAll("path")) shape.style.pointerEvents = "";
+      }
       // Text that starts at the window's edge.
       for (const el of main.querySelectorAll("h1, h2, h3, p, li")) {
         if (!shown(el) || el.closest("[aria-hidden='true'], nav, .hub-nav")) continue;
+        // A row that scrolls sideways runs off the edge on purpose.
+        let row = el.parentElement;
+        while (row && row !== main && !/auto|scroll/.test(getComputedStyle(row).overflowX)) row = row.parentElement;
+        if (row && row !== main) continue;
         const r = el.getBoundingClientRect();
         if (r.left < 8 || r.right > vw - 8) problems.push(`${name(el)} "${el.textContent.trim().slice(0, 30)}" touches the window's edge`);
       }
@@ -95,4 +136,4 @@ if (failures.length) {
   console.error(`\n${failures.length} layout problem(s).`);
   process.exit(1);
 }
-console.log(`Layout check passed: ${paths.size} pages at 390px and 1440px.`);
+console.log(`Layout check passed: ${paths.size} pages (the home page among them) at 390px and 1440px.`);
