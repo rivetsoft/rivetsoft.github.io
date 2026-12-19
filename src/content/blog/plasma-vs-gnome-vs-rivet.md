@@ -38,7 +38,7 @@ This is the biggest difference between the three, and the one you'll notice in t
 
 **GNOME** is built around the Activities overview. Press the Super key and every window on the workspace shows as a live thumbnail, with the dash of apps and a search box you can start typing into ([GNOME Help](https://help.gnome.org/users/gnome-help/stable/shell-introduction.html.en)). Workspaces come as you need them ([gnome.org](https://www.gnome.org/)). Windows float and snap to halves of the screen. Extensions go further: [PaperWM](https://extensions.gnome.org/extension/6099/paperwm/) brings scrolling columns to GNOME, though its newest approved version on extensions.gnome.org lists GNOME 45 to 50 as we write this, not 51.
 
-**Softcore** puts each workspace's windows in columns on a strip that runs off both sides of the screen, and you scroll through them. A new window never shrinks the others; it adds a column. Columns can hold several windows or show them as tabs, a workspace can scroll up and down instead, and any window can float. If the strip isn't for you, any workspace, display or the whole desktop can float its windows like Plasma or GNOME, with snapping to halves and quarters. An overview draws every workspace at half size for when you lose track of them all. If you know [niri](https://github.com/YaLTeR/niri), Softcore works the same way and takes the same actions; it's written from scratch.
+**Softcore** puts each workspace's windows in columns on a strip that runs off both sides of the screen, and you scroll through them. A new window never shrinks the others; it adds a column. Columns can hold several windows or show them as tabs, a workspace can scroll up and down instead, and any window can float. If the strip isn't for you, any workspace, display or the whole desktop can float its windows like Plasma or GNOME, with snapping to halves and quarters. An overview draws every workspace at half size for when you lose track of them all. If you know [niri](https://github.com/YaLTeR/niri), Softcore will be familiar: the same idea of columns on a strip, and many actions with the same names. It's written from scratch.
 
 ![The Softcore overview, with two workspaces of Rivet apps drawn at half size over the wallpaper](../../assets/softcore/overview.jpg)
 
@@ -50,7 +50,7 @@ This is the biggest difference between the three, and the one you'll notice in t
 
 **GNOME** keeps it simpler: a light or dark style and, since GNOME 47, an accent color picked from a set in the Appearance settings, which the system and apps use ([GNOME 47](https://release.gnome.org/47/)).
 
-**Rivet** goes all in on the wallpaper. Pick one in Rivet Shell's Settings and it runs [matugen](https://github.com/InioX/matugen) on it: the panels, the dock, Softcore's borders and every open Rivet app change colors on the spot, with no restart. Qt apps can follow too, through qt6ct. If you'd rather not, there are built-in palettes (Nord, Dracula, Gruvbox, Catppuccin and more) or a plain light or dark style with an accent. Every part comes in two styles: Modern, and Retro, with outlines and hard shadows.
+**Rivet** goes all in on the wallpaper. Pick one in Rivet Shell's Settings and, with [matugen](https://github.com/InioX/matugen) installed (Rivet Mixtape has it), it runs on the new wallpaper: the panels, the dock, Softcore's borders and every open Rivet app change colors on the spot, with no restart. Qt apps can follow too, through qt6ct. If you'd rather not, there are built-in palettes (Nord, Dracula, Gruvbox, Catppuccin and more) or a plain light or dark style with an accent. Every part comes in three styles: Modern; Retro, with outlines and hard shadows; and Glass, which shows what's behind it, blurred.
 
 ![Rivet Shell's Settings on the Appearance page, with a preview of the colors and a choice between the Modern and Retro styles](../../assets/shell/settings-appearance.jpg)
 
@@ -62,7 +62,7 @@ This is the biggest difference between the three, and the one you'll notice in t
 
 **Rivet** has a set of its own, written in Rust with egui, and made to look and work alike: the same colors, fonts, menus, Preferences layout and keyboard shortcuts everywhere. Stable today: [Rivet Files](/files/), [Rivet Edit](/edit/), [Rivet Terminal](/terminal/), [Rivet Notes](/notes/), [Rivet Reader](/reader/), [Rivet Greeter](/greeter/), [Rivet Manager](/manager/) and [rivetctl](/rivetctl/). Alpha: [Rivet FTP](/ftp/), [Rivet Snip](/snip/), [Rivet Vice](/vice/), [Rivet Calendar](/calendar/), [Rivet Color](/color/), [Rivet Long Shot](/longshot/), [Rivet Cinema](/cinema/) and [Rivet Fetch](/fetch/). A few more, like Rivet Mail, Rivet Contacts and Rivet Bookmarks, are built but held back from release.
 
-There are far fewer of them than either of the others has. There's no web browser, office suite or app store of ours (Rivet Mixtape ships Firefox and CachyOS's packages for those), Rivet FTP doesn't speak FTP or FTPS yet, and you'll still use plenty of apps that aren't Rivet's.
+There are far fewer of them than either of the others has. There's no web browser, office suite or app store of ours (Rivet Mixtape ships Firefox, and an installed one has CachyOS's package installer for the rest), Rivet FTP doesn't speak FTP or FTPS yet, and you'll still use plenty of apps that aren't Rivet's.
 
 **You don't have to pick.** Each Rivet app is released on its own and runs on Plasma or GNOME too. There they keep Rivet's look rather than turning into a KDE or GNOME app, and if something like matugen writes your wallpaper's colors, they follow those.
 
@@ -94,7 +94,7 @@ There are far fewer of them than either of the others has. There's no web browse
 
 ## Resource use
 
-We haven't measured the three side by side under the same conditions, so there are no numbers here. When we do, the method will be in the post. What each says about itself: Plasma 6.8 loads faster and uses less memory than before ([6.8](https://kde.org/announcements/plasma/6/6.8.0/)), GNOME 51 reworked how frames are scheduled so animations stay smooth under load ([GNOME 51](https://release.gnome.org/51/)), and Rivet Shell is drawn in software and redraws only when something on screen changes, so it uses no CPU or GPU while nothing does ([Rivet Shell](/shell/)).
+We haven't measured the three side by side under the same conditions, so there are no numbers here. When we do, the method will be in the post. What each says about itself: Plasma 6.8 loads faster and uses less memory than before ([6.8](https://kde.org/announcements/plasma/6/6.8.0/)), GNOME 51 reworked how frames are scheduled so animations stay smooth under load ([GNOME 51](https://release.gnome.org/51/)), and Rivet Shell is drawn in software and redraws only when something on screen changes, so it sits nearly idle while nothing does ([Rivet Shell](/shell/)).
 
 ## Who each one is for
 
