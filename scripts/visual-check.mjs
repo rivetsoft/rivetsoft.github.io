@@ -59,6 +59,10 @@ for (const width of [1440, 390]) {
     await page.evaluate(async () => {
       document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-in", "in", "visible"));
       document.querySelectorAll("img").forEach((img) => (img.loading = "eager"));
+      // decode() gives up on a picture whose download hasn't started (one in a row that scrolls
+      // sideways, still lazy when the page scrolled past it), so wait for it to load first.
+      const loaded = (img) => img.complete || new Promise((done) => { img.addEventListener("load", done, { once: true }); img.addEventListener("error", done, { once: true }); setTimeout(done, 5000); });
+      await Promise.all([...document.images].map(loaded));
       await Promise.all([...document.images].map((img) => img.decode().catch(() => {})));
       document.querySelectorAll("body *").forEach((el) => {
         const position = getComputedStyle(el).position;
