@@ -33,6 +33,33 @@ const strip = [
 // The middle of the color ring fades through the apps' icons, Rivet Shell first: the one shown
 // without motion.
 const hubIcons = ["rivet-shell.svg", ...outApps.map((app) => (app.icon ?? app.homeIcon)!)];
+// The hero's background: the same icons, faint, drifting slowly around the edges and never across
+// the middle where the words are. A phone shows the ones marked for it, still.
+const slots = [
+  { x: 6, y: 12, size: 72, dx: 14, dy: 10, t: 19, d: -3, r: -6, phone: { px: 7, py: 4 } },
+  { x: 9, y: 36, size: 56, dx: -10, dy: 14, t: 23, d: -11, r: 5 },
+  { x: 5, y: 56, size: 84, dx: 12, dy: -12, t: 21, d: -7, r: 4, phone: { px: 3, py: 66 } },
+  { x: 15, y: 78, size: 60, dx: -14, dy: -8, t: 25, d: -15, r: -4 },
+  { x: 7, y: 93, size: 52, dx: 10, dy: -10, t: 18, d: -2, r: 7, phone: { px: 10, py: 95 } },
+  { x: 24, y: 8, size: 48, dx: 12, dy: 8, t: 22, d: -9, r: -5 },
+  { x: 92, y: 10, size: 76, dx: -12, dy: 12, t: 20, d: -5, r: 6, phone: { px: 90, py: 7 } },
+  { x: 90, y: 30, size: 58, dx: 10, dy: -12, t: 24, d: -13, r: -6 },
+  { x: 94, y: 50, size: 80, dx: -14, dy: 10, t: 22, d: -1, r: 5, phone: { px: 97, py: 38 } },
+  { x: 84, y: 72, size: 62, dx: 12, dy: 12, t: 19, d: -8, r: -4 },
+  { x: 93, y: 92, size: 54, dx: -10, dy: -12, t: 26, d: -17, r: 6, phone: { px: 88, py: 94 } },
+  { x: 75, y: 8, size: 50, dx: -12, dy: 10, t: 21, d: -6, r: 4 },
+  { x: 30, y: 95, size: 50, dx: 12, dy: -8, t: 23, d: -12, r: -5 },
+  { x: 70, y: 95, size: 56, dx: -10, dy: -10, t: 20, d: -4, r: 5 },
+  { x: 21, y: 66, size: 44, dx: 10, dy: 10, t: 27, d: -14, r: -7 },
+  { x: 80, y: 66, size: 46, dx: -10, dy: 12, t: 25, d: -10, r: 6 },
+];
+const floaters = slots.map((slot, i) => ({
+  ...slot,
+  px: slot.phone?.px,
+  py: slot.phone?.py,
+  phone: Boolean(slot.phone),
+  icon: strip[i % strip.length].icon,
+}));
 const install = url("docs/getting-started/install/#get-started");
 const calloutSizes = shotSizes.pair;
 const callouts = [
@@ -107,6 +134,18 @@ const developers = [
       GitHub, and a strip of everything it leads to. The sunburst sits behind it. */}
   <header class="hero home-statement">
     <div class="hero-plate" aria-hidden="true"></div>
+    <div class="statement-float" aria-hidden="true">
+      {floaters.map((item) => (
+        <img
+          class={item.phone ? "on-phone" : undefined}
+          src={url(item.icon)}
+          width="64"
+          height="64"
+          alt=""
+          style={`--x:${item.x}%;--y:${item.y}%;--px:${item.px ?? item.x}%;--py:${item.py ?? item.y}%;--s:${item.size};--dx:${item.dx}px;--dy:${item.dy}px;--t:${item.t}s;--d:${item.d}s;--r:${item.r}deg`}
+        />
+      ))}
+    </div>
     {
       managerDownload && (
         <a class="statement-pill" href={releasesLink("manager")}>
@@ -132,11 +171,6 @@ const developers = [
         <p class="notice">GitHub was unreachable when this page was built. Versions below are the last saved release info.</p>
       )
     }
-    <ul class="statement-strip">
-      {strip.map((item) => (
-        <li><img src={url(item.icon)} width="44" height="44" alt={item.name} title={item.name} loading="lazy" /></li>
-      ))}
-    </ul>
   </header>
 
   {/* The four parts of Rivet, each with its own headline from the rest of the site. */}

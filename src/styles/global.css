@@ -4069,8 +4069,8 @@ picture {
   }
 }
 
-/* The home page's statement: centered over the sunburst, one download, and the strip of everything
-   it leads to. It reads the same on light and dark; only the text colors change. */
+/* The home page's statement: centered over the sunburst and the faint drifting app icons, with one
+   download. It reads the same on light and dark; only the text colors change. */
 .home-statement {
   display: flex;
   flex-direction: column;
@@ -4078,12 +4078,15 @@ picture {
   text-align: center;
   padding: 3rem var(--frame) 3.5rem;
 }
-.home-statement > *:not(.hero-plate) {
+.home-statement > *:not(.hero-plate):not(.statement-float) {
   position: relative;
   z-index: 1;
 }
+/* Here the rays run all the way down and stop at the hero's bottom edge, fading only at the sides. */
 .home-statement .hero-plate {
   --burst-at: 50% 46%;
+  --burst-fade: radial-gradient(circle at var(--burst-at), #000 0, transparent 80%),
+    linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
 }
 .statement-pill {
   display: inline-flex;
@@ -4094,7 +4097,7 @@ picture {
   border: 2px solid #24121b;
   border-radius: 999px;
   box-shadow: 3px 3px 0 var(--shadow-hard);
-  background: #fff270;
+  background: var(--rivet-quaternary);
   color: #24121b;
   font-family: "Space Mono", ui-monospace, monospace;
   font-size: 0.8rem;
@@ -4163,30 +4166,53 @@ picture {
   color: var(--pink-text);
   font-weight: 700;
 }
-.statement-strip {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.9rem 1.1rem;
-  max-width: 76rem;
-  margin: 2.8rem 0 0;
-  padding: 0;
+.statement-float {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
 }
-.statement-strip img {
-  display: block;
-  width: 44px;
-  height: 44px;
+.statement-float img {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: calc(var(--s) * 1px);
+  height: auto;
   border: 0;
   background: transparent;
+  opacity: 0.16;
+  transform: translate(-50%, -50%) rotate(var(--r));
 }
-@media (max-width: 560px) {
-  .statement-strip {
-    gap: 0.6rem 0.7rem;
+:root[data-theme="dark"] .statement-float img {
+  opacity: 0.13;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .statement-float img {
+    opacity: 0.13;
   }
-  .statement-strip img {
-    width: 34px;
-    height: 34px;
+}
+@keyframes statement-drift {
+  from {
+    transform: translate(-50%, -50%) rotate(var(--r));
+  }
+  to {
+    transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) rotate(calc(var(--r) * -1));
+  }
+}
+@media (min-width: 800px) and (prefers-reduced-motion: no-preference) {
+  .statement-float img {
+    animation: statement-drift calc(var(--t) * 1s) ease-in-out var(--d) infinite alternate;
+  }
+}
+@media (max-width: 799px) {
+  .statement-float img {
+    left: var(--px);
+    top: var(--py);
+    width: 40px;
+  }
+  .statement-float img:not(.on-phone) {
+    display: none;
   }
 }
 
