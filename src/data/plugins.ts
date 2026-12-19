@@ -1,6 +1,7 @@
 import { repoUrl } from "./apps";
 import fallback from "./plugins.fallback.json";
-import { readPluginConf, releaseVersion, selectPlugins, type PluginEntry } from "./plugin-model";
+import saved from "./plugins.official.json";
+import { readPluginConf, readRevoked, selectPlugins, type PluginEntry } from "./plugin-model";
 
 const REGISTRY = "https://raw.githubusercontent.com/rivetsoft/plugins/main/shell/registry.json";
 
@@ -23,14 +24,10 @@ const official = (id: string, name: string, description: string): PluginEntry =>
   official: true,
 });
 
-/** The official plugins as of the last time this file was edited: used when GitHub can't be read. */
-const savedOfficial: PluginEntry[] = [
-  official("disk", "Disk Space", "Free space on your disk; click for every disk, and open one"),
-  official("edit", "Edit", "Your five most recent folders on the panel and in the launcher (@edit)"),
-  official("color", "Color", "Pick a color from the screen; recent colors on the panel and in the launcher (@color)"),
-  official("ftp", "FTP", "Your saved connections on the panel and in the launcher (@ftp)"),
-  official("notes", "Notes", "Open todos and latest notes on the panel; find or make notes in the launcher (@notes)"),
-];
+/** The official plugins as of the last time plugins.official.json was edited: used when GitHub can't be read. */
+const savedOfficial: PluginEntry[] = saved
+  .map(({ id, name, description }) => official(id, name, description))
+  .sort((a, b) => a.name.localeCompare(b.name));
 
 function githubHeaders(): Record<string, string> {
   const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env;
@@ -73,22 +70,16 @@ export const officialPlugins: PluginEntry[] = await (async () => {
 export const sharedPlugins: PluginEntry[] = await (async () => {
   const taken = new Set(officialPlugins.map((plugin) => plugin.id));
   try {
-    const response = await fetch(registryUrl(), { signal: AbortSignal.timeout(20_000) });
+    const registry = registryUrl();
+    const response = await fetch(registry, { signal: AbortSignal.timeout(20_000) });
     if (!response.ok) throw new Error(`plugin list HTTP ${response.status}`);
-    const listed = selectPlugins(await response.json()).filter((plugin) => !taken.has(plugin.id));
-    // Each author's release file says which version is current.
-    const versions = await Promise.all(
-      listed.map(async (plugin) => {
-        try {
-          const release = await fetch(plugin.release ?? "", { signal: AbortSignal.timeout(20_000) });
-          return release.ok ? releaseVersion(await release.json()) : undefined;
-        } catch {
-          return undefined;
-        }
-      }),
-    );
-    const live = listed.flatMap((plugin, index) => (versions[index] ? [{ ...plugin, version: versions[index] }] : []));
-    console.log(`[plugins] registry: ${live.length} shared`);
+    const list = await response.json();
+    // revoked.json sits beside registry.json; with none there, nothing is revoked.
+    const revokedResponse = await fetch(new URL("revoked.json", registry), { signal: AbortSignal.timeout(20_000) });
+    if (!revokedResponse.ok && revokedResponse.status !== 404) throw new Error(`revoked list HTTP ${revokedResponse.status}`);
+    const revoked = revokedResponse.ok ? readRevoked(await revokedResponse.json()) : [];
+    const live = selectPlugins(list, revoked).filter((plugin) => !taken.has(plugin.id));
+    console.log(`[plugins] registry: ${live.length} shared, ${revoked.length} revoked`);
     return live;
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
