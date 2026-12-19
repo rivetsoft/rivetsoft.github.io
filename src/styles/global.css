@@ -4078,15 +4078,17 @@ picture {
   text-align: center;
   padding: 3rem var(--frame) 3.5rem;
 }
-.home-statement > *:not(.hero-plate):not(.statement-float) {
+.home-statement > *:not(.statement-float):not(.statement-glow) {
   position: relative;
   z-index: 1;
 }
-/* Here the rays run all the way down and stop at the hero's bottom edge, fading only at the sides. */
-.home-statement .hero-plate {
-  --burst-at: 50% 46%;
-  --burst-fade: radial-gradient(circle at var(--burst-at), #000 0, transparent 80%),
-    linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+/* A dim pool of light in the middle, under the icons. */
+.statement-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(48% 52% at 50% 44%, rgba(213, 63, 140, 0.16), transparent 72%);
 }
 .statement-pill {
   display: inline-flex;
@@ -4177,20 +4179,13 @@ picture {
   position: absolute;
   left: var(--x);
   top: var(--y);
-  width: calc(var(--s) * 1px);
+  width: calc(var(--s) * var(--k) * 1px);
   height: auto;
   border: 0;
   background: transparent;
-  opacity: 0.16;
+  opacity: var(--o);
+  filter: blur(var(--b)) saturate(1.1);
   transform: translate(-50%, -50%) rotate(var(--r));
-}
-:root[data-theme="dark"] .statement-float img {
-  opacity: 0.13;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .statement-float img {
-    opacity: 0.13;
-  }
 }
 @keyframes statement-drift {
   from {
@@ -4209,7 +4204,8 @@ picture {
   .statement-float img {
     left: var(--px);
     top: var(--py);
-    width: 40px;
+    width: 48px;
+    filter: blur(calc(var(--b) / 3)) saturate(1.1);
   }
   .statement-float img:not(.on-phone) {
     display: none;
