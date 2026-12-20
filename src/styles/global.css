@@ -4116,13 +4116,10 @@ picture {
   font-size: clamp(2.6rem, 6.4vw, 5.6rem);
   line-height: 1;
 }
+/* The second line starts with a capital, so it is always a line of its own. */
 .home-statement h1 span {
+  display: block;
   color: var(--pink-text);
-}
-@media (min-width: 800px) {
-  .home-statement h1 span {
-    display: block;
-  }
 }
 .statement-lede {
   max-width: 44rem;
