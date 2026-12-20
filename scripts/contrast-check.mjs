@@ -41,7 +41,9 @@ function pages(dir) {
 // Pages that only send you on elsewhere (a meta refresh) have nothing of their own to measure.
 const paths = pages(dist).filter((path) => !path.startsWith("_") && (!only.length || only.some((prefix) => path.startsWith(prefix)))).sort();
 
-const browser = await chromium.launch();
+// The pages load Umami's script from analytics.rivetsoft.org. When that server stops answering, every
+// page's load event waits for it and each goto times out, so the checks never ask for it.
+const browser = await chromium.launch({ args: ["--host-resolver-rules=MAP analytics.rivetsoft.org ~NOTFOUND"] });
 const failures = new Map();
 
 // Pink: a hue between magenta and red, with some color in it.
