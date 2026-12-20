@@ -239,7 +239,6 @@ const get = managerDownload
     <a href={url("blog/")} aria-current={here("blog")}>Blog</a>
     </div>
     <div class="nav-end">
-    <a class="get get-nav" href={get.href} download={get.download}>Download</a>
     <a class="repo" href={repoUrl} aria-label="GitHub repository" title="GitHub repository">
       <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true">
         <path
@@ -265,6 +264,7 @@ const get = managerDownload
         </g>
       </svg>
     </button>
+    <a class="get get-nav" href={get.href} download={get.download}>Download</a>
     </div>
   </nav>
 </div>
@@ -620,7 +620,7 @@ const get = managerDownload
 
   /* Download: the site's primary button, small enough for the header, with the same press: on hover
      it moves into its shadow, and further when clicked. It sits in the bar beside Menu on a narrow
-     screen, and at the header's right, apart from GitHub and the theme, on a wide one. */
+     screen, and at the header's far right, apart from GitHub and the theme, on a wide one. */
   .get {
     display: inline-flex;
     align-items: center;
@@ -1036,9 +1036,9 @@ const get = managerDownload
       gap: 0.25rem;
     }
 
-    /* Download stands apart from GitHub and the theme, which are a pair. */
+    /* Download stands apart from GitHub and the theme, which are a pair, at the far right. */
     .nav-end .get {
-      margin-right: 1rem;
+      margin-left: 1rem;
     }
 
     .get-nav {
