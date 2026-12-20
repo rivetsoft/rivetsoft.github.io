@@ -63,6 +63,12 @@ npm run test:visual -- --update
 
 The shots are kept at a quarter of their width, so text antialiasing doesn't count. Versions and dates are covered, so a new release doesn't fail it. A new app or a longer blurb does fail it, and that's a meant change: update the baselines. The baselines are made with Playwright's Chromium on Linux. Other systems draw fonts a little differently, so CI doesn't run this check.
 
+### Previews
+
+A pull request from a branch of this repository gets a preview at `https://PR.preview.rivetsoft.org/` (pull request 42 is `42.preview.rivetsoft.org`), and GitHub Actions comments the link on the pull request once it's up. Every push updates it, and closing the pull request takes it down. Pull requests from forks don't get one.
+
+GitHub does the building: Checks keeps the `dist/` it built, and `.github/workflows/preview.yml` puts it in a small nginx image (`ghcr.io/rivetsoft/site-preview`) that a Coolify server pulls and serves. `.github/preview/coolify.sh` holds the Coolify side. Previews are for looking only: search engines are told to skip them, and rivetsoft.org is still the GitHub Pages build of `main`.
+
 `npm run test:contrast` opens every built page in light and dark and measures each piece of text against the background behind it, against WCAG AA (4.5:1, or 3:1 for large text). It fails on pink text below AA: pink text and links use `--pink-text` from `src/styles/tokens.css` (#992f64 on light, #e07aab on dark), and the accent #d53f8c is only for fills, the logo and large type. It lists other pairings below AA without failing. `npm run test:contrast -- docs/ blog/` checks only those pages.
 
 ## Add an app

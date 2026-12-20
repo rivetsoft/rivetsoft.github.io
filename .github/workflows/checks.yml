@@ -39,6 +39,14 @@ jobs:
         run: npm run build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # preview.yml serves this build at https://PR.preview.rivetsoft.org/.
+      - name: Keep the build for the preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-preview
+          path: dist/
+          retention-days: 3
+          compression-level: 1
       - name: Test
         run: npm test
       # Every app's words come from src/data/copy.json (vendored from rivetsoft/apps); this fails on
