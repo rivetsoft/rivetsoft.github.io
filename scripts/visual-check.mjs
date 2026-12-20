@@ -32,7 +32,9 @@ const server = createServer((req, res) => {
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
 const base = `http://127.0.0.1:${server.address().port}/`;
 
-const browser = await chromium.launch();
+// The pages load Umami's script from analytics.rivetsoft.org. When that server stops answering, every
+// page's load event waits for it and each goto times out, so the checks never ask for it.
+const browser = await chromium.launch({ args: ["--host-resolver-rules=MAP analytics.rivetsoft.org ~NOTFOUND"] });
 const failures = [];
 
 async function open(width, theme, path) {

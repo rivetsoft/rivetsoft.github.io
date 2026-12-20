@@ -13,6 +13,14 @@ Make, change and delete events, whole-day ones too. Repeat one every day, weekda
 
 Calendars are listed in the sidebar. Click one to show or hide it, right-click to rename it, recolor it or move it to the Trash, and use + to make another. The small month there marks the days with events.
 
+## Meetings
+
+Click an event to see its details: when it is, how it repeats, its calendar and place, who's invited and how they answered, and its notes with working links. **Edit** (or `E`) opens the editor.
+
+An event on Google Meet, Zoom, Microsoft Teams, Webex, Jitsi Meet, Whereby, GoTo Meeting or Amazon Chime has a **Join** button, with **Copy Link** and its dial-in numbers ready to call. The service's own joining instructions are folded away under **Show Joining Details**.
+
+![A meeting's details in Rivet Calendar, with a Join Google Meet button, the guests and their answers](../../../../assets/screenshots/rivet-calendar-details-wide.png)
+
 ## Accounts and subscriptions
 
 Add an account from + beside Calendars:

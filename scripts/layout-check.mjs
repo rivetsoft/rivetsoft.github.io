@@ -34,7 +34,9 @@ for (const id of ["menu-apps", "menu-desktop"]) {
 const appPaths = ["files/", "snip/", "vice/", "calendar/", "fetch/"];
 for (const path of appPaths) if (!paths.has(path)) throw new Error(`The menus no longer link ${path}; the page list is read from them`);
 
-const browser = await chromium.launch();
+// The pages load Umami's script from analytics.rivetsoft.org. When that server stops answering, every
+// page's load event waits for it and each goto times out, so the checks never ask for it.
+const browser = await chromium.launch({ args: ["--host-resolver-rules=MAP analytics.rivetsoft.org ~NOTFOUND"] });
 const failures = [];
 for (const width of [390, 1440]) {
   const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
