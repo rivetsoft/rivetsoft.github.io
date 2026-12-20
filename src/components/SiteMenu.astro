@@ -1,12 +1,14 @@
 ---
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
 // with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
-// Burrow Bubble microsite, which Riveting's page belongs to), Resources (Docs, Developers, the docs'
-// section for making apps, Releases and Assets) and Blog. Apps not released yet sit in a Coming soon row of
-// their own at the bottom of Apps, with no link unless they have a page elsewhere (Riveting's). Rivet Manager
-// sits in a row of its own under the Apps columns. Without JavaScript, Apps, Desktop and Resources are plain links to their hubs' pages. On a
-// phone, the menus open in place as sections of the Menu sheet.
-import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
+// Burrow Bubble microsite, which Riveting's page belongs to: its mark and name at the left, its pages and
+// docs at the right) and Resources (three short columns: learning Rivet, building for it, and the blog,
+// roadmap and releases). Apps not released yet sit in a Coming soon row of their own at the bottom of Apps, with no link
+// unless they have a page elsewhere (Riveting's). Rivet Manager sits in a row of its own under the Apps
+// columns. Without JavaScript, each menu is a plain link to its hub's page. On a wide screen a menu opens
+// under its own link, kept inside the header's width; on a phone, the menus open in place as sections of
+// the Menu sheet.
+import { appCategories, apps, appBySlug, repoUrl, wordsFor } from "../data/apps";
 import { url } from "../paths";
 import { resources } from "../data/resources";
 import { mixtape } from "../data/mixtape";
@@ -31,7 +33,59 @@ const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comi
 // An app with a page of its own elsewhere (Riveting's, with Burrow Bubble) leaves Apps unmarked there.
 const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "apps";
 const inDesktop = ["shell", "softcore", "greeter", "plugins", "desktop"].includes(current);
-const inResources = ["resources", ...resources.map((item) => item.id)].includes(current);
+const inCloud = current === "cloud" || current === "riveting";
+const bb = wordsFor("burrow-bubble");
+const cloudGroups = [
+  {
+    id: "pages",
+    label: "Pages",
+    items: [
+      { path: "burrow-bubble/apps/", label: "Apps", line: "What it adds to each Rivet app." },
+      { path: "burrow-bubble/riveting/", label: "Riveting", line: "Your AI Rivets keep working while your laptop sleeps." },
+      { path: "burrow-bubble/self-hosting/", label: "Self-hosting", line: "A VPS, a box at home or a Coolify host." },
+      { path: "burrow-bubble/privacy/", label: "Privacy", line: "What stays on your server, and what goes elsewhere." },
+    ],
+  },
+  {
+    id: "docs",
+    label: "Docs",
+    items: [
+      { path: "docs/burrow-bubble/self-hosting/", label: "Set it up", line: "Try the early build with Coolify or Docker Compose." },
+      { path: "docs/burrow-bubble/troubleshooting/", label: "Troubleshooting", line: "Pairing, lockouts and servers that moved." },
+    ],
+  },
+];
+const resource = (id: string) => resources.find((item) => item.id === id)!;
+const resourceGroups = [
+  {
+    id: "learn",
+    label: "Learn",
+    items: [
+      resource("docs"),
+      { id: "install", label: "Install", path: "docs/getting-started/install/", line: "Rivet Manager, an AppImage or pacman on Arch." },
+      { id: "keys", label: "Shortcuts", path: "docs/keys/", line: "The keys the apps share, and how to change them." },
+    ],
+  },
+  {
+    id: "build",
+    label: "Build",
+    items: [
+      resource("developers"),
+      { id: "rivet-command", label: "The rivet command", path: "docs/developers/rivet-command/", line: "Make, check, screenshot and release an app." },
+      { id: "plugins", label: "Plugins", path: "plugins/", line: "Official and shared plugins for Rivet Shell." },
+    ],
+  },
+  {
+    id: "more",
+    label: "More",
+    items: [
+      { id: "blog", label: "Blog", path: "blog/", line: "Progress, releases and comparisons." },
+      resource("roadmap"),
+      resource("releases"),
+    ],
+  },
+];
+const inResources = ["resources", "blog", ...resources.map((item) => item.id)].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
 // Download: Rivet Manager's AppImage straight from GitHub, as on the homepage; the install page if
 // the build couldn't read the releases.
@@ -213,33 +267,78 @@ const get = managerDownload
         </p>
       </div>
     </div>
-    <a href={url("burrow-bubble/")} aria-current={current === "cloud" || current === "riveting" ? "true" : undefined}>Cloud</a>
+    <div class="menu-item" data-menu>
+      <a class="menu-top" href={url("burrow-bubble/")} aria-current={inCloud ? "true" : undefined} data-menu-link>Cloud</a>
+      <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-cloud" data-menu-button hidden aria-current={inCloud ? "true" : undefined}>
+        <span class="menu-arrow-name">Cloud</span><span class="vh"> menu</span> <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
+      </button>
+      <div class="menu-panel menu-panel-cloud" id="menu-cloud" data-menu-panel hidden>
+        <div class="cloud">
+          <a class="cloud-brand" href={url("burrow-bubble/")} aria-current={Astro.url.pathname.endsWith("/burrow-bubble/") ? "page" : undefined}>
+            <img class="cloud-mark" src={url("brand/burrow-bubble/mark/burrow-bubble-mark-light.svg")} width="64" height="64" alt="" />
+            <span class="mega-name cloud-name">{bb.name}</span>
+            <span class="badge badge-soon mega-soon">Coming soon</span>
+            <span class="mega-line cloud-line">{bb.short}</span>
+          </a>
+          {
+            cloudGroups.map((group) => (
+              <section class="mega-col" aria-labelledby={`menu-cloud-${group.id}`}>
+                <h2 class="mega-head" id={`menu-cloud-${group.id}`}>{group.label}</h2>
+                <ul>
+                  {group.items.map((item) => (
+                    <li>
+                      <a class="mega-app" href={url(item.path)} aria-current={Astro.url.pathname.endsWith(`/${item.path}`) ? "page" : undefined}>
+                        <span>
+                          <span class="mega-name">{item.label}</span>
+                          <span class="mega-line">{item.line}</span>
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))
+          }
+        </div>
+        <p class="mega-foot">
+          <a href={url("burrow-bubble/")}>View Burrow Bubble</a>
+        </p>
+      </div>
+    </div>
     <div class="menu-item" data-menu>
       <a class="menu-top" href={url("resources/")} aria-current={inResources ? "true" : undefined} data-menu-link>Resources</a>
       <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-resources" data-menu-button hidden aria-current={inResources ? "true" : undefined}>
         <span class="menu-arrow-name">Resources</span><span class="vh"> menu</span> <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
       </button>
       <div class="menu-panel menu-panel-resources" id="menu-resources" data-menu-panel hidden>
-        <ul class="res-list">
+        <div class="mega res">
           {
-            resources.map((item) => (
-              <li>
-                <a class="mega-app" href={url(item.path)} aria-current={here(item.id)}>
-                  <span>
-                    <span class="mega-name">{item.label}</span>
-                    <span class="mega-line">{item.line}</span>
-                  </span>
-                </a>
-              </li>
+            resourceGroups.map((group) => (
+              <section class="mega-col" aria-labelledby={`menu-res-${group.id}`}>
+                <h2 class="mega-head" id={`menu-res-${group.id}`}>{group.label}</h2>
+                <ul>
+                  {group.items.map((item) => (
+                    <li>
+                      <a class="mega-app" href={url(item.path)} aria-current={here(item.id)}>
+                        <span>
+                          <span class="mega-name">{item.label}</span>
+                          <span class="mega-line">{item.line}</span>
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             ))
           }
-        </ul>
+        </div>
+        <p class="mega-foot">
+          <a href={url("resources/")} aria-current={here("resources")}>View all Resources</a>
+        </p>
       </div>
     </div>
-    <a href={url("blog/")} aria-current={here("blog")}>Blog</a>
     </div>
     <div class="nav-end">
-    <a class="get get-nav" href={get.href} download={get.download}>Download</a>
     <a class="repo" href={repoUrl} aria-label="GitHub repository" title="GitHub repository">
       <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true">
         <path
@@ -265,6 +364,7 @@ const get = managerDownload
         </g>
       </svg>
     </button>
+    <a class="get get-nav" href={get.href} download={get.download}>Download</a>
     </div>
   </nav>
 </div>
@@ -295,6 +395,9 @@ const get = managerDownload
         setSheet(!nav.classList.contains("is-open"));
       });
       window.addEventListener("resize", function () {
+        items.forEach(function (item) {
+          if (item.classList.contains("is-open")) place(item, parts(item).panel);
+        });
         if (!nav.classList.contains("is-open")) return;
         document.documentElement.classList.toggle("menu-locked", !desk.matches);
         fitSheet();
@@ -304,11 +407,25 @@ const get = managerDownload
     function parts(item) {
       return { button: item.querySelector("[data-menu-button]"), panel: item.querySelector("[data-menu-panel]") };
     }
+    // On a wide screen a panel hangs centered under its own link, slid back inside the header where
+    // its link sits too near an edge for it to fit.
+    function place(item, panel) {
+      if (!desk.matches) {
+        panel.style.removeProperty("left");
+        return;
+      }
+      var box = item.parentElement.closest(".site-menu").getBoundingClientRect();
+      var top = item.getBoundingClientRect();
+      var half = panel.offsetWidth / 2;
+      var center = top.left + top.width / 2 - box.left;
+      panel.style.left = Math.min(Math.max(center, half), box.width - half) + "px";
+    }
     function setOpen(item, open) {
       var p = parts(item);
       p.panel.hidden = !open;
       p.button.setAttribute("aria-expanded", open ? "true" : "false");
       item.classList.toggle("is-open", open);
+      if (open) place(item, p.panel);
     }
     function closeAll(except) {
       items.forEach(function (item) {
@@ -620,7 +737,7 @@ const get = managerDownload
 
   /* Download: the site's primary button, small enough for the header, with the same press: on hover
      it moves into its shadow, and further when clicked. It sits in the bar beside Menu on a narrow
-     screen, and at the header's right, apart from GitHub and the theme, on a wide one. */
+     screen, and at the header's far right, apart from GitHub and the theme, on a wide one. */
   .get {
     display: inline-flex;
     align-items: center;
@@ -763,11 +880,6 @@ const get = managerDownload
     min-height: 44px;
     box-sizing: border-box;
     text-decoration: none;
-  }
-
-  .res-list {
-    display: grid;
-    gap: 0.15rem;
   }
 
   .mega-app img,
@@ -962,6 +1074,67 @@ const get = managerDownload
     }
   }
 
+  /* Cloud: Burrow Bubble's own sticker, its mark, name and badge, which goes to its pages; then
+     its pages and its docs. */
+  .cloud {
+    display: grid;
+    gap: 1.1rem;
+  }
+
+  /* The site's older header rules clear a hovered or current link's background, so these say more. */
+  .site-menu .menu-panel .cloud-brand {
+    display: grid;
+    justify-items: start;
+    align-content: start;
+    gap: 0.35rem;
+    padding: 1rem;
+    border: 2px solid #24121b;
+    background: #bfe3f2;
+    color: #24121b;
+    box-shadow: 3px 3px 0 #24121b;
+    text-decoration: none;
+    transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+  }
+
+  .site-menu .menu-panel .cloud-brand:hover,
+  .site-menu .menu-panel .cloud-brand[aria-current] {
+    color: #24121b;
+    background: #bfe3f2;
+  }
+
+  .site-menu .menu-panel .cloud-brand:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 #24121b;
+  }
+
+  .menu-panel .cloud-brand:focus-visible {
+    outline: 3px solid var(--pink-text);
+    outline-offset: 3px;
+  }
+
+  .menu-panel .cloud-brand .mega-name,
+  .menu-panel .cloud-brand .mega-line {
+    color: #24121b;
+  }
+
+  .cloud-name {
+    margin-top: 0.3rem;
+    font-size: 1.15rem;
+  }
+
+  /* The sticker is light in both themes, so its mark is always the light one. */
+  .cloud-mark {
+    display: block;
+    width: 4rem;
+    height: 4rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .menu-panel .cloud-brand {
+      transition: none;
+    }
+  }
+
   .desk-links {
     display: grid;
     gap: 0.1rem;
@@ -1036,9 +1209,9 @@ const get = managerDownload
       gap: 0.25rem;
     }
 
-    /* Download stands apart from GitHub and the theme, which are a pair. */
+    /* Download stands apart from GitHub and the theme, which are a pair, at the far right. */
     .nav-end .get {
-      margin-right: 1rem;
+      margin-left: 1rem;
     }
 
     .get-nav {
@@ -1049,11 +1222,13 @@ const get = managerDownload
       display: none;
     }
 
-    /* On a wide screen a panel hangs under the header, at the right, over the page. */
+    /* On a wide screen a panel hangs under the header, over the page, centered under its link (the
+       script sets where), or under the header's middle before it has. */
     .menu-panel {
       position: absolute;
       top: calc(100% - 0.35rem);
-      right: 0;
+      left: 50%;
+      transform: translateX(-50%);
       z-index: 6;
       margin: 0;
       padding: 1.1rem;
@@ -1076,8 +1251,26 @@ const get = managerDownload
       grid-template-columns: 1fr 1fr;
     }
 
+    .menu-panel-cloud {
+      width: min(46rem, 100%);
+    }
+
+    .cloud {
+      grid-template-columns: 14rem minmax(0, 1fr) minmax(0, 1fr);
+    }
+
     .menu-panel-resources {
-      width: 20rem;
+      width: min(46rem, 100%);
+    }
+
+    .res {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 1.6rem;
+    }
+
+    .res ul {
+      display: grid;
+      gap: 0.35rem;
     }
 
     /* On a wide screen the link goes to the hub and the arrow beside it opens the menu; its name
