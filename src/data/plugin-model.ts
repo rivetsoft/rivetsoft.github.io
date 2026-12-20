@@ -6,12 +6,14 @@ export interface PluginEntry {
   author: string;
   /** Where its source can be read. */
   homepage: string;
-  /** The version Rivet Shell installs: the newest release that isn't revoked. Empty for an official plugin. */
+  /** The version Rivet Shell installs: the newest release that isn't revoked. Empty for one that comes with Rivet Shell. */
   version: string;
   /** The oldest Rivet Shell that release runs on, when its listing names one. */
   minVersion?: string;
-  /** Comes with Rivet Shell, so there is nothing to install. */
+  /** Rivetsoft's: comes with Rivet Shell, or is listed from rivetsoft/plugins' own folder. */
   official: boolean;
+  /** An app's plugin: the program it needs, and that app's name. */
+  requires?: { program: string; name: string };
 }
 
 /** A revocation from `shell/revoked.json`: those versions of that plugin, or every version when `versions` is empty. */
@@ -22,6 +24,9 @@ export interface Revocation {
 
 const ID = /^[a-z0-9][a-z0-9_-]{0,39}$/;
 const LISTING_KEYS = ["id", "name", "description", "author", "homepage", "license"] as const;
+
+/** A listing is official exactly when its homepage is its folder here (Rivet Shell's and rivetsoft/plugins' rule). */
+export const OFFICIAL_HOME = "https://github.com/rivetsoft/plugins/tree/main/shell/plugins/";
 
 const text = (row: Record<string, unknown>, key: string) => (typeof row[key] === "string" ? (row[key] as string).trim() : "");
 
@@ -92,6 +97,8 @@ export function selectPlugins(raw: unknown, revoked: Revocation[] = []): PluginE
     if (!ok) continue;
     const [newest] = releases(id, row["releases"], revoked);
     if (!newest) continue;
+    const needs = row["requires"] && typeof row["requires"] === "object" ? (row["requires"] as Record<string, unknown>) : {};
+    const requires = { program: text(needs, "program"), name: text(needs, "name") };
     out.push({
       id,
       name: text(row, "name"),
@@ -100,10 +107,17 @@ export function selectPlugins(raw: unknown, revoked: Revocation[] = []): PluginE
       homepage: text(row, "homepage"),
       version: newest.version,
       ...(newest.minVersion ? { minVersion: newest.minVersion } : {}),
-      official: false,
+      official: row["homepage"] === OFFICIAL_HOME + row["id"],
+      ...(requires.program && requires.name ? { requires } : {}),
     });
   }
   return out.sort((a, b) => a.name.localeCompare(b.name));
+}
+
+/** The plugins whose app has a page on the site: one that requires a program no page installs is left out. */
+export function withAppPages(plugins: PluginEntry[], programs: Iterable<string>): PluginEntry[] {
+  const onSite = new Set(programs);
+  return plugins.filter((plugin) => !plugin.requires || onSite.has(plugin.requires.program));
 }
 
 /** The name and description from a plugin's `plugin.conf` (`key=value` lines, `#` comments). */

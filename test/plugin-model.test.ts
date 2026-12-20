@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
-import { isRevoked, readPluginConf, readRevoked, selectPlugins } from "../src/data/plugin-model.ts";
+import { pageApps, programFor } from "../src/data/apps.ts";
+import { isRevoked, OFFICIAL_HOME, readPluginConf, readRevoked, selectPlugins, withAppPages } from "../src/data/plugin-model.ts";
 
 const sum = "a".repeat(64);
 const release = (version: string, over: Record<string, unknown> = {}) => ({
@@ -80,6 +81,41 @@ describe("selectPlugins", () => {
     );
   });
 
+  it("marks a listing official exactly when its homepage is its own folder in rivetsoft/plugins", () => {
+    const plugins = selectPlugins({
+      plugins: [
+        listing({ id: "weather", homepage: `${OFFICIAL_HOME}weather` }),
+        listing({ id: "clock", name: "Clock", homepage: `${OFFICIAL_HOME}weather` }),
+        listing({ id: "pager", name: "Pager", homepage: `${OFFICIAL_HOME}pager/` }),
+        listing({ id: "dice", name: "Dice", homepage: "https://github.com/rivetsoft/plugins" }),
+      ],
+    });
+    assert.deepEqual(
+      plugins.map((plugin) => [plugin.id, plugin.official]),
+      [
+        ["clock", false],
+        ["dice", false],
+        ["pager", false],
+        ["weather", true],
+      ],
+    );
+  });
+
+  it("reads requires when it names a program and an app, and ignores it otherwise", () => {
+    const plugins = selectPlugins({
+      plugins: [
+        listing({ id: "notes", name: "Notes", requires: { program: "rivet-notes", name: "Rivet Notes", extra: 1 } }),
+        listing({ id: "nameless", name: "A", requires: { program: "rivet-notes", name: "" } }),
+        listing({ id: "programless", name: "B", requires: { name: "Rivet Notes" } }),
+        listing({ id: "text", name: "C", requires: "rivet-notes" }),
+        listing({ id: "number", name: "D", requires: { program: 1, name: "Rivet Notes" } }),
+        listing({ id: "plain", name: "E", colour: "pink" }),
+      ],
+    });
+    assert.deepEqual(plugins.find((plugin) => plugin.id === "notes")?.requires, { program: "rivet-notes", name: "Rivet Notes" });
+    for (const plugin of plugins.filter((plugin) => plugin.id !== "notes")) assert.equal(plugin.requires, undefined, plugin.id);
+  });
+
   it("sorts by name and refuses a list with no plugins array", () => {
     const plugins = selectPlugins({ plugins: [listing({}), listing({ id: "clock", name: "Clock" })] });
     assert.deepEqual(
@@ -115,13 +151,47 @@ describe("readPluginConf", () => {
   });
 });
 
-describe("saved official plugins", () => {
-  it("list every plugin that comes with Rivet Shell (apps/rivet-shell/data/plugins)", () => {
+describe("withAppPages", () => {
+  it("leaves out an app's plugin whose app has no page, and keeps the rest", () => {
+    const plugins = selectPlugins({
+      plugins: [
+        listing({ id: "notes", name: "Notes", requires: { program: "rivet-notes", name: "Rivet Notes" } }),
+        listing({ id: "mail", name: "Mail", requires: { program: "rivet-mail", name: "Rivet Mail" } }),
+        listing({}),
+      ],
+    });
+    assert.deepEqual(
+      withAppPages(plugins, ["rivet-notes"]).map((plugin) => plugin.id),
+      ["notes", "weather"],
+    );
+  });
+
+  it("hides the saved official listings for apps without a page on the site", () => {
+    const registry = JSON.parse(readFileSync(new URL("../src/data/plugins.fallback.json", import.meta.url), "utf8"));
+    const shown = withAppPages(selectPlugins(registry), pageApps.map((app) => programFor(app)));
+    const official = shown.filter((plugin) => plugin.official).map((plugin) => plugin.id);
+    for (const id of ["1password", "calendar", "color", "edit", "ftp", "notes"]) assert.ok(official.includes(id), `${id} shows`);
+    for (const id of ["bookmarks", "contacts", "mail", "recap"]) assert.ok(!official.includes(id), `${id} needs an app with no page`);
+  });
+});
+
+describe("saved plugins", () => {
+  it("list the plugin that comes with Rivet Shell (apps/rivet-shell/data/plugins): Disk Space", () => {
     const saved = JSON.parse(readFileSync(new URL("../src/data/plugins.official.json", import.meta.url), "utf8")) as { id: string; name: string; description: string }[];
     assert.deepEqual(
-      saved.map((plugin) => plugin.id).sort(),
-      ["1password", "bookmarks", "calendar", "color", "contacts", "disk", "edit", "ftp", "mail", "notes", "recap"],
+      saved.map((plugin) => plugin.id),
+      ["disk"],
     );
     for (const plugin of saved) assert.ok(plugin.name && plugin.description, `${plugin.id} needs a name and a description`);
+  });
+
+  it("list Rivetsoft's official listings in the saved registry, each needing Rivet Shell 0.7.0", () => {
+    const registry = JSON.parse(readFileSync(new URL("../src/data/plugins.fallback.json", import.meta.url), "utf8"));
+    const official = selectPlugins(registry).filter((plugin) => plugin.official);
+    assert.deepEqual(
+      official.map((plugin) => plugin.id).sort(),
+      ["1password", "bookmarks", "calendar", "color", "contacts", "edit", "ftp", "mail", "notes", "recap"],
+    );
+    for (const plugin of official) assert.equal(plugin.minVersion, "0.7.0", plugin.id);
   });
 });
