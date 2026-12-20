@@ -208,21 +208,24 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   await context.close();
 }
 
-// The header's Apps, Desktop and Resources: on a wide screen a click on the name goes to the hub, the pointer
-// resting on it opens the menu, and the keyboard reaches every link in it (Down from the name or the
-// arrow, Escape back to the arrow); on a phone the Menu sheet folds each list open in place.
+// The header's Apps, Desktop, Cloud and Resources: on a wide screen a click on the name goes to the hub, the pointer
+// resting on it opens the menu under it and inside the screen, and the keyboard reaches every link in it (Down from
+// the name or the arrow, Escape back to the arrow); on a phone the Menu sheet folds each list open in place. Blog
+// is in Resources, not a link of its own.
 {
   const check = (label, ok) => ok || failures.push("header menu: " + label);
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: "reduce" });
   const page = await context.newPage();
   await page.goto(base, { waitUntil: "load" });
-  for (const [name, hub, panel] of [["Apps", "apps/", "#menu-apps"], ["Desktop", "desktop/", "#menu-desktop"], ["Resources", "resources/", "#menu-resources"]]) {
+  for (const [name, hub, panel] of [["Apps", "apps/", "#menu-apps"], ["Desktop", "desktop/", "#menu-desktop"], ["Cloud", "burrow-bubble/", "#menu-cloud"], ["Resources", "resources/", "#menu-resources"]]) {
     const link = page.locator(".site-nav a.menu-top", { hasText: name });
     const arrow = page.getByRole("button", { name: name + " menu" });
     check(name + " is a link to /" + hub, (await link.getAttribute("href")).endsWith("/" + hub) && (await link.isVisible()));
     await link.hover();
     await page.waitForTimeout(400);
     check(name + "'s menu opens when the pointer rests on it", await page.locator(panel).isVisible());
+    const box = await page.locator(panel).boundingBox();
+    check(name + "'s menu stays inside the screen", box && box.x >= 0 && box.x + box.width <= 1440);
     await page.mouse.move(100, 850);
     await page.waitForTimeout(600);
     check(name + "'s menu closes when the pointer leaves", !(await page.locator(panel).isVisible()));
@@ -250,7 +253,11 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   check("the phone's sheet folds the Apps list open", await tap.locator("#menu-apps").isVisible());
   await tap.getByRole("button", { name: "Resources menu" }).click();
   check("the phone's sheet folds the Resources list open", await tap.locator("#menu-resources").isVisible());
-  check("the Resources list holds Docs, Developers, Releases, Roadmap and Assets", (await tap.locator("#menu-resources .mega-name").allTextContents()).join(",") === "Docs,Developers,Releases,Roadmap,Assets");
+  check("the Resources list holds the docs, making apps, the blog and the site's pages", (await tap.locator("#menu-resources .mega-name").allTextContents()).join(",") === "Docs,Install,Keyboard shortcuts,Developers,The rivet command,Crates,Blog,GitHub,Releases,Roadmap,Assets,Privacy");
+  check("Blog is in Resources, not a link of its own", (await tap.locator(".nav-main > a", { hasText: "Blog" }).count()) === 0);
+  await tap.getByRole("button", { name: "Cloud menu" }).click();
+  check("the phone's sheet folds the Cloud list open", await tap.locator("#menu-cloud").isVisible());
+  check("the Cloud list starts with Burrow Bubble's page", (await tap.locator("#menu-cloud a").first().getAttribute("href")).endsWith("/burrow-bubble/"));
   await phone.close();
 }
 
