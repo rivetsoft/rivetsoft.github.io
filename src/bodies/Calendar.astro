@@ -1,0 +1,34 @@
+---
+import AppPage from "../components/AppPage.astro";
+import { appBySlug, repoUrl } from "../data/apps";
+import { shotPic } from "../data/pics";
+import { url } from "../paths";
+
+const app = appBySlug("calendar");
+---
+
+<AppPage
+  slug="calendar"
+  hero={shotPic("rivet-calendar-wide.png", "Rivet Calendar's month view, with work, family, personal and holiday calendars")}
+  rows={[
+    {
+      pic: shotPic("rivet-calendar-details-wide.png", "A meeting's details in Rivet Calendar: a Join Google Meet button, its dial-in number, the guests and their answers, and the notes"),
+      title: "The Join button is right there. No excuses.",
+      line: "Click an event to see when it is, how it repeats, who's coming and its notes, with the meeting a click away.",
+      points: [
+        { icon: "bolt", text: "Join Google Meet, Zoom, Microsoft Teams, Webex, Jitsi Meet and more" },
+        { icon: "pager", text: "Copy Link, and the dial-in numbers ready to call" },
+        { icon: "smiley", text: "Who accepted, who declined, who said maybe and who hasn't replied" },
+      ],
+    },
+  ]}
+  facts={app.points && { items: app.points.map((text) => ({ icon: "checkbox", text })) }}
+  download={{
+    lead: "x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root.",
+    links: [
+      { href: url("docs/getting-started/install/"), label: "Install guide" },
+      { href: url("docs/calendar/"), label: "Docs" },
+      { href: `${repoUrl}/blob/main/apps/rivet-calendar/CHANGELOG.md`, label: "Changelog" },
+    ],
+  }}
+/>

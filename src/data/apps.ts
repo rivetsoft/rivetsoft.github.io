@@ -52,7 +52,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "rivetctl";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "rivetctl" | "calendar";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -448,6 +448,7 @@ utilities/rivet-dev install color`,
     ],
     category: "organize",
     name: "Rivet Calendar",
+    template: "calendar",
     tagPrefixes: ["rivet-calendar-v"],
     nav: false,
     applicationCategory: "ProductivityApplication",
