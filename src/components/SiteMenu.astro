@@ -49,6 +49,7 @@ const get = managerDownload
     Menu
   </button>
   <nav id="site-nav" class="site-nav" aria-label="Pages">
+    <div class="nav-main">
     <div class="menu-item" data-menu>
       <a class="menu-top" href={url("apps/")} aria-current={inApps ? "true" : undefined} data-menu-link>Apps</a>
       <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-apps" data-menu-button hidden aria-current={inApps ? "true" : undefined}>
@@ -236,6 +237,8 @@ const get = managerDownload
       </div>
     </div>
     <a href={url("blog/")} aria-current={here("blog")}>Blog</a>
+    </div>
+    <div class="nav-end">
     <a class="get get-nav" href={get.href} download={get.download}>Download</a>
     <a class="repo" href={repoUrl} aria-label="GitHub repository" title="GitHub repository">
       <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true">
@@ -262,6 +265,7 @@ const get = managerDownload
         </g>
       </svg>
     </button>
+    </div>
   </nav>
 </div>
 
@@ -464,7 +468,8 @@ const get = managerDownload
   .menu-toggle,
   .menu-top,
   .theme,
-  .site-nav > a {
+  .nav-main > a,
+  .repo {
     appearance: none;
     font: inherit;
     font-weight: 500;
@@ -479,8 +484,10 @@ const get = managerDownload
     cursor: pointer;
   }
 
-  .site-nav > a:hover,
-  .site-nav > a:focus-visible,
+  .nav-main > a:hover,
+  .nav-main > a:focus-visible,
+  .repo:hover,
+  .repo:focus-visible,
   .menu-top:hover,
   .menu-top:focus-visible,
   .menu-item.is-open > .menu-top,
@@ -491,7 +498,7 @@ const get = managerDownload
     box-shadow: none;
   }
 
-  .site-nav > a[aria-current="page"],
+  .nav-main > a[aria-current="page"],
   .menu-top[aria-current] {
     color: var(--pink-text);
     text-decoration: underline;
@@ -562,7 +569,8 @@ const get = managerDownload
     overflow: hidden;
   }
 
-  .site-nav > a,
+  .nav-main > a,
+  .repo,
   .menu-top {
     text-decoration: none;
     display: inline-flex;
@@ -595,19 +603,31 @@ const get = managerDownload
       flex-wrap: nowrap;
     }
 
-    .site-nav > * {
+    .site-nav > *,
+    .nav-main > *,
+    .nav-end > * {
       flex: none;
     }
   }
 
-  /* Download: the primary button, small enough for the header. It sits in the bar beside Menu on a
-     narrow screen, and in the nav before GitHub on a wide one. */
+  /* The site's links and the controls are two groups. On a phone they are one column in the Menu
+     sheet, as if the groups weren't there; on a wide screen the links sit centered in the header and
+     the controls at its right. */
+  .nav-main,
+  .nav-end {
+    display: contents;
+  }
+
+  /* Download: the site's primary button, small enough for the header, with the same press: on hover
+     it moves into its shadow, and further when clicked. It sits in the bar beside Menu on a narrow
+     screen, and at the header's right, apart from GitHub and the theme, on a wide one. */
   .get {
     display: inline-flex;
     align-items: center;
     align-self: center;
+    box-sizing: border-box;
     min-height: 36px;
-    padding: 0 0.8rem;
+    padding: 0 0.85rem;
     border: 2px solid #8b8231;
     background: #fff270;
     color: #24121b;
@@ -615,27 +635,30 @@ const get = managerDownload
     font-family: "Space Mono", ui-monospace, monospace;
     font-size: 0.85rem;
     font-weight: 700;
+    line-height: 1;
     white-space: nowrap;
     text-decoration: none;
+    transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
   }
-  .get:hover {
-    background: #fff69a;
-  }
-  .get:active {
-    box-shadow: 1px 1px 0 #8b8231;
-    transform: translate(2px, 2px);
-  }
-  .site-nav > .get-nav {
-    min-height: 36px;
-    margin-left: 0.25rem;
-    padding: 0 0.8rem;
-    border: 2px solid #8b8231;
-    background: #fff270;
+  /* The site's older header rules color every link in the nav pink on hover, so these say more. */
+  .site-menu .get:hover {
     color: #24121b;
-    box-shadow: 3px 3px 0 #8b8231;
-    font-family: "Space Mono", ui-monospace, monospace;
-    font-size: 0.85rem;
-    font-weight: 700;
+    background: #fff270;
+    transform: translate(1px, 1px);
+    box-shadow: 2px 2px 0 #8b8231;
+  }
+  .site-menu .get:active {
+    transform: translate(3px, 3px);
+    box-shadow: 0 0 0 #8b8231;
+  }
+  .site-menu .get:focus-visible {
+    outline: 3px solid var(--pink-text);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .get {
+      transition: none;
+    }
   }
   .get-nav {
     display: none !important;
@@ -651,14 +674,6 @@ const get = managerDownload
     .get {
       padding: 0 0.5rem;
       font-size: 0.78rem;
-    }
-  }
-  @media (min-width: 960px) {
-    .get-bar {
-      display: none;
-    }
-    .get-nav {
-      display: inline-flex !important;
     }
   }
 
@@ -971,16 +986,67 @@ const get = managerDownload
       display: none;
     }
 
-    .site-nav,
-    .site-nav.is-open {
-      display: flex;
-      flex-basis: auto;
-      flex-direction: row;
+    /* Three columns: the logo at the left, the links in the middle and the controls at the right.
+       The outer two share what's left equally, so the links sit at the header's true center however
+       wide the logo and the controls are. */
+    .site-menu {
+      display: grid;
+      grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+      column-gap: 1.5rem;
+    }
+
+    /* The site's older header rules name grid areas; these columns replace them. */
+    .site-menu .brand {
+      grid-area: auto;
+      grid-column: 1;
+      justify-self: start;
+      margin-right: 0;
+    }
+
+    .site-menu .site-nav,
+    .site-menu .site-nav.is-open {
+      grid-area: auto;
+      grid-column: 2 / 4;
+      display: grid;
+      grid-template-columns: subgrid;
+      column-gap: 1.5rem;
       align-items: center;
-      gap: 0.15rem;
       padding-bottom: 0;
       max-height: none;
       overflow: visible;
+    }
+
+    .nav-main,
+    .nav-end {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-main {
+      gap: 0.5rem;
+    }
+
+    .nav-main > a,
+    .menu-top {
+      padding: 0 0.6rem;
+    }
+
+    .nav-end {
+      justify-self: end;
+      gap: 0.25rem;
+    }
+
+    /* Download stands apart from GitHub and the theme, which are a pair. */
+    .nav-end .get {
+      margin-right: 1rem;
+    }
+
+    .get-nav {
+      display: inline-flex !important;
+    }
+
+    .get-bar {
+      display: none;
     }
 
     /* On a wide screen a panel hangs under the header, at the right, over the page. */
