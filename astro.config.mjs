@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
+import rehypeBlogTables from "./src/rehype-blog-tables.mjs";
 
 import { allApps, mastodonUrl } from "./src/data/apps.ts";
 
@@ -33,6 +34,7 @@ function codeTheme(name) {
 }
 
 export default defineConfig({
+  markdown: { rehypePlugins: [rehypeBlogTables] },
   site: "https://rivetsoft.org",
   base: "/",
   trailingSlash: "always",

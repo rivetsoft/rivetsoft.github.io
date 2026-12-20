@@ -10,6 +10,7 @@ import { appCategories, apps, appBySlug, repoUrl } from "../data/apps";
 import { url } from "../paths";
 import { resources } from "../data/resources";
 import { mixtape } from "../data/mixtape";
+import { managerDownload } from "../data/releases";
 import RivetsoftLogo from "./RivetsoftLogo.astro";
 
 interface Props {
@@ -32,12 +33,18 @@ const inApps = groups.some((group) => group.apps.some((app) => app.slug === curr
 const inDesktop = ["shell", "softcore", "greeter", "plugins", "desktop"].includes(current);
 const inResources = ["resources", ...resources.map((item) => item.id)].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
+// Download: Rivet Manager's AppImage straight from GitHub, as on the homepage; the install page if
+// the build couldn't read the releases.
+const get = managerDownload
+  ? { href: managerDownload.asset.url, download: managerDownload.asset.name }
+  : { href: url("docs/getting-started/install/#get-started"), download: undefined };
 ---
 
 <div class="site-menu">
   <a class="brand" href={url()}>
     <RivetsoftLogo class="brand-logo" />
   </a>
+  <a class="get get-bar" href={get.href} download={get.download}>Download</a>
   <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
     Menu
   </button>
@@ -229,6 +236,7 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
       </div>
     </div>
     <a href={url("blog/")} aria-current={here("blog")}>Blog</a>
+    <a class="get get-nav" href={get.href} download={get.download}>Download</a>
     <a class="repo" href={repoUrl} aria-label="GitHub repository" title="GitHub repository">
       <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true">
         <path
@@ -589,6 +597,68 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 
     .site-nav > * {
       flex: none;
+    }
+  }
+
+  /* Download: the primary button, small enough for the header. It sits in the bar beside Menu on a
+     narrow screen, and in the nav before GitHub on a wide one. */
+  .get {
+    display: inline-flex;
+    align-items: center;
+    align-self: center;
+    min-height: 36px;
+    padding: 0 0.8rem;
+    border: 2px solid #8b8231;
+    background: #fff270;
+    color: #24121b;
+    box-shadow: 3px 3px 0 #8b8231;
+    font-family: "Space Mono", ui-monospace, monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  .get:hover {
+    background: #fff69a;
+  }
+  .get:active {
+    box-shadow: 1px 1px 0 #8b8231;
+    transform: translate(2px, 2px);
+  }
+  .site-nav > .get-nav {
+    min-height: 36px;
+    margin-left: 0.25rem;
+    padding: 0 0.8rem;
+    border: 2px solid #8b8231;
+    background: #fff270;
+    color: #24121b;
+    box-shadow: 3px 3px 0 #8b8231;
+    font-family: "Space Mono", ui-monospace, monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+  .get-nav {
+    display: none !important;
+  }
+  /* The narrowest phones: a smaller logo and button, so Download and Menu stay on the bar's one row. */
+  @media (max-width: 359px) {
+    .site-menu {
+      column-gap: 0.4rem;
+    }
+    .brand :global(.brand-logo) {
+      height: 1.75rem;
+    }
+    .get {
+      padding: 0 0.5rem;
+      font-size: 0.78rem;
+    }
+  }
+  @media (min-width: 960px) {
+    .get-bar {
+      display: none;
+    }
+    .get-nav {
+      display: inline-flex !important;
     }
   }
 
