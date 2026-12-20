@@ -2,20 +2,18 @@
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
 // with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
 // Burrow Bubble microsite, which Riveting's page belongs to: its mark and name at the left, its pages and
-// docs at the right) and Resources (learning, making apps, the blog and the community, and the site's own
-// pages). Apps not released yet sit in a Coming soon row of their own at the bottom of Apps, with no link
+// docs at the right) and Resources (three short columns: learning Rivet, building for it, and the blog,
+// roadmap and releases). Apps not released yet sit in a Coming soon row of their own at the bottom of Apps, with no link
 // unless they have a page elsewhere (Riveting's). Rivet Manager sits in a row of its own under the Apps
 // columns. Without JavaScript, each menu is a plain link to its hub's page. On a wide screen a menu opens
 // under its own link, kept inside the header's width; on a phone, the menus open in place as sections of
 // the Menu sheet.
-import { getCollection } from "astro:content";
-import { appCategories, apps, appBySlug, blueskyUrl, mastodonUrl, repoUrl, wordsFor, xUrl, youtubeUrl } from "../data/apps";
+import { appCategories, apps, appBySlug, repoUrl, wordsFor } from "../data/apps";
 import { url } from "../paths";
 import { resources } from "../data/resources";
 import { mixtape } from "../data/mixtape";
 import { managerDownload } from "../data/releases";
 import RivetsoftLogo from "./RivetsoftLogo.astro";
-import Throwback from "./Throwback.astro";
 
 interface Props {
   current?: string;
@@ -58,53 +56,36 @@ const cloudGroups = [
   },
 ];
 const resource = (id: string) => resources.find((item) => item.id === id)!;
-// The two newest posts, under the blog's own row.
-const latest = (await getCollection("blog")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 2);
-const socials = [
-  { href: mastodonUrl, label: "Mastodon" },
-  { href: blueskyUrl, label: "Bluesky" },
-  { href: youtubeUrl, label: "YouTube" },
-  { href: xUrl, label: "X" },
-];
 const resourceGroups = [
   {
     id: "learn",
     label: "Learn",
     items: [
-      { ...resource("docs"), icon: "floppy" },
-      { id: "install", label: "Install", path: "docs/getting-started/install/", line: "Rivet Manager, an AppImage or pacman on Arch.", icon: "cd" },
-      { id: "keys", label: "Keyboard shortcuts", path: "docs/keys/", line: "The keys the apps share, and how to change them.", icon: "cursor" },
+      resource("docs"),
+      { id: "install", label: "Install", path: "docs/getting-started/install/", line: "Rivet Manager, an AppImage or pacman on Arch." },
+      { id: "keys", label: "Shortcuts", path: "docs/keys/", line: "The keys the apps share, and how to change them." },
     ],
   },
   {
-    id: "develop",
-    label: "Develop",
+    id: "build",
+    label: "Build",
     items: [
-      { ...resource("developers"), icon: "bolt" },
-      { id: "rivet-command", label: "The rivet command", path: "docs/developers/rivet-command/", line: "Make, check, screenshot and release an app.", icon: "pager" },
-      { id: "crates", label: "Crates", path: "docs/developers/crates/", line: "The shared parts the apps are built from.", icon: "die" },
+      resource("developers"),
+      { id: "rivet-command", label: "The rivet command", path: "docs/developers/rivet-command/", line: "Make, check, screenshot and release an app." },
+      { id: "plugins", label: "Plugins", path: "plugins/", line: "Official and shared plugins for Rivet Shell." },
     ],
   },
   {
-    id: "community",
-    label: "Community",
+    id: "more",
+    label: "More",
     items: [
-      { id: "blog", label: "Blog", path: "blog/", line: "Progress, releases and comparisons.", icon: "burst" },
-      { id: "github", label: "GitHub", href: repoUrl, line: "The source, issues and ideas.", icon: "heart" },
-    ],
-  },
-  {
-    id: "about",
-    label: "About",
-    items: [
-      { ...resource("releases"), icon: "cassette" },
-      { ...resource("roadmap"), icon: "hourglass" },
-      { ...resource("assets"), icon: "squiggle" },
-      { id: "privacy", label: "Privacy", path: "privacy/", line: "What this site records: not much.", icon: "eye" },
+      { id: "blog", label: "Blog", path: "blog/", line: "Progress, releases and comparisons." },
+      resource("roadmap"),
+      resource("releases"),
     ],
   },
 ];
-const inResources = ["resources", "blog", "privacy", ...resources.map((item) => item.id)].includes(current);
+const inResources = ["resources", "blog", ...resources.map((item) => item.id)].includes(current);
 const here = (slug: string) => (current === slug ? "page" : undefined);
 // Download: Rivet Manager's AppImage straight from GitHub, as on the homepage; the install page if
 // the build couldn't read the releases.
@@ -338,29 +319,15 @@ const get = managerDownload
                 <ul>
                   {group.items.map((item) => (
                     <li>
-                      <a class="mega-app" href={"href" in item ? item.href : url(item.path)} aria-current={here(item.id)}>
-                        <Throwback name={item.icon} />
+                      <a class="mega-app" href={url(item.path)} aria-current={here(item.id)}>
                         <span>
                           <span class="mega-name">{item.label}</span>
                           <span class="mega-line">{item.line}</span>
                         </span>
                       </a>
-                      {item.id === "blog" && (
-                        <ul class="res-sub" aria-label="Latest posts">
-                          {latest.map((post) => (
-                            <li><a href={url(`blog/${post.id}/`)}>{post.data.shortTitle ?? post.data.title}</a></li>
-                          ))}
-                        </ul>
-                      )}
                     </li>
                   ))}
                 </ul>
-                {group.id === "community" && (
-                  <p class="res-follow">
-                    <span class="mega-head">Follow</span>
-                    {socials.map((social) => <a href={social.href}>{social.label}</a>)}
-                  </p>
-                )}
               </section>
             ))
           }
@@ -916,7 +883,6 @@ const get = managerDownload
   }
 
   .mega-app img,
-  .mega-app :global(.throwback),
   .mega-blank {
     flex: none;
     width: 2rem;
@@ -1169,65 +1135,6 @@ const get = managerDownload
     }
   }
 
-  /* Resources: each group's rows with their pictures. The blog's two newest posts hang under it,
-     lined up with its name, and the community's links follow. */
-  .res-sub {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    margin: 0 0 0.3rem !important;
-    padding-left: 3.1rem !important;
-  }
-
-  .res-sub a,
-  .res-follow a {
-    display: flex;
-    align-items: center;
-    min-height: 36px;
-    font-size: 0.86rem;
-    font-weight: 600;
-    text-decoration: none;
-  }
-
-  .res-sub li {
-    min-width: 0;
-  }
-
-  .res-sub a {
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-    display: block;
-    line-height: 36px;
-  }
-
-  .res-follow {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0 0.9rem;
-    margin: 0.4rem 0 0;
-    padding-left: 0.45rem;
-  }
-
-  .res-follow .mega-head {
-    flex-basis: 100%;
-    margin: 0;
-    padding: 0;
-  }
-
-  .menu-panel .res-sub a:hover,
-  .menu-panel .res-follow a:hover {
-    color: var(--pink-text);
-  }
-
-  @media (max-width: 959px) {
-    .res-sub a,
-    .res-follow a {
-      min-height: 44px;
-      line-height: 44px;
-    }
-  }
-
   .desk-links {
     display: grid;
     gap: 0.1rem;
@@ -1353,11 +1260,17 @@ const get = managerDownload
     }
 
     .menu-panel-resources {
-      width: min(68rem, 100%);
+      width: min(46rem, 100%);
     }
 
     .res {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 1.6rem;
+    }
+
+    .res ul {
+      display: grid;
+      gap: 0.35rem;
     }
 
     /* On a wide screen the link goes to the hub and the arrow beside it opens the menu; its name
