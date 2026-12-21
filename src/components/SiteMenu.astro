@@ -275,7 +275,8 @@ const get = managerDownload
       <div class="menu-panel menu-panel-cloud" id="menu-cloud" data-menu-panel hidden>
         <div class="cloud">
           <a class="cloud-brand" href={url("burrow-bubble/")} aria-current={Astro.url.pathname.endsWith("/burrow-bubble/") ? "page" : undefined}>
-            <img class="cloud-mark" src={url("brand/burrow-bubble/mark/burrow-bubble-mark-light.svg")} width="64" height="64" alt="" />
+            <img class="cloud-mark cloud-when-light" src={url("brand/burrow-bubble/mark/burrow-bubble-mark-light.svg")} width="64" height="64" alt="" />
+            <img class="cloud-mark cloud-when-dark" src={url("brand/burrow-bubble/mark/burrow-bubble-mark-dark.svg")} width="64" height="64" alt="" />
             <span class="mega-name cloud-name">{bb.name}</span>
             <span class="badge badge-soon mega-soon">Coming soon</span>
             <span class="mega-line cloud-line">{bb.short}</span>
@@ -1081,16 +1082,64 @@ const get = managerDownload
     gap: 1.1rem;
   }
 
-  /* The site's older header rules clear a hovered or current link's background, so these say more. */
+  /* Its colors: sky blue in the light theme; in the dark, Burrow Bubble's own night sky (its
+     sky's two colors, as on its pages), with Pearl text and its Sheen for the frame. The docs don't
+     load the site's styles, so the theme is read here. The site's older header rules clear a
+     hovered or current link's background, so these say more. */
+  .cloud-brand {
+    --cloud-bg: #bfe3f2;
+    --cloud-fg: #24121b;
+    --cloud-line: #24121b;
+    --cloud-frame: #24121b;
+  }
+
+  :global(:root[data-theme="dark"]) .cloud-brand {
+    --cloud-bg: linear-gradient(160deg, #1c1535, #352a5e);
+    --cloud-fg: #f2eef6;
+    --cloud-line: #d9d2e6;
+    --cloud-frame: #b4a4f0;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme="light"])) .cloud-brand {
+      --cloud-bg: linear-gradient(160deg, #1c1535, #352a5e);
+      --cloud-fg: #f2eef6;
+      --cloud-line: #d9d2e6;
+      --cloud-frame: #b4a4f0;
+    }
+  }
+
+  .cloud-when-dark {
+    display: none !important;
+  }
+
+  :global(:root[data-theme="dark"]) .cloud-when-light {
+    display: none !important;
+  }
+
+  :global(:root[data-theme="dark"]) .cloud-when-dark {
+    display: block !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme="light"])) .cloud-when-light {
+      display: none !important;
+    }
+
+    :global(:root:not([data-theme="light"])) .cloud-when-dark {
+      display: block !important;
+    }
+  }
+
   .site-menu .menu-panel .cloud-brand {
     display: grid;
     justify-items: start;
     align-content: start;
     gap: 0.35rem;
     padding: 1rem;
-    border: 2px solid #24121b;
-    background: #bfe3f2;
-    color: #24121b;
+    border: 2px solid var(--cloud-frame);
+    background: var(--cloud-bg);
+    color: var(--cloud-fg);
     box-shadow: 3px 3px 0 #24121b;
     text-decoration: none;
     transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
@@ -1098,8 +1147,8 @@ const get = managerDownload
 
   .site-menu .menu-panel .cloud-brand:hover,
   .site-menu .menu-panel .cloud-brand[aria-current] {
-    color: #24121b;
-    background: #bfe3f2;
+    color: var(--cloud-fg);
+    background: var(--cloud-bg);
   }
 
   .site-menu .menu-panel .cloud-brand:hover {
@@ -1112,9 +1161,12 @@ const get = managerDownload
     outline-offset: 3px;
   }
 
-  .menu-panel .cloud-brand .mega-name,
+  .menu-panel .cloud-brand .mega-name {
+    color: var(--cloud-fg);
+  }
+
   .menu-panel .cloud-brand .mega-line {
-    color: #24121b;
+    color: var(--cloud-line);
   }
 
   .cloud-name {
@@ -1122,7 +1174,7 @@ const get = managerDownload
     font-size: 1.15rem;
   }
 
-  /* The sticker is light in both themes, so its mark is always the light one. */
+  /* The mark matches the card: the light one on sky blue, the dark one on the night sky. */
   .cloud-mark {
     display: block;
     width: 4rem;
