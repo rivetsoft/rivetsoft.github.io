@@ -255,7 +255,7 @@ for (const width of [360, 390, 600, 800, 1024, 1185, 1280, 1440, 1920]) {
   check("the phone's sheet folds the Apps list open", await tap.locator("#menu-apps").isVisible());
   await tap.getByRole("button", { name: "Resources menu" }).click();
   check("the phone's sheet folds the Resources list open", await tap.locator("#menu-resources").isVisible());
-  check("the Resources list holds learning, building, and the blog, roadmap and releases", (await tap.locator("#menu-resources .mega-name").allTextContents()).join(",") === "Docs,Install,Shortcuts,Developers,The rivet command,Plugins,Blog,Roadmap,Releases");
+  check("the Resources list holds learning, building, and the blog, roadmap and assets", (await tap.locator("#menu-resources .mega-name").allTextContents()).join(",") === "Docs,Install,Releases,Developers,Plugins,Blog,Roadmap,Assets");
   check("Blog is in Resources, not a link of its own", (await tap.locator(".nav-main > a", { hasText: "Blog" }).count()) === 0);
   await tap.getByRole("button", { name: "Cloud menu" }).click();
   check("the phone's sheet folds the Cloud list open", await tap.locator("#menu-cloud").isVisible());

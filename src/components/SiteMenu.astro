@@ -2,8 +2,8 @@
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
 // with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
 // Burrow Bubble microsite, which Riveting's page belongs to: its mark and name at the left, its pages and
-// docs at the right) and Resources (three short columns: learning Rivet, building for it, and the blog,
-// roadmap and releases). Apps not released yet sit in a Coming soon row of their own at the bottom of Apps, with no link
+// docs at the right) and Resources (three short columns: getting and learning Rivet, building for it, and
+// the blog, roadmap and assets). Apps not released yet sit in a Coming soon row of their own at the bottom of Apps, with no link
 // unless they have a page elsewhere (Riveting's). Rivet Manager sits in a row of its own under the Apps
 // columns. Without JavaScript, each menu is a plain link to its hub's page. On a wide screen a menu opens
 // under its own link, kept inside the header's width; on a phone, the menus open in place as sections of
@@ -63,7 +63,7 @@ const resourceGroups = [
     items: [
       resource("docs"),
       { id: "install", label: "Install", path: "docs/getting-started/install/", line: "Rivet Manager, an AppImage or pacman on Arch." },
-      { id: "keys", label: "Shortcuts", path: "docs/keys/", line: "The keys the apps share, and how to change them." },
+      resource("releases"),
     ],
   },
   {
@@ -71,7 +71,6 @@ const resourceGroups = [
     label: "Build",
     items: [
       resource("developers"),
-      { id: "rivet-command", label: "The rivet command", path: "docs/developers/rivet-command/", line: "Make, check, screenshot and release an app." },
       { id: "plugins", label: "Plugins", path: "plugins/", line: "Official and shared plugins for Rivet Shell." },
     ],
   },
@@ -81,7 +80,7 @@ const resourceGroups = [
     items: [
       { id: "blog", label: "Blog", path: "blog/", line: "Progress, releases and comparisons." },
       resource("roadmap"),
-      resource("releases"),
+      resource("assets"),
     ],
   },
 ];
