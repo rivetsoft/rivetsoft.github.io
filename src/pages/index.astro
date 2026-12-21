@@ -61,6 +61,18 @@ const floaters = slots.map((slot, i) => ({
   icon: strip[i % strip.length].icon,
   blur: slot.size >= 70 ? 9 : slot.size >= 56 ? 4 : 0,
 }));
+// The Apps callout's picture: the apps' icons as a loose pile of stickers, each one a link with its
+// name on a tag. Rows of five, four and four, nudged and tilted by hand so the pile looks dropped,
+// not ruled; it repeats for more apps than there are spots.
+const pileSpots = [
+  [5, 7, -8], [23, 3, 5], [41, 9, -3], [59, 4, 8], [77, 8, -6],
+  [8, 35, 6], [27, 39, -9], [46, 33, 4], [65, 38, -5],
+  [15, 64, -4], [34, 67, 9], [53, 62, -7], [73, 66, 3],
+];
+const pile = outApps.map((app, i) => {
+  const [x, y, r] = pileSpots[i % pileSpots.length];
+  return { name: app.name, href: url(app.page ?? `${app.slug}/`), icon: url((app.icon ?? app.homeIcon)!), x, y, r, side: x < 20 ? "left" : x > 60 ? "right" : "middle", low: y > 50, delay: (i * 0.7) % 5 };
+});
 const install = url("docs/getting-started/install/#get-started");
 const calloutSizes = shotSizes.pair;
 const callouts = [
@@ -181,13 +193,24 @@ const developers = [
     <ul class="callouts">
       {callouts.map((item) => (
         <li class={"callout callout-" + item.id}>
-          <a class="callout-pic" href={url(item.href)} tabindex="-1" aria-hidden="true">
-            {item.shot ? (
+          {item.shot ? (
+            <a class="callout-pic" href={url(item.href)} tabindex="-1" aria-hidden="true">
               <Screenshot img={item.shot} alt="" sizes={calloutSizes} />
-            ) : (
-              <span class="callout-icons">{outApps.map((app) => <img src={url((app.icon ?? app.homeIcon)!)} width="48" height="48" alt="" loading="lazy" />)}</span>
-            )}
-          </a>
+            </a>
+          ) : (
+            <div class="callout-pic pile">
+              <ul aria-label={item.name}>
+                {pile.map((app) => (
+                  <li class={"pile-" + app.side + (app.low ? " pile-low" : "")} style={`--x: ${app.x}%; --y: ${app.y}%; --r: ${app.r}deg; --d: -${app.delay}s`}>
+                    <a href={app.href}>
+                      <img src={app.icon} width="96" height="96" alt="" loading="lazy" />
+                      <span class="pile-tag">{app.name}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
           <div class="callout-body">
             <p class="callout-name">
               <img src={url(item.icon)} width="32" height="32" alt="" loading="lazy" />

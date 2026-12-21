@@ -4262,19 +4262,118 @@ picture {
   border: 0;
   border-radius: 0;
 }
-.callout-icons {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  align-content: center;
-  gap: 0.6rem;
-  height: 100%;
-  box-sizing: border-box;
-  padding: 1rem 1.4rem;
-  background: #e9dee5;
+/* The Apps callout's picture: the icons dropped in a pile of stickers on a dotted board, each
+   tilted, with ink's hard shadow. Pointing at one (or tabbing to it) lifts it off the pile,
+   straightens it and shows its name on a tag; it links to the app's page. With motion allowed,
+   each sticker sways a little in place, out of step with its neighbors. */
+.pile {
+  position: relative;
+  background:
+    radial-gradient(circle, rgb(36 18 27 / 0.16) 1px, transparent 1.4px) 0 0 / 14px 14px,
+    #e9dee5;
 }
-.callout-icons img {
+.pile ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  inset: 0;
+}
+.pile li {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 17%;
+  margin: 0;
+  transform: rotate(var(--r));
+}
+.pile a {
+  position: relative;
+  display: block;
+  transition: transform 0.18s ease-out;
+}
+.pile img {
+  display: block;
   width: 100%;
   height: auto;
+  object-fit: contain;
+  filter: drop-shadow(3px 3px 0 #24121b);
+  transition: filter 0.18s ease-out;
+}
+.pile-tag {
+  position: absolute;
+  top: 82%;
+  left: 50%;
+  translate: -50% 0;
+  padding: 0.2rem 0.45rem;
+  border: 2px solid #24121b;
+  background: #fff;
+  box-shadow: 2px 2px 0 #24121b;
+  color: #24121b;
+  font: 700 0.72rem/1.1 "Space Mono", ui-monospace, monospace;
+  white-space: nowrap;
+  opacity: 0;
+  rotate: -3deg;
+  pointer-events: none;
+  transition: opacity 0.15s ease-out;
+}
+.pile-left .pile-tag {
+  left: 0;
+  translate: none;
+}
+.pile-right .pile-tag {
+  left: auto;
+  right: 0;
+  translate: none;
+}
+/* The bottom row's tags go above the sticker, so the picture's edge doesn't cut them. */
+.pile-low .pile-tag {
+  top: auto;
+  bottom: 88%;
+}
+.pile li:hover,
+.pile li:focus-within {
+  z-index: 5;
+}
+.pile a:hover,
+.pile a:focus-visible {
+  transform: rotate(calc(-1 * var(--r))) translateY(-8%) scale(1.12);
+}
+.pile a:hover img,
+.pile a:focus-visible img {
+  filter: drop-shadow(6px 6px 0 #24121b);
+}
+.pile a:hover .pile-tag,
+.pile a:focus-visible .pile-tag {
+  opacity: 1;
+}
+.pile a:focus-visible {
+  outline: 3px solid #24121b;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pile li {
+    animation: pile-sway 5s ease-in-out var(--d) infinite alternate;
+  }
+  .pile li:hover,
+  .pile li:focus-within {
+    animation-play-state: paused;
+  }
+}
+@keyframes pile-sway {
+  from {
+    transform: rotate(calc(var(--r) - 2.5deg));
+  }
+  to {
+    transform: rotate(calc(var(--r) + 2.5deg));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pile a,
+  .pile img,
+  .pile-tag {
+    transition: none;
+  }
 }
 .callout-body {
   display: flex;
