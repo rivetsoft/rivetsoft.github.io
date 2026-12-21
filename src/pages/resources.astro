@@ -1,12 +1,71 @@
 ---
-// What the header's Resources menu holds, as a page: where the menu's link goes, and what shows
-// without JavaScript.
+// Every resource on one page, the map the header's Resources menu leaves out: learning Rivet,
+// building for it, the blog, roadmap, releases, assets and privacy, Burrow Bubble's docs and where
+// to find Rivetsoft. Each is a sticker card in its section's color, with a Throwback picture.
+import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
+import Throwback from "../components/Throwback.astro";
+import { blueskyUrl, mastodonUrl, repoUrl, xUrl, youtubeUrl } from "../data/apps";
 import { resources } from "../data/resources";
 import { url } from "../paths";
 import { breadcrumb, siteRoot } from "../seo";
 
-const description = "Docs, developer docs, every release, the roadmap and Rivetsoft's brand assets.";
+const description = "Rivet's docs, guides for making apps, the blog, the roadmap, every release, brand assets and where to find Rivetsoft.";
+const resource = (id: string) => resources.find((item) => item.id === id)!;
+const latest = (await getCollection("blog")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
+const dateOf = (date: Date) => date.toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" });
+
+type Card = { label: string; line: string; href: string; icon: string };
+const groups: { id: string; label: string; tone: string; cards: Card[] }[] = [
+  {
+    id: "learn",
+    label: "Learn",
+    tone: "yellow",
+    cards: [
+      { label: "Docs", line: resource("docs").line, href: url("docs/"), icon: "floppy" },
+      { label: "Install", line: "Rivet Manager, an AppImage or pacman on Arch.", href: url("docs/getting-started/install/"), icon: "cd" },
+      { label: "Shortcuts", line: "The keys the apps share, and how to change them.", href: url("docs/keys/"), icon: "cursor" },
+      { label: "Connect accounts", line: "Add an account once, and Rivet Calendar and every other app that signs in can use it.", href: url("docs/accounts/"), icon: "globe" },
+      { label: "How colors work", line: "The color files Rivet reads, and the accent and preset names.", href: url("docs/colors/"), icon: "yinyang" },
+      { label: "Burrow Bubble docs", line: "Set up the early build on your own server and connect the apps to it.", href: url("docs/burrow-bubble/"), icon: "alien" },
+    ],
+  },
+  {
+    id: "build",
+    label: "Build",
+    tone: "pink",
+    cards: [
+      { label: "Developers", line: resource("developers").line, href: url("docs/developers/"), icon: "bolt" },
+      { label: "The rivet command", line: "Make, check, screenshot and release an app.", href: url("docs/developers/rivet-command/"), icon: "pager" },
+      { label: "Crates", line: "The shared parts the apps are built from.", href: url("docs/developers/crates/"), icon: "die" },
+      { label: "Components", line: "Every shared part of an app in light and dark, and the call that draws it.", href: url("docs/developers/components/"), icon: "tamagotchi" },
+      { label: "Plugins", line: "Official and shared plugins for Rivet Shell.", href: url("plugins/"), icon: "squiggle" },
+      { label: "Contributing", line: "Set up a computer, find your way around the code and send a change.", href: url("docs/contributing/"), icon: "heart" },
+    ],
+  },
+  {
+    id: "more",
+    label: "More",
+    tone: "green",
+    cards: [
+      { label: "Roadmap", line: resource("roadmap").line, href: url("roadmap/"), icon: "hourglass" },
+      { label: "Releases", line: resource("releases").line, href: url("releases/"), icon: "cassette" },
+      { label: "Assets", line: resource("assets").line, href: url("assets/"), icon: "burst" },
+      { label: "App privacy", line: "No telemetry. What the apps do send, and how to stop it.", href: url("docs/privacy/"), icon: "eye" },
+      { label: "Site privacy", line: "What this site records: not much.", href: url("privacy/"), icon: "lavalamp" },
+    ],
+  },
+];
+const community: Card[] = [
+  { label: "GitHub", line: "The source, issues and ideas.", href: repoUrl, icon: "cd" },
+  { label: "Discussions", line: "Suggest an idea or ask a question.", href: `${repoUrl}/discussions`, icon: "smiley" },
+];
+const socials = [
+  { label: "Mastodon", href: mastodonUrl },
+  { label: "Bluesky", href: blueskyUrl },
+  { label: "YouTube", href: youtubeUrl },
+  { label: "X", href: xUrl },
+];
 ---
 
 <Base
@@ -20,69 +79,291 @@ const description = "Docs, developer docs, every release, the roadmap and Rivets
     ]),
   ]}
 >
-  <header class="blog-head">
+  <header class="blog-head res-head">
     <h1>Resources</h1>
-    <p>{description}</p>
+    <p class="res-tag">Everything but the apps.</p>
+    <p>How to install and use them, how to make your own, what's coming next and where to find us.</p>
   </header>
-  <ul class="res-cards">
-    {
-      resources.map((item) => (
+  {
+    groups.map((group) => (
+      <section class={"res-group res-" + group.tone} aria-labelledby={"res-" + group.id}>
+        <h2 id={"res-" + group.id}>{group.label}</h2>
+        <ul class="res-grid">
+          {group.id === "more" && (
+            <li class="res-blog">
+              <div class="res-card">
+                <Throwback name="pager" />
+                <a class="res-name" href={url("blog/")}>Blog</a>
+                <span class="res-line">Progress, releases and comparisons.</span>
+                <p class="res-sub">Latest posts</p>
+                <ul class="res-posts">
+                  {latest.map((post) => (
+                    <li>
+                      <a href={url(`blog/${post.id}/`)}>{post.data.shortTitle ?? post.data.title}</a> <span>{dateOf(post.data.date)}</span>
+                    </li>
+                  ))}
+                </ul>
+                <a class="res-more" href={url("blog/")}>All posts →</a>
+              </div>
+            </li>
+          )}
+          {group.cards.map((card) => (
+            <li>
+              <a class="res-card" href={card.href}>
+                <Throwback name={card.icon} />
+                <span class="res-name">{card.label}</span>
+                <span class="res-line">{card.line}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+  <section class="res-group res-blue" aria-labelledby="res-community">
+    <h2 id="res-community">Community</h2>
+    <ul class="res-grid">
+      {community.map((card) => (
         <li>
-          <a href={url(item.path)}>
-            <strong>{item.label}</strong>
-            <span>{item.line}</span>
+          <a class="res-card" href={card.href}>
+            <Throwback name={card.icon} />
+            <span class="res-name">{card.label}</span>
+            <span class="res-line">{card.line}</span>
           </a>
         </li>
-      ))
-    }
-  </ul>
+      ))}
+      <li>
+        <div class="res-card res-follow">
+          <Throwback name="peace" />
+          <span class="res-name">Follow</span>
+          <ul>
+            {socials.map((social) => <li><a href={social.href}>{social.label}</a></li>)}
+          </ul>
+        </div>
+      </li>
+    </ul>
+  </section>
 </Base>
 
 <style>
-  :global(main) .res-cards {
+  .res-tag {
+    margin: 0 0 0.4rem !important;
+    color: var(--fg) !important;
+    font-size: clamp(1.4rem, 3vw, 1.9rem) !important;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .res-group {
+    margin: 0 0 2.75rem;
+  }
+
+  .res-group h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+  }
+
+  :global(main) .res-grid,
+  :global(main) .res-grid li,
+  :global(main) .res-follow ul,
+  :global(main) .res-follow li,
+  :global(main) .res-posts,
+  :global(main) .res-posts li {
+    max-width: none;
+  }
+
+  .res-grid {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
-    gap: 1rem;
-    max-width: none;
-    margin: 0 0 3rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr));
+    gap: 1.25rem;
+    margin: 0;
     padding: 0;
   }
 
-  :global(main) .res-cards li {
-    max-width: none;
+  .res-grid > li {
     margin: 0;
   }
 
-  .res-cards a {
+  .res-yellow { --res: #fff270; }
+  .res-pink { --res: #e07aab; }
+  .res-green { --res: #3ecf9a; }
+  .res-blue { --res: #8ad4f6; }
+
+  /* A sticker card: the section's color, an ink frame and a hard shadow, its Throwback picture at
+     the top. A card that is one link presses into its shadow on hover, like the site's buttons. */
+  .res-card {
     display: grid;
-    gap: 0.3rem;
+    align-content: start;
+    gap: 0.35rem;
     height: 100%;
     box-sizing: border-box;
-    padding: 1rem 1.1rem;
+    padding: 1.1rem 1.2rem 1.25rem;
     border: 2px solid #24121b;
-    background: var(--bg-raised);
-    box-shadow: 4px 4px 0 var(--shadow-hard);
-    color: var(--fg);
+    background: var(--res);
+    box-shadow: 5px 5px 0 var(--shadow-hard);
+    color: #24121b;
+    text-decoration: none;
+    --throwback-shadow: #24121b;
+  }
+
+  .res-card :global(.throwback) {
+    width: 2.6rem;
+    height: 2.6rem;
+    margin-bottom: 0.35rem;
+  }
+
+  a.res-card {
+    transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+  }
+
+  a.res-card:hover {
+    color: #24121b;
+    background: var(--res);
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0 var(--shadow-hard);
+  }
+
+  a.res-card:focus-visible,
+  .res-card a:focus-visible {
+    outline: 3px solid var(--pink-text);
+    outline-offset: 3px;
+  }
+
+  .res-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #24121b;
+  }
+
+  .res-line {
+    color: #24121b;
+    line-height: 1.4;
+  }
+
+  .res-card a {
+    color: #24121b;
+  }
+
+  .res-blog {
+    grid-column: 1 / -1;
+  }
+
+  /* Three across on a wide screen, so each section fills its rows: six cards in two rows, and the
+     blog's card beside and over five others. */
+  @media (min-width: 900px) {
+    .res-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .res-blog {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+  }
+
+  a.res-name {
     text-decoration: none;
   }
 
-  .res-cards a:hover,
-  .res-cards a:focus-visible {
-    background: #0084b8;
-    color: #e9dee5;
+  a.res-name:hover,
+  .res-posts a:hover,
+  .res-more:hover,
+  .res-follow a:hover {
+    text-decoration: underline;
+    color: #24121b;
   }
 
-  .res-cards strong {
-    font-size: 1.2rem;
+  .res-sub {
+    margin: 0.8rem 0 0.2rem !important;
+    font: 700 0.75rem/1.2 "Space Mono", ui-monospace, monospace;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #24121b !important;
   }
 
-  .res-cards a:hover span,
-  .res-cards a:focus-visible span {
-    color: #e9dee5;
+  .res-posts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.15rem;
   }
 
-  .res-cards span {
-    color: var(--muted);
+  .res-posts li {
+    margin: 0;
+  }
+
+  .res-posts a {
+    display: inline-block;
+    padding: 0.35rem 0;
+    font-weight: 600;
+  }
+
+  .res-posts span {
+    display: block;
+    font-size: 0.85rem;
+  }
+
+  .res-more {
+    justify-self: start;
+    margin-top: 0.4rem;
+    padding: 0.4rem 0;
+    font: 700 0.9rem/1.2 "Space Mono", ui-monospace, monospace;
+    text-decoration: none;
+  }
+
+  .res-follow ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.1rem;
+    margin: 0.2rem 0 0;
+    padding: 0;
+  }
+
+  .res-follow li {
+    margin: 0;
+  }
+
+  .res-follow a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  /* On a phone each card is a row: its picture at the left, its words beside it, so the page
+     stays short. */
+  @media (max-width: 599px) {
+    .res-grid {
+      gap: 0.9rem;
+    }
+
+    .res-card {
+      grid-template-columns: 2.4rem minmax(0, 1fr);
+      column-gap: 0.9rem;
+      row-gap: 0.2rem;
+      padding: 0.9rem 1rem;
+    }
+
+    .res-card > * {
+      grid-column: 2;
+    }
+
+    .res-card > :global(.throwback) {
+      grid-column: 1;
+      grid-row: 1 / span 2;
+      width: 2.4rem;
+      height: 2.4rem;
+      margin: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    a.res-card {
+      transition: none;
+    }
   }
 </style>
