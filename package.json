@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "astro dev --host 0.0.0.0 --port 43123",
     "build": "astro build",
-    "test": "node --experimental-strip-types --test test/release-model.test.ts test/plugin-model.test.ts test/roadmap-model.test.ts test/app-model.test.ts test/releases-page.test.ts test/blog-posts.test.ts test/links.test.ts test/developers.test.ts test/docs-examples.test.ts",
+    "test": "node --experimental-strip-types --test test/release-model.test.ts test/plugin-model.test.ts test/roadmap-model.test.ts test/app-model.test.ts test/releases-page.test.ts test/blog-posts.test.ts test/links.test.ts test/developers.test.ts test/docs-examples.test.ts test/i18n.test.ts",
     "preview": "astro preview --host 0.0.0.0 --port 43123",
     "releases:snapshot": "node scripts/releases-snapshot.mjs",
     "developers:sync": "node scripts/developers-sync.mjs",
@@ -14,7 +14,8 @@
     "test:visual": "node scripts/visual-check.mjs",
     "test:layout": "node scripts/layout-check.mjs",
     "test:contrast": "node scripts/contrast-check.mjs",
-    "brand:png": "node --experimental-strip-types scripts/brand-png.mjs"
+    "brand:png": "node --experimental-strip-types scripts/brand-png.mjs",
+    "i18n:extract": "node --experimental-strip-types --no-warnings scripts/i18n-extract.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "4.0.12",
@@ -25,6 +26,7 @@
     "astro": "5.18.2"
   },
   "devDependencies": {
+    "parse5": "^8.1.1",
     "playwright": "1.65.1"
   }
 }

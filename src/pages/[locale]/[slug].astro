@@ -1,0 +1,13 @@
+---
+import AppRoute from "../[slug].astro";
+import { pageApps } from "../../data/apps";
+import { locales } from "../../i18n/config";
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) => pageApps.map((app) => ({ params: { locale: locale.path, slug: app.slug }, props: { app } })));
+}
+
+const { app } = Astro.props;
+---
+
+<AppRoute app={app} />

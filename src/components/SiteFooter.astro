@@ -59,7 +59,7 @@ const social = [
                 <h3><a href={url(groupPaths[group.id])}>{group.label}</a></h3>
                 <ul>
                   {group.apps.map((app) => (
-                    <li>
+                    <li data-en-only={app.comingSoon ? "true" : undefined}>
                       {app.comingSoon && !app.page ? (
                         <span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span>
                       ) : app.comingSoon ? (
@@ -79,13 +79,13 @@ const social = [
         <h2 id="rf-desktop"><a href={url("desktop/")}>Desktop</a></h2>
         <ul>
           {desktop.map((app) => (
-            <li>{app.comingSoon ? <span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span> : <a href={url(`${app.slug}/`)}>{app.name}</a>}</li>
+            <li data-en-only={app.comingSoon ? "true" : undefined}>{app.comingSoon ? <span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span> : <a href={url(`${app.slug}/`)}>{app.name}</a>}</li>
           ))}
           <li><a href={url(mixtape.docs)}>{mixtape.name}</a></li>
           <li><a href={url("plugins/")}>Plugins</a></li>
         </ul>
       </section>
-      <section class="rf-col" aria-labelledby="rf-cloud">
+      <section class="rf-col" aria-labelledby="rf-cloud" data-en-only="true">
         <h2 id="rf-cloud"><a href={url("burrow-bubble/")}>Cloud</a></h2>
         <ul>
           <li><span class="rf-soon"><a href={url("burrow-bubble/")}>Burrow Bubble</a> <span class="badge badge-soon">Soon</span></span></li>
@@ -100,7 +100,7 @@ const social = [
           <li><a href={url("docs/getting-started/install/")}>Install</a></li>
           <li><a href={url("manager/")}>Rivet Manager</a></li>
           {welcomeSoon.map((app) => (
-            <li><span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span></li>
+            <li data-en-only="true"><span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span></li>
           ))}
         </ul>
       </section>

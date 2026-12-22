@@ -1,0 +1,14 @@
+---
+// The same page's address in each language, for search engines. Nothing on a page that is
+// only in English.
+import { barePath, locales } from "../i18n/config";
+import { translatedPaths } from "../i18n/pages";
+
+const path = barePath(Astro.url.pathname);
+const languages = translatedPaths.has(path)
+  ? [{ path: "", code: "en" }, ...locales].map((locale) => ({ code: locale.code, href: new URL(`${locale.path ? `${locale.path}/` : ""}${path}`, Astro.site).href }))
+  : [];
+---
+
+{languages.map((language) => <link rel="alternate" hreflang={language.code} href={language.href} />)}
+{languages.length > 0 && <link rel="alternate" hreflang="x-default" href={languages[0].href} />}

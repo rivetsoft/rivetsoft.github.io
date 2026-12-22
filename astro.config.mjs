@@ -3,6 +3,7 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
 import rehypeBlogTables from "./src/rehype-blog-tables.mjs";
+import { locales } from "./src/i18n/config.ts";
 
 import { allApps, mastodonUrl } from "./src/data/apps.ts";
 
@@ -32,6 +33,22 @@ const developerDocs = [
 function codeTheme(name) {
   return JSON.parse(readFileSync(new URL(`./src/styles/${name}`, import.meta.url), "utf8"));
 }
+
+// Astro's i18n routing for the translated pages. It is added after Starlight has read the config,
+// because Starlight would otherwise make every docs page again under each language.
+const i18nRouting = {
+  name: "i18n-routing",
+  hooks: {
+    "astro:config:setup": ({ updateConfig }) =>
+      updateConfig({
+        i18n: {
+          defaultLocale: "en",
+          locales: ["en", ...locales.map(({ path, code }) => (path === code ? code : { path, codes: [code] }))],
+          routing: { prefixDefaultLocale: false },
+        },
+      }),
+  },
+};
 
 export default defineConfig({
   markdown: { rehypePlugins: [rehypeBlogTables] },
@@ -176,6 +193,12 @@ export default defineConfig({
         },
       ],
     }),
-    sitemap(),
+    sitemap({
+      i18n: {
+        defaultLocale: "en",
+        locales: { en: "en", ...Object.fromEntries(locales.map(({ path, code }) => [path, code])) },
+      },
+    }),
+    i18nRouting,
   ],
 });

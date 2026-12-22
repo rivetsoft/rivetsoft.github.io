@@ -116,7 +116,7 @@ const description = "Every Rivet app and Softcore release, newest first, with it
       <input id="rel-q" type="search" name="q" autocomplete="off" />
     </div>
     <p class="rel-summary">
-      <span data-rel-status role="status">{releases.length} releases</span>
+      <span data-rel-status role="status" data-t-all="{count} releases" data-t-some="{shown} of {count} releases"><span translate="no">{releases.length}</span> releases</span>
       <button type="reset" class="chip" data-rel-clear>Clear filters</button>
     </p>
   </form>
@@ -169,7 +169,7 @@ const description = "Every Rivet app and Softcore release, newest first, with it
                     </a>
                     {asset.checksumUrl && (
                       <a class="checksum" href={asset.checksumUrl}>
-                        sha256<span class="vh"> checksum for {asset.name}</span>
+                        sha256<span class="vh"> checksum for <span translate="no">{asset.name}</span></span>
                       </a>
                     )}
                   </li>
@@ -270,7 +270,7 @@ const description = "Every Rivet app and Softcore release, newest first, with it
         item.hidden = !show;
         if (show) shown += 1;
       });
-      status.textContent = shown === items.length ? items.length + " releases" : shown + " of " + items.length + " releases";
+      status.textContent = status.getAttribute(shown === items.length ? "data-t-all" : "data-t-some").replace("{shown}", shown).replace("{count}", items.length);
       empty.hidden = shown > 0;
     }
 

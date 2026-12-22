@@ -4,6 +4,7 @@ import PageBand from "../components/PageBand.astro";
 import { url } from "../paths";
 // Drawn into the page, not loaded as a picture, so its words use the site's own font.
 import art from "../assets/mascot/not-found.svg?raw";
+import { locales } from "../i18n/config";
 
 // The field under the band: mushrooms scattered by a fixed sequence, so every build draws the
 // same field. Ones lower down are nearer, so they are bigger and drawn last.
@@ -66,6 +67,11 @@ const fieldSvg = [...field.map((m) => ({ y: m.y, svg: mushroom(m) })), ...grass.
     />
   </PageBand>
   <svg class="mushroom-field" viewBox="0 0 1200 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true" set:html={fieldSvg} />
+  {/* A page that isn't translated: go to the English one. */}
+  <script is:inline define:vars={{ prefixes: locales.map((locale) => `/${locale.path}/`) }}>
+    var prefix = prefixes.find(function (p) { return location.pathname.indexOf(p) === 0; });
+    if (prefix) location.replace(location.pathname.slice(prefix.length - 1) + location.search + location.hash);
+  </script>
 </Base>
 
 <script is:inline>

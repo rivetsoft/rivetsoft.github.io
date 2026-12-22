@@ -1,0 +1,10 @@
+---
+import Releases from "../releases.astro";
+import { locales } from "../../i18n/config";
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.path } }));
+}
+---
+
+<Releases />

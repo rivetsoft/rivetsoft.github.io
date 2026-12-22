@@ -1,6 +1,7 @@
 ---
 import Default from "@astrojs/starlight/components/Head.astro";
 import { shareImage } from "../seo";
+import Alternates from "./Alternates.astro";
 
 const data = Astro.locals.starlightRoute.entry.data;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -46,6 +47,7 @@ const imageAlt = shareImage.alt;
 ---
 
 <Default />
+<Alternates />
 <meta property="og:image" content={image} />
 <meta property="og:image:width" content={String(shareImage.width)} />
 <meta property="og:image:height" content={String(shareImage.height)} />
