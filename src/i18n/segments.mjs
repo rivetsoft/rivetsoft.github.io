@@ -11,6 +11,12 @@ const META = new Set(["description", "og:title", "og:description", "og:image:alt
 const STRUCTURED = new Set(["name", "headline", "description"]);
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const DATE = new RegExp(`\\b(\\d{1,2}) (${MONTHS.join("|")}) (\\d{4})\\b`, "g");
+// Starlight's heading anchors and the icons page's copy buttons. The third says whether the part
+// in the middle is translated too.
+const AROUND = [
+  [/^Section titled “(.*)”$/, "Section titled “{0}”", true],
+  [/^Copy the call for (.*)$/, "Copy the call for {0}", false],
+];
 const VERSION = /\b\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?\b/g;
 
 const attr = (node, name) => node.attrs?.find((a) => a.name === name);
@@ -92,6 +98,14 @@ function visit(document, say, names, code) {
     const tail = raw.match(/\s*$/)[0];
     const core = raw.trim();
     if (!core) return undefined;
+    // A fixed phrase around a heading or a name: one string, whatever it goes around.
+    for (const [pattern, english, inner] of AROUND) {
+      const [, value] = core.match(pattern) ?? [];
+      if (value === undefined) continue;
+      const found = say({ key: english }, { key: english });
+      const filled = inner ? (translate(value) ?? value) : value;
+      return found && lead + found.text.replace("{0}", () => filled) + tail;
+    }
     const plain = template(core);
     if (!wordy(plain.key, names)) return plain.values.some((v) => v.date !== undefined) ? lead + fill(plain.key, plain.values, code) + tail : undefined;
     const found = say(plain, template(core, names));
@@ -162,11 +176,48 @@ function each(node, fn) {
   }
 }
 
-/** Takes out what only the English page shows: everything about apps that aren't released, and the
-    docs' sidebar and previous and next links, which the translated install guide doesn't have. */
+// What isn't released. In the docs, a row, list item, paragraph or table column that is about one
+// of these is left out of the translated page.
+const HELD = "(?:Rivet )?(?:Mail|Contacts|Bookmarks|Recap|Calc|Riveting|Burrow Bubble)";
+const STARTS_HELD = new RegExp(`^\\s*(?:In |With (?:a )?|Site icons in )?${HELD}(?![\\p{L}-])`, "u");
+const HELD_COLUMN = new RegExp(`^\\s*${HELD}\\s*$`);
+const HELD_CRATE = /^\s*(rivet-(mailbox|team|integrations|marks|computer|computer-session|engine)|burrow-bubble-client)\s*$/;
+const HELD_LINK = /^\/docs\/(mail|contacts|bookmarks|recap|riveting|calc|burrow-bubble)\//;
+
+const textOf = (node) => (isText(node) ? node.value : (node.childNodes ?? []).map(textOf).join(""));
+const hasClass = (node, name) => (attr(node, "class")?.value ?? "").split(" ").includes(name);
+const all = (node, test, out = []) => {
+  for (const child of node.childNodes ?? []) {
+    if (!isElement(child)) continue;
+    if (test(child)) out.push(child);
+    all(child, test, out);
+  }
+  return out;
+};
+const heldLink = (node) => node.tagName === "a" && HELD_LINK.test(attr(node, "href")?.value ?? "");
+const cells = (row) => row.childNodes.filter((c) => c.tagName === "td" || c.tagName === "th");
+
+function trimDocs(content) {
+  for (const table of all(content, (n) => n.tagName === "table")) {
+    const rows = all(table, (n) => n.tagName === "tr");
+    const held = cells(rows[0] ?? { childNodes: [] }).map((c) => HELD_COLUMN.test(textOf(c)));
+    for (const row of rows) cells(row).forEach((cell, i) => held[i] && tree.detachNode(cell));
+  }
+  const about = (node) => {
+    if (node.tagName === "tr") return cells(node).some((c) => STARTS_HELD.test(textOf(c)) || HELD_CRATE.test(textOf(c))) && !cells(node).every((c) => c.tagName === "th");
+    if (node.tagName === "li") return STARTS_HELD.test(textOf(node)) || all(node, heldLink).length > 0;
+    if (node.tagName === "p") return STARTS_HELD.test(textOf(node)) || all(node, heldLink).length > 0;
+    return false;
+  };
+  for (const node of all(content, about)) tree.detachNode(node);
+  for (const list of all(content, (n) => (n.tagName === "ul" || n.tagName === "ol") && !n.childNodes.some(isElement))) tree.detachNode(list);
+}
+
+/** Takes out what only the English page shows: everything about apps that aren't released. */
 function trim(document) {
   each(document, (node) => {
-    if (attr(node, "data-en-only") || /(^| )(sidebar-pane|pagination-links)( |$)/.test(attr(node, "class")?.value ?? "")) tree.detachNode(node);
+    if (attr(node, "data-en-only")) tree.detachNode(node);
+    else if (hasClass(node, "sl-markdown-content")) trimDocs(node);
   });
 }
 

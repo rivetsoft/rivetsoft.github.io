@@ -7,7 +7,9 @@ import { collect } from "../src/i18n/segments.mjs";
 export const root = new URL("..", import.meta.url).pathname;
 export const dir = join(root, "src/i18n");
 export const languages = ["es", "de", "fr", "pt-br"];
-export const read = (name) => JSON.parse(readFileSync(join(dir, `${name}.json`), "utf8"));
+const json = (file) => (existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {});
+/** A language's two catalogs as one: the site's strings and the docs'. */
+export const read = (name) => ({ ...json(join(dir, `${name}.json`)), ...json(join(dir, "docs", `${name}.json`)) });
 
 /** The translated pages: whatever the build made under the first language, which has them all. */
 export function translatedPages(dist) {

@@ -1,0 +1,25 @@
+---
+// The docs under each language: the English entry drawn in the docs' layout, which the middleware
+// translates like the rest. Unreleased apps' pages are only in English.
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import { getEntry, render } from "astro:content";
+import { locales } from "../../../i18n/config";
+import { translatedDocs } from "../../../i18n/pages";
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) => translatedDocs.map((id) => ({ params: { locale: locale.path, slug: id.replace(/^docs\/?/, "") || undefined } })));
+}
+
+const { slug } = Astro.params;
+const entry = (await getEntry("docs", slug ? `docs/${slug}` : "docs"))!;
+const { Content, headings } = await render(entry);
+const { title, description, template, tableOfContents } = entry.data;
+
+// Starlight has no dictionary for this language here: its own words come out in English, and the
+// middleware translates them with the page's.
+if (!Astro.locals.t.all()) Astro.locals.t.all = () => ({}) as ReturnType<typeof Astro.locals.t.all>;
+---
+
+<StarlightPage frontmatter={{ title, description, template, tableOfContents }} headings={headings}>
+  <Content />
+</StarlightPage>

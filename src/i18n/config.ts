@@ -11,10 +11,8 @@ export const locales = [
 
 export type Locale = (typeof locales)[number];
 
-export const installPath = "docs/getting-started/install/";
-
-/** Translated pages that aren't an app's page, without a leading slash. */
-export const fixedPaths = ["", "releases/", installPath];
+/** Translated pages that aren't an app's page or a docs page, without a leading slash. */
+export const fixedPaths = ["", "releases/"];
 
 export function localeFor(pathname: string): Locale | undefined {
   const first = pathname.split("/")[1];

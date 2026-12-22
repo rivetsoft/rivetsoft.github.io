@@ -12,3 +12,16 @@ const languages = translatedPaths.has(path)
 
 {languages.map((language) => <link rel="alternate" hreflang={language.code} href={language.href} />)}
 {languages.length > 0 && <link rel="alternate" hreflang="x-default" href={languages[0].href} />}
+{/* Someone who picked a language in the menu gets this page in it when there is one. A translated page
+     is remembered for this tab, so the English-only pages it links to know which language to keep. */}
+<script is:inline>
+  try {
+    const lang = document.documentElement.lang;
+    if (lang !== "en") sessionStorage.setItem("rivet-lang-seen", lang);
+    else {
+      const pick = localStorage.getItem("rivet-lang");
+      const there = pick && pick !== "en" && document.querySelector(`link[rel="alternate"][hreflang="${pick}"]`);
+      if (there) location.replace(new URL(there.href).pathname + location.search + location.hash);
+    }
+  } catch {}
+</script>
