@@ -14,6 +14,7 @@ import { resources } from "../data/resources";
 import { mixtape } from "../data/mixtape";
 import { managerDownload } from "../data/releases";
 import RivetsoftLogo from "./RivetsoftLogo.astro";
+import LanguagePicker from "./LanguagePicker.astro";
 
 interface Props {
   current?: string;
@@ -148,7 +149,7 @@ const get = managerDownload
         </section>
         {
           appsSoon.length > 0 && (
-            <section class="mega-soon-row" aria-labelledby="menu-soon">
+            <section class="mega-soon-row" aria-labelledby="menu-soon" data-en-only="true">
               <h2 class="mega-head" id="menu-soon">Coming soon</h2>
               <ul>
                 {appsSoon.map((app) => {
@@ -246,7 +247,7 @@ const get = managerDownload
             </ul>
           </section>
           {desktopSoon.map((app) => (
-            <section class="desk-col" aria-labelledby={`menu-${app.slug}`}>
+            <section class="desk-col" aria-labelledby={`menu-${app.slug}`} data-en-only="true">
               <p class="mega-head">The login screen</p>
               <div class="mega-app desk-app is-soon">
                 {app.icon && <img src={url(app.icon)} width="48" height="48" alt="" />}
@@ -266,7 +267,7 @@ const get = managerDownload
         </p>
       </div>
     </div>
-    <div class="menu-item" data-menu>
+    <div class="menu-item" data-menu data-en-only="true">
       <a class="menu-top" href={url("burrow-bubble/")} aria-current={inCloud ? "true" : undefined} data-menu-link>Cloud</a>
       <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-cloud" data-menu-button hidden aria-current={inCloud ? "true" : undefined}>
         <span class="menu-arrow-name">Cloud</span><span class="vh"> menu</span> <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" /></svg>
@@ -347,7 +348,8 @@ const get = managerDownload
         ></path>
       </svg>
     </a>
-    <button type="button" class="theme" id="theme" aria-label="Switch to dark theme" title="Switch to dark theme">
+    <LanguagePicker />
+    <button type="button" class="theme" id="theme" aria-label="Switch to dark theme" title="Switch to dark theme" data-t-dark="Switch to dark theme" data-t-light="Switch to light theme">
       <svg class="when-light" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
         <path
           fill="none"
@@ -519,7 +521,7 @@ const get = managerDownload
       return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     }
     function label() {
-      var text = current() === "dark" ? "Switch to light theme" : "Switch to dark theme";
+      var text = themeBtn.getAttribute(current() === "dark" ? "data-t-light" : "data-t-dark");
       themeBtn.setAttribute("aria-label", text);
       themeBtn.setAttribute("title", text);
     }
@@ -791,6 +793,20 @@ const get = managerDownload
     .get {
       padding: 0 0.5rem;
       font-size: 0.78rem;
+    }
+  }
+
+  /* German and French have a longer word for Download, so their phones need the same, sooner. */
+  @media (max-width: 439px) {
+    :global(html:is(:lang(de), :lang(fr))) .site-menu {
+      column-gap: 0.4rem;
+    }
+    :global(html:is(:lang(de), :lang(fr))) .brand :global(.brand-logo) {
+      height: 1.6rem;
+    }
+    :global(html:is(:lang(de), :lang(fr))) .get {
+      padding: 0 0.4rem;
+      font-size: 0.72rem;
     }
   }
 

@@ -139,6 +139,7 @@ const developers = [
     <div class="statement-float" aria-hidden="true">
       {floaters.map((item) => (
         <img
+          data-en-only={item.icon.includes("burrow-bubble") ? "true" : undefined}
           class={item.phone ? "on-phone" : undefined}
           src={url(item.icon)}
           width="64"
@@ -180,7 +181,7 @@ const developers = [
     <h2 id="callouts-title">Pick your piece.</h2>
     <ul class="callouts">
       {callouts.map((item) => (
-        <li class={"callout callout-" + item.id}>
+        <li class={"callout callout-" + item.id} data-en-only={item.id === "burrow-bubble" ? "true" : undefined}>
           <a class="callout-pic" href={url(item.href)} tabindex="-1" aria-hidden="true">
             {item.shot ? (
               <Screenshot img={item.shot} alt="" sizes={calloutSizes} />

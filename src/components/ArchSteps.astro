@@ -23,7 +23,7 @@ const steps = archSteps(Astro.props.packages);
               </>
             )}
           </span>
-          <button type="button" class="arch-copy" data-copy={step.code}>
+          <button type="button" class="arch-copy" data-copy={step.code} data-t-copy="Copy" data-t-copied="Copied" data-t-failed="Select and copy">
             Copy
           </button>
         </div>
@@ -38,11 +38,11 @@ const steps = archSteps(Astro.props.packages);
     button.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(button.dataset.copy ?? "");
-        button.textContent = "Copied";
+        button.textContent = button.dataset.tCopied ?? "";
       } catch {
-        button.textContent = "Select and copy";
+        button.textContent = button.dataset.tFailed ?? "";
       }
-      setTimeout(() => (button.textContent = "Copy"), 1600);
+      setTimeout(() => (button.textContent = button.dataset.tCopy ?? ""), 1600);
     });
   }
 </script>
