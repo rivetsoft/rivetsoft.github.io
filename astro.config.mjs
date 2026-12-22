@@ -102,6 +102,7 @@ export default defineConfig({
       lastUpdated: false,
       pagefind: true,
       disable404Route: true,
+      routeMiddleware: "./src/i18n/route.ts",
       head: [
         // Beside the SVG icon: favicon.ico for browsers and services that don't read SVG, and
         // the icon iOS puts on the home screen.
