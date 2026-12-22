@@ -8,6 +8,7 @@ const SKIP = new Set(["script", "style", "pre", "svg", "noscript"]);
 const OPAQUE = new Set(["br", "code", "img", "kbd", "svg", "wbr"]);
 const ATTRS = ["alt", "title", "aria-label", "placeholder", "data-alt", "data-copied"];
 const META = new Set(["description", "og:title", "og:description", "og:image:alt", "twitter:title", "twitter:description", "twitter:image:alt"]);
+const STRUCTURED = new Set(["name", "headline", "description"]);
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const DATE = new RegExp(`\\b(\\d{1,2}) (${MONTHS.join("|")}) (\\d{4})\\b`, "g");
 const VERSION = /\b\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?\b/g;
@@ -108,8 +109,22 @@ function visit(document, say, names, code) {
     attributes(node);
     for (const child of node.childNodes ?? []) if (isElement(child)) inside(child);
   };
+  // Structured data: its words and the language it says it is in.
+  const structured = (node) => {
+    const text = node.childNodes[0];
+    if (!text?.value) return;
+    const walk = (value, key) => {
+      if (Array.isArray(value)) return value.map((item) => walk(item));
+      if (value && typeof value === "object") return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, walk(v, k)]));
+      if (key === "inLanguage") return code;
+      if (typeof value === "string" && STRUCTURED.has(key)) return translate(value)?.trim() ?? value;
+      return value;
+    };
+    text.value = JSON.stringify(walk(JSON.parse(text.value))).replace(/</g, "\\u003c");
+  };
   const element = (node) => {
     if (attr(node, "translate")?.value === "no") return;
+    if (node.tagName === "script" && attr(node, "type")?.value === "application/ld+json") return structured(node);
     attributes(node);
     if (skipped(node)) return;
     const children = node.childNodes;

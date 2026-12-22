@@ -16,6 +16,11 @@ test("every translation keeps its English string's tags and placeholders", () =>
   }
 });
 
+test("a page that isn't translated sends each language's address to the English page", { skip: existsSync("dist/404.html") ? false : "no dist/: run npm run build first" }, () => {
+  const html = readFileSync("dist/404.html", "utf8");
+  for (const language of languages) assert.ok(html.includes(`"/${language}/"`), `404.html lacks /${language}/`);
+});
+
 test("translated pages say their language, list the others and leave unreleased apps out", { skip: existsSync("dist/es") ? false : "no dist/: run npm run build first" }, () => {
   const pages = translatedPages("dist");
   assert.ok(pages.includes("") && pages.includes("releases/") && pages.includes("docs/getting-started/install/"));
@@ -24,6 +29,7 @@ test("translated pages say their language, list the others and leave unreleased 
       const html = readFileSync(`dist/${language}/${page}index.html`, "utf8");
       const where = `/${language}/${page}`;
       assert.match(html, new RegExp(`<html[^>]* lang="${language}"`, "i"), where);
+      for (const data of html.matchAll(/"inLanguage":"([^"]*)"/g)) assert.equal(data[1].toLowerCase(), language, `${where} structured data`);
       for (const other of ["en", ...languages, "x-default"]) assert.match(html, new RegExp(`<link rel="alternate" hreflang="${other}"`, "i"), `${where} lacks ${other}`);
       // Releases lists every release's own notes, in English.
       if (page !== "releases/") assert.doesNotMatch(html.replace(/<head>[\s\S]*?<\/head>/, ""), /Rivet (Mail|Contacts|Bookmarks|Recap|Calc)|Riveting|Burrow Bubble/, where);

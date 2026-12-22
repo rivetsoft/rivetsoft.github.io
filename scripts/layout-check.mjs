@@ -33,6 +33,8 @@ for (const id of ["menu-apps", "menu-desktop"]) {
 }
 const appPaths = ["files/", "snip/", "vice/", "calendar/", "fetch/"];
 for (const path of appPaths) if (!paths.has(path)) throw new Error(`The menus no longer link ${path}; the page list is read from them`);
+// German and French have the longest words, so their home and app pages are checked too.
+for (const language of ["de/", "fr/"]) for (const path of ["", ...appPaths]) paths.add(language + path);
 
 // The pages load Umami's script from analytics.rivetsoft.org. When that server stops answering, every
 // page's load event waits for it and each goto times out, so the checks never ask for it.
