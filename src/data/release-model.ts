@@ -151,10 +151,15 @@ function assetKind(name: string): AssetKind | "checksum" {
   return "other";
 }
 
+/** A build for FreeBSD, named like rivet-files-0.7.0-x86_64-freebsd.tar.gz. Everything else is for Linux. */
+export function isFreeBSD(name: string): boolean {
+  return /-freebsd\b/i.test(name);
+}
+
 function assetLabel(kind: AssetKind, name: string): string {
   if (kind === "appimage") return "AppImage";
   if (kind === "flatpak") return "Flatpak";
-  if (kind === "archive") return "Portable build (tar.gz)";
+  if (kind === "archive") return isFreeBSD(name) ? "FreeBSD build (tar.gz)" : "Portable build (tar.gz)";
   const ext = name.includes(".") ? name.split(".").pop() : "";
   return ext || "File";
 }
@@ -188,7 +193,8 @@ function toAssets(raw: RawAsset[] | undefined): ReleaseAsset[] {
       checksumUrl: checksum?.browser_download_url,
     });
   }
-  assets.sort((a, b) => kindOrder[a.kind] - kindOrder[b.kind] || a.name.localeCompare(b.name));
+  // FreeBSD's builds come after Linux's of the same kind, whatever their names.
+  assets.sort((a, b) => kindOrder[a.kind] - kindOrder[b.kind] || Number(isFreeBSD(a.name)) - Number(isFreeBSD(b.name)) || a.name.localeCompare(b.name));
   return assets;
 }
 
@@ -278,8 +284,9 @@ export function listReleases(raw: readonly RawRelease[], apps: readonly TagApp[]
   );
 }
 
+/** The release's Linux file of this kind: what the download buttons and install commands use. A FreeBSD build is never picked. */
 export function assetByKind(release: AppRelease, kind: AssetKind): ReleaseAsset | undefined {
-  return release.assets.find((asset) => asset.kind === kind);
+  return release.assets.find((asset) => asset.kind === kind && !isFreeBSD(asset.name));
 }
 
 /**
