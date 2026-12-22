@@ -40,7 +40,7 @@ An app installed by Flatpak, Rivet's pacman repository, a distribution package o
 - **Alpha:** every release, alpha versions included. They're newer and less tested.
 - **Edge:** a build of each app's newest code, made every night and shown by its commit and day. An app with no edge build gets its newest release. Going back from Edge replaces the edge builds with the channel's releases, even though their numbers are lower.
 
-One app can follow a channel of its own, set with `rivetctl channel APP CHANNEL` (`default` puts it back on Rivet Manager's). Its badge shows that channel.
+An app can follow a per-app channel, set with `rivetctl channel APP CHANNEL` (`default` puts it back on Rivet Manager's). Its badge shows that channel.
 
 ![Rivet Manager's Settings on the Updates page: the tray, notifications, which versions to install and how often to look](../../../../assets/screenshots/manager-settings-wide.png)
 
