@@ -25,6 +25,9 @@ for (const [message, pages] of await englishStrings()) {
   const note = notes.get(message);
   en[keyFor(message)] = { message, description: note ? `${note} ${parts.join(" ")}` : parts.join(" "), ...(note && { note }) };
 }
+// Strings a page draws only for some releases, so a build may not show them yet.
+const notShownYet = [["FreeBSD build (tar.gz)", "Shown on /releases/, beside a release's FreeBSD download."]];
+for (const [message, description] of notShownYet) en[keyFor(message)] ??= { message, description };
 writeFileSync(join(dir, "en.json"), `${JSON.stringify(en, null, 2)}\n`);
 console.log(`en.json: ${Object.keys(en).length} strings`);
 for (const language of languages) {

@@ -1218,6 +1218,10 @@
     "message": "It installs the command <0/>. <1/> makes it the default file manager.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis and pictures."
   },
+  "freebsd_alpha_most_rivet_apps_822be0": {
+    "message": "<0>FreeBSD (alpha).</0> Most Rivet apps also have an early build for FreeBSD 15 on x86_64; some things are missing or rough. Download the file ending in -x86_64-freebsd.tar.gz from the app’s release, unpack it and run <1/>. Rivet Reader needs <2/>, and Rivet Cinema <3/>. Rivet Shell, Softcore and Rivet Greeter have no FreeBSD download yet.",
+    "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis and pictures."
+  },
   "section_titled_updating_67c240": {
     "message": "Section titled “Updating”",
     "description": "Shown on /docs/getting-started/install/."
@@ -3190,5 +3194,9 @@
   "rivet_files_opens_an_archive_461ce9": {
     "message": "Rivet Files opens an archive in it from the right-click menu.",
     "description": "Shown on /vice/."
+  },
+  "freebsd_build_tar_gz_d52aac": {
+    "message": "FreeBSD build (tar.gz)",
+    "description": "Shown on /releases/, beside a release's FreeBSD download."
   }
 }
