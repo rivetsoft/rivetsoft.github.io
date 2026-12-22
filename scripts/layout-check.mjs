@@ -1,10 +1,10 @@
 // Every app page, each page under the Apps and Desktop menus, drawn at a phone's width and a
-// desktop's, failing on what broke them before: a page wider than the window, sections that run
+// desktop's, and the German and French docs, failing on what broke them before: a page wider than the window, sections that run
 // into each other, and text that touches the window's edge (a page drawn without its bands). The
 // pages come from the built menus, so a new app's page is checked as soon as it is listed. Run
 // after npm run build:  npm run test:layout
 import { createServer } from "node:http";
-import { existsSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { extname, join, normalize } from "node:path";
 import { chromium } from "playwright";
 
@@ -35,6 +35,13 @@ const appPaths = ["files/", "snip/", "vice/", "calendar/", "fetch/"];
 for (const path of appPaths) if (!paths.has(path)) throw new Error(`The menus no longer link ${path}; the page list is read from them`);
 // German and French have the longest words, so their home and app pages are checked too.
 for (const language of ["de/", "fr/"]) for (const path of ["", ...appPaths]) paths.add(language + path);
+// Their docs too, every page: a long word in a table or a heading is what pushes one past a phone.
+for (const language of ["de/", "fr/"]) {
+  for (const file of readdirSync(join(dist, language, "docs"), { recursive: true })) {
+    const path = file.split("\\").join("/");
+    if (path === "index.html" || path.endsWith("/index.html")) paths.add(`${language}docs/${path.slice(0, -"index.html".length)}`);
+  }
+}
 
 // The pages load Umami's script from analytics.rivetsoft.org. When that server stops answering, every
 // page's load event waits for it and each goto times out, so the checks never ask for it.

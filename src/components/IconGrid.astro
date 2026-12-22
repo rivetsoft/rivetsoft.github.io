@@ -66,7 +66,7 @@ const short = (icon: Icon) => (icon.set === "family" ? (icon.call.match(/Icon::\
       ))}
     </fieldset>
   </div>
-  <p class="icon-count" aria-live="polite" data-icon-count>{icons.length} icons</p>
+  <p class="icon-count" aria-live="polite" data-icon-count data-t-all="{n} icons" data-t-some="{shown} of {n} icons">{icons.length} icons</p>
   {
     sets.map((set) => {
       const setGroups = groups(set.icons);
@@ -99,11 +99,11 @@ const short = (icon: Icon) => (icon.set === "family" ? (icon.call.match(/Icon::\
                     Copy
                   </button>
                 </span>
-                <span class="icon-name">{icon.name}</span>
-                {icon.label && simple(icon.label) !== simple(icon.name) && <span class="icon-names">Read as “{icon.label}”</span>}
-                <code class="icon-call" title={icon.call}>{short(icon)}</code>
-                {icon.names.length > 0 && <span class="icon-names">{icon.set === "family" ? "Stands in for " : ""}{icon.names.join(", ")}</span>}
-                {icon.drawnBy && <span class="icon-names">Drawn by the Rivet icon {icon.drawnBy}</span>}
+                <span class="icon-name" translate="no">{icon.name}</span>
+                {icon.label && simple(icon.label) !== simple(icon.name) && <span class="icon-names" data-en-only={/Burrow Bubble|Riveting/.test(icon.label) ? "true" : undefined}>Read as <span translate="no">“{icon.label}”</span></span>}
+                <code class="icon-call" title={icon.call} translate="no">{short(icon)}</code>
+                {icon.names.length > 0 && <span class="icon-names">{icon.set === "family" ? "Stands in for " : ""}<span translate="no">{icon.names.join(", ")}</span></span>}
+                {icon.drawnBy && <span class="icon-names">Drawn by the Rivet icon <span translate="no">{icon.drawnBy}</span></span>}
               </li>
             ))}
           </ul>
@@ -135,7 +135,7 @@ const short = (icon: Icon) => (icon.set === "family" ? (icon.call.match(/Icon::\
       }
       for (const set of sets) set.hidden = !set.querySelector("[data-icon-text]:not([hidden])") && !set.querySelector("[data-icon-group]");
       const narrowed = words.length > 0 || group !== "";
-      count.textContent = narrowed ? `${shown} of ${cards.length} icons` : `${cards.length} icons`;
+      count.textContent = (narrowed ? count.dataset.tSome! : count.dataset.tAll!).replace("{shown}", String(shown)).replace("{n}", String(cards.length));
       none.hidden = shown > 0;
     };
     input.addEventListener("input", apply);

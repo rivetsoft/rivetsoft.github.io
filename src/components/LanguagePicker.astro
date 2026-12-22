@@ -1,18 +1,33 @@
 ---
-// The header's language menu. A translated page links to itself in each language; any other page
-// links to each language's home, and stays English until it's translated.
+// The header's language menu. It links to the same page in each language. A page that is only in
+// English links to itself, keeps showing the language the person uses and says it is only in English.
+import { messages } from "../i18n/catalog";
 import { barePath, localeFor, locales } from "../i18n/config";
 import { translatedPaths } from "../i18n/pages";
 import { url } from "../paths";
 
 const here = localeFor(Astro.url.pathname);
 const path = barePath(Astro.url.pathname);
-const target = translatedPaths.has(path) ? path : "";
+const translated = translatedPaths.has(path);
+// The 404 page has no address of its own to go back to.
+const notFound = path.startsWith("404");
+const hrefFor = (choice: { path: string }) => {
+  const prefix = choice.path && (translated || notFound) ? `${choice.path}/` : "";
+  return url(notFound ? prefix : `${prefix}${path}`);
+};
+const onlyEnglish = "This page is only in English.";
+const notices = translated ? undefined : Object.fromEntries(locales.map((locale) => [locale.code, messages[locale.path].get(onlyEnglish) ?? onlyEnglish]));
 const choices = [{ path: "", code: "en", name: "English" }, ...locales];
 const current = here?.code ?? "en";
 ---
 
-<details class="lang">
+<details
+  class="lang"
+  data-paths={JSON.stringify([...translatedPaths])}
+  data-locales={JSON.stringify(Object.fromEntries(locales.map((locale) => [locale.code, locale.path])))}
+  data-notices={notices && JSON.stringify(notices)}
+  data-t-only={onlyEnglish}
+>
   <summary aria-label="Language" title="Language">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
       <g fill="none" stroke="currentColor" stroke-width="1.8">
@@ -25,7 +40,7 @@ const current = here?.code ?? "en";
   <ul translate="no">
     {choices.map((choice) => (
       <li>
-        <a href={url(`${choice.path ? `${choice.path}/` : ""}${target}`)} hreflang={choice.code} lang={choice.code} aria-current={choice.code === current ? "true" : undefined}>
+        <a href={hrefFor(choice)} hreflang={choice.code} lang={choice.code} aria-current={choice.code === current ? "true" : undefined}>
           {choice.name}
         </a>
       </li>
@@ -34,6 +49,20 @@ const current = here?.code ?? "en";
 </details>
 
 <script>
+  const remember = (code: string) => {
+    try {
+      localStorage.setItem("rivet-lang", code);
+      sessionStorage.setItem("rivet-lang-seen", code);
+    } catch {}
+  };
+  const kept = () => {
+    try {
+      return sessionStorage.getItem("rivet-lang-seen") ?? localStorage.getItem("rivet-lang");
+    } catch {
+      return null;
+    }
+  };
+
   for (const menu of document.querySelectorAll<HTMLDetailsElement>("details.lang")) {
     document.addEventListener("click", (event) => {
       if (!menu.contains(event.target as Node)) menu.open = false;
@@ -43,6 +72,34 @@ const current = here?.code ?? "en";
       menu.open = false;
       menu.querySelector("summary")?.focus();
     });
+    for (const link of menu.querySelectorAll<HTMLAnchorElement>("a[hreflang]")) {
+      link.addEventListener("click", () => remember(link.hreflang));
+    }
+
+    // An English page read by someone using another language: keep them in it.
+    const code = document.documentElement.lang === "en" ? kept() : null;
+    const locales: Record<string, string> = JSON.parse(menu.dataset.locales!);
+    const prefix = code ? locales[code] : undefined;
+    if (!code || !prefix) continue;
+    const paths = new Set<string>(JSON.parse(menu.dataset.paths!));
+    const keepLinks = () => {
+      for (const link of document.querySelectorAll<HTMLAnchorElement>('a[href^="/"]:not([hreflang])')) {
+        const [, path, rest] = link.getAttribute("href")!.match(/^\/([^?#]*)(.*)$/) ?? [];
+        if (path !== undefined && paths.has(path)) link.setAttribute("href", `/${prefix}/${path}${rest}`);
+      }
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", keepLinks);
+    else keepLinks();
+
+    const notice = menu.dataset.notices && JSON.parse(menu.dataset.notices)[code];
+    if (!notice) continue;
+    menu.querySelector("summary span")!.textContent = prefix.slice(0, 2).toUpperCase();
+    for (const link of menu.querySelectorAll("a[hreflang]")) link.toggleAttribute("aria-current", link.getAttribute("hreflang") === code);
+    const line = document.createElement("p");
+    line.className = "only-english";
+    line.lang = code;
+    line.textContent = notice;
+    document.querySelector("main")?.prepend(line);
   }
 </script>
 
@@ -98,9 +155,21 @@ const current = here?.code ?? "en";
       top: calc(100% + 0.25rem);
       right: 0;
       z-index: 30;
-      background: var(--bg-raised);
+      background: var(--bg);
       border: 2px solid #24121b;
       box-shadow: 4px 4px 0 var(--shadow-hard);
     }
+  }
+</style>
+
+<style is:global>
+  .only-english {
+    margin: 0;
+    padding: 0.6rem 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--fg);
+    background: var(--bg-raised);
+    border-block-end: 2px solid var(--shadow-hard);
   }
 </style>

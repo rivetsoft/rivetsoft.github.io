@@ -4,6 +4,7 @@
 // fonts split out to public/brand/book/). Each 1920 × 1080 page is zoomed to the window's width, as the book does.
 // The PDF is public/brand/rivetsoft-brand-book.pdf.
 import { getImage } from "astro:assets";
+import LanguagePicker from "../../components/LanguagePicker.astro";
 import Seo from "../../components/Seo.astro";
 import { url } from "../../paths";
 import { breadcrumb, siteRoot } from "../../seo";
@@ -61,5 +62,43 @@ const share = await getImage({ src: cover, width: 1200, format: "jpg" });
       })();
     </script>
   </head>
-  <body set:html={body} />
+  <body>
+    {/* The book has no header. Someone using another language gets the menu here and the line that says it's only in English. */}
+    <div class="book-lang"><LanguagePicker /></div>
+    <main set:html={body} />
+  </body>
 </html>
+
+<style is:global>
+  body {
+    --fg: var(--ink);
+    --bg-raised: var(--pw);
+    --shadow-hard: var(--ink);
+    --pink-text: var(--press);
+  }
+  .book-lang {
+    display: none;
+    position: absolute;
+    top: 1.7rem;
+    right: 0.75rem;
+    z-index: 30;
+    background: var(--pw);
+    border: 2px solid var(--ink);
+  }
+  body:has(.only-english) .book-lang {
+    display: block;
+  }
+  .book-lang .lang ul {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: var(--pw);
+    border: 2px solid var(--ink);
+  }
+  @media print {
+    .book-lang,
+    .only-english {
+      display: none !important;
+    }
+  }
+</style>

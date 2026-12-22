@@ -1,8 +1,9 @@
 ---
 import Search from "@astrojs/starlight/components/Search.astro";
 import SiteMenu from "./SiteMenu.astro";
+import { barePath } from "../i18n/config";
 
-const current = Astro.url.pathname.startsWith("/docs/developers/") ? "developers" : "docs";
+const current = barePath(Astro.url.pathname).startsWith("docs/developers/") ? "developers" : "docs";
 ---
 
 <div class="docs-bar">

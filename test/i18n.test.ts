@@ -24,6 +24,10 @@ test("a page that isn't translated sends each language's address to the English 
 test("translated pages say their language, list the others and leave unreleased apps out", { skip: existsSync("dist/es") ? false : "no dist/: run npm run build first" }, () => {
   const pages = translatedPages("dist");
   assert.ok(pages.includes("") && pages.includes("releases/") && pages.includes("docs/getting-started/install/"));
+  assert.ok(pages.includes("docs/") && pages.includes("docs/files/") && pages.includes("docs/developers/icons/"));
+  assert.ok(!pages.some((page) => /^docs\/(mail|contacts|bookmarks|recap|riveting|calc|burrow-bubble)\//.test(page)), "an unreleased app's docs are translated");
+  const sitemap = readFileSync("dist/sitemap-0.xml", "utf8");
+  for (const language of languages) for (const page of pages) assert.ok(sitemap.includes(`/${language}/${page}</loc>`), `the sitemap lacks /${language}/${page}`);
   for (const language of languages) {
     for (const page of pages) {
       const html = readFileSync(`dist/${language}/${page}index.html`, "utf8");
