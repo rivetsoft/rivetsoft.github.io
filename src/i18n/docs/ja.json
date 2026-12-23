@@ -5191,8 +5191,8 @@
     "message": "<0/>コマンドをインストールします。<1/>でデフォルトのファイルマネージャーにします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "freebsd_alpha_most_rivet_apps_822be0": {
-    "message": "<0>FreeBSD（アルファ版）。</0>ほとんどのRivetアプリには、x86_64のFreeBSD 15向けの早期ビルドもあります。足りない部分や粗い部分があります。アプリのリリースから-x86_64-freebsd.tar.gzで終わるファイルをダウンロードして展開し、<1/>を実行してください。Rivet Readerには<2/>が、Rivet Cinemaには<3/>が必要です。Rivet Shell、Softcore、Rivet GreeterのFreeBSD版ダウンロードはまだありません。",
+  "freebsd_alpha_most_rivet_apps_a00d23": {
+    "message": "<0>FreeBSD（アルファ版）。</0>ほとんどのRivetアプリには、x86_64のFreeBSD 15向けの早期ビルドもあり、FreeBSD 15.2でテストしています。足りない部分や粗い部分があります。Rivet ManagerとrivetctlにもFreeBSD版があり、ほかのアプリをインストール・更新してくれます。ダウンロードにcurlを使うので、先に<1/>を実行してください。手動でインストールするには、アプリのリリースから-x86_64-freebsd.tar.gzで終わるファイルをダウンロードして展開し、<2/>を実行します。Rivet Managerやrivetctlを最初に入れるときもこの方法です。Rivet Readerには<3/>が、Rivet Cinemaには<4/>が必要です。Rivet Files、Edit、Terminal、FTP、Readerは次のリリースでFreeBSD版が出ます。Rivet Shell、Softcore、Rivet GreeterのFreeBSD版ダウンロードはまだありません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_checks_for_new_9f57a2": {

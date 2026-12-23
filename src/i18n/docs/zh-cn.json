@@ -5191,8 +5191,8 @@
     "message": "它会安装 <0/> 命令。<1/> 会把它设为默认文件管理器。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "freebsd_alpha_most_rivet_apps_822be0": {
-    "message": "<0>FreeBSD（alpha）。</0>大多数 Rivet 应用还提供面向 x86_64 上 FreeBSD 15 的早期版本；有些功能缺失或还很粗糙。从应用的发布页下载以 -x86_64-freebsd.tar.gz 结尾的文件，解压后运行 <1/>。Rivet Reader 需要 <2/>，Rivet Cinema 需要 <3/>。Rivet Shell、Softcore 和 Rivet Greeter 目前还没有 FreeBSD 下载。",
+  "freebsd_alpha_most_rivet_apps_a00d23": {
+    "message": "<0>FreeBSD（alpha）。</0>大多数 Rivet 应用还提供面向 x86_64 上 FreeBSD 15 的早期版本，已在 FreeBSD 15.2 上测试；有些功能缺失或还很粗糙。Rivet Manager 和 rivetctl 也有 FreeBSD 版本，可以替你安装和更新其他应用。它们用 curl 下载，所以先运行 <1/>。要手动安装应用，从它的发布页下载以 -x86_64-freebsd.tar.gz 结尾的文件，解压后运行 <2/>；第一次安装 Rivet Manager 或 rivetctl 也是这样。Rivet Reader 需要 <3/>，Rivet Cinema 需要 <4/>。Rivet Files、Edit、Terminal、FTP 和 Reader 会在下一次发布时提供，Rivet Shell、Softcore 和 Rivet Greeter 目前还没有 FreeBSD 下载。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_checks_for_new_9f57a2": {
