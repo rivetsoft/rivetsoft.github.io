@@ -1,40 +1,47 @@
 ---
-title: "Rivet progress, week of December 21: a gaming pass, a signed catalog and a little spring"
-description: "Happy holidays. Softcore 0.4.1 is out with a gaming pass, Rivet Manager and rivetctl now fetch a signed app catalog, and Terminal's Tab stops drawing a focus ring."
+title: "Rivet progress, week of December 21: plugins, BSD and translations"
+description: "Happy holidays. Plugins are coming to most apps, 16 apps run on FreeBSD, and the website now speaks four more languages."
 date: 2026-12-22
 author: ulinaaron
 category: progress
 keywords:
   - Rivet progress
-  - Softcore gaming
-  - Softcore Wayland compositor
-  - Rivet Manager
-  - rivetctl
+  - Rivet plugins
+  - FreeBSD
+  - Rivet translations
   - Rivet Linux desktop
 cover: ../../assets/softcore/strip.jpg
 coverAlt: Softcore, the Rivet Wayland compositor, with Rivet Files, Rivet Terminal over Rivet Notes, and Rivet Edit in columns that run off both edges of the screen
 ---
 
-Happy holidays from the Rivet crew. This covers the week of December 21, and it's a short one, but a few things landed that we're glad to have out before the year ends.
+Happy holidays from all of us at Rivetsoft. This week was mostly plumbing: not glamorous, but it's what three bigger things stand on: plugins, BSD and translations.
 
-## Softcore's gaming pass is out
+## Plugins across most of the apps
 
-Softcore 0.4.1 went out as a pre-release on December 21. It's a gaming pass: while a window has the whole display, frames are drawn on time for the display's refresh, variable refresh rate can be turned on per display, every key can go to a game, and a game can tear if you ask for it. Mesa's drivers can send a fullscreen window straight to the screen with direct scanout.
+This week a lot of shared groundwork is going in, so plugins can work across most of the major apps. The groundwork is going in now. It isn't shipped yet.
 
-Also merged this week, and in the next release: Softcore gets a little spring. Columns, workspaces and the overview go a little past their place and settle back. Windows close quicker and a new one opens with a small bounce. When the wallpaper or theme changes, window borders and Softcore's own panels fade to the new colors. A desktop that asks for less motion still gets none of the sliding.
+Rivet Shell already has plugins, and its plugin guide explains how they work. The aim is the same kind of plugin across most of the apps.
 
-## Rivet Manager and rivetctl fetch a signed catalog
+## Running on BSD
 
-Rivet Manager and rivetctl no longer carry the app catalog inside the program. They fetch it, and they take it only when it's signed with the catalog's public key. A catalog that doesn't check out is left alone. This is in the next release.
+We're also working on making the apps run on BSD. Sixteen apps already run on FreeBSD: Rivet Files, Notes, Edit, Terminal, FTP, Snip, Vice, Calendar, Color, Fetch, Long Shot, Reader, Cinema, Manager, rivetctl and the rivet command. Alpha downloads for FreeBSD come with the next releases.
 
-## Terminal stops drawing a focus ring on Tab
+Rivet Shell, Softcore and Rivet Greeter don't run on FreeBSD yet.
 
-Press Tab into Rivet Terminal and the focus ring no longer draws around it. The same change covers the other places a terminal or an editor takes focus. This is in the next release.
+## Translations for the apps and the website
+
+The website, docs included, is live in Spanish, German, French and Brazilian Portuguese. The language you pick carries across the site.
+
+The apps are next, starting with Rivet Files and Rivet Manager. The translations are machine-drafted for now, and the pages say so. Native speakers will be able to fix them soon.
 
 ## Also this week
 
-- Rivet Fetch has a new icon on the site: a thrown tennis ball, with no mascot in it.
-- Rivet Notes has spell check, using the dictionaries your system already has. It's in the next release.
-- Rivet Shell's Settings has Simple and Advanced views. Simple groups the fine controls into a few named choices, and Advanced shows every setting one by one. New setups open in Simple. It's in the next release.
+- Softcore 0.4.1 is out as a pre-release. It's a gaming pass: frames are drawn on time for the display's refresh, variable refresh rate can be turned on per display, every key can go to a game, and Mesa's drivers can send a fullscreen window straight to the screen with direct scanout.
+- Softcore gets a little spring, in the next release. Columns, workspaces and the overview go a little past their place and settle back, and windows close quicker. When the wallpaper or theme changes, window borders and Softcore's own panels fade to the new colors. A desktop that asks for less motion gets none of the sliding.
+- Rivet Manager and rivetctl fetch a signed app catalog, in the next release.
+- Pressing Tab in Rivet Terminal, Edit or Notes no longer draws a big outline across the text, in the next release.
+- Rivet Fetch has a new icon on the site: a thrown tennis ball.
+- Rivet Notes has spell check, using the dictionaries your system already has, in the next release.
+- Rivet Shell's Settings has Simple and Advanced views, in the next release.
 
-No dates for the next release. It's done when it's done.
+Enjoy the time off. We'll keep the plumbing warm.
