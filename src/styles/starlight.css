@@ -1,4 +1,5 @@
 @import "./tokens.css";
+@import "./cjk.css";
 @import "@fontsource/space-grotesk/latin-400.css";
 @import "@fontsource/space-grotesk/latin-500.css";
 @import "@fontsource/space-grotesk/latin-700.css";
@@ -6,7 +7,7 @@
 @import "@fontsource/space-mono/latin-700.css";
 
 :root {
-  --sl-font: "Space Grotesk", "Segoe UI", sans-serif;
+  --sl-font: "Space Grotesk", "Segoe UI", var(--cjk, sans-serif);
   --sl-font-mono: "Space Mono", ui-monospace, monospace;
   --sl-color-white: #e9dee5;
   --sl-color-gray-1: #e9dee5;
@@ -144,7 +145,7 @@ starlight-menu-button button:hover {
 }
 
 [role="tab"] {
-  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  font-family: "Space Grotesk", "Segoe UI", var(--cjk, sans-serif);
   font-weight: 500;
   color: var(--fg);
   background: transparent;
