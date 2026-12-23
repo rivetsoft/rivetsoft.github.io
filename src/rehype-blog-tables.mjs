@@ -18,12 +18,19 @@ function markRows(table) {
   }
 }
 
+// The corner of a table with labels down its side is often empty: a cell, not a header of nothing.
+function nameless(node) {
+  if (node.tagName === "th" && !text(node).trim()) node.tagName = "td";
+  for (const child of node.children ?? []) if (child.type === "element") nameless(child);
+}
+
 function frame(node) {
   for (let i = 0; i < (node.children ?? []).length; i++) {
     const child = node.children[i];
     if (child.type !== "element") continue;
     if (child.tagName === "table") {
       markRows(child);
+      nameless(child);
       node.children[i] = {
         type: "element",
         tagName: "div",
