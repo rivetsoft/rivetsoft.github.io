@@ -109,6 +109,8 @@ Run the AppImage with `--install-desktop-entry` to put it in your menus. In Rive
 
 <InstallDownloads kind="archive" />
 
+**FreeBSD (alpha).** Most Rivet apps also have an early build for FreeBSD 15 on x86_64; some things are missing or rough. Download the file ending in -x86_64-freebsd.tar.gz from the app's release, unpack it and run `sh ./install.sh`. Rivet Reader needs `sudo pkg install pdfium`, and Rivet Cinema `sudo pkg install mpv`. Rivet Shell, Softcore and Rivet Greeter have no FreeBSD download yet.
+
 ## Updating
 
 Rivet Manager checks for new versions from its tray icon and updates the apps it installed. Apps from Rivet's Arch repository update with the rest of your system, through `sudo pacman -Syu`. For an AppImage, download the new one and run it in place of the old. For the portable build, run the new release's `install.sh` the same way; it replaces the old version.

@@ -111,6 +111,44 @@ describe("newest release", () => {
 });
 
 describe("assets", () => {
+  it("picks the Linux archive when a release also has a FreeBSD one, and labels the FreeBSD one", () => {
+    const [files] = selectReleases(
+      [
+        release({
+          tag_name: "v0.7.0",
+          published_at: "2026-12-23T00:00:00Z",
+          assets: [
+            { name: "rivet-files-0.7.0-x86_64-freebsd.tar.gz", size: 70, browser_download_url: "https://example.test/freebsd.tar.gz" },
+            { name: "rivet-files-0.7.0-x86_64-freebsd.tar.gz.sha256", size: 104, browser_download_url: "https://example.test/freebsd.sha256" },
+            { name: "rivet-files-0.7.0-x86_64-linux.tar.gz", size: 80, browser_download_url: "https://example.test/linux.tar.gz" },
+            { name: "rivet-files-0.7.0-x86_64-linux.tar.gz.sha256", size: 104, browser_download_url: "https://example.test/linux.sha256" },
+            { name: "Rivet_Files-0.7.0-x86_64.AppImage", size: 90, browser_download_url: "https://example.test/app.AppImage" },
+          ],
+        }),
+      ],
+      tagApps,
+    );
+    const archive = assetByKind(files, "archive");
+    assert.equal(archive?.name, "rivet-files-0.7.0-x86_64-linux.tar.gz");
+    assert.equal(archive?.checksumUrl, "https://example.test/linux.sha256");
+    assert.deepEqual(
+      files.assets.map((asset) => [asset.label, asset.name]),
+      [
+        ["AppImage", "Rivet_Files-0.7.0-x86_64.AppImage"],
+        ["Portable build (tar.gz)", "rivet-files-0.7.0-x86_64-linux.tar.gz"],
+        ["FreeBSD build (tar.gz)", "rivet-files-0.7.0-x86_64-freebsd.tar.gz"],
+      ],
+    );
+  });
+
+  it("finds no Linux archive in a release with only a FreeBSD one", () => {
+    const [files] = selectReleases(
+      [release({ tag_name: "v0.7.1", assets: [{ name: "rivet-files-0.7.1-x86_64-freebsd.tar.gz", size: 70, browser_download_url: "https://example.test/freebsd.tar.gz" }] })],
+      tagApps,
+    );
+    assert.equal(assetByKind(files, "archive"), undefined);
+  });
+
   it("pairs sha256 files and keeps AppImage, tar.gz, and Flatpak", () => {
     const [files] = selectReleases(
       [
