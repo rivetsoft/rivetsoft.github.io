@@ -3,6 +3,7 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
 import rehypeBlogTables from "./src/rehype-blog-tables.mjs";
+import reducedMotionSetting from "./src/a11y/motion-postcss.mjs";
 import { locales } from "./src/i18n/config.ts";
 
 import { allApps, mastodonUrl } from "./src/data/apps.ts";
@@ -76,6 +77,7 @@ export default defineConfig({
     "/docs/getting-started/mixtape/": "/docs/mixtape/",
   },
   compressHTML: true,
+  vite: { css: { postcss: { plugins: [reducedMotionSetting()] } } },
   server: {
     host: "0.0.0.0",
     port: 43123,
@@ -98,6 +100,7 @@ export default defineConfig({
       components: {
         Header: "./src/components/DocsHeader.astro",
         Head: "./src/components/DocsHead.astro",
+        SkipLink: "./src/components/DocsSkipLink.astro",
       },
       lastUpdated: false,
       pagefind: true,

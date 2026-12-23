@@ -1,4 +1,5 @@
 @import "./tokens.css";
+@import "./reading.css";
 @import "@fontsource/space-grotesk/latin-400.css";
 @import "@fontsource/space-grotesk/latin-500.css";
 @import "@fontsource/space-grotesk/latin-700.css";
@@ -4326,6 +4327,8 @@ picture {
   }
 }
 .learn-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
@@ -4474,6 +4477,7 @@ picture {
     opacity: 1;
     scroll-snap-align: start;
   }
+  .recolor-pause,
   .recolor-toggle {
     display: none;
   }

@@ -1,0 +1,134 @@
+/* What the reading settings panel changes. The attributes are set on <html> before first paint by
+   src/a11y/apply.js. Motion has its own build step too: src/a11y/motion-postcss.mjs. */
+
+html[data-a11y-text="1"] {
+  font-size: 112.5%;
+}
+html[data-a11y-text="2"] {
+  font-size: 125%;
+}
+html[data-a11y-text="3"] {
+  font-size: 150%;
+}
+
+html[data-a11y-contrast]:root {
+  --bg: #fff;
+  --bg-raised: #fff;
+  --fg: #000;
+  --muted: #2b2b2b;
+  --line: rgba(0, 0, 0, 0.65);
+  --pink-text: #6f1c47;
+  --press: #6f1c47;
+  --secondary: #00465f;
+  --accent-2: #00465f;
+  --hero: none;
+  --sl-color-bg: #fff;
+  --sl-color-bg-sidebar: #fff;
+  --sl-color-text: #000;
+  --sl-color-white: #000;
+  --sl-color-gray-1: #000;
+  --sl-color-gray-2: #111;
+  --sl-color-gray-3: #222;
+  --sl-color-hairline: rgba(0, 0, 0, 0.65);
+  --sl-color-accent-high: #6f1c47;
+}
+
+html[data-a11y-contrast]:root[data-theme="dark"] {
+  --bg: #10070b;
+  --bg-raised: #10070b;
+  --fg: #fff;
+  --muted: #e8e8e8;
+  --line: rgba(255, 255, 255, 0.7);
+  --pink-text: #ffb8da;
+  --press: #ffb8da;
+  --secondary: #a5e0f7;
+  --accent-2: #a5e0f7;
+  --sl-color-bg: #10070b;
+  --sl-color-bg-sidebar: #10070b;
+  --sl-color-text: #fff;
+  --sl-color-white: #fff;
+  --sl-color-gray-1: #fff;
+  --sl-color-gray-2: #f0f0f0;
+  --sl-color-gray-3: #e8e8e8;
+  --sl-color-hairline: rgba(255, 255, 255, 0.7);
+  --sl-color-accent-high: #ffb8da;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-a11y-contrast]:root:not([data-theme="light"]) {
+    --bg: #10070b;
+    --bg-raised: #10070b;
+    --fg: #fff;
+    --muted: #e8e8e8;
+    --line: rgba(255, 255, 255, 0.7);
+    --pink-text: #ffb8da;
+    --press: #ffb8da;
+    --secondary: #a5e0f7;
+    --accent-2: #a5e0f7;
+    --sl-color-bg: #10070b;
+    --sl-color-bg-sidebar: #10070b;
+    --sl-color-text: #fff;
+    --sl-color-white: #fff;
+    --sl-color-gray-1: #fff;
+    --sl-color-gray-2: #f0f0f0;
+    --sl-color-gray-3: #e8e8e8;
+    --sl-color-hairline: rgba(255, 255, 255, 0.7);
+    --sl-color-accent-high: #ffb8da;
+  }
+}
+
+html[data-a11y-contrast] .mast {
+  background: var(--bg);
+  backdrop-filter: none;
+  border-bottom: 2px solid var(--line);
+}
+
+html[data-a11y-motion] *,
+html[data-a11y-motion] *::before,
+html[data-a11y-motion] *::after {
+  scroll-behavior: auto !important;
+  transition-duration: 0s !important;
+  transition-delay: 0s !important;
+}
+
+html[data-a11y-links] body a:not(.btn, .get, .brand, .chip, .skip, .mega-btn) {
+  text-decoration-line: underline !important;
+  text-underline-offset: 0.18em;
+}
+
+html[data-a11y-font] {
+  --sl-font: Verdana, "DejaVu Sans", Arial, sans-serif;
+}
+
+html[data-a11y-font] body,
+html[data-a11y-font] body *:not(pre, pre *, code, code *, kbd, samp, svg, svg *) {
+  font-family: Verdana, "DejaVu Sans", Arial, sans-serif !important;
+  letter-spacing: normal !important;
+}
+
+html[data-a11y-spacing] body :is(p, li, dd, dt, td, th, figcaption, blockquote, summary, label, .lede) {
+  line-height: 1.9 !important;
+  letter-spacing: 0.06em !important;
+  word-spacing: 0.12em !important;
+}
+
+html[data-a11y-spacing] body :is(h1, h2, h3, h4) {
+  line-height: 1.4 !important;
+  letter-spacing: 0.04em !important;
+  word-spacing: 0.1em !important;
+}
+
+/* The docs' header on a phone is one row of a fixed height, so with larger text it keeps the logo
+   and Menu at their usual size and leaves Download out. */
+@media (max-width: 959px) {
+  html[data-a11y-text] .docs-bar .get-bar {
+    display: none;
+  }
+  html[data-a11y-text] .docs-bar .menu-toggle {
+    padding-inline: 8px;
+    font-size: 16px;
+  }
+  html[data-a11y-text] .docs-bar .brand-logo {
+    height: 28px;
+  }
+}

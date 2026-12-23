@@ -154,7 +154,7 @@ const promises = [
     // where they stop, so nothing changes without this.
     (function () {
       if (!window.IntersectionObserver || !window.matchMedia) return;
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.hasAttribute("data-a11y-motion")) return;
       var seen = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;

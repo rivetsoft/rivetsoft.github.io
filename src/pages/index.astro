@@ -253,7 +253,7 @@ const developers = [
     <div class="colors-side">
     <div class="recolor-show" style={`--n:${recolors.length}`}>
       <input type="checkbox" id="recolor-pause" class="recolor-pause" />
-      <ul class="recolor-slides" aria-label="Rivet apps in different colors">
+      <ul class="recolor-slides" tabindex="0" aria-label="Rivet apps in different colors">
         {recolors.map((slide, i) => (
           <li style={`--i:${i}`}>
             <figure>
@@ -428,6 +428,9 @@ const developers = [
       // allowed. It is checked on every event, so turning a tablet or resizing a window follows.
       var still = window.matchMedia("(prefers-reduced-motion: reduce), (max-width: 799px)");
       var coarse = window.matchMedia("(pointer: coarse)").matches;
+      function isStill() {
+        return still.matches || document.documentElement.hasAttribute("data-a11y-motion");
+      }
       var nodes = document.querySelectorAll(".reveal");
       function shown(el) {
         var r = el.getBoundingClientRect();
@@ -456,7 +459,7 @@ const developers = [
         brut.addEventListener(
           "pointermove",
           function (e) {
-            if (still.matches) return;
+            if (isStill()) return;
             var box = brut.getBoundingClientRect();
             if (!box.width) return;
             var x = (e.clientX - (box.left + box.width / 2)) / box.width;
@@ -485,7 +488,7 @@ const developers = [
           }
         }
         function queueRing() {
-          if (!ringQueued && !still.matches) {
+          if (!ringQueued && !isStill()) {
             ringQueued = true;
             requestAnimationFrame(paintRing);
           }
@@ -506,7 +509,7 @@ const developers = [
         window.addEventListener(
           "scroll",
           function () {
-            if (still.matches) return;
+            if (isStill()) return;
             var box = ring.getBoundingClientRect();
             var vh = window.innerHeight || 1;
             rsy = Math.max(-1, Math.min(1, (vh * 0.45 - (box.top + box.height / 2)) / vh));
@@ -532,7 +535,7 @@ const developers = [
         front.style.setProperty("--ny", (py * 9 + sy * 14).toFixed(2) + "px");
       }
       function queue() {
-        if (!queued && !still.matches) {
+        if (!queued && !isStill()) {
           queued = true;
           requestAnimationFrame(paint);
         }

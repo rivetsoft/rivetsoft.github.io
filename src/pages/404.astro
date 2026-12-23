@@ -98,6 +98,7 @@ const fieldSvg = [...field.map((m) => ({ y: m.y, svg: mushroom(m) })), ...grass.
       function (e) {
         var r = art.getBoundingClientRect();
         if (!r.width || r.bottom < 0 || r.top > window.innerHeight) return;
+        if (document.documentElement.hasAttribute("data-a11y-motion")) return;
         px = Math.max(-1.5, Math.min(1.5, (e.clientX - (r.left + r.width / 2)) / r.width));
         py = Math.max(-1.5, Math.min(1.5, (e.clientY - (r.top + r.height / 2)) / r.height));
         if (!queued) {

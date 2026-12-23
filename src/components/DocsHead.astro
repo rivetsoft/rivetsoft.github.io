@@ -2,6 +2,7 @@
 import Default from "@astrojs/starlight/components/Head.astro";
 import { shareImage } from "../seo";
 import Alternates from "./Alternates.astro";
+import applyReading from "../a11y/apply.js?raw";
 import { barePath, localeFor } from "../i18n/config";
 
 const data = Astro.locals.starlightRoute.entry.data;
@@ -50,6 +51,7 @@ const imageAlt = shareImage.alt;
 ---
 
 <Default />
+<script is:inline set:html={applyReading}></script>
 <Alternates />
 <meta property="og:image" content={image} />
 <meta property="og:image:width" content={String(shareImage.width)} />

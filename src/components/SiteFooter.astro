@@ -305,6 +305,18 @@ const social = [
     text-decoration: none;
   }
 
+  /* Each link in a column is at least 24px tall to aim at. */
+  .rivet-footer .rf-cols ul {
+    gap: 0.15rem;
+  }
+
+  .rf-cols li a,
+  .rf-col h3 a {
+    display: inline-block;
+    min-height: 24px;
+    min-width: 24px;
+  }
+
   .rf-cols a:hover,
   .rf-base a:hover {
     color: var(--press);
