@@ -1,0 +1,31 @@
+/* Japanese and Chinese use the fonts the computer already has: no web font to download. */
+:lang(ja) {
+  --cjk: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+  line-break: strict;
+}
+
+:lang(zh-CN) {
+  --cjk: "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  line-break: strict;
+}
+
+html:is(:lang(ja), :lang(zh-CN)) :is(h1, h2, h3, h4) {
+  letter-spacing: normal;
+  text-wrap: balance;
+}
+
+/* CJK characters fill their whole box, so large headings need more room between lines. */
+html:is(:lang(ja), :lang(zh-CN)) :is(h1, h2) {
+  line-height: 1.25;
+}
+
+/* Japanese headings break between phrases, where the browser can tell. */
+html:lang(ja) :is(h1, h2, h3, h4) {
+  word-break: auto-phrase;
+}
+
+/* A name in another script, such as 日本語 in the language menu on an English page, gets its own
+   language's fonts too. */
+:not(html):is([lang="ja"], [lang="zh-CN"]) {
+  font-family: "Space Grotesk", "Segoe UI", var(--cjk);
+}

@@ -102,12 +102,12 @@ html[data-a11y-links] body a:not(.btn, .get, .brand, .chip, .skip, .mega-btn) {
 }
 
 html[data-a11y-font] {
-  --sl-font: Verdana, "DejaVu Sans", Arial, sans-serif;
+  --sl-font: Verdana, "DejaVu Sans", Arial, var(--cjk, sans-serif), sans-serif;
 }
 
 html[data-a11y-font] body,
 html[data-a11y-font] body *:not(pre, pre *, code, code *, kbd, samp, svg, svg *) {
-  font-family: Verdana, "DejaVu Sans", Arial, sans-serif !important;
+  font-family: Verdana, "DejaVu Sans", Arial, var(--cjk, sans-serif), sans-serif !important;
   letter-spacing: normal !important;
 }
 
