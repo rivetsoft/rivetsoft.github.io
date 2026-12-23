@@ -109,7 +109,7 @@ Run the AppImage with `--install-desktop-entry` to put it in your menus. In Rive
 
 <InstallDownloads kind="archive" />
 
-**FreeBSD (alpha).** Most Rivet apps also have an early build for FreeBSD 15 on x86_64; some things are missing or rough. Download the file ending in -x86_64-freebsd.tar.gz from the app's release, unpack it and run `sh ./install.sh`. Rivet Reader needs `sudo pkg install pdfium`, and Rivet Cinema `sudo pkg install mpv`. Rivet Shell, Softcore and Rivet Greeter have no FreeBSD download yet.
+**FreeBSD (alpha).** Most Rivet apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and rivetctl have FreeBSD builds too, and install and update the others for you. They download with curl, so run `sudo pkg install curl` first. To install an app by hand, download the file ending in -x86_64-freebsd.tar.gz from its release, unpack it and run `sh ./install.sh`; that's also how you get Rivet Manager or rivetctl the first time. Rivet Reader needs `sudo pkg install pdfium`, and Rivet Cinema `sudo pkg install mpv`. Rivet Files, Edit, Terminal, FTP and Reader get theirs with their next release, and Rivet Shell, Softcore and Rivet Greeter have no FreeBSD download yet.
 
 ## Updating
 
