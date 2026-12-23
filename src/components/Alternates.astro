@@ -3,25 +3,37 @@
 // only in English.
 import { barePath, locales } from "../i18n/config";
 import { translatedPaths } from "../i18n/pages";
+import detect from "../i18n/detect.js?raw";
 
 const path = barePath(Astro.url.pathname);
 const languages = translatedPaths.has(path)
   ? [{ path: "", code: "en" }, ...locales].map((locale) => ({ code: locale.code, href: new URL(`${locale.path ? `${locale.path}/` : ""}${path}`, Astro.site).href }))
   : [];
+const homes = JSON.stringify(Object.fromEntries(locales.map((locale) => [locale.code, `/${locale.path}/`])));
 ---
 
 {languages.map((language) => <link rel="alternate" hreflang={language.code} href={language.href} />)}
 {languages.length > 0 && <link rel="alternate" hreflang="x-default" href={languages[0].href} />}
-{/* Someone who picked a language in the menu gets this page in it when there is one. A translated page
-     is remembered for this tab, so the English-only pages it links to know which language to keep. */}
-<script is:inline>
-  try {
-    const lang = document.documentElement.lang;
-    if (lang !== "en") sessionStorage.setItem("rivet-lang-seen", lang);
-    else {
-      const pick = localStorage.getItem("rivet-lang");
-      const there = pick && pick !== "en" && document.querySelector(`link[rel="alternate"][hreflang="${pick}"]`);
-      if (there) location.replace(new URL(there.href).pathname + location.search + location.hash);
-    }
-  } catch {}
-</script>
+{/* A translated page is remembered for this tab, so the English-only pages it links to know which
+     language to keep. On an English page: someone who picked a language in the menu gets this page
+     in it when there is one, and on a first visit, a browser that prefers one of the site's
+     languages gets this page in it, or that language's home page, once (src/i18n/detect.js). */}
+<script is:inline set:html={`${detect}
+try {
+  (function () {
+    var lang = document.documentElement.lang;
+    if (lang !== "en") return sessionStorage.setItem("rivet-lang-seen", lang);
+    var alternates = {};
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (link) {
+      alternates[link.hreflang] = new URL(link.href).pathname;
+    });
+    var route = rivetLanguageRoute(
+      { lang: lang, search: location.search, alternates: alternates },
+      { saved: localStorage.getItem("rivet-lang"), preferred: navigator.languages || [navigator.language], agent: navigator.userAgent, robot: navigator.webdriver === true },
+      ${homes}
+    );
+    if (!route) return;
+    if (route.save) localStorage.setItem("rivet-lang", route.save);
+    location.replace(route.same ? route.go + location.search + location.hash : route.go);
+  })();
+} catch (e) {}`} />

@@ -61,6 +61,9 @@ jobs:
         run: npx playwright install-deps chromium
       - name: Visual check
         run: npm run test:visual
+      # The first visit's language: a browser that prefers one of ours lands on it once.
+      - name: Language check
+        run: npm run test:language
       - name: Contrast check
         run: npm run test:contrast
       # Every page under the Apps and Desktop menus at a phone's width and a desktop's: no page wider

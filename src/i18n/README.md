@@ -9,6 +9,14 @@ Apps that aren't released (`held.ts`) have no translated docs, and translated do
 rows, columns, list items and paragraphs about them. The language picked in the menu is kept in the
 reader's browser (`rivet-lang`), with no tracking.
 
+On a first visit with nothing kept, an English page whose visitor's browser prefers one of these
+languages (`navigator.languages`, in order, stopping at English) sends them to the same page in it,
+or to that language's home page, and keeps that language as if it were picked
+(`src/i18n/detect.js`, run in `<head>` by `src/components/Alternates.astro`). Traditional Chinese
+stays in English. It never happens on a page with a language in its address, for a bot, or on a
+link with `?lang=`, and a language picked in the menu always wins. `test/i18n-detect.test.ts` and
+`npm run test:language` check each rule.
+
 English is written in the components. After `npm run build`, `npm run i18n:extract` reads the built
 pages, writes `en.json` and `docs/en.json` (strings only the docs have) and lists what each language
 lacks. A string without a translation shows in
