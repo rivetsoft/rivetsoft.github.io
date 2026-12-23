@@ -33,10 +33,11 @@ for (const id of ["menu-apps", "menu-desktop"]) {
 }
 const appPaths = ["files/", "snip/", "vice/", "calendar/", "fetch/"];
 for (const path of appPaths) if (!paths.has(path)) throw new Error(`The menus no longer link ${path}; the page list is read from them`);
-// German and French have the longest words, so their home and app pages are checked too.
-for (const language of ["de/", "fr/"]) for (const path of ["", ...appPaths]) paths.add(language + path);
+// German and French have the longest words, and Japanese and Chinese break lines their own way, so
+// their home and app pages are checked too.
+for (const language of ["de/", "fr/", "ja/", "zh-cn/"]) for (const path of ["", ...appPaths]) paths.add(language + path);
 // Their docs too, every page: a long word in a table or a heading is what pushes one past a phone.
-for (const language of ["de/", "fr/"]) {
+for (const language of ["de/", "fr/", "ja/", "zh-cn/"]) {
   for (const file of readdirSync(join(dist, language, "docs"), { recursive: true })) {
     const path = file.split("\\").join("/");
     if (path === "index.html" || path.endsWith("/index.html")) paths.add(`${language}docs/${path.slice(0, -"index.html".length)}`);

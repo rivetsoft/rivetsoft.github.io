@@ -6,7 +6,7 @@ import { collect } from "../src/i18n/segments.mjs";
 
 export const root = new URL("..", import.meta.url).pathname;
 export const dir = join(root, "src/i18n");
-export const languages = ["es", "de", "fr", "pt-br"];
+export const languages = ["es", "de", "fr", "pt-br", "ja", "zh-cn"];
 const json = (file) => (existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {});
 /** A language's two catalogs as one: the site's strings and the docs'. */
 export const read = (name) => ({ ...json(join(dir, `${name}.json`)), ...json(join(dir, "docs", `${name}.json`)) });

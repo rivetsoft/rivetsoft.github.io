@@ -7,6 +7,8 @@ export const locales = [
   { path: "de", code: "de", name: "Deutsch" },
   { path: "fr", code: "fr", name: "Français" },
   { path: "pt-br", code: "pt-BR", name: "Português (Brasil)" },
+  { path: "ja", code: "ja", name: "日本語" },
+  { path: "zh-cn", code: "zh-CN", name: "简体中文" },
 ] as const;
 
 export type Locale = (typeof locales)[number];

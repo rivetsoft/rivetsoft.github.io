@@ -52,7 +52,7 @@
   width: 100%;
   height: auto;
   overflow: visible;
-  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  font-family: "Space Grotesk", "Segoe UI", var(--cjk, sans-serif);
 }
 :root[data-theme="dark"] .rv {
   --rv-hard: #000;
