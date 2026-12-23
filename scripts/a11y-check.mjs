@@ -168,6 +168,17 @@ for (const [width, path] of [[1280, ""], [390, ""], [1280, "docs/files/"], [390,
   expect(await page.evaluate(() => localStorage.getItem("rivet-reading") === null && ![...document.documentElement.attributes].some((a) => a.name.startsWith("data-a11y-"))), "Reset doesn't clear the choices");
   await context.close();
 }
+// Every setting on, in the dark theme: higher contrast has colors of its own there.
+for (const path of ["", "docs/files/", "releases/"]) {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 850 }, colorScheme: "dark", reducedMotion: "no-preference" });
+  await context.addInitScript(() => localStorage.setItem("rivet-reading", JSON.stringify({ text: 3, contrast: true, motion: true, links: true, font: true, spacing: true })));
+  const page = await context.newPage();
+  await page.goto(base + path, { waitUntil: "load" });
+  await page.evaluate(() => document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-in")));
+  if (path.includes("docs/")) await page.waitForTimeout(800);
+  await scan(page, `/${path} dark everything on`);
+  await context.close();
+}
 {
   const { context, page } = await open(1280, "light", "", { contrast: "more", reducedMotion: "reduce" });
   await page.locator(".reading-fab").click();
@@ -175,6 +186,11 @@ for (const [width, path] of [[1280, ""], [390, ""], [1280, "docs/files/"], [390,
     const box = page.locator(`[data-reading="${name}"]`);
     if (!((await box.isChecked()) && (await box.isDisabled()))) fail(`reading settings: ${name} doesn't follow the system`, "/");
   }
+  await context.close();
+}
+{
+  const { context, page } = await open(1280, "light", "", { forcedColors: "active" });
+  if (!(await page.evaluate(() => document.documentElement.hasAttribute("data-a11y-contrast")))) fail("reading settings: forced colors don't count as asking for contrast", "/");
   await context.close();
 }
 

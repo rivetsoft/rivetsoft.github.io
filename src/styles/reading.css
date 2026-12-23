@@ -77,6 +77,11 @@ html[data-a11y-contrast]:root[data-theme="dark"] {
   }
 }
 
+/* The home page's big headlines and their leads set their own colors. */
+html[data-a11y-contrast] :is(.hero-copy h1, .hero .lede, .home-statement h1, .statement-lede) {
+  color: var(--fg);
+}
+
 html[data-a11y-contrast] .mast {
   background: var(--bg);
   backdrop-filter: none;

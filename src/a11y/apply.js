@@ -3,7 +3,7 @@
   var root = document.documentElement;
   var asked = {
     motion: window.matchMedia("(prefers-reduced-motion: reduce)"),
-    contrast: window.matchMedia("(prefers-contrast: more)"),
+    contrast: window.matchMedia("(prefers-contrast: more), (forced-colors: active)"),
   };
   var saved = {};
   function load() {
