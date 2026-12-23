@@ -14,13 +14,13 @@ cover: ../../assets/softcore/strip.jpg
 coverAlt: Softcore, the Rivet Wayland compositor, with Rivet Files, Rivet Terminal over Rivet Notes, and Rivet Edit in columns that run off both edges of the screen
 ---
 
-Happy holidays from all of us at Rivetsoft. This week was mostly plumbing: not glamorous, but it's what three bigger things stand on: plugins, BSD and translations.
+Happy holidays from all of us at Rivetsoft. This week was mostly plumbing. Not glamorous, but three bigger things stand on it: plugins, BSD and translations.
 
 ## Plugins across most of the apps
 
-This week a lot of shared groundwork is going in, so plugins can work across most of the major apps. The groundwork is going in now. It isn't shipped yet.
+This week a lot of shared groundwork is going in, so plugins can work across most of the major apps. None of it has shipped yet.
 
-Rivet Shell already has plugins, and its plugin guide explains how they work. The aim is the same kind of plugin across most of the apps.
+Rivet Shell already has [plugins](/plugins/), and its plugin guide explains how they work. The aim is the same kind of plugin across most of the apps.
 
 ## Running on BSD
 
@@ -38,8 +38,8 @@ The apps are next, starting with Rivet Files and Rivet Manager. The translations
 
 - Softcore 0.4.1 is out as a pre-release. It's a gaming pass: frames are drawn on time for the display's refresh, variable refresh rate can be turned on per display, every key can go to a game, and Mesa's drivers can send a fullscreen window straight to the screen with direct scanout.
 - Softcore gets a little spring, in the next release. Columns, workspaces and the overview go a little past their place and settle back, and windows close quicker. When the wallpaper or theme changes, window borders and Softcore's own panels fade to the new colors. A desktop that asks for less motion gets none of the sliding.
-- Rivet Manager and rivetctl fetch a signed app catalog, in the next release.
-- Pressing Tab in Rivet Terminal, Edit or Notes no longer draws a big outline across the text, in the next release.
+- Rivet Manager and rivetctl download a signed list of apps instead of carrying one, so a new app shows up as soon as it's released, in the next release.
+- Pressing Tab in Rivet Terminal, Edit and Notes no longer draws a big outline across the text, in the next release.
 - Rivet Fetch has a new icon on the site: a thrown tennis ball.
 - Rivet Notes has spell check, using the dictionaries your system already has, in the next release.
 - Rivet Shell's Settings has Simple and Advanced views, in the next release.
