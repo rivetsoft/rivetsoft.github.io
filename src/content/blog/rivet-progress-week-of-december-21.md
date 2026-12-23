@@ -32,7 +32,7 @@ Rivet Shell, Softcore and Rivet Greeter don't run on FreeBSD yet.
 
 The website, docs included, is live in Spanish, German, French and Brazilian Portuguese. The language you pick carries across the site.
 
-The apps are next, starting with Rivet Files and Rivet Manager. The translations are machine-drafted for now, and the pages say so. Native speakers will be able to fix them soon.
+The apps are next, starting with Rivet Files and Rivet Manager. The translations are machine-drafted for now. Native speakers will be able to fix them soon.
 
 ## Also this week
 
