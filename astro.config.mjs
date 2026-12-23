@@ -156,6 +156,7 @@ export default defineConfig({
                 { label: "Windows and workspaces", link: "/docs/softcore/layout/" },
                 { label: "Rules", link: "/docs/softcore/rules/" },
                 { label: "Talking to it", link: "/docs/softcore/msg/" },
+                { label: "Other Wayland tools", link: "/docs/softcore/tools/" },
                 { label: "What isn't built yet", link: "/docs/softcore/status/" },
               ],
             },

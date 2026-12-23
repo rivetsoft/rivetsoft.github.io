@@ -67,6 +67,10 @@
     "message": "やりとりする",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "other_wayland_tools_956004": {
+    "message": "ほかのWaylandツール",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "keeping_it_up_to_date_23b4a5": {
     "message": "最新の状態に保つ",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8615,6 +8619,10 @@
     "message": "Softcoreはまだ初期段階です。TTYやログイン画面から起動して実機で動き、本物のキーボードやマウスが使え、実際のアプリへの画面共有もできます。ほかのデスクトップのウィンドウの中や、画面なしでも動きます。タッチスクリーン、ペン、複数本指のジェスチャー、入力メソッド、GPUが2つ以上あるマシンは、まだ確認していません。一覧は<0>まだできていないこと</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "bring_your_own_bar_rivet_21be81": {
+    "message": "好きなバーをどうぞ: Rivet Shellは必須ではありません。<0>ほかのWaylandツール</0>に、Softcoreで確かめたバー、ランチャー、ロック画面などのツールと、その結果があります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_manager_installs_softcore_and_ac4379": {
     "message": "<0>Rivet Manager</0>は、パスワードを一度だけ聞いてSoftcoreをインストールし、ログイン画面に追加します。ダウンロードもできます：各リリースにはx86_64用のポータブルビルドがあります。その<1/>はパスワードを聞き、Softcoreをコンピューターの全員向けにインストールして、ログイン画面のセッション一覧に追加します。ログアウトして、そこでSoftcoreを選んでください。今のところリリースはプレリリースです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10015,8 +10023,8 @@
     "message": "前へ<0/><1>ルール</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_what_isn_t_built_34a8fd": {
-    "message": "次へ<0/><1>まだできていないこと</1>",
+  "next_other_wayland_tools_8f192f": {
+    "message": "次へ <0/> <1>ほかのWaylandツール</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rules_rivetsoft_5031fd": {
@@ -10495,8 +10503,784 @@
     "message": "外側のSoftcoreにキーバインディングを問い合わせること。今は<0/>で手動で行います。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "previous_other_wayland_tools_e0e535": {
+    "message": "前へ <0/> <1>ほかのWaylandツール</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "other_wayland_tools_rivetsoft_ef35a7": {
+    "message": "ほかのWaylandツール | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "which_standalone_bars_launchers_lockers_678c07": {
+    "message": "Softcore {0}で動く単体のバー、ランチャー、ロック画面などのWaylandツールと、Sway、niri、Hyprlandと比べた対応プロトコル。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_they_were_checked_7509ae": {
+    "message": "確かめ方",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_tools_3a1d23": {
+    "message": "ツール",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gaps_1150a1": {
+    "message": "足りないもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_is_softcore_s_07a37d": {
+    "message": "Rivet ShellはSoftcore自身のデスクトップですが、Softcoreはそれがなくても動きます。{0}から、SoftcoreはよくあるツールがSway、niri、Hyprlandで使うWaylandプロトコルに対応しているので、ほとんどのバー、ランチャー、ロック画面、通知デーモン、スクリーンショットや画面のツールがそのまま動きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_tool_ran_against_a_658561": {
+    "message": "各ツールは2026年12月に、ArchのパッケージでGPUが描くメモリ上の画面である<0/>に対して動かしました。<1>動作</1>は、ツールが接続して仕事をし、その結果を確かめたことを意味します。確かめたのは、描いたもののスクリーンショット、書いたファイル、返してきた状態です。<2>一部</2>は一部が動くこと、<3>対応済み</3>はSoftcoreに必要なものはあるがクライアントは動かしていないこと、<4>未テスト</4>はツールを動かしていないことです。パスワードの入力やポインタでの範囲選択など、人の操作が要る手順は試しておらず、メモにその旨を書いています。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "version_2da600": {
+    "message": "バージョン",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "through_553658": {
+    "message": "使うもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "waybar_d78ad1": {
+    "message": "waybar",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_e496fd": {
+    "message": "バー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "works_bb3869": {
+    "message": "動作",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "layer_shell_ext_workspace_v1_5b8694": {
+    "message": "layer-shell, ext-workspace-v1, wlr-foreign-toplevel-management",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lists_each_display_s_workspaces_97fc84": {
+    "message": "各画面のワークスペースと表示中のものを一覧します。<0/>は開いているウィンドウを一覧します。ワークスペースやウィンドウのボタンをクリックすると、Softcoreにそれを表示させます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "yambar_b3e0a5": {
+    "message": "yambar",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_tested_f6cd0e": {
+    "message": "未テスト",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "layer_shell_wlr_foreign_toplevel_208cd9": {
+    "message": "layer-shell, wlr-foreign-toplevel-management",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "only_in_the_aur_so_f922df": {
+    "message": "AURにしかないため入れていません。<0/>モジュールはSoftcoreにあるプロトコルを使います。ワークスペースのモジュールはriverとsway専用です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nwg_panel_426d67": {
+    "message": "nwg-panel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "partly_ed03c6": {
+    "message": "一部",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "layer_shell_ca7e60": {
+    "message": "layer-shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_panels_draw_with_the_338a88": {
+    "message": "パネルは時計、トレイ、コントロールなどと一緒に描かれます。ワークスペースとタスクバーのモジュールはSway、Hyprland、niri、dwlと独自のIPCで話すので、Softcoreでは表示するものがありません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fuzzel_7a6ba4": {
+    "message": "fuzzel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "launcher_2aeb56": {
+    "message": "ランチャー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wofi_363d88": {
+    "message": "wofi",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rofi_994b35": {
+    "message": "rofi",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rofi_s_own_wayland_backend_a7a9fa": {
+    "message": "rofi自身のWaylandバックエンド（rofi-waylandはrofi 2.0に統合されました）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mako_f059ae": {
+    "message": "mako",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "swaynotificationcenter_6eb1a6": {
+    "message": "SwayNotificationCenter",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pop_ups_and_the_control_a04407": {
+    "message": "ポップアップとコントロールセンター。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "swaylock_4cc35c": {
+    "message": "swaylock",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "locker_99c23e": {
+    "message": "ロック画面",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_session_lock_v1_3a4577": {
+    "message": "ext-session-lock-v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "locks_every_display_unlocking_with_d98cf5": {
+    "message": "すべての画面をロックします。パスワードでの解除は試していません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprlock_028c35": {
+    "message": "hyprlock",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_session_lock_v1_wlr_febf58": {
+    "message": "ext-session-lock-v1, wlr-screencopy",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "swayidle_0122a8": {
+    "message": "swayidle",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "idle_cc1ebd": {
+    "message": "アイドル",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_idle_notify_v1_467959": {
+    "message": "ext-idle-notify-v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_both_fire_ec29de": {
+    "message": "と<0/>の両方が発火します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hypridle_1e87ea": {
+    "message": "hypridle",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_listener_fires_on_idle_f43ac1": {
+    "message": "アイドルでリスナーが発火します。systemd-logindの抑止は、どのコンポジターでも同じく、その動作を止めます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "idle_inhibitors_cebdfb": {
+    "message": "アイドル抑止",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "offered_a1bf1a": {
+    "message": "対応済み",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "idle_inhibit_unstable_v1_4bf654": {
+    "message": "idle-inhibit-unstable-v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "players_and_browsers_that_keep_957c9d": {
+    "message": "画面をつけたままにするプレーヤーやブラウザが使います。ここではクライアントで試していません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fcitx5_61eb52": {
+    "message": "fcitx5",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "input_method_7f2fb9": {
+    "message": "入力メソッド",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "input_method_v2_virtual_keyboard_1d1a92": {
+    "message": "input-method-v2, virtual-keyboard, text-input-v3",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "connects_as_the_input_method_03f732": {
+    "message": "入力メソッドとして接続します。それを通したアプリへの入力は試していません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ibus_25907c": {
+    "message": "IBus",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "input_method_v2_text_input_ea4bff": {
+    "message": "input-method-v2, text-input-v3",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wouldn_t_start_from_a_fe43de": {
+    "message": "はシステムフォルダの外に展開したコピーからは起動しませんでした。<0/>はSoftcoreが対応するinput-method-v2を話します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "grim_fc95e7": {
+    "message": "grim",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "screenshot_60c152": {
+    "message": "スクリーンショット",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_image_copy_capture_v1_f81393": {
+    "message": "ext-image-copy-capture-v1（古いgrimはwlr-screencopy）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_whole_display_and_a_2aa424": {
+    "message": "画面全体と範囲（<0/>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "slurp_10f949": {
+    "message": "slurp",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_selection_overlay_draws_picking_d2bf3d": {
+    "message": "選択用のオーバーレイは描かれます。ポインタでの範囲選択は試していません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wf_recorder_542e8f": {
+    "message": "wf-recorder",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "recording_9b98e1": {
+    "message": "録画",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wlr_screencopy_3d7395": {
+    "message": "wlr-screencopy",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "records_with_a_new_frame_97a78c": {
+    "message": "画面が変わるたびに新しいフレームで録画します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "obs_studio_12dff3": {
+    "message": "OBS Studio",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_desktop_portal_screencast_pipewire_9e46bc": {
+    "message": "xdg-desktop-portal ScreenCast（<0/>）、PipeWire",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "needs_a_pipewire_session_and_dd5e4d": {
+    "message": "PipeWireのセッションと、Softcoreの共有ピッカーでのクリックが必要で、画面なしの確認ではそれができません。ブラウザが画面共有に使うのと同じポータルです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wayvnc_d6a93a": {
+    "message": "wayvnc",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "remote_desktop_514ccb": {
+    "message": "リモートデスクトップ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_image_copy_capture_v1_993c8e": {
+    "message": "ext-image-copy-capture-v1、仮想キーボードとポインタ、wlr-output-power-management",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_vnc_client_got_the_7b5c03": {
+    "message": "VNCクライアントに画面全体が届きました。画面がオフのとき、VNCクライアントが接続すると画面がオンに戻りました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wtype_a246da": {
+    "message": "wtype",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "typing_5614fd": {
+    "message": "入力",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "virtual_keyboard_70aea7": {
+    "message": "virtual-keyboard",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sends_its_keys_which_window_5aebe2": {
+    "message": "キーを送ります。どのウィンドウに届くかはキーボードフォーカス次第です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wlrctl_8d77b1": {
+    "message": "wlrctl",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "automation_a15fde": {
+    "message": "自動化",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "virtual_keyboard_virtual_pointer_wlr_78414d": {
+    "message": "virtual-keyboard, virtual-pointer, wlr-foreign-toplevel-management",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "only_in_the_aur_every_3a6dcf": {
+    "message": "AURにしかありません。使うプロトコルはすべて対応済みです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wl_clipboard_43cc4c": {
+    "message": "wl-clipboard",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_data_control_v1_wlr_7d3fca": {
+    "message": "ext-data-control-v1（古いビルドはwlr-data-control）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_including_234084": {
+    "message": "と<0/>、<1/>も含みます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cliphist_34a840": {
+    "message": "cliphist",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "through_be6a56": {
+    "message": "経由",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keeps_every_copy_newest_first_325e76": {
+    "message": "コピーをすべて新しい順に残します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wlr_randr_d1ca18": {
+    "message": "wlr-randr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wlr_output_management_ec31b0": {
+    "message": "wlr-output-management",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lists_displays_on_and_off_35f287": {
+    "message": "画面をオン・オフ含めて一覧し、位置、スケール、回転を変え、画面をオフにしてまたオンにします。画面にないモードや、すべての画面をオフにすることは拒否されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "kanshi_351e8b": {
+    "message": "kanshi",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "applies_a_profile_when_its_01cae7": {
+    "message": "その画面がそろうとプロファイルを適用します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wlopm_0afd12": {
+    "message": "wlopm",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "display_power_87b0c6": {
+    "message": "画面の電源",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wlr_output_power_management_ae2465": {
+    "message": "wlr-output-power-management",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lists_each_display_on_or_7e3076": {
+    "message": "各画面のオン・オフを一覧し、1つまたはすべて（<0/>）をオフ・オンにし、<1/>も認識します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wlsunset_e3afa7": {
+    "message": "wlsunset",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "night_light_6b20f5": {
+    "message": "夜間モード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wlr_gamma_control_267297": {
+    "message": "wlr-gamma-control",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sets_its_ramp_which_reports_8573f7": {
+    "message": "ランプを設定し、それを<0/>が報告します（3500 Kの白: 赤1.0、緑0.77、青0.50）。wlsunsetを終了すると外れます。HDRを表示中の画面では、その画面はできないと伝えられます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gammastep_ecfb16": {
+    "message": "gammastep",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sets_and_holds_its_ramp_487775": {
+    "message": "でランプを設定して保ちます。別のプログラムが画面を持っている間は、その画面はガンマに対応していないと言います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changing_a_monitor_s_variable_83486a": {
+    "message": "wlr-randrやkanshiでモニターの可変リフレッシュレートを変えるのは<0>設定ファイル</0>と同じコードを通りますが、画面なしでしか確かめていません。実際の画面での夜間モードの色合いや、実際の画面が暗くなることも同じように確かめました。メモリ上の画面はランプを表示せずに保持し、オフの間は黒を描きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_display_tool_changes_813846": {
+    "message": "画面のツールが変えたものはSoftcoreが止まるまで続き、設定ファイルを読み直しても残りますが、ファイルには書かれません。残すには<0/>に書いてください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_each_compositor_advertises_by_3c734c": {
+    "message": "各コンポジターが<0/>で示すもの、インターフェースとバージョン別。Softcore、Sway、niriはそれぞれ起動して問い合わせました。Swayはソフトウェアレンダラーで画面なしで動かしたのでlinux-dmabufがなく、niriはウィンドウ内で動かしたので、DRMリースやガンマ制御など自分の画面でだけ提供するものは出ていません。HyprlandはGPUが必要なので、その列はHyprland 0.57に組み込まれたインターフェースをバージョンなしで並べています。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "global_5f1184": {
+    "message": "グローバル",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sway_1_12_ad6fbd": {
+    "message": "sway 1.12",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "niri_26_04_ea6418": {
+    "message": "niri 26.04",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_0_57_578d96": {
+    "message": "Hyprland 0.57",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_background_effect_manager_v1_9bb643": {
+    "message": "ext_background_effect_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "yes_fb360f": {
+    "message": "yes",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_data_control_manager_v1_6fc538": {
+    "message": "ext_data_control_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "1_new_in_a9a926": {
+    "message": "1（{0}で追加）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_foreign_toplevel_image_capture_082586": {
+    "message": "ext_foreign_toplevel_image_capture_source_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_foreign_toplevel_list_v1_df27f7": {
+    "message": "ext_foreign_toplevel_list_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_idle_notifier_v1_d2bdab": {
+    "message": "ext_idle_notifier_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_image_copy_capture_manager_10ecca": {
+    "message": "ext_image_copy_capture_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_output_image_capture_source_c1a502": {
+    "message": "ext_output_image_capture_source_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_session_lock_manager_v1_04230c": {
+    "message": "ext_session_lock_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_transient_seat_manager_v1_9f8275": {
+    "message": "ext_transient_seat_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_workspace_manager_v1_97e17a": {
+    "message": "ext_workspace_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_ctm_control_manager_v1_ae4775": {
+    "message": "hyprland_ctm_control_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_focus_grab_manager_v1_fe03cc": {
+    "message": "hyprland_focus_grab_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_global_shortcuts_manager_v1_c38ed2": {
+    "message": "hyprland_global_shortcuts_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_input_capture_manager_v1_dadb17": {
+    "message": "hyprland_input_capture_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_lock_notifier_v1_f1444e": {
+    "message": "hyprland_lock_notifier_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_surface_manager_v1_6278e9": {
+    "message": "hyprland_surface_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_toplevel_export_manager_v1_ef6e67": {
+    "message": "hyprland_toplevel_export_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_toplevel_mapping_manager_v1_e32278": {
+    "message": "hyprland_toplevel_mapping_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_workspace_image_capture_source_6ab4f6": {
+    "message": "hyprland_workspace_image_capture_source_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mutter_x11_interop_66cd0a": {
+    "message": "mutter_x11_interop",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "org_kde_kwin_server_decoration_2ead47": {
+    "message": "org_kde_kwin_server_decoration_manager",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wl_compositor_1eee2b": {
+    "message": "wl_compositor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wl_data_device_manager_60bd0c": {
+    "message": "wl_data_device_manager",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wl_fixes_cc1f32": {
+    "message": "wl_fixes",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wl_output_b0d9f0": {
+    "message": "wl_output",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wl_seat_c15060": {
+    "message": "wl_seat",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wl_shm_a1cdcf": {
+    "message": "wl_shm",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wl_subcompositor_1327c3": {
+    "message": "wl_subcompositor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_alpha_modifier_v1_885e88": {
+    "message": "wp_alpha_modifier_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_color_manager_v1_326336": {
+    "message": "wp_color_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_color_representation_manager_v1_af4a68": {
+    "message": "wp_color_representation_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_commit_timing_manager_v1_506506": {
+    "message": "wp_commit_timing_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_content_type_manager_v1_ddf8e1": {
+    "message": "wp_content_type_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_cursor_shape_manager_v1_11876a": {
+    "message": "wp_cursor_shape_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_drm_lease_device_v1_f8e4a3": {
+    "message": "wp_drm_lease_device_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_fifo_manager_v1_b8219d": {
+    "message": "wp_fifo_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_fractional_scale_manager_v1_c117e8": {
+    "message": "wp_fractional_scale_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_linux_drm_syncobj_manager_af15fe": {
+    "message": "wp_linux_drm_syncobj_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "1_on_displays_of_its_b61f69": {
+    "message": "1（自分の画面で）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_pointer_warp_v1_ce4ad3": {
+    "message": "wp_pointer_warp_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_presentation_989506": {
+    "message": "wp_presentation",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_security_context_manager_v1_1aba38": {
+    "message": "wp_security_context_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_single_pixel_buffer_manager_4964f2": {
+    "message": "wp_single_pixel_buffer_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_tearing_control_manager_v1_ab662b": {
+    "message": "wp_tearing_control_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wp_viewporter_738c63": {
+    "message": "wp_viewporter",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_activation_v1_f75bac": {
+    "message": "xdg_activation_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_system_bell_v1_9d898d": {
+    "message": "xdg_system_bell_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_toplevel_tag_manager_v1_f4f989": {
+    "message": "xdg_toplevel_tag_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_wm_base_266f72": {
+    "message": "xdg_wm_base",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_wm_dialog_v1_d3a95d": {
+    "message": "xdg_wm_dialog_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xx_hotkey_manager_v1_4d6125": {
+    "message": "xx_hotkey_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_data_control_manager_v1_f6a02b": {
+    "message": "zwlr_data_control_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_export_dmabuf_manager_v1_95ec02": {
+    "message": "zwlr_export_dmabuf_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_foreign_toplevel_manager_v1_e8bd82": {
+    "message": "zwlr_foreign_toplevel_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "3_new_in_34d1f0": {
+    "message": "3（{0}で追加）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_gamma_control_manager_v1_a2d667": {
+    "message": "zwlr_gamma_control_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_layer_shell_v1_d3bd8e": {
+    "message": "zwlr_layer_shell_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_output_manager_v1_4bda84": {
+    "message": "zwlr_output_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "4_new_in_d910e8": {
+    "message": "4（{0}で追加）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_output_power_manager_v1_fce778": {
+    "message": "zwlr_output_power_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_screencopy_manager_v1_f59bc8": {
+    "message": "zwlr_screencopy_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwlr_virtual_pointer_manager_v1_3b19d5": {
+    "message": "zwlr_virtual_pointer_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_idle_inhibit_manager_v1_e662e8": {
+    "message": "zwp_idle_inhibit_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_input_method_manager_v2_41fbf5": {
+    "message": "zwp_input_method_manager_v2",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_keyboard_shortcuts_inhibit_manager_7463a3": {
+    "message": "zwp_keyboard_shortcuts_inhibit_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_linux_dmabuf_v1_bd1cb0": {
+    "message": "zwp_linux_dmabuf_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_pointer_constraints_v1_b218f3": {
+    "message": "zwp_pointer_constraints_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_pointer_gestures_v1_0e1c9d": {
+    "message": "zwp_pointer_gestures_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_primary_selection_device_manager_986205": {
+    "message": "zwp_primary_selection_device_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_relative_pointer_manager_v1_7dec6c": {
+    "message": "zwp_relative_pointer_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_tablet_manager_v2_f3ace7": {
+    "message": "zwp_tablet_manager_v2",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_text_input_manager_v1_503556": {
+    "message": "zwp_text_input_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_text_input_manager_v3_d27a23": {
+    "message": "zwp_text_input_manager_v3",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zwp_virtual_keyboard_manager_v1_7f4bb2": {
+    "message": "zwp_virtual_keyboard_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zxdg_decoration_manager_v1_1f644c": {
+    "message": "zxdg_decoration_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zxdg_exporter_v1_452900": {
+    "message": "zxdg_exporter_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zxdg_exporter_v2_62d609": {
+    "message": "zxdg_exporter_v2",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zxdg_importer_v1_6f8784": {
+    "message": "zxdg_importer_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zxdg_importer_v2_465fe8": {
+    "message": "zxdg_importer_v2",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zxdg_output_manager_v1_6cf900": {
+    "message": "zxdg_output_manager_v1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_the_others_offer_and_328206": {
+    "message": "ほかにはあってSoftcoreにまだないもの:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_foreign_v2_which_keeps_6044b4": {
+    "message": "<0>xdg-foreign v2</0>: ポータルのダイアログ（ファイル選択、画面共有）を、開いたアプリの上に保ちます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ext_transient_seat_wp_alpha_0a6368": {
+    "message": "<0>ext-transient-seat</0>、<1>wp-alpha-modifier</1>、<2>wp-fifo</2>、<3>wp-commit-timing</3>、<4>xdg-toplevel-tag</4>、<5>xdg-system-bell</5>、<6>xdg-dialog</6>、<7>wl_fixes</7>、<8>wp-drm-lease</8>（VRヘッドセット）、<9>wlr-export-dmabuf</9>（OBS用の古いwlrobsプラグイン）、<10>text-input v1</10>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "compositor_ipc_a_module_written_7551c4": {
+    "message": "コンポジターのIPC。あるコンポジター専用のソケット（Sway、Hyprland、niriのもの）向けに書かれたモジュールは、Softcoreのものを知りません。Softcoreのものは<0/>で、変化をその場で受け取るには<1/>を使います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "previous_talking_to_it_58e196": {
     "message": "前へ<0/><1>Softcoreとのやりとり</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_what_isn_t_built_34a8fd": {
+    "message": "次へ<0/><1>まだできていないこと</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_terminal_with_tabs_and_7cb432": {
