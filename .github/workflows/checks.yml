@@ -70,6 +70,9 @@ jobs:
       # than the window, no sections run together, no text at the window's edge.
       - name: Layout check
         run: npm run test:layout
+      # One page of each template with axe-core, the menus by keyboard and the reading settings.
+      - name: Accessibility check
+        run: npm run test:a11y
       # The new shots and the diffs, with changed pixels in red, to see what moved.
       - name: Upload visual differences
         if: failure()

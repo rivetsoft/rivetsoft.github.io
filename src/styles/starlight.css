@@ -1,5 +1,6 @@
 @import "./tokens.css";
 @import "./cjk.css";
+@import "./reading.css";
 @import "@fontsource/space-grotesk/latin-400.css";
 @import "@fontsource/space-grotesk/latin-500.css";
 @import "@fontsource/space-grotesk/latin-700.css";
@@ -187,7 +188,7 @@ h4 {
 }
 
 .sl-markdown-content a {
-  color: #0084b8;
+  color: #006a93;
 }
 
 :root[data-theme="dark"] .sl-markdown-content a {
@@ -217,8 +218,8 @@ h4 {
 }
 
 .starlight-aside--note {
-  background: #0084b8;
-  color: #e9dee5;
+  background: #005a7e;
+  color: #fff;
 }
 
 .starlight-aside--tip {
@@ -247,6 +248,13 @@ h4 {
 .starlight-aside__content a {
   color: inherit;
   text-decoration: underline;
+}
+
+/* The phone's "On this page" bar is pink, where small text can't reach AA. */
+mobile-starlight-toc .display-current {
+  padding-inline: 0.35rem;
+  background: var(--sl-color-bg);
+  color: var(--sl-color-text);
 }
 
 [role="tablist"] {

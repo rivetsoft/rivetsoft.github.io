@@ -1,0 +1,263 @@
+---
+// Reading settings: a corner button on a wide screen (the header menu has the button on a phone,
+// so nothing floats over the page there) and the panel it opens. A modal <dialog>, so the browser
+// keeps focus inside it only while it is open and Escape closes it. src/a11y/apply.js applies and
+// keeps the choices.
+const sizes = ["Default", "Large", "Larger", "Largest"];
+const switches = [
+  { name: "contrast", label: "Higher contrast" },
+  { name: "motion", label: "Reduce motion" },
+  { name: "links", label: "Underline links" },
+  { name: "font", label: "Easier-to-read font" },
+  { name: "spacing", label: "More space between lines and letters" },
+];
+---
+
+<button type="button" class="reading-fab" data-reading-open aria-haspopup="dialog" aria-label="Reading settings" title="Reading settings" hidden>
+  <span aria-hidden="true" translate="no">Aa</span>
+</button>
+
+<dialog class="reading-panel not-content" id="reading-panel" aria-labelledby="reading-title" data-pagefind-ignore>
+  <div class="reading-head">
+    <h2 id="reading-title">Reading settings</h2>
+    <button type="button" class="reading-close" data-reading-close aria-label="Close" title="Close"><span aria-hidden="true">×</span></button>
+  </div>
+  <fieldset>
+    <legend>Text size</legend>
+    <div class="reading-sizes">
+      {
+        sizes.map((label, index) => (
+          <label>
+            <input type="radio" name="reading-text" value={index} />
+            <span>{label}</span>
+          </label>
+        ))
+      }
+    </div>
+  </fieldset>
+  {
+    switches.map(({ name, label }) => (
+      <div class="reading-row">
+        <label>
+          <input type="checkbox" data-reading={name} />
+          <span>{label}</span>
+        </label>
+        {(name === "contrast" || name === "motion") && (
+          <p class="reading-hint" id={`reading-${name}-hint`} hidden>
+            Your system asks for this.
+          </p>
+        )}
+      </div>
+    ))
+  }
+  <div class="reading-foot">
+    <p>Saved in this browser only.</p>
+    <button type="button" class="reading-reset" data-reading-reset>Reset</button>
+  </div>
+</dialog>
+
+<script>
+  const settings = (window as any).rivetReading;
+  const panel = document.getElementById("reading-panel") as HTMLDialogElement | null;
+  if (settings && panel && typeof panel.showModal === "function") {
+    const sizes = [...panel.querySelectorAll<HTMLInputElement>('input[name="reading-text"]')];
+    const boxes = [...panel.querySelectorAll<HTMLInputElement>("input[data-reading]")];
+    let opener: HTMLElement | null = null;
+    const show = () => {
+      for (const size of sizes) size.checked = Number(size.value) === settings.get("text");
+      for (const box of boxes) {
+        const name = box.dataset.reading!;
+        const hint = document.getElementById(`reading-${name}-hint`);
+        box.checked = settings.get(name);
+        box.disabled = settings.system(name);
+        if (!hint) continue;
+        hint.hidden = !box.disabled;
+        if (box.disabled) box.setAttribute("aria-describedby", hint.id);
+        else box.removeAttribute("aria-describedby");
+      }
+    };
+    for (const button of document.querySelectorAll<HTMLButtonElement>("[data-reading-open]")) {
+      button.hidden = false;
+      button.addEventListener("click", (event) => {
+        event.stopPropagation();
+        opener = button;
+        show();
+        panel.showModal();
+      });
+    }
+    for (const size of sizes) size.addEventListener("change", () => settings.set("text", Number(size.value)));
+    for (const box of boxes) box.addEventListener("change", () => settings.set(box.dataset.reading, box.checked));
+    panel.querySelector("[data-reading-reset]")!.addEventListener("click", () => {
+      settings.reset();
+      show();
+    });
+    panel.querySelector("[data-reading-close]")!.addEventListener("click", () => panel.close());
+    panel.addEventListener("click", (event) => {
+      event.stopPropagation();
+      if (event.target !== panel) return;
+      const box = panel.getBoundingClientRect();
+      if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) panel.close();
+    });
+    panel.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") event.stopPropagation();
+    });
+    panel.addEventListener("close", () => opener?.focus());
+  }
+</script>
+
+<style>
+  .reading-fab {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 5;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 2px solid #24121b;
+    border-radius: 0;
+    background: #fff270;
+    color: #24121b;
+    box-shadow: 3px 3px 0 var(--shadow-hard);
+    font: 700 1.05rem/1 "Space Mono", ui-monospace, monospace;
+    cursor: pointer;
+  }
+
+  .reading-fab[hidden] {
+    display: none;
+  }
+
+  @media (max-width: 959px), print {
+    .reading-fab {
+      display: none;
+    }
+  }
+
+  .reading-panel {
+    box-sizing: border-box;
+    width: min(22rem, calc(100vw - 1rem));
+    max-height: calc(100vh - 1rem);
+    max-height: calc(100dvh - 1rem);
+    margin: auto 0.5rem 0.5rem auto;
+    padding: 1rem 1.1rem;
+    overflow-y: auto;
+    border: 2px solid #24121b;
+    background: var(--bg);
+    color: var(--fg);
+    box-shadow: 6px 6px 0 var(--shadow-hard);
+    font-family: "Space Grotesk", "Segoe UI", sans-serif;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  :global(:root[data-theme="dark"]) .reading-panel {
+    border-color: #e9dee5;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme="light"])) .reading-panel {
+      border-color: #e9dee5;
+    }
+  }
+
+  .reading-panel::backdrop {
+    background: rgba(36, 18, 27, 0.35);
+  }
+
+  .reading-head,
+  .reading-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .reading-head h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: inherit;
+    font-size: 1.2rem;
+    line-height: 1.3;
+  }
+
+  .reading-panel button {
+    min-width: 44px;
+    min-height: 44px;
+    border: 2px solid currentColor;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .reading-panel .reading-close {
+    border-color: transparent;
+    font-size: 1.6rem;
+    line-height: 1;
+  }
+
+  .reading-panel fieldset {
+    min-width: 0;
+    margin: 0.75rem 0 0.25rem;
+    padding: 0;
+    border: 0;
+  }
+
+  .reading-panel legend {
+    margin-bottom: 0.35rem;
+    padding: 0;
+    font-weight: 700;
+  }
+
+  .reading-sizes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 0.75rem;
+  }
+
+  .reading-panel label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 44px;
+    margin: 0;
+    cursor: pointer;
+  }
+
+  .reading-panel input {
+    flex: none;
+    width: 1.15rem;
+    height: 1.15rem;
+    margin: 0;
+    accent-color: #d53f8c;
+  }
+
+  .reading-panel p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  .reading-panel .reading-hint {
+    margin: -0.4rem 0 0.25rem 1.75rem;
+  }
+
+  .reading-foot {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .reading-panel .reading-reset {
+    padding: 0 0.9rem;
+  }
+
+  .reading-panel :focus-visible,
+  .reading-fab:focus-visible {
+    outline: 3px solid var(--accent-2);
+    outline-offset: 2px;
+  }
+</style>

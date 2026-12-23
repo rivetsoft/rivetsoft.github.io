@@ -349,6 +349,9 @@ const get = managerDownload
       </svg>
     </a>
     <LanguagePicker />
+    <button type="button" class="reading-menu" data-reading-open aria-haspopup="dialog" aria-label="Reading settings" title="Reading settings" hidden>
+      <span aria-hidden="true" translate="no">Aa</span>
+    </button>
     <button type="button" class="theme" id="theme" aria-label="Switch to dark theme" title="Switch to dark theme" data-t-dark="Switch to dark theme" data-t-light="Switch to light theme">
       <svg class="when-light" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
         <path
@@ -627,6 +630,25 @@ const get = managerDownload
 
   .menu-toggle {
     padding: 0.35rem 0.85rem;
+  }
+
+  .reading-menu {
+    appearance: none;
+    align-self: flex-start;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--fg);
+    font: 700 1.05rem/1 "Space Mono", ui-monospace, monospace;
+    cursor: pointer;
+  }
+
+  @media (min-width: 960px) {
+    .reading-menu {
+      display: none;
+    }
   }
 
   .theme {
@@ -930,7 +952,7 @@ const get = managerDownload
   .menu-panel a.mega-app:hover,
   .menu-panel .mega-app:focus-visible,
   .menu-panel .mega-app[aria-current="page"] {
-    background: #0084b8;
+    background: #006a93;
     color: #e9dee5;
   }
 

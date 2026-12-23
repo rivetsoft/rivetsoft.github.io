@@ -26,6 +26,12 @@ The Assets page (`/assets/`) is `src/data/brand.ts`: the logo files in `public/b
 
 Apps held back from release (`held: true` in `src/data/apps.ts`) have no page or card, but a docs page under `src/content/docs/docs/SLUG/` shows in the docs sidebar and the Apps overview, marked Built from source.
 
+## Accessibility
+
+`npm run test:a11y` (after `npm run build`, with the same Chromium as the visual check) runs axe-core on one page of each template, in light and dark, at a desktop's width and a phone's, and checks the skip link, visible focus, the menus by keyboard and the reading settings. CI runs it too.
+
+The reading settings are `src/components/ReadingControls.astro`, with `src/a11y/apply.js` (applied before first paint, kept in `localStorage` as `rivet-reading`) and `src/styles/reading.css`. Write motion styles with `prefers-reduced-motion` as usual: `src/a11y/motion-postcss.mjs` makes the setting answer to them too. A script that moves things also checks for `data-a11y-motion` on `<html>`.
+
 ## What goes where
 
 - **The site's own pages** (home, the app pages, Plugins, blog) are marketing: what each app is and does, with pictures. No how-tos, no key bindings, no commands or file paths.

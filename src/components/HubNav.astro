@@ -26,7 +26,7 @@ const { name, icon, tone, pages, current, badge } = Astro.props;
 <div class="hub-nav-sentinel" aria-hidden="true"></div>
 <nav class={"hub-nav hub-nav-" + tone} aria-label={name}>
   <div class="hub-nav-inner">
-    <a class="hub-nav-home" href={url(pages[0].path)}>
+    <a class="hub-nav-home" href={url(pages[0].path)} aria-label={name}>
       {Astro.slots.has("icon") ? <slot name="icon" /> : <img src={url(icon!)} width="22" height="22" alt="" />}
       <span>{name}</span>
     </a>

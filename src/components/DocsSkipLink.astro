@@ -1,0 +1,16 @@
+---
+// Starlight's skip link, then the reading settings, so the keyboard reaches them early.
+import Default from "@astrojs/starlight/components/SkipLink.astro";
+import ReadingControls from "./ReadingControls.astro";
+---
+
+<Default />
+<ReadingControls />
+<script>
+  // A wide table scrolls sideways on its own, so the keyboard has to be able to reach it.
+  addEventListener("load", () => {
+    for (const table of document.querySelectorAll<HTMLElement>(".sl-markdown-content table")) {
+      if (table.scrollWidth > table.clientWidth) table.tabIndex = 0;
+    }
+  });
+</script>
