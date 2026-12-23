@@ -38,7 +38,7 @@ The apps are next, starting with Rivet Files and Rivet Manager. The translations
 
 - Softcore 0.4.1 is out as a pre-release. It's a gaming pass: frames are drawn on time for the display's refresh, variable refresh rate can be turned on per display, every key can go to a game, and Mesa's drivers can send a fullscreen window straight to the screen with direct scanout.
 - Softcore gets a little spring, in the next release. Columns, workspaces and the overview go a little past their place and settle back, and windows close quicker. When the wallpaper or theme changes, window borders and Softcore's own panels fade to the new colors. A desktop that asks for less motion gets none of the sliding.
-- Rivet Manager and rivetctl download a signed list of apps instead of carrying one, so a new app shows up as soon as it's released, in the next release.
+- In the next release, Rivet Manager and rivetctl download a signed list of apps instead of carrying one, so a new app shows up as soon as it's released.
 - Pressing Tab in Rivet Terminal, Edit and Notes no longer draws a big outline across the text, in the next release.
 - Rivet Fetch has a new icon on the site: a thrown tennis ball.
 - Rivet Notes has spell check, using the dictionaries your system already has, in the next release.
