@@ -68,7 +68,7 @@ Softcore can draw title bars of its own. `title_bars=floating` gives floating wi
 - Dragging the bar moves a floating window and picks up a window in a column, as Mod and the left button do; a double click fills the screen.
 - A [rule's](/docs/softcore/rules/) `title-bar=on` or `off` decides for the windows it fits.
 
-The bars are drawn in the Rivet look, with the border around bar and window together, so they follow the desktop's colors and the wallpaper as the borders do. Each style carries its own bars (Retro's beveled boxes, Modern's circles, Glass's see-through pill), and Rivet Shell's Appearance, under Title bars, changes the button look, side and buttons, the title's place, the height and how other windows' bars look, for Softcore and Rivet's apps alike. Each part can be given a color of its own:
+The bars are drawn in the Rivet look, with the border around bar and window together, so they follow the desktop's colors and the wallpaper as the borders do. Each style carries its own bars (Retro's beveled boxes, Modern's circles, Glass's see-through pill, Aged Beige's square buttons on a bar that fades from deep blue to teal), and Rivet Shell's Appearance, under Title bars, changes the button look, side and buttons, the title's place, the height and how other windows' bars look, for Softcore and Rivet's apps alike. Each part can be given a color of its own:
 
 | Setting | What it does |
 | --- | --- |
@@ -84,7 +84,7 @@ Rivet Shell writes its Title bars choices into the desktop's look file, `~/.conf
 
 | Line | Values |
 | --- | --- |
-| `bar_look` | `boxes`, `circles`, `pill`, `lights` (red, yellow and green dots) or `glyphs` (the symbols alone) |
+| `bar_look` | `boxes`, `circles`, `pill`, `bevels` (Aged Beige's), `lights` (red, yellow and green dots) or `glyphs` (the symbols alone) |
 | `bar_side` | `left` or `right` |
 | `bar_buttons` | Any of `minimize`, `maximize` and `close`, with commas between, or `none` |
 | `bar_title` | `left` or `center` |
