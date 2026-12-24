@@ -64,6 +64,9 @@ jobs:
       # The first visit's language: a browser that prefers one of ours lands on it once.
       - name: Language check
         run: npm run test:language
+      # A visitor on FreeBSD gets the FreeBSD downloads, and everyone else the pages as built.
+      - name: BSD check
+        run: npm run test:bsd
       - name: Contrast check
         run: npm run test:contrast
       # Every page under the Apps and Desktop menus at a phone's width and a desktop's: no page wider

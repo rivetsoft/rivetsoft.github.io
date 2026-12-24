@@ -2,6 +2,7 @@
 // An app's marketing page: a blue band for the pitch, rows of screenshot and claim, then optional
 // bands for facts, a gallery and the download. Each app's body fills it with its own words.
 import DownloadTabs from "./DownloadTabs.astro";
+import HeroDownload from "./HeroDownload.astro";
 import PageBand from "./PageBand.astro";
 import ReleaseBlock from "./ReleaseBlock.astro";
 import Screenshot from "./Screenshot.astro";
@@ -69,7 +70,7 @@ const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\
   <p class="band-page-lead">{lead}</p>
   <p>{text}</p>
   <div class="cta-actions">
-    <a class="btn btn-primary" href={release ? releasesLink(slug) : "#download"}>{release ? "Download →" : "Get It →"}</a>
+    <HeroDownload slug={slug} />
     <a class="btn btn-secondary" href={url(`docs/${slug}/`)}>Docs</a>
     <a class="btn btn-secondary" href={codeUrl}>GitHub</a>
   </div>

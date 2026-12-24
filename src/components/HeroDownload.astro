@@ -1,0 +1,29 @@
+---
+// An app page's Download button at the top: the app's releases, or for a visitor on a BSD its
+// FreeBSD build, or a note that it has none yet (src/components/BsdDownloads.astro).
+import { freebsdAsset } from "../data/release-model";
+import { releaseFor, releasesLink } from "../data/releases";
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const release = releaseFor(slug);
+const bsd = release ? freebsdAsset(release) : undefined;
+---
+
+{
+  !release ? (
+    <a class="btn btn-primary" href="#download">Get It →</a>
+  ) : bsd ? (
+    <a class="btn btn-primary" href={releasesLink(slug)} data-bsd-href={bsd.url} data-bsd-download={bsd.name}>
+      Download →
+    </a>
+  ) : (
+    <>
+      <a class="btn btn-primary not-bsd" href={releasesLink(slug)}>Download →</a>
+      <a class="btn btn-primary bsd-only" href="#download">Not on FreeBSD yet</a>
+    </>
+  )
+}

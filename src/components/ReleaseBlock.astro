@@ -2,7 +2,9 @@
 // An app's newest release in one line, with a link to it on the releases page, where its downloads,
 // checksums and notes are. Pages that mention a version use this rather than listing downloads.
 import { appBySlug, repoUrl } from "../data/apps";
+import { assetByKind, freebsdAsset } from "../data/release-model";
 import { catalog, releaseFor, releasesLink } from "../data/releases";
+import { url } from "../paths";
 
 interface Props {
   slug: string;
@@ -16,6 +18,11 @@ const release = releaseFor(slug);
 const Heading = heading;
 const codeUrl = repoUrl;
 const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
+// For a visitor on a BSD (src/components/BsdDownloads.astro): the FreeBSD build, or a note that
+// there is none yet, and the Linux AppImage as the other download.
+const bsd = release ? freebsdAsset(release) : undefined;
+const appImage = release ? assetByKind(release, "appimage") : undefined;
+const installFreeBSD = url("docs/getting-started/install/#freebsd");
 ---
 
 <section class="release" aria-label={`${app.name} download`}>
@@ -30,10 +37,29 @@ const readmeUrl = app.readme ? `${repoUrl}/blob/main/${app.readme}` : repoUrl;
         {catalog.fallbackSlugs.includes(slug) && (
           <p class="notice">GitHub was unreachable when this page was built, so this is the last saved release info.</p>
         )}
-        <p class="release-go">
+        <p class="release-go not-bsd">
           <a class="btn btn-primary" href={releasesLink(slug)}>
             Downloads and notes<span class="vh">{` for ${app.name} ${release.version}`}</span>{" →"}
           </a>
+        </p>
+        {bsd ? (
+          <>
+            <p class="release-go bsd-only">
+              <a class="btn btn-primary" href={bsd.url} download={bsd.name}>
+                Download for FreeBSD<span class="vh">{`: ${app.name} ${release.version}`}</span>{" →"}
+              </a>
+            </p>
+            <p class="release-bsd bsd-only">
+              For FreeBSD 15 on x86_64. <a href={installFreeBSD}>How to install it</a>
+            </p>
+          </>
+        ) : (
+          <p class="release-bsd bsd-only">
+            <strong>Not available on FreeBSD yet.</strong> <a href={installFreeBSD}>What runs on FreeBSD</a>
+          </p>
+        )}
+        <p class="release-bsd bsd-only">
+          Other downloads: {appImage && <><a href={appImage.url}>Linux AppImage</a> · </>}<a href={releasesLink(slug)}>All files and the release notes</a>
         </p>
       </>
     ) : (

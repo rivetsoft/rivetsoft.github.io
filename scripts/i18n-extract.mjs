@@ -38,6 +38,14 @@ for (const [message, pages] of await englishStrings()) {
 const handWritten = [
   ["Portable build (tar.gz)", "Shown on /releases/, beside a release's Linux archive."],
   ["FreeBSD build (tar.gz)", "Shown on /releases/, beside a release's FreeBSD download."],
+  // Shown only to a visitor on a BSD, and only for an app with a FreeBSD build, or without one.
+  ["Download for FreeBSD<0>: {1} {0}</0> →", "An app page's download button for a visitor on a BSD. {1} is the app, {0} its version, read out to screen readers only."],
+  ["For FreeBSD 15 on x86_64. <0>How to install it</0>", "Under an app page's FreeBSD download, for a visitor on a BSD."],
+  ["Other downloads: <0>Linux AppImage</0> · <1>All files and the release notes</1>", "Under an app page's download, for a visitor on a BSD. Keep the tags around the matching words."],
+  ["Other downloads: <0>All files and the release notes</0>", "Under the download of an app with no AppImage, for a visitor on a BSD. Keep the tags around the matching words."],
+  ["Not on FreeBSD yet", "The top button of an app page with no FreeBSD build, for a visitor on a BSD."],
+  ["Not available on FreeBSD yet.", "An app page's download band, for a visitor on a BSD, when the app has no FreeBSD build."],
+  ["What runs on FreeBSD", "A link to the install page's FreeBSD section, after Not available on FreeBSD yet."],
 ];
 for (const [message, description] of handWritten) {
   delete site[keyFor(message)];

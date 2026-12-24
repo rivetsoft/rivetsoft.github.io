@@ -4,12 +4,12 @@
 // release, or a release without this kind of file, gets a sentence instead.
 import { Code, TabItem, Tabs } from "@astrojs/starlight/components";
 import { installApps, programFor, releaseApps } from "../data/apps";
-import { assetByKind, archiveFolder } from "../data/release-model";
+import { assetByKind, archiveFolder, freebsdAsset } from "../data/release-model";
 import { releaseFor, releasesLink } from "../data/releases";
 import { url } from "../paths";
 
 interface Props {
-  kind: "archive" | "appimage";
+  kind: "archive" | "appimage" | "freebsd";
   /** One app as plain steps, without tabs. */
   slug?: string;
 }
@@ -18,9 +18,11 @@ const { kind, slug } = Astro.props;
 const chosen = slug ? releaseApps.filter((app) => app.slug === slug) : installApps;
 const rows = chosen.map((app) => {
   const release = releaseFor(app.slug);
-  const asset = release ? assetByKind(release, kind) : undefined;
+  const asset = release ? (kind === "freebsd" ? freebsdAsset(release) : assetByKind(release, kind)) : undefined;
   const commands =
-    asset && kind === "archive"
+    asset && kind === "freebsd"
+      ? `tar xzf ${asset.name}\ncd ${archiveFolder(asset.name)}\nsh ./install.sh`
+      : asset && kind === "archive"
       ? `tar xzf ${asset.name}\ncd ${archiveFolder(asset.name)}\n./install.sh`
       : asset
         ? `chmod +x ${asset.name}\n./${asset.name}`
@@ -30,6 +32,16 @@ const rows = chosen.map((app) => {
 });
 const ready = rows.filter((row) => row.asset);
 const waiting = rows.filter((row) => !row.asset);
+// For FreeBSD, every released app without a build is named, Softcore and Rivet Greeter too, though
+// they install from their own archives and have no tab here.
+const waitingNames = (
+  kind === "freebsd" && !slug
+    ? releaseApps.filter((app) => {
+        const release = releaseFor(app.slug);
+        return release && !freebsdAsset(release);
+      })
+    : waiting.map((row) => row.app)
+).map((app) => app.name);
 ---
 
 {
@@ -74,9 +86,9 @@ const waiting = rows.filter((row) => !row.asset);
 {
   waiting.length > 0 && (
     <p>
-      {slug ? "This download is not published yet" : `Not published as ${kind === "archive" ? "a portable build" : "an AppImage"} yet`}
-      {slug ? "" : `: ${waiting.map((row) => row.app.name).join(", ")}`}. Look on{" "}
-      <a href={url("releases/")}>the releases page</a>, or build from source.
+      {slug ? "This download is not published yet" : `Not published ${kind === "freebsd" ? "for FreeBSD" : kind === "archive" ? "as a portable build" : "as an AppImage"} yet`}
+      {slug ? "" : `: ${waitingNames.join(", ")}`}.{kind === "freebsd" ? "" : <> Look on{" "}
+      <a href={url("releases/")}>the releases page</a>, or build from source.</>}
     </p>
   )
 }

@@ -5183,6 +5183,14 @@
     "message": "Portable build",
     "description": "Shown on /docs/getting-started/install/."
   },
+  "freebsd_b845fd": {
+    "message": "FreeBSD",
+    "description": "Shown on /docs/getting-started/install/."
+  },
+  "one_app_by_hand_3e11cc": {
+    "message": "One app by hand",
+    "description": "Shown on /docs/getting-started/install/."
+  },
   "updating_ec6952": {
     "message": "Updating",
     "description": "Shown on /docs/getting-started/install/."
@@ -5217,6 +5225,10 @@
   },
   "the_apps_are_rivet_shell_5babb8": {
     "message": "The apps are Rivet Shell, Softcore, Rivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter, rivetctl. Every release, with its downloads, checksums, notes and GitHub’s archive of the source code at its tag, is on the <0>releases page</0>.",
+    "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "on_freebsd_its_steps_are_4689fd": {
+    "message": "On FreeBSD? Its steps are under <0>FreeBSD</0>.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "download_the_rivet_manager_appimage_1736b3": {
@@ -5335,8 +5347,28 @@
     "message": "It installs the command <0/>. <1/> makes it the default file manager.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "freebsd_alpha_most_rivet_apps_d91ff8": {
-    "message": "<0>FreeBSD (alpha).</0> Most Rivet apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and rivetctl have FreeBSD builds too, and install and update the others for you. They download with curl, so run <1/> first. To install an app by hand, download the file ending in -x86_64-freebsd.tar.gz from its release, unpack it and run <2/>; that’s also how you get Rivet Manager or rivetctl the first time. Rivet Reader needs <3/>, and Rivet Cinema <4/>. Rivet Files, Edit, Terminal, FTP and Reader get theirs with their next release, and Rivet Shell, Softcore and Rivet Greeter have no FreeBSD download yet.",
+  "most_rivet_apps_also_have_7d3534": {
+    "message": "Most Rivet apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and rivetctl have FreeBSD builds too, and install and update the others for you.",
+    "description": "Shown on /docs/getting-started/install/."
+  },
+  "rivet_manager_downloads_with_curl_72ae68": {
+    "message": "Rivet Manager downloads with curl, so install curl first.",
+    "description": "Shown on /docs/getting-started/install/."
+  },
+  "download_rivet_manager_s_freebsd_8c51f0": {
+    "message": "Download Rivet Manager’s FreeBSD build, unpack it and run its <0/>.",
+    "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "then_install_the_apps_from_c4e155": {
+    "message": "Then install the apps from Rivet Manager.",
+    "description": "Shown on /docs/getting-started/install/."
+  },
+  "not_published_for_freebsd_yet_f1eb83": {
+    "message": "Not published for FreeBSD yet: Rivet Shell, Softcore, Rivet Greeter.",
+    "description": "Shown on /docs/getting-started/install/."
+  },
+  "rivet_reader_needs_and_rivet_02c37b": {
+    "message": "Rivet Reader needs <0/>, and Rivet Cinema <1/>.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_manager_checks_for_new_9f57a2": {

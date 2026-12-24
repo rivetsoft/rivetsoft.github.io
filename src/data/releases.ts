@@ -109,3 +109,6 @@ export function releasesLink(slug?: string): string {
  * site is built every hour and on every release (deploy.yml), so the link follows new releases.
  */
 export const managerDownload = newestFullAsset(catalog.all, "manager", "appimage");
+
+/** Rivet Manager's FreeBSD build from its newest full release that has one, for the same buttons on a BSD. */
+export const managerFreeBSD = newestFullAsset(catalog.all, "manager", "freebsd");
