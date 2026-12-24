@@ -7,12 +7,14 @@ import { releaseFor } from "../data/releases";
 import { url } from "../paths";
 import art from "../assets/mascot/shell.svg?raw";
 import desktop from "../assets/hero/hero-desktop.jpg";
+import beige from "../assets/shell/beige.jpg";
 import overview from "../assets/shell/overview.jpg";
 import wallpaperItem from "../assets/shell/wallpaper-item.jpg";
 import commandsNotes from "../assets/shell/commands-notes.jpg";
 import notesMenu from "../assets/shell/notes-menu.jpg";
 import quickSettings from "../assets/shell/quick-settings.jpg";
 import settingsAppearance from "../assets/shell/settings-appearance.jpg";
+import settingsTitleBars from "../assets/shell/settings-title-bars.jpg";
 import settingsDisplays from "../assets/shell/settings-displays.jpg";
 import settingsDesktop from "../assets/shell/settings-desktop.jpg";
 import settingsIcons from "../assets/shell/settings-dynamic-icons.jpg";
@@ -90,6 +92,17 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
         { icon: "hourglass", text: "Sits still when you do: no CPU or GPU while nothing on screen changes" },
       ],
     },
+    {
+      pic: await pic(beige, "The panel, widgets and dock in Aged Beige: square raised buttons, the clock and tray in sunken wells"),
+      title: "Beige is back.",
+      line: "Aged Beige, a fourth style beside Modern, Retro and Glass, is a nod to late-90s desktops.",
+      points: [
+        { icon: "floppy", text: "The panel turns into a taskbar, with square buttons that press in" },
+        { icon: "pager", text: "The tray and clock sit in sunken wells" },
+        { icon: "lavalamp", text: "Title bars fade from deep blue to teal" },
+        { icon: "yinyang", text: "A dark version in charcoal, with a soft gloss and an orange accent" },
+      ],
+    },
   ]}
   gallery={{
     title: "Settings for all of it.",
@@ -100,7 +113,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
       { pic: await pic(settingsPanels, "Rivet Shell settings, Panels page, with a floating top panel and its items"), name: "Panels" },
       { pic: await pic(settingsDesktop, "Rivet Shell settings, Desktop page, with the overview's switch and its tabs"), name: "Desktop" },
       { pic: await pic(settingsWidgets, "Rivet Shell settings, Widgets page, with the clock and system readings"), name: "Widgets" },
-      { pic: await pic(settingsLauncher, "Rivet Shell settings, Launcher page, with a preview of the layout, apps as a grid or a list, where it opens and its size"), name: "Launcher" },
+      { pic: await pic(settingsTitleBars, "Rivet Shell settings, Appearance page, Title bars: a preview, the button look, side and buttons, the title, the height, the app icon and other windows"), name: "Title bars" },
       { pic: await pic(settingsDisplays, "Rivet Shell's Displays page, with three screens arranged and the first one's resolution, refresh rate, scale and rotation"), name: "Displays" },
       { pic: await pic(settingsPlugins, "Rivet Shell settings, Plugins page, with the official Notes and FTP plugins"), name: "Plugins" },
     ],

@@ -19,12 +19,12 @@ rivet-icons remove           # take the theme away
 
 ## The choices
 
-Each choice follows the desktop's style (Modern, Retro or Glass) until you give one.
+Each choice follows the desktop's style (Modern, Retro, Glass or Aged Beige) until you give one.
 
 | Option | Values |
 | --- | --- |
-| `--shape` | `squircle`, `circle`, `rounded`, `square` |
-| `--finish` | `flat`, `shaded`, `rim` (a lit edge), `raised` (depth and a soft shadow), `ink` (an ink outline and a hard shadow) |
+| `--shape` | `squircle`, `circle`, `rounded`, `square`, `block` (square corners) |
+| `--finish` | `flat`, `shaded`, `rim` (a lit edge), `raised` (depth and a soft shadow), `ink` (an ink outline and a hard shadow), `bevel` (light on the top and left, dark on the bottom and right) |
 | `--strength` | How strong the finish is, from 0 to 100 |
 | `--tiles` | `theme` (the accent), `logo` (each app's own color), `ring` (a quiet tile with a ring in the app's color) |
 | `--apps` | `color` (each app's own picture) or `tinted` (in two tones of the tile's color) |

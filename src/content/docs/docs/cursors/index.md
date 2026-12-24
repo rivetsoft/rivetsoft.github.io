@@ -12,6 +12,7 @@ description: rivet-cursors installs Rivet's Modern, Retro and Glass pointers as 
 ```sh
 rivet-cursors install                   # Rivet's three, in ~/.local/share/icons
 rivet-cursors install rivet-retro --accent e66100
+rivet-cursors install rivet-beige        # Aged Beige's, by name
 rivet-cursors install all --system      # with the plugins' themes, for everyone (sudo)
 rivet-cursors list
 rivet-cursors remove                    # takes away what it installed
@@ -24,6 +25,7 @@ Then pick one in your desktop's settings, or set `XCURSOR_THEME=Rivet-Modern` (a
 | Rivet Modern | Near-black with a white edge and a soft shadow |
 | Rivet Retro | Paper with an ink line and a hard shadow, in whole pixels |
 | Rivet Glass | See-through white over a pale blue, with a light edge and a wide soft shadow |
+| Rivet Beige | A warm white with a plain black line and no shadow, crisp at every size, and an hourglass while it waits |
 
 Each theme is an Xcursor theme and a hyprcursor theme in one folder. An installed theme can't follow the desktop's accent, so Retro's shadow and the busy ring are orange unless `--accent` names another color. `--no-hyprcursor` leaves the hyprcursor theme out.
 

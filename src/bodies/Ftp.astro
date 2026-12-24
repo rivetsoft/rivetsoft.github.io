@@ -26,6 +26,16 @@ const release = releaseFor("ftp");
       ],
     },
     {
+      pic: shotPic("ftp-ftps-wide.png", "Rivet FTP connected to a mirror over FTPS, with its folders and files in the server pane"),
+      title: "For the servers still living in 1999.",
+      line: "FTP and FTPS, with the same two panes, queue and saved connections as SFTP.",
+      points: [
+        { icon: "sign", text: "FTPS explicit or implicit, FTP passive or active" },
+        { icon: "flame", text: "Asks before trusting a certificate no authority vouches for, and warns if it changes" },
+        { icon: "hourglass", text: "Retry picks up a stopped file where it left off" },
+      ],
+    },
+    {
       pic: shotPic("ftp-replace-wide.png", "A dialog comparing two items that are already on the server"),
       title: "Transfers that ask first.",
       line: "Drag a file or a whole folder across.",
@@ -63,8 +73,7 @@ const release = releaseFor("ftp");
     title: "Still under construction.",
     lead: "It is an alpha. These are on the list, and not in the app yet.",
     items: [
-      { icon: "sign", title: "FTP and FTPS", text: "The addresses can be saved. Opening them is not built yet." },
-      { icon: "hourglass", title: "Pause and resume", text: "And a bandwidth limit." },
+      { icon: "hourglass", title: "Pause and resume", text: "A transfer can't be paused yet. On FTP and FTPS, Retry picks up a stopped file." },
       { icon: "burst", title: "Several transfers at once", text: "The queue runs one at a time today." },
       { icon: "globe", title: "Folder sync", text: "And reconnecting after a drop." },
     ],

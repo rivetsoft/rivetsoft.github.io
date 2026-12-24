@@ -8,6 +8,19 @@ import { url } from "../paths";
 <AppPage
   slug="color"
   hero={shotPic("rivet-color-wide.png", "Rivet Color with a picked color, its shades and harmonies")}
+  rows={[
+    {
+      pic: shotPic("rivet-color-loupes-wide.png", "Rivet Color's loupe in Modern, Retro, Glass and Aged Beige, over the same stripes"),
+      title: "A loupe for every style.",
+      line: "It dresses like the rest of your desktop.",
+      points: [
+        { icon: "smiley", text: "Modern: a rounded square with a soft shadow" },
+        { icon: "flame", text: "Retro: a hard shadow and pixel letters" },
+        { icon: "eye", text: "Glass: a round lens with a frosted rim" },
+        { icon: "floppy", text: "Aged Beige: raised bevels and a band from deep blue to teal" },
+      ],
+    },
+  ]}
   facts={{
     title: "Pick it, copy it, keep it.",
     lead: "The screen holds still while you pick, with a loupe beside the pointer.",

@@ -104,6 +104,8 @@ border_angle=135
 
 When the desktop's style is Retro (`style=retro` in `~/.config/rivet/look`, which Rivet Shell's Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline around the border, a hard shadow down and to the right in place of the soft one, and Retro's corners unless `radius` names another. `retro_outline=false` leaves the outline off and keeps the rest.
 
+In Aged Beige (`style=beige`), windows have square corners, the focused one edged in its title bar's blue (orange in the dark version) and the rest in beige.
+
 A window's corners are cut to the curve of its border at any display scale, so no square corner shows past it: its title bar, its subsurfaces and menus inside it, and the corners of a shadow the app draws itself. Full-screen windows stay square, and so, for now, do windows shown in HDR or another color space.
 
 `border_style` gives the focused window a `solid` border (the default), a `gradient`, a `turning` gradient that slowly goes around it, a `glow` or a `double` line, and `border_style_inactive` does the same for the others. A gradient with no second color makes one from the accent. `border_sweep=focus` sends a light around a window's border once as it takes the focus, and `loop` keeps it going.
@@ -120,7 +122,7 @@ Windows, columns, workspaces and the overview go a little past their place and s
 
 ## Cursors
 
-Softcore draws Rivet's own cursors in the desktop's style, Modern, Retro or Glass, in apps that let it draw the pointer: GTK 4, Qt 6, Firefox, Chromium and the Rivet apps. They're drawn for each display's scale, so they stay sharp. `cursor_theme` picks another: `rivet-modern`, `rivet-retro`, `rivet-glass`, a plugin's theme, an Xcursor theme's name, or `system` for the desktop's Xcursor theme.
+Softcore draws Rivet's own cursors in the desktop's style, Modern, Retro, Glass or Aged Beige (Rivet Beige), in apps that let it draw the pointer: GTK 4, Qt 6, Firefox, Chromium and the Rivet apps. They're drawn for each display's scale, so they stay sharp. `cursor_theme` picks another: `rivet-modern`, `rivet-retro`, `rivet-glass`, `rivet-beige`, a plugin's theme, an Xcursor theme's name, or `system` for the desktop's Xcursor theme.
 
 A window changing size on its way is never stretched. It is drawn as it is and cut off at where it has got to. A program that is killed outright vanishes without fading.
 

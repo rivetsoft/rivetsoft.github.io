@@ -3,13 +3,13 @@ title: Rivet FTP
 description: How to connect, move and edit files, use SSH keys and saved connections from a terminal, and the keys in Rivet FTP.
 ---
 
-Rivet FTP is a dual-pane SFTP client with a transfer queue. Saved connections are also there for `ssh`. FTP and FTPS are not built.
+Rivet FTP is a dual-pane SFTP, FTP and FTPS client with a transfer queue. Saved SFTP connections are also there for `ssh`.
 
 ![Rivet FTP connected, in the pink scheme](../../../../assets/screenshots/ftp-connected-wide.png)
 
 ## Connect
 
-The quick-connect bar takes `user@server` or `sftp://user@server:port/folder`. `user@server` alone means SFTP. To keep a connection, use New Connection (Ctrl+Shift+K); it shows in the sidebar, where connections sit in groups that fold.
+The quick-connect bar takes `user@server`, `sftp://user@server:port/folder`, `ftp://…` or `ftps://…`. `user@server` alone means SFTP. To keep a connection, use New Connection (Ctrl+Shift+K); it shows in the sidebar, where connections sit in groups that fold.
 
 ![The New Connection window](../../../../assets/screenshots/ftp-new-connection-wide.png)
 
@@ -34,6 +34,25 @@ The files open for editing are listed above the transfers. Stop ends it and dele
 Properties (Ctrl+I, or the right-click menu) shows a file's size, date, owner, and permissions, and changes the permissions (chmod), for one file or for everything in a folder.
 
 ![Info for a file on the server](../../../../assets/screenshots/ftp-info-wide.png)
+
+## FTP and FTPS
+
+FTP and FTPS have the same two panes, queue and saved connections as SFTP.
+
+![Rivet FTP connected to a server over FTPS](../../../../assets/screenshots/ftp-ftps-wide.png)
+
+- **FTPS** is explicit (`AUTH TLS`, usually port 21) or implicit (TLS from the start, usually port 990). The server's certificate is checked against the ones your system trusts; for a server with its own authority, name that authority's file in `RIVET_FTP_CA`. When no authority vouches for a certificate, Rivet FTP shows its fingerprint and asks before trusting it the first time, and warns you if it changes.
+- **FTP** sends your password and files unencrypted.
+- **Passive** mode by default; **Active** is there for servers that need it.
+- Files are copied in binary, and keep their dates when the server allows it.
+- **Retry** on a file that stopped partway carries on from where it got to. Folders start over.
+- A login with no user name is anonymous.
+
+```sh
+rivet-ftp add Mirror ftps://me@files.example.org/pub          # explicit
+rivet-ftp add Old ftps://me@files.example.org:990             # implicit (or --implicit)
+rivet-ftp add Scanner ftp://me@192.168.1.9 --active
+```
 
 ## SSH keys
 
@@ -186,4 +205,4 @@ A build run from the `target` folder doesn't add a launcher entry.
 
 ### What is next
 
-Opening FTP and FTPS, pause and resume, more than one transfer at a time, folder sync, reconnecting after a drop, and Rivet's icon and compact views inside the panes. The checklist is [docs/rivet-ftp-parity.md](https://github.com/rivetsoft/apps/blob/main/docs/rivet-ftp-parity.md).
+Pause and resume, more than one transfer at a time, folder sync, reconnecting after a drop, and Rivet's icon and compact views inside the panes. The checklist is [docs/rivet-ftp-parity.md](https://github.com/rivetsoft/apps/blob/main/docs/rivet-ftp-parity.md).

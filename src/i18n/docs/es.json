@@ -2343,6 +2343,14 @@
     "message": "Blanco transparente sobre un azul pálido, con un borde claro y una sombra suave y amplia",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_beige_fc5a4d": {
+    "message": "Rivet Beige",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_warm_white_with_a_f21a77": {
+    "message": "Un blanco cálido con una línea negra simple y sin sombra, nítido en cualquier tamaño, y un reloj de arena mientras espera",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "each_theme_is_an_xcursor_e9d22a": {
     "message": "Cada tema es un tema Xcursor y un tema hyprcursor en una sola carpeta. Un tema instalado no puede seguir el acento del escritorio, así que la sombra de Retro y el anillo de espera son naranjas salvo que <0/> nombre otro color. <1/> deja fuera el tema hyprcursor.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4815,6 +4823,10 @@
     "message": "Permisos",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "ftp_and_ftps_4bbcb1": {
+    "message": "FTP y FTPS",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "ssh_keys_e91a64": {
     "message": "Claves SSH",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4839,16 +4851,16 @@
     "message": "Qué viene después",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_ftp_is_a_dual_96351d": {
-    "message": "Rivet FTP es un cliente SFTP de dos paneles con cola de transferencias. Las conexiones guardadas también están ahí para <0/>. FTP y FTPS no están hechos.",
+  "rivet_ftp_is_a_dual_d0e4cf": {
+    "message": "Rivet FTP es un cliente SFTP, FTP y FTPS de dos paneles con una cola de transferencias. Las conexiones SFTP guardadas también están disponibles para <0/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_ftp_connected_in_the_ca0568": {
     "message": "Rivet FTP conectado, en el esquema rosa",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_quick_connect_bar_takes_0b647e": {
-    "message": "La barra de conexión rápida acepta <0/> o <1/>. <2/> a secas significa SFTP. Para conservar una conexión, usa New Connection (Ctrl+Shift+K); aparece en la barra lateral, donde las conexiones están en grupos que se pliegan.",
+  "the_quick_connect_bar_takes_d8594b": {
+    "message": "La barra de conexión rápida acepta <0/>, <1/>, <2/> o <3/>. <4/> a secas significa SFTP. Para guardar una conexión, usa New Connection (Ctrl+Shift+K); aparece en la barra lateral, donde las conexiones se agrupan en grupos plegables.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_new_connection_window_c1b080": {
@@ -4881,6 +4893,38 @@
   },
   "info_for_a_file_on_686564": {
     "message": "Información de un archivo en el servidor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftp_and_ftps_have_the_a06065": {
+    "message": "FTP y FTPS tienen los mismos dos paneles, la cola y las conexiones guardadas que SFTP.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_ftp_connected_to_a_0819ec": {
+    "message": "Rivet FTP conectado a un servidor por FTPS",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftps_is_explicit_usually_port_b33da4": {
+    "message": "<0>FTPS</0> es explícito (<1/>, normalmente el puerto 21) o implícito (TLS desde el principio, normalmente el puerto 990). El certificado del servidor se comprueba con los que tu sistema da por buenos; para un servidor con autoridad propia, indica el archivo de esa autoridad en <2/>. Cuando ninguna autoridad avala un certificado, Rivet FTP muestra su huella y pregunta antes de fiarse de él la primera vez, y te avisa si cambia.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftp_sends_your_password_and_24c1e5": {
+    "message": "<0>FTP</0> envía tu contraseña y tus archivos sin cifrar.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "passive_mode_by_default_active_c1e460": {
+    "message": "Modo <0>Passive</0> por defecto; <1>Active</1> está ahí para los servidores que lo necesitan.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "files_are_copied_in_binary_2f7b8b": {
+    "message": "Los archivos se copian en binario y conservan sus fechas cuando el servidor lo permite.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "retry_on_a_file_that_91087a": {
+    "message": "<0>Retry</0> en un archivo que se detuvo a medias continúa desde donde iba. Las carpetas empiezan de nuevo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_login_with_no_user_fb027e": {
+    "message": "Un inicio de sesión sin nombre de usuario es anónimo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "sftp_goes_through_the_system_c8c30e": {
@@ -5115,8 +5159,8 @@
     "message": "Una compilación ejecutada desde la carpeta <0/> no añade entrada en el lanzador.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "opening_ftp_and_ftps_pause_a6d99b": {
-    "message": "Abrir FTP y FTPS, pausar y reanudar, más de una transferencia a la vez, sincronizar carpetas, reconectar tras una caída y las vistas de iconos y compacta de Rivet dentro de los paneles. La lista está en <0>docs/rivet-ftp-parity.md</0>.",
+  "pause_and_resume_more_than_69aa91": {
+    "message": "Pausar y reanudar, más de una transferencia a la vez, sincronizar carpetas, reconectar tras un corte, y los iconos y vistas compactas de Rivet dentro de los paneles. La lista de pendientes está en <0>docs/rivet-ftp-parity.md</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_rivetsoft_670716": {
@@ -5611,8 +5655,8 @@
     "message": "lo convierte en el tema de iconos del escritorio. Sin ella, elige Rivet Dynamic en los ajustes de tu escritorio.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "each_choice_follows_the_desktop_1d6421": {
-    "message": "Cada opción sigue el estilo del escritorio (Modern, Retro o Glass) hasta que le des una.",
+  "each_choice_follows_the_desktop_88931b": {
+    "message": "Cada opción sigue el estilo del escritorio (Modern, Retro, Glass o Aged Beige) hasta que elijas uno.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "option_e31d97": {
@@ -5627,12 +5671,16 @@
     "message": "--shape",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "square_corners_0694e7": {
+    "message": ", <0/>, <1/>, <2/>, <3/> (esquinas cuadradas)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "finish_420f10": {
     "message": "--finish",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_lit_edge_depth_and_4bad64": {
-    "message": ", <0/>, <1/> (un borde iluminado), <2/> (profundidad y una sombra suave), <3/> (un contorno de tinta y una sombra dura)",
+  "a_lit_edge_depth_and_590731": {
+    "message": ", <0/>, <1/> (un borde iluminado), <2/> (profundidad y una sombra suave), <3/> (un contorno de tinta y una sombra dura), <4/> (luz arriba y a la izquierda, sombra abajo y a la derecha)",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "strength_d7fe8b": {
@@ -7919,8 +7967,8 @@
     "message": "Los iconos dinámicos, en la página Appearance, ponen los iconos de tus apps sobre baldosas a juego, con carpetas, la papelera y los tipos de archivo dibujados a juego, todo en tus colores. Se convierten en el tema de iconos de las apps GTK, Qt y Rivet, y se vuelven a dibujar cuando cambia el fondo, el acento o el estilo. Elige la forma, el acabado y el color de la baldosa, cómo se dibujan las apps y cómo se ven las carpetas; cada opción sigue el estilo hasta que elijas. En otro escritorio, <0>Rivet Icons</0> dibuja el mismo tema.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_appearance_style_picks_modern_78f539": {
-    "message": "Settings, Appearance, Style elige Modern o Retro para el shell y todas las apps de Rivet. Retro dibuja contornos de tinta y sombras duras, como en este sitio, y tiene Calm y Loud. La elección se guarda en <0/> (<1/>, y <2/> para Loud), y las apps abiertas la siguen al momento. Cada app puede conservar su propio estilo en sus Preferencias. Las ventanas emergentes en Spring, bajo Light and motion en la misma página, vienen en Soft, Medium o Bouncy; Medium es la predeterminada. <3>Colores del escritorio</3> trata los colores.",
+  "settings_appearance_style_picks_modern_81f909": {
+    "message": "En Settings, Appearance, Style eliges Modern, Retro, Glass o Aged Beige para el shell y las apps de Rivet. Retro dibuja contornos de tinta y sombras duras, como en esta web, y tiene Calm y Loud. Glass deja ver el escritorio a través de las ventanas, desenfocado. Aged Beige es un guiño a los escritorios de finales de los 90: ventanas de un beige cálido, botones biselados que se hunden al pulsarlos, campos hundidos y barras de título que pasan de azul oscuro a verde azulado, con una versión oscura en carbón. Cada estilo da forma también al panel y al dock, no solo a sus colores. La elección se guarda en <0/> (<1/>, <2/> o <3/>, y <4/> para Loud), y las apps abiertas la siguen al momento. Cada app puede tener su propio estilo en sus Preferences. Las ventanas emergentes con Spring, en Light and motion de la misma página, vienen en Soft, Medium o Bouncy; Medium es la opción por defecto. <5>Los colores del escritorio</5> tratan los colores.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "path_519e39": {
@@ -9551,10 +9599,6 @@
     "message": "Espacios de trabajo flotantes",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "title_bars_d91b5c": {
-    "message": "Barras de título",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "the_scratchpad_5a1c87": {
     "message": "El bloc temporal",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10539,6 +10583,10 @@
     "message": "Cuando el estilo del escritorio es Retro (<0/> en <1/>, que escribe Settings de Rivet Shell), las ventanas se dibujan como las de las apps Retro: un contorno de tinta alrededor del borde, una sombra dura abajo a la derecha en vez de la suave, y las esquinas de Retro salvo que <2/> diga otra cosa. <3/> quita el contorno y conserva el resto.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "in_aged_beige_windows_have_b122e2": {
+    "message": "En Aged Beige (<0/>), las ventanas tienen esquinas cuadradas, la enfocada con un borde del azul de su barra de título (naranja en la versión oscura) y las demás en beige.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_window_s_corners_are_a7a0f2": {
     "message": "Las esquinas de una ventana se recortan a la curva de su borde con cualquier escala de pantalla, así que ninguna esquina cuadrada asoma por fuera: su barra de título, sus subsuperficies y los menús dentro de ella, y las esquinas de una sombra que dibuja la propia app. Las ventanas a pantalla completa siguen cuadradas, y también, por ahora, las que se muestran en HDR o en otro espacio de color.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10563,8 +10611,8 @@
     "message": ", <0/> y <1/> cambian el fundido por <2/> (la ventana se rompe en motas que se alejan flotando), <3/> o <4/>. <5/> hace que una ventana flotante que arrastras se doble tras el puntero y se asiente como gelatina, y <6/> la dobla más. Cada uno está desactivado hasta que se fija (las ventanas mantienen el fundido rápido), y todos se quedan quietos mientras <7/> está desactivado o el escritorio pide menos movimiento.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_draws_rivet_s_own_228947": {
-    "message": "Softcore dibuja los cursores propios de Rivet con el estilo del escritorio, Modern, Retro o Glass, en las apps que le dejan dibujar el puntero: GTK 4, Qt 6, Firefox, Chromium y las apps de Rivet. Se dibujan para la escala de cada pantalla, así que se ven nítidos. <0/> elige otro: <1/>, <2/>, <3/>, el tema de un complemento, el nombre de un tema Xcursor, o <4/> para el tema Xcursor del escritorio.",
+  "softcore_draws_rivet_s_own_9e0b70": {
+    "message": "Softcore dibuja los cursores propios de Rivet con el estilo del escritorio, Modern, Retro, Glass o Aged Beige (Rivet Beige), en las apps que le dejan dibujar el puntero: GTK 4, Qt 6, Firefox, Chromium y las apps de Rivet. Se dibujan para la escala de cada pantalla, así que se ven nítidos. <0/> elige otro: <1/>, <2/>, <3/>, <4/>, el tema de un plugin, el nombre de un tema Xcursor, o <5/> para el tema Xcursor del escritorio.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_window_changing_size_on_585216": {
@@ -10821,6 +10869,10 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "launcher_2aeb56": {
+    "message": "Lanzador",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "wofi_363d88": {
