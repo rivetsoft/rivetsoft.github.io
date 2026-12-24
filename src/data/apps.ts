@@ -462,6 +462,9 @@ utilities/rivet-dev install color`,
       "Plain folders that vdirsyncer and khal share.",
       "CalDAV (Nextcloud, Fastmail, iCloud, Radicale), Google and Microsoft accounts, synced both ways.",
       "Subscribe to a feed such as holidays or a webcal:// link.",
+      "Reminders as notifications, even with Calendar closed, with Snooze and Dismiss.",
+      "Search the calendars shown by title, place, notes and who's invited.",
+      "Answer invitations with Yes, Maybe or No. Google and Microsoft tell the organizer.",
       "With Rivet Shell's Calendar plugin, the panel's calendar marks the days with events.",
     ],
   },
@@ -490,6 +493,61 @@ utilities/rivet-dev install color`,
       "Screens, theme, disk, battery and the Rivet apps installed are there to add.",
       "Choose what to show and in what order, and the picture beside it: the mascot, none, or a fastfetch logo file.",
       "Every module runs at once, in about 30 ms.",
+    ],
+  },
+  {
+    slug: "icons",
+    homeShots: [
+      { file: "shell/settings-dynamic-icons.jpg", alt: "The same icons in Rivet Shell's Appearance page: apps, folders and files on matching tiles, with a choice of shape and finish" },
+      { file: "screenshots/rivet-icons-terminal-wide.png", alt: "rivet-icons in Rivet Terminal, with its install, follow and remove commands and the choices for shape, finish, tiles, apps and folders" },
+    ],
+    homePoints: [
+      { icon: "lavalamp", text: "Tiles in your desktop's colors, drawn again when they change" },
+      { icon: "floppy", text: "Folders, the trash and file types to match" },
+      { icon: "die", text: "Four shapes, five finishes, five ways to draw the apps" },
+    ],
+    icon: "rivet-icons.svg",
+    category: "media",
+    name: "Rivet Icons",
+    tagPrefixes: ["rivet-icons-v"],
+    nav: false,
+    applicationCategory: "UtilitiesApplication",
+    cardShot: "rivet-icons-terminal-wide.png",
+    cardAlt: "rivet-icons in Rivet Terminal, with its install, follow and remove commands and the choices for shape, finish, tiles, apps and folders",
+    cardCaption: "rivet-icons in Rivet Terminal.",
+    readme: "crates/rivet-icons/README.md",
+    points: [
+      "Writes an ordinary icon theme, Rivet Dynamic, that GTK, Qt and Rivet apps read.",
+      "rivet-icons follow draws it again when your colors, your style or your apps change.",
+      "Pick the tile's shape, finish and color, how apps are drawn and how folders look. Each follows your style until you choose.",
+      "Rivet Shell draws the same theme itself, from its Appearance page.",
+    ],
+  },
+  {
+    slug: "cursors",
+    homeShots: [
+      { file: "screenshots/rivet-cursors-wide.png", alt: "rivet-cursors list in Rivet Terminal: Rivet Modern, Retro and Glass, not installed yet" },
+    ],
+    homePoints: [
+      { icon: "cursor", text: "Rivet Modern, Retro and Glass" },
+      { icon: "alien", text: "Cursor themes from plugins too" },
+      { icon: "globe", text: "For GNOME, KDE Plasma, niri, Hyprland and Sway" },
+    ],
+    icon: "rivet-cursors.svg",
+    category: "media",
+    name: "Rivet Cursors",
+    tagPrefixes: ["rivet-cursors-v"],
+    nav: false,
+    applicationCategory: "UtilitiesApplication",
+    cardShot: "rivet-cursors-wide.png",
+    cardAlt: "rivet-cursors list in Rivet Terminal: Rivet Modern, Retro and Glass, not installed yet",
+    cardCaption: "rivet-cursors in Rivet Terminal.",
+    readme: "crates/rivet-cursor/README.md",
+    points: [
+      "Installs Rivet Modern, Retro and Glass in your home folder, or for everyone with --system.",
+      "Each is an Xcursor theme and a hyprcursor theme, for apps that load their own cursor and for other desktops.",
+      "Then pick a theme in your desktop's settings. rivet-cursors remove takes them away.",
+      "Alpha: not yet tried on those desktops themselves.",
     ],
   },
   {
@@ -744,7 +802,7 @@ export function programFor(app: { slug: string; program?: string; renamedFrom?: 
 
 /** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
  *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
-const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "snip", "vice", "shell", "reader", "longshot", "cinema", "rivetctl"];
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "cursors", "snip", "vice", "shell", "reader", "longshot", "cinema", "rivetctl"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
 
 /** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */

@@ -60,7 +60,7 @@ Under Softcore, Rivet Shell's Settings has a Softcore page with these settings a
 | Windows | `gaps`, `gaps_out`, `border`, `radius`, `retro_outline`, `border_active`, `border_inactive`, `border_active_to`, `border_inactive_to`, `border_angle`, `border_style`, `border_style_inactive`, `inactive_opacity`, `shadows`, `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`, `title_bars`, `title_bar_height`, `title_bar_active`, `title_bar_inactive`, `title_bar_text`, `title_bar_buttons`, `snap`, `xwayland`, `blur`, `blur_strength`, `blur_layers`, `lid_off_when_docked` |
 | Columns | `layout`, `scroll`, `column_widths`, `default_width`, `center_short_columns`, `overview_zoom`, `tab_bar`, `scratchpad_size` |
 | Look | `theme`, `accent`, `follow_desktop_colors`, `background`, `screenshot_dir`, `screenshot_edit` |
-| Motion | `animations`, `animation_speed`, `border_sweep`, `wobbly`, `open_effect`, `close_effect`, `minimize_effect` |
+| Motion | `animations`, `animation_speed`, `spring`, `spring_strength`, `border_sweep`, `wobbly`, `open_effect`, `close_effect`, `minimize_effect` |
 | Keyboard | `mod`, `chord_panel`, `chord_vim`, `default_binds`, `xkb_layout`, `xkb_variant`, `xkb_options`, `repeat_delay`, `repeat_rate` |
 | Pointer | `tap_to_click`, `natural_scroll`, `cursor_theme`, `cursor_size` |
 
@@ -104,6 +104,8 @@ border_angle=135
 
 When the desktop's style is Retro (`style=retro` in `~/.config/rivet/look`, which Rivet Shell's Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline around the border, a hard shadow down and to the right in place of the soft one, and Retro's corners unless `radius` names another. `retro_outline=false` leaves the outline off and keeps the rest.
 
+A window's corners are cut to the curve of its border at any display scale, so no square corner shows past it: its title bar, its subsurfaces and menus inside it, and the corners of a shadow the app draws itself. Full-screen windows stay square, and so, for now, do windows shown in HDR or another color space.
+
 `border_style` gives the focused window a `solid` border (the default), a `gradient`, a `turning` gradient that slowly goes around it, a `glow` or a `double` line, and `border_style_inactive` does the same for the others. A gradient with no second color makes one from the accent. `border_sweep=focus` sends a light around a window's border once as it takes the focus, and `loop` keeps it going.
 
 ## Motion
@@ -111,6 +113,8 @@ When the desktop's style is Retro (`style=retro` in `~/.config/rivet/look`, whic
 Windows fade in a little small and grow into place, and fade out the same way. A window that changes column, width or height slides and grows to its new place, and its neighbours slide to make room. The strip and the workspaces slide too.
 
 `animation_speed` makes all of it faster or slower (2 is twice as fast). `animations=false` puts everything where it belongs at once.
+
+Windows, columns, workspaces and the overview go a little past their place and settle back. `spring_strength` says how far: `soft`, `medium` (the default) or `bouncy`. `soft` is how it felt before 0.7.0, and `spring=false` has them ease in instead.
 
 `open_effect`, `close_effect` and `minimize_effect` trade the fade for `vaporize` (the window breaks into specks that drift off), `melt` or `burn`. `wobbly=subtle` makes a floating window you drag bend behind the pointer and settle like jelly, and `wobbly=bouncy` bends it further. Each is off until set (windows keep the quick fade), and all of them stay still while `animations` is off or the desktop asks for less motion.
 

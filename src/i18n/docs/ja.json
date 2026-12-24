@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0>はシェルとアプリをGitHubのリリースからインストール・更新し、<1>rivetctl</1>はそれをターミナルで行います。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_363fd2": {
-    "message": "アプリは<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10>。<11>Rivet Fetch</11>（<12/>）はターミナル用のシステム概要です。",
+  "rivet_files_ftp_notes_edit_e9d599": {
+    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10>がアプリで、<11>Rivet Fetch</11>（<12/>）はターミナル用のシステム概要です。<13>Rivet Icons</13>と<14>Rivet Cursors</14>は、Rivetのアイコンとポインターをほかのデスクトップに持ち込みます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -923,6 +923,10 @@
     "message": "会議",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "reminders_ae8c39": {
+    "message": "リマインダー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "accounts_and_subscriptions_b2e076": {
     "message": "アカウントと購読",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -971,8 +975,24 @@
     "message": "Google Meet、Zoom、Microsoft Teams、Webex、Jitsi Meet、Whereby、GoTo Meeting、Amazon Chimeの予定には<0>Join</0>ボタンがあり、<1>Copy Link</1>とすぐかけられる電話の参加番号もついています。サービス自身の参加手順は<2>Show Joining Details</2>の下にたたまれています。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_meeting_x27_s_details_2db7bb": {
-    "message": "Rivet Calendarの会議の詳細。Join Google Meetボタン、ゲストとその返答",
+  "an_event_you_re_invited_793674": {
+    "message": "Google、Microsoft、CalDAVのアカウントで招待された予定には、<1>Yes</1>、<2>Maybe</2>、<3>No</3>のある<0>Going?</0>が表示されます。返事は予定に保存され、次の同期で送られます。GoogleとMicrosoftは主催者に伝えます。Nextcloud、Fastmail、iCloudなど招待を扱うCalDAVサーバーも同じです。扱わないサーバーは、返事を保存するだけで主催者には伝えません。繰り返しの予定では、<4>This One</4>か<5>Every One</5>（デフォルト）を選びます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_meeting_x27_s_details_e561e8": {
+    "message": "Rivet Calendarの会議の詳細。Join Google Meetボタン、Yes・Maybe・NoのGoing?、ゲストとその返事",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_event_s_reminders_show_3504fa": {
+    "message": "予定のリマインダーは、Calendarを閉じていても通知として表示され、<0>Snooze</0>（10分）と<1>Dismiss</1>があります。クリックするとその予定が開きます。予定が2つのカレンダーにあっても、コンピューターを再起動しても、表示されるのは1回だけです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_editor_s_remind_list_09b513": {
+    "message": "エディターの<0>Remind</0>リストで設定します：開始時、数分前、1時間前、1日前、終日の予定なら当日か前日の9:00。Microsoftのカレンダーとは双方向に同期します。Calendarを開くと<1/>がセッションと一緒に起動するようになり、PreferencesのGeneralページでリマインダーをオフにすると止まります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_the_magnifier_in_the_7f8fac": {
+    "message": "、またはツールバーの虫めがねで、表示中のすべてのカレンダーをタイトル、場所、メモ、招待された人で検索します。これからの予定が先、その後に過去の予定が、それぞれ次の（または最後の）日時で1回ずつ並びます。矢印キーと<0/>、またはクリックで、その日に開きます。<1/>は入力欄を空にし、もう一度押すと閉じます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "add_an_account_from_beside_b534e3": {
@@ -1023,8 +1043,8 @@
     "message": "Settings、Pluginsで<0>Calendar</0>をオンにします。パネルのカレンダーで予定のある日にカレンダーごとの色の点がつき、選んだ日の予定が月の下に並びます。クリックするとRivet Calendarで開きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "today_and_or_and_earlier_fe53c3": {
-    "message": "今日、<0/>と<1/>または<2/>と<3/>で前後へ、<4/> <5/> <6/> <7/>で表示切り替え、<8/>または<9/>で新しい予定、<10/>でエディターを閉じます。<11/>で全キーを一覧表示し、そこでどれでも変更できます。",
+  "today_and_or_and_earlier_4e62f7": {
+    "message": "今日、<0/>と<1/>または<2/>と<3/>で前後へ、<4/> <5/> <6/> <7/>で表示の切り替え、<8/>か<9/>で新しい予定、<10/>で検索、<11/>で編集中の予定を保存、<12/>で開いている予定を削除、<13/>で同期、<14/>でウィンドウを閉じ、<15/>でエディターを閉じます。<16/>に全部の一覧があり、そこでどれでも変更できます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "terminal_window_a07f4b": {
@@ -2265,6 +2285,78 @@
   },
   "next_privacy_c29e66": {
     "message": "次へ<0/><1>プライバシー</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_installs_rivet_s_7e3d81": {
+    "message": "rivet-cursorsは、RivetのModern、Retro、Glassのポインターを、どのデスクトップでも使えるカーソルテーマとしてインストールします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "use_it_377f41": {
+    "message": "使い方",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_7d913e": {
+    "message": "{0}と一緒に",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "installs_rivet_s_modern_retro_ea6cb8": {
+    "message": "は、RivetのModern、Retro、Glassのポインターと、プラグインが追加するものを、デスクトップとそのアプリで使えるカーソルテーマとしてインストールします。GNOME、KDE Plasma、niri、Hyprland、Swayなどのほか、GTK 3やX11のプログラムのようにカーソルを自分で読み込むアプリでも使えます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_list_in_rivet_a0f127": {
+    "message": "Rivet Terminalでのrivet-cursors list：Rivet Modern、Retro、Glass",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_pick_one_in_your_d9708a": {
+    "message": "あとはデスクトップの設定で選ぶか、<0/>（Hyprlandでは<1/>も）を設定します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "theme_a797e3": {
+    "message": "テーマ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_it_looks_d25a6a": {
+    "message": "見た目",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_modern_8ce97c": {
+    "message": "Rivet Modern",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "near_black_with_a_white_dbdc59": {
+    "message": "黒に近い色に白い縁、やわらかい影",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_retro_454796": {
+    "message": "Rivet Retro",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "paper_with_an_ink_line_a0f1b5": {
+    "message": "紙の色にインクの線とくっきりした影。ピクセル単位で",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_glass_79b58d": {
+    "message": "Rivet Glass",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "see_through_white_over_a_a71ff6": {
+    "message": "淡い青の上に透ける白、明るい縁、広くやわらかい影",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_theme_is_an_xcursor_e9d22a": {
+    "message": "どのテーマも、1つのフォルダーにXcursorテーマとhyprcursorテーマが入っています。インストールしたテーマはデスクトップのアクセントに追従できないので、Retroの影と処理中のリングは、<0/>で別の色を指定しない限りオレンジです。<1/>はhyprcursorテーマを入れません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_draws_the_same_cursors_00acf8": {
+    "message": "Softcoreは同じカーソルをデスクトップのスタイルとアクセントで自分で描き、起動するアプリ用に3つのテーマをインストールします。<0/>が必要なのはほかのデスクトップでだけです。<2/>は<1>Softcoreの設定</1>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_is_an_alpha_86c42f": {
+    "message": "Rivet Cursorsはアルファ版で、リリースはプレリリースです。Rivet ManagerのUtilitiesにあり、<0/>でもインストールできます。Archなら<2>Rivetのリポジトリ</2>から<1/>をインストールします。最新のダウンロードは<3>Cursorsのページ</3>にあります。リポジトリからビルドするには：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "removing_the_program_leaves_installed_d796a5": {
+    "message": "プログラムを削除しても、インストールしたテーマは残ります。テーマも取り除くなら、先に<0/>を実行してください。詳しくは<1>CursorsのREADME</1>と<2>docs/cursors.md</2>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "getting_started_rivetsoft_b92425": {
@@ -5079,8 +5171,8 @@
     "message": "コンピューター全体をRivetデスクトップにするなら、<0>Rivet Mixtape</0>がすべて入りのCachyOSをインストールし、pacmanで最新に保ちます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_apps_are_rivet_shell_a4dbff": {
-    "message": "アプリはRivet Shell、Softcore、Rivet Manager、Rivet Files、Rivet FTP、Rivet Notes、Rivet Edit、Rivet Terminal、Rivet Color、Rivet Snip、Rivet Vice、Rivet Calendar、Rivet Fetch、Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter、rivetctlです。すべてのリリースは、ダウンロード、チェックサム、ノート、そのタグでのGitHubのソースコードアーカイブとともに<0>リリースのページ</0>にあります。",
+  "the_apps_are_rivet_shell_5babb8": {
+    "message": "アプリは、Rivet Shell、Softcore、Rivet Manager、Rivet Files、Rivet FTP、Rivet Notes、Rivet Edit、Rivet Terminal、Rivet Color、Rivet Snip、Rivet Vice、Rivet Calendar、Rivet Fetch、Rivet Icons、Rivet Cursors、Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter、rivetctlです。すべてのリリースは、ダウンロード、チェックサム、ノート、そのタグ時点のソースコードのGitHubアーカイブとともに<0>リリースのページ</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "download_the_rivet_manager_appimage_1736b3": {
@@ -5107,8 +5199,8 @@
     "message": "インストールします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_packages_are_they_update_7a2bea": {
-    "message": "パッケージは<0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>です。システムのほかの部分と一緒に更新されます。1つのアプリにはpacmanかRivet Managerのどちらかを使い、両方は使わないでください：<16/>にあるRivet Managerのものが先に実行されます。アプリを作る<18><19/>コマンド</18>の<17/>もあります。アプリの削除や、パッケージを自分でビルドする方法は<20>Arch LinuxでのRivet</20>にあります。",
+  "the_packages_are_they_update_0799c9": {
+    "message": "パッケージは<0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>、<16/>です。システムのほかの部分と一緒に更新されます。1つのアプリにはpacmanかRivet Managerのどちらかを使い、両方は使わないでください：<17/>にあるRivet Managerのコピーが先に実行されます。<18/>もあり、アプリを作るための<19><20/>コマンド</19>が入っています。アプリの削除や、パッケージを自分でビルドする方法は<21>Arch LinuxでのRivet</21>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -5161,6 +5253,10 @@
   },
   "fetch_d48aaf": {
     "message": "Fetch",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cursors_f4d2f9": {
+    "message": "カーソル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "long_shot_7f00be": {
@@ -5495,6 +5591,94 @@
     "message": "次へ<0/><1>概要</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_icons_draws_an_icon_6321ec": {
+    "message": "rivet-iconsは、インストール済みのアプリから、おそろいのタイルに載せたアイコンテーマをデスクトップの色で描きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_choices_94729e": {
+    "message": "選択肢",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "draws_an_icon_theme_from_b69145": {
+    "message": "は、インストール済みのアプリからアイコンテーマを描きます。アプリのアイコンをおそろいのタイルに載せ、フォルダー、ゴミ箱、ファイルの種類もそれに合わせて、デスクトップの色で描きます。ふつうのアイコンテーマRivet Dynamicとして<0/>に書き出すので、GTK、Qt、Rivetアプリはほかのテーマと同じように読みます。ツールバーやメニューのアイコンなど、描かないアイコンは継承するテーマから来ます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_in_rivet_terminal_abe073": {
+    "message": "Rivet Terminalでのrivet-icons。コマンドとオプション",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "makes_it_the_desktop_s_8c687c": {
+    "message": "で、それをデスクトップのアイコンテーマにします。使わない場合は、デスクトップの設定でRivet Dynamicを選んでください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_choice_follows_the_desktop_1d6421": {
+    "message": "どの選択肢も、指定するまではデスクトップのスタイル（Modern、Retro、Glass）に従います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "option_e31d97": {
+    "message": "オプション",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "values_b1564f": {
+    "message": "値",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shape_2cfa2a": {
+    "message": "--shape",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finish_420f10": {
+    "message": "--finish",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_lit_edge_depth_and_4bad64": {
+    "message": "、<0/>、<1/>（光る縁）、<2/>（奥行きとやわらかい影）、<3/>（インクの輪郭とくっきりした影）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "strength_d7fe8b": {
+    "message": "--strength",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_strong_the_finish_is_47f06f": {
+    "message": "仕上げの強さ。0から100まで",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tiles_add2f2": {
+    "message": "--tiles",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_accent_each_app_s_3ecedd": {
+    "message": "（アクセント）、<0/>（アプリそれぞれの色）、<1/>（控えめなタイルに、アプリの色のリング）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_9cdd69": {
+    "message": "--apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "folders_a3b8ee": {
+    "message": "--folders",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_the_tile_or_b24237": {
+    "message": "（タイルの上）または",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_draw_it_for_a_15d60c": {
+    "message": "、<0/>、<1/>、<2/>は、デスクトップとは別の見た目で描きます。<3/>は残りを取ってくるテーマを指定します（<4/>など）。選択は<5/>に保存されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_draws_the_same_ecb196": {
+    "message": "Rivet Shellは同じテーマを、AppearanceページのDynamic iconsカードから自分で描きます。なので、Shellがあれば<0/>が必要なのはスクリプトやほかのデスクトップでだけです。オンにするのはどちらか一方だけにしてください：選択が違うと、互いに上書きし合います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_is_an_alpha_940012": {
+    "message": "Rivet Iconsはアルファ版で、リリースはプレリリースです。Rivet ManagerのUtilitiesにあり、<0/>でもインストールできます。最新のダウンロードは<1>Iconsのページ</1>にあります。ウィンドウはないので、ターミナルで<2/>を実行します。リポジトリからビルドするには：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "removing_the_program_leaves_a_27e74e": {
+    "message": "プログラムを削除しても、描いたテーマはそのまま残ります。テーマも取り除くなら、先に<0/>を実行してください。詳しくは<1>IconsのREADME</1>と<2>docs/dynamic-icons.md</2>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "keyboard_shortcuts_rivetsoft_e6c915": {
     "message": "キーボードショートカット | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5733,10 +5917,6 @@
   },
   "turning_and_saving_f8add5": {
     "message": "回転と保存",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "with_rivet_files_2a7304": {
-    "message": "Rivet Filesと一緒に",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_long_shot_opens_a_9c3d37": {
@@ -7531,12 +7711,16 @@
     "message": "ロック画面とアイドル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "wallpaper_and_icons_90fade": {
+    "message": "壁紙とアイコン",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "what_it_needs_86845b": {
     "message": "必要なもの",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_a_wayland_968b88": {
-    "message": "Rivet ShellはWaylandシェルです。パネル（複数持てます）、クイック設定、通知、オンスクリーン表示、ドック、ランチャー、ウィジェット、HUD、ロック画面、壁紙を描きます。",
+  "rivet_shell_is_a_wayland_e463b9": {
+    "message": "Rivet ShellはWaylandシェルです。パネル（複数も可）、クイック設定、通知、オンスクリーン表示、ドック、ランチャー、ウィジェット、HUD、オーバービュー、ロック画面、壁紙を描きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_the_panel_widgets_a4f4f2": {
@@ -7585,6 +7769,14 @@
   },
   "arranges_the_desktop_s_widgets_b0a7d9": {
     "message": "デスクトップのウィジェットを配置する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "overview_fed758": {
+    "message": "overview",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_the_overview_63744a": {
+    "message": "オーバービューを開く・閉じる",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "control_center_b09d97": {
@@ -7711,8 +7903,20 @@
     "message": "別のロックツールを使うなら、Lock withでAnother Programを選び、コマンドを入力します（hyprlockやswaylockがインストールされていれば入力済みです）。Rivet Greeterはログイン時に同じロック画面を表示します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_appearance_style_picks_modern_726165": {
-    "message": "Settings、Appearance、Styleで、シェルとすべてのRivetアプリのModernかRetroを選びます。Retroはこのサイトのようにインクの輪郭とくっきりした影を描き、CalmとLoudがあります。選択は<0/>（<1/>、Loudなら<2/>）に保存され、実行中のアプリもすぐ反映します。各アプリは設定で独自のスタイルを保つこともできます。色については<3>デスクトップの色</3>にあります。",
+  "the_overview_is_a_dashboard_8c81bc": {
+    "message": "オーバービューは自分で並べられるダッシュボードで、メディア、カレンダー、クイック設定、天気、壁紙のタブがあります。設定のDesktopページか時計のオプションで時計用にオンにすると、時計をクリックして開けます。<0/>でキーから開けます。DesktopページにはHUDもあり、Widgetsから移ってきました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_wallpaper_picks_the_picture_ff983e": {
+    "message": "設定のWallpaperで写真を選ぶと、シェルがすべての画面に表示し、そこからデスクトップの色を作ります。Panelsページで追加する壁紙項目は、壁紙フォルダーの写真を、前へ、ランダム、次へつきで表示します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dynamic_icons_on_the_appearance_06f39d": {
+    "message": "AppearanceページのDynamic iconsは、アプリのアイコンをおそろいのタイルに載せ、フォルダー、ゴミ箱、ファイルの種類もそれに合わせて、すべてあなたの色で描きます。GTK、Qt、Rivetアプリのアイコンテーマになり、壁紙、アクセント、スタイルが変わると描き直されます。タイルの形、仕上げ、色、アプリの描き方、フォルダーの見た目を選べ、選ぶまではどれもスタイルに従います。ほかのデスクトップでは、<0>Rivet Icons</0>が同じテーマを描きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_appearance_style_picks_modern_78f539": {
+    "message": "設定のAppearance、Styleで、シェルとすべてのRivetアプリのModernかRetroを選びます。Retroはこのサイトと同じくインクの輪郭とくっきりした影で描き、CalmとLoudがあります。選択は<0/>（<1/>、Loudなら<2/>）に保存され、起動中のアプリもすぐに従います。各アプリはPreferencesで独自のスタイルを保てます。同じページのLight and motionでSpringに設定したポップアップは、Soft、Medium、Bouncyから選べ、デフォルトはMediumです。色については<3>デスクトップの色</3>を参照してください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "path_519e39": {
@@ -8593,10 +8797,6 @@
   },
   "first_keys_86f2be": {
     "message": "最初に覚えるキー",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "with_rivet_shell_b48f4d": {
-    "message": "Rivet Shellと一緒に",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checks_5098dd": {
@@ -10203,20 +10403,12 @@
     "message": "シンプルな設定",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "displays_98d152": {
-    "message": "ディスプレイ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "borders_685f23": {
     "message": "枠線",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "motion_e040db": {
     "message": "動き",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "cursors_f4d2f9": {
-    "message": "カーソル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "shadows_and_blur_067828": {
@@ -10343,6 +10535,10 @@
     "message": "デスクトップのスタイルがRetroのとき（Rivet ShellのSettingsが書き込む<1/>の<0/>）、ウィンドウはRetroのアプリと同じように描かれます：枠線の周りにインクの輪郭、ソフトな影の代わりに右下へのくっきりした影、そして<2/>で別の指定がなければRetroの角です。<3/>で輪郭だけを外し、残りはそのままにします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "a_window_s_corners_are_a7a0f2": {
+    "message": "ウィンドウの角は、どの表示倍率でも枠線のカーブに合わせて切り取られるので、四角い角がはみ出すことはありません：タイトルバー、その中のサブサーフェスやメニュー、アプリが自分で描く影の角も同じです。全画面のウィンドウは四角いままで、今のところHDRやほかの色空間で表示されるウィンドウも四角いままです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "gives_the_focused_window_a_38d49c": {
     "message": "でフォーカス中のウィンドウの枠を<0/>（既定）、<1/>、周りをゆっくり回る<2/>グラデーション、<3/>、<4/>の線にでき、<5/>はほかのウィンドウに同じことをします。2つ目の色がないグラデーションはアクセントから作られます。<6/>はウィンドウがフォーカスを得たときに枠に沿って光を1回走らせ、<7/>は回り続けさせます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10353,6 +10549,10 @@
   },
   "makes_all_of_it_faster_df7b33": {
     "message": "で、全体を速く・遅くします（2で2倍速）。<0/>なら、すべてが一瞬で所定の場所に収まります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "windows_columns_workspaces_and_the_7e6940": {
+    "message": "ウィンドウ、列、ワークスペース、オーバービューは、少し行き過ぎてから元の位置に戻ります。<0/>でその量を決めます：<1/>、<2/>（デフォルト）、<3/>。<4/>は{0}より前の感触で、<5/>は代わりにふわっと入ってきます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "and_trade_the_fade_for_e4c40e": {
@@ -10515,8 +10715,8 @@
     "message": "ポインターで運んでいるウィンドウを見えていないワークスペースへ持っていくこと、フローティングウィンドウとして離すこと。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "clipping_a_window_s_own_5be725": {
-    "message": "ウィンドウ自身の角の切り抜き。枠線が上に描かれるので丸く見えますが、枠線のないウィンドウの角は四角です。",
+  "round_corners_on_windows_shown_47aa98": {
+    "message": "HDRやほかの色空間で表示されるウィンドウの丸い角。四角いままです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "asking_a_softcore_outside_for_dc4388": {
@@ -10617,10 +10817,6 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "launcher_2aeb56": {
-    "message": "ランチャー",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "wofi_363d88": {

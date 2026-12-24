@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0> instala y actualiza el shell y las apps desde las versiones publicadas en GitHub, y <1>rivetctl</1> hace lo mismo en la terminal.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_363fd2": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9> y <10>Long Shot</10> son las apps, y <11>Rivet Fetch</11> (<12/>) es un resumen del sistema para la terminal.",
+  "rivet_files_ftp_notes_edit_e9d599": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9> y <10>Long Shot</10> son las apps, y <11>Rivet Fetch</11> (<12/>) es un resumen del sistema para la terminal. <13>Rivet Icons</13> y <14>Rivet Cursors</14> llevan los iconos y punteros de Rivet a otros escritorios.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -923,6 +923,10 @@
     "message": "Reuniones",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "reminders_ae8c39": {
+    "message": "Recordatorios",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "accounts_and_subscriptions_b2e076": {
     "message": "Cuentas y suscripciones",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -971,8 +975,24 @@
     "message": "Un evento en Google Meet, Zoom, Microsoft Teams, Webex, Jitsi Meet, Whereby, GoTo Meeting o Amazon Chime tiene un botón <0>Join</0>, con <1>Copy Link</1> y sus números de teléfono listos para llamar. Las instrucciones propias del servicio para unirse quedan plegadas en <2>Show Joining Details</2>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_meeting_x27_s_details_2db7bb": {
-    "message": "Los detalles de una reunión en Rivet Calendar, con un botón Join Google Meet, los invitados y sus respuestas",
+  "an_event_you_re_invited_793674": {
+    "message": "Un evento al que te invitan en una cuenta de Google, Microsoft o CalDAV muestra <0>Going?</0> con <1>Yes</1>, <2>Maybe</2> y <3>No</3>. Tu respuesta se guarda en el evento y se envía en la siguiente sincronización: Google y Microsoft se lo dicen al organizador, igual que los servidores CalDAV que gestionan invitaciones, como Nextcloud, Fastmail e iCloud. Un servidor que no lo hace guarda la respuesta sin avisarle. En un evento que se repite, elige <4>This One</4> o <5>Every One</5> (la opción predeterminada).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_meeting_x27_s_details_e561e8": {
+    "message": "Los detalles de una reunión en Rivet Calendar, con un botón Join Google Meet, Going? con Yes, Maybe y No, y los invitados con sus respuestas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_event_s_reminders_show_3504fa": {
+    "message": "Los recordatorios de un evento aparecen como notificaciones, incluso con Calendar cerrado, con <0>Snooze</0> (10 minutos) y <1>Dismiss</1>. Haz clic en uno para abrir su evento. Cada uno aparece una sola vez, aunque el evento esté en dos calendarios o el ordenador se reinicie.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_editor_s_remind_list_09b513": {
+    "message": "La lista <0>Remind</0> del editor pone uno: cuando empieza, minutos, una hora o un día antes, o, para un evento de todo el día, a las 9:00 del mismo día o del día anterior. Los calendarios de Microsoft lo sincronizan en ambos sentidos. Abrir Calendar hace que <1/> arranque con tu sesión, y desactivar los recordatorios en la página General de Preferencias lo detiene.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_the_magnifier_in_the_7f8fac": {
+    "message": ", o la lupa de la barra de herramientas, busca en todos los calendarios visibles por título, lugar, notas y quién está invitado. Primero salen los próximos eventos y luego los anteriores, cada uno una vez en su siguiente (o última) fecha. Las flechas y <0/>, o un clic, abren uno en su día. <1/> vacía la caja y luego la cierra.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "add_an_account_from_beside_b534e3": {
@@ -1023,8 +1043,8 @@
     "message": "Activa <0>Calendar</0> en Settings, Plugins. Los días con eventos tienen un punto del color de cada calendario en el calendario del panel, y los eventos del día elegido aparecen bajo el mes. Haz clic en uno para abrirlo en Rivet Calendar.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "today_and_or_and_earlier_fe53c3": {
-    "message": "hoy, <0/> y <1/> o <2/> y <3/> antes y después, <4/> <5/> <6/> <7/> para las vistas, <8/> o <9/> un evento nuevo, <10/> cierra el editor. <11/> las enumera todas, y ahí puedes cambiar cualquiera.",
+  "today_and_or_and_earlier_4e62f7": {
+    "message": "hoy, <0/> y <1/> o <2/> y <3/> antes y después, <4/> <5/> <6/> <7/> para las vistas, <8/> o <9/> un evento nuevo, <10/> buscar, <11/> guarda el evento que editas, <12/> borra el evento abierto, <13/> sincroniza, <14/> cierra la ventana y <15/> cierra el editor. <16/> los muestra todos, y ahí puedes cambiar cualquiera.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "terminal_window_a07f4b": {
@@ -2265,6 +2285,78 @@
   },
   "next_privacy_c29e66": {
     "message": "Siguiente <0/> <1>Privacidad</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_installs_rivet_s_7e3d81": {
+    "message": "rivet-cursors instala los punteros Modern, Retro y Glass de Rivet como temas de cursor para cualquier escritorio.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "use_it_377f41": {
+    "message": "Úsalo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_7d913e": {
+    "message": "Con {0}",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "installs_rivet_s_modern_retro_ea6cb8": {
+    "message": "instala los punteros Modern, Retro y Glass de Rivet, y los que añada un plugin, como temas de cursor que tu escritorio y sus apps pueden usar: GNOME, KDE Plasma, niri, Hyprland y Sway entre ellos, y las apps que cargan su propio cursor, como los programas GTK 3 y X11.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_list_in_rivet_a0f127": {
+    "message": "rivet-cursors list en Rivet Terminal: Rivet Modern, Retro y Glass",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_pick_one_in_your_d9708a": {
+    "message": "Luego elige uno en los ajustes de tu escritorio, o define <0/> (y <1/> en Hyprland).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "theme_a797e3": {
+    "message": "Tema",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_it_looks_d25a6a": {
+    "message": "Cómo se ve",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_modern_8ce97c": {
+    "message": "Rivet Modern",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "near_black_with_a_white_dbdc59": {
+    "message": "Casi negro, con un borde blanco y una sombra suave",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_retro_454796": {
+    "message": "Rivet Retro",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "paper_with_an_ink_line_a0f1b5": {
+    "message": "Papel con una línea de tinta y una sombra dura, en píxeles enteros",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_glass_79b58d": {
+    "message": "Rivet Glass",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "see_through_white_over_a_a71ff6": {
+    "message": "Blanco transparente sobre un azul pálido, con un borde claro y una sombra suave y amplia",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_theme_is_an_xcursor_e9d22a": {
+    "message": "Cada tema es un tema Xcursor y un tema hyprcursor en una sola carpeta. Un tema instalado no puede seguir el acento del escritorio, así que la sombra de Retro y el anillo de espera son naranjas salvo que <0/> nombre otro color. <1/> deja fuera el tema hyprcursor.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_draws_the_same_cursors_00acf8": {
+    "message": "Softcore dibuja los mismos cursores por su cuenta, con el estilo y el acento del escritorio, e instala los tres temas para las apps que arranca. Solo necesitas <0/> en otro escritorio. <1>Los ajustes de Softcore</1> tratan <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_is_an_alpha_86c42f": {
+    "message": "Rivet Cursors es una alfa: sus versiones son preliminares. Rivet Manager lo muestra en Utilities, y <0/> también lo instala; en Arch, instala <1/> desde el <2>repositorio de Rivet</2>. Las descargas actuales están en la <3>página de Cursors</3>. Compílalo desde el repositorio con:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "removing_the_program_leaves_installed_d796a5": {
+    "message": "Quitar el programa deja en su sitio los temas instalados, así que ejecuta antes <0/> para quitarlos también. Hay más en el <1>README de Cursors</1> y en <2>docs/cursors.md</2>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "getting_started_rivetsoft_b92425": {
@@ -5079,8 +5171,8 @@
     "message": "Para preparar un ordenador entero con el escritorio Rivet, <0>Rivet Mixtape</0> instala CachyOS con todo, al día gracias a pacman.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_apps_are_rivet_shell_a4dbff": {
-    "message": "Las apps son Rivet Shell, Softcore, Rivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter y rivetctl. Cada versión, con sus descargas, sumas de comprobación, notas y el archivo del código fuente de GitHub en su etiqueta, está en la <0>página de versiones</0>.",
+  "the_apps_are_rivet_shell_5babb8": {
+    "message": "Las apps son Rivet Shell, Softcore, Rivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter y rivetctl. Cada versión, con sus descargas, sumas de verificación, notas y el archivo de GitHub del código fuente en su etiqueta, está en la <0>página de versiones</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "download_the_rivet_manager_appimage_1736b3": {
@@ -5107,8 +5199,8 @@
     "message": "Instala.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_packages_are_they_update_7a2bea": {
-    "message": "Los paquetes son <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>. Se actualizan con el resto del sistema. Usa pacman o Rivet Manager para una app, no ambos: la copia de Rivet Manager en <16/> se ejecuta primero. También está <17/>, con <18>el comando <19/></18> para crear apps. Cómo quitar una app y compilar los paquetes tú mismo se explica en <20>Rivet en Arch Linux</20>.",
+  "the_packages_are_they_update_0799c9": {
+    "message": "Los paquetes son <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>. Se actualizan con el resto del sistema. Usa pacman o Rivet Manager para cada app, no los dos: la copia de Rivet Manager en <17/> se ejecuta primero. <18/> también está, con <19>la orden <20/></19> para crear apps. Cómo quitar una app y compilar los paquetes tú mismo está en <21>Rivet en Arch Linux</21>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -5161,6 +5253,10 @@
   },
   "fetch_d48aaf": {
     "message": "Fetch",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cursors_f4d2f9": {
+    "message": "Cursores",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "long_shot_7f00be": {
@@ -5495,6 +5591,94 @@
     "message": "Siguiente <0/> <1>Resumen</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_icons_draws_an_icon_6321ec": {
+    "message": "rivet-icons dibuja un tema de iconos a partir de tus apps instaladas sobre baldosas a juego, en los colores de tu escritorio.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_choices_94729e": {
+    "message": "Las opciones",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "draws_an_icon_theme_from_b69145": {
+    "message": "dibuja un tema de iconos a partir de tus apps instaladas: sus iconos sobre baldosas a juego, con carpetas, la papelera y los tipos de archivo dibujados a juego, en los colores de tu escritorio. Se escribe como un tema de iconos normal y corriente, Rivet Dynamic, en <0/>, así que las apps GTK, Qt y Rivet lo leen como cualquier otro. Los iconos que no dibuja, como los de barras de herramientas y menús, vienen de los temas de los que hereda.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_in_rivet_terminal_abe073": {
+    "message": "rivet-icons en Rivet Terminal, con sus órdenes y opciones",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "makes_it_the_desktop_s_8c687c": {
+    "message": "lo convierte en el tema de iconos del escritorio. Sin ella, elige Rivet Dynamic en los ajustes de tu escritorio.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_choice_follows_the_desktop_1d6421": {
+    "message": "Cada opción sigue el estilo del escritorio (Modern, Retro o Glass) hasta que le des una.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "option_e31d97": {
+    "message": "Opción",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "values_b1564f": {
+    "message": "Valores",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shape_2cfa2a": {
+    "message": "--shape",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finish_420f10": {
+    "message": "--finish",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_lit_edge_depth_and_4bad64": {
+    "message": ", <0/>, <1/> (un borde iluminado), <2/> (profundidad y una sombra suave), <3/> (un contorno de tinta y una sombra dura)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "strength_d7fe8b": {
+    "message": "--strength",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_strong_the_finish_is_47f06f": {
+    "message": "La intensidad del acabado, de 0 a 100",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tiles_add2f2": {
+    "message": "--tiles",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_accent_each_app_s_3ecedd": {
+    "message": "(el acento), <0/> (el color propio de cada app), <1/> (una baldosa discreta con un anillo del color de la app)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_9cdd69": {
+    "message": "--apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "folders_a3b8ee": {
+    "message": "--folders",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_the_tile_or_b24237": {
+    "message": "(sobre la baldosa) o",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_draw_it_for_a_15d60c": {
+    "message": ", <0/>, <1/> o <2/> lo dibujan para un aspecto distinto al del escritorio, y <3/> nombra los temas de los que tomar el resto, como <4/>. Las opciones se guardan en <5/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_draws_the_same_ecb196": {
+    "message": "Rivet Shell dibuja el mismo tema por su cuenta, desde la tarjeta Dynamic icons de su página Appearance, así que con el Shell solo necesitas <0/> para scripts o para otro escritorio. Actívalo en uno o en otro, no en los dos: con opciones distintas se dibujan uno encima del otro.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_is_an_alpha_940012": {
+    "message": "Rivet Icons es una alfa: sus versiones son preliminares. Rivet Manager lo muestra en Utilities, y <0/> también lo instala. Las descargas actuales están en la <1>página de Icons</1>. No tiene ventana, así que ejecuta <2/> en una terminal. Compílalo desde el repositorio con:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "removing_the_program_leaves_a_27e74e": {
+    "message": "Quitar el programa deja el tema dibujado donde está, así que ejecuta antes <0/> para quitarlo también. Hay más en el <1>README de Icons</1> y en <2>docs/dynamic-icons.md</2>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "keyboard_shortcuts_rivetsoft_e6c915": {
     "message": "Atajos de teclado | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5733,10 +5917,6 @@
   },
   "turning_and_saving_f8add5": {
     "message": "Girar y guardar",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "with_rivet_files_2a7304": {
-    "message": "Con Rivet Files",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_long_shot_opens_a_9c3d37": {
@@ -7531,12 +7711,16 @@
     "message": "Pantalla de bloqueo e inactividad",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "wallpaper_and_icons_90fade": {
+    "message": "Fondo de pantalla e iconos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "what_it_needs_86845b": {
     "message": "Qué necesita",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_a_wayland_968b88": {
-    "message": "Rivet Shell es un shell para Wayland. Dibuja un panel (puedes tener más de uno), ajustes rápidos, notificaciones, un indicador en pantalla, un dock, un lanzador, widgets, el HUD, una pantalla de bloqueo y el fondo.",
+  "rivet_shell_is_a_wayland_e463b9": {
+    "message": "Rivet Shell es un shell para Wayland. Dibuja un panel (puedes tener más de uno), ajustes rápidos, notificaciones, un indicador en pantalla, un dock, un lanzador, widgets, el HUD, una vista general, una pantalla de bloqueo y el fondo de pantalla.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_the_panel_widgets_a4f4f2": {
@@ -7585,6 +7769,14 @@
   },
   "arranges_the_desktop_s_widgets_b0a7d9": {
     "message": "Organiza los widgets del escritorio",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "overview_fed758": {
+    "message": "overview",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_the_overview_63744a": {
+    "message": "Abre o cierra la vista general",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "control_center_b09d97": {
@@ -7711,8 +7903,20 @@
     "message": "Para usar otro bloqueador, elige Lock with, Another Program y da su orden (hyprlock o swaylock se rellena cuando está instalado). Rivet Greeter muestra la misma pantalla de bloqueo al iniciar sesión.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_appearance_style_picks_modern_726165": {
-    "message": "Settings, Appearance, Style elige Modern o Retro para el shell y todas las apps de Rivet. Retro dibuja contornos de tinta y sombras duras, como en este sitio, y tiene Calm y Loud. La elección se guarda en <0/> (<1/>, y <2/> para Loud), que las apps en marcha siguen al momento. Cada app puede conservar su propio estilo en sus Preferencias. <3>Colores del escritorio</3> cubre los colores.",
+  "the_overview_is_a_dashboard_8c81bc": {
+    "message": "La vista general es un panel de control que puedes organizar, con pestañas para multimedia, el calendario, los ajustes rápidos, el tiempo y el fondo de pantalla. Actívala para el reloj en la página Desktop de Settings, o en las opciones del reloj, y un clic en el reloj la abre. <0/> la abre con una tecla. La página Desktop también contiene el HUD, que se mudó allí desde Widgets.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_wallpaper_picks_the_picture_ff983e": {
+    "message": "Settings, Wallpaper elige la imagen, y el shell la muestra en cada pantalla y saca de ella los colores del escritorio. El elemento de fondo de pantalla, que se añade en la página Panels, muestra las imágenes de tu carpeta de fondos, con anterior, aleatorio y siguiente.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dynamic_icons_on_the_appearance_06f39d": {
+    "message": "Los iconos dinámicos, en la página Appearance, ponen los iconos de tus apps sobre baldosas a juego, con carpetas, la papelera y los tipos de archivo dibujados a juego, todo en tus colores. Se convierten en el tema de iconos de las apps GTK, Qt y Rivet, y se vuelven a dibujar cuando cambia el fondo, el acento o el estilo. Elige la forma, el acabado y el color de la baldosa, cómo se dibujan las apps y cómo se ven las carpetas; cada opción sigue el estilo hasta que elijas. En otro escritorio, <0>Rivet Icons</0> dibuja el mismo tema.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_appearance_style_picks_modern_78f539": {
+    "message": "Settings, Appearance, Style elige Modern o Retro para el shell y todas las apps de Rivet. Retro dibuja contornos de tinta y sombras duras, como en este sitio, y tiene Calm y Loud. La elección se guarda en <0/> (<1/>, y <2/> para Loud), y las apps abiertas la siguen al momento. Cada app puede conservar su propio estilo en sus Preferencias. Las ventanas emergentes en Spring, bajo Light and motion en la misma página, vienen en Soft, Medium o Bouncy; Medium es la predeterminada. <3>Colores del escritorio</3> trata los colores.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "path_519e39": {
@@ -8593,10 +8797,6 @@
   },
   "first_keys_86f2be": {
     "message": "Primeras teclas",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "with_rivet_shell_b48f4d": {
-    "message": "Con Rivet Shell",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checks_5098dd": {
@@ -10203,20 +10403,12 @@
     "message": "Los ajustes simples",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "displays_98d152": {
-    "message": "Pantallas",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "borders_685f23": {
     "message": "Bordes",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "motion_e040db": {
     "message": "Movimiento",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "cursors_f4d2f9": {
-    "message": "Cursores",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "shadows_and_blur_067828": {
@@ -10343,6 +10535,10 @@
     "message": "Cuando el estilo del escritorio es Retro (<0/> en <1/>, que escribe Settings de Rivet Shell), las ventanas se dibujan como las de las apps Retro: un contorno de tinta alrededor del borde, una sombra dura abajo a la derecha en vez de la suave, y las esquinas de Retro salvo que <2/> diga otra cosa. <3/> quita el contorno y conserva el resto.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "a_window_s_corners_are_a7a0f2": {
+    "message": "Las esquinas de una ventana se recortan a la curva de su borde con cualquier escala de pantalla, así que ninguna esquina cuadrada asoma por fuera: su barra de título, sus subsuperficies y los menús dentro de ella, y las esquinas de una sombra que dibuja la propia app. Las ventanas a pantalla completa siguen cuadradas, y también, por ahora, las que se muestran en HDR o en otro espacio de color.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "gives_the_focused_window_a_38d49c": {
     "message": "da a la ventana enfocada un borde <0/> (el predeterminado), un <1/>, un degradado <2/> que gira despacio a su alrededor, un <3/> o una línea <4/>, y <5/> hace lo mismo con las demás. Un degradado sin segundo color crea uno a partir del acento. <6/> hace correr una luz una vez por el borde de una ventana cuando recibe el foco, y <7/> la mantiene girando.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10353,6 +10549,10 @@
   },
   "makes_all_of_it_faster_df7b33": {
     "message": "hace todo más rápido o lento (2 es el doble de rápido). <0/> pone todo en su sitio al instante.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "windows_columns_workspaces_and_the_7e6940": {
+    "message": "Las ventanas, las columnas, los espacios de trabajo y la vista general se pasan un poco de su sitio y vuelven a asentarse. <0/> dice cuánto: <1/>, <2/> (el valor predeterminado) o <3/>. <4/> es como se sentía antes de {0}, y <5/> hace que entren suavemente en su lugar.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "and_trade_the_fade_for_e4c40e": {
@@ -10515,8 +10715,8 @@
     "message": "Llevar una ventana con el puntero a un espacio fuera de la vista, o soltarla como flotante.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "clipping_a_window_s_own_5be725": {
-    "message": "Recortar las esquinas de la propia ventana. El borde se dibuja encima, y se ve redondeado, pero una ventana sin borde tiene esquinas cuadradas.",
+  "round_corners_on_windows_shown_47aa98": {
+    "message": "Esquinas redondeadas en ventanas mostradas en HDR o en otro espacio de color. Siguen cuadradas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "asking_a_softcore_outside_for_dc4388": {
@@ -10617,10 +10817,6 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "launcher_2aeb56": {
-    "message": "Lanzador",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "wofi_363d88": {

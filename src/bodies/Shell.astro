@@ -7,11 +7,15 @@ import { releaseFor } from "../data/releases";
 import { url } from "../paths";
 import art from "../assets/mascot/shell.svg?raw";
 import desktop from "../assets/hero/hero-desktop.jpg";
-import sunset from "../assets/shell/desktop.jpg";
+import overview from "../assets/shell/overview.jpg";
+import wallpaperItem from "../assets/shell/wallpaper-item.jpg";
 import commandsNotes from "../assets/shell/commands-notes.jpg";
 import notesMenu from "../assets/shell/notes-menu.jpg";
 import quickSettings from "../assets/shell/quick-settings.jpg";
 import settingsAppearance from "../assets/shell/settings-appearance.jpg";
+import settingsDisplays from "../assets/shell/settings-displays.jpg";
+import settingsDesktop from "../assets/shell/settings-desktop.jpg";
+import settingsIcons from "../assets/shell/settings-dynamic-icons.jpg";
 import settingsPanels from "../assets/shell/settings-panels.jpg";
 import settingsPlugins from "../assets/shell/settings-plugins.jpg";
 import settingsLauncher from "../assets/shell/settings-launcher.jpg";
@@ -65,23 +69,39 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
       ],
     },
     {
-      pic: await pic(sunset, "Rivet Shell over a sunset wallpaper, in colors made from it"),
+      pic: await pic(overview, "The overview open on its dashboard: the clock, the weather, what's playing and the toggles"),
+      title: "A dashboard behind the clock.",
+      line: "Turn on the overview and the clock opens a dashboard you arrange.",
+      points: [
+        { icon: "die", text: "Tabs for media, the calendar, quick settings, the weather and the wallpaper" },
+        { icon: "pager", text: "On Settings' new Desktop page, with the HUD" },
+        { icon: "cursor", text: "Or bind a key to rivet-shell msg overview" },
+      ],
+    },
+    {
+      pic: await pic(wallpaperItem, "The wallpaper item's pop-up on the panel, with a grid of pictures and previous, random and next buttons"),
       title: "It wears your wallpaper.",
       line: "Wallpaper on every screen, and colors made from it.",
       points: [
         { icon: "lavalamp", text: "matugen colors the desktop from the picture you choose" },
         { icon: "yinyang", text: "The Rivet apps follow those colors while they are open" },
+        { icon: "floppy", text: "Dynamic icons: your apps on matching tiles, drawn again in the new colors" },
+        { icon: "cd", text: "A wallpaper item for the panel, with previous, random and next" },
         { icon: "hourglass", text: "Sits still when you do: no CPU or GPU while nothing on screen changes" },
       ],
     },
   ]}
   gallery={{
     title: "Settings for all of it.",
-    lead: "Nineteen pages, from Wallpaper, Appearance and Panels to Sound, Clipboard, Default Apps and Idle & Lock, and a twentieth for Softcore when you run it.",
+    lead: "Twenty-three pages, from Wallpaper, Appearance and Panels to Desktop, Sound, Clipboard and Idle & Lock, and one more for Softcore when you run it.",
     items: [
       { pic: await pic(settingsAppearance, "Rivet Shell settings, Appearance page, with the color preview, the style and the cursors"), name: "Appearance" },
+      { pic: await pic(settingsIcons, "Rivet Shell settings, Appearance page, with dynamic icons and their choices of tile shape and finish"), name: "Dynamic icons" },
       { pic: await pic(settingsPanels, "Rivet Shell settings, Panels page, with a floating top panel and its items"), name: "Panels" },
+      { pic: await pic(settingsDesktop, "Rivet Shell settings, Desktop page, with the overview's switch and its tabs"), name: "Desktop" },
       { pic: await pic(settingsWidgets, "Rivet Shell settings, Widgets page, with the clock and system readings"), name: "Widgets" },
+      { pic: await pic(settingsLauncher, "Rivet Shell settings, Launcher page, with a preview of the layout, apps as a grid or a list, where it opens and its size"), name: "Launcher" },
+      { pic: await pic(settingsDisplays, "Rivet Shell's Displays page, with three screens arranged and the first one's resolution, refresh rate, scale and rotation"), name: "Displays" },
       { pic: await pic(settingsPlugins, "Rivet Shell settings, Plugins page, with the official Notes and FTP plugins"), name: "Plugins" },
     ],
   }}

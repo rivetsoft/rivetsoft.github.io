@@ -20,7 +20,7 @@ To try the whole desktop before installing anything, [start Rivet Mixtape](/docs
 - **Rivet Shell** is the Wayland desktop: panel, dock, launcher, widgets, wallpaper.
 - **Softcore** is the compositor: windows in columns on a strip you scroll through. Rivet Shell runs on it, or on niri, Hyprland or Sway.
 - **Rivet Manager** installs and updates the shell and the apps from GitHub releases, and **rivetctl** does the same in the terminal.
-- **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader** and **Long Shot** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal.
+- **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader** and **Long Shot** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal. **Rivet Icons** and **Rivet Cursors** bring Rivet's icons and pointers to other desktops.
 - **Rivet Greeter** is the login screen for greetd, in the wallpaper and colors you chose last.
 - **[Rivet Mixtape](/docs/mixtape/)** is the whole desktop on one disc, based on CachyOS: try it live, then install it.
 
