@@ -7751,8 +7751,8 @@
     "message": "What went wrong, when the shell stopped",
     "description": "Shown on /docs/shell/."
   },
-  "if_a_tool_is_missing_25a11b": {
-    "message": "If a tool is missing, that control simply does not show. The list includes <0/>, <1/> (the Sound popup and page), <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, and <10/>. Music and video need only a player that speaks MPRIS.",
+  "if_a_tool_is_missing_b65f53": {
+    "message": "If a tool is missing, that control simply does not show. The list includes <0/>, <1/> (the Sound popup and page), <2/>, <3/>, <4/>, <5/>, <6/>, and <7/>. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens’ colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -10215,6 +10215,10 @@
     "message": "Motion",
     "description": "Shown on /docs/softcore/settings/."
   },
+  "cursors_f4d2f9": {
+    "message": "Cursors",
+    "description": "Shown on /docs/softcore/settings/."
+  },
   "shadows_and_blur_067828": {
     "message": "Shadows and blur",
     "description": "Shown on /docs/softcore/settings/."
@@ -10323,6 +10327,10 @@
     "message": "Rivet Shell’s Displays page and its window look settings write these lines, and the look’s own (<0/>, <1/>, <2/> and so on), into <3/> next to the settings file. The settings file includes it with one line at its end: <4/>. What you write after that line still wins.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "rivet_shell_x27_s_displays_b56305": {
+    "message": "Rivet Shell&#x27;s Displays page, with three screens arranged and the first one&#x27;s resolution, refresh rate, scale and rotation",
+    "description": "Shown on /docs/softcore/settings/."
+  },
   "a_border_is_one_color_d05470": {
     "message": "A border is one color, or a gradient. Give it a second color to run to, and the way it runs.",
     "description": "Shown on /docs/softcore/settings/."
@@ -10335,12 +10343,24 @@
     "message": "When the desktop’s style is Retro (<0/> in <1/>, which Rivet Shell’s Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline around the border, a hard shadow down and to the right in place of the soft one, and Retro’s corners unless <2/> names another. <3/> leaves the outline off and keeps the rest.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "gives_the_focused_window_a_38d49c": {
+    "message": "gives the focused window a <0/> border (the default), a <1/>, a <2/> gradient that slowly goes around it, a <3/> or a <4/> line, and <5/> does the same for the others. A gradient with no second color makes one from the accent. <6/> sends a light around a window’s border once as it takes the focus, and <7/> keeps it going.",
+    "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "windows_fade_in_a_little_efbb8b": {
     "message": "Windows fade in a little small and grow into place, and fade out the same way. A window that changes column, width or height slides and grows to its new place, and its neighbours slide to make room. The strip and the workspaces slide too.",
     "description": "Shown on /docs/softcore/settings/."
   },
   "makes_all_of_it_faster_df7b33": {
     "message": "makes all of it faster or slower (2 is twice as fast). <0/> puts everything where it belongs at once.",
+    "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "and_trade_the_fade_for_e4c40e": {
+    "message": ", <0/> and <1/> trade the fade for <2/> (the window breaks into specks that drift off), <3/> or <4/>. <5/> makes a floating window you drag bend behind the pointer and settle like jelly, and <6/> bends it further. Each is off until set (windows keep the quick fade), and all of them stay still while <7/> is off or the desktop asks for less motion.",
+    "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "softcore_draws_rivet_s_own_228947": {
+    "message": "Softcore draws Rivet’s own cursors in the desktop’s style, Modern, Retro or Glass, in apps that let it draw the pointer: GTK 4, Qt 6, Firefox, Chromium and the Rivet apps. They’re drawn for each display’s scale, so they stay sharp. <0/> picks another: <1/>, <2/>, <3/>, a plugin’s theme, an Xcursor theme’s name, or <4/> for the desktop’s Xcursor theme.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_window_changing_size_on_585216": {

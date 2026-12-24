@@ -57,10 +57,10 @@ Under Softcore, Rivet Shell's Settings has a Softcore page with these settings a
 
 | Group | Keys |
 | --- | --- |
-| Windows | `gaps`, `gaps_out`, `border`, `radius`, `retro_outline`, `border_active`, `border_inactive`, `border_active_to`, `border_inactive_to`, `border_angle`, `inactive_opacity`, `shadows`, `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`, `title_bars`, `title_bar_height`, `title_bar_active`, `title_bar_inactive`, `title_bar_text`, `title_bar_buttons`, `snap`, `xwayland`, `blur`, `blur_strength`, `blur_layers`, `lid_off_when_docked` |
+| Windows | `gaps`, `gaps_out`, `border`, `radius`, `retro_outline`, `border_active`, `border_inactive`, `border_active_to`, `border_inactive_to`, `border_angle`, `border_style`, `border_style_inactive`, `inactive_opacity`, `shadows`, `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`, `title_bars`, `title_bar_height`, `title_bar_active`, `title_bar_inactive`, `title_bar_text`, `title_bar_buttons`, `snap`, `xwayland`, `blur`, `blur_strength`, `blur_layers`, `lid_off_when_docked` |
 | Columns | `layout`, `scroll`, `column_widths`, `default_width`, `center_short_columns`, `overview_zoom`, `tab_bar`, `scratchpad_size` |
 | Look | `theme`, `accent`, `follow_desktop_colors`, `background`, `screenshot_dir`, `screenshot_edit` |
-| Motion | `animations`, `animation_speed` |
+| Motion | `animations`, `animation_speed`, `border_sweep`, `wobbly`, `open_effect`, `close_effect`, `minimize_effect` |
 | Keyboard | `mod`, `chord_panel`, `chord_vim`, `default_binds`, `xkb_layout`, `xkb_variant`, `xkb_options`, `repeat_delay`, `repeat_rate` |
 | Pointer | `tap_to_click`, `natural_scroll`, `cursor_theme`, `cursor_size` |
 
@@ -88,6 +88,8 @@ Closing a laptop's lid with another display connected turns the laptop's screen 
 
 Rivet Shell's Displays page and its window look settings write these lines, and the look's own (`gaps`, `border`, `radius` and so on), into `rivet-shell.settings` next to the settings file. The settings file includes it with one line at its end: `include=rivet-shell.settings`. What you write after that line still wins.
 
+![Rivet Shell's Displays page, with three screens arranged and the first one's resolution, refresh rate, scale and rotation](../../../../assets/shell/settings-displays.jpg)
+
 ## Borders
 
 A border is one color, or a gradient. Give it a second color to run to, and the way it runs.
@@ -102,11 +104,19 @@ border_angle=135
 
 When the desktop's style is Retro (`style=retro` in `~/.config/rivet/look`, which Rivet Shell's Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline around the border, a hard shadow down and to the right in place of the soft one, and Retro's corners unless `radius` names another. `retro_outline=false` leaves the outline off and keeps the rest.
 
+`border_style` gives the focused window a `solid` border (the default), a `gradient`, a `turning` gradient that slowly goes around it, a `glow` or a `double` line, and `border_style_inactive` does the same for the others. A gradient with no second color makes one from the accent. `border_sweep=focus` sends a light around a window's border once as it takes the focus, and `loop` keeps it going.
+
 ## Motion
 
 Windows fade in a little small and grow into place, and fade out the same way. A window that changes column, width or height slides and grows to its new place, and its neighbours slide to make room. The strip and the workspaces slide too.
 
 `animation_speed` makes all of it faster or slower (2 is twice as fast). `animations=false` puts everything where it belongs at once.
+
+`open_effect`, `close_effect` and `minimize_effect` trade the fade for `vaporize` (the window breaks into specks that drift off), `melt` or `burn`. `wobbly=subtle` makes a floating window you drag bend behind the pointer and settle like jelly, and `wobbly=bouncy` bends it further. Each is off until set (windows keep the quick fade), and all of them stay still while `animations` is off or the desktop asks for less motion.
+
+## Cursors
+
+Softcore draws Rivet's own cursors in the desktop's style, Modern, Retro or Glass, in apps that let it draw the pointer: GTK 4, Qt 6, Firefox, Chromium and the Rivet apps. They're drawn for each display's scale, so they stay sharp. `cursor_theme` picks another: `rivet-modern`, `rivet-retro`, `rivet-glass`, a plugin's theme, an Xcursor theme's name, or `system` for the desktop's Xcursor theme.
 
 A window changing size on its way is never stretched. It is drawn as it is and cut off at where it has got to. A program that is killed outright vanishes without fading.
 

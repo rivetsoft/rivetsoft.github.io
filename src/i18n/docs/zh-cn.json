@@ -7751,8 +7751,8 @@
     "message": "Shell 停止时出了什么问题",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_a_tool_is_missing_25a11b": {
-    "message": "缺了某个工具，对应的控件就不显示，仅此而已。这些工具包括 <0/>、<1/>（Sound 弹窗和页面）、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/> 和 <10/>。音乐和视频只需要一个支持 MPRIS 的播放器。",
+  "if_a_tool_is_missing_b65f53": {
+    "message": "缺了某个工具，对应的控件就不显示，仅此而已。这些工具包括 <0/>、<1/>（Sound 弹窗和页面）、<2/>、<3/>、<4/>、<5/>、<6/> 和 <7/>。音乐和视频只需要一个支持 MPRIS 的播放器。Night Light 不需要任何工具：在允许程序设置屏幕颜色的合成器上（wlr-gamma-control，Softcore 就是其中之一），shell 会在 Displays 页面里自己给屏幕调色。当 wlsunset 或 gammastep 等其他夜间模式程序在运行时，shell 会把屏幕交给它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -10215,6 +10215,10 @@
     "message": "动效",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "cursors_f4d2f9": {
+    "message": "光标",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "shadows_and_blur_067828": {
     "message": "阴影和模糊",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10323,6 +10327,10 @@
     "message": "Rivet Shell 的 Displays 页面和窗口外观设置会把这些行，以及外观自己的设置（<0/>、<1/>、<2/> 等），写进设置文件旁边的 <3/>。设置文件在末尾用一行把它包含进来：<4/>。你写在这一行之后的内容仍然优先。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_shell_x27_s_displays_b56305": {
+    "message": "Rivet Shell 的 Displays 页面，显示三块屏幕的排列，以及第一块屏幕的分辨率、刷新率、缩放和旋转",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_border_is_one_color_d05470": {
     "message": "边框可以是单色，也可以是渐变。再给它一个渐变到的颜色，以及渐变的方向。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10335,12 +10343,24 @@
     "message": "当桌面风格是 Retro 时（<1/> 里的 <0/>，由 Rivet Shell 的 Settings 写入），窗口会按 Retro 应用的方式绘制：边框外一圈墨线轮廓，用往右下方投的硬阴影代替柔和阴影，并使用 Retro 的圆角，除非 <2/> 另行指定。<3/> 去掉轮廓，其余保留。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "gives_the_focused_window_a_38d49c": {
+    "message": "让获得焦点的窗口使用 <0/> 边框（默认）、<1/>、缓缓绕窗口转动的 <2/> 渐变、<3/> 或 <4/> 线条，<5/> 对其他窗口做同样的设置。没有第二种颜色的渐变会用强调色生成一种。<6/> 会在窗口获得焦点时让一道光沿边框跑一圈，<7/> 则让它一直转下去。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "windows_fade_in_a_little_efbb8b": {
     "message": "窗口出现时先稍小一点淡入，再放大到位；消失时也一样。换了列、宽度或高度的窗口会滑动并放大到新位置，相邻的窗口也会滑开让出空间。长条和工作区同样会滑动。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "makes_all_of_it_faster_df7b33": {
     "message": "让所有动效变快或变慢（2 表示两倍速）。<0/> 让一切直接到位。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_trade_the_fade_for_e4c40e": {
+    "message": "、<0/> 和 <1/> 把淡入淡出换成 <2/>（窗口碎成光点飘散）、<3/> 或 <4/>。<5/> 让你拖动的浮动窗口在指针后面弯曲，停下时像果冻一样回弹，<6/> 弯得更厉害。每一项在设置前都是关闭的（窗口保持快速淡入淡出），并且在 <7/> 关闭或桌面要求减少动效时都不会动。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_draws_rivet_s_own_228947": {
+    "message": "在允许它绘制指针的应用里（GTK 4、Qt 6、Firefox、Chromium 和 Rivet 应用），Softcore 会按桌面的风格（Modern、Retro 或 Glass）绘制 Rivet 自己的光标。光标按每块屏幕的缩放绘制，所以始终清晰。<0/> 可以换成别的：<1/>、<2/>、<3/>、插件的主题、Xcursor 主题的名称，或用 <4/> 使用桌面的 Xcursor 主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_window_changing_size_on_585216": {

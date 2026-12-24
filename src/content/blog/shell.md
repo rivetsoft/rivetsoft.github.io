@@ -35,7 +35,7 @@ The launcher searches installed apps as you type. Widgets on the desktop are a l
 
 It needs a compositor with the wlr layer-shell protocol: niri, Hyprland, Sway, river, labwc, Wayfire, and COSMIC. GNOME is not one of them. If another bar is already up (Waybar, Noctalia, and the like), stop it first, or both will be on screen.
 
-A few controls only appear when the matching tool is installed: `wpctl` for volume, `brightnessctl`, `nmcli`, `bluetoothctl`, `playerctl`, `powerprofilesctl`, `gammastep` or `hyprsunset` or `wlsunset` for night light, and `loginctl` and `systemctl` for power. If one is missing, that control simply does not show.
+A few controls only appear when the matching tool is installed: `wpctl` for volume, `brightnessctl`, `nmcli`, `bluetoothctl`, `playerctl`, `powerprofilesctl`, and `loginctl` and `systemctl` for power. If one is missing, that control simply does not show. Night Light needs nothing extra on Softcore and other compositors with wlr-gamma-control: the shell tints the screens itself, from the Displays page.
 
 ## Colors
 

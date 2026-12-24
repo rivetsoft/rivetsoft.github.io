@@ -7751,8 +7751,8 @@
     "message": "O que deu errado, quando o shell parou",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_a_tool_is_missing_25a11b": {
-    "message": "Se faltar uma ferramenta, aquele controle simplesmente não aparece. A lista inclui <0/>, <1/> (o popup e a página Sound), <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/> e <10/>. Música e vídeo só precisam de um tocador que fale MPRIS.",
+  "if_a_tool_is_missing_b65f53": {
+    "message": "Se faltar uma ferramenta, aquele controle simplesmente não aparece. A lista inclui <0/>, <1/> (o popup e a página Sound), <2/>, <3/>, <4/>, <5/>, <6/> e <7/>. Música e vídeo só precisam de um tocador que fale MPRIS. O Night Light não precisa de ferramenta: num compositor que deixa os programas definir as cores das telas (wlr-gamma-control), o Softcore entre eles, o shell as tinge sozinho, pela página Displays. Enquanto outro programa de luz noturna, como wlsunset ou gammastep, estiver rodando, o shell deixa as telas com ele.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -10215,6 +10215,10 @@
     "message": "Movimento",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "cursors_f4d2f9": {
+    "message": "Cursores",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "shadows_and_blur_067828": {
     "message": "Sombras e desfoque",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10323,6 +10327,10 @@
     "message": "A página Displays do Rivet Shell e as configurações de aparência das janelas gravam essas linhas, e as da aparência (<0/>, <1/>, <2/> e assim por diante), em <3/> ao lado do arquivo de configurações. O arquivo o inclui com uma linha no fim: <4/>. O que você escrever depois ainda vence.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_shell_x27_s_displays_b56305": {
+    "message": "A página Displays do Rivet Shell, com três telas organizadas e a resolução, a taxa de atualização, a escala e a rotação da primeira",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_border_is_one_color_d05470": {
     "message": "Uma borda é uma cor, ou um degradê. Dê uma segunda cor de destino e a direção.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10335,12 +10343,24 @@
     "message": "Quando o estilo do desktop é Retro (<0/> em <1/>, que o Settings do Rivet Shell grava), as janelas são desenhadas como as dos apps Retro: um contorno de tinta em volta da borda, uma sombra dura para baixo e à direita no lugar da suave e os cantos do Retro, a não ser que <2/> diga outros. <3/> tira o contorno e mantém o resto.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "gives_the_focused_window_a_38d49c": {
+    "message": "dá à janela em foco uma borda <0/> (o padrão), um <1/>, um gradiente <2/> que gira devagar em volta dela, um <3/> ou uma linha <4/>, e <5/> faz o mesmo com as outras. Um gradiente sem segunda cor cria uma a partir do destaque. <6/> faz uma luz percorrer a borda de uma janela uma vez quando ela recebe o foco, e <7/> a mantém girando.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "windows_fade_in_a_little_efbb8b": {
     "message": "As janelas surgem um pouco pequenas e crescem até o lugar, e somem do mesmo jeito. Uma janela que muda de coluna, largura ou altura desliza e cresce até o novo lugar, e as vizinhas abrem espaço. A faixa e os espaços também deslizam.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "makes_all_of_it_faster_df7b33": {
     "message": "deixa tudo mais rápido ou lento (2 é duas vezes mais rápido). <0/> põe tudo no lugar de uma vez.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_trade_the_fade_for_e4c40e": {
+    "message": ", <0/> e <1/> trocam o esmaecer por <2/> (a janela se desfaz em partículas que flutuam para longe), <3/> ou <4/>. <5/> faz uma janela flutuante que você arrasta se curvar atrás do ponteiro e assentar como gelatina, e <6/> a curva mais. Cada um fica desligado até ser definido (as janelas mantêm o esmaecer rápido), e todos ficam parados enquanto <7/> está desligado ou o desktop pede menos movimento.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_draws_rivet_s_own_228947": {
+    "message": "O Softcore desenha os cursores do próprio Rivet no estilo do desktop, Modern, Retro ou Glass, nos apps que deixam ele desenhar o ponteiro: GTK 4, Qt 6, Firefox, Chromium e os apps do Rivet. Eles são desenhados para a escala de cada tela, então ficam nítidos. <0/> escolhe outro: <1/>, <2/>, <3/>, o tema de um plugin, o nome de um tema Xcursor, ou <4/> para o tema Xcursor do desktop.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_window_changing_size_on_585216": {

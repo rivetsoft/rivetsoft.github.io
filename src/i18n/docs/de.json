@@ -7751,8 +7751,8 @@
     "message": "Was schiefging, als die Shell anhielt",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_a_tool_is_missing_25a11b": {
-    "message": "Fehlt ein Werkzeug, erscheint die Bedienung einfach nicht. Die Liste umfasst <0/>, <1/> (Popup und Seite Sound), <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/> und <10/>. Musik und Video brauchen nur einen Player, der MPRIS spricht.",
+  "if_a_tool_is_missing_b65f53": {
+    "message": "Fehlt ein Werkzeug, erscheint die Bedienung einfach nicht. Die Liste umfasst <0/>, <1/> (Popup und Seite Sound), <2/>, <3/>, <4/>, <5/>, <6/> und <7/>. Musik und Video brauchen nur einen Player, der MPRIS spricht. Night Light braucht kein Werkzeug: Auf einem Compositor, der Programme die Farben der Bildschirme setzen lässt (wlr-gamma-control), darunter Softcore, tönt die Shell sie selbst, über die Seite Displays. Solange ein anderes Nachtlicht-Programm wie wlsunset oder gammastep läuft, überlässt die Shell ihm die Bildschirme.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -10215,6 +10215,10 @@
     "message": "Bewegung",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "cursors_f4d2f9": {
+    "message": "Mauszeiger",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "shadows_and_blur_067828": {
     "message": "Schatten und Weichzeichner",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10323,6 +10327,10 @@
     "message": "Die Seite Displays von Rivet Shell und ihre Fenster-Look-Einstellungen schreiben diese Zeilen und die des Looks (<0/>, <1/>, <2/> und so weiter) in <3/> neben der Einstellungsdatei. Die Einstellungsdatei bindet sie mit einer Zeile am Ende ein: <4/>. Was du danach schreibst, gewinnt weiterhin.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_shell_x27_s_displays_b56305": {
+    "message": "Die Seite Displays von Rivet Shell, mit drei angeordneten Bildschirmen und Auflösung, Bildwiederholrate, Skalierung und Drehung des ersten",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_border_is_one_color_d05470": {
     "message": "Ein Rahmen ist eine Farbe oder ein Verlauf. Gib ihm eine zweite Farbe als Ziel und die Richtung.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10335,12 +10343,24 @@
     "message": "Ist der Desktopstil Retro (<0/> in <1/>, das Settings von Rivet Shell schreibt), werden Fenster wie bei den Retro-Apps gezeichnet: Tintenkontur um den Rahmen, ein harter Schatten nach unten rechts statt des weichen und Retro-Ecken, sofern <2/> keine anderen nennt. <3/> lässt die Kontur weg und behält den Rest.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "gives_the_focused_window_a_38d49c": {
+    "message": "gibt dem fokussierten Fenster einen <0/> Rand (die Voreinstellung), einen <1/>, einen <2/> Verlauf, der langsam um es herumläuft, ein <3/> oder eine <4/> Linie, und <5/> macht dasselbe für die anderen. Ein Verlauf ohne zweite Farbe macht sich eine aus dem Akzent. <6/> schickt ein Licht einmal um den Rand eines Fensters, wenn es den Fokus bekommt, und <7/> lässt es weiterlaufen.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "windows_fade_in_a_little_efbb8b": {
     "message": "Fenster erscheinen etwas klein und wachsen an ihren Platz und verschwinden ebenso. Ein Fenster, das Spalte, Breite oder Höhe wechselt, gleitet und wächst an den neuen Platz, die Nachbarn weichen. Der Streifen und die Arbeitsbereiche gleiten ebenfalls.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "makes_all_of_it_faster_df7b33": {
     "message": "macht alles schneller oder langsamer (2 ist doppelt so schnell). <0/> setzt alles sofort an seinen Platz.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_trade_the_fade_for_e4c40e": {
+    "message": ", <0/> und <1/> tauschen das Einblenden gegen <2/> (das Fenster zerfällt in Funken, die davontreiben), <3/> oder <4/>. <5/> lässt ein schwebendes Fenster, das du ziehst, sich hinter dem Zeiger biegen und wie Wackelpudding zur Ruhe kommen, und <6/> biegt es stärker. Jedes ist aus, bis es gesetzt ist (Fenster behalten das schnelle Einblenden), und alle bleiben still, solange <7/> aus ist oder der Desktop um weniger Bewegung bittet.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_draws_rivet_s_own_228947": {
+    "message": "Softcore zeichnet Rivets eigene Mauszeiger im Stil des Desktops, Modern, Retro oder Glass, in Apps, die es den Zeiger zeichnen lassen: GTK 4, Qt 6, Firefox, Chromium und die Rivet-Apps. Sie werden für die Skalierung jedes Bildschirms gezeichnet und bleiben so scharf. <0/> wählt einen anderen: <1/>, <2/>, <3/>, das Thema eines Plugins, den Namen eines Xcursor-Themas oder <4/> für das Xcursor-Thema des Desktops.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_window_changing_size_on_585216": {

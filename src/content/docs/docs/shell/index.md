@@ -85,7 +85,7 @@ Settings, Appearance, Style picks Modern or Retro for the shell and every Rivet 
 
 ## What it needs
 
-If a tool is missing, that control simply does not show. The list includes `wpctl`, `pactl` (the Sound popup and page), `brightnessctl`, `nmcli`, `bluetoothctl`, `powerprofilesctl`, `gammastep`, `hyprsunset`, `wlsunset`, `loginctl`, and `systemctl`. Music and video need only a player that speaks MPRIS.
+If a tool is missing, that control simply does not show. The list includes `wpctl`, `pactl` (the Sound popup and page), `brightnessctl`, `nmcli`, `bluetoothctl`, `powerprofilesctl`, `loginctl`, and `systemctl`. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens' colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.
 
 ## Plugins
 
