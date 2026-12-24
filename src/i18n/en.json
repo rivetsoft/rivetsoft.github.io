@@ -761,7 +761,7 @@
   },
   "what_it_does_ca032b": {
     "message": "What it does",
-    "description": "Shown on 24 pages."
+    "description": "Shown on 25 pages."
   },
   "a_meeting_s_details_in_f97cf1": {
     "message": "A meeting's details in Rivet Calendar: a Join Google Meet button, its dial-in number, Going? with Yes, Maybe and No, and the guests and their answers",
@@ -1019,6 +1019,34 @@
     "message": "Rivet Color with a picked color, its shades and harmonies",
     "description": "Shown on /color/, /docs/color/."
   },
+  "rivet_color_s_loupe_in_da3ea5": {
+    "message": "Rivet Color's loupe in Modern, Retro, Glass and Aged Beige, over the same stripes",
+    "description": "Shown on /color/."
+  },
+  "a_loupe_for_every_style_244cb0": {
+    "message": "A loupe for every style.",
+    "description": "Shown on /color/."
+  },
+  "it_dresses_like_the_rest_7be657": {
+    "message": "It dresses like the rest of your desktop.",
+    "description": "Shown on /color/."
+  },
+  "modern_a_rounded_square_with_bf815e": {
+    "message": "Modern: a rounded square with a soft shadow",
+    "description": "Shown on /color/."
+  },
+  "retro_a_hard_shadow_and_2f9bd1": {
+    "message": "Retro: a hard shadow and pixel letters",
+    "description": "Shown on /color/."
+  },
+  "glass_a_round_lens_with_9e2b2a": {
+    "message": "Glass: a round lens with a frosted rim",
+    "description": "Shown on /color/."
+  },
+  "aged_beige_raised_bevels_and_c09b89": {
+    "message": "Aged Beige: raised bevels and a band from deep blue to teal",
+    "description": "Shown on /color/."
+  },
   "pick_it_copy_it_keep_6f06a9": {
     "message": "Pick it, copy it, keep it.",
     "description": "Shown on /color/."
@@ -1079,8 +1107,8 @@
     "message": "rivet-cursors list in Rivet Terminal: Rivet Modern, Retro and Glass, not installed yet",
     "description": "Shown on /cursors/."
   },
-  "installs_rivet_modern_retro_and_83d5ec": {
-    "message": "Installs Rivet Modern, Retro and Glass in your home folder, or for everyone with --system.",
+  "installs_rivet_modern_retro_and_52dd50": {
+    "message": "Installs Rivet Modern, Retro and Glass in your home folder, and Rivet Beige when you name it, or for everyone with --system.",
     "description": "Shown on /cursors/."
   },
   "each_is_an_xcursor_theme_4bb9a4": {
@@ -1163,13 +1191,13 @@
     "message": "Print",
     "description": "Shown on /docs/reader/, /reader/."
   },
+  "title_bars_d91b5c": {
+    "message": "Title bars",
+    "description": "Shown on /docs/softcore/layout/, /shell/."
+  },
   "displays_98d152": {
     "message": "Displays",
     "description": "Shown on /docs/softcore/settings/, /docs/softcore/tools/, /shell/."
-  },
-  "launcher_2aeb56": {
-    "message": "Launcher",
-    "description": "Shown on /docs/softcore/tools/, /shell/."
   },
   "rivet_terminal_with_three_panes_409b85": {
     "message": "Rivet Terminal with three panes",
@@ -1241,6 +1269,30 @@
   },
   "full_find_and_replace_in_3fb8d3": {
     "message": "Full find and replace, in the file or across the folder",
+    "description": "Shown on /edit/."
+  },
+  "rivet_edit_with_main_rs_7f45c1": {
+    "message": "Rivet Edit with main.rs open and a terminal panel under it, running cargo test and git status",
+    "description": "Shown on /edit/."
+  },
+  "a_terminal_under_your_code_4525d6": {
+    "message": "A terminal under your code.",
+    "description": "Shown on /edit/."
+  },
+  "run_the_tests_without_leaving_c3e68d": {
+    "message": "Run the tests without leaving the file.",
+    "description": "Shown on /edit/."
+  },
+  "ctrl_shows_and_hides_it_5fcecc": {
+    "message": "Ctrl+` shows and hides it, Ctrl+Shift+` opens another",
+    "description": "Shown on /edit/."
+  },
+  "each_one_starts_in_the_fa8e6f": {
+    "message": "Each one starts in the folder you have open",
+    "description": "Shown on /edit/."
+  },
+  "in_your_editor_s_font_fd7ae9": {
+    "message": "In your editor's font and colors, on the same terminal as Rivet Terminal",
     "description": "Shown on /edit/."
   },
   "rivet_edit_in_the_light_cf3b25": {
@@ -1395,8 +1447,8 @@
     "message": "Places, drives, SMB shares, or a folder tree in the sidebar",
     "description": "Shown on /files/."
   },
-  "the_peek_panel_showing_highlighted_a5291f": {
-    "message": "The Peek panel showing highlighted Rust code",
+  "the_peek_panel_showing_a_f4e407": {
+    "message": "The Peek panel showing a PDF's first page, with Open with Rivet Reader and the file's details",
     "description": "Shown on /files/."
   },
   "peek_before_you_open_a9cb28": {
@@ -1407,8 +1459,8 @@
     "message": "A side panel that shows what is in the file.",
     "description": "Shown on /files/."
   },
-  "images_video_playback_code_and_207a87": {
-    "message": "Images, video playback, code and file details",
+  "images_video_playback_pdfs_code_795ea8": {
+    "message": "Images, video playback, PDFs, code and file details",
     "description": "Shown on /files/."
   },
   "syntax_highlighting_in_the_theme_fda707": {
@@ -1611,8 +1663,8 @@
     "message": "of memory with those 100,000 files listed",
     "description": "Shown on /files/."
   },
-  "9_6_mb_ad1ff2": {
-    "message": "9.6 MB",
+  "11_mb_8c7f02": {
+    "message": "11 MB",
     "description": "Shown on /files/."
   },
   "for_the_whole_appimage_221e1c": {
@@ -1635,12 +1687,12 @@
     "message": "Rivet, the mascot, pops up out of an open folder among its papers.",
     "description": "Shown on /files/."
   },
-  "this_computer_on_one_side_c842b7": {
-    "message": "This computer on one side, the server on the other, and a transfer queue underneath. SFTP today; FTP and FTPS aren't built yet.",
+  "this_computer_on_one_side_758dee": {
+    "message": "This computer on one side, the server on the other, and a transfer queue underneath. SFTP, FTP and FTPS.",
     "description": "Shown on /ftp/."
   },
-  "this_computer_on_one_side_26866a": {
-    "message": "This computer on one side, the server on the other, and a transfer queue underneath. SFTP today; FTP and FTPS aren't built yet. Saved connections work from the terminal too.",
+  "this_computer_on_one_side_36f39f": {
+    "message": "This computer on one side, the server on the other, and a transfer queue underneath. SFTP, FTP and FTPS. Saved connections work from the terminal too.",
     "description": "Shown on /ftp/."
   },
   "rivet_ftp_in_the_pink_bf71d3": {
@@ -1673,6 +1725,30 @@
   },
   "one_plain_text_file_passwords_d397f4": {
     "message": "One plain text file. Passwords go in the desktop keyring, never the file",
+    "description": "Shown on /ftp/."
+  },
+  "rivet_ftp_connected_to_a_9a94fc": {
+    "message": "Rivet FTP connected to a mirror over FTPS, with its folders and files in the server pane",
+    "description": "Shown on /ftp/."
+  },
+  "for_the_servers_still_living_3f0f45": {
+    "message": "For the servers still living in 1999.",
+    "description": "Shown on /ftp/."
+  },
+  "ftp_and_ftps_with_the_160df7": {
+    "message": "FTP and FTPS, with the same two panes, queue and saved connections as SFTP.",
+    "description": "Shown on /ftp/."
+  },
+  "ftps_explicit_or_implicit_ftp_d6d155": {
+    "message": "FTPS explicit or implicit, FTP passive or active",
+    "description": "Shown on /ftp/."
+  },
+  "asks_before_trusting_a_certificate_c705ea": {
+    "message": "Asks before trusting a certificate no authority vouches for, and warns if it changes",
+    "description": "Shown on /ftp/."
+  },
+  "retry_picks_up_a_stopped_abe971": {
+    "message": "Retry picks up a stopped file where it left off",
     "description": "Shown on /ftp/."
   },
   "transfers_that_ask_first_21e670": {
@@ -1763,20 +1839,12 @@
     "message": "It is an alpha. These are on the list, and not in the app yet.",
     "description": "Shown on /ftp/."
   },
-  "ftp_and_ftps_4bbcb1": {
-    "message": "FTP and FTPS",
-    "description": "Shown on /ftp/."
-  },
-  "the_addresses_can_be_saved_9702c9": {
-    "message": "The addresses can be saved. Opening them is not built yet.",
-    "description": "Shown on /ftp/."
-  },
   "pause_and_resume_b81d90": {
     "message": "Pause and resume",
     "description": "Shown on /ftp/."
   },
-  "and_a_bandwidth_limit_3bc0a3": {
-    "message": "And a bandwidth limit.",
+  "a_transfer_can_t_be_7f4dd4": {
+    "message": "A transfer can't be paused yet. On FTP and FTPS, Retry picks up a stopped file.",
     "description": "Shown on /ftp/."
   },
   "several_transfers_at_once_dec689": {
@@ -2796,6 +2864,34 @@
     "message": "Sits still when you do: no CPU or GPU while nothing on screen changes",
     "description": "Shown on /shell/."
   },
+  "the_panel_widgets_and_dock_960288": {
+    "message": "The panel, widgets and dock in Aged Beige: square raised buttons, the clock and tray in sunken wells",
+    "description": "Shown on /shell/."
+  },
+  "beige_is_back_f3965a": {
+    "message": "Beige is back.",
+    "description": "Shown on /shell/."
+  },
+  "aged_beige_a_fourth_style_b76006": {
+    "message": "Aged Beige, a fourth style beside Modern, Retro and Glass, is a nod to late-90s desktops.",
+    "description": "Shown on /shell/."
+  },
+  "the_panel_turns_into_a_0fb58b": {
+    "message": "The panel turns into a taskbar, with square buttons that press in",
+    "description": "Shown on /shell/."
+  },
+  "the_tray_and_clock_sit_f20542": {
+    "message": "The tray and clock sit in sunken wells",
+    "description": "Shown on /shell/."
+  },
+  "title_bars_fade_from_deep_9650f5": {
+    "message": "Title bars fade from deep blue to teal",
+    "description": "Shown on /shell/."
+  },
+  "a_dark_version_in_charcoal_1959bb": {
+    "message": "A dark version in charcoal, with a soft gloss and an orange accent",
+    "description": "Shown on /shell/."
+  },
   "settings_for_all_of_it_c1bb57": {
     "message": "Settings for all of it.",
     "description": "Shown on /shell/."
@@ -2836,8 +2932,8 @@
     "message": "Widgets",
     "description": "Shown on /shell/."
   },
-  "rivet_shell_settings_launcher_page_693545": {
-    "message": "Rivet Shell settings, Launcher page, with a preview of the layout, apps as a grid or a list, where it opens and its size",
+  "rivet_shell_settings_appearance_page_261531": {
+    "message": "Rivet Shell settings, Appearance page, Title bars: a preview, the button look, side and buttons, the title, the height, the app icon and other windows",
     "description": "Shown on /shell/."
   },
   "rivet_shell_s_displays_page_741d02": {

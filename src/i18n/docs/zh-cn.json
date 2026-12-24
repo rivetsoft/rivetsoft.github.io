@@ -2343,6 +2343,14 @@
     "message": "淡蓝色上叠一层半透明白色，浅色描边，宽而柔和的阴影",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_beige_fc5a4d": {
+    "message": "Rivet Beige",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_warm_white_with_a_f21a77": {
+    "message": "暖白色，配一条朴素的黑线，没有阴影，任何尺寸都清晰，等待时显示沙漏",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "each_theme_is_an_xcursor_e9d22a": {
     "message": "每个主题都在一个文件夹里同时包含 Xcursor 主题和 hyprcursor 主题。安装好的主题无法跟随桌面的强调色，所以 Retro 的阴影和忙碌圆环是橙色的，除非 <0/> 指定了别的颜色。<1/> 会不生成 hyprcursor 主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4815,6 +4823,10 @@
     "message": "权限",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "ftp_and_ftps_4bbcb1": {
+    "message": "FTP 和 FTPS",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "ssh_keys_e91a64": {
     "message": "SSH 密钥",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4839,16 +4851,16 @@
     "message": "接下来的计划",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_ftp_is_a_dual_96351d": {
-    "message": "Rivet FTP 是一个带传输队列的双栏 SFTP 客户端。保存的连接也可以给 <0/> 用。FTP 和 FTPS 还没做。",
+  "rivet_ftp_is_a_dual_d0e4cf": {
+    "message": "Rivet FTP 是一款带传输队列的双窗格 SFTP、FTP 和 FTPS 客户端。保存的 SFTP 连接也可以用于 <0/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_ftp_connected_in_the_ca0568": {
     "message": "已连接的 Rivet FTP，粉色配色",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_quick_connect_bar_takes_0b647e": {
-    "message": "快速连接栏接受 <0/> 或 <1/>。只写 <2/> 表示 SFTP。要保留连接，用 New Connection（Ctrl+Shift+K）；它会出现在侧边栏，连接在那里按可折叠的分组排列。",
+  "the_quick_connect_bar_takes_d8594b": {
+    "message": "快速连接栏接受 <0/>、<1/>、<2/> 或 <3/>。只写 <4/> 表示 SFTP。想保存一个连接，用 New Connection（Ctrl+Shift+K）；它会出现在侧边栏里，连接在那里按可折叠的分组排列。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_new_connection_window_c1b080": {
@@ -4881,6 +4893,38 @@
   },
   "info_for_a_file_on_686564": {
     "message": "服务器上某个文件的信息",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftp_and_ftps_have_the_a06065": {
+    "message": "FTP 和 FTPS 与 SFTP 一样，有两个窗格、传输队列和保存的连接。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_ftp_connected_to_a_0819ec": {
+    "message": "Rivet FTP 通过 FTPS 连接到一台服务器",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftps_is_explicit_usually_port_b33da4": {
+    "message": "<0>FTPS</0> 分为显式（<1/>，通常是 21 端口）和隐式（一开始就用 TLS，通常是 990 端口）。服务器的证书会与你系统信任的证书比对；如果服务器有自己的证书机构，就在 <2/> 里写上那个机构的文件。当证书没有任何机构担保时，Rivet FTP 会在第一次信任前显示它的指纹并询问你，之后证书若有变化也会提醒你。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftp_sends_your_password_and_24c1e5": {
+    "message": "<0>FTP</0> 会以未加密的方式发送你的密码和文件。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "passive_mode_by_default_active_c1e460": {
+    "message": "默认使用 <0>Passive</0> 模式；需要的服务器可以用 <1>Active</1>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "files_are_copied_in_binary_2f7b8b": {
+    "message": "文件以二进制方式复制，服务器允许时会保留日期。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "retry_on_a_file_that_91087a": {
+    "message": "对传到一半中断的文件按 <0>Retry</0>，会从停下的地方继续。文件夹则从头开始。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_login_with_no_user_fb027e": {
+    "message": "不填用户名的登录即为匿名登录。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "sftp_goes_through_the_system_c8c30e": {
@@ -5115,8 +5159,8 @@
     "message": "从 <0/> 文件夹运行的构建版本不会添加启动器条目。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "opening_ftp_and_ftps_pause_a6d99b": {
-    "message": "打开 FTP 和 FTPS、暂停和继续、同时进行多个传输、文件夹同步、断线后重连，以及在窗格里使用 Rivet 的图标和紧凑视图。清单见 <0>docs/rivet-ftp-parity.md</0>。",
+  "pause_and_resume_more_than_69aa91": {
+    "message": "暂停和继续、同时进行多个传输、文件夹同步、断线后重连，以及窗格里的 Rivet 图标和紧凑视图。清单在 <0>docs/rivet-ftp-parity.md</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_rivetsoft_670716": {
@@ -5611,8 +5655,8 @@
     "message": "会把它设为桌面的图标主题。不加的话，就在桌面设置里选 Rivet Dynamic。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "each_choice_follows_the_desktop_1d6421": {
-    "message": "每个选项都跟随桌面的风格（Modern、Retro 或 Glass），直到你指定一个。",
+  "each_choice_follows_the_desktop_88931b": {
+    "message": "在你指定之前，每一项都跟随桌面的风格（Modern、Retro、Glass 或 Aged Beige）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "option_e31d97": {
@@ -5627,12 +5671,16 @@
     "message": "--shape",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "square_corners_0694e7": {
+    "message": "、<0/>、<1/>、<2/>、<3/>（方角）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "finish_420f10": {
     "message": "--finish",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_lit_edge_depth_and_4bad64": {
-    "message": "、<0/>、<1/>（亮边）、<2/>（立体感和柔和阴影）、<3/>（墨线轮廓和硬阴影）",
+  "a_lit_edge_depth_and_590731": {
+    "message": "、<0/>、<1/>（亮边）、<2/>（立体感和柔和阴影）、<3/>（墨线轮廓和硬阴影）、<4/>（上边和左边亮，下边和右边暗）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "strength_d7fe8b": {
@@ -7919,8 +7967,8 @@
     "message": "Appearance 页面上的动态图标会把你应用的图标放到统一的底板上，文件夹、回收站和文件类型也画得配套，全部用你的颜色。它们会成为 GTK、Qt 和 Rivet 应用的图标主题，壁纸、强调色或风格一变就重新绘制。选择底板的形状、质感和颜色，应用怎么画、文件夹长什么样；你没选之前，每一项都跟随风格。在其他桌面上，<0>Rivet Icons</0> 会画出同一套主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_appearance_style_picks_modern_78f539": {
-    "message": "设置里 Appearance 的 Style 为 Shell 和每个 Rivet 应用选择 Modern 或 Retro。Retro 绘制墨线轮廓和硬阴影，就像这个网站，并有 Calm 和 Loud 两档。这个选择保存在 <0/>（<1/>，Loud 时还有 <2/>），正在运行的应用会立刻跟上。每个应用也可以在自己的 Preferences 里保留自己的风格。同一页面 Light and motion 下设为 Spring 的弹出窗口有 Soft、Medium 和 Bouncy 三种，默认是 Medium。颜色见<3>桌面颜色</3>。",
+  "settings_appearance_style_picks_modern_81f909": {
+    "message": "Settings 的 Appearance 里，Style 为 Shell 和 Rivet 应用选择 Modern、Retro、Glass 或 Aged Beige。Retro 画墨线轮廓和硬阴影，就像本站这样，并有 Calm 和 Loud 两档。Glass 让桌面透过窗口显示出来，带模糊效果。Aged Beige 向 90 年代末的桌面致敬：暖米色的窗口、按下会凹进去的斜面按钮、凹陷的输入框，以及从深蓝渐变到青绿的标题栏，还有炭灰色的深色版。每种风格也会改变面板和程序坞的形状，而不只是颜色。这个选择保存在 <0/> 里（<1/>、<2/> 或 <3/>，Loud 则是 <4/>），正在运行的应用会立刻跟上。每个应用也可以在自己的 Preferences 里保留自己的风格。同一页 Light and motion 下设为 Spring 的弹出框有 Soft、Medium 和 Bouncy 三种，默认是 Medium。颜色见<5>桌面颜色</5>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "path_519e39": {
@@ -9551,10 +9599,6 @@
     "message": "浮动工作区",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "title_bars_d91b5c": {
-    "message": "标题栏",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "the_scratchpad_5a1c87": {
     "message": "暂存区",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10539,6 +10583,10 @@
     "message": "当桌面风格是 Retro 时（<1/> 里的 <0/>，由 Rivet Shell 的 Settings 写入），窗口会按 Retro 应用的方式绘制：边框外一圈墨线轮廓，用往右下方投的硬阴影代替柔和阴影，并使用 Retro 的圆角，除非 <2/> 另行指定。<3/> 去掉轮廓，其余保留。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "in_aged_beige_windows_have_b122e2": {
+    "message": "在 Aged Beige（<0/>）下，窗口是方角，获得焦点的窗口边框是其标题栏的蓝色（深色版中为橙色），其余窗口是米色。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_window_s_corners_are_a7a0f2": {
     "message": "在任何显示缩放下，窗口的四角都会按边框的弧度裁切，不会有方角露出边框外：标题栏、窗口内的子表面和菜单，以及应用自己画的阴影的四角都是如此。全屏窗口保持方角；以 HDR 或其他色彩空间显示的窗口目前也是方角。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10563,8 +10611,8 @@
     "message": "、<0/> 和 <1/> 把淡入淡出换成 <2/>（窗口碎成光点飘散）、<3/> 或 <4/>。<5/> 让你拖动的浮动窗口在指针后面弯曲，停下时像果冻一样回弹，<6/> 弯得更厉害。每一项在设置前都是关闭的（窗口保持快速淡入淡出），并且在 <7/> 关闭或桌面要求减少动效时都不会动。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_draws_rivet_s_own_228947": {
-    "message": "在允许它绘制指针的应用里（GTK 4、Qt 6、Firefox、Chromium 和 Rivet 应用），Softcore 会按桌面的风格（Modern、Retro 或 Glass）绘制 Rivet 自己的光标。光标按每块屏幕的缩放绘制，所以始终清晰。<0/> 可以换成别的：<1/>、<2/>、<3/>、插件的主题、Xcursor 主题的名称，或用 <4/> 使用桌面的 Xcursor 主题。",
+  "softcore_draws_rivet_s_own_9e0b70": {
+    "message": "Softcore 会按桌面的风格绘制 Rivet 自己的光标，Modern、Retro、Glass 或 Aged Beige（Rivet Beige），用在允许它绘制指针的应用里：GTK 4、Qt 6、Firefox、Chromium 和 Rivet 应用。光标按每个显示器的缩放绘制，所以始终清晰。<0/> 可以换一个：<1/>、<2/>、<3/>、<4/>、插件的主题、Xcursor 主题的名称，或用 <5/> 表示桌面的 Xcursor 主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_window_changing_size_on_585216": {
@@ -10821,6 +10869,10 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "launcher_2aeb56": {
+    "message": "启动器",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "wofi_363d88": {

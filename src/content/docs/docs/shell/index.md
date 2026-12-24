@@ -83,7 +83,7 @@ Dynamic icons, on the Appearance page, put your apps' icons on matching tiles, w
 
 ## Style
 
-Settings, Appearance, Style picks Modern or Retro for the shell and every Rivet app. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. The choice is kept in `~/.config/rivet/look` (`style=retro`, and `retro=loud` for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. Pop-ups set to Spring, under Light and motion on the same page, come in Soft, Medium or Bouncy; Medium is the default. [Desktop colors](/docs/colors/) covers the colors.
+Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the shell and the Rivet apps. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. Glass shows the desktop through the windows, blurred. Aged Beige is a nod to late-90s desktops: warm beige windows, beveled buttons that press in, sunken fields and title bars that fade from deep blue to teal, with a charcoal dark version. Each style shapes the panel and dock too, not only their colors. The choice is kept in `~/.config/rivet/look` (`style=retro`, `glass` or `beige`, and `retro=loud` for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. Pop-ups set to Spring, under Light and motion on the same page, come in Soft, Medium or Bouncy; Medium is the default. [Desktop colors](/docs/colors/) covers the colors.
 
 ## Files
 

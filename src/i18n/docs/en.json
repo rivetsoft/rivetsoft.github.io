@@ -2343,6 +2343,14 @@
     "message": "See-through white over a pale blue, with a light edge and a wide soft shadow",
     "description": "Shown on /docs/cursors/."
   },
+  "rivet_beige_fc5a4d": {
+    "message": "Rivet Beige",
+    "description": "Shown on /docs/cursors/."
+  },
+  "a_warm_white_with_a_f21a77": {
+    "message": "A warm white with a plain black line and no shadow, crisp at every size, and an hourglass while it waits",
+    "description": "Shown on /docs/cursors/."
+  },
   "each_theme_is_an_xcursor_e9d22a": {
     "message": "Each theme is an Xcursor theme and a hyprcursor theme in one folder. An installed theme can’t follow the desktop’s accent, so Retro’s shadow and the busy ring are orange unless <0/> names another color. <1/> leaves the hyprcursor theme out.",
     "description": "Shown on /docs/cursors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
@@ -4815,6 +4823,10 @@
     "message": "Permissions",
     "description": "Shown on /docs/ftp/."
   },
+  "ftp_and_ftps_4bbcb1": {
+    "message": "FTP and FTPS",
+    "description": "Shown on /docs/ftp/."
+  },
   "ssh_keys_e91a64": {
     "message": "SSH keys",
     "description": "Shown on /docs/ftp/."
@@ -4839,16 +4851,16 @@
     "message": "What is next",
     "description": "Shown on /docs/ftp/, /docs/notes/."
   },
-  "rivet_ftp_is_a_dual_96351d": {
-    "message": "Rivet FTP is a dual-pane SFTP client with a transfer queue. Saved connections are also there for <0/>. FTP and FTPS are not built.",
+  "rivet_ftp_is_a_dual_d0e4cf": {
+    "message": "Rivet FTP is a dual-pane SFTP, FTP and FTPS client with a transfer queue. Saved SFTP connections are also there for <0/>.",
     "description": "Shown on /docs/ftp/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_ftp_connected_in_the_ca0568": {
     "message": "Rivet FTP connected, in the pink scheme",
     "description": "Shown on /docs/ftp/."
   },
-  "the_quick_connect_bar_takes_0b647e": {
-    "message": "The quick-connect bar takes <0/> or <1/>. <2/> alone means SFTP. To keep a connection, use New Connection (Ctrl+Shift+K); it shows in the sidebar, where connections sit in groups that fold.",
+  "the_quick_connect_bar_takes_d8594b": {
+    "message": "The quick-connect bar takes <0/>, <1/>, <2/> or <3/>. <4/> alone means SFTP. To keep a connection, use New Connection (Ctrl+Shift+K); it shows in the sidebar, where connections sit in groups that fold.",
     "description": "Shown on /docs/ftp/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_new_connection_window_c1b080": {
@@ -4881,6 +4893,38 @@
   },
   "info_for_a_file_on_686564": {
     "message": "Info for a file on the server",
+    "description": "Shown on /docs/ftp/."
+  },
+  "ftp_and_ftps_have_the_a06065": {
+    "message": "FTP and FTPS have the same two panes, queue and saved connections as SFTP.",
+    "description": "Shown on /docs/ftp/."
+  },
+  "rivet_ftp_connected_to_a_0819ec": {
+    "message": "Rivet FTP connected to a server over FTPS",
+    "description": "Shown on /docs/ftp/."
+  },
+  "ftps_is_explicit_usually_port_b33da4": {
+    "message": "<0>FTPS</0> is explicit (<1/>, usually port 21) or implicit (TLS from the start, usually port 990). The server’s certificate is checked against the ones your system trusts; for a server with its own authority, name that authority’s file in <2/>. When no authority vouches for a certificate, Rivet FTP shows its fingerprint and asks before trusting it the first time, and warns you if it changes.",
+    "description": "Shown on /docs/ftp/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "ftp_sends_your_password_and_24c1e5": {
+    "message": "<0>FTP</0> sends your password and files unencrypted.",
+    "description": "Shown on /docs/ftp/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "passive_mode_by_default_active_c1e460": {
+    "message": "<0>Passive</0> mode by default; <1>Active</1> is there for servers that need it.",
+    "description": "Shown on /docs/ftp/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "files_are_copied_in_binary_2f7b8b": {
+    "message": "Files are copied in binary, and keep their dates when the server allows it.",
+    "description": "Shown on /docs/ftp/."
+  },
+  "retry_on_a_file_that_91087a": {
+    "message": "<0>Retry</0> on a file that stopped partway carries on from where it got to. Folders start over.",
+    "description": "Shown on /docs/ftp/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_login_with_no_user_fb027e": {
+    "message": "A login with no user name is anonymous.",
     "description": "Shown on /docs/ftp/."
   },
   "sftp_goes_through_the_system_c8c30e": {
@@ -5115,8 +5159,8 @@
     "message": "A build run from the <0/> folder doesn’t add a launcher entry.",
     "description": "Shown on /docs/ftp/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "opening_ftp_and_ftps_pause_a6d99b": {
-    "message": "Opening FTP and FTPS, pause and resume, more than one transfer at a time, folder sync, reconnecting after a drop, and Rivet’s icon and compact views inside the panes. The checklist is <0>docs/rivet-ftp-parity.md</0>.",
+  "pause_and_resume_more_than_69aa91": {
+    "message": "Pause and resume, more than one transfer at a time, folder sync, reconnecting after a drop, and Rivet’s icon and compact views inside the panes. The checklist is <0>docs/rivet-ftp-parity.md</0>.",
     "description": "Shown on /docs/ftp/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "install_rivetsoft_670716": {
@@ -5611,8 +5655,8 @@
     "message": "makes it the desktop’s icon theme. Without it, pick Rivet Dynamic in your desktop’s settings.",
     "description": "Shown on /docs/icons/."
   },
-  "each_choice_follows_the_desktop_1d6421": {
-    "message": "Each choice follows the desktop’s style (Modern, Retro or Glass) until you give one.",
+  "each_choice_follows_the_desktop_88931b": {
+    "message": "Each choice follows the desktop’s style (Modern, Retro, Glass or Aged Beige) until you give one.",
     "description": "Shown on /docs/icons/."
   },
   "option_e31d97": {
@@ -5627,12 +5671,16 @@
     "message": "--shape",
     "description": "Shown on /docs/icons/."
   },
+  "square_corners_0694e7": {
+    "message": ", <0/>, <1/>, <2/>, <3/> (square corners)",
+    "description": "Shown on /docs/icons/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "finish_420f10": {
     "message": "--finish",
     "description": "Shown on /docs/icons/."
   },
-  "a_lit_edge_depth_and_4bad64": {
-    "message": ", <0/>, <1/> (a lit edge), <2/> (depth and a soft shadow), <3/> (an ink outline and a hard shadow)",
+  "a_lit_edge_depth_and_590731": {
+    "message": ", <0/>, <1/> (a lit edge), <2/> (depth and a soft shadow), <3/> (an ink outline and a hard shadow), <4/> (light on the top and left, dark on the bottom and right)",
     "description": "Shown on /docs/icons/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "strength_d7fe8b": {
@@ -7919,8 +7967,8 @@
     "message": "Dynamic icons, on the Appearance page, put your apps’ icons on matching tiles, with folders, the trash and file types drawn to match, all in your colors. They become the icon theme for GTK, Qt and Rivet apps, and are drawn again when the wallpaper, accent or style changes. Pick the tile’s shape, finish and color, how apps are drawn and how folders look; each follows the style until you choose. On another desktop, <0>Rivet Icons</0> draws the same theme.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "settings_appearance_style_picks_modern_78f539": {
-    "message": "Settings, Appearance, Style picks Modern or Retro for the shell and every Rivet app. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. The choice is kept in <0/> (<1/>, and <2/> for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. Pop-ups set to Spring, under Light and motion on the same page, come in Soft, Medium or Bouncy; Medium is the default. <3>Desktop colors</3> covers the colors.",
+  "settings_appearance_style_picks_modern_81f909": {
+    "message": "Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the shell and the Rivet apps. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. Glass shows the desktop through the windows, blurred. Aged Beige is a nod to late-90s desktops: warm beige windows, beveled buttons that press in, sunken fields and title bars that fade from deep blue to teal, with a charcoal dark version. Each style shapes the panel and dock too, not only their colors. The choice is kept in <0/> (<1/>, <2/> or <3/>, and <4/> for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. Pop-ups set to Spring, under Light and motion on the same page, come in Soft, Medium or Bouncy; Medium is the default. <5>Desktop colors</5> covers the colors.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "path_519e39": {
@@ -9551,10 +9599,6 @@
     "message": "Floating workspaces",
     "description": "Shown on /docs/softcore/layout/."
   },
-  "title_bars_d91b5c": {
-    "message": "Title bars",
-    "description": "Shown on /docs/softcore/layout/."
-  },
   "the_scratchpad_5a1c87": {
     "message": "The scratchpad",
     "description": "Shown on /docs/softcore/layout/."
@@ -10539,6 +10583,10 @@
     "message": "When the desktop’s style is Retro (<0/> in <1/>, which Rivet Shell’s Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline around the border, a hard shadow down and to the right in place of the soft one, and Retro’s corners unless <2/> names another. <3/> leaves the outline off and keeps the rest.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "in_aged_beige_windows_have_b122e2": {
+    "message": "In Aged Beige (<0/>), windows have square corners, the focused one edged in its title bar’s blue (orange in the dark version) and the rest in beige.",
+    "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "a_window_s_corners_are_a7a0f2": {
     "message": "A window’s corners are cut to the curve of its border at any display scale, so no square corner shows past it: its title bar, its subsurfaces and menus inside it, and the corners of a shadow the app draws itself. Full-screen windows stay square, and so, for now, do windows shown in HDR or another color space.",
     "description": "Shown on /docs/softcore/settings/."
@@ -10563,8 +10611,8 @@
     "message": ", <0/> and <1/> trade the fade for <2/> (the window breaks into specks that drift off), <3/> or <4/>. <5/> makes a floating window you drag bend behind the pointer and settle like jelly, and <6/> bends it further. Each is off until set (windows keep the quick fade), and all of them stay still while <7/> is off or the desktop asks for less motion.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "softcore_draws_rivet_s_own_228947": {
-    "message": "Softcore draws Rivet’s own cursors in the desktop’s style, Modern, Retro or Glass, in apps that let it draw the pointer: GTK 4, Qt 6, Firefox, Chromium and the Rivet apps. They’re drawn for each display’s scale, so they stay sharp. <0/> picks another: <1/>, <2/>, <3/>, a plugin’s theme, an Xcursor theme’s name, or <4/> for the desktop’s Xcursor theme.",
+  "softcore_draws_rivet_s_own_9e0b70": {
+    "message": "Softcore draws Rivet’s own cursors in the desktop’s style, Modern, Retro, Glass or Aged Beige (Rivet Beige), in apps that let it draw the pointer: GTK 4, Qt 6, Firefox, Chromium and the Rivet apps. They’re drawn for each display’s scale, so they stay sharp. <0/> picks another: <1/>, <2/>, <3/>, <4/>, a plugin’s theme, an Xcursor theme’s name, or <5/> for the desktop’s Xcursor theme.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_window_changing_size_on_585216": {
@@ -10821,6 +10869,10 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
+    "description": "Shown on /docs/softcore/tools/."
+  },
+  "launcher_2aeb56": {
+    "message": "Launcher",
     "description": "Shown on /docs/softcore/tools/."
   },
   "wofi_363d88": {

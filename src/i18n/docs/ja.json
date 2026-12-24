@@ -2343,6 +2343,14 @@
     "message": "淡い青の上に透ける白、明るい縁、広くやわらかい影",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_beige_fc5a4d": {
+    "message": "Rivet Beige",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_warm_white_with_a_f21a77": {
+    "message": "温かみのある白に、影のない黒の線だけ。どのサイズでもくっきりで、待つ間は砂時計",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "each_theme_is_an_xcursor_e9d22a": {
     "message": "どのテーマも、1つのフォルダーにXcursorテーマとhyprcursorテーマが入っています。インストールしたテーマはデスクトップのアクセントに追従できないので、Retroの影と処理中のリングは、<0/>で別の色を指定しない限りオレンジです。<1/>はhyprcursorテーマを入れません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4815,6 +4823,10 @@
     "message": "権限",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "ftp_and_ftps_4bbcb1": {
+    "message": "FTPとFTPS",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "ssh_keys_e91a64": {
     "message": "SSH鍵",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4839,16 +4851,16 @@
     "message": "今後の予定",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_ftp_is_a_dual_96351d": {
-    "message": "Rivet FTPは転送キューのある2ペインのSFTPクライアントです。保存した接続は<0/>からも使えます。FTPとFTPSはまだできていません。",
+  "rivet_ftp_is_a_dual_d0e4cf": {
+    "message": "Rivet FTPは、転送キューつきの2ペインのSFTP、FTP、FTPSクライアントです。保存したSFTP接続は<0/>でも使えます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_ftp_connected_in_the_ca0568": {
     "message": "ピンクの配色で接続中のRivet FTP",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_quick_connect_bar_takes_0b647e": {
-    "message": "クイック接続バーには<0/>か<1/>を入力します。<2/>だけならSFTPです。接続を残すにはNew Connection（Ctrl+Shift+K）を使います。サイドバーに表示され、接続はたためるグループに並びます。",
+  "the_quick_connect_bar_takes_d8594b": {
+    "message": "クイック接続バーには<0/>、<1/>、<2/>、<3/>を入力できます。<4/>だけならSFTPです。接続を残すにはNew Connection（Ctrl+Shift+K）を使います。サイドバーに表示され、接続は折りたためるグループにまとまります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_new_connection_window_c1b080": {
@@ -4881,6 +4893,38 @@
   },
   "info_for_a_file_on_686564": {
     "message": "サーバー上のファイルの情報",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftp_and_ftps_have_the_a06065": {
+    "message": "FTPとFTPSにも、SFTPと同じ2つのペイン、キュー、保存した接続があります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_ftp_connected_to_a_0819ec": {
+    "message": "FTPSでサーバーに接続したRivet FTP",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftps_is_explicit_usually_port_b33da4": {
+    "message": "<0>FTPS</0>は明示的（<1/>、通常はポート21）か暗黙的（最初からTLS、通常はポート990）です。サーバーの証明書は、システムが信頼する証明書と照らし合わせます。独自の認証局を持つサーバーなら、その認証局のファイルを<2/>に指定します。どの認証局も保証しない証明書の場合、Rivet FTPは初回にフィンガープリントを表示して信頼するか確認し、変わったら警告します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftp_sends_your_password_and_24c1e5": {
+    "message": "<0>FTP</0>はパスワードもファイルも暗号化せずに送ります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "passive_mode_by_default_active_c1e460": {
+    "message": "デフォルトは<0>Passive</0>モード。必要なサーバー向けに<1>Active</1>もあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "files_are_copied_in_binary_2f7b8b": {
+    "message": "ファイルはバイナリでコピーし、サーバーが許せば日時も保ちます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "retry_on_a_file_that_91087a": {
+    "message": "途中で止まったファイルで<0>Retry</0>すると、止まったところから続けます。フォルダーは最初からやり直します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_login_with_no_user_fb027e": {
+    "message": "ユーザー名のないログインは匿名になります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "sftp_goes_through_the_system_c8c30e": {
@@ -5115,8 +5159,8 @@
     "message": "<0/>フォルダーから実行したビルドは、ランチャーに項目を追加しません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "opening_ftp_and_ftps_pause_a6d99b": {
-    "message": "FTPとFTPSを開く機能、一時停止と再開、複数の同時転送、フォルダー同期、切断後の再接続、ペイン内でのRivetのアイコン表示とコンパクト表示。チェックリストは<0>docs/rivet-ftp-parity.md</0>です。",
+  "pause_and_resume_more_than_69aa91": {
+    "message": "一時停止と再開、複数の同時転送、フォルダーの同期、切断後の再接続、ペイン内のRivetのアイコン表示とコンパクト表示。チェックリストは<0>docs/rivet-ftp-parity.md</0>です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_rivetsoft_670716": {
@@ -5611,8 +5655,8 @@
     "message": "で、それをデスクトップのアイコンテーマにします。使わない場合は、デスクトップの設定でRivet Dynamicを選んでください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "each_choice_follows_the_desktop_1d6421": {
-    "message": "どの選択肢も、指定するまではデスクトップのスタイル（Modern、Retro、Glass）に従います。",
+  "each_choice_follows_the_desktop_88931b": {
+    "message": "どの選択も、自分で選ぶまではデスクトップのスタイル（Modern、Retro、Glass、Aged Beige）に従います。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "option_e31d97": {
@@ -5627,12 +5671,16 @@
     "message": "--shape",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "square_corners_0694e7": {
+    "message": "、<0/>、<1/>、<2/>、<3/>（四角い角）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "finish_420f10": {
     "message": "--finish",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_lit_edge_depth_and_4bad64": {
-    "message": "、<0/>、<1/>（光る縁）、<2/>（奥行きとやわらかい影）、<3/>（インクの輪郭とくっきりした影）",
+  "a_lit_edge_depth_and_590731": {
+    "message": "、<0/>、<1/>（光る縁）、<2/>（奥行きとやわらかな影）、<3/>（インクの輪郭とくっきりした影）、<4/>（上と左が明るく、下と右が暗い）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "strength_d7fe8b": {
@@ -7919,8 +7967,8 @@
     "message": "AppearanceページのDynamic iconsは、アプリのアイコンをおそろいのタイルに載せ、フォルダー、ゴミ箱、ファイルの種類もそれに合わせて、すべてあなたの色で描きます。GTK、Qt、Rivetアプリのアイコンテーマになり、壁紙、アクセント、スタイルが変わると描き直されます。タイルの形、仕上げ、色、アプリの描き方、フォルダーの見た目を選べ、選ぶまではどれもスタイルに従います。ほかのデスクトップでは、<0>Rivet Icons</0>が同じテーマを描きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_appearance_style_picks_modern_78f539": {
-    "message": "設定のAppearance、Styleで、シェルとすべてのRivetアプリのModernかRetroを選びます。Retroはこのサイトと同じくインクの輪郭とくっきりした影で描き、CalmとLoudがあります。選択は<0/>（<1/>、Loudなら<2/>）に保存され、起動中のアプリもすぐに従います。各アプリはPreferencesで独自のスタイルを保てます。同じページのLight and motionでSpringに設定したポップアップは、Soft、Medium、Bouncyから選べ、デフォルトはMediumです。色については<3>デスクトップの色</3>を参照してください。",
+  "settings_appearance_style_picks_modern_81f909": {
+    "message": "設定のAppearanceのStyleで、シェルとRivetアプリのModern、Retro、Glass、Aged Beigeを選びます。Retroはこのサイトのようにインクの輪郭とくっきりした影を描き、CalmとLoudがあります。Glassはウィンドウ越しにデスクトップをぼかして見せます。Aged Beigeは90年代後半のデスクトップへのオマージュです：温かみのあるベージュのウィンドウ、押すとへこむベベルのボタン、くぼんだ入力欄、濃い青からティールへのタイトルバー、そしてチャコールのダーク版。どのスタイルも色だけでなく、パネルとドックの形も変えます。選択は<0/>に保存され（<1/>、<2/>、<3/>、Loudなら<4/>）、実行中のアプリもすぐに従います。アプリごとに、その設定で独自のスタイルを保つこともできます。同じページのLight and motionでポップアップをSpringにすると、Soft、Medium、Bouncyを選べます。デフォルトはMediumです。色については<5>デスクトップの色</5>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "path_519e39": {
@@ -9551,10 +9599,6 @@
     "message": "フローティングワークスペース",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "title_bars_d91b5c": {
-    "message": "タイトルバー",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "the_scratchpad_5a1c87": {
     "message": "スクラッチパッド",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10539,6 +10583,10 @@
     "message": "デスクトップのスタイルがRetroのとき（Rivet ShellのSettingsが書き込む<1/>の<0/>）、ウィンドウはRetroのアプリと同じように描かれます：枠線の周りにインクの輪郭、ソフトな影の代わりに右下へのくっきりした影、そして<2/>で別の指定がなければRetroの角です。<3/>で輪郭だけを外し、残りはそのままにします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "in_aged_beige_windows_have_b122e2": {
+    "message": "Aged Beige（<0/>）では、ウィンドウの角は四角く、フォーカスしたウィンドウはタイトルバーの青（ダーク版ではオレンジ）で、ほかはベージュで縁取られます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_window_s_corners_are_a7a0f2": {
     "message": "ウィンドウの角は、どの表示倍率でも枠線のカーブに合わせて切り取られるので、四角い角がはみ出すことはありません：タイトルバー、その中のサブサーフェスやメニュー、アプリが自分で描く影の角も同じです。全画面のウィンドウは四角いままで、今のところHDRやほかの色空間で表示されるウィンドウも四角いままです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10563,8 +10611,8 @@
     "message": "、<0/>、<1/>で、フェードを<2/>（ウィンドウが細かい粒になって漂い去る）、<3/>、<4/>に変えられます。<5/>はドラッグ中のフローティングウィンドウをポインタの後ろで少し曲げ、離すとゼリーのように落ち着かせ、<6/>はもっと曲げます。どれも設定するまではオフ（ウィンドウは素早いフェードのまま）で、<7/>がオフのときやデスクトップが動きを減らすよう求めているときは、どれも動きません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_draws_rivet_s_own_228947": {
-    "message": "Softcoreは、ポインタの描画を任せてくれるアプリ（GTK 4、Qt 6、Firefox、Chromium、Rivetのアプリ）で、デスクトップのスタイル（Modern、Retro、Glass）に合わせたRivet独自のカーソルを描きます。画面ごとのスケールで描くので、くっきりしたままです。<0/>で別のものを選べます：<1/>、<2/>、<3/>、プラグインのテーマ、Xcursorテーマの名前、またはデスクトップのXcursorテーマを使う<4/>。",
+  "softcore_draws_rivet_s_own_9e0b70": {
+    "message": "Softcoreは、ポインターを描かせてくれるアプリ（GTK 4、Qt 6、Firefox、Chromium、Rivetアプリ）で、Rivet独自のカーソルをデスクトップのスタイル（Modern、Retro、Glass、Aged Beige（Rivet Beige））で描きます。ディスプレイごとのスケールで描くので、くっきりしたままです。<0/>で別のものを選べます：<1/>、<2/>、<3/>、<4/>、プラグインのテーマ、Xcursorテーマの名前、またはデスクトップのXcursorテーマを使う<5/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_window_changing_size_on_585216": {
@@ -10821,6 +10869,10 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "launcher_2aeb56": {
+    "message": "ランチャー",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "wofi_363d88": {
