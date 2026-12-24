@@ -7751,8 +7751,8 @@
     "message": "シェルが止まったときに何がまずかったか",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_a_tool_is_missing_25a11b": {
-    "message": "ツールがなければ、その操作は表示されないだけです。一覧には<0/>、<1/>（Soundのポップアップとページ）、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>があります。音楽と動画には、MPRISに対応したプレーヤーさえあれば十分です。",
+  "if_a_tool_is_missing_b65f53": {
+    "message": "ツールがなければ、その操作は表示されないだけです。一覧には<0/>、<1/>（Soundのポップアップとページ）、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>があります。音楽と動画には、MPRISに対応したプレーヤーさえあれば十分です。Night Lightにツールは要りません。プログラムが画面の色を設定できるコンポジター（wlr-gamma-control、Softcoreもその一つ）では、シェルがDisplaysページから自分で画面に色をつけます。wlsunsetやgammastepなど別の夜間モードのプログラムが動いている間は、シェルは画面をそちらに任せます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -10215,6 +10215,10 @@
     "message": "動き",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "cursors_f4d2f9": {
+    "message": "カーソル",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "shadows_and_blur_067828": {
     "message": "影とぼかし",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10323,6 +10327,10 @@
     "message": "Rivet ShellのDisplaysページとウィンドウの見た目の設定は、これらの行と見た目の行（<0/>、<1/>、<2/>など）を、設定ファイルの隣の<3/>に書きます。設定ファイルは最後の1行、<4/>でそれを読み込みます。その行より後に自分で書いたものが優先されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_shell_x27_s_displays_b56305": {
+    "message": "Rivet ShellのDisplaysページ：3つの画面の配置と、1つ目の解像度、リフレッシュレート、スケール、回転",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_border_is_one_color_d05470": {
     "message": "枠線は単色か、グラデーションです。向かう先の2色目と、その向きを指定します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10335,12 +10343,24 @@
     "message": "デスクトップのスタイルがRetroのとき（Rivet ShellのSettingsが書き込む<1/>の<0/>）、ウィンドウはRetroのアプリと同じように描かれます：枠線の周りにインクの輪郭、ソフトな影の代わりに右下へのくっきりした影、そして<2/>で別の指定がなければRetroの角です。<3/>で輪郭だけを外し、残りはそのままにします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "gives_the_focused_window_a_38d49c": {
+    "message": "でフォーカス中のウィンドウの枠を<0/>（既定）、<1/>、周りをゆっくり回る<2/>グラデーション、<3/>、<4/>の線にでき、<5/>はほかのウィンドウに同じことをします。2つ目の色がないグラデーションはアクセントから作られます。<6/>はウィンドウがフォーカスを得たときに枠に沿って光を1回走らせ、<7/>は回り続けさせます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "windows_fade_in_a_little_efbb8b": {
     "message": "ウィンドウは少し小さい状態からフェードインして元の大きさになり、消えるときも同じようにフェードアウトします。列、幅、高さが変わるウィンドウは新しい場所へスライドしながら大きさを変え、隣のウィンドウもスライドして場所を空けます。帯とワークスペースもスライドします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "makes_all_of_it_faster_df7b33": {
     "message": "で、全体を速く・遅くします（2で2倍速）。<0/>なら、すべてが一瞬で所定の場所に収まります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_trade_the_fade_for_e4c40e": {
+    "message": "、<0/>、<1/>で、フェードを<2/>（ウィンドウが細かい粒になって漂い去る）、<3/>、<4/>に変えられます。<5/>はドラッグ中のフローティングウィンドウをポインタの後ろで少し曲げ、離すとゼリーのように落ち着かせ、<6/>はもっと曲げます。どれも設定するまではオフ（ウィンドウは素早いフェードのまま）で、<7/>がオフのときやデスクトップが動きを減らすよう求めているときは、どれも動きません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_draws_rivet_s_own_228947": {
+    "message": "Softcoreは、ポインタの描画を任せてくれるアプリ（GTK 4、Qt 6、Firefox、Chromium、Rivetのアプリ）で、デスクトップのスタイル（Modern、Retro、Glass）に合わせたRivet独自のカーソルを描きます。画面ごとのスケールで描くので、くっきりしたままです。<0/>で別のものを選べます：<1/>、<2/>、<3/>、プラグインのテーマ、Xcursorテーマの名前、またはデスクトップのXcursorテーマを使う<4/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_window_changing_size_on_585216": {

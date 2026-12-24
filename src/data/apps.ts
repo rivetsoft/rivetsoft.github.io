@@ -145,7 +145,7 @@ const listed: Omit<AppEntry, "line" | "summary">[] = [
     homeShots: [
       { file: "shell/launcher.jpg", alt: "The Rivet Shell launcher open over a sunset wallpaper, with the Rivet apps in a grid" },
       { file: "shell/quick-settings.jpg", alt: "Rivet Shell quick settings: volume, brightness, toggles, and what is playing" },
-      { file: "shell/settings-appearance.jpg", alt: "Rivet Shell settings, Appearance page, with style, accent, and color use" },
+      { file: "shell/settings-appearance.jpg", alt: "Rivet Shell settings, Appearance page, with the color preview, the style and the cursors" },
     ],
     name: "Rivet Shell",
     tagPrefixes: ["rivet-shell-v"],
