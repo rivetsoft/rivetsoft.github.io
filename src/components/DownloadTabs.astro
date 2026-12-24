@@ -20,7 +20,7 @@ const id = `get-${slug}`;
         <button type="button" role="tab" id={`${id}-tab-download`} aria-controls={`${id}-download`} aria-selected="true" data-tab="download">
           Download
         </button>
-        <button type="button" role="tab" id={`${id}-tab-arch`} aria-controls={`${id}-arch`} aria-selected="false" tabindex="-1" data-tab="arch">
+        <button type="button" role="tab" id={`${id}-tab-arch`} aria-controls={`${id}-arch`} aria-selected="false" tabindex="-1" data-tab="arch" class="not-bsd">
           Arch
         </button>
       </div>
@@ -54,7 +54,9 @@ const id = `get-${slug}`;
     try {
       saved = localStorage.getItem(KEY);
     } catch {}
-    const start = tabs.find((tab) => tab.dataset.tab === saved);
+    // Arch's tab is hidden on a BSD (src/components/BsdDownloads.astro), so it never opens there.
+    const bsd = document.documentElement.dataset.os === "bsd";
+    const start = bsd ? undefined : tabs.find((tab) => tab.dataset.tab === saved);
     if (start) show(start);
     tabs.forEach((tab, i) => {
       tab.addEventListener("click", () => {

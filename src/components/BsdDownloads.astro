@@ -1,0 +1,16 @@
+---
+// On FreeBSD (and GhostBSD), the page's downloads become the FreeBSD ones (src/data/bsd.js): html gets data-os="bsd",
+// which shows what is marked .bsd-only and hides what is marked .not-bsd, and links with a
+// data-bsd-href go there. Everywhere else, and without JavaScript, nothing changes.
+import bsd from "../data/bsd.js?raw";
+---
+
+<script is:inline set:html={`${bsd}
+try {
+  if (rivetIsFreeBSD(navigator.userAgent, navigator.platform)) {
+    document.documentElement.setAttribute("data-os", "bsd");
+    document.addEventListener("DOMContentLoaded", function () {
+      rivetSwapForBSD(document);
+    });
+  }
+} catch (e) {}`} />

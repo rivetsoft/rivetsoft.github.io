@@ -107,3 +107,9 @@
     --shadow-hard: #000;
   }
 }
+
+/* A BSD visitor's downloads (src/components/BsdDownloads.astro): shown only on a BSD, or hidden there. */
+:root:not([data-os="bsd"]) .bsd-only,
+:root[data-os="bsd"] .not-bsd {
+  display: none !important;
+}

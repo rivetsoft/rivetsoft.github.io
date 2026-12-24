@@ -5183,6 +5183,14 @@
     "message": "便携版",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "freebsd_b845fd": {
+    "message": "FreeBSD",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_app_by_hand_3e11cc": {
+    "message": "手动安装单个应用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "updating_ec6952": {
     "message": "更新",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5217,6 +5225,10 @@
   },
   "the_apps_are_rivet_shell_5babb8": {
     "message": "这些应用是 Rivet Shell、Softcore、Rivet Manager、Rivet Files、Rivet FTP、Rivet Notes、Rivet Edit、Rivet Terminal、Rivet Color、Rivet Snip、Rivet Vice、Rivet Calendar、Rivet Fetch、Rivet Icons、Rivet Cursors、Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter、rivetctl。每个版本的下载、校验和、说明，以及 GitHub 按其标签打包的源代码，都在<0>发布页面</0>上。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_its_steps_are_4689fd": {
+    "message": "在用 FreeBSD？步骤在 <0>FreeBSD</0> 一节。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "download_the_rivet_manager_appimage_1736b3": {
@@ -5335,8 +5347,28 @@
     "message": "它会安装 <0/> 命令。<1/> 会把它设为默认文件管理器。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "freebsd_alpha_most_rivet_apps_d91ff8": {
-    "message": "<0>FreeBSD（alpha）。</0>大多数 Rivet 应用还提供面向 x86_64 上 FreeBSD 15 的早期版本，已在 FreeBSD 15.2 和 GhostBSD 26.3 上测试；有些功能缺失或还很粗糙。Rivet Manager 和 rivetctl 也有 FreeBSD 版本，可以替你安装和更新其他应用。它们用 curl 下载，所以先运行 <1/>。要手动安装应用，从它的发布页下载以 -x86_64-freebsd.tar.gz 结尾的文件，解压后运行 <2/>；第一次安装 Rivet Manager 或 rivetctl 也是这样。Rivet Reader 需要 <3/>，Rivet Cinema 需要 <4/>。Rivet Files、Edit、Terminal、FTP 和 Reader 会在下一次发布时提供，Rivet Shell、Softcore 和 Rivet Greeter 目前还没有 FreeBSD 下载。",
+  "most_rivet_apps_also_have_7d3534": {
+    "message": "大多数 Rivet 应用也有适用于 x86_64 上 FreeBSD 15 的早期版本，已在 FreeBSD 15.2 和 GhostBSD 26.3 上测试；有些功能还缺失或比较粗糙。Rivet Manager 和 rivetctl 也有 FreeBSD 版，会替你安装和更新其他应用。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_downloads_with_curl_72ae68": {
+    "message": "Rivet Manager 用 curl 下载，所以先安装 curl。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_rivet_manager_s_freebsd_8c51f0": {
+    "message": "下载 Rivet Manager 的 FreeBSD 版，解压后运行其中的 <0/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_install_the_apps_from_c4e155": {
+    "message": "然后在 Rivet Manager 里安装应用。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_published_for_freebsd_yet_f1eb83": {
+    "message": "尚未发布 FreeBSD 版：Rivet Shell、Softcore、Rivet Greeter。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_reader_needs_and_rivet_02c37b": {
+    "message": "Rivet Reader 需要 <0/>，Rivet Cinema 需要 <1/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_checks_for_new_9f57a2": {

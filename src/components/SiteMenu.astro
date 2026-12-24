@@ -12,7 +12,7 @@ import { appCategories, apps, appBySlug, repoUrl, wordsFor } from "../data/apps"
 import { url } from "../paths";
 import { resources } from "../data/resources";
 import { mixtape } from "../data/mixtape";
-import { managerDownload } from "../data/releases";
+import { managerDownload, managerFreeBSD } from "../data/releases";
 import RivetsoftLogo from "./RivetsoftLogo.astro";
 import LanguagePicker from "./LanguagePicker.astro";
 
@@ -92,13 +92,17 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 const get = managerDownload
   ? { href: managerDownload.asset.url, download: managerDownload.asset.name }
   : { href: url("docs/getting-started/install/#get-started"), download: undefined };
+// On a BSD, its FreeBSD build, or the install page's FreeBSD steps (src/components/BsdDownloads.astro).
+const bsd = managerFreeBSD
+  ? { href: managerFreeBSD.asset.url, download: managerFreeBSD.asset.name }
+  : { href: url("docs/getting-started/install/#freebsd"), download: undefined };
 ---
 
 <div class="site-menu">
   <a class="brand" href={url()}>
     <RivetsoftLogo class="brand-logo" />
   </a>
-  <a class="get get-bar" href={get.href} download={get.download}>Download</a>
+  <a class="get get-bar" href={get.href} download={get.download} data-bsd-href={bsd.href} data-bsd-download={bsd.download}>Download</a>
   <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
     Menu
   </button>
@@ -369,7 +373,7 @@ const get = managerDownload
         </g>
       </svg>
     </button>
-    <a class="get get-nav" href={get.href} download={get.download}>Download</a>
+    <a class="get get-nav" href={get.href} download={get.download} data-bsd-href={bsd.href} data-bsd-download={bsd.download}>Download</a>
     </div>
   </nav>
 </div>

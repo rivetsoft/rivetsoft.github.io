@@ -1168,6 +1168,12 @@ p {
   vertical-align: middle;
 }
 
+/* The lines under the download for a visitor on a BSD: which build it is, or that there is none. */
+.release-bsd {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+}
+
 /* Badges are little stickers, like the site's cards: a flat color, an ink outline and a hard
    shadow, the same ink text in either theme. */
 .badge {

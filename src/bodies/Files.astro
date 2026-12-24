@@ -1,6 +1,7 @@
 ---
 import PageBand from "../components/PageBand.astro";
 import DownloadTabs from "../components/DownloadTabs.astro";
+import HeroDownload from "../components/HeroDownload.astro";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
@@ -117,7 +118,7 @@ const numbers = [
   <p class="band-page-lead">{app.line}</p>
   <p>{app.summary} Fill the window with every bar and panel, or keep a short toolbar and the files.</p>
   <div class="cta-actions">
-    <a class="btn btn-primary" href={release ? releasesLink("files") : "#download"}>Download →</a>
+    <HeroDownload slug="files" />
     <a class="btn btn-secondary" href={url("docs/files/")}>Docs</a>
     <a class="btn btn-secondary" href={`${repoUrl}/tree/main/apps/rivet-files`}>GitHub</a>
   </div>

@@ -1,5 +1,6 @@
 ---
 import Alternates from "./Alternates.astro";
+import BsdDownloads from "./BsdDownloads.astro";
 import { shareImage } from "../seo";
 
 interface Props {
@@ -21,6 +22,7 @@ const json = JSON.stringify({ "@context": "https://schema.org", "@graph": jsonLd
 
 <link rel="canonical" href={canonical.href} />
 <Alternates />
+<BsdDownloads />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:type" content={ogType} />

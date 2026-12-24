@@ -5183,6 +5183,14 @@
     "message": "Versão portátil",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "freebsd_b845fd": {
+    "message": "FreeBSD",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_app_by_hand_3e11cc": {
+    "message": "Um app à mão",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "updating_ec6952": {
     "message": "Atualização",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5217,6 +5225,10 @@
   },
   "the_apps_are_rivet_shell_5babb8": {
     "message": "Os apps são Rivet Shell, Softcore, Rivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter, rivetctl. Cada lançamento, com downloads, checksums, notas e o arquivo do código-fonte do GitHub na tag, está na <0>página de releases</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_its_steps_are_4689fd": {
+    "message": "Usa FreeBSD? Os passos estão em <0>FreeBSD</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "download_the_rivet_manager_appimage_1736b3": {
@@ -5335,8 +5347,28 @@
     "message": "Instala o comando <0/>. <1/> o torna o gerenciador de arquivos padrão.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "freebsd_alpha_most_rivet_apps_d91ff8": {
-    "message": "<0>FreeBSD (alfa).</0> A maioria dos apps do Rivet também tem um build inicial para FreeBSD 15 em x86_64, testado no FreeBSD 15.2 e no GhostBSD 26.3; algumas coisas faltam ou ainda estão cruas. O Rivet Manager e o rivetctl também têm builds para FreeBSD, e instalam e atualizam os outros para você. Eles baixam com curl, então rode <1/> antes. Para instalar um app à mão, baixe o arquivo que termina em -x86_64-freebsd.tar.gz na versão dele, descompacte e rode <2/>; é assim também que você pega o Rivet Manager ou o rivetctl da primeira vez. O Rivet Reader precisa de <3/>, e o Rivet Cinema de <4/>. Rivet Files, Edit, Terminal, FTP e Reader ganham o seu na próxima versão, e Rivet Shell, Softcore e Rivet Greeter ainda não têm download para FreeBSD.",
+  "most_rivet_apps_also_have_7d3534": {
+    "message": "A maioria dos apps Rivet também tem uma versão inicial para FreeBSD 15 em x86_64, testada no FreeBSD 15.2 e no GhostBSD 26.3; algumas coisas faltam ou estão cruas. O Rivet Manager e o rivetctl também têm versões para FreeBSD, e instalam e atualizam os outros para você.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_downloads_with_curl_72ae68": {
+    "message": "O Rivet Manager baixa com curl, então instale o curl primeiro.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_rivet_manager_s_freebsd_8c51f0": {
+    "message": "Baixe a versão do Rivet Manager para FreeBSD, descompacte e rode o <0/> dele.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_install_the_apps_from_c4e155": {
+    "message": "Depois instale os apps pelo Rivet Manager.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_published_for_freebsd_yet_f1eb83": {
+    "message": "Ainda não publicado para FreeBSD: Rivet Shell, Softcore, Rivet Greeter.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_reader_needs_and_rivet_02c37b": {
+    "message": "O Rivet Reader precisa de <0/>, e o Rivet Cinema de <1/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_checks_for_new_9f57a2": {

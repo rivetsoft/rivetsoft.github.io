@@ -289,17 +289,22 @@ export function assetByKind(release: AppRelease, kind: AssetKind): ReleaseAsset 
   return release.assets.find((asset) => asset.kind === kind && !isFreeBSD(asset.name));
 }
 
+/** The release's FreeBSD build, when it has one: what the download buttons use on a BSD. */
+export function freebsdAsset(release: AppRelease): ReleaseAsset | undefined {
+  return release.assets.find((asset) => asset.kind === "archive" && isFreeBSD(asset.name));
+}
+
 /**
  * The newest full release of an app that has a file of this kind, with that file: what the home page's
  * Download button links to. Pre-releases and edge builds are skipped, and so is a release without
  * the file, so the link always points at a file that exists.
  */
-export function newestFullAsset(releases: readonly AppRelease[], slug: string, kind: AssetKind): { release: AppRelease; asset: ReleaseAsset } | undefined {
+export function newestFullAsset(releases: readonly AppRelease[], slug: string, kind: AssetKind | "freebsd"): { release: AppRelease; asset: ReleaseAsset } | undefined {
   const newest = [...releases]
     .filter((release) => release.slug === slug && !release.prerelease && !isEdge(release.tag))
     .sort((a, b) => compareVersions(b.version, a.version) || Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
   for (const release of newest) {
-    const asset = assetByKind(release, kind);
+    const asset = kind === "freebsd" ? freebsdAsset(release) : assetByKind(release, kind);
     if (asset) return { release, asset };
   }
   return undefined;
