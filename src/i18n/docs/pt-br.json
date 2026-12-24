@@ -9731,8 +9731,8 @@
     "message": "O <1/> ou <2/> de uma <0>regra</0> decide para as janelas em que se aplica.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_bars_are_drawn_in_cf2edf": {
-    "message": "As barras são desenhadas no visual Rivet, com a borda em volta da barra e da janela juntas, então seguem as cores do desktop e o papel de parede como as bordas. Cada parte pode ter uma cor própria:",
+  "the_bars_are_drawn_in_74a20e": {
+    "message": "As barras são desenhadas no visual Rivet, com a borda envolvendo barra e janela juntas, então seguem as cores da área de trabalho e o papel de parede como as bordas. Cada estilo traz suas próprias barras (as caixas chanfradas do Retro, os círculos do Modern, a pílula translúcida do Glass, os botões quadrados do Aged Beige numa barra que vai do azul profundo ao verde-azulado), e a página Appearance do Rivet Shell, em Title bars, muda o visual dos botões, o lado e quais existem, o lugar do título, a altura e como ficam as barras das outras janelas, para o Softcore e os apps Rivet igualmente. Cada parte pode ter uma cor própria:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "setting_fb449f": {
@@ -9743,8 +9743,8 @@
     "message": "title_bar_height",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "how_tall_a_bar_is_b8effc": {
-    "message": "Altura da barra, de 16 a 64 pixels; 30 no começo.",
+  "how_tall_a_bar_is_9d5b98": {
+    "message": "A altura de uma barra, de 16 a 64 pixels. Vazio (o padrão): tão alta quanto as do visual Rivet.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "title_bar_active_b92972": {
@@ -9775,12 +9775,72 @@
     "message": "title_bar_buttons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "or_the_side_of_the_50fea4": {
-    "message": "ou <0/>: o lado da barra em que os botões ficam.",
+  "or_the_side_of_the_da6af5": {
+    "message": "ou <0/>: o lado da barra onde ficam os botões. <1/> (o padrão): onde o visual Rivet os coloca.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "programs_are_asked_to_leave_e4efc9": {
     "message": "Os programas são pedidos a não colocar as próprias barras de título, como antes, para a janela ter uma barra e não duas. Aos que desenham mesmo assim (muitos GTK) uma regra pode dar <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_writes_its_title_1036f4": {
+    "message": "O Rivet Shell grava as escolhas de Title bars no arquivo de visual da área de trabalho, <0/>, que o Softcore e os apps Rivet leem. Uma linha ausente segue o estilo:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "line_ea9676": {
+    "message": "Linha",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_look_18bcb7": {
+    "message": "bar_look",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "aged_beige_s_red_yellow_5854aa": {
+    "message": ", <0/>, <1/>, <2/> (o do Aged Beige), <3/> (pontos vermelho, amarelo e verde) ou <4/> (só os símbolos)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_side_cd8f28": {
+    "message": "bar_side",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_buttons_338afe": {
+    "message": "bar_buttons",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "any_of_and_with_commas_003360": {
+    "message": "Qualquer um de <0/>, <1/> e <2/>, separados por vírgulas, ou",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_title_99d108": {
+    "message": "bar_title",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_height_3d3178": {
+    "message": "bar_height",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_c4ff29": {
+    "message": ", <0/> ou",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_icon_44d78d": {
+    "message": "bar_icon",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_the_app_s_icon_b755d6": {
+    "message": "ou <0/>: o ícone do app na barra",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_unfocused_82036b": {
+    "message": "bar_unfocused",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_name_faded_and_the_b2999a": {
+    "message": "(o nome esmaecido e os botões em cinza), <0/> (os botões escondidos até o ponteiro passar por cima) ou",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_and_kde_apps_take_c80f6f": {
+    "message": "Os apps GTK e KDE adotam o lado dos botões e os botões escolhidos ali.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "puts_a_window_away_in_b22a16": {
