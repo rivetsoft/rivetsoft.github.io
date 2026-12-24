@@ -504,7 +504,7 @@ utilities/rivet-dev install color`,
     homePoints: [
       { icon: "lavalamp", text: "Tiles in your desktop's colors, drawn again when they change" },
       { icon: "floppy", text: "Folders, the trash and file types to match" },
-      { icon: "die", text: "Four shapes, five finishes, five ways to draw the apps" },
+      { icon: "die", text: "Four shapes, five finishes, apps in full color or tinted" },
     ],
     icon: "rivet-icons.svg",
     category: "media",

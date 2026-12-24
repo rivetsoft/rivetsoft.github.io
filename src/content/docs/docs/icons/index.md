@@ -27,7 +27,7 @@ Each choice follows the desktop's style (Modern, Retro or Glass) until you give 
 | `--finish` | `flat`, `shaded`, `rim` (a lit edge), `raised` (depth and a soft shadow), `ink` (an ink outline and a hard shadow) |
 | `--strength` | How strong the finish is, from 0 to 100 |
 | `--tiles` | `theme` (the accent), `logo` (each app's own color), `ring` (a quiet tile with a ring in the app's color) |
-| `--apps` | `color`, `tinted`, `themed`, `monochrome`, `glass` |
+| `--apps` | `color` (each app's own picture) or `tinted` (in two tones of the tile's color) |
 | `--folders` | `standard` (on the tile) or `color` |
 
 `--style`, `--accent RRGGBB`, `--dark` or `--light` draw it for a look other than the desktop's, and `--inherits` names the themes to take the rest from, such as `Papirus,Adwaita`. The choices are kept in `~/.config/rivet-icons/settings`.
