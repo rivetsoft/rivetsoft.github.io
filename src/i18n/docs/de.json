@@ -9687,8 +9687,8 @@
     "message": "Das <1/> oder <2/> einer <0>Regel</0> entscheidet für die passenden Fenster.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_bars_are_drawn_in_cf2edf": {
-    "message": "Die Leisten sind im Rivet-Look gezeichnet, mit dem Rahmen um Leiste und Fenster zusammen, sodass sie den Desktopfarben und dem Hintergrundbild folgen wie die Rahmen. Jeder Teil kann eine eigene Farbe bekommen:",
+  "the_bars_are_drawn_in_49e26a": {
+    "message": "Die Leisten werden im Rivet-Look gezeichnet, mit dem Rahmen um Leiste und Fenster zusammen, sodass sie den Farben des Desktops und dem Hintergrundbild folgen wie die Rahmen. Jeder Stil bringt eigene Leisten mit (die abgeschrägten Kästchen von Retro, die Kreise von Modern, die durchscheinende Pille von Glass), und Rivet Shells Seite Appearance ändert unter Title bars das Aussehen der Knöpfe, ihre Seite und welche es gibt, den Platz des Titels, die Höhe und wie die Leisten anderer Fenster aussehen, für Softcore und Rivets Apps gleichermaßen. Jeder Teil kann eine eigene Farbe bekommen:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "setting_fb449f": {
@@ -9699,8 +9699,8 @@
     "message": "title_bar_height",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "how_tall_a_bar_is_b8effc": {
-    "message": "Höhe einer Leiste, 16 bis 64 Pixel; anfangs 30.",
+  "how_tall_a_bar_is_9d5b98": {
+    "message": "Wie hoch eine Leiste ist, 16 bis 64 Pixel. Leer (Standard): so hoch wie die des Rivet-Looks.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "title_bar_active_b92972": {
@@ -9731,12 +9731,72 @@
     "message": "title_bar_buttons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "or_the_side_of_the_50fea4": {
-    "message": "oder <0/>: die Seite der Leiste, auf der die Knöpfe sitzen.",
+  "or_the_side_of_the_da6af5": {
+    "message": "oder <0/>: die Seite der Leiste, auf der die Knöpfe sitzen. <1/> (Standard): wo der Rivet-Look sie hinsetzt.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "programs_are_asked_to_leave_e4efc9": {
     "message": "Programme werden gebeten, ihre eigenen Titelleisten wegzulassen wie zuvor, damit ein Fenster eine Leiste hat, nicht zwei. Programmen, die trotzdem eine zeichnen (viele GTK-Programme), kann eine Regel <0/> geben.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_writes_its_title_1036f4": {
+    "message": "Rivet Shell schreibt die Auswahl unter Title bars in die Look-Datei des Desktops, <0/>, die Softcore und Rivets Apps lesen. Eine fehlende Zeile folgt dem Stil:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "line_ea9676": {
+    "message": "Zeile",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_look_18bcb7": {
+    "message": "bar_look",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "red_yellow_and_green_dots_6efb91": {
+    "message": ", <0/>, <1/>, <2/> (rote, gelbe und grüne Punkte) oder <3/> (nur die Symbole)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_side_cd8f28": {
+    "message": "bar_side",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_buttons_338afe": {
+    "message": "bar_buttons",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "any_of_and_with_commas_003360": {
+    "message": "Beliebige von <0/>, <1/> und <2/>, durch Kommas getrennt, oder",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_title_99d108": {
+    "message": "bar_title",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_height_3d3178": {
+    "message": "bar_height",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_c4ff29": {
+    "message": ", <0/> oder",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_icon_44d78d": {
+    "message": "bar_icon",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_the_app_s_icon_b755d6": {
+    "message": "oder <0/>: das Symbol der App auf der Leiste",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bar_unfocused_82036b": {
+    "message": "bar_unfocused",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_name_faded_and_the_b2999a": {
+    "message": "(der Name blasser und die Knöpfe grau), <0/> (die Knöpfe unsichtbar, bis der Zeiger darüberfährt) oder",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_and_kde_apps_take_c80f6f": {
+    "message": "GTK- und KDE-Apps übernehmen die dort gewählte Seite der Knöpfe und die Knöpfe.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "puts_a_window_away_in_b22a16": {

@@ -4697,7 +4697,7 @@
   },
   "or_175835": {
     "message": "or",
-    "description": "Shown on /docs/files/, /docs/softcore/rules/."
+    "description": "Shown on /docs/files/, /docs/softcore/layout/, /docs/softcore/rules/."
   },
   "search_quick_actions_f5f150": {
     "message": "Search, Quick Actions.",
@@ -5621,7 +5621,7 @@
   },
   "values_b1564f": {
     "message": "Values",
-    "description": "Shown on /docs/icons/."
+    "description": "Shown on /docs/icons/, /docs/softcore/layout/."
   },
   "shape_2cfa2a": {
     "message": "--shape",
@@ -9687,8 +9687,8 @@
     "message": "A <0>rule’s</0> <1/> or <2/> decides for the windows it fits.",
     "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_bars_are_drawn_in_cf2edf": {
-    "message": "The bars are drawn in the Rivet look, with the border around bar and window together, so they follow the desktop’s colors and the wallpaper as the borders do. Each part can be given a color of its own:",
+  "the_bars_are_drawn_in_49e26a": {
+    "message": "The bars are drawn in the Rivet look, with the border around bar and window together, so they follow the desktop’s colors and the wallpaper as the borders do. Each style carries its own bars (Retro’s beveled boxes, Modern’s circles, Glass’s see-through pill), and Rivet Shell’s Appearance, under Title bars, changes the button look, side and buttons, the title’s place, the height and how other windows’ bars look, for Softcore and Rivet’s apps alike. Each part can be given a color of its own:",
     "description": "Shown on /docs/softcore/layout/."
   },
   "setting_fb449f": {
@@ -9699,8 +9699,8 @@
     "message": "title_bar_height",
     "description": "Shown on /docs/softcore/layout/."
   },
-  "how_tall_a_bar_is_b8effc": {
-    "message": "How tall a bar is, 16 to 64 pixels; 30 to begin with.",
+  "how_tall_a_bar_is_9d5b98": {
+    "message": "How tall a bar is, 16 to 64 pixels. Empty (the default): as tall as the Rivet look’s.",
     "description": "Shown on /docs/softcore/layout/."
   },
   "title_bar_active_b92972": {
@@ -9731,13 +9731,73 @@
     "message": "title_bar_buttons",
     "description": "Shown on /docs/softcore/layout/."
   },
-  "or_the_side_of_the_50fea4": {
-    "message": "or <0/>: the side of the bar the buttons sit on.",
+  "or_the_side_of_the_da6af5": {
+    "message": "or <0/>: the side of the bar the buttons sit on. <1/> (the default): where the Rivet look puts them.",
     "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "programs_are_asked_to_leave_e4efc9": {
     "message": "Programs are asked to leave their own title bars off, as before, so a window has one bar, not two. Programs that draw theirs anyway (many GTK ones do) can be given <0/> by a rule.",
     "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_shell_writes_its_title_1036f4": {
+    "message": "Rivet Shell writes its Title bars choices into the desktop’s look file, <0/>, which Softcore and Rivet’s apps read. A line left out matches the style:",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "line_ea9676": {
+    "message": "Line",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "bar_look_18bcb7": {
+    "message": "bar_look",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "red_yellow_and_green_dots_6efb91": {
+    "message": ", <0/>, <1/>, <2/> (red, yellow and green dots) or <3/> (the symbols alone)",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "bar_side_cd8f28": {
+    "message": "bar_side",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "bar_buttons_338afe": {
+    "message": "bar_buttons",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "any_of_and_with_commas_003360": {
+    "message": "Any of <0/>, <1/> and <2/>, with commas between, or",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "bar_title_99d108": {
+    "message": "bar_title",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "bar_height_3d3178": {
+    "message": "bar_height",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "or_c4ff29": {
+    "message": ", <0/> or",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "bar_icon_44d78d": {
+    "message": "bar_icon",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "or_the_app_s_icon_b755d6": {
+    "message": "or <0/>: the app’s icon on the bar",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "bar_unfocused_82036b": {
+    "message": "bar_unfocused",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "the_name_faded_and_the_b2999a": {
+    "message": "(the name faded and the buttons gray), <0/> (the buttons out of sight until the pointer comes over them) or",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "gtk_and_kde_apps_take_c80f6f": {
+    "message": "GTK and KDE apps take the button side and buttons chosen there.",
+    "description": "Shown on /docs/softcore/layout/."
   },
   "puts_a_window_away_in_b22a16": {
     "message": "puts a window away in the scratchpad. <0/> shows it floating over whatever is in view, and puts it away again. A window shown from the scratchpad is a floating window.",
