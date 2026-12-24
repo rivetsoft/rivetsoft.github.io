@@ -544,7 +544,7 @@ utilities/rivet-dev install color`,
     cardCaption: "rivet-cursors in Rivet Terminal.",
     readme: "crates/rivet-cursor/README.md",
     points: [
-      "Installs Rivet Modern, Retro and Glass in your home folder, and Rivet Beige when you name it, or for everyone with --system.",
+      "Installs Rivet Modern, Retro, Glass and Beige in your home folder, or for everyone with --system.",
       "Each is an Xcursor theme and a hyprcursor theme, for apps that load their own cursor and for other desktops.",
       "Then pick a theme in your desktop's settings. rivet-cursors remove takes them away.",
       "Alpha: not yet tried on those desktops themselves.",

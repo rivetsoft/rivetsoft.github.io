@@ -1,18 +1,18 @@
 ---
 title: Rivet Cursors
-description: rivet-cursors installs Rivet's Modern, Retro and Glass pointers as cursor themes for any desktop.
+description: rivet-cursors installs Rivet's Modern, Retro, Glass and Beige pointers as cursor themes for any desktop.
 ---
 
-`rivet-cursors` installs Rivet's Modern, Retro and Glass pointers, and any a plugin adds, as cursor themes your desktop and its apps can use: GNOME, KDE Plasma, niri, Hyprland and Sway among them, and apps that load their own cursor, such as GTK 3 and X11 programs.
+`rivet-cursors` installs Rivet's Modern, Retro, Glass and Beige pointers, and any a plugin adds, as cursor themes your desktop and its apps can use: GNOME, KDE Plasma, niri, Hyprland and Sway among them, and apps that load their own cursor, such as GTK 3 and X11 programs.
 
 ![rivet-cursors list in Rivet Terminal: Rivet Modern, Retro and Glass](../../../../assets/screenshots/rivet-cursors-wide.png)
 
 ## Use it
 
 ```sh
-rivet-cursors install                   # Rivet's three, in ~/.local/share/icons
+rivet-cursors install                   # Rivet's four, in ~/.local/share/icons
 rivet-cursors install rivet-retro --accent e66100
-rivet-cursors install rivet-beige        # Aged Beige's, by name
+rivet-cursors install rivet-beige        # only the one you name
 rivet-cursors install all --system      # with the plugins' themes, for everyone (sudo)
 rivet-cursors list
 rivet-cursors remove                    # takes away what it installed
@@ -31,7 +31,7 @@ Each theme is an Xcursor theme and a hyprcursor theme in one folder. An installe
 
 ## With Softcore
 
-Softcore draws the same cursors itself, in the desktop's style and accent, and installs the three themes for the apps it starts. You only need `rivet-cursors` on another desktop. [Softcore's settings](/docs/softcore/settings/#cursors) cover `cursor_theme`.
+Softcore draws the same cursors itself, in the desktop's style and accent, and installs Rivet's four themes for the apps it starts. You only need `rivet-cursors` on another desktop. [Softcore's settings](/docs/softcore/settings/#cursors) cover `cursor_theme`.
 
 ## Get it
 
