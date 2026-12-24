@@ -3,7 +3,7 @@ title: Rivet Shell
 description: A Wayland desktop shell with a panel, dock, launcher, and wallpaper.
 ---
 
-Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), quick settings, notifications, an on-screen display, a dock, a launcher, widgets, the HUD, a lock screen, and the wallpaper.
+Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), quick settings, notifications, an on-screen display, a dock, a launcher, widgets, the HUD, an overview, a lock screen, and the wallpaper.
 
 ![Rivet Shell: the panel, widgets and dock over a wallpaper](../../../../assets/screenshots/shell-wide.jpg)
 
@@ -45,6 +45,7 @@ rivet-shell --install-service      # start it with your session; --remove-servic
 | `launcher` | Opens or closes the launcher |
 | `hud`, `hud edit` | Opens or closes the HUD, or arranges it |
 | `widgets edit` | Arranges the desktop's widgets |
+| `overview` | Opens or closes the overview |
 | `control-center` | Quick settings |
 | `notifications` | The notifications |
 | `calendar`, `power`, `network`, `bluetooth`, `sound`, `media`, `weather`, `ai` | Opens or closes that popup |
@@ -70,9 +71,19 @@ It also locks before the computer sleeps, and on `loginctl lock-session` or `riv
 
 To use another locker, choose Lock with, Another Program and give its command (hyprlock or swaylock is filled in when it's installed). Rivet Greeter shows the same lock screen at login.
 
+## Overview
+
+The overview is a dashboard you can arrange, with tabs for media, the calendar, quick settings, the weather and the wallpaper. Turn it on for the clock on Settings' Desktop page, or in the clock's options, and a click on the clock opens it. `rivet-shell msg overview` opens it from a key. The Desktop page also holds the HUD, which moved there from Widgets.
+
+## Wallpaper and icons
+
+Settings, Wallpaper picks the picture, and the shell shows it on every screen and makes the desktop's colors from it. The wallpaper item, added on the Panels page, shows the pictures in your wallpaper folder, with previous, random and next.
+
+Dynamic icons, on the Appearance page, put your apps' icons on matching tiles, with folders, the trash and file types drawn to match, all in your colors. They become the icon theme for GTK, Qt and Rivet apps, and are drawn again when the wallpaper, accent or style changes. Pick the tile's shape, finish and color, how apps are drawn and how folders look; each follows the style until you choose. On another desktop, [Rivet Icons](/docs/icons/) draws the same theme.
+
 ## Style
 
-Settings, Appearance, Style picks Modern or Retro for the shell and every Rivet app. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. The choice is kept in `~/.config/rivet/look` (`style=retro`, and `retro=loud` for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. [Desktop colors](/docs/colors/) covers the colors.
+Settings, Appearance, Style picks Modern or Retro for the shell and every Rivet app. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. The choice is kept in `~/.config/rivet/look` (`style=retro`, and `retro=loud` for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. Pop-ups set to Spring, under Light and motion on the same page, come in Soft, Medium or Bouncy; Medium is the default. [Desktop colors](/docs/colors/) covers the colors.
 
 ## Files
 

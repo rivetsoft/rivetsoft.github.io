@@ -35,9 +35,9 @@ test("held apps stay off the site, its menus and the install guide", () => {
   }
 });
 
-test("the Arch repository's packages are the sixteen released apps, with no coming soon app", () => {
+test("the Arch repository's packages are the seventeen released apps, with no coming soon app", () => {
   assert.deepEqual(archApps.map(archPackageFor).sort(), [
-    "rivet-calendar", "rivet-cinema", "rivet-color", "rivet-edit", "rivet-fetch", "rivet-files", "rivet-ftp", "rivet-longshot",
+    "rivet-calendar", "rivet-cinema", "rivet-color", "rivet-cursors", "rivet-edit", "rivet-fetch", "rivet-files", "rivet-ftp", "rivet-longshot",
     "rivet-manager", "rivet-notes", "rivet-reader", "rivet-shell", "rivet-snip", "rivet-terminal", "rivet-vice", "rivetctl",
   ]);
   assert.ok(archApps.every((app) => !app.comingSoon));

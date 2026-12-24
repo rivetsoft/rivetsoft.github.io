@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0> 从 GitHub 发布页安装和更新 Shell 及各个应用，<1>rivetctl</1> 在终端里做同样的事。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_363fd2": {
-    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9> 和 <10>Long Shot</10> 是应用，<11>Rivet Fetch</11>（<12/>）是终端里的系统信息概览。",
+  "rivet_files_ftp_notes_edit_e9d599": {
+    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9> 和 <10>Long Shot</10> 是应用，<11>Rivet Fetch</11>（<12/>）是终端里的系统概要。<13>Rivet Icons</13> 和 <14>Rivet Cursors</14> 把 Rivet 的图标和指针带到其他桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -923,6 +923,10 @@
     "message": "会议",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "reminders_ae8c39": {
+    "message": "提醒",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "accounts_and_subscriptions_b2e076": {
     "message": "账户和订阅",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -971,8 +975,24 @@
     "message": "Google Meet、Zoom、Microsoft Teams、Webex、Jitsi Meet、Whereby、GoTo Meeting 或 Amazon Chime 上的事件会有一个 <0>Join</0> 按钮，还有 <1>Copy Link</1> 和随时可拨的拨入号码。服务自带的入会说明收在 <2>Show Joining Details</2> 下面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_meeting_x27_s_details_2db7bb": {
-    "message": "Rivet Calendar 中一场会议的详情，有 Join Google Meet 按钮、与会者及其回复",
+  "an_event_you_re_invited_793674": {
+    "message": "Google、Microsoft 或 CalDAV 账户上你受邀的事件会显示 <0>Going?</0>，带 <1>Yes</1>、<2>Maybe</2> 和 <3>No</3>。你的回复会保存到事件里，并随下次同步发出：Google 和 Microsoft 会通知组织者，处理邀请的 CalDAV 服务器也会，比如 Nextcloud、Fastmail 和 iCloud。不处理邀请的服务器会保留回复，但不通知对方。对重复事件，选择 <4>This One</4> 或 <5>Every One</5>（默认）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_meeting_x27_s_details_e561e8": {
+    "message": "Rivet Calendar 里一场会议的详情，有 Join Google Meet 按钮、带 Yes、Maybe 和 No 的 Going?，以及参与者和他们的回复",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_event_s_reminders_show_3504fa": {
+    "message": "事件的提醒以通知形式显示，即使 Calendar 关着也一样，带 <0>Snooze</0>（10 分钟）和 <1>Dismiss</1>。点一下就打开对应的事件。每条提醒只显示一次，哪怕事件在两个日历里，或者电脑重启了。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_editor_s_remind_list_09b513": {
+    "message": "编辑器的 <0>Remind</0> 列表用来设置提醒：开始时、提前几分钟、一小时或一天，全天事件则是当天或前一天的 9:00。Microsoft 日历会双向同步它。打开 Calendar 后，<1/> 会随你的会话启动；在 Preferences 的 General 页面关掉提醒就会停止它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_the_magnifier_in_the_7f8fac": {
+    "message": "，或工具栏里的放大镜，会在显示的所有日历中按标题、地点、备注和受邀者搜索。即将到来的事件排在前面，然后是更早的，每个只按下一次（或最后一次）的时间出现一次。用方向键和 <0/>，或者单击，在它所在的那天打开。<1/> 先清空搜索框，再关闭它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "add_an_account_from_beside_b534e3": {
@@ -1023,8 +1043,8 @@
     "message": "在 Settings, Plugins 中开启 <0>Calendar</0>。面板日历里有事件的日子会出现各日历颜色的小圆点，选中那天的事件会列在月历下面。单击一个就能在 Rivet Calendar 里打开。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "today_and_or_and_earlier_fe53c3": {
-    "message": "今天，<0/> 和 <1/> 或 <2/> 和 <3/> 往前和往后，<4/> <5/> <6/> <7/> 切换视图，<8/> 或 <9/> 新建事件，<10/> 关闭编辑器。<11/> 列出全部快捷键，你可以在那里修改其中任何一个。",
+  "today_and_or_and_earlier_4e62f7": {
+    "message": "今天，<0/> 和 <1/> 或 <2/> 和 <3/> 往前和往后，<4/> <5/> <6/> <7/> 切换视图，<8/> 或 <9/> 新建事件，<10/> 搜索，<11/> 保存正在编辑的事件，<12/> 删除打开的事件，<13/> 同步，<14/> 关闭窗口，<15/> 关闭编辑器。<16/> 会列出全部按键，每一个都能在那里修改。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "terminal_window_a07f4b": {
@@ -2265,6 +2285,78 @@
   },
   "next_privacy_c29e66": {
     "message": "下一页 <0/> <1>隐私</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_installs_rivet_s_7e3d81": {
+    "message": "rivet-cursors 把 Rivet 的 Modern、Retro 和 Glass 指针安装成任何桌面都能用的光标主题。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "use_it_377f41": {
+    "message": "使用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_7d913e": {
+    "message": "配合 {0}",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "installs_rivet_s_modern_retro_ea6cb8": {
+    "message": "把 Rivet 的 Modern、Retro 和 Glass 指针，以及插件添加的指针，安装成你的桌面和应用都能用的光标主题：GNOME、KDE Plasma、niri、Hyprland 和 Sway 等等，还有自己加载光标的应用，比如 GTK 3 和 X11 程序。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_list_in_rivet_a0f127": {
+    "message": "Rivet Terminal 里的 rivet-cursors list：Rivet Modern、Retro 和 Glass",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_pick_one_in_your_d9708a": {
+    "message": "然后在桌面设置里选一个，或者设置 <0/>（在 Hyprland 上还有 <1/>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "theme_a797e3": {
+    "message": "主题",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_it_looks_d25a6a": {
+    "message": "样子",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_modern_8ce97c": {
+    "message": "Rivet Modern",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "near_black_with_a_white_dbdc59": {
+    "message": "近乎黑色，白色描边，柔和阴影",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_retro_454796": {
+    "message": "Rivet Retro",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "paper_with_an_ink_line_a0f1b5": {
+    "message": "纸色底，墨线轮廓，硬阴影，按整像素绘制",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_glass_79b58d": {
+    "message": "Rivet Glass",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "see_through_white_over_a_a71ff6": {
+    "message": "淡蓝色上叠一层半透明白色，浅色描边，宽而柔和的阴影",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_theme_is_an_xcursor_e9d22a": {
+    "message": "每个主题都在一个文件夹里同时包含 Xcursor 主题和 hyprcursor 主题。安装好的主题无法跟随桌面的强调色，所以 Retro 的阴影和忙碌圆环是橙色的，除非 <0/> 指定了别的颜色。<1/> 会不生成 hyprcursor 主题。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_draws_the_same_cursors_00acf8": {
+    "message": "Softcore 自己就会按桌面的风格和强调色绘制同样的光标，并为它启动的应用安装这三个主题。只有在其他桌面上才需要 <0/>。<1>Softcore 的设置</1>里讲了 <2/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursors_is_an_alpha_86c42f": {
+    "message": "Rivet Cursors 还是 Alpha 版：发布的都是预发布版。Rivet Manager 把它列在 Utilities 下，<0/> 也能安装它；在 Arch 上，从 <2>Rivet 的软件仓库</2>安装 <1/>。当前的下载在 <3>Cursors 页面</3>上。从仓库构建：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "removing_the_program_leaves_installed_d796a5": {
+    "message": "删除程序不会删掉已安装的主题，所以先运行 <0/> 把它们一起清掉。更多内容见 <1>Cursors README</1> 和 <2>docs/cursors.md</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "getting_started_rivetsoft_b92425": {
@@ -5079,8 +5171,8 @@
     "message": "想让整台电脑都用上 Rivet 桌面，<0>Rivet Mixtape</0> 会安装带全套 Rivet 的 CachyOS，由 pacman 保持更新。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_apps_are_rivet_shell_a4dbff": {
-    "message": "这些应用是 Rivet Shell、Softcore、Rivet Manager、Rivet Files、Rivet FTP、Rivet Notes、Rivet Edit、Rivet Terminal、Rivet Color、Rivet Snip、Rivet Vice、Rivet Calendar、Rivet Fetch、Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter 和 rivetctl。每次发布，连同下载、校验和、说明以及 GitHub 对应标签的源代码压缩包，都在<0>发布页面</0>上。",
+  "the_apps_are_rivet_shell_5babb8": {
+    "message": "这些应用是 Rivet Shell、Softcore、Rivet Manager、Rivet Files、Rivet FTP、Rivet Notes、Rivet Edit、Rivet Terminal、Rivet Color、Rivet Snip、Rivet Vice、Rivet Calendar、Rivet Fetch、Rivet Icons、Rivet Cursors、Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter、rivetctl。每个版本的下载、校验和、说明，以及 GitHub 按其标签打包的源代码，都在<0>发布页面</0>上。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "download_the_rivet_manager_appimage_1736b3": {
@@ -5107,8 +5199,8 @@
     "message": "安装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_packages_are_they_update_7a2bea": {
-    "message": "软件包有 <0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>。它们会随系统其他部分一起更新。同一个应用要么用 pacman，要么用 Rivet Manager，别两个都用：Rivet Manager 装在 <16/> 里的那份会优先运行。<17/> 也在里面，带有用来做应用的 <18><19/> 命令</18>。移除应用和自己构建软件包的方法见 <20>Rivet on Arch Linux</20>。",
+  "the_packages_are_they_update_0799c9": {
+    "message": "软件包有 <0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>、<16/>。它们随系统的其他部分一起更新。一个应用用 pacman 或 Rivet Manager 装其中一种就好，别两样都用：Rivet Manager 装在 <17/> 里的那份会优先运行。<18/> 也在里面，附带用来做应用的<19><20/> 命令</19>。删除应用以及自己构建软件包，见 <21>Arch Linux 上的 Rivet</21>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -5161,6 +5253,10 @@
   },
   "fetch_d48aaf": {
     "message": "Fetch",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cursors_f4d2f9": {
+    "message": "光标",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "long_shot_7f00be": {
@@ -5495,6 +5591,98 @@
     "message": "下一页 <0/> <1>概览</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_icons_draws_an_icon_6321ec": {
+    "message": "rivet-icons 用你已安装的应用绘制一套图标主题，图标放在统一的底板上，用你桌面的颜色。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_choices_94729e": {
+    "message": "选项",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "draws_an_icon_theme_from_b69145": {
+    "message": "用你已安装的应用绘制一套图标主题：它们的图标放在统一的底板上，文件夹、回收站和文件类型也画得配套，用你桌面的颜色。它被写成一套普通的图标主题 Rivet Dynamic，放在 <0/>，所以 GTK、Qt 和 Rivet 应用会像读其他主题一样读它。它不画的图标，比如工具栏和菜单图标，来自它继承的主题。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_in_rivet_terminal_abe073": {
+    "message": "Rivet Terminal 里的 rivet-icons，有它的命令和选项",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "makes_it_the_desktop_s_8c687c": {
+    "message": "会把它设为桌面的图标主题。不加的话，就在桌面设置里选 Rivet Dynamic。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_choice_follows_the_desktop_1d6421": {
+    "message": "每个选项都跟随桌面的风格（Modern、Retro 或 Glass），直到你指定一个。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "option_e31d97": {
+    "message": "选项",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "values_b1564f": {
+    "message": "取值",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shape_2cfa2a": {
+    "message": "--shape",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finish_420f10": {
+    "message": "--finish",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_lit_edge_depth_and_4bad64": {
+    "message": "、<0/>、<1/>（亮边）、<2/>（立体感和柔和阴影）、<3/>（墨线轮廓和硬阴影）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "strength_d7fe8b": {
+    "message": "--strength",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_strong_the_finish_is_47f06f": {
+    "message": "质感的强度，从 0 到 100",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tiles_add2f2": {
+    "message": "--tiles",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_accent_each_app_s_3ecedd": {
+    "message": "（强调色）、<0/>（每个应用自己的颜色）、<1/>（素净的底板，加一圈应用颜色的环）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_9cdd69": {
+    "message": "--apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_app_s_own_picture_54d4eb": {
+    "message": "（每个应用自己的图标）或 <0/>（以图块颜色的两种色调绘制）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "folders_a3b8ee": {
+    "message": "--folders",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_the_tile_or_b24237": {
+    "message": "（放在底板上）或",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_draw_it_for_a_15d60c": {
+    "message": "、<0/>、<1/> 或 <2/> 按桌面以外的外观来画，<3/> 指定其余图标从哪些主题取，比如 <4/>。这些选择保存在 <5/> 里。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_draws_the_same_ecb196": {
+    "message": "Rivet Shell 自己就能画出同一套主题，在它 Appearance 页面的 Dynamic icons 卡片里，所以用 Shell 的话，只有写脚本或在其他桌面上才需要 <0/>。两边只开一个，别都开：选项不同时它们会互相覆盖。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_is_an_alpha_940012": {
+    "message": "Rivet Icons 还是 Alpha 版：发布的都是预发布版。Rivet Manager 把它列在 Utilities 下，<0/> 也能安装它。当前的下载在 <1>Icons 页面</1>上。它没有窗口，所以要在终端里运行 <2/>。从仓库构建：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "removing_the_program_leaves_a_27e74e": {
+    "message": "删除程序不会删掉已画好的主题，所以先运行 <0/> 把它一起清掉。更多内容见 <1>Icons README</1> 和 <2>docs/dynamic-icons.md</2>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "keyboard_shortcuts_rivetsoft_e6c915": {
     "message": "键盘快捷键 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5733,10 +5921,6 @@
   },
   "turning_and_saving_f8add5": {
     "message": "旋转和保存",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "with_rivet_files_2a7304": {
-    "message": "配合 Rivet Files",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_long_shot_opens_a_9c3d37": {
@@ -7531,12 +7715,16 @@
     "message": "锁屏和空闲",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "wallpaper_and_icons_90fade": {
+    "message": "壁纸和图标",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "what_it_needs_86845b": {
     "message": "依赖项",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_a_wayland_968b88": {
-    "message": "Rivet Shell 是一个 Wayland Shell。它绘制面板（可以有不止一个）、快捷设置、通知、屏幕提示、Dock、启动器、小组件、HUD、锁屏和壁纸。",
+  "rivet_shell_is_a_wayland_e463b9": {
+    "message": "Rivet Shell 是一个 Wayland 桌面外壳。它绘制面板（可以不止一个）、快速设置、通知、屏幕显示、Dock、启动器、小组件、HUD、概览、锁屏和壁纸。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_the_panel_widgets_a4f4f2": {
@@ -7585,6 +7773,14 @@
   },
   "arranges_the_desktop_s_widgets_b0a7d9": {
     "message": "调整桌面小组件的布局",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "overview_fed758": {
+    "message": "overview",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_the_overview_63744a": {
+    "message": "打开或关闭概览",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "control_center_b09d97": {
@@ -7711,8 +7907,20 @@
     "message": "想用别的锁屏程序，选择 Lock with, Another Program 并填入它的命令（如果装了 hyprlock 或 swaylock，会自动填好）。Rivet Greeter 在登录时显示的是同一个锁屏界面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_appearance_style_picks_modern_726165": {
-    "message": "Settings, Appearance, Style 为 Shell 和每个 Rivet 应用选择 Modern 或 Retro。Retro 会画墨线轮廓和硬阴影，就像本站这样，并有 Calm 和 Loud 两种。这个选择保存在 <0/> 里（<1/>，Loud 是 <2/>），正在运行的应用会立刻跟上。每个应用也可以在自己的偏好设置里保留自己的风格。配色见<3>桌面配色</3>。",
+  "the_overview_is_a_dashboard_8c81bc": {
+    "message": "概览是一块可以自己摆布的仪表盘，有媒体、日历、快速设置、天气和壁纸的标签页。在设置的 Desktop 页面或时钟的选项里为时钟打开它，之后单击时钟就会打开概览。<0/> 用按键打开它。Desktop 页面还放着 HUD，它是从 Widgets 搬过来的。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_wallpaper_picks_the_picture_ff983e": {
+    "message": "在设置的 Wallpaper 里选图片，Shell 会把它显示在每块屏幕上，并从中生成桌面的颜色。壁纸项目在 Panels 页面添加，它显示你壁纸文件夹里的图片，有上一张、随机和下一张。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dynamic_icons_on_the_appearance_06f39d": {
+    "message": "Appearance 页面上的动态图标会把你应用的图标放到统一的底板上，文件夹、回收站和文件类型也画得配套，全部用你的颜色。它们会成为 GTK、Qt 和 Rivet 应用的图标主题，壁纸、强调色或风格一变就重新绘制。选择底板的形状、质感和颜色，应用怎么画、文件夹长什么样；你没选之前，每一项都跟随风格。在其他桌面上，<0>Rivet Icons</0> 会画出同一套主题。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_appearance_style_picks_modern_78f539": {
+    "message": "设置里 Appearance 的 Style 为 Shell 和每个 Rivet 应用选择 Modern 或 Retro。Retro 绘制墨线轮廓和硬阴影，就像这个网站，并有 Calm 和 Loud 两档。这个选择保存在 <0/>（<1/>，Loud 时还有 <2/>），正在运行的应用会立刻跟上。每个应用也可以在自己的 Preferences 里保留自己的风格。同一页面 Light and motion 下设为 Spring 的弹出窗口有 Soft、Medium 和 Bouncy 三种，默认是 Medium。颜色见<3>桌面颜色</3>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "path_519e39": {
@@ -8593,10 +8801,6 @@
   },
   "first_keys_86f2be": {
     "message": "上手按键",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "with_rivet_shell_b48f4d": {
-    "message": "配合 Rivet Shell",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checks_5098dd": {
@@ -10203,20 +10407,12 @@
     "message": "普通设置",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "displays_98d152": {
-    "message": "显示器",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "borders_685f23": {
     "message": "边框",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "motion_e040db": {
     "message": "动效",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "cursors_f4d2f9": {
-    "message": "光标",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "shadows_and_blur_067828": {
@@ -10343,6 +10539,10 @@
     "message": "当桌面风格是 Retro 时（<1/> 里的 <0/>，由 Rivet Shell 的 Settings 写入），窗口会按 Retro 应用的方式绘制：边框外一圈墨线轮廓，用往右下方投的硬阴影代替柔和阴影，并使用 Retro 的圆角，除非 <2/> 另行指定。<3/> 去掉轮廓，其余保留。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "a_window_s_corners_are_a7a0f2": {
+    "message": "在任何显示缩放下，窗口的四角都会按边框的弧度裁切，不会有方角露出边框外：标题栏、窗口内的子表面和菜单，以及应用自己画的阴影的四角都是如此。全屏窗口保持方角；以 HDR 或其他色彩空间显示的窗口目前也是方角。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "gives_the_focused_window_a_38d49c": {
     "message": "让获得焦点的窗口使用 <0/> 边框（默认）、<1/>、缓缓绕窗口转动的 <2/> 渐变、<3/> 或 <4/> 线条，<5/> 对其他窗口做同样的设置。没有第二种颜色的渐变会用强调色生成一种。<6/> 会在窗口获得焦点时让一道光沿边框跑一圈，<7/> 则让它一直转下去。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10353,6 +10553,10 @@
   },
   "makes_all_of_it_faster_df7b33": {
     "message": "让所有动效变快或变慢（2 表示两倍速）。<0/> 让一切直接到位。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "windows_columns_workspaces_and_the_7e6940": {
+    "message": "窗口、列、工作区和概览会稍微越过目标位置，再回弹落定。<0/> 决定弹多远：<1/>、<2/>（默认）或 <3/>。<4/> 是 {0} 之前的手感，<5/> 则让它们改为缓入。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "and_trade_the_fade_for_e4c40e": {
@@ -10515,8 +10719,8 @@
     "message": "把用指针拎着的窗口带到看不见的工作区，或者松手让它变成浮动窗口。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "clipping_a_window_s_own_5be725": {
-    "message": "裁掉窗口自身的圆角。边框画在它们上面，看起来是圆的，但没有边框的窗口是直角。",
+  "round_corners_on_windows_shown_47aa98": {
+    "message": "以 HDR 或其他色彩空间显示的窗口的圆角。它们保持方角。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "asking_a_softcore_outside_for_dc4388": {
@@ -10617,10 +10821,6 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "launcher_2aeb56": {
-    "message": "启动器",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "wofi_363d88": {

@@ -35,7 +35,10 @@ for (const [message, pages] of await englishStrings()) {
 }
 // Strings a page draws only for some releases, so a build may not show them yet. Their description
 // is written by hand and kept, at the end of the catalog, whether the build shows them or not.
-const handWritten = [["FreeBSD build (tar.gz)", "Shown on /releases/, beside a release's FreeBSD download."]];
+const handWritten = [
+  ["Portable build (tar.gz)", "Shown on /releases/, beside a release's Linux archive."],
+  ["FreeBSD build (tar.gz)", "Shown on /releases/, beside a release's FreeBSD download."],
+];
 for (const [message, description] of handWritten) {
   delete site[keyFor(message)];
   site[keyFor(message)] = { message, description };

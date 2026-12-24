@@ -19,7 +19,19 @@ Click an event to see its details: when it is, how it repeats, its calendar and 
 
 An event on Google Meet, Zoom, Microsoft Teams, Webex, Jitsi Meet, Whereby, GoTo Meeting or Amazon Chime has a **Join** button, with **Copy Link** and its dial-in numbers ready to call. The service's own joining instructions are folded away under **Show Joining Details**.
 
-![A meeting's details in Rivet Calendar, with a Join Google Meet button, the guests and their answers](../../../../assets/screenshots/rivet-calendar-details-wide.png)
+An event you're invited to on a Google, Microsoft or CalDAV account shows **Going?** with **Yes**, **Maybe** and **No**. Your answer is saved to the event and sent with the next sync: Google and Microsoft tell the organizer, as do CalDAV servers that handle invitations, such as Nextcloud, Fastmail and iCloud. A server that doesn't keeps the answer without telling them. For a repeating event, choose **This One** or **Every One** (the default).
+
+![A meeting's details in Rivet Calendar, with a Join Google Meet button, Going? with Yes, Maybe and No, and the guests and their answers](../../../../assets/screenshots/rivet-calendar-invite-wide.png)
+
+## Reminders
+
+An event's reminders show as notifications, even when Calendar is closed, with **Snooze** (10 minutes) and **Dismiss**. Click one to open its event. Each shows once, even when the event is in two calendars or the computer restarts.
+
+The editor's **Remind** list sets one: when it starts, minutes, an hour or a day before, or for an all-day event, 9:00 on the day or the day before. Microsoft calendars sync it both ways. Opening Calendar starts `rivet-calendar reminders` with your session, and turning reminders off on Preferences' General page stops it.
+
+## Search
+
+`Ctrl+F`, or the magnifier in the toolbar, searches every calendar shown by title, place, notes and who's invited. Upcoming events come first, then earlier ones, each once at its next (or last) time. The arrow keys and `Enter`, or a click, open one on its day. `Esc` empties the box, then closes it.
 
 ## Accounts and subscriptions
 
@@ -47,7 +59,7 @@ Turn on **Calendar** in Settings, Plugins. Days with events get a dot in each ca
 
 ## Keys
 
-`T` today, `Left` and `Right` or `K` and `J` earlier and later, `D` `W` `M` `A` for the views, `N` or `Ctrl+N` a new event, `Esc` closes the editor. `F1` lists them all, and you can change any of them there.
+`T` today, `Left` and `Right` or `K` and `J` earlier and later, `D` `W` `M` `A` for the views, `N` or `Ctrl+N` a new event, `Ctrl+F` search, `Ctrl+S` saves the event you're editing, `Delete` deletes the open event, `F5` syncs, `Ctrl+W` closes the window and `Esc` closes the editor. `F1` lists them all, and you can change any of them there.
 
 ## In the terminal
 
@@ -56,6 +68,7 @@ rivet-calendar list 14                      # the next fortnight
 rivet-calendar subscribe webcal://…/a.ics
 rivet-calendar account add google
 rivet-calendar sync
+rivet-calendar reminders                    # reminders with no window (Calendar starts it)
 ```
 
 ## AI tools

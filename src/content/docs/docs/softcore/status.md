@@ -38,5 +38,5 @@ Softcore is early. This page is the honest list.
 - In the overview: dragging a window to another workspace, and a corner of the screen that opens it.
 - A dialog opening over its parent. It opens in the middle of the screen.
 - Taking a window carried by the pointer to a workspace out of view, or letting go of it as a floating window.
-- Clipping a window's own corners. The border is drawn over them, which reads as rounded, but a window with no border has square corners.
+- Round corners on windows shown in HDR or another color space. They stay square.
 - Asking a Softcore outside for its key bindings. `Mod+Shift+Escape` does it by hand.
