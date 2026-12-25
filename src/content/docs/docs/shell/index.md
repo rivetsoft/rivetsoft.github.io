@@ -23,6 +23,16 @@ utilities/rivet-dev install shell
 
 A build run from the `target` folder doesn't add a launcher entry or a service.
 
+### On FreeBSD
+
+Rivet Shell runs on FreeBSD 15 too, as an alpha. Download the file ending in -x86_64-freebsd.tar.gz from its release, or follow [the FreeBSD steps](/docs/getting-started/install/#freebsd). It needs a compositor with layer-shell (Sway and niri both have FreeBSD packages) and a few packages of its own:
+
+```sh
+sudo pkg install wayland libxkbcommon unix-selfauth-helper
+```
+
+The lock screen checks your password through unix-selfauth-helper; without it, there's no Lock. The Wi-Fi and Bluetooth controls need NetworkManager and BlueZ, and locking before the computer sleeps needs logind, so those don't show on FreeBSD.
+
 ## Commands
 
 ```sh
@@ -67,7 +77,7 @@ rivet-shell --install-service      # start it with your session; --remove-servic
 
 As the computer sits untouched, the shell dims the screen, locks it, turns the screens off and suspends, each after its own time in Settings, Idle & Lock. Out of the box that's 4 minutes to dim, 5 to lock and 10 to turn the screens off; suspend is off. An app keeping the screen awake, Keep Awake, or music or a video playing holds them off.
 
-It also locks before the computer sleeps, and on `loginctl lock-session` or `rivet-shell msg lock`. The lock screen checks your password with PAM. On the Idle & Lock page you choose its layout, whether it shows the date, your picture and name, the battery and what's playing, how much it darkens the wallpaper, and a message such as who to call if the computer is found. Try It (or `rivet-shell lock --preview`) shows it without locking anything.
+It also locks before the computer sleeps, and on `loginctl lock-session` or `rivet-shell msg lock`. The lock screen checks your password with PAM, or on FreeBSD through unix-selfauth-helper. On the Idle & Lock page you choose its layout, whether it shows the date, your picture and name, the battery and what's playing, how much it darkens the wallpaper, and a message such as who to call if the computer is found. Try It (or `rivet-shell lock --preview`) shows it without locking anything.
 
 To use another locker, choose Lock with, Another Program and give its command (hyprlock or swaylock is filled in when it's installed). Rivet Greeter shows the same lock screen at login.
 
@@ -97,6 +107,8 @@ Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the she
 ## What it needs
 
 If a tool is missing, that control simply does not show. The list includes `wpctl`, `pactl` (the Sound popup and page), `brightnessctl`, `nmcli`, `bluetoothctl`, `powerprofilesctl`, `loginctl`, and `systemctl`. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens' colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.
+
+On FreeBSD, the battery comes from ACPI, the network from the system's interfaces, the volume from the base system's `mixer` when `wpctl` isn't installed, and brightness from backlight(4). Suspend, Restart and Shut Down show for members of the `operator` group.
 
 ## Plugins
 

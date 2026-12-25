@@ -23,6 +23,21 @@ Bring your own bar: Rivet Shell is optional, and [other Wayland tools](/docs/sof
 
 `./install.sh --uninstall` takes it all away again. The portable build needs glibc 2.39 or newer (Ubuntu 24.04, Fedora 40, Debian 13 and later) and the libraries a Wayland desktop usually has: libseat, libinput, libgbm, EGL, libxkbcommon and PipeWire.
 
+### On FreeBSD
+
+Softcore runs on FreeBSD 15 (x86_64) as an alpha, not yet tried on a real display. Each release has a FreeBSD build, whose `install.sh` installs it for everyone, as on Linux. Rivet Manager and rivetctl install it there too, for you alone, but don't put it on the login screen: that takes `install.sh` or `sudo softcore install --system`.
+
+<InstallDownloads kind="freebsd" slug="softcore" />
+
+The libraries, the GPU drivers and seatd come from FreeBSD's packages:
+
+```sh
+sudo pkg install wayland libinput libudev-devd seatd mesa-libs mesa-dri libdrm libxkbcommon libdisplay-info drm-kmod
+sudo pkg install xwayland-satellite    # for X11 programs
+```
+
+Then, once: load the GPU's driver, turn on seatd and join the `video` group, and give Softcore a runtime folder. [The manual's FreeBSD section](https://github.com/rivetsoft/apps/blob/main/apps/softcore/docs/manual.md#on-freebsd) has each command. Screen sharing and freezing apps in the background are Linux-only for now; screenshots work.
+
 To try Softcore and Rivet Shell without installing either, [start Rivet Mixtape](/docs/mixtape/live/), the live ISO.
 
 ## Build

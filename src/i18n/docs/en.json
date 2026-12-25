@@ -5363,12 +5363,20 @@
     "message": "Then install the apps from Rivet Manager.",
     "description": "Shown on /docs/getting-started/install/."
   },
-  "not_published_for_freebsd_yet_f1eb83": {
-    "message": "Not published for FreeBSD yet: Rivet Shell, Softcore, Rivet Greeter.",
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "Not published for FreeBSD yet: Rivet Greeter.",
     "description": "Shown on /docs/getting-started/install/."
   },
-  "rivet_reader_needs_and_rivet_02c37b": {
-    "message": "Rivet Reader needs <0/>, and Rivet Cinema <1/>.",
+  "rivet_shell_s_lock_screen_9a697f": {
+    "message": "Rivet Shell’s lock screen needs <0/>, Rivet Reader <1/>, and Rivet Cinema <2/>. What else Rivet Shell needs there is on <3>its page</3>.",
+    "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "softcore_s_freebsd_build_is_7527a6": {
+    "message": "Softcore’s FreeBSD build is an alpha too, not yet tried on a real display. Its <0/> installs it for everyone and adds it to the login screen; Rivet Manager installs it for you alone, without the login screen.",
+    "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_packages_it_needs_are_fa2dce": {
+    "message": "The packages it needs are on <0>Softcore’s page</0>.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_manager_checks_for_new_9f57a2": {
@@ -7791,6 +7799,10 @@
     "message": "A Wayland desktop shell with a panel, dock, launcher, and wallpaper.",
     "description": "Shown on /docs/shell/."
   },
+  "on_freebsd_683b9e": {
+    "message": "On FreeBSD",
+    "description": "Shown on /docs/shell/, /docs/softcore/."
+  },
   "lock_screen_and_idle_b8532a": {
     "message": "Lock screen and idle",
     "description": "Shown on /docs/shell/."
@@ -7830,6 +7842,14 @@
   "a_build_run_from_the_8b9c63": {
     "message": "A build run from the <0/> folder doesn’t add a launcher entry or a service.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_shell_runs_on_freebsd_1bbb62": {
+    "message": "Rivet Shell runs on FreeBSD 15 too, as an alpha. Download the file ending in -x86_64-freebsd.tar.gz from its release, or follow <0>the FreeBSD steps</0>. It needs a compositor with layer-shell (Sway and niri both have FreeBSD packages) and a few packages of its own:",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_lock_screen_checks_your_b4c38f": {
+    "message": "The lock screen checks your password through unix-selfauth-helper; without it, there’s no Lock. The Wi-Fi and Bluetooth controls need NetworkManager and BlueZ, and locking before the computer sleeps needs logind, so those don’t show on FreeBSD.",
+    "description": "Shown on /docs/shell/."
   },
   "tells_the_running_shell_what_7c7416": {
     "message": "tells the running shell what to do. Bind keys to the ones you use: Softcore’s default keys already use several.",
@@ -7979,8 +7999,8 @@
     "message": "As the computer sits untouched, the shell dims the screen, locks it, turns the screens off and suspends, each after its own time in Settings, Idle & Lock. Out of the box that’s 4 minutes to dim, 5 to lock and 10 to turn the screens off; suspend is off. An app keeping the screen awake, Keep Awake, or music or a video playing holds them off.",
     "description": "Shown on /docs/shell/."
   },
-  "it_also_locks_before_the_1a3a30": {
-    "message": "It also locks before the computer sleeps, and on <0/> or <1/>. The lock screen checks your password with PAM. On the Idle & Lock page you choose its layout, whether it shows the date, your picture and name, the battery and what’s playing, how much it darkens the wallpaper, and a message such as who to call if the computer is found. Try It (or <2/>) shows it without locking anything.",
+  "it_also_locks_before_the_9612ba": {
+    "message": "It also locks before the computer sleeps, and on <0/> or <1/>. The lock screen checks your password with PAM, or on FreeBSD through unix-selfauth-helper. On the Idle & Lock page you choose its layout, whether it shows the date, your picture and name, the battery and what’s playing, how much it darkens the wallpaper, and a message such as who to call if the computer is found. Try It (or <2/>) shows it without locking anything.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "to_use_another_locker_choose_ea0dc4": {
@@ -8041,6 +8061,10 @@
   },
   "if_a_tool_is_missing_b65f53": {
     "message": "If a tool is missing, that control simply does not show. The list includes <0/>, <1/> (the Sound popup and page), <2/>, <3/>, <4/>, <5/>, <6/>, and <7/>. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens’ colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "on_freebsd_the_battery_comes_e7bc42": {
+    "message": "On FreeBSD, the battery comes from ACPI, the network from the system’s interfaces, the volume from the base system’s <0/> when <1/> isn’t installed, and brightness from backlight(4). Suspend, Restart and Shut Down show for members of the <2/> group.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -8914,6 +8938,18 @@
   "takes_it_all_away_again_7278ba": {
     "message": "takes it all away again. The portable build needs glibc 2.39 or newer (Ubuntu 24.04, Fedora 40, Debian 13 and later) and the libraries a Wayland desktop usually has: libseat, libinput, libgbm, EGL, libxkbcommon and PipeWire.",
     "description": "Shown on /docs/softcore/."
+  },
+  "softcore_runs_on_freebsd_15_a7907e": {
+    "message": "Softcore runs on FreeBSD 15 (x86_64) as an alpha, not yet tried on a real display. Each release has a FreeBSD build, whose <0/> installs it for everyone, as on Linux. Rivet Manager and rivetctl install it there too, for you alone, but don’t put it on the login screen: that takes <1/> or <2/>.",
+    "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_libraries_the_gpu_drivers_136b70": {
+    "message": "The libraries, the GPU drivers and seatd come from FreeBSD’s packages:",
+    "description": "Shown on /docs/softcore/."
+  },
+  "then_once_load_the_gpu_39f00d": {
+    "message": "Then, once: load the GPU’s driver, turn on seatd and join the <0/> group, and give Softcore a runtime folder. <1>The manual’s FreeBSD section</1> has each command. Screen sharing and freezing apps in the background are Linux-only for now; screenshots work.",
+    "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "to_try_softcore_and_rivet_d35d02": {
     "message": "To try Softcore and Rivet Shell without installing either, <0>start Rivet Mixtape</0>, the live ISO.",

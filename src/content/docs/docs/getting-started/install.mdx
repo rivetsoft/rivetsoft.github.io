@@ -135,7 +135,15 @@ Most Rivet apps also have an early build for FreeBSD 15 on x86_64, tested on Fre
 
 <InstallDownloads kind="freebsd" />
 
-Rivet Reader needs `sudo pkg install pdfium`, and Rivet Cinema `sudo pkg install mpv`.
+Rivet Shell's lock screen needs `sudo pkg install unix-selfauth-helper`, Rivet Reader `sudo pkg install pdfium`, and Rivet Cinema `sudo pkg install mpv`. What else Rivet Shell needs there is on [its page](/docs/shell/#on-freebsd).
+
+### Softcore
+
+Softcore's FreeBSD build is an alpha too, not yet tried on a real display. Its `install.sh` installs it for everyone and adds it to the login screen; Rivet Manager installs it for you alone, without the login screen.
+
+<InstallDownloads kind="freebsd" slug="softcore" />
+
+The packages it needs are on [Softcore's page](/docs/softcore/#on-freebsd).
 
 ## Updating
 
