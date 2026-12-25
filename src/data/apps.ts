@@ -52,7 +52,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "rivetctl" | "calendar";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "rivetctl" | "calendar" | "snip";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -384,6 +384,7 @@ utilities/rivet-dev install color`,
   },
   {
     slug: "snip",
+    template: "snip",
     homeShots: [
       { file: "screenshots/rivet-snip-wide.png", alt: "Rivet Snip with a screenshot marked up with an arrow, a box, numbered steps and blur" },
     ],

@@ -15,6 +15,14 @@ Blur what shouldn't be read. The saved picture has squares of averaged color the
 
 Select a mark to drag it, give it another color or thickness, or remove it. Undo and Redo go through every change.
 
+## Recording the screen
+
+File, **Record the Screen…**, the launcher entry's **Record the Screen** action, or `rivet-snip record` asks what to record: the screen, a window or a region, with the microphone, the computer's sound or both, as MP4 or WebM. The video is saved in your Videos folder, and a window then offers to open it, copy its path or trim its ends.
+
+![Rivet Snip asking what to record and with which sound, beside a finished recording being trimmed](../../../../assets/screenshots/rivet-snip-record-wide.png)
+
+While it records, a tray icon shows the time and stops it, and `rivet-snip record --stop` stops it too. The [README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-snip/README.md#recording-the-screen) lists the programs it records with.
+
 ## Where the picture comes from
 
 Snip doesn't need a particular compositor.
