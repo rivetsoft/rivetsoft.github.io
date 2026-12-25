@@ -123,6 +123,19 @@ html[data-a11y-spacing] body :is(h1, h2, h3, h4) {
   word-spacing: 0.1em !important;
 }
 
+/* The site's header on a wide screen: with larger text its links take two rows rather than pushing
+   Download past the window's edge. */
+@media (min-width: 960px) {
+  html[data-a11y-text] .site-menu {
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+  }
+  html[data-a11y-text] .nav-main {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 0.25rem;
+  }
+}
+
 /* The docs' header on a phone is one row of a fixed height, so with larger text it keeps the logo
    and Menu at their usual size and leaves Download out. */
 @media (max-width: 959px) {
