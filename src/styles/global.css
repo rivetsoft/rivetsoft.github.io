@@ -3424,6 +3424,17 @@ a.home-shelf-app:hover img {
   margin-top: 1.2rem;
 }
 
+/* An app page whose hero has Get Plugins keeps three buttons on a line: GitHub is a quieter link under them. */
+.cta-quiet {
+  margin: 0.9rem 0 0;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.cta-quiet a {
+  color: inherit;
+}
+
 @media (min-width: 800px) {
   .band-facts {
     padding-top: 0;
@@ -4329,6 +4340,49 @@ picture {
 .callout-desktop { --callout: #e07aab; }
 .callout-mixtape { --callout: #3ecf9a; }
 .callout-burrow-bubble { --callout: #8ad4f6; }
+.callout-market { --callout: #f7f2f4; }
+/* The Marketplace spans both columns: its picture and words side by side on a wide screen. */
+@media (min-width: 900px) {
+  .callout-market {
+    grid-column: 1 / -1;
+    flex-direction: row;
+  }
+  .callout-market .callout-pic {
+    flex: 0 0 50%;
+    border-bottom: 0;
+    border-right: 2px solid #24121b;
+  }
+}
+.callout-name svg {
+  width: 32px;
+  height: 32px;
+}
+.market-apps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.6rem 0 0.2rem;
+  padding: 0;
+  list-style: none;
+}
+.market-apps a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  border: 2px solid #24121b;
+  background: #fff270;
+  color: #24121b;
+  box-shadow: 3px 3px 0 #24121b;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.market-apps img {
+  border: 0;
+  background: transparent;
+}
 .callout-pic {
   display: block;
   aspect-ratio: 16 / 9;

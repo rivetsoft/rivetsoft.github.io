@@ -17,6 +17,13 @@
       "line": "A server you run yourself, for the Rivet apps and your Rivets (the AI bots you chat with in Riveting). Your data never reaches our servers, because we don't have any.",
       "short": "The Rivet server you host yourself"
     },
+    "gaugectl": {
+      "name": "gaugectl",
+      "headline": "See what's eating your server.",
+      "line": "Every process with its share of the processor, memory and disk, live graphs for the rest, and End Process for the one that won't quit, in any terminal, over SSH too.",
+      "short": "Watch the processor, memory, disks and network, and end processes, in a terminal",
+      "pending": true
+    },
     "bookmarks": {
       "name": "Rivet Bookmarks",
       "headline": "Finally use the bookmarks you saved.",
@@ -62,6 +69,13 @@
       "headline": "Get the point. In four styles.",
       "line": "Installs Rivet's Modern, Retro, Glass and Beige pointers, and any a plugin adds, as cursor themes your desktop and its apps can use.",
       "short": "Modern, Retro, Glass and Beige cursor themes for any desktop"
+    },
+    "diskjockey": {
+      "name": "Rivet Disk Jockey",
+      "headline": "Drop the image.",
+      "line": "Write a disk image to a USB stick, read it back to check, and eject. It formats, mounts and names your drives too, and shows how full and how healthy they are.",
+      "short": "Manage drives and write images to USB sticks",
+      "promo": "Make a USB stick you can actually boot from"
     },
     "edit": {
       "name": "Rivet Edit",
@@ -161,7 +175,7 @@
       "name": "Rivet Snip",
       "headline": "Point a big red arrow at the bug.",
       "line": "Clip a screenshot, then crop it and add arrows, boxes, text and numbered steps. Blur replaces what's under it with blocks of color in the saved picture, so nobody can lift it off.",
-      "short": "Clip and mark up screenshots"
+      "short": "Clip and mark up screenshots, and record the screen"
     },
     "terminal": {
       "name": "Rivet Terminal",

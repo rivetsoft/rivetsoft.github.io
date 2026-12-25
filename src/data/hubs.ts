@@ -25,6 +25,5 @@ export const desktopPages = [
   { path: "shell/", label: "Rivet Shell" },
   { path: "softcore/", label: "Softcore" },
   { path: "greeter/", label: "Rivet Greeter" },
-  { path: "plugins/", label: "Plugins" },
   { path: "docs/mixtape/", label: "Rivet Mixtape" },
 ] as const;
