@@ -84,7 +84,7 @@ const waitingNames = (
   )
 }
 {
-  waiting.length > 0 && (
+  waitingNames.length > 0 && (
     <p>
       {slug ? "This download is not published yet" : `Not published ${kind === "freebsd" ? "for FreeBSD" : kind === "archive" ? "as a portable build" : "as an AppImage"} yet`}
       {slug ? "" : `: ${waitingNames.join(", ")}`}.{kind === "freebsd" ? "" : <> Look on{" "}

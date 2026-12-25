@@ -5363,12 +5363,20 @@
     "message": "然后在 Rivet Manager 里安装应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "not_published_for_freebsd_yet_f1eb83": {
-    "message": "尚未发布 FreeBSD 版：Rivet Shell、Softcore、Rivet Greeter。",
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "尚未发布 FreeBSD 版：Rivet Greeter。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_reader_needs_and_rivet_02c37b": {
-    "message": "Rivet Reader 需要 <0/>，Rivet Cinema 需要 <1/>。",
+  "rivet_shell_s_lock_screen_9a697f": {
+    "message": "Rivet Shell 的锁屏需要 <0/>，Rivet Reader 需要 <1/>，Rivet Cinema 需要 <2/>。Rivet Shell 在那里还需要什么，见<3>它的页面</3>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_freebsd_build_is_7527a6": {
+    "message": "Softcore 的 FreeBSD 版也是 alpha 版，还没在真实显示器上试过。它的 <0/> 会为所有用户安装，并把它加入登录界面；Rivet Manager 只为你安装，不加入登录界面。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_it_needs_are_fa2dce": {
+    "message": "它需要的软件包见 <0>Softcore 的页面</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_checks_for_new_9f57a2": {
@@ -7791,6 +7799,10 @@
     "message": "一个有面板、Dock、启动器和壁纸的 Wayland 桌面 Shell。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_freebsd_683b9e": {
+    "message": "在 FreeBSD 上",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "lock_screen_and_idle_b8532a": {
     "message": "锁屏和空闲",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -7829,6 +7841,14 @@
   },
   "a_build_run_from_the_8b9c63": {
     "message": "从 <0/> 文件夹运行的构建版本不会添加启动器条目，也不会添加服务。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_runs_on_freebsd_1bbb62": {
+    "message": "Rivet Shell 也能在 FreeBSD 15 上运行，同样是 alpha 版。从它的发布中下载以 -x86_64-freebsd.tar.gz 结尾的文件，或按照 <0>FreeBSD 的步骤</0> 操作。它需要一个支持 layer-shell 的合成器（Sway 和 niri 都有 FreeBSD 软件包），以及几个自己的软件包：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_lock_screen_checks_your_b4c38f": {
+    "message": "锁屏通过 unix-selfauth-helper 检查你的密码；没有它就没有 Lock。Wi-Fi 和蓝牙控制需要 NetworkManager 和 BlueZ，电脑睡眠前锁屏需要 logind，所以这些在 FreeBSD 上不显示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "tells_the_running_shell_what_7c7416": {
@@ -7979,8 +7999,8 @@
     "message": "电脑闲置时，Shell 会依次调暗屏幕、锁屏、关闭屏幕和挂起，各自的等待时间在 Settings, Idle & Lock 里设置。默认是 4 分钟调暗、5 分钟锁屏、10 分钟关闭屏幕；挂起默认关闭。有应用保持屏幕常亮、开着 Keep Awake，或者正在播放音乐或视频时，这些都会暂缓。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_also_locks_before_the_1a3a30": {
-    "message": "它还会在电脑睡眠前锁屏，以及在 <0/> 或 <1/> 时锁屏。锁屏通过 PAM 检查你的密码。在 Idle & Lock 页面上可以选择它的布局，是否显示日期、你的头像和名字、电池和正在播放的内容，壁纸要压暗多少，以及一条留言，比如捡到电脑的人该联系谁。Try It（或 <2/>）可以在不锁定任何东西的情况下预览它。",
+  "it_also_locks_before_the_9612ba": {
+    "message": "它还会在电脑睡眠前锁屏，以及在 <0/> 或 <1/> 时锁屏。锁屏通过 PAM（在 FreeBSD 上通过 unix-selfauth-helper）检查你的密码。在 Idle & Lock 页面上可以选择它的布局，是否显示日期、你的头像和名字、电池和正在播放的内容，壁纸要压暗多少，以及一条留言，比如捡到电脑的人该联系谁。Try It（或 <2/>）可以在不锁定任何东西的情况下预览它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_use_another_locker_choose_ea0dc4": {
@@ -8041,6 +8061,10 @@
   },
   "if_a_tool_is_missing_b65f53": {
     "message": "缺了某个工具，对应的控件就不显示，仅此而已。这些工具包括 <0/>、<1/>（Sound 弹窗和页面）、<2/>、<3/>、<4/>、<5/>、<6/> 和 <7/>。音乐和视频只需要一个支持 MPRIS 的播放器。Night Light 不需要任何工具：在允许程序设置屏幕颜色的合成器上（wlr-gamma-control，Softcore 就是其中之一），shell 会在 Displays 页面里自己给屏幕调色。当 wlsunset 或 gammastep 等其他夜间模式程序在运行时，shell 会把屏幕交给它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_the_battery_comes_e7bc42": {
+    "message": "在 FreeBSD 上，电池信息来自 ACPI，网络来自系统的网络接口，没装 <1/> 时音量来自基本系统的 <0/>，亮度来自 backlight(4)。挂起、重启和关机只对 <2/> 组的成员显示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -8913,6 +8937,18 @@
   },
   "takes_it_all_away_again_7278ba": {
     "message": "会把这些全部拿掉。便携版需要 glibc 2.39 或更新（Ubuntu 24.04、Fedora 40、Debian 13 及之后），以及 Wayland 桌面通常都有的库：libseat、libinput、libgbm、EGL、libxkbcommon 和 PipeWire。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_runs_on_freebsd_15_a7907e": {
+    "message": "Softcore 能在 FreeBSD 15（x86_64）上以 alpha 版运行，还没在真实显示器上试过。每个发布都有 FreeBSD 版，它的 <0/> 会像在 Linux 上一样为所有用户安装。Rivet Manager 和 rivetctl 也能在那里安装它，只为你一人，但不会把它加入登录界面：那需要 <1/> 或 <2/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_libraries_the_gpu_drivers_136b70": {
+    "message": "库、GPU 驱动和 seatd 来自 FreeBSD 的软件包：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_once_load_the_gpu_39f00d": {
+    "message": "然后做一次：加载 GPU 驱动，启用 seatd 并加入 <0/> 组，再给 Softcore 一个运行时目录。<1>手册的 FreeBSD 一节</1>里有每条命令。屏幕共享和在后台冻结应用目前只在 Linux 上可用；截图可以用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_try_softcore_and_rivet_d35d02": {

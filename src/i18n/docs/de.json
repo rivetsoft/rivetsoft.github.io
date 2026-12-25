@@ -5363,12 +5363,20 @@
     "message": "Dann installierst du die Apps aus Rivet Manager.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "not_published_for_freebsd_yet_f1eb83": {
-    "message": "Noch nicht für FreeBSD veröffentlicht: Rivet Shell, Softcore, Rivet Greeter.",
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "Noch nicht für FreeBSD veröffentlicht: Rivet Greeter.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_reader_needs_and_rivet_02c37b": {
-    "message": "Rivet Reader braucht <0/>, Rivet Cinema <1/>.",
+  "rivet_shell_s_lock_screen_9a697f": {
+    "message": "Der Sperrbildschirm von Rivet Shell braucht <0/>, Rivet Reader <1/> und Rivet Cinema <2/>. Was Rivet Shell dort sonst noch braucht, steht auf <3>seiner Seite</3>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_freebsd_build_is_7527a6": {
+    "message": "Der FreeBSD-Build von Softcore ist ebenfalls eine Alpha, noch nicht auf einem echten Bildschirm ausprobiert. Sein <0/> installiert ihn für alle und fügt ihn dem Anmeldebildschirm hinzu; Rivet Manager installiert ihn nur für dich, ohne Anmeldebildschirm.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_it_needs_are_fa2dce": {
+    "message": "Die nötigen Pakete stehen auf <0>der Seite von Softcore</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_checks_for_new_9f57a2": {
@@ -7791,6 +7799,10 @@
     "message": "Eine Wayland-Desktop-Shell mit Leiste, Dock, Starter und Hintergrundbild.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_freebsd_683b9e": {
+    "message": "Auf FreeBSD",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "lock_screen_and_idle_b8532a": {
     "message": "Sperrbildschirm und Leerlauf",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -7829,6 +7841,14 @@
   },
   "a_build_run_from_the_8b9c63": {
     "message": "Ein aus dem Ordner <0/> gestarteter Build legt weder Starter-Eintrag noch Dienst an.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_runs_on_freebsd_1bbb62": {
+    "message": "Rivet Shell läuft auch auf FreeBSD 15, als Alpha. Lade die Datei, die auf -x86_64-freebsd.tar.gz endet, aus seinem Release herunter, oder folge <0>den Schritten für FreeBSD</0>. Es braucht einen Compositor mit layer-shell (Sway und niri haben beide FreeBSD-Pakete) und ein paar eigene Pakete:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_lock_screen_checks_your_b4c38f": {
+    "message": "Der Sperrbildschirm prüft dein Passwort über unix-selfauth-helper; ohne ihn gibt es kein Lock. Die WLAN- und Bluetooth-Regler brauchen NetworkManager und BlueZ, und das Sperren vor dem Schlafen braucht logind, deshalb erscheinen sie auf FreeBSD nicht.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "tells_the_running_shell_what_7c7416": {
@@ -7979,8 +7999,8 @@
     "message": "Bleibt der Computer unberührt, dimmt die Shell den Bildschirm, sperrt ihn, schaltet die Bildschirme ab und versetzt in Bereitschaft, jeweils nach eigener Zeit unter Settings, Idle & Lock. Ab Werk sind es 4 Minuten bis zum Dimmen, 5 bis zum Sperren und 10 bis zum Abschalten; Bereitschaft ist aus. Eine App, die den Bildschirm wach hält, Keep Awake oder laufende Musik oder Video halten das auf.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_also_locks_before_the_1a3a30": {
-    "message": "Sie sperrt auch, bevor der Computer schläft, und bei <0/> oder <1/>. Der Sperrbildschirm prüft dein Passwort mit PAM. Auf der Seite Idle & Lock wählst du sein Layout, ob er Datum, Bild und Name, Akku und Gespieltes zeigt, wie stark er den Hintergrund abdunkelt, und eine Nachricht, etwa wen man anrufen soll, falls der Computer gefunden wird. Try It (oder <2/>) zeigt ihn, ohne etwas zu sperren.",
+  "it_also_locks_before_the_9612ba": {
+    "message": "Sie sperrt auch, bevor der Computer schläft, und bei <0/> oder <1/>. Der Sperrbildschirm prüft dein Passwort mit PAM, auf FreeBSD über unix-selfauth-helper. Auf der Seite Idle & Lock wählst du sein Layout, ob er Datum, Bild und Name, Akku und Gespieltes zeigt, wie stark er den Hintergrund abdunkelt, und eine Nachricht, etwa wen man anrufen soll, falls der Computer gefunden wird. Try It (oder <2/>) zeigt ihn, ohne etwas zu sperren.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_use_another_locker_choose_ea0dc4": {
@@ -8041,6 +8061,10 @@
   },
   "if_a_tool_is_missing_b65f53": {
     "message": "Fehlt ein Werkzeug, erscheint die Bedienung einfach nicht. Die Liste umfasst <0/>, <1/> (Popup und Seite Sound), <2/>, <3/>, <4/>, <5/>, <6/> und <7/>. Musik und Video brauchen nur einen Player, der MPRIS spricht. Night Light braucht kein Werkzeug: Auf einem Compositor, der Programme die Farben der Bildschirme setzen lässt (wlr-gamma-control), darunter Softcore, tönt die Shell sie selbst, über die Seite Displays. Solange ein anderes Nachtlicht-Programm wie wlsunset oder gammastep läuft, überlässt die Shell ihm die Bildschirme.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_the_battery_comes_e7bc42": {
+    "message": "Auf FreeBSD kommt der Akku aus ACPI, das Netzwerk aus den Schnittstellen des Systems, die Lautstärke aus dem <0/> des Basissystems, wenn <1/> nicht installiert ist, und die Helligkeit aus backlight(4). Bereitschaft, Neu starten und Ausschalten erscheinen für Mitglieder der Gruppe <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -8913,6 +8937,18 @@
   },
   "takes_it_all_away_again_7278ba": {
     "message": "nimmt alles wieder weg. Der portable Build braucht glibc 2.39 oder neuer (Ubuntu 24.04, Fedora 40, Debian 13 und neuer) und die Bibliotheken, die ein Wayland-Desktop meist hat: libseat, libinput, libgbm, EGL, libxkbcommon und PipeWire.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_runs_on_freebsd_15_a7907e": {
+    "message": "Softcore läuft auf FreeBSD 15 (x86_64) als Alpha, noch nicht auf einem echten Bildschirm ausprobiert. Jedes Release hat einen FreeBSD-Build, dessen <0/> ihn für alle installiert, wie unter Linux. Rivet Manager und rivetctl installieren ihn dort auch, nur für dich, setzen ihn aber nicht auf den Anmeldebildschirm: dafür braucht es <1/> oder <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_libraries_the_gpu_drivers_136b70": {
+    "message": "Die Bibliotheken, die GPU-Treiber und seatd kommen aus den Paketen von FreeBSD:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_once_load_the_gpu_39f00d": {
+    "message": "Dann, einmalig: den GPU-Treiber laden, seatd einschalten und der Gruppe <0/> beitreten, und Softcore einen Laufzeitordner geben. <1>Der FreeBSD-Abschnitt des Handbuchs</1> hat jeden Befehl. Bildschirmfreigabe und das Einfrieren von Apps im Hintergrund gibt es vorerst nur unter Linux; Bildschirmfotos funktionieren.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_try_softcore_and_rivet_d35d02": {

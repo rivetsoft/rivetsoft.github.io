@@ -78,7 +78,12 @@ for (const system of ["freebsd", "ghostbsd"]) {
   check(`${system}: Files keeps its Linux AppImage as the other download`, files.bsdLines.some((line) => /Other downloads/.test(line)) && files.linux.some((href) => /Rivet_Files-.*\.AppImage$/.test(href)), files);
   check(`${system}: Files hides the Arch tab`, files.archTab === false, files.archTab);
 
-  for (const slug of ["shell", "softcore", "greeter"]) {
+  for (const slug of ["shell", "softcore"]) {
+    const page = await visit(system, `${slug}/`);
+    check(`${system}: ${slug}'s downloads are its FreeBSD build`, freebsdFile(page.hero) && freebsdFile(page.band) && page.bsdLines.some((line) => /Other downloads/.test(line)), page);
+  }
+
+  for (const slug of ["greeter"]) {
     const page = await visit(system, `${slug}/`);
     check(`${system}: ${slug} says it isn't on FreeBSD yet`, page.bsdLines.some((line) => /Not available on FreeBSD yet/.test(line)) && /Not on FreeBSD yet/.test(page.hero?.text ?? ""), page);
     check(`${system}: ${slug} has no Linux download button`, !page.band && page.hero?.href === "#download", page);

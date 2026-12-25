@@ -5363,12 +5363,20 @@
     "message": "あとはRivet Managerからアプリをインストールします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "not_published_for_freebsd_yet_f1eb83": {
-    "message": "FreeBSD版がまだないもの：Rivet Shell、Softcore、Rivet Greeter。",
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "FreeBSD版がまだないもの：Rivet Greeter。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_reader_needs_and_rivet_02c37b": {
-    "message": "Rivet Readerには<0/>、Rivet Cinemaには<1/>が必要です。",
+  "rivet_shell_s_lock_screen_9a697f": {
+    "message": "Rivet Shellのロック画面には<0/>、Rivet Readerには<1/>、Rivet Cinemaには<2/>が必要です。Rivet Shellがほかに必要なものは<3>そのページ</3>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_freebsd_build_is_7527a6": {
+    "message": "SoftcoreのFreeBSD版もアルファ版で、実際の画面ではまだ試していません。その<0/>は全員向けにインストールし、ログイン画面に追加します。Rivet Managerはあなただけにインストールし、ログイン画面には追加しません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_it_needs_are_fa2dce": {
+    "message": "必要なパッケージは<0>Softcoreのページ</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_checks_for_new_9f57a2": {
@@ -7791,6 +7799,10 @@
     "message": "パネル、ドック、ランチャー、壁紙のあるWaylandデスクトップシェル。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_freebsd_683b9e": {
+    "message": "FreeBSDで",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "lock_screen_and_idle_b8532a": {
     "message": "ロック画面とアイドル",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -7829,6 +7841,14 @@
   },
   "a_build_run_from_the_8b9c63": {
     "message": "<0/>フォルダーから実行したビルドは、ランチャーの項目もサービスも追加しません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_runs_on_freebsd_1bbb62": {
+    "message": "Rivet ShellはFreeBSD 15でもアルファ版として動きます。リリースから-x86_64-freebsd.tar.gzで終わるファイルをダウンロードするか、<0>FreeBSDの手順</0>に従ってください。layer-shell対応のコンポジター（SwayとniriにはどちらもFreeBSDのパッケージがあります）と、いくつかのパッケージが必要です：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_lock_screen_checks_your_b4c38f": {
+    "message": "ロック画面はunix-selfauth-helperでパスワードを確認します。これがないとLockはありません。Wi-FiとBluetoothの操作にはNetworkManagerとBlueZが、スリープ前のロックにはlogindが必要なので、FreeBSDでは表示されません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "tells_the_running_shell_what_7c7416": {
@@ -7979,8 +7999,8 @@
     "message": "コンピューターを触らずにいると、シェルは画面を暗くし、ロックし、画面をオフにし、サスペンドします。それぞれの時間はSettings、Idle & Lockで決めます。初期状態では暗くなるまで4分、ロックまで5分、画面オフまで10分で、サスペンドはオフです。画面をスリープさせないアプリ、Keep Awake、音楽や動画の再生中は、これらを止めます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_also_locks_before_the_1a3a30": {
-    "message": "コンピューターがスリープする前と、<0/>や<1/>でもロックします。ロック画面はPAMでパスワードを確認します。Idle & Lockページでは、レイアウト、日付・自分の写真と名前・バッテリー・再生中の曲を表示するか、壁紙をどれくらい暗くするか、そしてコンピューターを拾った人への連絡先などのメッセージを選べます。Try It（または<2/>）で、何もロックせずに表示を確認できます。",
+  "it_also_locks_before_the_9612ba": {
+    "message": "コンピューターがスリープする前と、<0/>や<1/>でもロックします。ロック画面はPAMで（FreeBSDではunix-selfauth-helperで）パスワードを確認します。Idle & Lockページでは、レイアウト、日付・自分の写真と名前・バッテリー・再生中の曲を表示するか、壁紙をどれくらい暗くするか、そしてコンピューターを拾った人への連絡先などのメッセージを選べます。Try It（または<2/>）で、何もロックせずに表示を確認できます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_use_another_locker_choose_ea0dc4": {
@@ -8041,6 +8061,10 @@
   },
   "if_a_tool_is_missing_b65f53": {
     "message": "ツールがなければ、その操作は表示されないだけです。一覧には<0/>、<1/>（Soundのポップアップとページ）、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>があります。音楽と動画には、MPRISに対応したプレーヤーさえあれば十分です。Night Lightにツールは要りません。プログラムが画面の色を設定できるコンポジター（wlr-gamma-control、Softcoreもその一つ）では、シェルがDisplaysページから自分で画面に色をつけます。wlsunsetやgammastepなど別の夜間モードのプログラムが動いている間は、シェルは画面をそちらに任せます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_the_battery_comes_e7bc42": {
+    "message": "FreeBSDでは、バッテリーはACPIから、ネットワークはシステムのインターフェースから、音量は<1/>がないときベースシステムの<0/>から、明るさはbacklight(4)から取得します。スリープ、再起動、シャットダウンは<2/>グループのメンバーに表示されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_adds_an_item_f9032c": {
@@ -8913,6 +8937,18 @@
   },
   "takes_it_all_away_again_7278ba": {
     "message": "で、すべて元に戻します。ポータブルビルドには、glibc 2.39以降（Ubuntu 24.04、Fedora 40、Debian 13以降）と、Waylandデスクトップにふつうあるライブラリが必要です：libseat、libinput、libgbm、EGL、libxkbcommon、PipeWire。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_runs_on_freebsd_15_a7907e": {
+    "message": "SoftcoreはFreeBSD 15（x86_64）でアルファ版として動き、実際の画面ではまだ試していません。各リリースにFreeBSD版があり、その<0/>はLinuxと同じく全員向けにインストールします。Rivet Managerとrivetctlもあなただけにインストールしますが、ログイン画面には追加しません。それには<1/>か<2/>が必要です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_libraries_the_gpu_drivers_136b70": {
+    "message": "ライブラリ、GPUドライバー、seatdはFreeBSDのパッケージから入れます：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_once_load_the_gpu_39f00d": {
+    "message": "そのあと一度だけ：GPUのドライバーを読み込み、seatdを有効にして<0/>グループに入り、Softcoreに実行時フォルダーを用意します。各コマンドは<1>マニュアルのFreeBSDの節</1>にあります。画面共有とバックグラウンドのアプリの凍結は今のところLinuxだけです。スクリーンショットは使えます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_try_softcore_and_rivet_d35d02": {
