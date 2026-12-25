@@ -1,0 +1,35 @@
+---
+// Rivet Snip's page: the Generic page from its entry in src/data/apps.ts, with a row for recording.
+import AppPage from "../components/AppPage.astro";
+import { appBySlug, repoUrl } from "../data/apps";
+import { shotPic } from "../data/pics";
+import { url } from "../paths";
+
+const app = appBySlug("snip");
+---
+
+<AppPage
+  slug="snip"
+  hero={shotPic(app.cardShot!, app.cardAlt!)}
+  rows={[
+    {
+      pic: shotPic("rivet-snip-record-wide.png", "Rivet Snip asking what to record and with which sound, beside a finished recording being trimmed"),
+      title: "Roll tape. Trim the fumbling.",
+      line: "Record the whole screen, one window or a region you drag, with the microphone, the computer's sound or both.",
+      points: [
+        { icon: "cassette", text: "MP4 or WebM, saved in your Videos folder" },
+        { icon: "pager", text: "A tray icon shows the time and stops it" },
+        { icon: "cursor", text: "Trim the start and end once it's saved" },
+      ],
+    },
+  ]}
+  facts={app.points && { items: app.points.map((text) => ({ icon: "checkbox", text })) }}
+  download={{
+    lead: "x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root.",
+    links: [
+      { href: url("docs/getting-started/install/"), label: "Install guide" },
+      { href: url("docs/snip/"), label: "Docs" },
+      { href: `${repoUrl}/blob/main/apps/rivet-snip/CHANGELOG.md`, label: "Changelog" },
+    ],
+  }}
+/>

@@ -17,6 +17,7 @@ import ReaderBody from "../bodies/Reader.astro";
 import GreeterBody from "../bodies/Greeter.astro";
 import RivetctlBody from "../bodies/Rivetctl.astro";
 import CalendarBody from "../bodies/Calendar.astro";
+import SnipBody from "../bodies/Snip.astro";
 import GenericBody from "../bodies/Generic.astro";
 import { pageApps, type AppEntry } from "../data/apps";
 import { releaseFor } from "../data/releases";
@@ -59,6 +60,7 @@ const bodies = {
   greeter: GreeterBody,
   rivetctl: RivetctlBody,
   calendar: CalendarBody,
+  snip: SnipBody,
 } as const;
 const Body = app.template ? bodies[app.template] : null;
 // An app's page sits in its hub: the Apps hub under its group, or the Desktop hub.
