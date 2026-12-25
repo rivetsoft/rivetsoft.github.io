@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import { pageApps, programFor } from "../src/data/apps.ts";
-import { isRevoked, OFFICIAL_HOME, readPluginConf, readRevoked, selectPlugins, withAppPages } from "../src/data/plugin-model.ts";
+import { isRevoked, OFFICIAL_HOME, PERMISSIONS, readPluginConf, readRevoked, selectMarket, selectPlugins, withAppPages } from "../src/data/plugin-model.ts";
 
 const sum = "a".repeat(64);
 const release = (version: string, over: Record<string, unknown> = {}) => ({
@@ -167,8 +167,8 @@ describe("withAppPages", () => {
   });
 
   it("hides the saved official listings for apps without a page on the site", () => {
-    const registry = JSON.parse(readFileSync(new URL("../src/data/plugins.fallback.json", import.meta.url), "utf8"));
-    const shown = withAppPages(selectPlugins(registry), pageApps.map((app) => programFor(app)));
+    const registry = JSON.parse(readFileSync(new URL("../src/data/plugins.index.json", import.meta.url), "utf8"));
+    const shown = withAppPages(selectMarket(registry), pageApps.map((app) => programFor(app)));
     const official = shown.filter((plugin) => plugin.official).map((plugin) => plugin.id);
     for (const id of ["1password", "calendar", "color", "edit", "ftp", "notes"]) assert.ok(official.includes(id), `${id} shows`);
     for (const id of ["bookmarks", "contacts", "mail", "recap"]) assert.ok(!official.includes(id), `${id} needs an app with no page`);
@@ -186,12 +186,59 @@ describe("saved plugins", () => {
   });
 
   it("list Rivetsoft's official listings in the saved registry, each needing Rivet Shell 0.7.0", () => {
-    const registry = JSON.parse(readFileSync(new URL("../src/data/plugins.fallback.json", import.meta.url), "utf8"));
-    const official = selectPlugins(registry).filter((plugin) => plugin.official);
+    const registry = JSON.parse(readFileSync(new URL("../src/data/plugins.index.json", import.meta.url), "utf8"));
+    const official = selectMarket(registry).filter((plugin) => plugin.official && plugin.apps.includes("shell"));
     assert.deepEqual(
       official.map((plugin) => plugin.id).sort(),
       ["1password", "bookmarks", "calendar", "color", "contacts", "edit", "ftp", "mail", "notes", "recap"],
     );
     for (const plugin of official) assert.equal(plugin.minVersion, "0.7.0", plugin.id);
+  });
+});
+
+describe("selectMarket", () => {
+  const index = {
+    format: 1,
+    plugins: [
+      { ...listing({ id: "weather", releases: [release("1.1", { min_versions: { shell: "0.7.0" } }), release("1.0")] }), list: "shell", apps: ["shell"], official: false },
+      { ...listing({ id: "case", name: "Change Case", permissions: ["read", "write", "teleport"], screenshots: [{ url: "https://example.org/a.png", caption: "In Notes" }, { url: "http://example.org/b.png" }] }), list: "apps", apps: ["notes", "edit"], official: true },
+      { ...listing({ id: "weather", name: "Weather Notes", releases: [release("2.0", { min_versions: { notes: "0.9.0" } })] }), list: "apps", apps: ["notes"], official: false },
+      { ...listing({ id: "gone", name: "Gone" }), list: "apps", apps: ["files"], official: false },
+    ],
+    revoked: [
+      { list: "shell", id: "weather", versions: ["1.1"], reason: "It did more than it said." },
+      { list: "apps", id: "gone", versions: [], reason: "It did more than it said." },
+    ],
+  };
+
+  it("lists every list's plugins with the apps each is for", () => {
+    const plugins = selectMarket(index);
+    assert.deepEqual(plugins.map((plugin) => [plugin.name, plugin.apps.join(",")]), [["Change Case", "notes,edit"], ["Weather", "shell"], ["Weather Notes", "notes"]]);
+    const [caseChange, shell, notes] = plugins;
+    assert.equal(caseChange.official, true);
+    assert.deepEqual(caseChange.permissions, ["read", "write"]);
+    assert.deepEqual(caseChange.screenshots, [{ url: "https://example.org/a.png", caption: "In Notes" }]);
+    assert.deepEqual(notes.minVersions, { notes: "0.9.0" });
+    // A revocation takes back its own list's release only: the shell's 1.1, not the apps' Weather.
+    assert.equal(shell.version, "1.0");
+    assert.equal(notes.version, "2.0");
+  });
+
+  it("names the Rivet Shell a release needs from the index's per-app versions", () => {
+    const [plugin] = selectMarket({ plugins: [index.plugins[0]], revoked: [] });
+    assert.equal(plugin.version, "1.1");
+    assert.equal(plugin.minVersion, "0.7.0");
+  });
+
+  it("has a badge for every permission a listing may name", () => {
+    for (const name of ["read", "write", "network", "apps", "launch", "pins", "recent", "user", "power", "keys"]) assert.ok(PERMISSIONS[name]?.label && PERMISSIONS[name]?.means, name);
+  });
+
+  it("reads the saved index", () => {
+    const saved = JSON.parse(readFileSync(new URL("../src/data/plugins.index.json", import.meta.url), "utf8"));
+    const plugins = selectMarket(saved);
+    assert.ok(plugins.some((plugin) => plugin.id === "case" && plugin.apps.includes("notes") && plugin.permissions.includes("write")));
+    assert.ok(plugins.some((plugin) => plugin.apps.includes("shell")));
+    assert.throws(() => selectMarket({}));
   });
 });
