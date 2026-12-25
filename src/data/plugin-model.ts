@@ -164,7 +164,7 @@ export const PERMISSIONS: Record<string, { label: string; means: string }> = {
   network: { label: "Network", means: "Uses the internet" },
   apps: { label: "Apps", means: "Sees which apps are installed" },
   launch: { label: "Opens Apps", means: "Opens apps, files and folders" },
-  pins: { label: "Pins", means: "Sees and changes its own pinned apps" },
+  pins: { label: "Pins", means: "Sees and changes the dock's pinned apps" },
   recent: { label: "Recent Files", means: "Sees your recent files" },
   user: { label: "Your Name", means: "Sees your name and picture" },
   power: { label: "Power", means: "Locks, suspends, and asks to log out, restart or shut down" },
