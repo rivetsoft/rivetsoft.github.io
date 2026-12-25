@@ -110,7 +110,7 @@ const forApps = (apps: string[]) => apps.map((app) => marketAppName(app)).join("
             </p>
           ) : (
             <p class="plugin-how">
-              In {marketAppName(plugin.apps[0]!)}, open Preferences, Plugins and choose Get Plugins. Or run <code>rivetctl plugin install {plugin.id}</code>
+              In {marketAppName(plugin.apps[0]!)}, open Preferences, then Plugins, and choose Get Plugins. Or run <code>rivetctl plugin install {plugin.id}</code>
             </p>
           )}
         </li>
@@ -124,9 +124,11 @@ const forApps = (apps: string[]) => apps.map((app) => marketAppName(app)).join("
 
   <h2>What the badges mean</h2>
   <p>
-    A plugin for the apps says what it may see and change, and the app holds it to that: <strong>Reads</strong> and
-    <strong>Changes</strong> are about the file or note you have open, and <strong>Network</strong> means it uses the
-    internet. A plugin with no badge asked for nothing. You see the same badges in the app before you install one.
+    A plugin for the apps says what it may see and change, and the app runs it in a sandbox that holds it to that:
+    <strong>Reads</strong> and <strong>Changes</strong> are about the file or note you have open, and
+    <strong>Network</strong> means it uses the internet (fully enforced where bubblewrap is installed). A Rivet Shell
+    plugin's badges say what it asks the shell for; the shell doesn't sandbox it. A plugin with no badge asked for
+    nothing. You see the same badges in the app before you install one.
   </p>
 
   <h2>Share a plugin</h2>
