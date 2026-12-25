@@ -1,7 +1,5 @@
 ---
 import Base from "../layouts/Base.astro";
-import HubNav from "../components/HubNav.astro";
-import { desktopPages } from "../data/hubs";
 import { PERMISSIONS } from "../data/plugin-model";
 import { appPageFor, isBundled, marketAppName, marketApps, officialPlugins, pluginsGuidePath, sharedPlugins } from "../data/plugins";
 import { url } from "../paths";
@@ -30,7 +28,6 @@ const forApps = (apps: string[]) => apps.map((app) => marketAppName(app)).join("
     ]),
   ]}
 >
-  <HubNav name="Desktop" icon="rivet-shell.svg" tone="desktop" pages={desktopPages} current="plugins/" />
   <div class="column">
   <header class="blog-head">
     <h1>Marketplace</h1>

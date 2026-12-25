@@ -9,6 +9,8 @@ import { url } from "../paths";
 import { breadcrumb, siteRoot, websiteAndPerson } from "../seo";
 import Throwback from "../components/Throwback.astro";
 import webNotes from "../assets/cloud/web-notes.png";
+import pluginsShot from "../assets/shell/settings-plugins.jpg";
+import { marketAppsWithPlugins, marketPath } from "../data/plugins";
 import { fadeKeyframes, recolorCaption, recolors } from "../data/recolors";
 // Rivet in the maker's note, owning up to how it was all made.
 import vibesArt from "../assets/mascot/vibes.svg?raw";
@@ -215,6 +217,31 @@ const developers = [
           </div>
         </li>
       ))}
+      {/* The Marketplace, across both columns: Rivet Shell's Plugins page beside the apps it has plugins for. */}
+      <li class="callout callout-market">
+        <a class="callout-pic" href={url("plugins/")} tabindex="-1" aria-hidden="true">
+          <Screenshot img={pluginsShot} alt="" sizes={calloutSizes} />
+        </a>
+        <div class="callout-body">
+          <p class="callout-name">
+            <Throwback name="bolt" />
+            The Marketplace
+          </p>
+          <h3>Some assembly encouraged.</h3>
+          <p>Plugins put more on Rivet Shell's panel and launcher, and teach apps like Rivet Notes and Rivet Edit new tricks. Some are ours, the rest are shared by the people who wrote them, and none of them cost a thing.</p>
+          <ul class="market-apps">
+            {marketAppsWithPlugins.map((app) => (
+              <li>
+                <a href={url(marketPath(app.id))}>
+                  <img src={url(apps.find((entry) => entry.slug === app.slug)?.icon ?? "rivet-apps.svg")} width="24" height="24" alt="" loading="lazy" />
+                  {app.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a class="callout-more" href={url("plugins/")}>Browse the Marketplace →</a>
+        </div>
+      </li>
     </ul>
   </section>
   <svg class="grid-wave" viewBox="-20 -28 1240 268" preserveAspectRatio="none" aria-hidden="true">

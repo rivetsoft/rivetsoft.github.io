@@ -2,6 +2,7 @@
 import PageBand from "../components/PageBand.astro";
 import DownloadTabs from "../components/DownloadTabs.astro";
 import HeroDownload from "../components/HeroDownload.astro";
+import { marketCount, marketPath } from "../data/plugins";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
@@ -96,6 +97,7 @@ const looks = [
   <p>{app.summary} Nothing to import, and nothing locked in.</p>
   <div class="cta-actions">
     <HeroDownload slug="notes" />
+    {marketCount("notes") > 0 && <a class="btn btn-secondary" href={url(marketPath("notes"))}>Get Plugins</a>}
     <a class="btn btn-secondary" href={url("docs/notes/")}>Docs</a>
     <a class="btn btn-secondary" href={`${repoUrl}/tree/main/apps/rivet-notes`}>GitHub</a>
   </div>

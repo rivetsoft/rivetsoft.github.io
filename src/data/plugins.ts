@@ -127,5 +127,19 @@ export function appPageFor(plugin: PluginEntry): string | undefined {
   return app ? `${app.slug}/` : undefined;
 }
 
+/** Every plugin the Marketplace lists, for the apps with a page here. */
+export const marketPlugins: PluginEntry[] = [...officialPlugins, ...sharedPlugins]
+  .map((plugin) => ({ ...plugin, apps: plugin.apps.filter((app) => marketAppName(app)) }))
+  .filter((plugin) => plugin.apps.length > 0);
+
+/** How many plugins the Marketplace lists for an app. */
+export const marketCount = (id: string) => marketPlugins.filter((plugin) => plugin.apps.includes(id)).length;
+
+/** The Marketplace filtered to one app's plugins (a site path, for `url()`). */
+export const marketPath = (id: string) => `plugins/?app=${id}`;
+
+/** The apps with plugins in the Marketplace, for links to their filtered view. */
+export const marketAppsWithPlugins = marketApps.filter((app) => marketCount(app.id) > 0);
+
 /** The plugin guide in the docs (a site path, for `url()`). */
 export const pluginsGuidePath = "docs/shell/plugins/";

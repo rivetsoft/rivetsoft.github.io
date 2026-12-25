@@ -2,6 +2,7 @@
 import PageBand from "../components/PageBand.astro";
 import DownloadTabs from "../components/DownloadTabs.astro";
 import HeroDownload from "../components/HeroDownload.astro";
+import { marketCount, marketPath } from "../data/plugins";
 import ReleaseBlock from "../components/ReleaseBlock.astro";
 import Screenshot from "../components/Screenshot.astro";
 import Throwback from "../components/Throwback.astro";
@@ -119,6 +120,7 @@ const numbers = [
   <p>{app.summary} Fill the window with every bar and panel, or keep a short toolbar and the files.</p>
   <div class="cta-actions">
     <HeroDownload slug="files" />
+    {marketCount("files") > 0 && <a class="btn btn-secondary" href={url(marketPath("files"))}>Get Plugins</a>}
     <a class="btn btn-secondary" href={url("docs/files/")}>Docs</a>
     <a class="btn btn-secondary" href={`${repoUrl}/tree/main/apps/rivet-files`}>GitHub</a>
   </div>

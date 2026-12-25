@@ -10,6 +10,7 @@ import { groupPaths } from "../data/hubs";
 import { cloudPages } from "../data/burrow-bubble";
 import { resources } from "../data/resources";
 import { mixtape } from "../data/mixtape";
+import { marketAppsWithPlugins, marketPath } from "../data/plugins";
 import RivetsoftLogo from "./RivetsoftLogo.astro";
 
 const groups = appCategories
@@ -82,7 +83,14 @@ const social = [
             <li data-en-only={app.comingSoon ? "true" : undefined}>{app.comingSoon ? <span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span> : <a href={url(`${app.slug}/`)}>{app.name}</a>}</li>
           ))}
           <li><a href={url(mixtape.docs)}>{mixtape.name}</a></li>
-          <li><a href={url("plugins/")}>Plugins</a></li>
+        </ul>
+      </section>
+      <section class="rf-col" aria-labelledby="rf-market">
+        <h2 id="rf-market"><a href={url("plugins/")}>Marketplace</a></h2>
+        <ul>
+          {marketAppsWithPlugins.map((app) => (
+            <li><a href={url(marketPath(app.id))}>{`Plugins for ${app.name}`}</a></li>
+          ))}
         </ul>
       </section>
       <section class="rf-col" aria-labelledby="rf-cloud" data-en-only="true">
