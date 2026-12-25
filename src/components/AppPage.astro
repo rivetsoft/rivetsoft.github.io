@@ -75,8 +75,9 @@ const notes = releaseNotes && release ? renderMarkdown(release.notes.replace(/^\
     <HeroDownload slug={slug} />
     {plugins > 0 && <a class="btn btn-secondary" href={url(marketPath(slug))}>Get Plugins</a>}
     <a class="btn btn-secondary" href={url(`docs/${slug}/`)}>Docs</a>
-    <a class="btn btn-secondary" href={codeUrl}>GitHub</a>
+    {plugins === 0 && <a class="btn btn-secondary" href={codeUrl}>GitHub</a>}
   </div>
+  {plugins > 0 && <p class="cta-quiet"><a href={codeUrl}>GitHub</a></p>}
   <a slot="art" class="app-hero-shot" href={hero.full ?? hero.img.src}>
     <Screenshot img={hero.img} alt={hero.alt} sizes={shotSizes.hero} eager />
   </a>

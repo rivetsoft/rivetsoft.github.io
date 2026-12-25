@@ -99,8 +99,9 @@ const looks = [
     <HeroDownload slug="notes" />
     {marketCount("notes") > 0 && <a class="btn btn-secondary" href={url(marketPath("notes"))}>Get Plugins</a>}
     <a class="btn btn-secondary" href={url("docs/notes/")}>Docs</a>
-    <a class="btn btn-secondary" href={`${repoUrl}/tree/main/apps/rivet-notes`}>GitHub</a>
+    {marketCount("notes") === 0 && <a class="btn btn-secondary" href={`${repoUrl}/tree/main/apps/rivet-notes`}>GitHub</a>}
   </div>
+  {marketCount("notes") > 0 && <p class="cta-quiet"><a href={`${repoUrl}/tree/main/apps/rivet-notes`}>GitHub</a></p>}
   <a slot="art" class="app-hero-shot" href={screenshot("notes-live-wide.png").src}>
     <Screenshot img={screenshot("notes-live-wide.png")} alt="Rivet Notes in the pink scheme, live mode, with Peek open" sizes={shotSizes.hero} eager />
   </a>

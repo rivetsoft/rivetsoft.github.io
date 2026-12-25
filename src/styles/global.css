@@ -3424,6 +3424,17 @@ a.home-shelf-app:hover img {
   margin-top: 1.2rem;
 }
 
+/* An app page whose hero has Get Plugins keeps three buttons on a line: GitHub is a quieter link under them. */
+.cta-quiet {
+  margin: 0.9rem 0 0;
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.cta-quiet a {
+  color: inherit;
+}
+
 @media (min-width: 800px) {
   .band-facts {
     padding-top: 0;
