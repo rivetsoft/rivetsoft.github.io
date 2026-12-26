@@ -8139,6 +8139,30 @@
     "message": "ロック画面とアイドル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "start_menu_d49f88": {
+    "message": "スタートメニュー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "power_menu_e53897": {
+    "message": "電源メニュー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "files_in_the_launcher_6244e1": {
+    "message": "ランチャーでファイル検索",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_screen_keyboard_fcc2ff": {
+    "message": "スクリーンキーボード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "network_bluetooth_and_vpn_53c0fd": {
+    "message": "ネットワーク、Bluetooth、VPN",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_5b1398": {
+    "message": "Softcoreでは",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "wallpaper_and_icons_90fade": {
     "message": "壁紙とアイコン",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8147,8 +8171,16 @@
     "message": "必要なもの",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_shell_is_a_wayland_f96671": {
+    "message": "Rivet ShellはWaylandシェルです。パネル（複数も可）、クイック設定、通知、オンスクリーン表示、ドック、ランチャー、スタートメニュー、ウィジェット、HUD、オーバービュー、スクリーンキーボード、ロック画面、壁紙を描きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_shell_the_panel_widgets_a4f4f2": {
     "message": "Rivet Shell：壁紙の上のパネル、ウィジェット、ドック",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_launcher_also_finds_your_2ad7cf": {
+    "message": "ランチャーではファイルも探せて、計算もできます。ウィジェットには時計、CPU、メモリ、バッテリーなどがあります。makoやdunstがすでに動いていれば、通知は出しゃばりません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_talks_to_the_compositor_462758": {
@@ -8199,6 +8231,10 @@
     "message": "デスクトップのウィジェットを配置する",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "opens_or_closes_the_overview_2815f2": {
+    "message": "オーバービューを開く・閉じる、または配置を変える",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "control_center_b09d97": {
     "message": "control-center",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8217,6 +8253,22 @@
   },
   "opens_or_closes_that_popup_ef082b": {
     "message": "そのポップアップを開く・閉じる",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugin_id_868b45": {
+    "message": "plugin ID",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_a_plugin_ee4c98": {
+    "message": "プラグインのポップアップを開閉します。追加できるのは<0/>、<1/>、",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_597298": {
+    "message": "softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_softcore_item_s_popup_614598": {
+    "message": "Softcore項目のポップアップ（Softcore上で）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "app_menu_724c92": {
@@ -8279,6 +8331,26 @@
     "message": "、<0/>、<1/>、または画像のパス",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "the_wallpaper_from_the_wallpaper_87f0ca": {
+    "message": "壁紙フォルダーからの壁紙。<0/>だけなら壁紙項目のポップアップを開きます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_types_9b5c9f": {
+    "message": "スクリーンキーボード。<0/>でテキストを入力します",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zooms_the_screen_softcore_s_519ce7": {
+    "message": "画面をズームします。Softcoreの拡大鏡か、Hyprlandのズームです。ほかのコンポジターでは何もしません",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reindex_797161": {
+    "message": "reindex",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "builds_the_launcher_s_file_9e98ae": {
+    "message": "ランチャーのファイルインデックスを作り直します",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "locks_or_unlocks_the_screen_26df6a": {
     "message": "画面をロック・ロック解除",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8321,6 +8393,86 @@
   },
   "the_overview_is_a_dashboard_8c81bc": {
     "message": "オーバービューは自分で並べられるダッシュボードで、メディア、カレンダー、クイック設定、天気、壁紙のタブがあります。設定のDesktopページか時計のオプションで時計用にオンにすると、時計をクリックして開けます。<0/>でキーから開けます。DesktopページにはHUDもあり、Widgetsから移ってきました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_is_for_297e48": {
+    "message": "スタートメニューは、入力するよりクリックしたい人のためのものです。設定のPluginsページでオンにすると、ボタンがパネルの先頭に入ります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_has_a_search_box_bf7194": {
+    "message": "開いてすぐ入力できる検索ボックス、ピン留めしたアプリのグリッド（ドラッグで並べ替え、右クリックでピン留め・解除）、カテゴリ別またはA〜Z順のAll Apps、最近使ったファイル、自分の名前と写真、そしてLock、Suspend、Log Out、Restart、Shut Downがあります。Softcoreでは、Superキーだけを押して開くこともできます。キーボードでもスクリーンリーダーでも使えます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_a_new_setup_the_f9ede5": {
+    "message": "新しいセットアップでは、電源メニューは画面中央のダイアログとして開きます。自分の写真と名前、各アクションが何をするかの一行、アクションごとの文字キーつきです。RestartとShut Downは30秒のカウントダウンつきで、押し間違いを取り消せます。Log Outは先に確認します。リスト形式と横並び形式も、Power項目の設定に残っています。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "type_a_few_words_in_96ef53": {
+    "message": "ランチャーにいくつか言葉を入力すると、書類、デスクトップ、ダウンロードとRivet Notesの保管庫にあるファイルのうち、名前か本文にその言葉を含むものが、一致した箇所の前後の言葉とともにFilesの下に表示されます。Enterで開き、Ctrl+Enterか右クリックメニューでファイルマネージャーに表示します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_reads_plain_text_markdown_9d182e": {
+    "message": "プレーンテキスト、Markdown、コード、OpenDocumentとOfficeのファイルを読み、Rivet ReaderのPDFエンジンが入っていればPDFも読みます。隠しフォルダー、<0/>で除外されたもの、鍵、キーリング、ブラウザーのプロファイルは決して読みません。読んだ内容がコンピューターの外に出ることもありません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_index_is_built_in_bb7a09": {
+    "message": "インデックスはバックグラウンドで最も低い優先度で作られ、バッテリー駆動中や負荷が高い間は待機し、256 MB以内に収まります。設定のLauncherページのFilesカードに、オン・オフのスイッチ、追加または除外するフォルダー、Rebuild Indexがあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_accessibility_page_has_high_b1b1f0": {
+    "message": "設定のAccessibilityページには、High contrast、Rivetアプリの文字サイズ（最大2倍）、Reduce motionがあります。実行中のアプリにもすぐ反映されます。ハイコントラストをオンにすると、背景は黒か白の無地になり、アクセントカラーはその上で読めるようになるまで暗く、または明るくなります。どのスタイルでも同じです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_accessibility_page_with_3572ac": {
+    "message": "設定のAccessibilityページ：High contrast、Text size、Reduce motion、スクリーンキーボード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turn_the_on_screen_keyboard_0984b3": {
+    "message": "スクリーンキーボードはAccessibilityページでオンにします。キーボード入力を受けているウィンドウに、自分のキーボード配列のキーで入力します。ShiftとCaps Lock、ファンクションキーのある記号ページ、矢印キーがあり、Ctrl、Alt、Super、AltGrは次のキーまで押したままになります。キーを押し続けるとリピートします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_comes_up_when_a_8fc409": {
+    "message": "テキスト欄が入力できる状態になると（コンポジターがそれを知らせる場合）表示され、パネルのKeyboard項目、<0/>、SoftcoreではMod+Alt+Kからも呼び出せます。下端にドッキングするか、ドラッグした場所に浮かべるかを選べ、サイズは5段階です。滞留入力では、ポインターをキーの上で止めるだけで入力でき、ボタンを押す必要はありません。いまはポインターで動きます。タッチは今後のリリースで対応します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_has_a_page_for_3aa8ca": {
+    "message": "設定にはそれぞれのページがあります。Networkには、有線接続と、接続または削除できるWi-Fiネットワークが並びます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_network_page_with_45eeb9": {
+    "message": "設定のNetworkページ：有線接続と、接続・削除・Detailsでの設定ができるWi-Fiネットワーク",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "details_on_a_wired_or_2a59a5": {
+    "message": "有線接続または保存済みのWi-Fi接続の<0>Details</0>では、IPv4とIPv6を自動か手動のアドレスにし、DNSサーバー、プロキシ、自動で接続するかどうか、従量制かどうかを設定します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "join_another_network_joins_a_0176a1": {
+    "message": "<0>Join Another Network</0>で、非公開のネットワークや、WPA2またはWPA3 Enterpriseのネットワーク（PEAP、TTLS、証明書を使うTLS）に接続します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_shows_a_saved_network_e37e73": {
+    "message": "<0>Share</0>は保存済みのネットワークをスマートフォン用のQRコードで表示し、<1>Hotspot</1>はこのコンピューターの接続をWi-Fiで共有します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "vpn_import_a_file_adds_925585": {
+    "message": "<0>VPN</0>：Import a FileでWireGuardの<1/>を追加できます。NetworkManagerのOpenVPNプラグインが入っていれば、OpenVPNの<2/>も追加できます。Forgetは接続を削除します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bluetooth_pairs_devices_that_show_0b85f0": {
+    "message": "<0>Bluetooth</0>では、照合するコードを表示するデバイス、コードの入力を求めるデバイス、PINのあるデバイスをペアリングできます。デバイスにはバッテリー残量が表示され、DetailsにはConnect automatically、ヘッドセットのサウンドプロファイル、Send a Fileがあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_printers_page_shows_each_d35d03": {
+    "message": "設定のPrintersページには、各プリンターの状態と印刷キューが表示されます。ジョブの一時停止やキャンセル、デフォルトの設定、テストページの印刷、プリンターの追加と削除ができます。CUPSで動きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_printers_page_with_2c7677": {
+    "message": "設定のPrintersページ：2台のプリンター、印刷キュー、一時停止・キャンセル・テストページ印刷のボタン",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "under_softcore_settings_has_a_0491c9": {
+    "message": "Softcoreでは、設定にSoftcoreページも加わります。Sessionカードでは、ログイン時にウィンドウを開き直すかどうかを選びます：先に確認する、常に開き直す、オフ。KeysカードではSoftcoreのキーを変更できます。Changeを押してから、新しいキーを押します。Softcoreがすでに使っているキーなら設定が知らせ、ResetでSoftcoreの初期のキーに戻せます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "settings_wallpaper_picks_the_picture_ff983e": {
@@ -8369,6 +8521,10 @@
   },
   "what_went_wrong_when_the_512040": {
     "message": "シェルが止まったときに何がまずかったか",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_a_tool_is_missing_184046": {
+    "message": "ツールがなければ、その操作は表示されないだけです。一覧には<0/>、<1/>（Soundのポップアップとページ）、<2/>、<3/>（Networkページも）、<4/>（Bluetoothページも）、<5/>、<6/>、<7/>があります。PrintersページはCUPSで動きます。音楽と動画には、MPRISに対応したプレーヤーさえあれば十分です。Night Lightにツールは要りません。プログラムが画面の色を設定できるコンポジター（wlr-gamma-control、Softcoreもその一つ）では、シェルがDisplaysページから自分で画面に色をつけます。wlsunsetやgammastepなど別の夜間モードのプログラムが動いている間は、シェルは画面をそちらに任せます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_freebsd_the_battery_comes_e7bc42": {

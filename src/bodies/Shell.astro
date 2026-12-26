@@ -102,13 +102,13 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
     },
     {
       pic: await pic(osk, "The on-screen keyboard docked along the bottom of the screen"),
-      title: "Type without a keyboard.",
-      line: "The on-screen keyboard types into whatever window has the keyboard, with the keys of your own layout.",
+      title: "Type without a keyboard. Well, a real one.",
+      line: "The on-screen keyboard types into the window you're using, with the keys of your own layout.",
       points: [
         { icon: "pager", text: "Docks along the bottom or floats where you drag it, in five sizes" },
         { icon: "cursor", text: "Dwell typing: rest the pointer on a key and it types" },
-        { icon: "eye", text: "On Settings' Accessibility page, beside High contrast, a bigger text size and Reduce motion" },
-        { icon: "hourglass", text: "It works with the pointer for now; touch comes later" },
+        { icon: "eye", text: "Turned on from Settings' Accessibility page, beside High contrast, bigger text and Reduce motion" },
+        { icon: "hourglass", text: "It works with the pointer for now; touch comes in a later release" },
       ],
     },
     {
@@ -149,24 +149,24 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
     title: "Settings for all of it.",
     lead: "Twenty-five pages, from Wallpaper, Appearance and Panels to Network, Printers, Accessibility and Idle & Lock, and one more for Softcore when you run it.",
     items: [
-      { pic: await pic(settingsAppearance, "Rivet Shell settings, Appearance page, with the color preview, the style and the cursors"), name: "Appearance" },
-      { pic: await pic(settingsIcons, "Rivet Shell settings, Appearance page, with dynamic icons and their choices of tile shape and finish"), name: "Dynamic icons" },
-      { pic: await pic(settingsPanels, "Rivet Shell settings, Panels page, with a floating top panel and its items"), name: "Panels" },
-      { pic: await pic(settingsDesktop, "Rivet Shell settings, Desktop page, with the overview's switch and its tabs"), name: "Desktop" },
-      { pic: await pic(settingsWidgets, "Rivet Shell settings, Widgets page, with the clock, system readings and weather on the desktop"), name: "Widgets" },
-      { pic: await pic(settingsTitleBars, "Rivet Shell settings, Appearance page, Title bars: a preview, the button look, side and buttons, the title, the height, the app icon and other windows"), name: "Title bars" },
+      { pic: await pic(settingsAppearance, "Rivet Shell's Settings on the Appearance page, with the color preview, the style and the cursors"), name: "Appearance" },
+      { pic: await pic(settingsIcons, "Rivet Shell's Settings on the Appearance page, with dynamic icons and their choices of tile shape and finish"), name: "Dynamic icons" },
+      { pic: await pic(settingsPanels, "Rivet Shell's Settings on the Panels page, with a floating top panel and its items"), name: "Panels" },
+      { pic: await pic(settingsDesktop, "Rivet Shell's Settings on the Desktop page, with the overview's switch and its tabs"), name: "Desktop" },
+      { pic: await pic(settingsWidgets, "Rivet Shell's Settings on the Widgets page, with the clock, system readings and weather on the desktop"), name: "Widgets" },
+      { pic: await pic(settingsTitleBars, "Rivet Shell's Settings on the Appearance page, Title bars: a preview, the button look, side and buttons, the title, the height, the app icon and other windows"), name: "Title bars" },
       { pic: await pic(settingsDisplays, "Rivet Shell's Displays page, with three screens arranged and the first one's resolution, refresh rate, scale and rotation"), name: "Displays" },
-      { pic: await pic(settingsPlugins, "Rivet Shell settings, Plugins page, with Disk Space, the Start Menu and Get Plugins"), name: "Plugins" },
-      { pic: await pic(settingsLauncher, "Rivet Shell settings, Launcher page, with a grid or a list, where it opens and its size"), name: "Launcher" },
-      { pic: await pic(settingsNetwork, "Rivet Shell settings, Network page, with a wired connection and Wi-Fi networks to join, forget or set up in Details"), name: "Network" },
-      { pic: await pic(settingsPrinters, "Rivet Shell settings, Printers page, with two printers, a queue and buttons to pause, cancel and print a test page"), name: "Printers" },
-      { pic: await pic(settingsAccessibility, "Rivet Shell settings, Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard"), name: "Accessibility" },
+      { pic: await pic(settingsPlugins, "Rivet Shell's Settings on the Plugins page, with Disk Space, the Start Menu and Get Plugins"), name: "Plugins" },
+      { pic: await pic(settingsLauncher, "Rivet Shell's Settings on the Launcher page, with a grid or a list, where it opens and its size"), name: "Launcher" },
+      { pic: await pic(settingsNetwork, "Rivet Shell's Settings on the Network page, with a wired connection and Wi-Fi networks to join, forget or set up in Details"), name: "Network" },
+      { pic: await pic(settingsPrinters, "Rivet Shell's Settings on the Printers page, with two printers, a queue and buttons to pause, cancel and print a test page"), name: "Printers" },
+      { pic: await pic(settingsAccessibility, "Rivet Shell's Settings on the Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard"), name: "Accessibility" },
     ],
   }}
   download={{
     lead: release
-      ? "Early, so rough edges are expected. It also builds from source with Rust 1.88 or newer."
-      : "It builds from source with Rust 1.88 or newer. Rough edges are expected.",
+      ? "Alpha: the on-screen keyboard doesn't take touch yet, and more is on the way. It also builds from source with Rust 1.88 or newer."
+      : "It builds from source with Rust 1.88 or newer. Alpha: the on-screen keyboard doesn't take touch yet, and more is on the way.",
     links: [
       { href: url("docs/shell/"), label: "How to build and run it" },
       { href: url("plugins/"), label: "Plugins" },

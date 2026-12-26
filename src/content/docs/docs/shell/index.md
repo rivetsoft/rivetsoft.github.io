@@ -7,7 +7,7 @@ Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), q
 
 ![Rivet Shell: the panel, widgets and dock over a wallpaper](../../../../assets/screenshots/shell-wide.jpg)
 
-The launcher also finds your files and evaluates a sum. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.
+The launcher also finds your files and works out sums. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.
 
 It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire, and COSMIC. GNOME is not one of them. Under Softcore, `spawn=rivet-shell` in its settings starts the shell, and its default keys already open the launcher and the rest.
 
@@ -71,7 +71,7 @@ rivet-shell --install-service      # start it with your session; --remove-servic
 | `subpanel NAME` | Opens or closes that sub panel; add `open`, `close` or `stay` |
 | `wallpaper next`, `previous`, `random`, or a picture's path | The wallpaper, from the wallpaper folder; `wallpaper` alone opens the wallpaper item's popup |
 | `osk`, `osk show`, `osk hide` | The on-screen keyboard; `osk type TEXT` types the text |
-| `zoom in`, `out`, `off`, `toggle` | Zooms the screen: Softcore's magnifier, or Hyprland's zoom. Other compositors have none |
+| `zoom in`, `out`, `off`, `toggle` | Zooms the screen: Softcore's magnifier, or Hyprland's zoom. Does nothing on other compositors |
 | `reindex` | Builds the launcher's file index again |
 | `lock`, `unlock` | Locks or unlocks the screen |
 | `settings` | The Settings window |
@@ -114,7 +114,7 @@ The index is built in the background at the lowest priority, waits while the com
 
 ## Accessibility
 
-Settings, Accessibility has High contrast, a text size for the Rivet apps (up to twice the size) and Reduce motion. Running apps change at once. With high contrast on, backgrounds are plain black or white and the accent is darkened or lightened until it reads against them, in every style.
+Settings' Accessibility page has High contrast, a text size for the Rivet apps (up to twice the size) and Reduce motion. Running apps change at once. With high contrast on, backgrounds are plain black or white and the accent is darkened or lightened until it reads against them, in every style.
 
 ![Settings' Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard](../../../../assets/shell/settings-accessibility.jpg)
 
@@ -124,7 +124,7 @@ Turn the on-screen keyboard on from the Accessibility page. It types into whatev
 
 ![The on-screen keyboard docked along the bottom of the screen](../../../../assets/shell/osk.jpg)
 
-It comes up when a text field is ready for typing, where the compositor says so, and from the Keyboard panel item, `rivet-shell msg osk` or Mod+Alt+K on Softcore. It docks along the bottom or floats where you drag it, in five sizes. With dwell typing, rest the pointer on a key and it types, with no button to press. It works with the pointer for now; touch comes later.
+It comes up when a text field is ready for typing, where the compositor says so, and from the Keyboard panel item, `rivet-shell msg osk` or Mod+Alt+K on Softcore. It docks along the bottom or floats where you drag it, in five sizes. With dwell typing, rest the pointer on a key and it types, with no button to press. It works with the pointer for now; touch comes in a later release.
 
 ## Network, Bluetooth and VPN
 
@@ -140,7 +140,7 @@ Settings has a page for each. Network lists wired connections and the Wi-Fi netw
 
 ## Printers
 
-Settings, Printers shows each printer's state and queue. Pause or cancel jobs, set the default, print a test page, and add or remove printers. It works with CUPS.
+Settings' Printers page shows each printer's state and queue. Pause or cancel jobs, set the default, print a test page, and add or remove printers. It works with CUPS.
 
 ![Settings' Printers page, with two printers, a queue and buttons to pause, cancel and print a test page](../../../../assets/shell/settings-printers.jpg)
 
