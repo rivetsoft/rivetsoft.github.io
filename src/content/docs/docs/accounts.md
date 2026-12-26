@@ -8,7 +8,7 @@ Add your account once in Rivet Manager → Online Accounts (or in any Rivet app)
 There are three ways in, and they all lead to the same list:
 
 - **Rivet Manager:** Settings, Online Accounts.
-- **Rivet Shell:** Settings, Online Accounts, in the Account group beside System User.
+- **Rivet Shell:** Settings, Online Accounts, in the Account group beside Profile.
 - **Any app that uses accounts:** the account setup in Rivet Mail, Rivet Calendar, Rivet Contacts and Riveting.
 
 Most providers take an app password and you're done in a minute. Google and Microsoft want a little more paperwork, and most of this page is that paperwork.

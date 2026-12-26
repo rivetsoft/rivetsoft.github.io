@@ -57,7 +57,7 @@ sudo apt install qt6ct      # Debian, Ubuntu
 sudo pacman -S qt6ct        # Arch
 ```
 
-With qt6ct installed, Rivet Shell writes a color scheme from the colors above to `qt6ct/rivet-colors.conf` (and `qt5ct/rivet-colors.conf`) in your config home, and writes it again when they change. Open Qt apps restyle about 3 seconds later. The switch is in Rivet Shell settings, Applications, Qt apps, and it is on by default.
+With qt6ct installed, Rivet Shell writes a color scheme from the colors above to `qt6ct/rivet-colors.conf` (and `qt5ct/rivet-colors.conf`) in your config home, and writes it again when they change. Open Qt apps restyle about 3 seconds later. The switch is in Rivet Shell settings, App Colors, Apps built with Qt, and it is on by default.
 
 - **qt6ct's own settings.** When `qt6ct/qt6ct.conf` doesn't exist yet, Rivet writes one that picks its scheme. When it does, Rivet leaves it alone until you press "Use These Colors", which sets `custom_palette` and `color_scheme_path` under `[Appearance]` and keeps every other line. A scheme you pick in qt6ct afterwards wins.
 - **The session.** Qt loads qt6ct only when `QT_QPA_PLATFORMTHEME` names it. While Rivet's scheme is in use, Softcore sets it to `qt5ct` (qt6ct answers to that name too) for what it starts, and Rivet Shell does the same for apps from the launcher and dock and for apps that D-Bus or systemd start. If your session already sets `QT_QPA_PLATFORMTHEME`, yours stays. Under KDE Plasma nothing is set, because Plasma colors Qt apps itself.
@@ -69,7 +69,7 @@ With qt6ct installed, Rivet Shell writes a color scheme from the colors above to
 
 In Rivet Shell's Settings, Appearance, Colors, choose An Accent. It has nine accents: Blue, Green, Teal, Purple, Pink, Yellow, Orange, Red, Gray. Light or dark is Follow System, Light, or Dark.
 
-Style, on the same page, is something else: Modern or Retro, for the shell and every Rivet app. [Rivet Shell](/docs/shell/#style) has more.
+Style, on the same page, is something else: Modern, Retro, Glass or Aged Beige, for the shell and every Rivet app. [Rivet Shell](/docs/shell/#style) has more.
 
 ## Presets
 
