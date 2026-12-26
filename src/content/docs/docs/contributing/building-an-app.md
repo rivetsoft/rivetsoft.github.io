@@ -268,7 +268,7 @@ A new app stays held until it's ready: built and checked like the others, but ne
 1. **`utilities/lib/apps.sh`**: add it to `ALL_APPS` and give it a line in `app_select` with `HOLD=1`. Release commands that go through every app pass over a held one.
 2. **Cargo.toml**: `[package.metadata.rivet]`, with `held = true` under `[package.metadata.rivet.release]`, matching that line. [The rivet command](/docs/developers/rivet-command/) has every key.
 3. **CI**: add it to the `portable-release` list in `.github/workflows/ci.yml`, and to the list in `release.yml`'s description. CI then builds its release program and AppImage on every pull request.
-4. **Rivet Manager**: add it to `known()` in `crates/rivet-install/src/catalog.rs` with `held: true`, and a line in Rivet Manager's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
+4. **Rivet Manager**: add it to `order` under `[catalog]` in `rivet.toml` and run `rivet catalog`, which writes `crates/rivet-install/catalog.json` from each app's metadata, and add a line in Rivet Manager's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
 5. **AGENTS.md**: a row in the table of apps, and in the "used by" table for each crate it uses.
 6. **The top README**: an entry under Not released yet, with its screenshot.
 7. **Flatpak crate list**: if the app brought new crates into `Cargo.lock`, run `rivet flatpak-sources` and commit the result. CI checks it.
@@ -276,10 +276,10 @@ A new app stays held until it's ready: built and checked like the others, but ne
 
 ## 10. A Shell plugin, if it fits
 
-An app can put an item on Rivet Shell's panel or entries in its launcher through a plugin whose program is the app itself: `rivet-hello shell-plugin`, speaking JSON lines. Official plugins live in `apps/rivet-shell/data/plugins/NAME/plugin.conf`. Rivet Calendar and Rivet Color are good examples. Read [Plugins and hooks](/docs/shell/plugins/) first, and add a new ability to the plugin API for every plugin rather than special-casing one app. The app must still work with no shell.
+An app can put an item on Rivet Shell's panel or entries in its launcher through a plugin whose program is the app itself: `rivet-hello shell-plugin`, speaking JSON lines. Official plugins live in `shell/plugins/NAME/plugin.conf` in [rivetsoft/plugins](https://github.com/rivetsoft/plugins). Rivet Calendar and Rivet Color are good examples. Read [Plugins and hooks](/docs/shell/plugins/) first, and add a new ability to the plugin API for every plugin rather than special-casing one app. The app must still work with no shell.
 
 ## 11. From held to released
 
 1. **Held.** Merged with `HOLD=1`. People build it from source.
 2. **Coming soon.** Add it to `src/data/apps.ts` on this website with `comingSoon: true` and its screenshot, so it shows with a Coming soon badge and no downloads.
-3. **Released.** In one pull request in `rivetsoft/apps`, remove `HOLD=1` from `apps.sh` and `held: true` from `catalog.rs`, with a line in Rivet Manager's changelog. Then `rivet release bump hello`, `ship hello` and `live hello` make the release (see [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md)). On the website, remove `comingSoon` and add its docs under `src/content/docs/docs/hello/`.
+3. **Released.** In one pull request in `rivetsoft/apps`, remove `HOLD=1` from `apps.sh` and `held = true` from the app's Cargo.toml, and run `rivet catalog`, with a line in Rivet Manager's changelog. Then `rivet release bump hello`, `ship hello` and `live hello` make the release (see [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md)). On the website, remove `comingSoon` and add its docs under `src/content/docs/docs/hello/`.

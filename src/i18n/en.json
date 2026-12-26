@@ -463,8 +463,8 @@
     "message": "The Marketplace",
     "description": "Shown on /."
   },
-  "some_assembly_encouraged_bc0224": {
-    "message": "Some assembly encouraged.",
+  "some_assembly_required_2e4eb5": {
+    "message": "Some assembly required.",
     "description": "Shown on /."
   },
   "plugins_put_more_on_rivet_282340": {
@@ -1031,9 +1031,9 @@
     "message": "Your desktop's look",
     "description": "Shown on /cinema/, /longshot/."
   },
-  "modern_retro_or_glass_light_3c430c": {
-    "message": "Modern, Retro or Glass, light or dark, in your desktop's colors, like every Rivet app.",
-    "description": "Shown on /cinema/."
+  "modern_retro_glass_or_aged_510406": {
+    "message": "Modern, Retro, Glass or Aged Beige, light or dark, in your desktop's colors, like every Rivet app.",
+    "description": "Shown on /cinema/, /longshot/."
   },
   "x86_64_builds_for_ubuntu_ff258b": {
     "message": "x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root, and play through your system's libmpv.",
@@ -1183,6 +1183,10 @@
     "message": "Commands",
     "description": "Shown on 4 pages."
   },
+  "quick_actions_in_rivet_edit_5d8aa8": {
+    "message": "Quick Actions in Rivet Edit",
+    "description": "Shown on /docs/edit/, /edit/."
+  },
   "flatpak_89e71e": {
     "message": "Flatpak",
     "description": "Shown on /docs/files/, /releases/."
@@ -1281,10 +1285,6 @@
   },
   "go_to_file_a_few_9037aa": {
     "message": "Go to File: a few letters of the name or the path",
-    "description": "Shown on /edit/."
-  },
-  "the_rivet_edit_command_list_156a39": {
-    "message": "The Rivet Edit command list",
     "description": "Shown on /edit/."
   },
   "keys_you_already_know_471c61": {
@@ -1883,8 +1883,8 @@
     "message": "Pause and resume",
     "description": "Shown on /ftp/."
   },
-  "a_transfer_can_t_be_7f4dd4": {
-    "message": "A transfer can't be paused yet. On FTP and FTPS, Retry picks up a stopped file.",
+  "a_transfer_can_t_be_bc99a3": {
+    "message": "A transfer can't be paused yet. Retry picks up a stopped file where it left off.",
     "description": "Shown on /ftp/."
   },
   "several_transfers_at_once_dec689": {
@@ -1947,8 +1947,8 @@
     "message": "Your lock screen, at the door.",
     "description": "Shown on /greeter/."
   },
-  "it_takes_the_look_you_9fd7cd": {
-    "message": "It takes the look you chose for Rivet Shell's lock screen, Modern or Retro.",
+  "it_takes_the_look_you_8c13c2": {
+    "message": "It takes the look you chose for Rivet Shell's lock screen: Modern, Retro, Glass or Aged Beige.",
     "description": "Shown on /greeter/."
   },
   "your_wallpaper_accent_and_clock_5f26d5": {
@@ -2141,10 +2141,6 @@
   },
   "copy_it_open_it_in_7b069f": {
     "message": "Copy it, open it in another app, make it the wallpaper in Rivet Shell, or move it to the trash with Undo.",
-    "description": "Shown on /longshot/."
-  },
-  "modern_or_retro_light_or_9f4fac": {
-    "message": "Modern or Retro, light or dark, in your desktop's colors, like every Rivet app.",
     "description": "Shown on /longshot/."
   },
   "keys_saving_and_building_from_3bc411": {
@@ -2483,8 +2479,8 @@
     "message": "One of the family",
     "description": "Shown on /reader/."
   },
-  "rivet_s_colors_fonts_menus_eb5232": {
-    "message": "Rivet's colors, fonts, menus and Preferences, Modern or Retro. Built in Rust and egui, with no GTK or Qt.",
+  "rivet_s_colors_fonts_menus_392138": {
+    "message": "Rivet's colors, fonts, menus and Preferences, in Modern, Retro, Glass or Aged Beige. Built in Rust and egui, with no GTK or Qt.",
     "description": "Shown on /reader/."
   },
   "x86_64_builds_for_ubuntu_b757ad": {
@@ -2868,8 +2864,8 @@
     "message": "Tabs for media, the calendar, quick settings, the weather and the wallpaper",
     "description": "Shown on /shell/."
   },
-  "on_settings_new_desktop_page_13769b": {
-    "message": "On Settings' new Desktop page, with the HUD",
+  "on_settings_desktop_page_with_56ff33": {
+    "message": "On Settings' Desktop page, with the HUD",
     "description": "Shown on /shell/."
   },
   "or_bind_a_key_to_6cd5ea": {
@@ -2936,8 +2932,8 @@
     "message": "Settings for all of it.",
     "description": "Shown on /shell/."
   },
-  "twenty_three_pages_from_wallpaper_bd1c0f": {
-    "message": "Twenty-three pages, from Wallpaper, Appearance and Panels to Desktop, Sound, Clipboard and Idle & Lock, and one more for Softcore when you run it.",
+  "twenty_five_pages_from_wallpaper_408a1a": {
+    "message": "Twenty-five pages, from Wallpaper, Appearance and Panels to Desktop, Sound, Clipboard and Idle & Lock, and one more for Softcore when you run it.",
     "description": "Shown on /shell/."
   },
   "rivet_shell_settings_appearance_page_8fc9a6": {

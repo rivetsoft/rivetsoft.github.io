@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0>はシェルとアプリをGitHubのリリースからインストール・更新し、<1>rivetctl</1>はそれをターミナルで行います。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_e9d599": {
-    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10>がアプリで、<11>Rivet Fetch</11>（<12/>）はターミナル用のシステム概要です。<13>Rivet Icons</13>と<14>Rivet Cursors</14>は、Rivetのアイコンとポインターをほかのデスクトップに持ち込みます。",
+  "rivet_files_ftp_notes_edit_d88862": {
+    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10>、<11>Cinema</11>がアプリで、<12>Rivet Fetch</12>（<13/>）はターミナル用のシステム概要です。<14>Rivet Icons</14>と<15>Rivet Cursors</15>は、Rivetのアイコンとポインターをほかのデスクトップに持ち込みます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -295,8 +295,8 @@
     "message": "<0>Rivet Manager：</0>Settings、Online Accounts。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_online_accounts_7a9261": {
-    "message": "<0>Rivet Shell：</0>Settings、Online Accounts。AccountグループのSystem Userの隣です。",
+  "rivet_shell_settings_online_accounts_763910": {
+    "message": "<0>Rivet Shell：</0>Settings、Online Accounts。AccountグループのProfileの隣です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "any_app_that_uses_accounts_6247fd": {
@@ -1619,8 +1619,8 @@
     "message": "Ladybird、Qt Designer、Plasma外のKDEアプリなどのQtアプリも同じ色を使えます。qt6ct（古いQt 5アプリにはqt5ctも）が必要です：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "with_qt6ct_installed_rivet_shell_92f1a2": {
-    "message": "qt6ctがインストールされていれば、Rivet Shellは上の色からカラースキームを作って設定フォルダーの<0/>（と<1/>）に書き出し、色が変わるたびに書き直します。開いているQtアプリは約3秒後に見た目が変わります。スイッチはRivet Shellの設定のApplications、Qt appsにあり、デフォルトでオンです。",
+  "with_qt6ct_installed_rivet_shell_2a59ed": {
+    "message": "qt6ctがインストールされていれば、Rivet Shellは上の色からカラースキームを作って設定フォルダーの<0/>（と<1/>）に書き出し、色が変わるたびに書き直します。開いているQtアプリは約3秒後に見た目が変わります。スイッチはRivet Shellの設定のApp Colors、Apps built with Qtにあり、デフォルトでオンです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "qt6ct_s_own_settings_when_a9757a": {
@@ -1647,8 +1647,8 @@
     "message": "Rivet ShellのSettings、Appearance、ColorsでAn Accentを選びます。アクセントは9色：Blue、Green、Teal、Purple、Pink、Yellow、Orange、Red、Gray。ライト・ダークはFollow System、Light、Darkです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "style_on_the_same_page_0c9500": {
-    "message": "同じページのStyleは別物で、シェルとすべてのRivetアプリのModernかRetroを選びます。詳しくは<0>Rivet Shell</0>にあります。",
+  "style_on_the_same_page_4baecb": {
+    "message": "同じページのStyleは別物で、シェルとすべてのRivetアプリのModern、Retro、Glass、Aged Beigeのどれかを選びます。詳しくは<0>Rivet Shell</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_preset_list_is_the_f5aafd": {
@@ -1767,8 +1767,8 @@
     "message": "このサイトの<0>ドキュメントの修正</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "アプリの<0>翻訳</0>はまだ準備ができていません。アプリの文言は今のところ英語です。",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>翻訳。</0>アプリは英語のほかに、スペイン語、ドイツ語、フランス語、ブラジルポルトガル語、日本語、簡体字中国語に対応しています。各アプリの文言はその<1/>フォルダーにあり、直したり追加したりするときのルールは<2>Rivet in other languages</2>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>：<2/>の<1/>リストと、<3/>の説明にあるリストに追加します。以後、CIはプルリクエストのたびにリリース用プログラムとAppImageをビルドします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>：<2/>の<1/>に<3/>つきで追加し、Rivet Managerの変更履歴に1行書きます。そこで保留になっているアプリが<4/>のあるアプリと一致するかをテストが確認します。",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>：<3/>の<2/>にある<1/>に追加して<4/>を実行し（各アプリのメタデータから<5/>を書き出します）、Rivet Managerの変更履歴に1行書きます。そこで保留になっているアプリが<6/>のあるアプリと一致するかをテストが確認します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>：クレートに追加したものは<1/>に1行、ユーザー向けドキュメントのメモは<2/>に。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "アプリは、アプリ自身をプログラムとするプラグイン（<0/>、JSON行でやりとり）を通じて、Rivet Shellのパネルに項目を、ランチャーに項目を置けます。公式プラグインは<1/>にあります。Rivet CalendarとRivet Colorがよいお手本です。まず<2>プラグインとフック</2>を読み、1つのアプリを特別扱いするのではなく、すべてのプラグインのためにプラグインAPIに新しい機能を加えてください。アプリはシェルなしでも動かなければなりません。",
+  "an_app_can_put_an_62952a": {
+    "message": "アプリは、アプリ自身をプログラムとするプラグイン（<0/>、JSON行でやりとり）を通じて、Rivet Shellのパネルに項目を、ランチャーに項目を置けます。公式プラグインは<2>rivetsoft/plugins</2>の<1/>にあります。Rivet CalendarとRivet Colorがよいお手本です。まず<3>プラグインとフック</3>を読み、1つのアプリを特別扱いするのではなく、すべてのプラグインのためにプラグインAPIに新しい機能を加えてください。アプリはシェルなしでも動かなければなりません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>近日公開。</0>このWebサイトの<1/>に<2/>とスクリーンショットつきで追加すると、Coming soonバッジつき、ダウンロードなしで表示されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>リリース。</0><1/>への1つのプルリクエストで、<3/>から<2/>を、<5/>から<4/>を外し、Rivet Managerの変更履歴に1行書きます。それから<6/>、<7/>、<8/>でリリースします（<9>リリースする</9>を参照）。Webサイトでは<10/>を外し、<11/>の下にドキュメントを追加します。",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>リリース。</0><1/>への1つのプルリクエストで、<3/>から<2/>を、アプリのCargo.tomlから<4/>を外して<5/>を実行し、Rivet Managerの変更履歴に1行書きます。それから<6/>、<7/>、<8/>でリリースします（<9>リリースする</9>を参照）。Webサイトでは<10/>を外し、<11/>の下にドキュメントを追加します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {
@@ -4211,8 +4211,8 @@
     "message": "<0>Go to File：</0>Ctrl+Pを押して、名前やパスの数文字を入力。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_shift_ctrl_p_lists_ab2c78": {
-    "message": "<0>Commands：</0>Shift+Ctrl+Pですべてのコマンドを一覧表示。",
+  "quick_actions_shift_ctrl_p_9d015f": {
+    "message": "<0>Quick Actions：</0>Shift+Ctrl+Pですべてのコマンドを一覧表示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "go_to_line_ctrl_g_7890ab": {
@@ -4227,16 +4227,12 @@
     "message": "Go to File",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_command_list_189a2d": {
-    "message": "コマンド一覧",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "find_and_replace_work_in_07c5e6": {
     "message": "検索と置換は開いているファイルで使え、検索はフォルダー全体も対象にできます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "by_default_the_editor_follows_83e6f7": {
-    "message": "デフォルトでは、エディターはアプリに従い、アプリはデスクトップに従います。設定でオフにもできます。コマンド一覧のColor Themeで、コードの色を39のテーマから選べます。一覧を移動するたびにプレビューします。",
+  "by_default_the_editor_follows_cfc0c4": {
+    "message": "デフォルトでは、エディターはアプリに従い、アプリはデスクトップに従います。設定でオフにもできます。Quick ActionsのColor Themeで、コードの色を40のテーマから選べます。一覧を移動するたびにプレビューします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_edit_in_the_light_522c32": {
@@ -4279,8 +4275,8 @@
     "message": "Shift+Ctrl+P",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_1f5ab1": {
-    "message": "コマンド。",
+  "quick_actions_4f19cd": {
+    "message": "Quick Actions。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ctrl_o_78cb79": {
@@ -4647,10 +4643,6 @@
     "message": "Quick Open。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "quick_actions_4f19cd": {
-    "message": "Quick Actions。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "split_view_the_other_pane_bcc973": {
     "message": "分割表示、もう一方のペイン。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4791,8 +4783,8 @@
     "message": "{0}までのバンドルは<0/>を使っていました。新しいIDに移るには、新しいバンドルをインストールして古いアプリを削除します。設定、ブックマーク、ゴミ箱はそのまま残ります。RivetはそれらをFlatpak専用のフォルダーではなく、ホームフォルダーに置いているからです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "inside_the_sandbox_home_other_be0164": {
-    "message": "サンドボックスの中でも、ホーム、ほかのディスク、ゴミ箱、<0/>のテーマファイルは本物です。ホストの<1/>と<2/>はHost system files（<3/>）の下にあります。特定のプログラムでのOpen WithとOpen in Terminalは、ホストのプログラムを起動できません。アンマウントは失敗することがあります。ファイルピッカーは使えません。",
+  "inside_the_sandbox_home_other_db4f98": {
+    "message": "サンドボックスの中でも、ホーム、ほかのディスク、ゴミ箱、<0/>のテーマファイルは本物です。ホストの<1/>と<2/>はHost system files（<3/>）の下にあります。サンドボックスはコンピューターのプログラムを起動できないので、Open With、Run、Open in Terminal、Connect to Serverは表示されません。ファイルを開くことは、デスクトップのポータル経由で引き続きできます。ファイルピッカーは使えません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivet_f63ee4": {
@@ -5215,8 +5207,8 @@
     "message": "Archでは、Rivetの署名つきリポジトリからpacmanでインストールすることもできます：<0>はじめる</0>のArchタブを見てください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_9e422a": {
-    "message": "SoftcoreとRivet Greeterはログイン画面から起動されるので、アーカイブからコンピューターの全ユーザー向けにインストールします：<0>Softcore</0>と<1>Rivet Greeter</1>を参照してください。Rivet ManagerはSoftcoreもインストールできますが、Greeterはアーカイブからのみです。",
+  "softcore_and_rivet_greeter_install_7b5533": {
+    "message": "SoftcoreとRivet Greeterはログイン画面から起動されるので、アーカイブからコンピューターの全ユーザー向けにインストールします：<0>Softcore</0>と<1>Rivet Greeter</1>を参照してください。Rivet ManagerはSoftcoreもインストールできますが、Greeterはアーカイブから、またはArchでは<2/>パッケージからです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_set_up_a_whole_540ffd": {
@@ -6463,8 +6455,8 @@
     "message": "自分たちでは書いていない日常の道具：シェルはfishで、新しいターミナルを開くたびにRivet Fetchがあいさつします。ディスクやUSBドライブ用のGParted、Bluetooth、印刷、VPNや手ごわいWi-Fi用のNetworkManagerの接続エディター、そして絵文字と中国語・日本語・韓国語のフォント。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "there_s_no_rivet_manager_07bb7d": {
-    "message": "Rivet Managerは入っていません。pacmanがRivetアプリをシステムのほかの部分と一緒に最新に保つからです。Rivetのパッケージはすべて<0>Rivetのリポジトリ</0>から来ていて、Rivet Mixtapeの各リリースのノートにそのバージョンが載っています。",
+  "once_it_s_installed_rivet_155052": {
+    "message": "インストールしたあとは、Rivet Managerがシステムのアップデーターです。Update Now 1回で、CachyOS、Arch、Rivetのパッケージと、Flatpakアプリをまとめて更新します。Rivetのパッケージはすべて<0>Rivetのリポジトリ</0>から来ていて、Rivet Mixtapeの各リリースのノートにそのバージョンが載っています。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "softcore_and_rivet_shell_are_fe1af5": {
@@ -6759,8 +6751,8 @@
     "message": "インストールしたRivet Mixtapeでsudo pacman -Syuを実行した後のRivet Terminal：CachyOSのリポジトリもrivetもすべて最新",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "there_s_no_rivet_manager_e77a13": {
-    "message": "pacmanがすべてやってくれるので、Rivet Managerは入っていません。どのみちRivet Managerはpacmanがインストールしたアプリには手を出しません。",
+  "rivet_manager_does_the_same_bc15f4": {
+    "message": "Rivet Managerなら、ターミナルなしで同じことができます。System画面で何が変わるか、どれだけダウンロードするかを確認でき、Update Nowがその<0/>を1回実行したあと、Flatpakアプリも更新します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_running_live_session_doesn_5102e7": {
@@ -7207,8 +7199,8 @@
     "message": "インストールせずにビルドを試すには、<0/>、続いて<1/>を実行します。<2/>フォルダーから実行したビルドは、ランチャーに項目を追加しません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "templates_and_full_text_search_65a2a3": {
-    "message": "テンプレートと全文検索。今の検索はタイトル、パス、1行目、タグが対象です。",
+  "full_text_search_search_today_1a1a62": {
+    "message": "全文検索。今の検索はタイトル、パス、1行目、タグが対象です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "longer_notes_are_in_docs_f341de": {
@@ -8039,8 +8031,8 @@
     "message": "~/.config/rivet/look",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_desktop_s_style_modern_0c0d6e": {
-    "message": "デスクトップのスタイル（ModernかRetro）",
+  "the_desktop_s_style_modern_d36a99": {
+    "message": "デスクトップのスタイル（Modern、Retro、Glass、Aged Beigeのどれか）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "config_rivet_shell_ai_env_6c1614": {
@@ -8067,8 +8059,8 @@
     "message": "FreeBSDでは、バッテリーはACPIから、ネットワークはシステムのインターフェースから、音量は<1/>がないときベースシステムの<0/>から、明るさはbacklight(4)から取得します。スリープ、再起動、シャットダウンは<2/>グループのメンバーに表示されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_plugin_adds_an_item_f9032c": {
-    "message": "プラグインはパネルに項目を、ランチャーに項目を追加します。Notes、FTP、Edit、Calendar、Color、1Password、Disk Spaceはシェルに付属していて、それぞれSettings、Pluginsでオンにします。ほかの人も自分のプラグインを共有できます。インストール、作り方、シェルのイベントで自分のコマンドを実行する方法は<0>プラグインとフック</0>にあります。",
+  "a_plugin_adds_an_item_77e3bd": {
+    "message": "プラグインはパネルに項目を、ランチャーに項目を追加します。Disk SpaceとStart Menuはシェルに付属していて、Notes、FTP、Edit、Calendar、Color、1PasswordはGet Pluginsからインストールします。それぞれSettings、Pluginsでオンにします。ほかの人も自分のプラグインを共有できます。インストール、作り方、シェルのイベントで自分のコマンドを実行する方法は<0>プラグインとフック</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shell_sits_still_when_a71850": {
@@ -11911,8 +11903,8 @@
     "message": "写真、地図、メモのフォルダーが入った旅行のアーカイブを開いたRivet Vice",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "vice_opens_zip_jar_tar_61cf77": {
-    "message": "Viceはzip、jar、tar（gz、xz、bz2、zst、lz）、7z、rar、iso、cab、deb、rpm、そして単体の圧縮ファイル（gz、xz、bz2、zst）を開きます。コンピューターにすでにあるアーカイブツール（<0/>、<1/>、<2/>、<3/>）を使うので、開けるものはどれがインストールされているかによります。",
+  "vice_opens_zip_jar_tar_973e61": {
+    "message": "Viceはzip、jar、tar（gz、xz、bz2、zst、lz）、7z、rar、iso、cab、deb、rpm、そして単体の圧縮ファイル（gz、xz、bz2、zst、lz、lzma）を開きます。コンピューターにすでにあるアーカイブツール（<0/>、<1/>、<2/>、<3/>）を使うので、開けるものはどれがインストールされているかによります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "walk_through_the_folders_as_8e32fb": {

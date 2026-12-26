@@ -9,7 +9,7 @@ Rivet Vice opens an archive and shows what is in it, folder by folder. Take out 
 
 ## Opening
 
-Vice opens zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb and rpm, and single compressed files (gz, xz, bz2, zst). It runs the archive tools the computer already has (`zip`, `unzip`, `tar`, `7z`), so what it can open depends on which are installed.
+Vice opens zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb and rpm, and single compressed files (gz, xz, bz2, zst, lz, lzma). It runs the archive tools the computer already has (`zip`, `unzip`, `tar`, `7z`), so what it can open depends on which are installed.
 
 Walk through the folders as in Rivet Files, with the same toolbar and a button for each folder. Each row shows its type icon, size, type and when it was last changed. Click a heading, or use the sort button, to sort by it. `Ctrl+F` finds names anywhere in the archive. In Rivet Files, right-click an archive and choose **Open in Rivet Vice**.
 

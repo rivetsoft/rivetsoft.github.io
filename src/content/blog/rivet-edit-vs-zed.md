@@ -24,7 +24,7 @@ Every fact about Zed comes from its own docs and source, linked as we go and che
 | | Built with | License | Runs on |
 | --- | --- | --- | --- |
 | **Rivet Edit** | Rust and egui, no GTK or Qt | MIT or Apache-2.0 | Linux |
-| **Zed** | Rust and GPUI, Zed's own GPU-drawn interface ([GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui)) | GPL-3.0-or-later, with Apache-2.0 parts ([README](https://github.com/zed-industries/zed#readme)) | macOS, Linux and Windows ([README](https://github.com/zed-industries/zed#readme)) |
+| **Zed** | Rust and GPUI, Zed's own GPU-drawn interface ([GPUI](https://github.com/zed-industries/gpui)) | GPL-3.0-or-later, with Apache-2.0 parts ([README](https://github.com/zed-industries/zed#readme)) | macOS, Linux and Windows ([README](https://github.com/zed-industries/zed#readme)) |
 
 ## Maturity first
 
@@ -60,7 +60,7 @@ The [Rivet Edit docs](/docs/edit/) cover the keys and settings.
 
 ## Zed
 
-[Zed](https://zed.dev/docs/) describes itself as an open-source code editor with built-in collaboration and AI tools. Its interface is drawn by GPUI, a GPU-accelerated UI framework for Rust that the Zed team writes alongside the editor ([GPUI](https://github.com/zed-industries/zed/tree/main/crates/gpui)). On Linux, its builds work best with a Vulkan-capable GPU. It installs with a script from zed.dev, from Flathub, or from many distributions' own packages ([Linux](https://zed.dev/docs/linux)).
+[Zed](https://zed.dev/docs/) describes itself as an open-source code editor with built-in collaboration and AI tools. Its interface is drawn by GPUI, a GPU-accelerated UI framework for Rust that the Zed team writes alongside the editor ([GPUI](https://github.com/zed-industries/gpui)). On Linux, its builds work best with a Vulkan-capable GPU. It installs with a script from zed.dev, from Flathub, or from many distributions' own packages ([Linux](https://zed.dev/docs/linux)).
 
 - **Languages.** Zed uses Tree-sitter for highlighting and for structure-based features such as the outline panel, and language servers for completion, diagnostics, go to definition and refactoring ([configuring languages](https://zed.dev/docs/configuring-languages)). It supports hundreds of languages, some built in and the rest through extensions ([languages](https://zed.dev/docs/languages)). It installs language servers for you ([completions](https://zed.dev/docs/completions)), and for Rust it uses the rust-analyzer on your `PATH` or fetches its own ([Rust](https://zed.dev/docs/languages/rust)). It can select by syntax node ([key bindings](https://zed.dev/docs/key-bindings)), and its Vim mode alone covers renaming, go to implementation and symbol search ([Vim mode](https://zed.dev/docs/vim)).
 - **Completions and AI.** Beside the language server's completions, Zed has edit predictions from its own Zeta model or from providers such as GitHub Copilot ([completions](https://zed.dev/docs/completions)), plus an Agent Panel, external agents and an inline assistant ([AI](https://zed.dev/docs/ai/overview)).

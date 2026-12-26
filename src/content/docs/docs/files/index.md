@@ -161,7 +161,7 @@ flatpak install --user rivet-files.flatpak
 flatpak uninstall --user --delete-data io.github.ulinaaron.rivet-files
 ```
 
-Inside the sandbox, home, other disks, Trash, and the theme files in `~/.config` are the real ones. The host's `/usr` and `/etc` are under Host system files (`/run/host`). Open With a specific program, and Open in Terminal, cannot start host programs. Unmount can fail. The file picker is not available.
+Inside the sandbox, home, other disks, Trash, and the theme files in `~/.config` are the real ones. The host's `/usr` and `/etc` are under Host system files (`/run/host`). Open With, Run, Open in Terminal and Connect to Server are hidden, because the sandbox can't start the computer's programs. Opening a file still works through the desktop portal. The file picker is not available.
 
 ### Arch Linux
 

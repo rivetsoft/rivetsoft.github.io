@@ -443,8 +443,8 @@
     "message": "插件市场",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "some_assembly_encouraged_bc0224": {
-    "message": "欢迎自己动手组装。",
+  "some_assembly_required_2e4eb5": {
+    "message": "需要自行组装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "plugins_put_more_on_rivet_282340": {
@@ -1007,8 +1007,8 @@
     "message": "你桌面的外观",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "modern_retro_or_glass_light_3c430c": {
-    "message": "Modern、Retro 或 Glass，浅色或深色，用你桌面的颜色，和每个 Rivet 应用一样。",
+  "modern_retro_glass_or_aged_510406": {
+    "message": "Modern、Retro、Glass 或 Aged Beige，浅色或深色，用你桌面的颜色，和每个 Rivet 应用一样。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "x86_64_builds_for_ubuntu_ff258b": {
@@ -1159,6 +1159,10 @@
     "message": "命令",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "quick_actions_in_rivet_edit_5d8aa8": {
+    "message": "Rivet Edit 里的 Quick Actions",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "flatpak_89e71e": {
     "message": "Flatpak",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1257,10 +1261,6 @@
   },
   "go_to_file_a_few_9037aa": {
     "message": "Go to File：输入文件名或路径里的几个字母",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_rivet_edit_command_list_156a39": {
-    "message": "Rivet Edit 的命令列表",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_you_already_know_471c61": {
@@ -1859,8 +1859,8 @@
     "message": "暂停和继续",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_transfer_can_t_be_7f4dd4": {
-    "message": "传输暂时还不能暂停。在 FTP 和 FTPS 上，Retry 会接着传中断的文件。",
+  "a_transfer_can_t_be_bc99a3": {
+    "message": "传输暂时还不能暂停。Retry 会让中断的文件从停下的地方接着传。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "several_transfers_at_once_dec689": {
@@ -1923,8 +1923,8 @@
     "message": "你的锁屏，守在门口。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_takes_the_look_you_9fd7cd": {
-    "message": "它沿用你给 Rivet Shell 锁屏选的外观，Modern 或 Retro。",
+  "it_takes_the_look_you_8c13c2": {
+    "message": "它沿用你给 Rivet Shell 锁屏选的外观：Modern、Retro、Glass 或 Aged Beige。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "your_wallpaper_accent_and_clock_5f26d5": {
@@ -2117,10 +2117,6 @@
   },
   "copy_it_open_it_in_7b069f": {
     "message": "复制它，用别的应用打开，在 Rivet Shell 里设为壁纸，或者移到回收站（可撤销）。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "modern_or_retro_light_or_9f4fac": {
-    "message": "Modern 或 Retro，浅色或深色，用你桌面的颜色，和每个 Rivet 应用一样。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_saving_and_building_from_3bc411": {
@@ -2459,8 +2455,8 @@
     "message": "一家人",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_colors_fonts_menus_eb5232": {
-    "message": "Rivet 的配色、字体、菜单和偏好设置，Modern 或 Retro。用 Rust 和 egui 打造，不用 GTK 或 Qt。",
+  "rivet_s_colors_fonts_menus_392138": {
+    "message": "Rivet 的配色、字体、菜单和偏好设置，Modern、Retro、Glass 或 Aged Beige。用 Rust 和 egui 打造，不用 GTK 或 Qt。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "x86_64_builds_for_ubuntu_b757ad": {
@@ -2843,8 +2839,8 @@
     "message": "媒体、日历、快速设置、天气和壁纸的标签页",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_settings_new_desktop_page_13769b": {
-    "message": "在设置新增的 Desktop 页面上，和 HUD 放在一起",
+  "on_settings_desktop_page_with_56ff33": {
+    "message": "在设置的 Desktop 页面上，和 HUD 放在一起",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "or_bind_a_key_to_6cd5ea": {
@@ -2911,8 +2907,8 @@
     "message": "什么都能设置。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "twenty_three_pages_from_wallpaper_bd1c0f": {
-    "message": "二十三个页面，从 Wallpaper、Appearance 和 Panels 到 Desktop、Sound、Clipboard 和 Idle & Lock，运行 Softcore 时还多一页给它。",
+  "twenty_five_pages_from_wallpaper_408a1a": {
+    "message": "二十五个页面，从 Wallpaper、Appearance 和 Panels 到 Desktop、Sound、Clipboard 和 Idle & Lock，运行 Softcore 时还多一页给它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_settings_appearance_page_8fc9a6": {

@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0> installe et met à jour le shell et les applis depuis les versions publiées sur GitHub, et <1>rivetctl</1> fait pareil dans le terminal.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_e9d599": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9> et <10>Long Shot</10> sont les applis, et <11>Rivet Fetch</11> (<12/>) est un résumé du système pour le terminal. <13>Rivet Icons</13> et <14>Rivet Cursors</14> apportent les icônes et les pointeurs de Rivet à d’autres bureaux.",
+  "rivet_files_ftp_notes_edit_d88862": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> et <11>Cinema</11> sont les applis, et <12>Rivet Fetch</12> (<13/>) est un résumé du système pour le terminal. <14>Rivet Icons</14> et <15>Rivet Cursors</15> apportent les icônes et les pointeurs de Rivet à d’autres bureaux.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -295,8 +295,8 @@
     "message": "<0>Rivet Manager :</0> Settings, Online Accounts.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_online_accounts_7a9261": {
-    "message": "<0>Rivet Shell :</0> Settings, Online Accounts, dans le groupe Account à côté de System User.",
+  "rivet_shell_settings_online_accounts_763910": {
+    "message": "<0>Rivet Shell :</0> Settings, Online Accounts, dans le groupe Account à côté de Profile.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "any_app_that_uses_accounts_6247fd": {
@@ -1619,8 +1619,8 @@
     "message": "Les applis Qt, comme Ladybird, Qt Designer et les applis KDE hors de Plasma, peuvent prendre les mêmes couleurs. Elles demandent qt6ct (et qt5ct pour les anciennes applis Qt 5) :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "with_qt6ct_installed_rivet_shell_92f1a2": {
-    "message": "Avec qt6ct installé, Rivet Shell écrit un jeu de couleurs à partir des couleurs ci-dessus dans <0/> (et <1/>) dans ton dossier de configuration, et le réécrit quand elles changent. Les applis Qt ouvertes changent de style environ 3 secondes plus tard. L’interrupteur est dans les réglages de Rivet Shell, Applications, Qt apps, et il est activé par défaut.",
+  "with_qt6ct_installed_rivet_shell_2a59ed": {
+    "message": "Avec qt6ct installé, Rivet Shell écrit un jeu de couleurs à partir des couleurs ci-dessus dans <0/> (et <1/>) dans ton dossier de configuration, et le réécrit quand elles changent. Les applis Qt ouvertes changent de style environ 3 secondes plus tard. L’interrupteur est dans les réglages de Rivet Shell, App Colors, Apps built with Qt, et il est activé par défaut.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "qt6ct_s_own_settings_when_a9757a": {
@@ -1647,8 +1647,8 @@
     "message": "Dans Settings de Rivet Shell, Appearance, Colors, choisis An Accent. Il y a neuf accents : Blue, Green, Teal, Purple, Pink, Yellow, Orange, Red, Gray. Clair ou sombre : Follow System, Light ou Dark.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "style_on_the_same_page_0c9500": {
-    "message": "Style, sur la même page, est autre chose : Modern ou Retro, pour le shell et toutes les applis Rivet. <0>Rivet Shell</0> en dit plus.",
+  "style_on_the_same_page_4baecb": {
+    "message": "Style, sur la même page, est autre chose : Modern, Retro, Glass ou Aged Beige, pour le shell et toutes les applis Rivet. <0>Rivet Shell</0> en dit plus.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_preset_list_is_the_f5aafd": {
@@ -1767,8 +1767,8 @@
     "message": "<0>Des corrections de la doc</0> sur ce site.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "<0>La traduction</0> des applis n’est pas encore en place. Leurs textes sont en anglais pour l’instant.",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>Les traductions.</0> Les applis parlent espagnol, allemand, français, portugais du Brésil, japonais et chinois simplifié, en plus de l’anglais. Les textes de chaque appli sont dans son dossier <1/>, et <2>Rivet in other languages</2> donne les règles pour en corriger une ou en ajouter une.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0> : ajoute-la à la liste <1/> dans <2/>, et à la liste de la description de <3/>. La CI compile alors son programme release et son AppImage à chaque pull request.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0> : ajoute-la à <1/> dans <2/> avec <3/>, et une ligne dans le journal de Rivet Manager. Un test vérifie que les applis retenues là sont celles qui ont <4/>.",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0> : ajoute-la à <1/> sous <2/> dans <3/> et lance <4/>, qui écrit <5/> à partir des métadonnées de chaque appli, et ajoute une ligne dans le journal de Rivet Manager. Un test vérifie que les applis retenues là sont celles qui ont <6/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0> : une ligne dans <1/> pour tout ajout à un crate, et des notes pour la doc utilisateur dans <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "Une appli peut placer un élément sur le panneau de Rivet Shell ou des entrées dans son lanceur via une extension dont le programme est l’appli elle-même : <0/>, qui parle en lignes JSON. Les extensions officielles sont dans <1/>. Rivet Calendar et Rivet Color sont de bons exemples. Lis d’abord <2>Extensions et hooks</2>, et ajoute toute nouvelle capacité à l’API d’extension pour toutes les extensions plutôt que de faire un cas particulier pour une appli. L’appli doit encore marcher sans shell.",
+  "an_app_can_put_an_62952a": {
+    "message": "Une appli peut placer un élément sur le panneau de Rivet Shell ou des entrées dans son lanceur via une extension dont le programme est l’appli elle-même : <0/>, qui parle en lignes JSON. Les extensions officielles sont dans <1/>, dans <2>rivetsoft/plugins</2>. Rivet Calendar et Rivet Color sont de bons exemples. Lis d’abord <3>Extensions et hooks</3>, et ajoute toute nouvelle capacité à l’API d’extension pour toutes les extensions plutôt que de faire un cas particulier pour une appli. L’appli doit encore marcher sans shell.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>Bientôt.</0> Ajoute-la à <1/> sur ce site avec <2/> et sa capture, pour qu’elle apparaisse avec le badge Coming soon et sans téléchargements.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>Publiée.</0> Dans une pull request dans <1/>, retire <2/> de <3/> et <4/> de <5/>, avec une ligne dans le journal de Rivet Manager. Puis <6/>, <7/> et <8/> font la version (vois <9>Publier</9>). Sur le site, retire <10/> et ajoute sa doc sous <11/>.",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>Publiée.</0> Dans une pull request dans <1/>, retire <2/> de <3/> et <4/> du Cargo.toml de l’appli, et lance <5/>, avec une ligne dans le journal de Rivet Manager. Puis <6/>, <7/> et <8/> font la version (vois <9>Publier</9>). Sur le site, retire <10/> et ajoute sa doc sous <11/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {
@@ -4211,8 +4211,8 @@
     "message": "<0>Go to File :</0> Ctrl+P, puis quelques lettres du nom ou du chemin.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_shift_ctrl_p_lists_ab2c78": {
-    "message": "<0>Commands :</0> Maj+Ctrl+P liste toutes les commandes.",
+  "quick_actions_shift_ctrl_p_9d015f": {
+    "message": "<0>Quick Actions :</0> Maj+Ctrl+P liste toutes les commandes.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "go_to_line_ctrl_g_7890ab": {
@@ -4227,16 +4227,12 @@
     "message": "Go to File",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_command_list_189a2d": {
-    "message": "La liste des commandes",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "find_and_replace_work_in_07c5e6": {
     "message": "Rechercher et remplacer marche dans le fichier ouvert, et la recherche peut couvrir tout le dossier.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "by_default_the_editor_follows_83e6f7": {
-    "message": "Par défaut l’éditeur suit l’appli, qui suit ton bureau. Les Préférences peuvent couper ça. Color Theme, dans la liste des commandes, passe le code à l’un des 39 thèmes ; parcourir la liste montre chacun en aperçu.",
+  "by_default_the_editor_follows_cfc0c4": {
+    "message": "Par défaut l’éditeur suit l’appli, qui suit ton bureau. Les Préférences peuvent couper ça. Color Theme, dans Quick Actions, passe le code à l’un des 40 thèmes ; parcourir la liste montre chacun en aperçu.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_edit_in_the_light_522c32": {
@@ -4279,8 +4275,8 @@
     "message": "Maj+Ctrl+P",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_1f5ab1": {
-    "message": "Commandes.",
+  "quick_actions_4f19cd": {
+    "message": "Quick Actions.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ctrl_o_78cb79": {
@@ -4647,10 +4643,6 @@
     "message": "Quick Open.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "quick_actions_4f19cd": {
-    "message": "Quick Actions.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "split_view_the_other_pane_bcc973": {
     "message": "Vue partagée, l’autre volet.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4791,8 +4783,8 @@
     "message": "Les paquets jusqu’à {0} utilisaient <0/>. Pour passer au nouvel identifiant, installe le nouveau paquet et retire l’ancienne appli. Tes réglages, signets et la corbeille restent où ils sont, car Rivet les garde dans ton dossier personnel et non dans le dossier propre au Flatpak.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "inside_the_sandbox_home_other_be0164": {
-    "message": "Dans le bac à sable, le dossier personnel, les autres disques, la corbeille et les fichiers de thème dans <0/> sont les vrais. Les <1/> et <2/> de l’hôte sont sous Host system files (<3/>). Open With un programme précis et Open in Terminal ne peuvent pas lancer les programmes de l’hôte. Le démontage peut échouer. Le sélecteur de fichiers n’est pas disponible.",
+  "inside_the_sandbox_home_other_db4f98": {
+    "message": "Dans le bac à sable, le dossier personnel, les autres disques, la corbeille et les fichiers de thème dans <0/> sont les vrais. Les <1/> et <2/> de l’hôte sont sous Host system files (<3/>). Open With, Run, Open in Terminal et Connect to Server sont masqués, car le bac à sable ne peut pas lancer les programmes de l’ordinateur. Ouvrir un fichier fonctionne toujours via le portail du bureau. Le sélecteur de fichiers n’est pas disponible.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivet_f63ee4": {
@@ -5215,8 +5207,8 @@
     "message": "Sur Arch, pacman peut aussi les installer depuis le dépôt signé de Rivet : l'onglet Arch sous <0>Pour commencer</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_9e422a": {
-    "message": "Softcore et Rivet Greeter s'installent pour tous les utilisateurs de l'ordinateur depuis leur archive, puisque l'écran de connexion les lance : voir <0>Softcore</0> et <1>Rivet Greeter</1>. Rivet Manager installe aussi Softcore ; Greeter ne vient que de son archive.",
+  "softcore_and_rivet_greeter_install_7b5533": {
+    "message": "Softcore et Rivet Greeter s'installent pour tous les utilisateurs de l'ordinateur depuis leur archive, puisque l'écran de connexion les lance : voir <0>Softcore</0> et <1>Rivet Greeter</1>. Rivet Manager installe aussi Softcore ; Greeter vient de son archive ou, sur Arch, du paquet <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_set_up_a_whole_540ffd": {
@@ -6463,8 +6455,8 @@
     "message": "Le quotidien que nous n’avons pas écrit nous-mêmes : fish comme shell, avec Rivet Fetch qui dit bonjour dans chaque nouveau terminal, GParted pour les disques et clés USB, Bluetooth, impression, l’éditeur de connexions de NetworkManager pour les VPN et les Wi-Fi compliqués, et des polices pour les emoji et pour le chinois, le japonais et le coréen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "there_s_no_rivet_manager_07bb7d": {
-    "message": "Pas de Rivet Manager, car pacman garde les applis Rivet à jour avec le reste du système. Chaque paquet Rivet vient du <0>dépôt de Rivet</0>, et chaque version de Rivet Mixtape liste leurs versions dans ses notes.",
+  "once_it_s_installed_rivet_155052": {
+    "message": "Une fois installé, Rivet Manager met le système à jour : un seul Update Now couvre les paquets de CachyOS, d’Arch et de Rivet, et les applis Flatpak. Chaque paquet Rivet vient du <0>dépôt de Rivet</0>, et chaque version de Rivet Mixtape liste leurs versions dans ses notes.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "softcore_and_rivet_shell_are_fe1af5": {
@@ -6759,8 +6751,8 @@
     "message": "Rivet Terminal après sudo pacman -Syu sur un Rivet Mixtape installé : les dépôts de CachyOS et rivet sont tous à jour",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "there_s_no_rivet_manager_e77a13": {
-    "message": "Pas de Rivet Manager, car pacman fait tout le travail. De toute façon, Rivet Manager ne touche pas aux applis installées par pacman.",
+  "rivet_manager_does_the_same_bc15f4": {
+    "message": "Rivet Manager fait le même travail sans le terminal : sa vue System montre ce qui changerait et combien il télécharge, et Update Now lance ce seul <0/>, puis met à jour les applis Flatpak.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_running_live_session_doesn_5102e7": {
@@ -7207,8 +7199,8 @@
     "message": "Pour essayer une compilation sans l’installer, lance <0/>, puis <1/>. Une version lancée depuis le dossier <2/> n’ajoute pas d’entrée au lanceur.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "templates_and_full_text_search_65a2a3": {
-    "message": "Les modèles et la recherche plein texte. Aujourd’hui la recherche regarde les titres, les chemins, la première ligne et les tags.",
+  "full_text_search_search_today_1a1a62": {
+    "message": "La recherche plein texte. Aujourd’hui la recherche regarde les titres, les chemins, la première ligne et les tags.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "longer_notes_are_in_docs_f341de": {
@@ -8039,8 +8031,8 @@
     "message": "~/.config/rivet/look",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_desktop_s_style_modern_0c0d6e": {
-    "message": "Le style du bureau, Modern ou Retro",
+  "the_desktop_s_style_modern_d36a99": {
+    "message": "Le style du bureau : Modern, Retro, Glass ou Aged Beige",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "config_rivet_shell_ai_env_6c1614": {
@@ -8067,8 +8059,8 @@
     "message": "Sur FreeBSD, la batterie vient d’ACPI, le réseau des interfaces du système, le volume du <0/> du système de base quand <1/> n’est pas installé, et la luminosité de backlight(4). Veille, Redémarrer et Éteindre apparaissent pour les membres du groupe <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_plugin_adds_an_item_f9032c": {
-    "message": "Un plugin ajoute un élément à un panneau et des entrées au lanceur. Notes, FTP, Edit, Calendar, Color, 1Password et Disk Space sont fournis avec le shell ; active chacun dans Settings, Plugins. D’autres peuvent partager les leurs. <0>Plugins et hooks</0> explique comment en installer un, en écrire un et lancer tes commandes sur les événements du shell.",
+  "a_plugin_adds_an_item_77e3bd": {
+    "message": "Un plugin ajoute un élément à un panneau et des entrées au lanceur. Disk Space et Start Menu sont fournis avec le shell ; Notes, FTP, Edit, Calendar, Color et 1Password s’installent depuis Get Plugins. Active chacun dans Settings, Plugins. D’autres peuvent partager les leurs. <0>Plugins et hooks</0> explique comment en installer un, en écrire un et lancer tes commandes sur les événements du shell.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shell_sits_still_when_a71850": {
@@ -11911,8 +11903,8 @@
     "message": "Rivet Vice dans une archive de voyage, avec des dossiers de photos, de cartes et de notes",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "vice_opens_zip_jar_tar_61cf77": {
-    "message": "Vice ouvre zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb et rpm, et les fichiers compressés seuls (gz, xz, bz2, zst). Il utilise les outils d’archive déjà sur l’ordinateur (<0/>, <1/>, <2/>, <3/>) : ce qu’il peut ouvrir dépend de ceux installés.",
+  "vice_opens_zip_jar_tar_973e61": {
+    "message": "Vice ouvre zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb et rpm, et les fichiers compressés seuls (gz, xz, bz2, zst, lz, lzma). Il utilise les outils d’archive déjà sur l’ordinateur (<0/>, <1/>, <2/>, <3/>) : ce qu’il peut ouvrir dépend de ceux installés.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "walk_through_the_folders_as_8e32fb": {

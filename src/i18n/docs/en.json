@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0> installs and updates the shell and the apps from GitHub releases, and <1>rivetctl</1> does the same in the terminal.",
     "description": "Shown on /docs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_files_ftp_notes_edit_e9d599": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9> and <10>Long Shot</10> are the apps, and <11>Rivet Fetch</11> (<12/>) is a system summary for the terminal. <13>Rivet Icons</13> and <14>Rivet Cursors</14> bring Rivet’s icons and pointers to other desktops.",
+  "rivet_files_ftp_notes_edit_d88862": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> and <11>Cinema</11> are the apps, and <12>Rivet Fetch</12> (<13/>) is a system summary for the terminal. <14>Rivet Icons</14> and <15>Rivet Cursors</15> bring Rivet’s icons and pointers to other desktops.",
     "description": "Shown on /docs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -295,8 +295,8 @@
     "message": "<0>Rivet Manager:</0> Settings, Online Accounts.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_shell_settings_online_accounts_7a9261": {
-    "message": "<0>Rivet Shell:</0> Settings, Online Accounts, in the Account group beside System User.",
+  "rivet_shell_settings_online_accounts_763910": {
+    "message": "<0>Rivet Shell:</0> Settings, Online Accounts, in the Account group beside Profile.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "any_app_that_uses_accounts_6247fd": {
@@ -1619,8 +1619,8 @@
     "message": "Qt apps, such as Ladybird, Qt Designer and KDE apps outside Plasma, can take the same colors. They need qt6ct (and qt5ct for older Qt 5 apps):",
     "description": "Shown on /docs/colors/."
   },
-  "with_qt6ct_installed_rivet_shell_92f1a2": {
-    "message": "With qt6ct installed, Rivet Shell writes a color scheme from the colors above to <0/> (and <1/>) in your config home, and writes it again when they change. Open Qt apps restyle about 3 seconds later. The switch is in Rivet Shell settings, Applications, Qt apps, and it is on by default.",
+  "with_qt6ct_installed_rivet_shell_2a59ed": {
+    "message": "With qt6ct installed, Rivet Shell writes a color scheme from the colors above to <0/> (and <1/>) in your config home, and writes it again when they change. Open Qt apps restyle about 3 seconds later. The switch is in Rivet Shell settings, App Colors, Apps built with Qt, and it is on by default.",
     "description": "Shown on /docs/colors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "qt6ct_s_own_settings_when_a9757a": {
@@ -1647,8 +1647,8 @@
     "message": "In Rivet Shell’s Settings, Appearance, Colors, choose An Accent. It has nine accents: Blue, Green, Teal, Purple, Pink, Yellow, Orange, Red, Gray. Light or dark is Follow System, Light, or Dark.",
     "description": "Shown on /docs/colors/."
   },
-  "style_on_the_same_page_0c9500": {
-    "message": "Style, on the same page, is something else: Modern or Retro, for the shell and every Rivet app. <0>Rivet Shell</0> has more.",
+  "style_on_the_same_page_4baecb": {
+    "message": "Style, on the same page, is something else: Modern, Retro, Glass or Aged Beige, for the shell and every Rivet app. <0>Rivet Shell</0> has more.",
     "description": "Shown on /docs/colors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_preset_list_is_the_f5aafd": {
@@ -1767,8 +1767,8 @@
     "message": "<0>Docs fixes</0> on this site.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "<0>Translations</0> aren’t set up yet. The apps’ words are English for now.",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>Translations.</0> The apps speak Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese besides English. Each app’s words are in its <1/> folder, and <2>Rivet in other languages</2> has the rules for fixing or adding one.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>: add it to the <1/> list in <2/>, and to the list in <3/>’s description. CI then builds its release program and AppImage on every pull request.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>: add it to <1/> in <2/> with <3/>, and a line in Rivet Manager’s changelog. A test checks that the apps held there are the ones with <4/>.",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>: add it to <1/> under <2/> in <3/> and run <4/>, which writes <5/> from each app’s metadata, and add a line in Rivet Manager’s changelog. A test checks that the apps held there are the ones with <6/>.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>: a line in <1/> for anything added to a crate, and notes for the user docs in <2/>.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "An app can put an item on Rivet Shell’s panel or entries in its launcher through a plugin whose program is the app itself: <0/>, speaking JSON lines. Official plugins live in <1/>. Rivet Calendar and Rivet Color are good examples. Read <2>Plugins and hooks</2> first, and add a new ability to the plugin API for every plugin rather than special-casing one app. The app must still work with no shell.",
+  "an_app_can_put_an_62952a": {
+    "message": "An app can put an item on Rivet Shell’s panel or entries in its launcher through a plugin whose program is the app itself: <0/>, speaking JSON lines. Official plugins live in <1/> in <2>rivetsoft/plugins</2>. Rivet Calendar and Rivet Color are good examples. Read <3>Plugins and hooks</3> first, and add a new ability to the plugin API for every plugin rather than special-casing one app. The app must still work with no shell.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>Coming soon.</0> Add it to <1/> on this website with <2/> and its screenshot, so it shows with a Coming soon badge and no downloads.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>Released.</0> In one pull request in <1/>, remove <2/> from <3/> and <4/> from <5/>, with a line in Rivet Manager’s changelog. Then <6/>, <7/> and <8/> make the release (see <9>Releasing</9>). On the website, remove <10/> and add its docs under <11/>.",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>Released.</0> In one pull request in <1/>, remove <2/> from <3/> and <4/> from the app’s Cargo.toml, and run <5/>, with a line in Rivet Manager’s changelog. Then <6/>, <7/> and <8/> make the release (see <9>Releasing</9>). On the website, remove <10/> and add its docs under <11/>.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "previous_contributing_0734c7": {
@@ -4211,8 +4211,8 @@
     "message": "<0>Go to File:</0> Ctrl+P, then a few letters of the name or the path.",
     "description": "Shown on /docs/edit/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "commands_shift_ctrl_p_lists_ab2c78": {
-    "message": "<0>Commands:</0> Shift+Ctrl+P lists every command.",
+  "quick_actions_shift_ctrl_p_9d015f": {
+    "message": "<0>Quick Actions:</0> Shift+Ctrl+P lists every command.",
     "description": "Shown on /docs/edit/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "go_to_line_ctrl_g_7890ab": {
@@ -4227,16 +4227,12 @@
     "message": "Go to File",
     "description": "Shown on /docs/edit/."
   },
-  "the_command_list_189a2d": {
-    "message": "The command list",
-    "description": "Shown on /docs/edit/."
-  },
   "find_and_replace_work_in_07c5e6": {
     "message": "Find and replace work in the open file, and search can cover the whole folder.",
     "description": "Shown on /docs/edit/."
   },
-  "by_default_the_editor_follows_83e6f7": {
-    "message": "By default the editor follows the app, which follows your desktop. Preferences can turn that off. Color Theme, in the command list, switches the code to one of 39 themes; moving through the list previews each one.",
+  "by_default_the_editor_follows_cfc0c4": {
+    "message": "By default the editor follows the app, which follows your desktop. Preferences can turn that off. Color Theme, in Quick Actions, switches the code to one of 40 themes; moving through the list previews each one.",
     "description": "Shown on /docs/edit/."
   },
   "rivet_edit_in_the_light_522c32": {
@@ -4279,9 +4275,9 @@
     "message": "Shift+Ctrl+P",
     "description": "Shown on /docs/edit/, /docs/notes/."
   },
-  "commands_1f5ab1": {
-    "message": "Commands.",
-    "description": "Shown on /docs/edit/."
+  "quick_actions_4f19cd": {
+    "message": "Quick Actions.",
+    "description": "Shown on /docs/edit/, /docs/files/, /docs/notes/."
   },
   "ctrl_o_78cb79": {
     "message": "Ctrl+O",
@@ -4647,10 +4643,6 @@
     "message": "Quick Open.",
     "description": "Shown on /docs/files/, /docs/notes/."
   },
-  "quick_actions_4f19cd": {
-    "message": "Quick Actions.",
-    "description": "Shown on /docs/files/, /docs/notes/."
-  },
   "split_view_the_other_pane_bcc973": {
     "message": "Split view, the other pane.",
     "description": "Shown on /docs/files/."
@@ -4791,8 +4783,8 @@
     "message": "Bundles up to {0} used <0/>. To move to the new id, install the new bundle and remove the old app. Your settings, bookmarks and Trash stay where they are, because Rivet keeps them in your home folder rather than the Flatpak’s own folder.",
     "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
-  "inside_the_sandbox_home_other_be0164": {
-    "message": "Inside the sandbox, home, other disks, Trash, and the theme files in <0/> are the real ones. The host’s <1/> and <2/> are under Host system files (<3/>). Open With a specific program, and Open in Terminal, cannot start host programs. Unmount can fail. The file picker is not available.",
+  "inside_the_sandbox_home_other_db4f98": {
+    "message": "Inside the sandbox, home, other disks, Trash, and the theme files in <0/> are the real ones. The host’s <1/> and <2/> are under Host system files (<3/>). Open With, Run, Open in Terminal and Connect to Server are hidden, because the sandbox can’t start the computer’s programs. Opening a file still works through the desktop portal. The file picker is not available.",
     "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_files_is_in_rivet_f63ee4": {
@@ -5215,8 +5207,8 @@
     "message": "On Arch, pacman can also install them from Rivet’s signed repository: the Arch tab under <0>Get started</0>.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "softcore_and_rivet_greeter_install_9e422a": {
-    "message": "Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see <0>Softcore</0> and <1>Rivet Greeter</1>. Rivet Manager installs Softcore too; Greeter only comes from its archive.",
+  "softcore_and_rivet_greeter_install_7b5533": {
+    "message": "Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see <0>Softcore</0> and <1>Rivet Greeter</1>. Rivet Manager installs Softcore too; Greeter comes from its archive, or on Arch from the <2/> package.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "to_set_up_a_whole_540ffd": {
@@ -6463,8 +6455,8 @@
     "message": "The everyday stuff we didn’t write ourselves: fish as the shell, with Rivet Fetch saying hello in each new terminal, GParted for disks and USB drives, Bluetooth, printing, NetworkManager’s connection editor for VPNs and trickier Wi-Fi, and fonts for emoji and for Chinese, Japanese and Korean.",
     "description": "Shown on /docs/mixtape/."
   },
-  "there_s_no_rivet_manager_07bb7d": {
-    "message": "There’s no Rivet Manager on it, because pacman keeps the Rivet apps up to date with the rest of the system. Every Rivet package comes from <0>Rivet’s repository</0>, and each Rivet Mixtape release lists their versions in its notes.",
+  "once_it_s_installed_rivet_155052": {
+    "message": "Once it’s installed, Rivet Manager is the system’s updater: one Update Now covers CachyOS’s, Arch’s and Rivet’s packages and any Flatpak apps. Every Rivet package comes from <0>Rivet’s repository</0>, and each Rivet Mixtape release lists their versions in its notes.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "softcore_and_rivet_shell_are_fe1af5": {
@@ -6759,9 +6751,9 @@
     "message": "Rivet Terminal after sudo pacman -Syu on an installed Rivet Mixtape: CachyOS&#x27;s repositories and rivet are all up to date",
     "description": "Shown on /docs/mixtape/updates/."
   },
-  "there_s_no_rivet_manager_e77a13": {
-    "message": "There’s no Rivet Manager on it, because pacman does the whole job. Rivet Manager leaves apps that pacman installed alone anyway.",
-    "description": "Shown on /docs/mixtape/updates/."
+  "rivet_manager_does_the_same_bc15f4": {
+    "message": "Rivet Manager does the same job without the terminal: its System view shows what would change and how much it downloads, and Update Now runs that one <0/>, then updates any Flatpak apps.",
+    "description": "Shown on /docs/mixtape/updates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_running_live_session_doesn_5102e7": {
     "message": "A running live session doesn’t update itself, and a restart puts it back as it was. To try the newest Rivet apps live, download the ISO again: a new one comes out within a day of a Rivet package on it changing, from the <0>latest release</0>.",
@@ -7207,8 +7199,8 @@
     "message": "To try a build without installing it, run <0/>, then <1/>. A build run from the <2/> folder doesn’t add a launcher entry.",
     "description": "Shown on /docs/notes/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "templates_and_full_text_search_65a2a3": {
-    "message": "Templates, and full-text search. Search today looks at titles, paths, the first line, and tags.",
+  "full_text_search_search_today_1a1a62": {
+    "message": "Full-text search. Search today looks at titles, paths, the first line, and tags.",
     "description": "Shown on /docs/notes/."
   },
   "longer_notes_are_in_docs_f341de": {
@@ -8039,8 +8031,8 @@
     "message": "~/.config/rivet/look",
     "description": "Shown on /docs/shell/."
   },
-  "the_desktop_s_style_modern_0c0d6e": {
-    "message": "The desktop’s style, Modern or Retro",
+  "the_desktop_s_style_modern_d36a99": {
+    "message": "The desktop’s style: Modern, Retro, Glass or Aged Beige",
     "description": "Shown on /docs/shell/."
   },
   "config_rivet_shell_ai_env_6c1614": {
@@ -8067,9 +8059,9 @@
     "message": "On FreeBSD, the battery comes from ACPI, the network from the system’s interfaces, the volume from the base system’s <0/> when <1/> isn’t installed, and brightness from backlight(4). Suspend, Restart and Shut Down show for members of the <2/> group.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_plugin_adds_an_item_f9032c": {
-    "message": "A plugin adds an item to a panel and entries to the launcher. Notes, FTP, Edit, Calendar, Color, Mail, Bookmarks, Contacts, Recap, 1Password and Disk Space come with the shell; turn each one on in Settings, Plugins. Other people can share theirs. <0>Plugins and hooks</0> covers installing one, writing one, and running your own commands on the shell’s events.",
-    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Not released yet: leave Mail, Bookmarks, Contacts, Recap out of the translation where it names a Rivet app."
+  "a_plugin_adds_an_item_77e3bd": {
+    "message": "A plugin adds an item to a panel and entries to the launcher. Disk Space and the Start Menu come with the shell; Notes, FTP, Edit, Calendar, Color and 1Password install from Get Plugins. Turn each one on in Settings, Plugins. Other people can share theirs. <0>Plugins and hooks</0> covers installing one, writing one, and running your own commands on the shell’s events.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_shell_sits_still_when_a71850": {
     "message": "The shell sits still when you do: while nothing on screen changes, it uses no CPU and no GPU. It paints with Rivet’s own software renderer (<0/>) into shared memory, and paints again only when something moves: the clock each minute, a status, a hover.",
@@ -11911,8 +11903,8 @@
     "message": "Rivet Vice inside a trip archive, with folders of photos, maps and notes",
     "description": "Shown on /docs/vice/."
   },
-  "vice_opens_zip_jar_tar_61cf77": {
-    "message": "Vice opens zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb and rpm, and single compressed files (gz, xz, bz2, zst). It runs the archive tools the computer already has (<0/>, <1/>, <2/>, <3/>), so what it can open depends on which are installed.",
+  "vice_opens_zip_jar_tar_973e61": {
+    "message": "Vice opens zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb and rpm, and single compressed files (gz, xz, bz2, zst, lz, lzma). It runs the archive tools the computer already has (<0/>, <1/>, <2/>, <3/>), so what it can open depends on which are installed.",
     "description": "Shown on /docs/vice/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "walk_through_the_folders_as_8e32fb": {

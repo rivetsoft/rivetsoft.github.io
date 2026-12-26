@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0> 从 GitHub 发布页安装和更新 Shell 及各个应用，<1>rivetctl</1> 在终端里做同样的事。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_e9d599": {
-    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9> 和 <10>Long Shot</10> 是应用，<11>Rivet Fetch</11>（<12/>）是终端里的系统概要。<13>Rivet Icons</13> 和 <14>Rivet Cursors</14> 把 Rivet 的图标和指针带到其他桌面。",
+  "rivet_files_ftp_notes_edit_d88862": {
+    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10> 和 <11>Cinema</11> 是应用，<12>Rivet Fetch</12>（<13/>）是终端里的系统概要。<14>Rivet Icons</14> 和 <15>Rivet Cursors</15> 把 Rivet 的图标和指针带到其他桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -295,8 +295,8 @@
     "message": "<0>Rivet Manager：</0>Settings, Online Accounts。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_online_accounts_7a9261": {
-    "message": "<0>Rivet Shell：</0>Settings, Online Accounts，在 Account 分组里，System User 旁边。",
+  "rivet_shell_settings_online_accounts_763910": {
+    "message": "<0>Rivet Shell：</0>Settings, Online Accounts，在 Account 分组里，Profile 旁边。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "any_app_that_uses_accounts_6247fd": {
@@ -1619,8 +1619,8 @@
     "message": "Qt 应用，比如 Ladybird、Qt Designer 以及 Plasma 之外的 KDE 应用，也能用上同样的颜色。它们需要 qt6ct（较老的 Qt 5 应用还需要 qt5ct）：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "with_qt6ct_installed_rivet_shell_92f1a2": {
-    "message": "装了 qt6ct 后，Rivet Shell 会用上面的颜色生成一个配色方案，写到你配置目录下的 <0/>（和 <1/>），颜色变了就重新写。已打开的 Qt 应用大约 3 秒后换装。开关在 Rivet Shell 设置的 Applications, Qt apps 里，默认开启。",
+  "with_qt6ct_installed_rivet_shell_2a59ed": {
+    "message": "装了 qt6ct 后，Rivet Shell 会用上面的颜色生成一个配色方案，写到你配置目录下的 <0/>（和 <1/>），颜色变了就重新写。已打开的 Qt 应用大约 3 秒后换装。开关在 Rivet Shell 设置的 App Colors, Apps built with Qt 里，默认开启。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "qt6ct_s_own_settings_when_a9757a": {
@@ -1647,8 +1647,8 @@
     "message": "在 Rivet Shell 的 Settings, Appearance, Colors 中选择 An Accent。共有九种强调色：Blue、Green、Teal、Purple、Pink、Yellow、Orange、Red、Gray。深浅色可选 Follow System、Light 或 Dark。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "style_on_the_same_page_0c9500": {
-    "message": "同一页上的 Style 是另一回事：Modern 或 Retro，作用于 Shell 和每个 Rivet 应用。<0>Rivet Shell</0> 里有更多选项。",
+  "style_on_the_same_page_4baecb": {
+    "message": "同一页上的 Style 是另一回事：Modern、Retro、Glass 或 Aged Beige，作用于 Shell 和每个 Rivet 应用。<0>Rivet Shell</0> 里有更多选项。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_preset_list_is_the_f5aafd": {
@@ -1767,8 +1767,8 @@
     "message": "本站的<0>文档修正</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "应用的<0>翻译</0>还没有搭建起来。目前应用里的文字都是英文。",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>翻译。</0>除了英文，应用还支持西班牙语、德语、法语、巴西葡萄牙语、日语和简体中文。每个应用的文字都在它的 <1/> 文件夹里，修正或新增翻译的规则见<2>Rivet in other languages</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>：把它加进 <2/> 里的 <1/> 列表，以及 <3/> 描述里的列表。之后 CI 会在每个拉取请求上构建它的 release 程序和 AppImage。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>：把它加进 <2/> 里的 <1/>，带上 <3/>，并在 Rivet Manager 的更新日志里加一行。有个测试会检查那里暂不发布的应用是否正好是带 <4/> 的那些。",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>：把它加进 <3/> 里 <2/> 下的 <1/>，然后运行 <4/>，它会根据每个应用的元数据写出 <5/>；再在 Rivet Manager 的更新日志里加一行。有个测试会检查那里暂不发布的应用是否正好是带 <6/> 的那些。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>：往 crate 里加了什么，就在 <1/> 里写一行；给用户文档的备注写进 <2/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "应用可以通过一个插件在 Rivet Shell 的面板上放一个项目，或在启动器里加条目，插件的程序就是应用本身：<0/>，用 JSON 行通信。官方插件在 <1/> 里。Rivet Calendar 和 Rivet Color 是很好的例子。先读<2>插件和钩子</2>；要加新能力，就为所有插件扩展插件 API，而不是给某一个应用开特例。没有 Shell 时应用也必须能正常工作。",
+  "an_app_can_put_an_62952a": {
+    "message": "应用可以通过一个插件在 Rivet Shell 的面板上放一个项目，或在启动器里加条目，插件的程序就是应用本身：<0/>，用 JSON 行通信。官方插件在 <2>rivetsoft/plugins</2> 的 <1/> 里。Rivet Calendar 和 Rivet Color 是很好的例子。先读<3>插件和钩子</3>；要加新能力，就为所有插件扩展插件 API，而不是给某一个应用开特例。没有 Shell 时应用也必须能正常工作。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>即将推出。</0>在本网站的 <1/> 里加上它，带上 <2/> 和截图，这样它会显示 Coming soon 标记，但没有下载。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>正式发布。</0>在 <1/> 的一个拉取请求里，从 <3/> 中删掉 <2/>，从 <5/> 中删掉 <4/>，并在 Rivet Manager 的更新日志里加一行。然后用 <6/>、<7/> 和 <8/> 发布（见<9>发布</9>）。在网站上，删掉 <10/>，并在 <11/> 下添加它的文档。",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>正式发布。</0>在 <1/> 的一个拉取请求里，从 <3/> 中删掉 <2/>，从应用的 Cargo.toml 中删掉 <4/>，再运行 <5/>，并在 Rivet Manager 的更新日志里加一行。然后用 <6/>、<7/> 和 <8/> 发布（见<9>发布</9>）。在网站上，删掉 <10/>，并在 <11/> 下添加它的文档。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {
@@ -4211,8 +4211,8 @@
     "message": "<0>Go to File：</0>Ctrl+P，然后输入文件名或路径里的几个字母。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_shift_ctrl_p_lists_ab2c78": {
-    "message": "<0>Commands：</0>Shift+Ctrl+P 列出所有命令。",
+  "quick_actions_shift_ctrl_p_9d015f": {
+    "message": "<0>Quick Actions：</0>Shift+Ctrl+P 列出所有命令。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "go_to_line_ctrl_g_7890ab": {
@@ -4227,16 +4227,12 @@
     "message": "Go to File",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_command_list_189a2d": {
-    "message": "命令列表",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "find_and_replace_work_in_07c5e6": {
     "message": "查找和替换作用于打开的文件，搜索可以覆盖整个文件夹。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "by_default_the_editor_follows_83e6f7": {
-    "message": "默认情况下，编辑器跟随应用，应用跟随你的桌面。可以在偏好设置里关掉。命令列表里的 Color Theme 可以把代码切换成 39 个主题之一；在列表里移动时会逐个预览。",
+  "by_default_the_editor_follows_cfc0c4": {
+    "message": "默认情况下，编辑器跟随应用，应用跟随你的桌面。可以在偏好设置里关掉。Quick Actions 里的 Color Theme 可以把代码切换成 40 个主题之一；在列表里移动时会逐个预览。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_edit_in_the_light_522c32": {
@@ -4279,8 +4275,8 @@
     "message": "Shift+Ctrl+P",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_1f5ab1": {
-    "message": "命令。",
+  "quick_actions_4f19cd": {
+    "message": "Quick Actions。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ctrl_o_78cb79": {
@@ -4647,10 +4643,6 @@
     "message": "Quick Open。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "quick_actions_4f19cd": {
-    "message": "Quick Actions。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "split_view_the_other_pane_bcc973": {
     "message": "分栏视图、另一栏。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4791,8 +4783,8 @@
     "message": "{0} 及之前的包用的是 <0/>。要换到新 ID，安装新包并移除旧应用即可。你的设置、书签和回收站都原地不动，因为 Rivet 把它们放在你的主目录里，而不是 Flatpak 自己的文件夹里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "inside_the_sandbox_home_other_be0164": {
-    "message": "在沙盒里，主目录、其他磁盘、回收站以及 <0/> 里的主题文件都是真实的。宿主机的 <1/> 和 <2/> 在 Host system files（<3/>）下。Open With 指定程序和 Open in Terminal 无法启动宿主机上的程序。卸载可能会失败。文件选择器不可用。",
+  "inside_the_sandbox_home_other_db4f98": {
+    "message": "在沙盒里，主目录、其他磁盘、回收站以及 <0/> 里的主题文件都是真实的。宿主机的 <1/> 和 <2/> 在 Host system files（<3/>）下。沙盒无法启动电脑上的程序，所以 Open With、Run、Open in Terminal 和 Connect to Server 会被隐藏。打开文件仍然可以通过桌面门户完成。文件选择器不可用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivet_f63ee4": {
@@ -5215,8 +5207,8 @@
     "message": "在 Arch 上，也可以用 pacman 从 Rivet 签名的软件仓库安装：见<0>开始使用</0>下的 Arch 标签页。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_9e422a": {
-    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore；Greeter 只能从压缩包安装。",
+  "softcore_and_rivet_greeter_install_7b5533": {
+    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore；Greeter 从压缩包安装，在 Arch 上也可以用 <2/> 软件包安装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_set_up_a_whole_540ffd": {
@@ -6463,8 +6455,8 @@
     "message": "那些不是我们写的日常必备：fish 作为 shell，每开一个新终端 Rivet Fetch 都会跟你打招呼；GParted 管磁盘和 U 盘；蓝牙、打印；NetworkManager 的连接编辑器，用于 VPN 和难搞的 Wi-Fi；以及 emoji 和中日韩文字的字体。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "there_s_no_rivet_manager_07bb7d": {
-    "message": "里面没有 Rivet Manager，因为 pacman 会让 Rivet 应用和系统其他部分一起保持更新。每个 Rivet 软件包都来自 <0>Rivet 的软件仓库</0>，每次 Rivet Mixtape 发布都会在说明里列出它们的版本。",
+  "once_it_s_installed_rivet_155052": {
+    "message": "安装之后，Rivet Manager 就是系统的更新工具：点一次 Update Now，CachyOS、Arch 和 Rivet 的软件包以及 Flatpak 应用都会更新。每个 Rivet 软件包都来自 <0>Rivet 的软件仓库</0>，每次 Rivet Mixtape 发布都会在说明里列出它们的版本。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "softcore_and_rivet_shell_are_fe1af5": {
@@ -6759,8 +6751,8 @@
     "message": "已安装的 Rivet Mixtape 上运行 sudo pacman -Syu 后的 Rivet Terminal：CachyOS 的软件仓库和 rivet 都已是最新",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "there_s_no_rivet_manager_e77a13": {
-    "message": "里面没有 Rivet Manager，因为 pacman 把活全包了。反正 Rivet Manager 也不会碰 pacman 装的应用。",
+  "rivet_manager_does_the_same_bc15f4": {
+    "message": "Rivet Manager 不用终端也能做同样的事：它的 System 视图会显示哪些内容会变、要下载多少，Update Now 会运行那一条 <0/>，然后更新 Flatpak 应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_running_live_session_doesn_5102e7": {
@@ -7207,8 +7199,8 @@
     "message": "想试用构建版本而不安装，运行 <0/>，然后 <1/>。从 <2/> 文件夹运行的构建版本不会添加启动器条目。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "templates_and_full_text_search_65a2a3": {
-    "message": "模板和全文搜索。目前的搜索只查标题、路径、第一行和标签。",
+  "full_text_search_search_today_1a1a62": {
+    "message": "全文搜索。目前的搜索只查标题、路径、第一行和标签。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "longer_notes_are_in_docs_f341de": {
@@ -8039,8 +8031,8 @@
     "message": "~/.config/rivet/look",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_desktop_s_style_modern_0c0d6e": {
-    "message": "桌面的风格，Modern 或 Retro",
+  "the_desktop_s_style_modern_d36a99": {
+    "message": "桌面的风格：Modern、Retro、Glass 或 Aged Beige",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "config_rivet_shell_ai_env_6c1614": {
@@ -8067,8 +8059,8 @@
     "message": "在 FreeBSD 上，电池信息来自 ACPI，网络来自系统的网络接口，没装 <1/> 时音量来自基本系统的 <0/>，亮度来自 backlight(4)。挂起、重启和关机只对 <2/> 组的成员显示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_plugin_adds_an_item_f9032c": {
-    "message": "插件可以给面板加一个项目，给启动器加条目。Notes、FTP、Edit、Calendar、Color、1Password 和 Disk Space 随 Shell 一起提供；在 Settings, Plugins 里逐个开启。其他人也可以分享自己的插件。如何安装插件、编写插件，以及在 Shell 的事件上运行你自己的命令，见<0>插件和钩子</0>。",
+  "a_plugin_adds_an_item_77e3bd": {
+    "message": "插件可以给面板加一个项目，给启动器加条目。Disk Space 和 Start Menu 随 Shell 一起提供；Notes、FTP、Edit、Calendar、Color 和 1Password 从 Get Plugins 安装。在 Settings, Plugins 里逐个开启。其他人也可以分享自己的插件。如何安装插件、编写插件，以及在 Shell 的事件上运行你自己的命令，见<0>插件和钩子</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shell_sits_still_when_a71850": {
@@ -11911,8 +11903,8 @@
     "message": "Rivet Vice 打开了一个旅行压缩包，里面有照片、地图和笔记文件夹",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "vice_opens_zip_jar_tar_61cf77": {
-    "message": "Vice 能打开 zip、jar、tar（gz、xz、bz2、zst、lz）、7z、rar、iso、cab、deb 和 rpm，以及单个压缩文件（gz、xz、bz2、zst）。它调用电脑上已有的压缩工具（<0/>、<1/>、<2/>、<3/>），所以能打开什么取决于装了哪些。",
+  "vice_opens_zip_jar_tar_973e61": {
+    "message": "Vice 能打开 zip、jar、tar（gz、xz、bz2、zst、lz）、7z、rar、iso、cab、deb 和 rpm，以及单个压缩文件（gz、xz、bz2、zst、lz、lzma）。它调用电脑上已有的压缩工具（<0/>、<1/>、<2/>、<3/>），所以能打开什么取决于装了哪些。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "walk_through_the_folders_as_8e32fb": {
