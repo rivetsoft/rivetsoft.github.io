@@ -3656,6 +3656,18 @@ picture {
   display: none;
 }
 
+/* Its cover, edge to edge across the top of the card. */
+.plugin-cover {
+  display: block;
+  width: calc(100% + 2.8rem);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: -1.35rem -1.4rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+}
+
 .plugin-head {
   display: flex;
   flex-wrap: wrap;
@@ -4352,6 +4364,21 @@ picture {
     border-bottom: 0;
     border-right: 2px solid #24121b;
   }
+}
+/* The Marketplace's picture: four plugins' covers, two by two, with ink between them. */
+.callout-pic.callout-covers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-content: center;
+  gap: 2px;
+}
+.callout-covers picture {
+  display: block;
+  min-width: 0;
+}
+.callout-pic.callout-covers img {
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 .callout-name svg {
   width: 32px;

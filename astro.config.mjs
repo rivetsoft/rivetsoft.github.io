@@ -77,6 +77,9 @@ export default defineConfig({
     "/docs/getting-started/mixtape/": "/docs/mixtape/",
   },
   compressHTML: true,
+  // Plugin covers come from each listing's address (rivetsoft/plugins holds them to 1280×720 and
+  // 1 MiB), and are optimized like the site's own pictures.
+  image: { remotePatterns: [{ protocol: "https" }] },
   vite: { css: { postcss: { plugins: [reducedMotionSetting()] } } },
   server: {
     host: "0.0.0.0",
