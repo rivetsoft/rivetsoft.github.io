@@ -9,8 +9,8 @@ import { url } from "../paths";
 import { breadcrumb, siteRoot, websiteAndPerson } from "../seo";
 import Throwback from "../components/Throwback.astro";
 import webNotes from "../assets/cloud/web-notes.png";
-import pluginsShot from "../assets/shell/settings-plugins.jpg";
-import { marketAppsWithPlugins, marketPath } from "../data/plugins";
+import PluginCover from "../components/PluginCover.astro";
+import { bundledCovers, isBundled, marketAppsWithPlugins, marketPath, marketPlugins } from "../data/plugins";
 import { fadeKeyframes, recolorCaption, recolors } from "../data/recolors";
 // Rivet in the maker's note, owning up to how it was all made.
 import vibesArt from "../assets/mascot/vibes.svg?raw";
@@ -66,6 +66,11 @@ const floaters = slots.map((slot, i) => ({
 const install = url("docs/getting-started/install/#get-started");
 const installFreeBSD = url("docs/getting-started/install/#freebsd");
 const calloutSizes = shotSizes.pair;
+// Four plugins' covers on the Marketplace's card: Rivetsoft's, for different apps, when they have one.
+const FEATURED = ["notes", "case", "calendar", "color"];
+const hasCover = (plugin: (typeof marketPlugins)[number]) => Boolean(plugin.cover || (isBundled(plugin) && bundledCovers[plugin.id]));
+const withCovers = marketPlugins.filter(hasCover);
+const featured = [...FEATURED.flatMap((id) => withCovers.filter((plugin) => plugin.id === id && plugin.official)), ...withCovers.filter((plugin) => !FEATURED.includes(plugin.id))].slice(0, 4);
 const callouts = [
   {
     id: "apps",
@@ -217,10 +222,10 @@ const developers = [
           </div>
         </li>
       ))}
-      {/* The Marketplace, across both columns: Rivet Shell's Plugins page beside the apps it has plugins for. */}
+      {/* The Marketplace, across both columns: four plugins' covers beside the apps it has plugins for. */}
       <li class="callout callout-market">
-        <a class="callout-pic" href={url("plugins/")} tabindex="-1" aria-hidden="true">
-          <Screenshot img={pluginsShot} alt="" sizes={calloutSizes} />
+        <a class="callout-pic callout-covers" href={url("plugins/")} tabindex="-1" aria-hidden="true">
+          {featured.map((plugin) => <PluginCover plugin={plugin} alt="" sizes="(min-width: 960px) 18rem, 46vw" />)}
         </a>
         <div class="callout-body">
           <p class="callout-name">
