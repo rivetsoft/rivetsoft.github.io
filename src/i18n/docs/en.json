@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0> installs and updates the shell and the apps from GitHub releases, and <1>rivetctl</1> does the same in the terminal.",
     "description": "Shown on /docs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_files_ftp_notes_edit_e9d599": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9> and <10>Long Shot</10> are the apps, and <11>Rivet Fetch</11> (<12/>) is a system summary for the terminal. <13>Rivet Icons</13> and <14>Rivet Cursors</14> bring Rivet’s icons and pointers to other desktops.",
+  "rivet_files_ftp_notes_edit_d88862": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> and <11>Cinema</11> are the apps, and <12>Rivet Fetch</12> (<13/>) is a system summary for the terminal. <14>Rivet Icons</14> and <15>Rivet Cursors</15> bring Rivet’s icons and pointers to other desktops.",
     "description": "Shown on /docs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -4211,8 +4211,8 @@
     "message": "<0>Go to File:</0> Ctrl+P, then a few letters of the name or the path.",
     "description": "Shown on /docs/edit/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "commands_shift_ctrl_p_lists_ab2c78": {
-    "message": "<0>Commands:</0> Shift+Ctrl+P lists every command.",
+  "quick_actions_shift_ctrl_p_9d015f": {
+    "message": "<0>Quick Actions:</0> Shift+Ctrl+P lists every command.",
     "description": "Shown on /docs/edit/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "go_to_line_ctrl_g_7890ab": {
@@ -4227,16 +4227,12 @@
     "message": "Go to File",
     "description": "Shown on /docs/edit/."
   },
-  "the_command_list_189a2d": {
-    "message": "The command list",
-    "description": "Shown on /docs/edit/."
-  },
   "find_and_replace_work_in_07c5e6": {
     "message": "Find and replace work in the open file, and search can cover the whole folder.",
     "description": "Shown on /docs/edit/."
   },
-  "by_default_the_editor_follows_83e6f7": {
-    "message": "By default the editor follows the app, which follows your desktop. Preferences can turn that off. Color Theme, in the command list, switches the code to one of 39 themes; moving through the list previews each one.",
+  "by_default_the_editor_follows_cfc0c4": {
+    "message": "By default the editor follows the app, which follows your desktop. Preferences can turn that off. Color Theme, in Quick Actions, switches the code to one of 40 themes; moving through the list previews each one.",
     "description": "Shown on /docs/edit/."
   },
   "rivet_edit_in_the_light_522c32": {
@@ -4279,9 +4275,9 @@
     "message": "Shift+Ctrl+P",
     "description": "Shown on /docs/edit/, /docs/notes/."
   },
-  "commands_1f5ab1": {
-    "message": "Commands.",
-    "description": "Shown on /docs/edit/."
+  "quick_actions_4f19cd": {
+    "message": "Quick Actions.",
+    "description": "Shown on /docs/edit/, /docs/files/, /docs/notes/."
   },
   "ctrl_o_78cb79": {
     "message": "Ctrl+O",
@@ -4647,10 +4643,6 @@
     "message": "Quick Open.",
     "description": "Shown on /docs/files/, /docs/notes/."
   },
-  "quick_actions_4f19cd": {
-    "message": "Quick Actions.",
-    "description": "Shown on /docs/files/, /docs/notes/."
-  },
   "split_view_the_other_pane_bcc973": {
     "message": "Split view, the other pane.",
     "description": "Shown on /docs/files/."
@@ -4791,8 +4783,8 @@
     "message": "Bundles up to {0} used <0/>. To move to the new id, install the new bundle and remove the old app. Your settings, bookmarks and Trash stay where they are, because Rivet keeps them in your home folder rather than the Flatpak’s own folder.",
     "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
-  "inside_the_sandbox_home_other_be0164": {
-    "message": "Inside the sandbox, home, other disks, Trash, and the theme files in <0/> are the real ones. The host’s <1/> and <2/> are under Host system files (<3/>). Open With a specific program, and Open in Terminal, cannot start host programs. Unmount can fail. The file picker is not available.",
+  "inside_the_sandbox_home_other_db4f98": {
+    "message": "Inside the sandbox, home, other disks, Trash, and the theme files in <0/> are the real ones. The host’s <1/> and <2/> are under Host system files (<3/>). Open With, Run, Open in Terminal and Connect to Server are hidden, because the sandbox can’t start the computer’s programs. Opening a file still works through the desktop portal. The file picker is not available.",
     "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_files_is_in_rivet_f63ee4": {
@@ -5215,8 +5207,8 @@
     "message": "On Arch, pacman can also install them from Rivet’s signed repository: the Arch tab under <0>Get started</0>.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "softcore_and_rivet_greeter_install_9e422a": {
-    "message": "Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see <0>Softcore</0> and <1>Rivet Greeter</1>. Rivet Manager installs Softcore too; Greeter only comes from its archive.",
+  "softcore_and_rivet_greeter_install_7b5533": {
+    "message": "Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see <0>Softcore</0> and <1>Rivet Greeter</1>. Rivet Manager installs Softcore too; Greeter comes from its archive, or on Arch from the <2/> package.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "to_set_up_a_whole_540ffd": {
@@ -7207,8 +7199,8 @@
     "message": "To try a build without installing it, run <0/>, then <1/>. A build run from the <2/> folder doesn’t add a launcher entry.",
     "description": "Shown on /docs/notes/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "templates_and_full_text_search_65a2a3": {
-    "message": "Templates, and full-text search. Search today looks at titles, paths, the first line, and tags.",
+  "full_text_search_search_today_1a1a62": {
+    "message": "Full-text search. Search today looks at titles, paths, the first line, and tags.",
     "description": "Shown on /docs/notes/."
   },
   "longer_notes_are_in_docs_f341de": {
@@ -11915,8 +11907,8 @@
     "message": "Rivet Vice inside a trip archive, with folders of photos, maps and notes",
     "description": "Shown on /docs/vice/."
   },
-  "vice_opens_zip_jar_tar_61cf77": {
-    "message": "Vice opens zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb and rpm, and single compressed files (gz, xz, bz2, zst). It runs the archive tools the computer already has (<0/>, <1/>, <2/>, <3/>), so what it can open depends on which are installed.",
+  "vice_opens_zip_jar_tar_973e61": {
+    "message": "Vice opens zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb and rpm, and single compressed files (gz, xz, bz2, zst, lz, lzma). It runs the archive tools the computer already has (<0/>, <1/>, <2/>, <3/>), so what it can open depends on which are installed.",
     "description": "Shown on /docs/vice/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "walk_through_the_folders_as_8e32fb": {

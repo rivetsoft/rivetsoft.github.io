@@ -61,7 +61,7 @@ Every app follows the channel chosen in Rivet Manager's settings, Stable when th
 
 ## Building from source
 
-`rivetctl build APP[@REF]` keeps a copy of the source in `~/.cache/rivetctl/source`, checks out the branch, tag or commit (`main` when there's none), builds it and installs it. It needs git and Rust's cargo. In the full-screen list, b does the same from `main`, and Esc stops a build and puts back what was installed. Each app's last build log is in `~/.cache/rivetctl/logs`.
+`rivetctl build APP[@REF]` keeps a copy of the source in `~/.cache/rivet-manager/source`, checks out the branch, tag or commit (`main` when there's none), builds it and installs it. It needs git and Rust's cargo. In the full-screen list, b does the same from `main`, and Esc stops a build and puts back what was installed. Each app's last build log is in `~/.cache/rivet-manager/logs`.
 
 ![rivetctl building Rivet Notes from source](../../../../assets/screenshots/rivetctl-build-wide.png)
 

@@ -1183,6 +1183,10 @@
     "message": "Commands",
     "description": "Shown on 4 pages."
   },
+  "quick_actions_in_rivet_edit_5d8aa8": {
+    "message": "Quick Actions in Rivet Edit",
+    "description": "Shown on /docs/edit/, /edit/."
+  },
   "flatpak_89e71e": {
     "message": "Flatpak",
     "description": "Shown on /docs/files/, /releases/."
@@ -1281,10 +1285,6 @@
   },
   "go_to_file_a_few_9037aa": {
     "message": "Go to File: a few letters of the name or the path",
-    "description": "Shown on /edit/."
-  },
-  "the_rivet_edit_command_list_156a39": {
-    "message": "The Rivet Edit command list",
     "description": "Shown on /edit/."
   },
   "keys_you_already_know_471c61": {
@@ -1883,8 +1883,8 @@
     "message": "Pause and resume",
     "description": "Shown on /ftp/."
   },
-  "a_transfer_can_t_be_7f4dd4": {
-    "message": "A transfer can't be paused yet. On FTP and FTPS, Retry picks up a stopped file.",
+  "a_transfer_can_t_be_bc99a3": {
+    "message": "A transfer can't be paused yet. Retry picks up a stopped file where it left off.",
     "description": "Shown on /ftp/."
   },
   "several_transfers_at_once_dec689": {

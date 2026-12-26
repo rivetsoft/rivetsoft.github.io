@@ -196,6 +196,6 @@ To try a build without installing it, run `cargo build --release -p rivet-notes`
 
 ### What is next
 
-Templates, and full-text search. Search today looks at titles, paths, the first line, and tags.
+Full-text search. Search today looks at titles, paths, the first line, and tags.
 
 Longer notes are in [docs/rivet-notes.md](https://github.com/rivetsoft/apps/blob/main/docs/rivet-notes.md).
