@@ -10735,7 +10735,7 @@
     "message": "でフォーカス中のウィンドウの枠を<0/>（既定）、<1/>、周りをゆっくり回る<2/>グラデーション、<3/>、<4/>の線にでき、<5/>はほかのウィンドウに同じことをします。2つ目の色がないグラデーションはアクセントから作られます。<6/>はウィンドウがフォーカスを得たときに枠に沿って光を1回走らせ、<7/>は回り続けさせます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "windows_fade_in_a_little_efbb8b": {
+  "windows_fade_in_a_little_04d481": {
     "message": "ウィンドウは少し小さい状態からフェードインして元の大きさになり、消えるときも同じようにフェードアウトします。列、幅、高さが変わるウィンドウは新しい場所へスライドしながら大きさを変え、隣のウィンドウもスライドして場所を空けます。帯とワークスペースもスライドします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -10873,10 +10873,6 @@
   },
   "handing_the_gpu_s_own_4349d5": {
     "message": "GPU自身のバッファーをPipeWireに渡すこと。今はフレームをメモリ経由でコピーしています。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "presentation_timing_2642a9": {
-    "message": "表示タイミングの制御（presentation timing）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "blur_that_follows_a_surface_c87eef": {
@@ -11491,6 +11487,10 @@
     "message": "wp_drm_lease_device_v1",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "1_new_in_on_displays_3fe526": {
+    "message": "1（{0}で追加、自分の画面で）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "wp_fifo_manager_v1_b8219d": {
     "message": "wp_fifo_manager_v1",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -11675,12 +11675,8 @@
     "message": "ほかにはあってSoftcoreにまだないもの:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "xdg_foreign_v2_which_keeps_6044b4": {
-    "message": "<0>xdg-foreign v2</0>: ポータルのダイアログ（ファイル選択、画面共有）を、開いたアプリの上に保ちます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "ext_transient_seat_wp_alpha_0a6368": {
-    "message": "<0>ext-transient-seat</0>、<1>wp-alpha-modifier</1>、<2>wp-fifo</2>、<3>wp-commit-timing</3>、<4>xdg-toplevel-tag</4>、<5>xdg-system-bell</5>、<6>xdg-dialog</6>、<7>wl_fixes</7>、<8>wp-drm-lease</8>（VRヘッドセット）、<9>wlr-export-dmabuf</9>（OBS用の古いwlrobsプラグイン）、<10>text-input v1</10>。",
+  "ext_transient_seat_wlr_export_c8e879": {
+    "message": "<0>ext-transient-seat</0>、<1>wlr-export-dmabuf</1>（OBS用の古いwlrobsプラグイン）、<2>text-input v1</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "compositor_ipc_a_module_written_7551c4": {

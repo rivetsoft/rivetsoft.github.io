@@ -10735,7 +10735,7 @@
     "message": "gibt dem fokussierten Fenster einen <0/> Rand (die Voreinstellung), einen <1/>, einen <2/> Verlauf, der langsam um es herumläuft, ein <3/> oder eine <4/> Linie, und <5/> macht dasselbe für die anderen. Ein Verlauf ohne zweite Farbe macht sich eine aus dem Akzent. <6/> schickt ein Licht einmal um den Rand eines Fensters, wenn es den Fokus bekommt, und <7/> lässt es weiterlaufen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "windows_fade_in_a_little_efbb8b": {
+  "windows_fade_in_a_little_04d481": {
     "message": "Fenster erscheinen etwas klein und wachsen an ihren Platz und verschwinden ebenso. Ein Fenster, das Spalte, Breite oder Höhe wechselt, gleitet und wächst an den neuen Platz, die Nachbarn weichen. Der Streifen und die Arbeitsbereiche gleiten ebenfalls.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -10873,10 +10873,6 @@
   },
   "handing_the_gpu_s_own_4349d5": {
     "message": "Die eigenen Puffer der GPU an PipeWire übergeben. Bilder werden über den Speicher kopiert.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "presentation_timing_2642a9": {
-    "message": "Zeitsteuerung der Darstellung.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "blur_that_follows_a_surface_c87eef": {
@@ -11491,6 +11487,10 @@
     "message": "wp_drm_lease_device_v1",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "1_new_in_on_displays_3fe526": {
+    "message": "1 (neu in {0}, auf eigenen Bildschirmen)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "wp_fifo_manager_v1_b8219d": {
     "message": "wp_fifo_manager_v1",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -11675,12 +11675,8 @@
     "message": "Was die anderen anbieten und Softcore noch nicht:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "xdg_foreign_v2_which_keeps_6044b4": {
-    "message": "<0>xdg-foreign v2</0>, das Portal-Dialoge (Dateiauswahl, Bildschirmfreigabe) über der App hält, die sie geöffnet hat.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "ext_transient_seat_wp_alpha_0a6368": {
-    "message": "<0>ext-transient-seat</0>, <1>wp-alpha-modifier</1>, <2>wp-fifo</2>, <3>wp-commit-timing</3>, <4>xdg-toplevel-tag</4>, <5>xdg-system-bell</5>, <6>xdg-dialog</6>, <7>wl_fixes</7>, <8>wp-drm-lease</8> (VR-Brillen), <9>wlr-export-dmabuf</9> (das alte wlrobs-Plugin für OBS) und <10>text-input v1</10>.",
+  "ext_transient_seat_wlr_export_c8e879": {
+    "message": "<0>ext-transient-seat</0>, <1>wlr-export-dmabuf</1> (das alte wlrobs-Plugin für OBS) und <2>text-input v1</2>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "compositor_ipc_a_module_written_7551c4": {

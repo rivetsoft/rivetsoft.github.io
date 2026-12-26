@@ -76,19 +76,19 @@ What each compositor advertises, by interface and version, from `wayland-info`. 
 | `org_kde_kwin_server_decoration_manager` | — | 1 | — | yes |
 | `wl_compositor` | 5 | 6 | 6 | yes |
 | `wl_data_device_manager` | 3 | 3 | 3 | yes |
-| `wl_fixes` | — | 1 | — | yes |
+| `wl_fixes` | 1 (new in 0.6.0) | 1 | — | yes |
 | `wl_output` | 4 | 4 | 4 | yes |
 | `wl_seat` | 9 | 9 | 9 | yes |
 | `wl_shm` | 2 | 2 | 2 | yes |
 | `wl_subcompositor` | 1 | 1 | 1 | yes |
-| `wp_alpha_modifier_v1` | — | 1 | — | yes |
+| `wp_alpha_modifier_v1` | 1 (new in 0.6.0) | 1 | — | yes |
 | `wp_color_manager_v1` | 1 (new in 0.5.0) | — | — | yes |
 | `wp_color_representation_manager_v1` | — | 1 | — | — |
-| `wp_commit_timing_manager_v1` | — | — | — | yes |
+| `wp_commit_timing_manager_v1` | 1 (new in 0.6.0) | — | — | yes |
 | `wp_content_type_manager_v1` | 1 | 1 | — | yes |
 | `wp_cursor_shape_manager_v1` | 2 | 2 | 2 | yes |
-| `wp_drm_lease_device_v1` | — | — | — | yes |
-| `wp_fifo_manager_v1` | — | — | — | yes |
+| `wp_drm_lease_device_v1` | 1 (new in 0.6.0, on displays of its own) | — | — | yes |
+| `wp_fifo_manager_v1` | 1 (new in 0.6.0) | — | — | yes |
 | `wp_fractional_scale_manager_v1` | 1 | 1 | 1 | yes |
 | `wp_linux_drm_syncobj_manager_v1` | 1 (on displays of its own) | — | — | yes |
 | `wp_pointer_warp_v1` | — | — | — | yes |
@@ -98,10 +98,10 @@ What each compositor advertises, by interface and version, from `wayland-info`. 
 | `wp_tearing_control_manager_v1` | 1 | 1 | — | yes |
 | `wp_viewporter` | 1 | 1 | 1 | yes |
 | `xdg_activation_v1` | 1 | 1 | 1 | yes |
-| `xdg_system_bell_v1` | — | — | — | yes |
-| `xdg_toplevel_tag_manager_v1` | — | 1 | — | yes |
+| `xdg_system_bell_v1` | 1 (new in 0.6.0) | — | — | yes |
+| `xdg_toplevel_tag_manager_v1` | 1 (new in 0.6.0) | 1 | — | yes |
 | `xdg_wm_base` | 7 | 5 | 7 | yes |
-| `xdg_wm_dialog_v1` | — | — | — | yes |
+| `xdg_wm_dialog_v1` | 1 (new in 0.6.0) | — | — | yes |
 | `xx_hotkey_manager_v1` | — | — | — | yes |
 | `zwlr_data_control_manager_v1` | 2 | 2 | 2 | yes |
 | `zwlr_export_dmabuf_manager_v1` | — | 1 | — | — |
@@ -125,16 +125,15 @@ What each compositor advertises, by interface and version, from `wayland-info`. 
 | `zwp_text_input_manager_v3` | 1 | 1 | 1 | yes |
 | `zwp_virtual_keyboard_manager_v1` | 1 | 1 | 1 | yes |
 | `zxdg_decoration_manager_v1` | 2 | 1 | — | yes |
-| `zxdg_exporter_v1` | — | 1 | — | — |
-| `zxdg_exporter_v2` | — | 1 | 1 | yes |
-| `zxdg_importer_v1` | — | 1 | — | — |
-| `zxdg_importer_v2` | — | 1 | 1 | yes |
+| `zxdg_exporter_v1` | 1 (new in 0.6.0) | 1 | — | — |
+| `zxdg_exporter_v2` | 1 (new in 0.6.0) | 1 | 1 | yes |
+| `zxdg_importer_v1` | 1 (new in 0.6.0) | 1 | — | — |
+| `zxdg_importer_v2` | 1 (new in 0.6.0) | 1 | 1 | yes |
 | `zxdg_output_manager_v1` | 3 | 3 | 3 | yes |
 
 ## Gaps
 
 What the others offer and Softcore doesn't yet:
 
-- **xdg-foreign v2**, which keeps portal dialogs (file choosers, screen sharing) on top of the app that opened them.
-- **ext-transient-seat**, **wp-alpha-modifier**, **wp-fifo**, **wp-commit-timing**, **xdg-toplevel-tag**, **xdg-system-bell**, **xdg-dialog**, **wl_fixes**, **wp-drm-lease** (VR headsets), **wlr-export-dmabuf** (the old wlrobs plugin for OBS) and **text-input v1**.
+- **ext-transient-seat**, **wlr-export-dmabuf** (the old wlrobs plugin for OBS) and **text-input v1**.
 - Compositor IPC. A module written for one compositor's own socket (Sway's, Hyprland's, niri's) doesn't know Softcore's. Softcore's is [`softcore msg`](/docs/softcore/msg/), with `softcore msg event-stream` for changes as they happen.

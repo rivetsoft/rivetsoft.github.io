@@ -10735,7 +10735,7 @@
     "message": "dá à janela em foco uma borda <0/> (o padrão), um <1/>, um gradiente <2/> que gira devagar em volta dela, um <3/> ou uma linha <4/>, e <5/> faz o mesmo com as outras. Um gradiente sem segunda cor cria uma a partir do destaque. <6/> faz uma luz percorrer a borda de uma janela uma vez quando ela recebe o foco, e <7/> a mantém girando.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "windows_fade_in_a_little_efbb8b": {
+  "windows_fade_in_a_little_04d481": {
     "message": "As janelas surgem um pouco pequenas e crescem até o lugar, e somem do mesmo jeito. Uma janela que muda de coluna, largura ou altura desliza e cresce até o novo lugar, e as vizinhas abrem espaço. A faixa e os espaços também deslizam.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -10873,10 +10873,6 @@
   },
   "handing_the_gpu_s_own_4349d5": {
     "message": "Entregar os próprios buffers da GPU ao PipeWire. Os quadros são copiados pela memória.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "presentation_timing_2642a9": {
-    "message": "Temporização de apresentação.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "blur_that_follows_a_surface_c87eef": {
@@ -11491,6 +11487,10 @@
     "message": "wp_drm_lease_device_v1",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "1_new_in_on_displays_3fe526": {
+    "message": "1 (novo na {0}, em telas próprias)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "wp_fifo_manager_v1_b8219d": {
     "message": "wp_fifo_manager_v1",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -11675,12 +11675,8 @@
     "message": "O que os outros oferecem e o Softcore ainda não:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "xdg_foreign_v2_which_keeps_6044b4": {
-    "message": "<0>xdg-foreign v2</0>, que mantém os diálogos do portal (seletores de arquivo, compartilhamento de tela) por cima do app que os abriu.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "ext_transient_seat_wp_alpha_0a6368": {
-    "message": "<0>ext-transient-seat</0>, <1>wp-alpha-modifier</1>, <2>wp-fifo</2>, <3>wp-commit-timing</3>, <4>xdg-toplevel-tag</4>, <5>xdg-system-bell</5>, <6>xdg-dialog</6>, <7>wl_fixes</7>, <8>wp-drm-lease</8> (óculos de realidade virtual), <9>wlr-export-dmabuf</9> (o antigo plugin wlrobs para o OBS) e <10>text-input v1</10>.",
+  "ext_transient_seat_wlr_export_c8e879": {
+    "message": "<0>ext-transient-seat</0>, <1>wlr-export-dmabuf</1> (o antigo plugin wlrobs para o OBS) e <2>text-input v1</2>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "compositor_ipc_a_module_written_7551c4": {

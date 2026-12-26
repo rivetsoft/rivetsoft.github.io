@@ -10735,7 +10735,7 @@
     "message": "donne à la fenêtre active une bordure <0/> (par défaut), un <1/>, un dégradé <2/> qui tourne lentement autour d’elle, un <3/> ou une ligne <4/>, et <5/> fait de même pour les autres. Un dégradé sans seconde couleur en tire une de l’accent. <6/> fait courir une lumière une fois autour de la bordure d’une fenêtre quand elle prend le focus, et <7/> la fait tourner sans arrêt.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "windows_fade_in_a_little_efbb8b": {
+  "windows_fade_in_a_little_04d481": {
     "message": "Les fenêtres apparaissent un peu petites et grandissent à leur place, et disparaissent de même. Une fenêtre qui change de colonne, de largeur ou de hauteur glisse et grandit vers sa nouvelle place, et ses voisines s’écartent. La bande et les espaces glissent aussi.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -10873,10 +10873,6 @@
   },
   "handing_the_gpu_s_own_4349d5": {
     "message": "Passer à PipeWire les propres tampons du GPU. Les images sont copiées par la mémoire.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "presentation_timing_2642a9": {
-    "message": "La synchronisation de présentation.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "blur_that_follows_a_surface_c87eef": {
@@ -11491,6 +11487,10 @@
     "message": "wp_drm_lease_device_v1",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "1_new_in_on_displays_3fe526": {
+    "message": "1 (nouveau dans la {0}, sur ses propres écrans)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "wp_fifo_manager_v1_b8219d": {
     "message": "wp_fifo_manager_v1",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -11675,12 +11675,8 @@
     "message": "Ce que les autres proposent et que Softcore n'a pas encore :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "xdg_foreign_v2_which_keeps_6044b4": {
-    "message": "<0>xdg-foreign v2</0>, qui garde les dialogues du portail (sélecteurs de fichiers, partage d'écran) au-dessus de l'appli qui les a ouverts.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "ext_transient_seat_wp_alpha_0a6368": {
-    "message": "<0>ext-transient-seat</0>, <1>wp-alpha-modifier</1>, <2>wp-fifo</2>, <3>wp-commit-timing</3>, <4>xdg-toplevel-tag</4>, <5>xdg-system-bell</5>, <6>xdg-dialog</6>, <7>wl_fixes</7>, <8>wp-drm-lease</8> (casques de réalité virtuelle), <9>wlr-export-dmabuf</9> (l'ancien plugin wlrobs pour OBS) et <10>text-input v1</10>.",
+  "ext_transient_seat_wlr_export_c8e879": {
+    "message": "<0>ext-transient-seat</0>, <1>wlr-export-dmabuf</1> (l'ancien plugin wlrobs pour OBS) et <2>text-input v1</2>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "compositor_ipc_a_module_written_7551c4": {

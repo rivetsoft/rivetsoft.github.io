@@ -112,7 +112,7 @@ A window's corners are cut to the curve of its border at any display scale, so n
 
 ## Motion
 
-Windows fade in a little small and grow into place, and fade out the same way. A window that changes column, width or height slides and grows to its new place, and its neighbours slide to make room. The strip and the workspaces slide too.
+Windows fade in a little small and grow into place, and fade out the same way. A window that changes column, width or height slides and grows to its new place, and its neighbors slide to make room. The strip and the workspaces slide too.
 
 `animation_speed` makes all of it faster or slower (2 is twice as fast). `animations=false` puts everything where it belongs at once.
 
