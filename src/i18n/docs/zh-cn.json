@@ -1767,8 +1767,8 @@
     "message": "本站的<0>文档修正</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_the_apps_speak_spanish_2c02ed": {
-    "message": "<0>翻译。</0>除了英文，应用还支持西班牙语、德语、法语、巴西葡萄牙语、日语和简体中文。每个应用的文字都在它的 <1/> 文件夹里，修正或新增翻译的规则见<2>Rivet in other languages</2>。",
+  "translations_besides_english_most_of_9fba1f": {
+    "message": "<0>翻译。</0>除了英文，大多数应用还支持西班牙语、德语、法语、巴西葡萄牙语、日语和简体中文。这些翻译是机器起草的，欢迎会这门语言的人来修正。每个应用的文字都在它的 <1/> 文件夹里，修正或新增翻译的规则见<2>Rivet in other languages</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -5207,8 +5207,8 @@
     "message": "在 Arch 上，也可以用 pacman 从 Rivet 签名的软件仓库安装：见<0>开始使用</0>下的 Arch 标签页。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_7b5533": {
-    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore；Greeter 从压缩包安装，在 Arch 上也可以用 <2/> 软件包安装。",
+  "softcore_and_rivet_greeter_install_b1e848": {
+    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore；Rivet Greeter 从压缩包安装，在 Arch 上也可以用 <2/> 软件包安装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_set_up_a_whole_540ffd": {
@@ -6455,7 +6455,7 @@
     "message": "那些不是我们写的日常必备：fish 作为 shell，每开一个新终端 Rivet Fetch 都会跟你打招呼；GParted 管磁盘和 U 盘；蓝牙、打印；NetworkManager 的连接编辑器，用于 VPN 和难搞的 Wi-Fi；以及 emoji 和中日韩文字的字体。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "once_it_s_installed_rivet_155052": {
+  "once_it_s_installed_rivet_a883af": {
     "message": "安装之后，Rivet Manager 就是系统的更新工具：点一次 Update Now，CachyOS、Arch 和 Rivet 的软件包以及 Flatpak 应用都会更新。每个 Rivet 软件包都来自 <0>Rivet 的软件仓库</0>，每次 Rivet Mixtape 发布都会在说明里列出它们的版本。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -8059,8 +8059,8 @@
     "message": "在 FreeBSD 上，电池信息来自 ACPI，网络来自系统的网络接口，没装 <1/> 时音量来自基本系统的 <0/>，亮度来自 backlight(4)。挂起、重启和关机只对 <2/> 组的成员显示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_plugin_adds_an_item_77e3bd": {
-    "message": "插件可以给面板加一个项目，给启动器加条目。Disk Space 和 Start Menu 随 Shell 一起提供；Notes、FTP、Edit、Calendar、Color 和 1Password 从 Get Plugins 安装。在 Settings, Plugins 里逐个开启。其他人也可以分享自己的插件。如何安装插件、编写插件，以及在 Shell 的事件上运行你自己的命令，见<0>插件和钩子</0>。",
+  "a_plugin_adds_an_item_942398": {
+    "message": "插件可以给面板加一个项目，给启动器加条目。Disk Space 和 Start Menu 随 Shell 一起提供，Notes、FTP、Edit、Calendar、Color 和 1Password 的插件从 Get Plugins 安装。每个插件都在 Settings 的 Plugins 页面里开启。其他人也可以分享自己的插件。如何安装插件、编写插件，以及在 Shell 的事件上运行你自己的命令，见<0>插件和钩子</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shell_sits_still_when_a71850": {

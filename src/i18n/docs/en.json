@@ -1767,8 +1767,8 @@
     "message": "<0>Docs fixes</0> on this site.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "translations_the_apps_speak_spanish_2c02ed": {
-    "message": "<0>Translations.</0> The apps speak Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese besides English. Each app’s words are in its <1/> folder, and <2>Rivet in other languages</2> has the rules for fixing or adding one.",
+  "translations_besides_english_most_of_9fba1f": {
+    "message": "<0>Translations.</0> Besides English, most of the apps come in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese. Those translations are machine-drafted, so fixes from people who speak the language are welcome. Each app’s words are in its <1/> folder, and <2>Rivet in other languages</2> has the rules for fixing or adding one.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -5207,8 +5207,8 @@
     "message": "On Arch, pacman can also install them from Rivet’s signed repository: the Arch tab under <0>Get started</0>.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "softcore_and_rivet_greeter_install_7b5533": {
-    "message": "Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see <0>Softcore</0> and <1>Rivet Greeter</1>. Rivet Manager installs Softcore too; Greeter comes from its archive, or on Arch from the <2/> package.",
+  "softcore_and_rivet_greeter_install_b1e848": {
+    "message": "Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see <0>Softcore</0> and <1>Rivet Greeter</1>. Rivet Manager installs Softcore too; Rivet Greeter comes from its archive, or on Arch from the <2/> package.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "to_set_up_a_whole_540ffd": {
@@ -6455,8 +6455,8 @@
     "message": "The everyday stuff we didn’t write ourselves: fish as the shell, with Rivet Fetch saying hello in each new terminal, GParted for disks and USB drives, Bluetooth, printing, NetworkManager’s connection editor for VPNs and trickier Wi-Fi, and fonts for emoji and for Chinese, Japanese and Korean.",
     "description": "Shown on /docs/mixtape/."
   },
-  "once_it_s_installed_rivet_155052": {
-    "message": "Once it’s installed, Rivet Manager is the system’s updater: one Update Now covers CachyOS’s, Arch’s and Rivet’s packages and any Flatpak apps. Every Rivet package comes from <0>Rivet’s repository</0>, and each Rivet Mixtape release lists their versions in its notes.",
+  "once_it_s_installed_rivet_a883af": {
+    "message": "Once it’s installed, Rivet Manager is the system’s updater: one Update Now covers the CachyOS, Arch and Rivet packages and any Flatpak apps. Every Rivet package comes from <0>Rivet’s repository</0>, and each Rivet Mixtape release lists their versions in its notes.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "softcore_and_rivet_shell_are_fe1af5": {
@@ -8059,8 +8059,8 @@
     "message": "On FreeBSD, the battery comes from ACPI, the network from the system’s interfaces, the volume from the base system’s <0/> when <1/> isn’t installed, and brightness from backlight(4). Suspend, Restart and Shut Down show for members of the <2/> group.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_plugin_adds_an_item_77e3bd": {
-    "message": "A plugin adds an item to a panel and entries to the launcher. Disk Space and the Start Menu come with the shell; Notes, FTP, Edit, Calendar, Color and 1Password install from Get Plugins. Turn each one on in Settings, Plugins. Other people can share theirs. <0>Plugins and hooks</0> covers installing one, writing one, and running your own commands on the shell’s events.",
+  "a_plugin_adds_an_item_942398": {
+    "message": "A plugin adds an item to a panel and entries to the launcher. Disk Space and the Start Menu come with the shell, and the Notes, FTP, Edit, Calendar, Color and 1Password plugins install from Get Plugins. Each one is turned on from Settings’ Plugins page. Other people can share theirs. <0>Plugins and hooks</0> covers installing one, writing one, and running your own commands on the shell’s events.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_shell_sits_still_when_a71850": {
