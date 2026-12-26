@@ -10727,8 +10727,8 @@
     "message": "gives the focused window a <0/> border (the default), a <1/>, a <2/> gradient that slowly goes around it, a <3/> or a <4/> line, and <5/> does the same for the others. A gradient with no second color makes one from the accent. <6/> sends a light around a window’s border once as it takes the focus, and <7/> keeps it going.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "windows_fade_in_a_little_efbb8b": {
-    "message": "Windows fade in a little small and grow into place, and fade out the same way. A window that changes column, width or height slides and grows to its new place, and its neighbours slide to make room. The strip and the workspaces slide too.",
+  "windows_fade_in_a_little_04d481": {
+    "message": "Windows fade in a little small and grow into place, and fade out the same way. A window that changes column, width or height slides and grows to its new place, and its neighbors slide to make room. The strip and the workspaces slide too.",
     "description": "Shown on /docs/softcore/settings/."
   },
   "makes_all_of_it_faster_df7b33": {
@@ -10865,10 +10865,6 @@
   },
   "handing_the_gpu_s_own_4349d5": {
     "message": "Handing the GPU’s own buffers to PipeWire. Frames are copied through memory.",
-    "description": "Shown on /docs/softcore/status/."
-  },
-  "presentation_timing_2642a9": {
-    "message": "Presentation timing.",
     "description": "Shown on /docs/softcore/status/."
   },
   "blur_that_follows_a_surface_c87eef": {
@@ -11483,6 +11479,10 @@
     "message": "wp_drm_lease_device_v1",
     "description": "Shown on /docs/softcore/tools/."
   },
+  "1_new_in_on_displays_3fe526": {
+    "message": "1 (new in {0}, on displays of its own)",
+    "description": "Shown on /docs/softcore/tools/. Keep {0}, {1}: a date, version, heading or product name goes there."
+  },
   "wp_fifo_manager_v1_b8219d": {
     "message": "wp_fifo_manager_v1",
     "description": "Shown on /docs/softcore/tools/."
@@ -11667,12 +11667,8 @@
     "message": "What the others offer and Softcore doesn’t yet:",
     "description": "Shown on /docs/softcore/tools/."
   },
-  "xdg_foreign_v2_which_keeps_6044b4": {
-    "message": "<0>xdg-foreign v2</0>, which keeps portal dialogs (file choosers, screen sharing) on top of the app that opened them.",
-    "description": "Shown on /docs/softcore/tools/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "ext_transient_seat_wp_alpha_0a6368": {
-    "message": "<0>ext-transient-seat</0>, <1>wp-alpha-modifier</1>, <2>wp-fifo</2>, <3>wp-commit-timing</3>, <4>xdg-toplevel-tag</4>, <5>xdg-system-bell</5>, <6>xdg-dialog</6>, <7>wl_fixes</7>, <8>wp-drm-lease</8> (VR headsets), <9>wlr-export-dmabuf</9> (the old wlrobs plugin for OBS) and <10>text-input v1</10>.",
+  "ext_transient_seat_wlr_export_c8e879": {
+    "message": "<0>ext-transient-seat</0>, <1>wlr-export-dmabuf</1> (the old wlrobs plugin for OBS) and <2>text-input v1</2>.",
     "description": "Shown on /docs/softcore/tools/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "compositor_ipc_a_module_written_7551c4": {
