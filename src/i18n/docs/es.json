@@ -75,6 +75,14 @@
     "message": "Mantenerlo al día",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "how_plugins_stay_safe_f4fedd": {
+    "message": "Cómo se mantienen seguros los plugins",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_a_plugin_bac69a": {
+    "message": "Comparte un plugin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "setting_it_up_eea450": {
     "message": "Cómo configurarlo",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -7205,6 +7213,310 @@
   },
   "longer_notes_are_in_docs_f341de": {
     "message": "Hay notas más largas en <0>docs/rivet-notes.md</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_rivetsoft_110120": {
+    "message": "Plugins | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_plugins_add_to_rivet_5135d8": {
+    "message": "Qué añaden los plugins a Rivet Shell, Rivet Notes, Rivet Edit y Rivet Files, cómo conseguirlos y por dónde empezar a escribir uno.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "getting_one_e7930b": {
+    "message": "Conseguir uno",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "writing_one_6f9c4d": {
+    "message": "Escribir uno",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_adds_to_an_4cb59a": {
+    "message": "Un plugin añade cosas a una app sin cambiarla. Los plugins para Rivet Shell ponen elementos en su panel y entradas en su lanzador. Los plugins para las apps añaden tarjetas a Peek de Rivet Notes, plantillas de notas, comandos a las acciones rápidas, formateadores a Rivet Edit y acciones al menú contextual de Rivet Files.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_plugin_is_its_own_36401d": {
+    "message": "Cada plugin es un programa propio, escrito en cualquier lenguaje, así que uno que falla o se cuelga no puede arrastrar a la app. Un plugin no hace nada hasta que lo activas.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_marketplace_lists_them_all_f5d79e": {
+    "message": "El <0>Marketplace</0> los muestra todos: los plugins oficiales de Rivetsoft y los que otras personas han compartido.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_an_app_on_the_307164": {
+    "message": "<0>En una app:</0> en la página Plugins de Preferencias, elige Get Plugins. Un plugin que instalas ahí llega a todas las apps a las que añade algo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_shell_on_settings_19c720": {
+    "message": "<0>En Rivet Shell:</0> en la página Plugins de Settings, elige Get Plugins.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_manager_its_plugins_157706": {
+    "message": "<0>En Rivet Manager:</0> su vista Plugins muestra lo que tienes y lo que puedes instalar.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_a_terminal_for_the_6ebffb": {
+    "message": "<0>En una terminal:</0> <1/> para las apps, o <2/> para Rivet Shell.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_plugin_shows_what_it_cab7a2": {
+    "message": "Cada plugin muestra lo que puede ver y cambiar antes de que lo instales. <0>Cómo se mantienen seguros los plugins</0> explica esas insignias.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_is_a_folder_a3e065": {
+    "message": "Un plugin es una carpeta con un <0/> y, normalmente, un programa.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_rivet_shell_the_program_0d23ef": {
+    "message": "<0>Para Rivet Shell</0>, el programa imprime lo que muestran el elemento del panel y su menú, una línea de JSON cada vez. <1>Plugins y hooks</1> es la guía completa.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_the_apps_the_program_66695f": {
+    "message": "<0>Para las apps</0>, el programa responde a las peticiones de la app en JSON-RPC, un mensaje por línea. Algunos plugins no necesitan ningún programa: una plantilla de nota es un archivo Markdown, y un formateador puede ejecutar una herramienta que ya tienes, como <1/>. El <2>diseño de los plugins</2> tiene cada clave y cada petición, y la <3>API de extensiones</3> tiene las más nuevas.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_start_copy_one_that_71bfc5": {
+    "message": "Para empezar, copia uno que viene con una app: Readability de Rivet Notes (<0/>, en Python) o Formatters de Rivet Edit (<1/>, sin programa). Pon la copia en <2/> con un nombre nuevo y actívala desde la página Plugins de las Preferencias de la app. Lo que tu programa escribe en la salida de error estándar aparece en la terminal desde la que abriste la app.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "when_it_s_ready_share_fa49ec": {
+    "message": "Cuando esté listo, <0>compártelo</0> para que aparezca en el Marketplace y en Get Plugins.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_how_plugins_stay_safe_58cbf7": {
+    "message": "Siguiente <0/> <1>Cómo se mantienen seguros los plugins</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_plugins_stay_safe_rivetsoft_cb0a15": {
+    "message": "Cómo se mantienen seguros los plugins | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_plugin_s_badges_7f2eba": {
+    "message": "Qué significan las insignias de un plugin, el aislamiento en el que las apps ejecutan los plugins y cómo se revisan y retiran los plugins de la lista.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_badges_6e83f6": {
+    "message": "Las insignias",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_sandbox_in_the_apps_ad128d": {
+    "message": "El aislamiento en las apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_plugins_95f638": {
+    "message": "Plugins de Rivet Shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_list_35fa46": {
+    "message": "La lista",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_says_what_it_984c44": {
+    "message": "Un plugin dice lo que puede ver y cambiar, y tú lo ves en sus insignias en el <0>Marketplace</0> y en Get Plugins antes de instalarlo. Un plugin sin insignias no pidió nada.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "badge_6d12c8": {
+    "message": "Insignia",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_it_means_57e2a7": {
+    "message": "Qué significa",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_1c6674": {
+    "message": "Lee",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_the_file_or_note_f9aa39": {
+    "message": "Lee el archivo o la nota que tienes abierta",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_8aa57d": {
+    "message": "Cambia",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_the_file_or_note_a9aeea": {
+    "message": "Cambia el archivo o la nota que tienes abierta",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "uses_the_internet_742453": {
+    "message": "Usa internet",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_which_apps_are_installed_d9de31": {
+    "message": "Ve qué apps están instaladas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_apps_f23bdf": {
+    "message": "Abre apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_apps_files_and_folders_76bfd5": {
+    "message": "Abre apps, archivos y carpetas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pins_76859a": {
+    "message": "Fijadas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_and_changes_the_dock_0489db": {
+    "message": "Ve y cambia las apps fijadas en el dock",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "recent_files_8d5799": {
+    "message": "Archivos recientes",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_your_recent_files_939ce0": {
+    "message": "Ve tus archivos recientes",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_name_f48db7": {
+    "message": "Tu nombre",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_your_name_and_picture_e87675": {
+    "message": "Ve tu nombre y tu foto",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "locks_suspends_and_asks_to_d6c10d": {
+    "message": "Bloquea, suspende y pide cerrar sesión, reiniciar o apagar",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "super_key_e4595b": {
+    "message": "Tecla Super",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_when_you_tap_the_3c0a04": {
+    "message": "Se abre cuando pulsas la tecla Super",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_changes_and_network_are_748c9e": {
+    "message": "Lee, Cambia y Red son para plugins de las apps. El resto son lo que un plugin de Rivet Shell le pide a Rivet Shell.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_notes_rivet_edit_and_033aeb": {
+    "message": "Rivet Notes, Rivet Edit y Rivet Files obligan a un plugin a respetar sus insignias. Uno sin Lee nunca recibe el texto de lo que tienes abierto, pida lo que pida. En Linux, su programa además se ejecuta aislado:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_bubblewrap_installed_it_comes_229be8": {
+    "message": "Con <0>bubblewrap</0> instalado (viene con Flatpak), el plugin ve las carpetas del sistema y la suya propia en solo lectura, una carpeta personal vacía, una carpeta temporal propia y los archivos que le das. Sin Red, no tiene internet.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "without_bubblewrap_the_apps_use_4c9c8d": {
+    "message": "Sin bubblewrap, las apps usan <0>Landlock</0>, que está en el kernel de Linux. Limita el plugin a las mismas carpetas. Solo puede cortarle internet en Linux 6.7 y posteriores.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "under_either_the_plugin_can_398356": {
+    "message": "Con cualquiera de los dos, el plugin no puede llegar a tu bus de sesión, a Wayland, a X11 ni al compositor.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "where_neither_works_a_plugin_c0a9e4": {
+    "message": "Donde ninguno funciona, un plugin que ejecuta un programa muestra «Aquí no hay aislamiento» en su fila y no arranca. «Ejecutar sin aislamiento» lo deja funcionar con tus propios permisos, hasta que lo desactives.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_the_apps_hold_74fc93": {
+    "message": "En FreeBSD, las apps obligan a un plugin a respetar sus insignias, pero todavía no lo aíslan.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_doesn_t_sandbox_fd9980": {
+    "message": "Rivet Shell no aísla sus plugins. Las insignias de un plugin de Rivet Shell dicen lo que le pide a la shell, y la shell lo obliga a respetarlo, pero su programa puede hacer cualquier cosa que tú puedas hacer en tu ordenador.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_plugin_in_the_marketplace_8cc211": {
+    "message": "Todos los plugins del Marketplace y de Get Plugins están en <0>rivetsoft/plugins</0>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_reviews_every_listing_and_1e6783": {
+    "message": "Rivetsoft revisa cada ficha y cada actualización antes de que aparezca en la lista.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_listed_plugin_is_open_fcb882": {
+    "message": "Todos los plugins de la lista son de código abierto, así que puedes leer lo que hacen.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_release_is_pinned_by_410642": {
+    "message": "Cada versión queda fijada por su SHA-256, y una app o la shell rechaza una descarga que no coincide.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "when_a_release_turns_out_fea345": {
+    "message": "Cuando una versión resulta dañina, va a la lista de retiradas. Las apps y Rivet Shell la desactivan donde esté instalada, la mantienen desactivada y dejan de ofrecerla.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "review_only_goes_so_far_2c95f8": {
+    "message": "La revisión tiene un límite, y un plugin de terceros sigue siendo código de otra persona. Lee el código de un plugin antes de activarlo, y activa solo los que te merezcan confianza.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_share_a_plugin_6e77ac": {
+    "message": "Siguiente <0/> <1>Comparte un plugin</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_a_plugin_rivetsoft_93c78d": {
+    "message": "Comparte un plugin | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_to_get_your_plugin_52bef2": {
+    "message": "Cómo conseguir que tu plugin aparezca en el Marketplace y en Get Plugins, y cómo actualizarlo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_listing_needs_753272": {
+    "message": "Qué necesita una ficha",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "proposing_it_b3f815": {
+    "message": "Proponerlo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "updating_it_63fe5e": {
+    "message": "Actualizarlo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_are_listed_by_pull_38687f": {
+    "message": "Los plugins se añaden a la lista con un pull request en <0>rivetsoft/plugins</0>. Cuando se fusiona el tuyo, aparece en el <1>Marketplace</1>, en Get Plugins de las apps y de Rivet Shell, y en <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_archive_a_of_the_16f0fc": {
+    "message": "<0>Un archivo comprimido.</0> Un <1/> de la carpeta del plugin, con <2/> arriba del todo, de 32 MB como máximo, publicado en una dirección <3/>, como una versión de tu repositorio. Los enlaces simbólicos que contenga solo pueden apuntar dentro de la carpeta. <4/> crea uno, con su SHA-256 al lado.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_open_source_license_as_ea5e28": {
+    "message": "<0>Una licencia de código abierto</0>, como expresión SPDX, por ejemplo <1/> o <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_source_at_an_address_9eeb95": {
+    "message": "<0>Su código</0>, en una dirección <1/> donde se pueda leer.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "open_a_pull_request_on_9970d1": {
+    "message": "Abre un pull request en rivetsoft/plugins que añada tu plugin a una lista:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_plugin_for_rivet_9db277": {
+    "message": "para un plugin de Rivet Notes, Rivet Edit o Rivet Files.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_rivet_shell_plugin_0d6c3a": {
+    "message": "para un plugin de Rivet Shell.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_for_both_is_08781d": {
+    "message": "Un plugin para ambos aparece en las dos. Cada versión indica su número de versión (el mismo que <0/> en su <1/>), su descarga y su SHA-256. La comprobación del pull request descarga tu archivo y lo lee con las reglas de las apps. Rivetsoft revisa cada ficha antes de fusionarla.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sharing_a_plugin_in_the_2fd2bf": {
+    "message": "<0>Compartir un plugin</0>, en la guía de Rivet Shell, recorre una ficha completa, campo por campo. <1>CONTRIBUTING</1>, en rivetsoft/plugins, dice en qué se fija una revisión.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "publish_the_new_archive_then_28c81d": {
+    "message": "Publica el nuevo archivo y abre otro pull request que añada su versión al principio de las versiones de tu plugin. Se revisa como el primero. Cuando se fusiona, quien tenga tu plugin verá un botón Actualizar.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_a_release_turns_out_2244a0": {
+    "message": "Si una versión resulta dañina, Rivetsoft la retira y se desactiva allí donde esté instalada. Publica una versión corregida para recuperar tu plugin.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_how_plugins_stay_safe_caafea": {
+    "message": "Anterior <0/> <1>Cómo se mantienen seguros los plugins</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "privacy_rivetsoft_6a1c8b": {

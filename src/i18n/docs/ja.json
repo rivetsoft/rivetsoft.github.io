@@ -75,6 +75,14 @@
     "message": "最新の状態に保つ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "how_plugins_stay_safe_f4fedd": {
+    "message": "プラグインの安全を守るしくみ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_a_plugin_bac69a": {
+    "message": "プラグインを公開する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "setting_it_up_eea450": {
     "message": "セットアップ",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -7205,6 +7213,310 @@
   },
   "longer_notes_are_in_docs_f341de": {
     "message": "詳しいメモは<0>docs/rivet-notes.md</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_rivetsoft_110120": {
+    "message": "プラグイン | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_plugins_add_to_rivet_5135d8": {
+    "message": "プラグインがRivet Shell、Rivet Notes、Rivet Edit、Rivet Filesに何を加えるか、入手方法、そして自分で書き始めるには。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "getting_one_e7930b": {
+    "message": "入手する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "writing_one_6f9c4d": {
+    "message": "書いてみる",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_adds_to_an_4cb59a": {
+    "message": "プラグインはアプリ自体を変えずに機能を加えます。Rivet Shell用のプラグインは、パネルに項目を、ランチャーに候補を追加します。アプリ用のプラグインは、Rivet NotesのPeekのカードとノートのテンプレート、クイックアクションのコマンド、Rivet Editのフォーマッター、Rivet Filesの右クリックメニューの操作を追加します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_plugin_is_its_own_36401d": {
+    "message": "プラグインはそれぞれ独立したプログラムで、どの言語でも書けます。だから、クラッシュしたり固まったりしても、アプリを道連れにすることはありません。プラグインはオンにするまで何もしません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_marketplace_lists_them_all_f5d79e": {
+    "message": "<0>Marketplace</0>にすべて並んでいます。Rivetsoft公式のプラグインと、ほかの人が公開したプラグインです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_an_app_on_the_307164": {
+    "message": "<0>アプリで：</0>環境設定のプラグインのページでGet Pluginsを選びます。ここで入れたプラグインは、それが機能を加えるすべてのアプリで使えます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_shell_on_settings_19c720": {
+    "message": "<0>Rivet Shellで：</0>SettingsのPluginsのページでGet Pluginsを選びます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_manager_its_plugins_157706": {
+    "message": "<0>Rivet Managerで：</0>プラグインの画面に、入っているものと入れられるものが並びます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_a_terminal_for_the_6ebffb": {
+    "message": "<0>ターミナルで：</0>アプリ用は<1/>、Rivet Shell用は<2/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_plugin_shows_what_it_cab7a2": {
+    "message": "どのプラグインも、入れる前に何を見て何を変えられるかを示します。そのバッジの意味は<0>プラグインの安全を守るしくみ</0>で説明しています。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_is_a_folder_a3e065": {
+    "message": "プラグインは、<0/>と、たいていはプログラムが入ったフォルダーです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_rivet_shell_the_program_0d23ef": {
+    "message": "<0>Rivet Shell用</0>では、プログラムはパネルの項目とそのメニューに出す内容を、JSONで1行ずつ出力します。詳しくは<1>プラグインとフック</1>にすべて書いてあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_the_apps_the_program_66695f": {
+    "message": "<0>アプリ用</0>では、プログラムはアプリからのリクエストにJSON-RPCで1行1メッセージずつ答えます。プログラムがまったく要らないプラグインもあります。ノートのテンプレートはMarkdownファイルで、フォーマッターは<1/>のような手持ちのツールを実行するだけでも作れます。キーとリクエストのすべては<2>プラグインの設計</2>に、新しいものは<3>拡張API</3>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_start_copy_one_that_71bfc5": {
+    "message": "まずは、アプリに付属するプラグインをコピーしてみましょう。Rivet NotesのReadability（<0/>、Python製）か、Rivet EditのFormatters（<1/>、プログラムなし）です。コピーを新しい名前で<2/>に置き、アプリの環境設定のプラグインのページでオンにします。プログラムが標準エラーに出力した内容は、アプリを起動したターミナルに表示されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "when_it_s_ready_share_fa49ec": {
+    "message": "できあがったら<0>公開</0>して、MarketplaceとGet Pluginsに載せましょう。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_how_plugins_stay_safe_58cbf7": {
+    "message": "次へ<0/><1>プラグインの安全を守るしくみ</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_plugins_stay_safe_rivetsoft_cb0a15": {
+    "message": "プラグインの安全を守るしくみ | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_plugin_s_badges_7f2eba": {
+    "message": "プラグインのバッジの意味、アプリがプラグインを動かすサンドボックス、そして掲載されたプラグインの審査と取り消し。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_badges_6e83f6": {
+    "message": "バッジ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_sandbox_in_the_apps_ad128d": {
+    "message": "アプリのサンドボックス",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_plugins_95f638": {
+    "message": "Rivet Shellのプラグイン",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_list_35fa46": {
+    "message": "リスト",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_says_what_it_984c44": {
+    "message": "プラグインは何を見て何を変えられるかを宣言していて、入れる前に<0>Marketplace</0>やGet Pluginsのバッジで確認できます。バッジがないプラグインは何も求めていません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "badge_6d12c8": {
+    "message": "バッジ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_it_means_57e2a7": {
+    "message": "意味",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_1c6674": {
+    "message": "読み取り",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_the_file_or_note_f9aa39": {
+    "message": "開いているファイルやノートを読み取る",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_8aa57d": {
+    "message": "変更",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_the_file_or_note_a9aeea": {
+    "message": "開いているファイルやノートを変更する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "uses_the_internet_742453": {
+    "message": "インターネットを使う",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_which_apps_are_installed_d9de31": {
+    "message": "どのアプリが入っているかを見る",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_apps_f23bdf": {
+    "message": "アプリを開く",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_apps_files_and_folders_76bfd5": {
+    "message": "アプリ、ファイル、フォルダーを開く",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pins_76859a": {
+    "message": "ピン留め",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_and_changes_the_dock_0489db": {
+    "message": "ドックにピン留めしたアプリを見て変更する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "recent_files_8d5799": {
+    "message": "最近のファイル",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_your_recent_files_939ce0": {
+    "message": "最近使ったファイルを見る",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_name_f48db7": {
+    "message": "あなたの名前",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_your_name_and_picture_e87675": {
+    "message": "あなたの名前と写真を見る",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "locks_suspends_and_asks_to_d6c10d": {
+    "message": "ロックやサスペンドをし、ログアウト、再起動、シャットダウンを求める",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "super_key_e4595b": {
+    "message": "Superキー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_when_you_tap_the_3c0a04": {
+    "message": "Superキーを押すと開く",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_changes_and_network_are_748c9e": {
+    "message": "読み取り、変更、ネットワークはアプリ用プラグインのバッジです。ほかは、Rivet Shellのプラグインがシェルに求めるものです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_notes_rivet_edit_and_033aeb": {
+    "message": "Rivet Notes、Rivet Edit、Rivet Filesは、プラグインにバッジのとおりのことしかさせません。読み取りがないプラグインは、何を求めても、開いているものの本文を受け取れません。Linuxでは、さらにプログラムがサンドボックスの中で動きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_bubblewrap_installed_it_comes_229be8": {
+    "message": "<0>bubblewrap</0>が入っていれば（Flatpakに付いてきます）、プラグインに見えるのは読み取り専用のシステムのフォルダーと自分のフォルダー、空のホームフォルダー、専用の一時フォルダー、そしてあなたが渡したファイルだけです。ネットワークがなければインターネットにも出られません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "without_bubblewrap_the_apps_use_4c9c8d": {
+    "message": "bubblewrapがなければ、アプリはLinuxカーネルに入っている<0>Landlock</0>を使います。プラグインを同じフォルダーに閉じ込めます。インターネットを遮断できるのはLinux 6.7以降だけです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "under_either_the_plugin_can_398356": {
+    "message": "どちらの場合も、プラグインはセッションバス、Wayland、X11、コンポジターに届きません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "where_neither_works_a_plugin_c0a9e4": {
+    "message": "どちらも使えない環境では、プログラムを動かすプラグインはその行に「ここにはサンドボックスがありません」と表示し、起動しません。「サンドボックスなしで実行」を選ぶと、オフにするまであなたと同じ権限で動きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_the_apps_hold_74fc93": {
+    "message": "FreeBSDでは、アプリはプラグインにバッジのとおりのことしかさせませんが、サンドボックスはまだありません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_doesn_t_sandbox_fd9980": {
+    "message": "Rivet Shellはプラグインをサンドボックスに入れません。Rivet Shellのプラグインのバッジはシェルに何を求めるかを示し、シェルはそれを守らせますが、プログラム自体はあなたがコンピューターでできることを何でもできます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_plugin_in_the_marketplace_8cc211": {
+    "message": "MarketplaceとGet Pluginsのプラグインはすべて<0>rivetsoft/plugins</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_reviews_every_listing_and_1e6783": {
+    "message": "掲載もアップデートも、載る前にすべてRivetsoftが審査します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_listed_plugin_is_open_fcb882": {
+    "message": "掲載されたプラグインはすべてオープンソースなので、何をするのか読んで確かめられます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_release_is_pinned_by_410642": {
+    "message": "各リリースはSHA-256で固定されていて、一致しないダウンロードはアプリもシェルも受け付けません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "when_a_release_turns_out_fea345": {
+    "message": "有害だとわかったリリースは、取り消しリストに入ります。アプリとRivet Shellは、入っている場所でそれをオフにし、オフのままにして、提供もやめます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "review_only_goes_so_far_2c95f8": {
+    "message": "審査にも限界があり、サードパーティのプラグインはやはり他人のコードです。オンにする前にソースを読み、信頼できるものだけをオンにしましょう。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_share_a_plugin_6e77ac": {
+    "message": "次へ<0/><1>プラグインを公開する</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_a_plugin_rivetsoft_93c78d": {
+    "message": "プラグインを公開する | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_to_get_your_plugin_52bef2": {
+    "message": "自分のプラグインをMarketplaceとGet Pluginsに載せる方法と、アップデートの方法。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_listing_needs_753272": {
+    "message": "掲載に必要なもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "proposing_it_b3f815": {
+    "message": "提案する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "updating_it_63fe5e": {
+    "message": "アップデートする",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_are_listed_by_pull_38687f": {
+    "message": "プラグインは<0>rivetsoft/plugins</0>へのプルリクエストで掲載されます。マージされると、<1>Marketplace</1>、アプリとRivet ShellのGet Plugins、そして<2/>に表示されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_archive_a_of_the_16f0fc": {
+    "message": "<0>アーカイブ。</0>プラグインのフォルダーの<1/>で、いちばん上に<2/>があり、32 MB以下のもの。リポジトリーのリリースなど、<3/>のアドレスで公開します。中のシンボリックリンクはフォルダーの中しか指せません。<4/>で作ると、SHA-256も横に作られます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_open_source_license_as_ea5e28": {
+    "message": "<0>オープンソースのライセンス</0>。<1/>や<2/>のようなSPDX式で書きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_source_at_an_address_9eeb95": {
+    "message": "<0>ソースコード</0>。誰でも読める<1/>のアドレスに置きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "open_a_pull_request_on_9970d1": {
+    "message": "rivetsoft/pluginsに、プラグインをどちらかのリストに加えるプルリクエストを出します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_plugin_for_rivet_9db277": {
+    "message": "：Rivet Notes、Rivet Edit、Rivet Files用のプラグイン。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_rivet_shell_plugin_0d6c3a": {
+    "message": "：Rivet Shell用のプラグイン。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_for_both_is_08781d": {
+    "message": "両方に対応するプラグインは両方に載せます。各リリースには、バージョン（<1/>の<0/>と同じもの）、ダウンロード先、SHA-256を書きます。プルリクエストのチェックがアーカイブをダウンロードし、アプリと同じ規則で読み込みます。どの掲載も、マージの前にRivetsoftが審査します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sharing_a_plugin_in_the_2fd2bf": {
+    "message": "Rivet Shellのガイドの<0>プラグインを共有する</0>で、掲載内容を1項目ずつ説明しています。審査で何を見るかは、rivetsoft/pluginsの<1>CONTRIBUTING</1>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "publish_the_new_archive_then_28c81d": {
+    "message": "新しいアーカイブを公開し、そのリリースをプラグインのリリース一覧の先頭に加えるプルリクエストをもう一度出します。最初と同じように審査されます。マージされると、そのプラグインを使っている人に「アップデート」ボタンが表示されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_a_release_turns_out_2244a0": {
+    "message": "有害だとわかったリリースはRivetsoftが取り消し、入っているすべての場所でオフになります。修正したリリースを公開すれば、プラグインは戻ってきます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_how_plugins_stay_safe_caafea": {
+    "message": "前へ<0/><1>プラグインの安全を守るしくみ</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "privacy_rivetsoft_6a1c8b": {
