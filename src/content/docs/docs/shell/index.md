@@ -100,7 +100,7 @@ Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the she
 | Path | What |
 | --- | --- |
 | `~/.config/rivet-shell/settings` | Every setting, as `key=value` lines. Settings writes it, and the shell reads it again when it changes |
-| `~/.config/rivet/look` | The desktop's style, Modern or Retro |
+| `~/.config/rivet/look` | The desktop's style: Modern, Retro, Glass or Aged Beige |
 | `~/.config/rivet-shell/ai.env` | Keys for the AI item's providers |
 | `~/.local/state/rivet-shell/crash.log` | What went wrong, when the shell stopped |
 
@@ -112,7 +112,7 @@ On FreeBSD, the battery comes from ACPI, the network from the system's interface
 
 ## Plugins
 
-A plugin adds an item to a panel and entries to the launcher. Notes, FTP, Edit, Calendar, Color, Mail, Bookmarks, Contacts, Recap, 1Password and Disk Space come with the shell; turn each one on in Settings, Plugins. Other people can share theirs. [Plugins and hooks](/docs/shell/plugins/) covers installing one, writing one, and running your own commands on the shell's events.
+A plugin adds an item to a panel and entries to the launcher. Disk Space and the Start Menu come with the shell; Notes, FTP, Edit, Calendar, Color and 1Password install from Get Plugins. Turn each one on in Settings, Plugins. Other people can share theirs. [Plugins and hooks](/docs/shell/plugins/) covers installing one, writing one, and running your own commands on the shell's events.
 
 The shell sits still when you do: while nothing on screen changes, it uses no CPU and no GPU. It paints with Rivet's own software renderer (`rivet_kit::soft`) into shared memory, and paints again only when something moves: the clock each minute, a status, a hover.
 

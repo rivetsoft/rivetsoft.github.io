@@ -295,8 +295,8 @@
     "message": "<0>Rivet Manager：</0>Settings, Online Accounts。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_online_accounts_7a9261": {
-    "message": "<0>Rivet Shell：</0>Settings, Online Accounts，在 Account 分组里，System User 旁边。",
+  "rivet_shell_settings_online_accounts_763910": {
+    "message": "<0>Rivet Shell：</0>Settings, Online Accounts，在 Account 分组里，Profile 旁边。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "any_app_that_uses_accounts_6247fd": {
@@ -1619,8 +1619,8 @@
     "message": "Qt 应用，比如 Ladybird、Qt Designer 以及 Plasma 之外的 KDE 应用，也能用上同样的颜色。它们需要 qt6ct（较老的 Qt 5 应用还需要 qt5ct）：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "with_qt6ct_installed_rivet_shell_92f1a2": {
-    "message": "装了 qt6ct 后，Rivet Shell 会用上面的颜色生成一个配色方案，写到你配置目录下的 <0/>（和 <1/>），颜色变了就重新写。已打开的 Qt 应用大约 3 秒后换装。开关在 Rivet Shell 设置的 Applications, Qt apps 里，默认开启。",
+  "with_qt6ct_installed_rivet_shell_2a59ed": {
+    "message": "装了 qt6ct 后，Rivet Shell 会用上面的颜色生成一个配色方案，写到你配置目录下的 <0/>（和 <1/>），颜色变了就重新写。已打开的 Qt 应用大约 3 秒后换装。开关在 Rivet Shell 设置的 App Colors, Apps built with Qt 里，默认开启。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "qt6ct_s_own_settings_when_a9757a": {
@@ -1647,8 +1647,8 @@
     "message": "在 Rivet Shell 的 Settings, Appearance, Colors 中选择 An Accent。共有九种强调色：Blue、Green、Teal、Purple、Pink、Yellow、Orange、Red、Gray。深浅色可选 Follow System、Light 或 Dark。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "style_on_the_same_page_0c9500": {
-    "message": "同一页上的 Style 是另一回事：Modern 或 Retro，作用于 Shell 和每个 Rivet 应用。<0>Rivet Shell</0> 里有更多选项。",
+  "style_on_the_same_page_4baecb": {
+    "message": "同一页上的 Style 是另一回事：Modern、Retro、Glass 或 Aged Beige，作用于 Shell 和每个 Rivet 应用。<0>Rivet Shell</0> 里有更多选项。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_preset_list_is_the_f5aafd": {
@@ -8039,8 +8039,8 @@
     "message": "~/.config/rivet/look",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_desktop_s_style_modern_0c0d6e": {
-    "message": "桌面的风格，Modern 或 Retro",
+  "the_desktop_s_style_modern_d36a99": {
+    "message": "桌面的风格：Modern、Retro、Glass 或 Aged Beige",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "config_rivet_shell_ai_env_6c1614": {
@@ -8067,8 +8067,8 @@
     "message": "在 FreeBSD 上，电池信息来自 ACPI，网络来自系统的网络接口，没装 <1/> 时音量来自基本系统的 <0/>，亮度来自 backlight(4)。挂起、重启和关机只对 <2/> 组的成员显示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_plugin_adds_an_item_f9032c": {
-    "message": "插件可以给面板加一个项目，给启动器加条目。Notes、FTP、Edit、Calendar、Color、1Password 和 Disk Space 随 Shell 一起提供；在 Settings, Plugins 里逐个开启。其他人也可以分享自己的插件。如何安装插件、编写插件，以及在 Shell 的事件上运行你自己的命令，见<0>插件和钩子</0>。",
+  "a_plugin_adds_an_item_77e3bd": {
+    "message": "插件可以给面板加一个项目，给启动器加条目。Disk Space 和 Start Menu 随 Shell 一起提供；Notes、FTP、Edit、Calendar、Color 和 1Password 从 Get Plugins 安装。在 Settings, Plugins 里逐个开启。其他人也可以分享自己的插件。如何安装插件、编写插件，以及在 Shell 的事件上运行你自己的命令，见<0>插件和钩子</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shell_sits_still_when_a71850": {

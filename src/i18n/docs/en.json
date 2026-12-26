@@ -295,8 +295,8 @@
     "message": "<0>Rivet Manager:</0> Settings, Online Accounts.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_shell_settings_online_accounts_7a9261": {
-    "message": "<0>Rivet Shell:</0> Settings, Online Accounts, in the Account group beside System User.",
+  "rivet_shell_settings_online_accounts_763910": {
+    "message": "<0>Rivet Shell:</0> Settings, Online Accounts, in the Account group beside Profile.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "any_app_that_uses_accounts_6247fd": {
@@ -1619,8 +1619,8 @@
     "message": "Qt apps, such as Ladybird, Qt Designer and KDE apps outside Plasma, can take the same colors. They need qt6ct (and qt5ct for older Qt 5 apps):",
     "description": "Shown on /docs/colors/."
   },
-  "with_qt6ct_installed_rivet_shell_92f1a2": {
-    "message": "With qt6ct installed, Rivet Shell writes a color scheme from the colors above to <0/> (and <1/>) in your config home, and writes it again when they change. Open Qt apps restyle about 3 seconds later. The switch is in Rivet Shell settings, Applications, Qt apps, and it is on by default.",
+  "with_qt6ct_installed_rivet_shell_2a59ed": {
+    "message": "With qt6ct installed, Rivet Shell writes a color scheme from the colors above to <0/> (and <1/>) in your config home, and writes it again when they change. Open Qt apps restyle about 3 seconds later. The switch is in Rivet Shell settings, App Colors, Apps built with Qt, and it is on by default.",
     "description": "Shown on /docs/colors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "qt6ct_s_own_settings_when_a9757a": {
@@ -1647,8 +1647,8 @@
     "message": "In Rivet Shell’s Settings, Appearance, Colors, choose An Accent. It has nine accents: Blue, Green, Teal, Purple, Pink, Yellow, Orange, Red, Gray. Light or dark is Follow System, Light, or Dark.",
     "description": "Shown on /docs/colors/."
   },
-  "style_on_the_same_page_0c9500": {
-    "message": "Style, on the same page, is something else: Modern or Retro, for the shell and every Rivet app. <0>Rivet Shell</0> has more.",
+  "style_on_the_same_page_4baecb": {
+    "message": "Style, on the same page, is something else: Modern, Retro, Glass or Aged Beige, for the shell and every Rivet app. <0>Rivet Shell</0> has more.",
     "description": "Shown on /docs/colors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_preset_list_is_the_f5aafd": {
@@ -8039,8 +8039,8 @@
     "message": "~/.config/rivet/look",
     "description": "Shown on /docs/shell/."
   },
-  "the_desktop_s_style_modern_0c0d6e": {
-    "message": "The desktop’s style, Modern or Retro",
+  "the_desktop_s_style_modern_d36a99": {
+    "message": "The desktop’s style: Modern, Retro, Glass or Aged Beige",
     "description": "Shown on /docs/shell/."
   },
   "config_rivet_shell_ai_env_6c1614": {
@@ -8067,9 +8067,9 @@
     "message": "On FreeBSD, the battery comes from ACPI, the network from the system’s interfaces, the volume from the base system’s <0/> when <1/> isn’t installed, and brightness from backlight(4). Suspend, Restart and Shut Down show for members of the <2/> group.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_plugin_adds_an_item_f9032c": {
-    "message": "A plugin adds an item to a panel and entries to the launcher. Notes, FTP, Edit, Calendar, Color, Mail, Bookmarks, Contacts, Recap, 1Password and Disk Space come with the shell; turn each one on in Settings, Plugins. Other people can share theirs. <0>Plugins and hooks</0> covers installing one, writing one, and running your own commands on the shell’s events.",
-    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Not released yet: leave Mail, Bookmarks, Contacts, Recap out of the translation where it names a Rivet app."
+  "a_plugin_adds_an_item_77e3bd": {
+    "message": "A plugin adds an item to a panel and entries to the launcher. Disk Space and the Start Menu come with the shell; Notes, FTP, Edit, Calendar, Color and 1Password install from Get Plugins. Turn each one on in Settings, Plugins. Other people can share theirs. <0>Plugins and hooks</0> covers installing one, writing one, and running your own commands on the shell’s events.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_shell_sits_still_when_a71850": {
     "message": "The shell sits still when you do: while nothing on screen changes, it uses no CPU and no GPU. It paints with Rivet’s own software renderer (<0/>) into shared memory, and paints again only when something moves: the clock each minute, a status, a hover.",
