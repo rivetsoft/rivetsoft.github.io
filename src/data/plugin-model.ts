@@ -7,6 +7,12 @@ export interface PluginEntry {
   permissions: string[];
   /** Its pictures, each with its caption. */
   screenshots: { url: string; caption: string }[];
+  /**
+   * Its cover, the picture its card shows: an https address of a 1280×720 PNG or WebP from its
+   * listing, or a picture of the site's own for a plugin that comes with Rivet Shell. Missing when
+   * the listing has none, or it couldn't be read when the site was built.
+   */
+  cover?: string;
   name: string;
   description: string;
   author: string;
@@ -35,6 +41,32 @@ const LISTING_KEYS = ["id", "name", "description", "author", "homepage", "licens
 
 /** A listing is official exactly when its homepage is its folder here (Rivet Shell's and rivetsoft/plugins' rule). */
 export const OFFICIAL_HOME = "https://github.com/rivetsoft/plugins/tree/main/shell/plugins/";
+
+/** A plugin's cover, as rivetsoft/plugins holds every listing to: 1280×720, a PNG or WebP, at most 1 MiB. */
+export const COVER = { width: 1280, height: 720, maxBytes: 1024 * 1024 };
+
+/** A listing's cover address: https, ending in .png or .webp. */
+export const coverUrlOk = (v: string) => /^https:\/\/\S+\.(png|webp)$/i.test(v);
+
+/** Whether a cover's bytes are a PNG or WebP of exactly the cover's size, from the header. */
+export function coverOk(b: Uint8Array): boolean {
+  if (b.length > COVER.maxBytes || b.length < 30) return false;
+  const view = new DataView(b.buffer, b.byteOffset, b.byteLength);
+  const ascii = (from: number, to: number) => String.fromCharCode(...b.subarray(from, to));
+  let size: [number, number] | null = null;
+  if (view.getUint32(0) === 0x89504e47 && ascii(12, 16) === "IHDR") size = [view.getUint32(16), view.getUint32(20)];
+  else if (ascii(0, 4) === "RIFF" && ascii(8, 12) === "WEBP") {
+    const chunk = ascii(12, 16);
+    const u24 = (at: number) => b[at]! | (b[at + 1]! << 8) | (b[at + 2]! << 16);
+    if (chunk === "VP8X") size = [1 + u24(24), 1 + u24(27)];
+    else if (chunk === "VP8 ") size = [view.getUint16(26, true) & 0x3fff, view.getUint16(28, true) & 0x3fff];
+    else if (chunk === "VP8L" && b[20] === 0x2f) {
+      const bits = view.getUint32(21, true);
+      size = [1 + (bits & 0x3fff), 1 + ((bits >>> 14) & 0x3fff)];
+    }
+  }
+  return size !== null && size[0] === COVER.width && size[1] === COVER.height;
+}
 
 const text = (row: Record<string, unknown>, key: string) => (typeof row[key] === "string" ? (row[key] as string).trim() : "");
 
@@ -133,12 +165,14 @@ export function selectPlugins(raw: unknown, revoked: Revocation[] = []): PluginE
     const strings = (key: string) => (Array.isArray(row[key]) ? (row[key] as unknown[]).flatMap((v) => (typeof v === "string" && v.trim() ? [v.trim().toLowerCase()] : [])) : []);
     const apps = strings("apps").filter((app) => ID.test(app));
     const shots = Array.isArray(row["screenshots"]) ? (row["screenshots"] as Record<string, unknown>[]) : [];
+    const cover = text(row, "cover");
     out.push({
       id,
       // A listing from Rivet Shell's own list names no app: it's the shell's.
       apps: apps.length ? apps : ["shell"],
       permissions: strings("permissions").filter((p) => p in PERMISSIONS),
       screenshots: shots.flatMap((shot) => (shot && typeof shot === "object" && text(shot, "url").startsWith("https://") ? [{ url: text(shot, "url"), caption: text(shot, "caption") }] : [])),
+      ...(coverUrlOk(cover) ? { cover } : {}),
       minVersions: newest.minVersions,
       name: text(row, "name"),
       description: text(row, "description"),

@@ -1,0 +1,37 @@
+---
+// A plugin's cover: the 1280×720 picture from its listing, or the site's own for a plugin that
+// comes with Rivet Shell, as AVIF with a WebP fallback in a few widths. Nothing when it has none.
+import { Picture } from "astro:assets";
+import type { PluginEntry } from "../data/plugin-model";
+import { bundledCovers, isBundled } from "../data/plugins";
+
+interface Props {
+  plugin: PluginEntry;
+  alt: string;
+  /** How wide it shows, as the sizes attribute. */
+  sizes: string;
+  class?: string;
+}
+
+const { plugin, alt, sizes, class: className } = Astro.props;
+const local = isBundled(plugin) ? bundledCovers[plugin.id] : undefined;
+const src = local ?? plugin.cover;
+---
+
+{
+  src && (
+    <Picture
+      src={src}
+      width={1280}
+      height={720}
+      alt={alt}
+      widths={[480, 800, 1280]}
+      sizes={sizes}
+      formats={["avif"]}
+      fallbackFormat="webp"
+      class={className}
+      loading="lazy"
+      decoding="async"
+    />
+  )
+}

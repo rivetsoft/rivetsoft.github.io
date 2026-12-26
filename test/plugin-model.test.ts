@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import { pageApps, programFor } from "../src/data/apps.ts";
-import { isRevoked, OFFICIAL_HOME, PERMISSIONS, readPluginConf, readRevoked, selectMarket, selectPlugins, withAppPages } from "../src/data/plugin-model.ts";
+import { COVER, coverOk, isRevoked, OFFICIAL_HOME, PERMISSIONS, readPluginConf, readRevoked, selectMarket, selectPlugins, withAppPages } from "../src/data/plugin-model.ts";
 
 const sum = "a".repeat(64);
 const release = (version: string, over: Record<string, unknown> = {}) => ({
@@ -201,8 +201,8 @@ describe("selectMarket", () => {
     format: 1,
     plugins: [
       { ...listing({ id: "weather", releases: [release("1.1", { min_versions: { shell: "0.7.0" } }), release("1.0")] }), list: "shell", apps: ["shell"], official: false },
-      { ...listing({ id: "case", name: "Change Case", permissions: ["read", "write", "teleport"], screenshots: [{ url: "https://example.org/a.png", caption: "In Notes" }, { url: "http://example.org/b.png" }] }), list: "apps", apps: ["notes", "edit"], official: true },
-      { ...listing({ id: "weather", name: "Weather Notes", releases: [release("2.0", { min_versions: { notes: "0.9.0" } })] }), list: "apps", apps: ["notes"], official: false },
+      { ...listing({ id: "case", name: "Change Case", permissions: ["read", "write", "teleport"], screenshots: [{ url: "https://example.org/a.png", caption: "In Notes" }, { url: "http://example.org/b.png" }], cover: "https://example.org/case.png" }), list: "apps", apps: ["notes", "edit"], official: true },
+      { ...listing({ id: "weather", name: "Weather Notes", cover: "https://example.org/weather.gif", releases: [release("2.0", { min_versions: { notes: "0.9.0" } })] }), list: "apps", apps: ["notes"], official: false },
       { ...listing({ id: "gone", name: "Gone" }), list: "apps", apps: ["files"], official: false },
     ],
     revoked: [
@@ -219,6 +219,10 @@ describe("selectMarket", () => {
     assert.deepEqual(caseChange.permissions, ["read", "write"]);
     assert.deepEqual(caseChange.screenshots, [{ url: "https://example.org/a.png", caption: "In Notes" }]);
     assert.deepEqual(notes.minVersions, { notes: "0.9.0" });
+    // A cover is an https .png or .webp; anything else is left out, and the card goes without.
+    assert.equal(caseChange.cover, "https://example.org/case.png");
+    assert.equal(notes.cover, undefined);
+    assert.equal(shell.cover, undefined);
     // A revocation takes back its own list's release only: the shell's 1.1, not the apps' Weather.
     assert.equal(shell.version, "1.0");
     assert.equal(notes.version, "2.0");
@@ -234,9 +238,27 @@ describe("selectMarket", () => {
     for (const name of ["read", "write", "network", "apps", "launch", "pins", "recent", "user", "power", "keys"]) assert.ok(PERMISSIONS[name]?.label && PERMISSIONS[name]?.means, name);
   });
 
-  it("reads the saved index", () => {
+  it("checks a cover's size and type from its header", () => {
+    const png = (w: number, h: number) => {
+      const b = new Uint8Array(40);
+      b.set([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 13, 0x49, 0x48, 0x44, 0x52]);
+      new DataView(b.buffer).setUint32(16, w);
+      new DataView(b.buffer).setUint32(20, h);
+      return b;
+    };
+    assert.ok(coverOk(png(COVER.width, COVER.height)));
+    assert.ok(!coverOk(png(1920, 1080)));
+    assert.ok(!coverOk(new TextEncoder().encode("GIF89a, which no cover is, padded out to length")));
+    const webp = new Uint8Array(30);
+    webp.set(new TextEncoder().encode("RIFF\0\0\0\0WEBPVP8X"));
+    webp.set([0xff, 0x04, 0x00, 0xcf, 0x02, 0x00], 24);
+    assert.ok(coverOk(webp));
+  });
+
+  it("reads the saved index, with every listing's cover", () => {
     const saved = JSON.parse(readFileSync(new URL("../src/data/plugins.index.json", import.meta.url), "utf8"));
     const plugins = selectMarket(saved);
+    for (const plugin of plugins) assert.match(plugin.cover ?? "", /^https:\/\/raw\.githubusercontent\.com\/rivetsoft\/plugins\/main\/(shell|apps)\/covers\/[a-z0-9-]+\.png$/, plugin.id);
     assert.ok(plugins.some((plugin) => plugin.id === "case" && plugin.apps.includes("notes") && plugin.permissions.includes("write")));
     assert.ok(plugins.some((plugin) => plugin.apps.includes("shell")));
     assert.throws(() => selectMarket({}));
