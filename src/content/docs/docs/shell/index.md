@@ -3,11 +3,11 @@ title: Rivet Shell
 description: A Wayland desktop shell with a panel, dock, launcher, and wallpaper.
 ---
 
-Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), quick settings, notifications, an on-screen display, a dock, a launcher, widgets, the HUD, an overview, a lock screen, and the wallpaper.
+Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), quick settings, notifications, an on-screen display, a dock, a launcher, a Start Menu, widgets, the HUD, an overview, an on-screen keyboard, a lock screen, and the wallpaper.
 
 ![Rivet Shell: the panel, widgets and dock over a wallpaper](../../../../assets/screenshots/shell-wide.jpg)
 
-The launcher also evaluates a sum. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.
+The launcher also finds your files and evaluates a sum. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.
 
 It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire, and COSMIC. GNOME is not one of them. Under Softcore, `spawn=rivet-shell` in its settings starts the shell, and its default keys already open the launcher and the rest.
 
@@ -55,10 +55,12 @@ rivet-shell --install-service      # start it with your session; --remove-servic
 | `launcher` | Opens or closes the launcher |
 | `hud`, `hud edit` | Opens or closes the HUD, or arranges it |
 | `widgets edit` | Arranges the desktop's widgets |
-| `overview` | Opens or closes the overview |
+| `overview`, `overview edit` | Opens or closes the overview, or arranges it |
 | `control-center` | Quick settings |
 | `notifications` | The notifications |
-| `calendar`, `power`, `network`, `bluetooth`, `sound`, `media`, `weather`, `ai` | Opens or closes that popup |
+| `calendar`, `power`, `network`, `bluetooth`, `sound`, `battery`, `media`, `weather`, `ai` | Opens or closes that popup |
+| `plugin ID` | Opens or closes a plugin's popup; add `open`, `close` or `toggle` |
+| `softcore` | The Softcore item's popup, on Softcore |
 | `app-menu` | The App Menu item's first menu, with the keyboard in it |
 | `clipboard` | The [clipboard history](/docs/shell/clipboard/); `clipboard N` copies the Nth copy again, `clipboard clear` clears the ones not pinned |
 | `volume up`, `down`, `mute`, or a number | The volume |
@@ -67,7 +69,10 @@ rivet-shell --install-service      # start it with your session; --remove-servic
 | `media play-pause`, `next`, `previous`, `raise` | The player in Now Playing; `raise` brings its window forward |
 | `dnd`, `night-light`, `keep-awake` | Turns that on or off |
 | `subpanel NAME` | Opens or closes that sub panel; add `open`, `close` or `stay` |
-| `wallpaper next`, `previous`, `random`, or a picture's path | The wallpaper, from the wallpaper folder |
+| `wallpaper next`, `previous`, `random`, or a picture's path | The wallpaper, from the wallpaper folder; `wallpaper` alone opens the wallpaper item's popup |
+| `osk`, `osk show`, `osk hide` | The on-screen keyboard; `osk type TEXT` types the text |
+| `zoom in`, `out`, `off`, `toggle` | Zooms the screen: Softcore's magnifier, or Hyprland's zoom. Other compositors have none |
+| `reindex` | Builds the launcher's file index again |
 | `lock`, `unlock` | Locks or unlocks the screen |
 | `settings` | The Settings window |
 | `reload` | Reads the settings file again |
@@ -84,6 +89,64 @@ To use another locker, choose Lock with, Another Program and give its command (h
 ## Overview
 
 The overview is a dashboard you can arrange, with tabs for media, the calendar, quick settings, the weather and the wallpaper. Turn it on for the clock on Settings' Desktop page, or in the clock's options, and a click on the clock opens it. `rivet-shell msg overview` opens it from a key. The Desktop page also holds the HUD, which moved there from Widgets.
+
+## Start Menu
+
+The Start Menu is for anyone who'd rather click than type. Turn it on from Settings' Plugins page and its button goes at the start of the panel.
+
+![The Start Menu, opened from the start of the panel: a search box, pinned apps, recent files and the power buttons](../../../../assets/shell/start-menu.jpg)
+
+It has a search box you type into right away, your pinned apps in a grid (drag to reorder, right-click to pin or unpin), All Apps by category or A to Z, your recent files, your name and picture, and Lock, Suspend, Log Out, Restart and Shut Down. On Softcore it can open when you tap Super on its own. It works from the keyboard and with a screen reader.
+
+## Power menu
+
+On a new setup, the power menu opens as a dialog in the middle of the screen, with your picture and name, a line about what each action does, and a letter key for each. Restart and Shut Down count down from 30 seconds, so you can take back a slip, and Log Out asks first. The list and the row are still there under the Power item's settings.
+
+![The power dialog in the middle of the screen: your picture and name beside Lock, Suspend, Log Out, Restart and Shut Down, each with a line and a letter key](../../../../assets/shell/power-dialog.jpg)
+
+## Files in the launcher
+
+Type a few words in the launcher and the files in Documents, Desktop, Downloads and your Rivet Notes vaults that have them in their name or their text show under Files, with the words around the match. Enter opens one, and Ctrl+Enter or its right-click menu shows it in the file manager.
+
+It reads plain text, Markdown, code, OpenDocument and Office files, and PDFs when Rivet Reader's PDF engine is installed. Hidden folders, anything a `.gitignore` leaves out, and keys, keyrings and browser profiles are never read, and nothing it reads leaves the computer.
+
+The index is built in the background at the lowest priority, waits while the computer runs on its battery or is busy, and stays under 256 MB. The Files card on Settings' Launcher page has the switch, folders to add or leave out, and Rebuild Index.
+
+## Accessibility
+
+Settings, Accessibility has High contrast, a text size for the Rivet apps (up to twice the size) and Reduce motion. Running apps change at once. With high contrast on, backgrounds are plain black or white and the accent is darkened or lightened until it reads against them, in every style.
+
+![Settings' Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard](../../../../assets/shell/settings-accessibility.jpg)
+
+### On-screen keyboard
+
+Turn the on-screen keyboard on from the Accessibility page. It types into whatever window has the keyboard, with the keys of your own layout, Shift and Caps Lock, a symbols page with the function keys, arrows, and Ctrl, Alt, Super and AltGr that hold for the next key. A held key repeats.
+
+![The on-screen keyboard docked along the bottom of the screen](../../../../assets/shell/osk.jpg)
+
+It comes up when a text field is ready for typing, where the compositor says so, and from the Keyboard panel item, `rivet-shell msg osk` or Mod+Alt+K on Softcore. It docks along the bottom or floats where you drag it, in five sizes. With dwell typing, rest the pointer on a key and it types, with no button to press. It works with the pointer for now; touch comes later.
+
+## Network, Bluetooth and VPN
+
+Settings has a page for each. Network lists wired connections and the Wi-Fi networks to join or forget.
+
+![Settings' Network page, with a wired connection and Wi-Fi networks to join, forget or set up in Details](../../../../assets/shell/settings-network.jpg)
+
+- **Details**, on a wired or saved Wi-Fi connection, sets IPv4 and IPv6 to automatic or manual addresses, DNS servers, the proxy, whether it connects automatically and whether it's metered.
+- **Join Another Network** joins a hidden network or a WPA2 or WPA3 Enterprise one (PEAP, TTLS, or TLS with a certificate).
+- **Share** shows a saved network as a QR code for a phone, and **Hotspot** shares this computer's connection over Wi-Fi.
+- **VPN**: Import a File adds a WireGuard `.conf` or, with NetworkManager's OpenVPN plugin installed, an OpenVPN `.ovpn`, and Forget removes a connection.
+- **Bluetooth** pairs devices that show a code to compare, ask for one to be typed, or have a PIN. Devices show their battery, and Details has Connect automatically, a headset's sound profile and Send a File.
+
+## Printers
+
+Settings, Printers shows each printer's state and queue. Pause or cancel jobs, set the default, print a test page, and add or remove printers. It works with CUPS.
+
+![Settings' Printers page, with two printers, a queue and buttons to pause, cancel and print a test page](../../../../assets/shell/settings-printers.jpg)
+
+## On Softcore
+
+Under Softcore, Settings has a Softcore page too. Its Session card chooses whether your windows reopen when you log in: ask first, always, or off. Its Keys cards change Softcore's keys: press Change and then the new keys. Settings says when Softcore already uses them, and Reset puts back the ones Softcore starts with.
 
 ## Wallpaper and icons
 
@@ -106,7 +169,7 @@ Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the she
 
 ## What it needs
 
-If a tool is missing, that control simply does not show. The list includes `wpctl`, `pactl` (the Sound popup and page), `brightnessctl`, `nmcli`, `bluetoothctl`, `powerprofilesctl`, `loginctl`, and `systemctl`. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens' colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.
+If a tool is missing, that control simply does not show. The list includes `wpctl`, `pactl` (the Sound popup and page), `brightnessctl`, `nmcli` (the Network page too), `bluetoothctl` (the Bluetooth page too), `powerprofilesctl`, `loginctl`, and `systemctl`. The Printers page works with CUPS. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens' colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.
 
 On FreeBSD, the battery comes from ACPI, the network from the system's interfaces, the volume from the base system's `mixer` when `wpctl` isn't installed, and brightness from backlight(4). Suspend, Restart and Shut Down show for members of the `operator` group.
 
