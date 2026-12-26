@@ -6463,8 +6463,8 @@
     "message": "The everyday stuff we didn’t write ourselves: fish as the shell, with Rivet Fetch saying hello in each new terminal, GParted for disks and USB drives, Bluetooth, printing, NetworkManager’s connection editor for VPNs and trickier Wi-Fi, and fonts for emoji and for Chinese, Japanese and Korean.",
     "description": "Shown on /docs/mixtape/."
   },
-  "there_s_no_rivet_manager_07bb7d": {
-    "message": "There’s no Rivet Manager on it, because pacman keeps the Rivet apps up to date with the rest of the system. Every Rivet package comes from <0>Rivet’s repository</0>, and each Rivet Mixtape release lists their versions in its notes.",
+  "once_it_s_installed_rivet_155052": {
+    "message": "Once it’s installed, Rivet Manager is the system’s updater: one Update Now covers CachyOS’s, Arch’s and Rivet’s packages and any Flatpak apps. Every Rivet package comes from <0>Rivet’s repository</0>, and each Rivet Mixtape release lists their versions in its notes.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "softcore_and_rivet_shell_are_fe1af5": {
@@ -6759,9 +6759,9 @@
     "message": "Rivet Terminal after sudo pacman -Syu on an installed Rivet Mixtape: CachyOS&#x27;s repositories and rivet are all up to date",
     "description": "Shown on /docs/mixtape/updates/."
   },
-  "there_s_no_rivet_manager_e77a13": {
-    "message": "There’s no Rivet Manager on it, because pacman does the whole job. Rivet Manager leaves apps that pacman installed alone anyway.",
-    "description": "Shown on /docs/mixtape/updates/."
+  "rivet_manager_does_the_same_bc15f4": {
+    "message": "Rivet Manager does the same job without the terminal: its System view shows what would change and how much it downloads, and Update Now runs that one <0/>, then updates any Flatpak apps.",
+    "description": "Shown on /docs/mixtape/updates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_running_live_session_doesn_5102e7": {
     "message": "A running live session doesn’t update itself, and a restart puts it back as it was. To try the newest Rivet apps live, download the ISO again: a new one comes out within a day of a Rivet package on it changing, from the <0>latest release</0>.",

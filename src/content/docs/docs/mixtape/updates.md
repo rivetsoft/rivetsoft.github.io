@@ -13,7 +13,7 @@ It asks for your password, then brings every package up to date, the ones from R
 
 ![Rivet Terminal after sudo pacman -Syu on an installed Rivet Mixtape: CachyOS's repositories and rivet are all up to date](../../../../assets/screenshots/mixtape-installed-update-wide.png)
 
-There's no Rivet Manager on it, because pacman does the whole job. Rivet Manager leaves apps that pacman installed alone anyway.
+Rivet Manager does the same job without the terminal: its System view shows what would change and how much it downloads, and Update Now runs that one `pacman -Syu`, then updates any Flatpak apps.
 
 ## The live ISO
 
