@@ -150,3 +150,9 @@ html[data-a11y-spacing] body :is(h1, h2, h3, h4) {
     height: 28px;
   }
 }
+
+/* With larger text a long word, or a Japanese or Chinese phrase kept whole, can be wider than a
+   phone's screen, so it breaks rather than make the page scroll sideways. */
+html[data-a11y-text] body :is(h1, h2, h3, h4, p, li, dt, dd, figcaption, summary) {
+  overflow-wrap: anywhere !important;
+}
