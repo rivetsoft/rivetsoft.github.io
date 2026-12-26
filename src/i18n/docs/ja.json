@@ -1767,8 +1767,8 @@
     "message": "このサイトの<0>ドキュメントの修正</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "アプリの<0>翻訳</0>はまだ準備ができていません。アプリの文言は今のところ英語です。",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>翻訳。</0>アプリは英語のほかに、スペイン語、ドイツ語、フランス語、ブラジルポルトガル語、日本語、簡体字中国語に対応しています。各アプリの文言はその<1/>フォルダーにあり、直したり追加したりするときのルールは<2>Rivet in other languages</2>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>：<2/>の<1/>リストと、<3/>の説明にあるリストに追加します。以後、CIはプルリクエストのたびにリリース用プログラムとAppImageをビルドします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>：<2/>の<1/>に<3/>つきで追加し、Rivet Managerの変更履歴に1行書きます。そこで保留になっているアプリが<4/>のあるアプリと一致するかをテストが確認します。",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>：<3/>の<2/>にある<1/>に追加して<4/>を実行し（各アプリのメタデータから<5/>を書き出します）、Rivet Managerの変更履歴に1行書きます。そこで保留になっているアプリが<6/>のあるアプリと一致するかをテストが確認します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>：クレートに追加したものは<1/>に1行、ユーザー向けドキュメントのメモは<2/>に。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "アプリは、アプリ自身をプログラムとするプラグイン（<0/>、JSON行でやりとり）を通じて、Rivet Shellのパネルに項目を、ランチャーに項目を置けます。公式プラグインは<1/>にあります。Rivet CalendarとRivet Colorがよいお手本です。まず<2>プラグインとフック</2>を読み、1つのアプリを特別扱いするのではなく、すべてのプラグインのためにプラグインAPIに新しい機能を加えてください。アプリはシェルなしでも動かなければなりません。",
+  "an_app_can_put_an_62952a": {
+    "message": "アプリは、アプリ自身をプログラムとするプラグイン（<0/>、JSON行でやりとり）を通じて、Rivet Shellのパネルに項目を、ランチャーに項目を置けます。公式プラグインは<2>rivetsoft/plugins</2>の<1/>にあります。Rivet CalendarとRivet Colorがよいお手本です。まず<3>プラグインとフック</3>を読み、1つのアプリを特別扱いするのではなく、すべてのプラグインのためにプラグインAPIに新しい機能を加えてください。アプリはシェルなしでも動かなければなりません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>近日公開。</0>このWebサイトの<1/>に<2/>とスクリーンショットつきで追加すると、Coming soonバッジつき、ダウンロードなしで表示されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>リリース。</0><1/>への1つのプルリクエストで、<3/>から<2/>を、<5/>から<4/>を外し、Rivet Managerの変更履歴に1行書きます。それから<6/>、<7/>、<8/>でリリースします（<9>リリースする</9>を参照）。Webサイトでは<10/>を外し、<11/>の下にドキュメントを追加します。",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>リリース。</0><1/>への1つのプルリクエストで、<3/>から<2/>を、アプリのCargo.tomlから<4/>を外して<5/>を実行し、Rivet Managerの変更履歴に1行書きます。それから<6/>、<7/>、<8/>でリリースします（<9>リリースする</9>を参照）。Webサイトでは<10/>を外し、<11/>の下にドキュメントを追加します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {

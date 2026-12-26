@@ -1767,8 +1767,8 @@
     "message": "<0>Correcciones de la documentación</0> de este sitio.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "<0>Las traducciones</0> de las apps todavía no están preparadas. Por ahora sus textos están en inglés.",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>Traducciones.</0> Las apps hablan español, alemán, francés, portugués de Brasil, japonés y chino simplificado, además de inglés. Los textos de cada app están en su carpeta <1/>, y <2>Rivet in other languages</2> tiene las reglas para corregir una o añadir otra.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>: añádela a la lista <1/> de <2/>, y a la lista de la descripción de <3/>. Entonces la CI compila su programa de publicación y su AppImage en cada pull request.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>: añádela a <1/> en <2/> con <3/>, y una línea en el registro de cambios de Rivet Manager. Una prueba comprueba que las apps retenidas ahí sean las que tienen <4/>.",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>: añádela a <1/> bajo <2/> en <3/> y ejecuta <4/>, que escribe <5/> a partir de los metadatos de cada app, y añade una línea en el registro de cambios de Rivet Manager. Una prueba comprueba que las apps retenidas ahí sean las que tienen <6/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>: una línea en <1/> para todo lo añadido a un crate, y notas para la documentación de usuario en <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "Una app puede poner un elemento en el panel de Rivet Shell o entradas en su lanzador mediante un plugin cuyo programa es la propia app: <0/>, que habla en líneas JSON. Los plugins oficiales viven en <1/>. Rivet Calendar y Rivet Color son buenos ejemplos. Lee primero <2>Plugins y hooks</2> y añade cada capacidad nueva a la API de plugins para todos los plugins, en vez de hacer un caso especial para una app. La app tiene que seguir funcionando sin shell.",
+  "an_app_can_put_an_62952a": {
+    "message": "Una app puede poner un elemento en el panel de Rivet Shell o entradas en su lanzador mediante un plugin cuyo programa es la propia app: <0/>, que habla en líneas JSON. Los plugins oficiales viven en <1/>, en <2>rivetsoft/plugins</2>. Rivet Calendar y Rivet Color son buenos ejemplos. Lee primero <3>Plugins y hooks</3> y añade cada capacidad nueva a la API de plugins para todos los plugins, en vez de hacer un caso especial para una app. La app tiene que seguir funcionando sin shell.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>Próximamente.</0> Añádela a <1/> en este sitio web con <2/> y su captura, para que aparezca con la etiqueta Coming soon y sin descargas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>Publicada.</0> En un pull request en <1/>, quita <2/> de <3/> y <4/> de <5/>, con una línea en el registro de cambios de Rivet Manager. Después <6/>, <7/> y <8/> hacen la publicación (consulta <9>Publicar</9>). En el sitio web, quita <10/> y añade su documentación en <11/>.",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>Publicada.</0> En un pull request en <1/>, quita <2/> de <3/> y <4/> del Cargo.toml de la app, y ejecuta <5/>, con una línea en el registro de cambios de Rivet Manager. Después <6/>, <7/> y <8/> hacen la publicación (consulta <9>Publicar</9>). En el sitio web, quita <10/> y añade su documentación en <11/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {

@@ -1767,8 +1767,8 @@
     "message": "<0>Docs fixes</0> on this site.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "<0>Translations</0> aren’t set up yet. The apps’ words are English for now.",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>Translations.</0> The apps speak Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese besides English. Each app’s words are in its <1/> folder, and <2>Rivet in other languages</2> has the rules for fixing or adding one.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>: add it to the <1/> list in <2/>, and to the list in <3/>’s description. CI then builds its release program and AppImage on every pull request.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>: add it to <1/> in <2/> with <3/>, and a line in Rivet Manager’s changelog. A test checks that the apps held there are the ones with <4/>.",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>: add it to <1/> under <2/> in <3/> and run <4/>, which writes <5/> from each app’s metadata, and add a line in Rivet Manager’s changelog. A test checks that the apps held there are the ones with <6/>.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>: a line in <1/> for anything added to a crate, and notes for the user docs in <2/>.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "An app can put an item on Rivet Shell’s panel or entries in its launcher through a plugin whose program is the app itself: <0/>, speaking JSON lines. Official plugins live in <1/>. Rivet Calendar and Rivet Color are good examples. Read <2>Plugins and hooks</2> first, and add a new ability to the plugin API for every plugin rather than special-casing one app. The app must still work with no shell.",
+  "an_app_can_put_an_62952a": {
+    "message": "An app can put an item on Rivet Shell’s panel or entries in its launcher through a plugin whose program is the app itself: <0/>, speaking JSON lines. Official plugins live in <1/> in <2>rivetsoft/plugins</2>. Rivet Calendar and Rivet Color are good examples. Read <3>Plugins and hooks</3> first, and add a new ability to the plugin API for every plugin rather than special-casing one app. The app must still work with no shell.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>Coming soon.</0> Add it to <1/> on this website with <2/> and its screenshot, so it shows with a Coming soon badge and no downloads.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>Released.</0> In one pull request in <1/>, remove <2/> from <3/> and <4/> from <5/>, with a line in Rivet Manager’s changelog. Then <6/>, <7/> and <8/> make the release (see <9>Releasing</9>). On the website, remove <10/> and add its docs under <11/>.",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>Released.</0> In one pull request in <1/>, remove <2/> from <3/> and <4/> from the app’s Cargo.toml, and run <5/>, with a line in Rivet Manager’s changelog. Then <6/>, <7/> and <8/> make the release (see <9>Releasing</9>). On the website, remove <10/> and add its docs under <11/>.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "previous_contributing_0734c7": {

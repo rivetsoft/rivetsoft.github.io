@@ -1767,8 +1767,8 @@
     "message": "本站的<0>文档修正</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "应用的<0>翻译</0>还没有搭建起来。目前应用里的文字都是英文。",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>翻译。</0>除了英文，应用还支持西班牙语、德语、法语、巴西葡萄牙语、日语和简体中文。每个应用的文字都在它的 <1/> 文件夹里，修正或新增翻译的规则见<2>Rivet in other languages</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>：把它加进 <2/> 里的 <1/> 列表，以及 <3/> 描述里的列表。之后 CI 会在每个拉取请求上构建它的 release 程序和 AppImage。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>：把它加进 <2/> 里的 <1/>，带上 <3/>，并在 Rivet Manager 的更新日志里加一行。有个测试会检查那里暂不发布的应用是否正好是带 <4/> 的那些。",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>：把它加进 <3/> 里 <2/> 下的 <1/>，然后运行 <4/>，它会根据每个应用的元数据写出 <5/>；再在 Rivet Manager 的更新日志里加一行。有个测试会检查那里暂不发布的应用是否正好是带 <6/> 的那些。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>：往 crate 里加了什么，就在 <1/> 里写一行；给用户文档的备注写进 <2/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "应用可以通过一个插件在 Rivet Shell 的面板上放一个项目，或在启动器里加条目，插件的程序就是应用本身：<0/>，用 JSON 行通信。官方插件在 <1/> 里。Rivet Calendar 和 Rivet Color 是很好的例子。先读<2>插件和钩子</2>；要加新能力，就为所有插件扩展插件 API，而不是给某一个应用开特例。没有 Shell 时应用也必须能正常工作。",
+  "an_app_can_put_an_62952a": {
+    "message": "应用可以通过一个插件在 Rivet Shell 的面板上放一个项目，或在启动器里加条目，插件的程序就是应用本身：<0/>，用 JSON 行通信。官方插件在 <2>rivetsoft/plugins</2> 的 <1/> 里。Rivet Calendar 和 Rivet Color 是很好的例子。先读<3>插件和钩子</3>；要加新能力，就为所有插件扩展插件 API，而不是给某一个应用开特例。没有 Shell 时应用也必须能正常工作。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>即将推出。</0>在本网站的 <1/> 里加上它，带上 <2/> 和截图，这样它会显示 Coming soon 标记，但没有下载。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>正式发布。</0>在 <1/> 的一个拉取请求里，从 <3/> 中删掉 <2/>，从 <5/> 中删掉 <4/>，并在 Rivet Manager 的更新日志里加一行。然后用 <6/>、<7/> 和 <8/> 发布（见<9>发布</9>）。在网站上，删掉 <10/>，并在 <11/> 下添加它的文档。",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>正式发布。</0>在 <1/> 的一个拉取请求里，从 <3/> 中删掉 <2/>，从应用的 Cargo.toml 中删掉 <4/>，再运行 <5/>，并在 Rivet Manager 的更新日志里加一行。然后用 <6/>、<7/> 和 <8/> 发布（见<9>发布</9>）。在网站上，删掉 <10/>，并在 <11/> 下添加它的文档。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {

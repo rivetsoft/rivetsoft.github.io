@@ -1767,8 +1767,8 @@
     "message": "<0>Correções na documentação</0> deste site.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "<0>Traduções</0> dos apps ainda não foram montadas. Por enquanto os textos deles são em inglês.",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>Traduções.</0> Os apps falam espanhol, alemão, francês, português do Brasil, japonês e chinês simplificado, além de inglês. Os textos de cada app ficam na pasta <1/> dele, e <2>Rivet in other languages</2> tem as regras para corrigir uma ou adicionar outra.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>: adicione-o à lista <1/> em <2/> e à lista na descrição de <3/>. A CI então compila o programa de release e o AppImage em todo pull request.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>: adicione-o a <1/> em <2/> com <3/>, e uma linha no changelog do Rivet Manager. Um teste confere que os apps retidos ali são os que têm <4/>.",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>: adicione-o a <1/> em <2/> no <3/> e rode <4/>, que escreve <5/> a partir dos metadados de cada app, e adicione uma linha no changelog do Rivet Manager. Um teste confere que os apps retidos ali são os que têm <6/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>: uma linha em <1/> para tudo que foi adicionado a um crate, e notas para a documentação de usuário em <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "Um app pode colocar um item no painel do Rivet Shell ou entradas no lançador por meio de um plugin cujo programa é o próprio app: <0/>, falando em linhas JSON. Os plugins oficiais ficam em <1/>. Rivet Calendar e Rivet Color são bons exemplos. Leia <2>Plugins e hooks</2> primeiro e acrescente uma capacidade nova à API de plugins para todos os plugins, em vez de criar um caso especial para um app. O app precisa continuar funcionando sem o shell.",
+  "an_app_can_put_an_62952a": {
+    "message": "Um app pode colocar um item no painel do Rivet Shell ou entradas no lançador por meio de um plugin cujo programa é o próprio app: <0/>, falando em linhas JSON. Os plugins oficiais ficam em <1/>, no <2>rivetsoft/plugins</2>. Rivet Calendar e Rivet Color são bons exemplos. Leia <3>Plugins e hooks</3> primeiro e acrescente uma capacidade nova à API de plugins para todos os plugins, em vez de criar um caso especial para um app. O app precisa continuar funcionando sem o shell.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>Em breve.</0> Adicione-o a <1/> neste site com <2/> e a captura, para aparecer com o selo Coming soon e sem downloads.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>Lançado.</0> Num pull request em <1/>, tire <2/> de <3/> e <4/> de <5/>, com uma linha no changelog do Rivet Manager. Depois <6/>, <7/> e <8/> fazem o lançamento (veja <9>Lançando</9>). No site, tire <10/> e adicione a documentação em <11/>.",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>Lançado.</0> Num pull request em <1/>, tire <2/> de <3/> e <4/> do Cargo.toml do app, e rode <5/>, com uma linha no changelog do Rivet Manager. Depois <6/>, <7/> e <8/> fazem o lançamento (veja <9>Lançando</9>). No site, tire <10/> e adicione a documentação em <11/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {
