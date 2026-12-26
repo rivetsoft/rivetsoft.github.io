@@ -46,7 +46,7 @@ softcore msg cast start output DP-5 --cursor   # prints the PipeWire node; share
 softcore msg cast start window 4
 softcore msg casts                             # what is being shared now
 softcore msg cast stop ID
-gst-launch-1.0 pipewiresrc path=NODE ! videoconvert ! autovideosink
+gst-launch-1.0 pipewiresrc path=NODE stream-properties="props,media.type=Video" ! videoconvert ! autovideosink
 ```
 
 Programs that capture the screen directly (`grim`, and screenshots from a shell) work too, through ext-image-copy-capture.
