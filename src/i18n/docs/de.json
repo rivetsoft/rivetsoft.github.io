@@ -1767,8 +1767,8 @@
     "message": "<0>Korrekturen an der Doku</0> auf dieser Website.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "<0>Übersetzungen</0> der Apps sind noch nicht eingerichtet. Ihre Texte sind vorerst englisch.",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>Übersetzungen.</0> Die Apps sprechen neben Englisch auch Spanisch, Deutsch, Französisch, brasilianisches Portugiesisch, Japanisch und vereinfachtes Chinesisch. Die Texte jeder App liegen in ihrem Ordner <1/>, und <2>Rivet in other languages</2> hat die Regeln, um eine zu verbessern oder eine neue hinzuzufügen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0>: trag sie in die Liste <1/> in <2/> ein und in die Liste in der Beschreibung von <3/>. Dann baut die CI bei jedem Pull Request ihr Release-Programm und AppImage.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0>: trag sie mit <3/> in <1/> in <2/> ein, dazu eine Zeile im Changelog von Rivet Manager. Ein Test prüft, dass die dort zurückgehaltenen Apps die mit <4/> sind.",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0>: trag sie in <1/> unter <2/> in <3/> ein und führ <4/> aus, das <5/> aus den Metadaten jeder App schreibt, dazu eine Zeile im Changelog von Rivet Manager. Ein Test prüft, dass die dort zurückgehaltenen Apps die mit <6/> sind.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0>: eine Zeile in <1/> für alles, was in ein Crate kam, und Notizen für die Nutzerdoku in <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "Eine App kann über ein Plugin, dessen Programm die App selbst ist, ein Element in die Leiste von Rivet Shell oder Einträge in den Starter legen: <0/>, das in JSON-Zeilen spricht. Offizielle Plugins liegen in <1/>. Rivet Calendar und Rivet Color sind gute Beispiele. Lies zuerst <2>Plugins und Hooks</2> und ergänze eine neue Fähigkeit der Plugin-API für alle Plugins, statt eine App als Sonderfall zu behandeln. Die App muss auch ohne Shell funktionieren.",
+  "an_app_can_put_an_62952a": {
+    "message": "Eine App kann über ein Plugin, dessen Programm die App selbst ist, ein Element in die Leiste von Rivet Shell oder Einträge in den Starter legen: <0/>, das in JSON-Zeilen spricht. Offizielle Plugins liegen in <1/> in <2>rivetsoft/plugins</2>. Rivet Calendar und Rivet Color sind gute Beispiele. Lies zuerst <3>Plugins und Hooks</3> und ergänze eine neue Fähigkeit der Plugin-API für alle Plugins, statt eine App als Sonderfall zu behandeln. Die App muss auch ohne Shell funktionieren.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>Kommt bald.</0> Trag sie auf dieser Website mit <2/> und ihrem Screenshot in <1/> ein, damit sie mit dem Hinweis Coming soon und ohne Downloads erscheint.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>Veröffentlicht.</0> In einem Pull Request in <1/> entfernst du <2/> aus <3/> und <4/> aus <5/>, mit einer Zeile im Changelog von Rivet Manager. Dann machen <6/>, <7/> und <8/> das Release (siehe <9>Veröffentlichen</9>). Auf der Website entfernst du <10/> und legst ihre Doku unter <11/> an.",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>Veröffentlicht.</0> In einem Pull Request in <1/> entfernst du <2/> aus <3/> und <4/> aus der Cargo.toml der App und führst <5/> aus, mit einer Zeile im Changelog von Rivet Manager. Dann machen <6/>, <7/> und <8/> das Release (siehe <9>Veröffentlichen</9>). Auf der Website entfernst du <10/> und legst ihre Doku unter <11/> an.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {

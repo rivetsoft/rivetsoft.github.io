@@ -1767,8 +1767,8 @@
     "message": "<0>Des corrections de la doc</0> sur ce site.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_aren_t_set_up_3a97ba": {
-    "message": "<0>La traduction</0> des applis n’est pas encore en place. Leurs textes sont en anglais pour l’instant.",
+  "translations_the_apps_speak_spanish_2c02ed": {
+    "message": "<0>Les traductions.</0> Les applis parlent espagnol, allemand, français, portugais du Brésil, japonais et chinois simplifié, en plus de l’anglais. Les textes de chaque appli sont dans son dossier <1/>, et <2>Rivet in other languages</2> donne les règles pour en corriger une ou en ajouter une.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -2171,8 +2171,8 @@
     "message": "<0>CI</0> : ajoute-la à la liste <1/> dans <2/>, et à la liste de la description de <3/>. La CI compile alors son programme release et son AppImage à chaque pull request.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_b89f59": {
-    "message": "<0>Rivet Manager</0> : ajoute-la à <1/> dans <2/> avec <3/>, et une ligne dans le journal de Rivet Manager. Un test vérifie que les applis retenues là sont celles qui ont <4/>.",
+  "rivet_manager_add_it_to_123a5e": {
+    "message": "<0>Rivet Manager</0> : ajoute-la à <1/> sous <2/> dans <3/> et lance <4/>, qui écrit <5/> à partir des métadonnées de chaque appli, et ajoute une ligne dans le journal de Rivet Manager. Un test vérifie que les applis retenues là sont celles qui ont <6/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "agents_md_a_row_in_5d774c": {
@@ -2191,8 +2191,8 @@
     "message": "<0>docs/</0> : une ligne dans <1/> pour tout ajout à un crate, et des notes pour la doc utilisateur dans <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_2aeefb": {
-    "message": "Une appli peut placer un élément sur le panneau de Rivet Shell ou des entrées dans son lanceur via une extension dont le programme est l’appli elle-même : <0/>, qui parle en lignes JSON. Les extensions officielles sont dans <1/>. Rivet Calendar et Rivet Color sont de bons exemples. Lis d’abord <2>Extensions et hooks</2>, et ajoute toute nouvelle capacité à l’API d’extension pour toutes les extensions plutôt que de faire un cas particulier pour une appli. L’appli doit encore marcher sans shell.",
+  "an_app_can_put_an_62952a": {
+    "message": "Une appli peut placer un élément sur le panneau de Rivet Shell ou des entrées dans son lanceur via une extension dont le programme est l’appli elle-même : <0/>, qui parle en lignes JSON. Les extensions officielles sont dans <1/>, dans <2>rivetsoft/plugins</2>. Rivet Calendar et Rivet Color sont de bons exemples. Lis d’abord <3>Extensions et hooks</3>, et ajoute toute nouvelle capacité à l’API d’extension pour toutes les extensions plutôt que de faire un cas particulier pour une appli. L’appli doit encore marcher sans shell.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -2203,8 +2203,8 @@
     "message": "<0>Bientôt.</0> Ajoute-la à <1/> sur ce site avec <2/> et sa capture, pour qu’elle apparaisse avec le badge Coming soon et sans téléchargements.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_c13f21": {
-    "message": "<0>Publiée.</0> Dans une pull request dans <1/>, retire <2/> de <3/> et <4/> de <5/>, avec une ligne dans le journal de Rivet Manager. Puis <6/>, <7/> et <8/> font la version (vois <9>Publier</9>). Sur le site, retire <10/> et ajoute sa doc sous <11/>.",
+  "released_in_one_pull_request_f19040": {
+    "message": "<0>Publiée.</0> Dans une pull request dans <1/>, retire <2/> de <3/> et <4/> du Cargo.toml de l’appli, et lance <5/>, avec une ligne dans le journal de Rivet Manager. Puis <6/>, <7/> et <8/> font la version (vois <9>Publier</9>). Sur le site, retire <10/> et ajoute sa doc sous <11/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_contributing_0734c7": {
