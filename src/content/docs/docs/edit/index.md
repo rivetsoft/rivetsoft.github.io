@@ -16,19 +16,19 @@ One click in the tree, or Go to File, opens a preview: the tab title is in itali
 ## Find a file, a command, or a line
 
 - **Go to File:** Ctrl+P, then a few letters of the name or the path.
-- **Commands:** Shift+Ctrl+P lists every command.
+- **Quick Actions:** Shift+Ctrl+P lists every command.
 - **Go to Line:** Ctrl+G.
 - **Go to Definition:** F12.
 
 ![Go to File](../../../../assets/screenshots/edit-go-to-file-wide.png)
 
-![The command list](../../../../assets/screenshots/edit-commands-wide.png)
+![Quick Actions in Rivet Edit](../../../../assets/screenshots/edit-commands-wide.png)
 
 Find and replace work in the open file, and search can cover the whole folder.
 
 ## Colors
 
-By default the editor follows the app, which follows your desktop. Preferences can turn that off. Color Theme, in the command list, switches the code to one of 39 themes; moving through the list previews each one.
+By default the editor follows the app, which follows your desktop. Preferences can turn that off. Color Theme, in Quick Actions, switches the code to one of 40 themes; moving through the list previews each one.
 
 ![Preferences](../../../../assets/screenshots/edit-preferences-wide.png)
 
@@ -49,7 +49,7 @@ Off until you turn them on in Preferences, Editor.
 | Ctrl+N | New file. |
 | Ctrl+S, Ctrl+Shift+S, Ctrl+Alt+S | Save, Save As, Save All. |
 | Ctrl+P | Go to File. |
-| Shift+Ctrl+P | Commands. |
+| Shift+Ctrl+P | Quick Actions. |
 | Ctrl+O | Open a folder. |
 | Ctrl+G | Go to Line. |
 | F12 | Go to Definition. |

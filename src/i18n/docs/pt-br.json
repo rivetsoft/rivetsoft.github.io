@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0> instala e atualiza o shell e os apps a partir das versões no GitHub, e o <1>rivetctl</1> faz o mesmo no terminal.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_e9d599": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9> e <10>Long Shot</10> são os apps, e o <11>Rivet Fetch</11> (<12/>) é um resumo do sistema para o terminal. <13>Rivet Icons</13> e <14>Rivet Cursors</14> levam os ícones e ponteiros da Rivet a outros desktops.",
+  "rivet_files_ftp_notes_edit_d88862": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> e <11>Cinema</11> são os apps, e o <12>Rivet Fetch</12> (<13/>) é um resumo do sistema para o terminal. <14>Rivet Icons</14> e <15>Rivet Cursors</15> levam os ícones e ponteiros da Rivet a outros desktops.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -4211,8 +4211,8 @@
     "message": "<0>Go to File:</0> Ctrl+P e depois algumas letras do nome ou do caminho.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_shift_ctrl_p_lists_ab2c78": {
-    "message": "<0>Commands:</0> Shift+Ctrl+P lista todos os comandos.",
+  "quick_actions_shift_ctrl_p_9d015f": {
+    "message": "<0>Quick Actions:</0> Shift+Ctrl+P lista todos os comandos.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "go_to_line_ctrl_g_7890ab": {
@@ -4227,16 +4227,12 @@
     "message": "Go to File",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_command_list_189a2d": {
-    "message": "A lista de comandos",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "find_and_replace_work_in_07c5e6": {
     "message": "Localizar e substituir funciona no arquivo aberto, e a busca pode cobrir a pasta inteira.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "by_default_the_editor_follows_83e6f7": {
-    "message": "Por padrão o editor segue o app, que segue o seu desktop. As Preferências podem desligar isso. Color Theme, na lista de comandos, troca o código para um de 39 temas; passar pela lista mostra a prévia de cada um.",
+  "by_default_the_editor_follows_cfc0c4": {
+    "message": "Por padrão o editor segue o app, que segue o seu desktop. As Preferências podem desligar isso. Color Theme, em Quick Actions, troca o código para um de 40 temas; passar pela lista mostra a prévia de cada um.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_edit_in_the_light_522c32": {
@@ -4279,8 +4275,8 @@
     "message": "Shift+Ctrl+P",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_1f5ab1": {
-    "message": "Comandos.",
+  "quick_actions_4f19cd": {
+    "message": "Quick Actions.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ctrl_o_78cb79": {
@@ -4647,10 +4643,6 @@
     "message": "Quick Open.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "quick_actions_4f19cd": {
-    "message": "Quick Actions.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "split_view_the_other_pane_bcc973": {
     "message": "Visão dividida, o outro painel.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4791,8 +4783,8 @@
     "message": "Os pacotes até a {0} usavam <0/>. Para passar ao novo id, instale o pacote novo e remova o app antigo. Suas configurações, favoritos e a lixeira ficam onde estão, porque a Rivet os guarda na sua pasta pessoal e não na pasta do próprio Flatpak.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "inside_the_sandbox_home_other_be0164": {
-    "message": "Dentro do sandbox, a pasta pessoal, outros discos, a lixeira e os arquivos de tema em <0/> são os de verdade. Os <1/> e <2/> do host ficam em Host system files (<3/>). Open With um programa específico e Open in Terminal não conseguem iniciar programas do host. Desmontar pode falhar. O seletor de arquivos não está disponível.",
+  "inside_the_sandbox_home_other_db4f98": {
+    "message": "Dentro do sandbox, a pasta pessoal, outros discos, a lixeira e os arquivos de tema em <0/> são os de verdade. Os <1/> e <2/> do host ficam em Host system files (<3/>). Open With, Run, Open in Terminal e Connect to Server ficam ocultos, porque o sandbox não consegue iniciar os programas do computador. Abrir um arquivo continua funcionando pelo portal do desktop. O seletor de arquivos não está disponível.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivet_f63ee4": {
@@ -5215,8 +5207,8 @@
     "message": "No Arch, o pacman também pode instalá-los pelo repositório assinado da Rivet: a aba Arch em <0>Primeiros passos</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_9e422a": {
-    "message": "Softcore e Rivet Greeter são instalados para todos do computador a partir do arquivo deles, já que a tela de login os inicia: veja <0>Softcore</0> e <1>Rivet Greeter</1>. O Rivet Manager também instala o Softcore; o Greeter só vem no arquivo dele.",
+  "softcore_and_rivet_greeter_install_7b5533": {
+    "message": "Softcore e Rivet Greeter são instalados para todos do computador a partir do arquivo deles, já que a tela de login os inicia: veja <0>Softcore</0> e <1>Rivet Greeter</1>. O Rivet Manager também instala o Softcore; o Greeter vem no arquivo dele ou, no Arch, no pacote <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_set_up_a_whole_540ffd": {
@@ -7207,8 +7199,8 @@
     "message": "Para testar uma compilação sem instalar, rode <0/> e depois <1/>. Uma versão rodada da pasta <2/> não adiciona entrada no lançador.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "templates_and_full_text_search_65a2a3": {
-    "message": "Modelos e busca de texto completo. Hoje a busca olha títulos, caminhos, a primeira linha e tags.",
+  "full_text_search_search_today_1a1a62": {
+    "message": "Busca de texto completo. Hoje a busca olha títulos, caminhos, a primeira linha e tags.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "longer_notes_are_in_docs_f341de": {
@@ -11915,8 +11907,8 @@
     "message": "O Rivet Vice dentro de um arquivo de viagem, com pastas de fotos, mapas e notas",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "vice_opens_zip_jar_tar_61cf77": {
-    "message": "O Vice abre zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb e rpm, e arquivos compactados avulsos (gz, xz, bz2, zst). Ele usa as ferramentas de compactação que o computador já tem (<0/>, <1/>, <2/>, <3/>), então o que consegue abrir depende das instaladas.",
+  "vice_opens_zip_jar_tar_973e61": {
+    "message": "O Vice abre zip, jar, tar (gz, xz, bz2, zst, lz), 7z, rar, iso, cab, deb e rpm, e arquivos compactados avulsos (gz, xz, bz2, zst, lz, lzma). Ele usa as ferramentas de compactação que o computador já tem (<0/>, <1/>, <2/>, <3/>), então o que consegue abrir depende das instaladas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "walk_through_the_folders_as_8e32fb": {

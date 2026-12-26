@@ -163,8 +163,8 @@
     "message": "<0>Rivet Manager</0> 从 GitHub 发布页安装和更新 Shell 及各个应用，<1>rivetctl</1> 在终端里做同样的事。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_e9d599": {
-    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9> 和 <10>Long Shot</10> 是应用，<11>Rivet Fetch</11>（<12/>）是终端里的系统概要。<13>Rivet Icons</13> 和 <14>Rivet Cursors</14> 把 Rivet 的图标和指针带到其他桌面。",
+  "rivet_files_ftp_notes_edit_d88862": {
+    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10> 和 <11>Cinema</11> 是应用，<12>Rivet Fetch</12>（<13/>）是终端里的系统概要。<14>Rivet Icons</14> 和 <15>Rivet Cursors</15> 把 Rivet 的图标和指针带到其他桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -4211,8 +4211,8 @@
     "message": "<0>Go to File：</0>Ctrl+P，然后输入文件名或路径里的几个字母。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_shift_ctrl_p_lists_ab2c78": {
-    "message": "<0>Commands：</0>Shift+Ctrl+P 列出所有命令。",
+  "quick_actions_shift_ctrl_p_9d015f": {
+    "message": "<0>Quick Actions：</0>Shift+Ctrl+P 列出所有命令。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "go_to_line_ctrl_g_7890ab": {
@@ -4227,16 +4227,12 @@
     "message": "Go to File",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_command_list_189a2d": {
-    "message": "命令列表",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "find_and_replace_work_in_07c5e6": {
     "message": "查找和替换作用于打开的文件，搜索可以覆盖整个文件夹。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "by_default_the_editor_follows_83e6f7": {
-    "message": "默认情况下，编辑器跟随应用，应用跟随你的桌面。可以在偏好设置里关掉。命令列表里的 Color Theme 可以把代码切换成 39 个主题之一；在列表里移动时会逐个预览。",
+  "by_default_the_editor_follows_cfc0c4": {
+    "message": "默认情况下，编辑器跟随应用，应用跟随你的桌面。可以在偏好设置里关掉。Quick Actions 里的 Color Theme 可以把代码切换成 40 个主题之一；在列表里移动时会逐个预览。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_edit_in_the_light_522c32": {
@@ -4279,8 +4275,8 @@
     "message": "Shift+Ctrl+P",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "commands_1f5ab1": {
-    "message": "命令。",
+  "quick_actions_4f19cd": {
+    "message": "Quick Actions。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ctrl_o_78cb79": {
@@ -4647,10 +4643,6 @@
     "message": "Quick Open。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "quick_actions_4f19cd": {
-    "message": "Quick Actions。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "split_view_the_other_pane_bcc973": {
     "message": "分栏视图、另一栏。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4791,8 +4783,8 @@
     "message": "{0} 及之前的包用的是 <0/>。要换到新 ID，安装新包并移除旧应用即可。你的设置、书签和回收站都原地不动，因为 Rivet 把它们放在你的主目录里，而不是 Flatpak 自己的文件夹里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "inside_the_sandbox_home_other_be0164": {
-    "message": "在沙盒里，主目录、其他磁盘、回收站以及 <0/> 里的主题文件都是真实的。宿主机的 <1/> 和 <2/> 在 Host system files（<3/>）下。Open With 指定程序和 Open in Terminal 无法启动宿主机上的程序。卸载可能会失败。文件选择器不可用。",
+  "inside_the_sandbox_home_other_db4f98": {
+    "message": "在沙盒里，主目录、其他磁盘、回收站以及 <0/> 里的主题文件都是真实的。宿主机的 <1/> 和 <2/> 在 Host system files（<3/>）下。沙盒无法启动电脑上的程序，所以 Open With、Run、Open in Terminal 和 Connect to Server 会被隐藏。打开文件仍然可以通过桌面门户完成。文件选择器不可用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivet_f63ee4": {
@@ -5215,8 +5207,8 @@
     "message": "在 Arch 上，也可以用 pacman 从 Rivet 签名的软件仓库安装：见<0>开始使用</0>下的 Arch 标签页。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_9e422a": {
-    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore；Greeter 只能从压缩包安装。",
+  "softcore_and_rivet_greeter_install_7b5533": {
+    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore；Greeter 从压缩包安装，在 Arch 上也可以用 <2/> 软件包安装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_set_up_a_whole_540ffd": {
@@ -7207,8 +7199,8 @@
     "message": "想试用构建版本而不安装，运行 <0/>，然后 <1/>。从 <2/> 文件夹运行的构建版本不会添加启动器条目。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "templates_and_full_text_search_65a2a3": {
-    "message": "模板和全文搜索。目前的搜索只查标题、路径、第一行和标签。",
+  "full_text_search_search_today_1a1a62": {
+    "message": "全文搜索。目前的搜索只查标题、路径、第一行和标签。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "longer_notes_are_in_docs_f341de": {
@@ -11915,8 +11907,8 @@
     "message": "Rivet Vice 打开了一个旅行压缩包，里面有照片、地图和笔记文件夹",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "vice_opens_zip_jar_tar_61cf77": {
-    "message": "Vice 能打开 zip、jar、tar（gz、xz、bz2、zst、lz）、7z、rar、iso、cab、deb 和 rpm，以及单个压缩文件（gz、xz、bz2、zst）。它调用电脑上已有的压缩工具（<0/>、<1/>、<2/>、<3/>），所以能打开什么取决于装了哪些。",
+  "vice_opens_zip_jar_tar_973e61": {
+    "message": "Vice 能打开 zip、jar、tar（gz、xz、bz2、zst、lz）、7z、rar、iso、cab、deb 和 rpm，以及单个压缩文件（gz、xz、bz2、zst、lz、lzma）。它调用电脑上已有的压缩工具（<0/>、<1/>、<2/>、<3/>），所以能打开什么取决于装了哪些。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "walk_through_the_folders_as_8e32fb": {
