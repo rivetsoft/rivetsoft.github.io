@@ -135,12 +135,12 @@
     "message": "Pieces",
     "description": "Shown on /docs/."
   },
-  "rivetsoft_makes_a_small_linux_a83cb0": {
-    "message": "Rivetsoft makes a small Linux desktop shell, and apps for files, notes, FTP, editing and the terminal. Each one also runs on its own. Built for fun, held together with rivets.",
+  "rivetsoft_makes_a_linux_desktop_5cb65a": {
+    "message": "Rivetsoft makes a Linux desktop shell, a compositor, and apps for files, notes, code, the terminal, screenshots, video and more. Each one also runs on its own. Built for fun, held together with rivets.",
     "description": "Shown on /docs/."
   },
-  "the_shell_and_the_apps_20efda": {
-    "message": "The shell and the apps are written in Rust and drawn with <0>egui</0>. There is no GTK or Qt. They share menus, toolbars, Preferences, and the quick panel (<1/>). Colors, fonts, and icons follow the desktop. The shell runs <2>matugen</2> on the wallpaper, and the apps follow those colors while they are open.",
+  "the_shell_and_the_apps_b2d9d0": {
+    "message": "The shell and the apps are written in Rust and drawn with <0>egui</0>. There is no GTK or Qt. They share menus, toolbars, Preferences, and Quick Actions (<1/>). Colors, fonts, and icons follow the desktop. The shell runs <2>matugen</2> on the wallpaper, and the apps follow those colors while they are open.",
     "description": "Shown on /docs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_source_is_rivetsoft_apps_a58673": {
@@ -371,9 +371,9 @@
     "message": "<0>Google takes app passwords for Gmail only.</0> Google no longer lets other apps sign in with your Google password, only with an app password or a sign-in. But Google’s calendar and contacts servers take only a sign-in: “The CalDAV server refuses to authenticate a request unless it arrives over HTTPS with OAuth 2.0 authentication of a Google Account”, and for contacts, “Google does not support any other authentication method”. So an app password works in Rivet Mail, and Calendar and Contacts need a sign-in.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Not released yet: leave Rivet Mail, Contacts out of the translation where it names a Rivet app."
   },
-  "microsoft_takes_no_passwords_at_c39196": {
-    "message": "<0>Microsoft takes no passwords at all.</0> Outlook.com, Hotmail and Live stopped taking passwords from other apps on September 16, 2024. Every Microsoft account signs in through the browser.",
-    "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  "microsoft_takes_no_passwords_at_6dbebf": {
+    "message": "<0>Microsoft takes no passwords at all.</0> Outlook.com, Hotmail and Live stopped taking passwords from other apps on {0}. Every Microsoft account signs in through the browser.",
+    "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
   "yahoo_has_no_documented_contacts_f177d1": {
     "message": "<0>Yahoo has no documented contacts server</0>, so Rivet doesn’t offer Yahoo in Contacts. AOL’s app passwords are for mail apps, so Rivet offers AOL in Mail only.",
@@ -811,9 +811,9 @@
     "message": "Your desktop’s keyring",
     "description": "Shown on /docs/accounts/."
   },
-  "checked_against_the_providers_pages_188af5": {
-    "message": "Checked against the providers’ pages on December 15, 2026.",
-    "description": "Shown on /docs/accounts/."
+  "checked_against_the_providers_pages_b3ba37": {
+    "message": "Checked against the providers’ pages on {0}.",
+    "description": "Shown on /docs/accounts/. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
   "google_app_passwords_2c8c09": {
     "message": "Google: <0>app passwords</0>",
@@ -1727,8 +1727,8 @@
     "message": "This website",
     "description": "Shown on /docs/contributing/."
   },
-  "rivet_is_three_repositories_on_b141bc": {
-    "message": "Rivet is three repositories on GitHub:",
+  "rivet_is_four_repositories_on_2aa7f2": {
+    "message": "Rivet is four repositories on GitHub:",
     "description": "Shown on /docs/contributing/."
   },
   "rivetsoft_apps_softcore_rivet_shell_1b805f": {
@@ -1741,6 +1741,10 @@
   },
   "rivetsoft_plugins_the_lists_of_054bcf": {
     "message": "<0>rivetsoft/plugins</0>: the lists of plugins other people make for the apps, and where you submit yours.",
+    "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivetsoft_rivet_mixtape_rivet_mixtape_83389e": {
+    "message": "<0>rivetsoft/rivet-mixtape</0>: Rivet Mixtape, the live ISO that also installs the desktop.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "read_the_rivet_ethos_first_f4e892": {
@@ -5647,8 +5651,8 @@
     "message": "<0>It says the account is locked.</0> After too many wrong passwords, the system locks the account for a while, and the login screen shows how long. Wait it out, or sign in as someone else and run <1/>.",
     "description": "Shown on /docs/greeter/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_dark_screen_instead_of_f45c5b": {
-    "message": "<0>A dark screen instead of your wallpaper.</0> Nobody has left a wallpaper yet. Change yours in Rivet Shell, or run <1/>. If <2/> isn’t there, run <3/> first.",
+  "dusk_or_a_plain_screen_86096a": {
+    "message": "<0>Dusk or a plain screen instead of your wallpaper.</0> The login screen hasn’t been given your wallpaper yet. Until it has, it shows Dusk if Rivet’s wallpapers are installed (the rivet-wallpapers package), and a plain screen if not. Change yours in Rivet Shell, or run <1/>. If <2/> isn’t there, run <3/> first.",
     "description": "Shown on /docs/greeter/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "it_doesn_t_remember_the_f96846": {
@@ -6125,7 +6129,7 @@
   },
   "zoom_in_or_out_ddfd56": {
     "message": "Zoom in or out",
-    "description": "Shown on /docs/longshot/, /docs/reader/."
+    "description": "Shown on /docs/longshot/, /docs/reader/, /docs/softcore/keys/."
   },
   "fit_the_window_5a6f31": {
     "message": "Fit the window",
@@ -6219,6 +6223,14 @@
     "message": "The tray",
     "description": "Shown on /docs/manager/."
   },
+  "system_updates_d7c576": {
+    "message": "System updates",
+    "description": "Shown on /docs/manager/."
+  },
+  "building_from_source_8cd56e": {
+    "message": "Building from source",
+    "description": "Shown on /docs/manager/, /docs/rivetctl/."
+  },
   "from_a_terminal_3ad870": {
     "message": "From a terminal",
     "description": "Shown on /docs/manager/, /docs/notes/."
@@ -6235,8 +6247,8 @@
     "message": "It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Manager and keeps its settings, the versions you kept and the tray, and <0/> still starts it.",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "every_rivet_app_has_a_b75069": {
-    "message": "Every Rivet app has a card: what’s installed, what’s out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Updates, Installed, Get more apps and Coming soon; Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.",
+  "every_rivet_app_has_a_a76ec8": {
+    "message": "Every Rivet app has a card: what’s installed, what’s out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.",
     "description": "Shown on /docs/manager/."
   },
   "install_puts_the_program_in_8015c7": {
@@ -6277,6 +6289,14 @@
   },
   "online_accounts_in_settings_lists_21c65d": {
     "message": "<0>Online Accounts</0> in Settings lists the Google, Microsoft and other accounts every Rivet app shares, with Add Account, Reconnect and Remove. See <1>Connect your accounts</1>.",
+    "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "plugins_lists_the_plugins_for_a9f3f5": {
+    "message": "<0>Plugins</0> lists the plugins for Rivet Notes, Rivet Edit and Rivet Files: the ones you have and the ones in the plugin list, with Install, Update, Remove and each one’s switch. One install reaches every app a plugin adds to, and each stays off until you turn it on.",
+    "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "system_shows_on_rivet_mixtape_918730": {
+    "message": "<0>System</0> shows on Rivet Mixtape, and anywhere you turn system updates on. See System updates.",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "versions_in_settings_decides_what_278848": {
@@ -6333,6 +6353,22 @@
   },
   "it_works_in_rivet_shell_b139af": {
     "message": "It works in Rivet Shell’s panel and in any tray that speaks StatusNotifierItem, such as KDE’s and waybar’s. In Settings you can turn it off, turn off the notification, and choose how often it looks: every 3, 6 or 12 hours, every day, or only when you sign in.",
+    "description": "Shown on /docs/manager/."
+  },
+  "on_rivet_mixtape_rivet_manager_b8d9d6": {
+    "message": "On Rivet Mixtape, Rivet Manager is the system’s updater too. Its System view lists what would change and how much it downloads, and one Update Now covers the CachyOS, Arch and Rivet packages and your Flatpak apps. It says beforehand when a restart will follow, and afterwards lists any settings files left to merge. The tray shows when system updates are ready, and its notification has an Update button.",
+    "description": "Shown on /docs/manager/."
+  },
+  "on_other_systems_this_is_5ecdc4": {
+    "message": "On other systems this is off. Settings’ Updates page names the updater you already have, such as GNOME Software or Discover, with a button that opens it. Turning on Update the system from Rivet Manager switches to Rivet Manager’s own updater, through PackageKit, or pkg on FreeBSD. Looking for updates never asks for a password and never changes the system. An image-based system such as Silverblue updates as a whole, so the switch isn’t offered there.",
+    "description": "Shown on /docs/manager/."
+  },
+  "on_linux_any_app_in_6a75a1": {
+    "message": "On Linux, any app in the list can be built on your computer instead of downloaded. Choose Build from Source… in a card’s menu, or turn on Build apps from source on Settings’ Updates page to build them all. A card’s Download Instead turns it back off for that one.",
+    "description": "Shown on /docs/manager/."
+  },
+  "before_a_build_rivet_manager_ee6094": {
+    "message": "Before a build, Rivet Manager lists what it needs (git, Rust, a C compiler and the app’s system libraries) with the command that installs anything missing. It shows the build’s progress with a button to cancel, and a canceled or failed build leaves the installed version in place. What was compiled is kept for the next build and can take a few gigabytes. The Building card in Settings says how much, with a button that removes it.",
     "description": "Shown on /docs/manager/."
   },
   "the_download_stopped_it_s_32d922": {
@@ -7971,10 +8007,6 @@
     "message": "Channels",
     "description": "Shown on /docs/rivetctl/."
   },
-  "building_from_source_8cd56e": {
-    "message": "Building from source",
-    "description": "Shown on /docs/rivetctl/."
-  },
   "for_ai_assistants_4e8953": {
     "message": "For AI assistants",
     "description": "Shown on /docs/rivetctl/."
@@ -9491,6 +9523,10 @@
     "message": "Chords",
     "description": "Shown on /docs/softcore/keys/."
   },
+  "sticky_slow_and_bounce_keys_ce842d": {
+    "message": "Sticky, slow and bounce keys",
+    "description": "Shown on /docs/softcore/keys/."
+  },
   "the_pointer_0b4bb9": {
     "message": "The pointer",
     "description": "Shown on /docs/softcore/keys/."
@@ -9691,6 +9727,22 @@
     "message": "A picture of the display, or of the window, at once",
     "description": "Shown on /docs/softcore/keys/."
   },
+  "mod_alt_8_d11032": {
+    "message": "Mod+Alt+8",
+    "description": "Shown on /docs/softcore/keys/."
+  },
+  "zoom_on_or_off_365a42": {
+    "message": "<0>Zoom</0> on or off",
+    "description": "Shown on /docs/softcore/keys/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "mod_alt_k_e2f677": {
+    "message": "Mod+Alt+K",
+    "description": "Shown on /docs/softcore/keys/."
+  },
+  "rivet_shell_s_on_screen_8b642a": {
+    "message": "Rivet Shell’s on-screen keyboard",
+    "description": "Shown on /docs/softcore/keys/."
+  },
   "mod_shift_1eff66": {
     "message": "Mod+Shift+/",
     "description": "Shown on /docs/softcore/keys/."
@@ -9839,6 +9891,10 @@
     "message": "Screenshots; with a file, saved there and nothing else",
     "description": "Shown on /docs/softcore/keys/."
   },
+  "zoom_is_a_level_from_a25136": {
+    "message": "<0>Zoom</0>; <1/> is a level from 1 up",
+    "description": "Shown on /docs/softcore/keys/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "show_hotkey_overlay_91c0b5": {
     "message": "show-hotkey-overlay",
     "description": "Shown on /docs/softcore/keys/."
@@ -9909,6 +9965,26 @@
   },
   "keys_that_begin_a_chord_0dc12e": {
     "message": "Keys that begin a chord are no longer a binding of their own: <0/> takes <1/> away from what it did.",
+    "description": "Shown on /docs/softcore/keys/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "for_hands_that_find_some_7c658a": {
+    "message": "For hands that find some keys hard. Each is off until you turn it on in the <0>settings file</0>, and a change applies at once.",
+    "description": "Shown on /docs/softcore/keys/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "shift_ctrl_alt_or_super_a1e402": {
+    "message": ": Shift, Ctrl, Alt or Super pressed and let go on its own stays down for the next key, so Ctrl, then C copies. Several can be down at once. Press one twice and it stays down until you press it a third time. Softcore’s own bindings see them too, so Mod, then Q closes a window.",
+    "description": "Shown on /docs/softcore/keys/."
+  },
+  "a_key_counts_only_once_126a62": {
+    "message": ": a key counts only once it has been held for <0/> milliseconds (300). Let go sooner and nothing is typed.",
+    "description": "Shown on /docs/softcore/keys/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_key_pressed_again_within_30a110": {
+    "message": ": a key pressed again within <0/> milliseconds (300) of being let go is ignored.",
+    "description": "Shown on /docs/softcore/keys/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "they_apply_to_real_keyboards_8b612a": {
+    "message": "They apply to real keyboards, not to an on-screen keyboard. <0/> shows and hides <1>Rivet Shell’s on-screen keyboard</1>.",
     "description": "Shown on /docs/softcore/keys/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "mod_and_the_left_button_2ce949": {
@@ -9993,6 +10069,14 @@
   },
   "scrolling_up_and_down_581514": {
     "message": "Scrolling up and down",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "zoom_9b3cbe": {
+    "message": "Zoom",
+    "description": "Shown on /docs/softcore/layout/, /docs/softcore/settings/."
+  },
+  "your_windows_after_a_login_90cb42": {
+    "message": "Your windows after a login",
     "description": "Shown on /docs/softcore/layout/."
   },
   "windows_sit_in_columns_on_bce23f": {
@@ -10373,6 +10457,58 @@
   },
   "everything_follows_the_turn_up_5ec4a6": {
     "message": "Everything follows the turn. Up and down go from row to row, and left and right between the windows sharing a row. A column’s width settings (<0/>, <1/>, <2/>) are a row’s height. The keys and action names stay as they are: <3/> means left on the screen.",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_magnifier_draws_the_whole_1caa14": {
+    "message": "The magnifier draws the whole screen larger: windows, the shell and the cursor.",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "turns_it_on_and_off_209545": {
+    "message": "turns it on and off. It comes back at the level it was last at.",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "and_zoom_in_and_out_03b03a": {
+    "message": "and <0/> zoom in and out by <1/> (0.5), up to <2/> (8 times).",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "says_what_the_view_follows_201206": {
+    "message": "says what the view follows: <0/> (the view moves along as the pointer nears its edge), <1/> (it jumps to a window as it takes the focus), or <2/>, the default.",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "only_what_is_drawn_changes_07fbdf": {
+    "message": "Only what is drawn changes. The pointer moves and clicks where it would unzoomed, so it crosses the screen as fast as ever. The level applies to every display, each with its own view. <0/>, <1/>, <2/>, <3/> or <4/> does the same from a script.",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "softcore_writes_down_which_windows_678057": {
+    "message": "Softcore writes down which windows are open and where each one is: its app, display, workspace, column and tabs, or where it floats. It does so every three minutes and when you log out, in <0/>.",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_next_time_it_starts_73f3eb": {
+    "message": "The next time it starts, <0/> says what happens:",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "in_rivet_shell_this_is_b094ef": {
+    "message": "In Rivet Shell, this is <0>Reopen windows when you log in</0>, on Settings’ Softcore page.",
+    "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_apps_start_again_and_5511cd": {
+    "message": "The apps start again, and each new window goes back to its display, workspace, column and tab, or to where it floated. The window that had the focus has it again. Full screen isn’t put back.",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "a_display_that_isn_t_9628fb": {
+    "message": "A display that isn’t connected hands its windows to one that is.",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "a_window_that_takes_more_2b641b": {
+    "message": "A window that takes more than a minute to open after its app starts opens like any new window.",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "what_a_window_had_in_e6eecf": {
+    "message": "What a window had in it is the app’s to bring back. Rivet Files reopens its tabs’ folders and Rivet Edit its folder and files. Browsers and editors with a session of their own do as they are set to.",
+    "description": "Shown on /docs/softcore/layout/."
+  },
+  "shows_what_is_kept_and_14d5e4": {
+    "message": "shows what is kept, and <0/>, <1/> and <2/> write it now, start the kept apps, or stop waiting for windows.",
     "description": "Shown on /docs/softcore/layout/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "previous_keys_and_chords_cc4e55": {
@@ -10969,6 +11105,18 @@
   },
   "pointer_bc5de0": {
     "message": "Pointer",
+    "description": "Shown on /docs/softcore/settings/."
+  },
+  "gestures_545835": {
+    "message": "Gestures",
+    "description": "Shown on /docs/softcore/settings/."
+  },
+  "session_f7f199": {
+    "message": "Session",
+    "description": "Shown on /docs/softcore/settings/."
+  },
+  "session_restore_a8833a": {
+    "message": "session_restore",
     "description": "Shown on /docs/softcore/settings/."
   },
   "one_line_a_display_by_fac6b1": {

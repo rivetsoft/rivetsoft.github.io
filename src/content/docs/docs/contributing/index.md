@@ -3,11 +3,12 @@ title: Contributing
 description: Set up a computer, find your way around the code, and send a change to Rivet.
 ---
 
-Rivet is three repositories on GitHub:
+Rivet is four repositories on GitHub:
 
 - [rivetsoft/apps](https://github.com/rivetsoft/apps): Softcore, Rivet Shell, the apps, Rivet Manager and the crates they share.
 - [rivetsoft/rivetsoft.github.io](https://github.com/rivetsoft/rivetsoft.github.io): this website and these docs.
 - [rivetsoft/plugins](https://github.com/rivetsoft/plugins): the lists of plugins other people make for the apps, and where you submit yours.
+- [rivetsoft/rivet-mixtape](https://github.com/rivetsoft/rivet-mixtape): Rivet Mixtape, the live ISO that also installs the desktop.
 
 Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it explains most of the rules below.
 

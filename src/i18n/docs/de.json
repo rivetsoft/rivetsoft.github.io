@@ -135,12 +135,12 @@
     "message": "Bausteine",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_makes_a_small_linux_a83cb0": {
-    "message": "Rivetsoft macht eine kleine Linux-Desktop-Shell und Apps für Dateien, Notizen, FTP, Code und das Terminal. Jede läuft auch für sich. Aus Spaß gebaut, mit Nieten zusammengehalten.",
+  "rivetsoft_makes_a_linux_desktop_5cb65a": {
+    "message": "Rivetsoft macht eine Linux-Desktop-Shell, einen Compositor und Apps für Dateien, Notizen, Code, das Terminal, Bildschirmfotos, Video und mehr. Jede läuft auch für sich. Aus Spaß gebaut, mit Nieten zusammengehalten.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_shell_and_the_apps_20efda": {
-    "message": "Die Shell und die Apps sind in Rust geschrieben und mit <0>egui</0> gezeichnet. Kein GTK, kein Qt. Sie teilen sich Menüs, Werkzeugleisten, Einstellungen und das Schnellpanel (<1/>). Farben, Schriften und Icons folgen dem Desktop. Die Shell lässt <2>matugen</2> über das Hintergrundbild laufen, und die Apps folgen diesen Farben, solange sie offen sind.",
+  "the_shell_and_the_apps_b2d9d0": {
+    "message": "Die Shell und die Apps sind in Rust geschrieben und mit <0>egui</0> gezeichnet. Kein GTK, kein Qt. Sie teilen sich Menüs, Werkzeugleisten, Einstellungen und Quick Actions (<1/>). Farben, Schriften und Icons folgen dem Desktop. Die Shell lässt <2>matugen</2> über das Hintergrundbild laufen, und die Apps folgen diesen Farben, solange sie offen sind.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_source_is_rivetsoft_apps_a58673": {
@@ -371,8 +371,8 @@
     "message": "<0>Google nimmt App-Passwörter nur für Gmail.</0> Google lässt andere Apps nicht mehr mit deinem Google-Passwort anmelden, nur mit einem App-Passwort oder einer Anmeldung. Googles Kalender- und Kontakteserver nehmen aber nur eine Anmeldung: „The CalDAV server refuses to authenticate a request unless it arrives over HTTPS with OAuth 2.0 authentication of a Google Account“, und für Kontakte: „Google does not support any other authentication method“. Ein App-Passwort funktioniert also für E-Mail, und Calendar braucht eine Anmeldung.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "microsoft_takes_no_passwords_at_c39196": {
-    "message": "<0>Microsoft nimmt gar keine Passwörter.</0> Outlook.com, Hotmail und Live akzeptieren seit dem 16. September 2024 keine Passwörter von anderen Apps mehr. Jedes Microsoft-Konto meldet sich über den Browser an.",
+  "microsoft_takes_no_passwords_at_6dbebf": {
+    "message": "<0>Microsoft nimmt gar keine Passwörter.</0> Outlook.com, Hotmail und Live akzeptieren seit dem {0} keine Passwörter von anderen Apps mehr. Jedes Microsoft-Konto meldet sich über den Browser an.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "yahoo_has_no_documented_contacts_f177d1": {
@@ -811,8 +811,8 @@
     "message": "Der Schlüsselbund deines Desktops",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "checked_against_the_providers_pages_188af5": {
-    "message": "Am 15. Dezember 2026 mit den Seiten der Anbieter abgeglichen.",
+  "checked_against_the_providers_pages_b3ba37": {
+    "message": "Am {0} mit den Seiten der Anbieter abgeglichen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "google_app_passwords_2c8c09": {
@@ -1727,8 +1727,8 @@
     "message": "Diese Website",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_is_three_repositories_on_b141bc": {
-    "message": "Rivet sind drei Repositorys auf GitHub:",
+  "rivet_is_four_repositories_on_2aa7f2": {
+    "message": "Rivet sind vier Repositorys auf GitHub:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivetsoft_apps_softcore_rivet_shell_1b805f": {
@@ -1741,6 +1741,10 @@
   },
   "rivetsoft_plugins_the_lists_of_054bcf": {
     "message": "<0>rivetsoft/plugins</0>: die Listen der Plugins, die andere für die Apps bauen, und der Ort, an dem du deins einreichst.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_rivet_mixtape_rivet_mixtape_83389e": {
+    "message": "<0>rivetsoft/rivet-mixtape</0>: Rivet Mixtape, die Live-ISO, die den Desktop auch installiert.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "read_the_rivet_ethos_first_f4e892": {
@@ -5647,8 +5651,8 @@
     "message": "<0>Er sagt, das Konto sei gesperrt.</0> Nach zu vielen falschen Passwörtern sperrt das System das Konto eine Weile, und der Anmeldebildschirm zeigt, wie lange. Warte ab, oder melde dich als jemand anderes an und führe <1/> aus.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_dark_screen_instead_of_f45c5b": {
-    "message": "<0>Ein dunkler Bildschirm statt deines Hintergrunds.</0> Noch hat niemand einen Hintergrund hinterlegt. Ändere deinen in Rivet Shell oder führe <1/> aus. Fehlt <2/>, führe zuerst <3/> aus.",
+  "dusk_or_a_plain_screen_86096a": {
+    "message": "<0>Dusk oder ein schlichter Bildschirm statt deines Hintergrunds.</0> Der Anmeldebildschirm hat deinen Hintergrund noch nicht bekommen. Bis dahin zeigt er Dusk, wenn Rivets Hintergründe installiert sind (das Paket rivet-wallpapers), sonst einen schlichten Bildschirm. Ändere deinen in Rivet Shell oder führe <1/> aus. Fehlt <2/>, führe zuerst <3/> aus.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_doesn_t_remember_the_f96846": {
@@ -6219,6 +6223,14 @@
     "message": "Das Tray",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "system_updates_d7c576": {
+    "message": "Systemaktualisierungen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "building_from_source_8cd56e": {
+    "message": "Aus dem Quellcode bauen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "from_a_terminal_3ad870": {
     "message": "Aus dem Terminal",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -6235,8 +6247,8 @@
     "message": "Früher hieß er Rivet Welcome. Ein Rivet Welcome aktualisiert sich zu Rivet Manager und behält Einstellungen, festgehaltene Versionen und das Tray, und <0/> startet ihn weiterhin.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_rivet_app_has_a_b75069": {
-    "message": "Jede Rivet-App hat eine Karte: was installiert ist, was es gibt, und Install, Update, Open oder Remove. Die Karten sind in Desktop, Updates, Installed, Get more apps und Coming soon gruppiert; Desktop hält Rivet Shell und Softcore oben zusammen. Die Plakette sagt Stable oder Alpha, je nach Release.",
+  "every_rivet_app_has_a_a76ec8": {
+    "message": "Jede Rivet-App hat eine Karte: was installiert ist, was es gibt, und Install, Update, Open oder Remove. Die Karten sind in Desktop, Installed, Get more apps und Coming soon gruppiert, mit Utilities (Rivet Icons, Rivet Cursors und Rivet Fetch) darunter. Desktop hält Rivet Shell und Softcore oben zusammen. Das Abzeichen sagt Stable oder Alpha, je nach Veröffentlichung.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_puts_the_program_in_8015c7": {
@@ -6277,6 +6289,14 @@
   },
   "online_accounts_in_settings_lists_21c65d": {
     "message": "<0>Online Accounts</0> in Settings listet die Google-, Microsoft- und anderen Konten, die alle Rivet-Apps teilen, mit Add Account, Reconnect und Remove. Siehe <1>Verbinde deine Konten</1>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_lists_the_plugins_for_a9f3f5": {
+    "message": "<0>Plugins</0> listet die Plugins für Rivet Notes, Rivet Edit und Rivet Files: die, die du hast, und die in der Plugin-Liste, mit Install, Update, Remove und dem Schalter jedes einzelnen. Eine Installation erreicht jede App, der ein Plugin etwas hinzufügt, und jedes bleibt aus, bis du es einschaltest.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "system_shows_on_rivet_mixtape_918730": {
+    "message": "<0>System</0> erscheint auf Rivet Mixtape und überall, wo du Systemaktualisierungen einschaltest. Siehe Systemaktualisierungen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "versions_in_settings_decides_what_278848": {
@@ -6333,6 +6353,22 @@
   },
   "it_works_in_rivet_shell_b139af": {
     "message": "Es funktioniert in der Leiste von Rivet Shell und in jedem Tray, das StatusNotifierItem spricht, etwa bei KDE und waybar. In Settings kannst du es abschalten, die Benachrichtigung abschalten und wählen, wie oft gesucht wird: alle 3, 6 oder 12 Stunden, täglich oder nur bei der Anmeldung.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_rivet_mixtape_rivet_manager_b8d9d6": {
+    "message": "Auf Rivet Mixtape ist Rivet Manager auch der Systemaktualisierer. Seine System-Ansicht listet, was sich ändern würde und wie viel heruntergeladen wird, und ein Update Now deckt die CachyOS-, Arch- und Rivet-Pakete und deine Flatpak-Apps ab. Es sagt vorher, wenn ein Neustart folgt, und listet danach Einstellungsdateien, die noch zusammenzuführen sind. Der Infobereich zeigt, wenn Systemaktualisierungen bereit sind, und seine Benachrichtigung hat eine Update-Schaltfläche.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_other_systems_this_is_5ecdc4": {
+    "message": "Auf anderen Systemen ist das aus. Die Seite Updates in Settings nennt den Aktualisierer, den du schon hast, etwa GNOME Software oder Discover, mit einer Schaltfläche, die ihn öffnet. Update the system from Rivet Manager schaltet auf Rivet Managers eigenen Aktualisierer um, über PackageKit, oder pkg auf FreeBSD. Nach Updates zu suchen fragt nie nach einem Passwort und ändert nie das System. Ein abbildbasiertes System wie Silverblue wird als Ganzes aktualisiert, daher wird der Schalter dort nicht angeboten.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_linux_any_app_in_6a75a1": {
+    "message": "Unter Linux kann jede App in der Liste auf deinem Rechner gebaut werden, statt heruntergeladen. Wähle Build from Source… im Menü einer Karte, oder schalte Build apps from source auf der Seite Updates in Settings ein, um alle zu bauen. Download Instead auf einer Karte schaltet es für diese wieder aus.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "before_a_build_rivet_manager_ee6094": {
+    "message": "Vor einem Build listet Rivet Manager, was es braucht (git, Rust, einen C-Compiler und die Systembibliotheken der App), mit dem Befehl, der Fehlendes installiert. Es zeigt den Fortschritt mit einer Schaltfläche zum Abbrechen, und ein abgebrochener oder fehlgeschlagener Build lässt die installierte Version stehen. Das Kompilierte bleibt für den nächsten Build und kann ein paar Gigabyte brauchen. Die Karte Building in Settings sagt, wie viel, mit einer Schaltfläche, die es entfernt.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_download_stopped_it_s_32d922": {
@@ -7971,10 +8007,6 @@
     "message": "Kanäle",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "building_from_source_8cd56e": {
-    "message": "Aus dem Quellcode bauen",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "for_ai_assistants_4e8953": {
     "message": "Für KI-Assistenten",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9491,6 +9523,10 @@
     "message": "Kombinationen",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "sticky_slow_and_bounce_keys_ce842d": {
+    "message": "Einrasttasten, langsame Tasten und Prelltasten",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_pointer_0b4bb9": {
     "message": "Der Zeiger",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9691,6 +9727,22 @@
     "message": "Sofort ein Bild des Bildschirms oder des Fensters",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "mod_alt_8_d11032": {
+    "message": "Mod+Alt+8",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zoom_on_or_off_365a42": {
+    "message": "<0>Zoom</0> an oder aus",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mod_alt_k_e2f677": {
+    "message": "Mod+Alt+K",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_on_screen_8b642a": {
+    "message": "Die Bildschirmtastatur von Rivet Shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "mod_shift_1eff66": {
     "message": "Mod+Umschalt+/",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9839,6 +9891,10 @@
     "message": "Screenshots; mit Datei werden sie dort gespeichert und sonst nichts",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "zoom_is_a_level_from_a25136": {
+    "message": "<0>Zoom</0>; <1/> ist eine Stufe ab 1",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "show_hotkey_overlay_91c0b5": {
     "message": "show-hotkey-overlay",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9909,6 +9965,26 @@
   },
   "keys_that_begin_a_chord_0dc12e": {
     "message": "Tasten, die eine Kombination beginnen, sind keine eigene Belegung mehr: <0/> nimmt <1/> weg von dem, was es tat.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_hands_that_find_some_7c658a": {
+    "message": "Für Hände, denen manche Tasten schwerfallen. Jede ist aus, bis du sie in der <0>Einstellungsdatei</0> einschaltest, und eine Änderung gilt sofort.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shift_ctrl_alt_or_super_a1e402": {
+    "message": ": Shift, Ctrl, Alt oder Super, allein gedrückt und losgelassen, bleibt für die nächste Taste unten, sodass Ctrl, dann C kopiert. Mehrere können zugleich unten sein. Zweimal drücken, und sie bleibt unten, bis du sie ein drittes Mal drückst. Softcores eigene Belegungen sehen sie auch, also schließt Mod, dann Q ein Fenster.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_key_counts_only_once_126a62": {
+    "message": ": eine Taste zählt erst, wenn sie <0/> Millisekunden (300) gehalten wurde. Lässt du früher los, wird nichts getippt.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_key_pressed_again_within_30a110": {
+    "message": ": eine Taste, die binnen <0/> Millisekunden (300) nach dem Loslassen erneut gedrückt wird, wird ignoriert.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "they_apply_to_real_keyboards_8b612a": {
+    "message": "Sie gelten für echte Tastaturen, nicht für eine Bildschirmtastatur. <0/> zeigt und verbirgt <1>die Bildschirmtastatur von Rivet Shell</1>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "mod_and_the_left_button_2ce949": {
@@ -9993,6 +10069,14 @@
   },
   "scrolling_up_and_down_581514": {
     "message": "Hoch und runter scrollen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zoom_9b3cbe": {
+    "message": "Zoom",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_windows_after_a_login_90cb42": {
+    "message": "Deine Fenster nach der Anmeldung",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "windows_sit_in_columns_on_bce23f": {
@@ -10373,6 +10457,58 @@
   },
   "everything_follows_the_turn_up_5ec4a6": {
     "message": "Alles folgt der Drehung. Hoch und runter gehen von Reihe zu Reihe, links und rechts zwischen Fenstern einer Reihe. Die Breiteneinstellungen einer Spalte (<0/>, <1/>, <2/>) sind die Höhe einer Reihe. Tasten und Aktionsnamen bleiben: <3/> heißt links auf dem Bildschirm.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_magnifier_draws_the_whole_1caa14": {
+    "message": "Die Lupe zeichnet den ganzen Bildschirm größer: Fenster, die Shell und den Zeiger.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turns_it_on_and_off_209545": {
+    "message": "schaltet es ein und aus. Es kommt auf der Stufe zurück, die es zuletzt hatte.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_zoom_in_and_out_03b03a": {
+    "message": "und <0/> zoomen um <1/> (0.5) hinein und hinaus, bis <2/> (8-fach).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "says_what_the_view_follows_201206": {
+    "message": "sagt, wem die Ansicht folgt: <0/> (die Ansicht rückt mit, wenn der Zeiger ihrem Rand naht), <1/> (sie springt zu einem Fenster, wenn es den Fokus bekommt) oder <2/>, die Vorgabe.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "only_what_is_drawn_changes_07fbdf": {
+    "message": "Nur das Gezeichnete ändert sich. Der Zeiger bewegt sich und klickt, wo er es ohne Zoom täte, und überquert den Bildschirm so schnell wie immer. Die Stufe gilt für jede Anzeige, jede mit ihrer eigenen Ansicht. <0/>, <1/>, <2/>, <3/> oder <4/> tut dasselbe aus einem Skript.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_writes_down_which_windows_678057": {
+    "message": "Softcore schreibt auf, welche Fenster offen sind und wo jedes ist: seine App, Anzeige, Arbeitsfläche, Spalte und Tabs, oder wo es schwebt. Das tut es alle drei Minuten und beim Abmelden, in <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_next_time_it_starts_73f3eb": {
+    "message": "Beim nächsten Start sagt <0/>, was geschieht:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_shell_this_is_b094ef": {
+    "message": "In Rivet Shell ist das <0>Reopen windows when you log in</0>, auf der Seite Softcore in Settings.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_apps_start_again_and_5511cd": {
+    "message": "Die Apps starten wieder, und jedes neue Fenster geht zurück auf seine Anzeige, Arbeitsfläche, Spalte und seinen Tab, oder dorthin, wo es schwebte. Das Fenster, das den Fokus hatte, hat ihn wieder. Vollbild wird nicht wiederhergestellt.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_display_that_isn_t_9628fb": {
+    "message": "Eine Anzeige, die nicht verbunden ist, gibt ihre Fenster an eine ab, die es ist.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_window_that_takes_more_2b641b": {
+    "message": "Ein Fenster, das mehr als eine Minute braucht, um sich nach dem Start seiner App zu öffnen, öffnet sich wie jedes neue Fenster.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_window_had_in_e6eecf": {
+    "message": "Was ein Fenster enthielt, bringt die App zurück. Rivet Files öffnet die Ordner seiner Tabs wieder und Rivet Edit seinen Ordner und seine Dateien. Browser und Editoren mit eigener Sitzung tun, wie sie eingestellt sind.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shows_what_is_kept_and_14d5e4": {
+    "message": "zeigt, was behalten wird, und <0/>, <1/> und <2/> schreiben es jetzt, starten die behaltenen Apps oder hören auf, auf Fenster zu warten.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_keys_and_chords_cc4e55": {
@@ -10969,6 +11105,18 @@
   },
   "pointer_bc5de0": {
     "message": "Zeiger",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gestures_545835": {
+    "message": "Gesten",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "session_f7f199": {
+    "message": "Sitzung",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "session_restore_a8833a": {
+    "message": "session_restore",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "one_line_a_display_by_fac6b1": {

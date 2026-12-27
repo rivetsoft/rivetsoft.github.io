@@ -1,9 +1,9 @@
 ---
 title: Other Wayland tools
-description: Which standalone bars, launchers, lockers and other Wayland tools work on Softcore 0.5.0, and the protocols it speaks next to Sway, niri and Hyprland.
+description: Which standalone bars, launchers, lockers and other Wayland tools work on Softcore 0.10.0, and the protocols it speaks next to Sway, niri and Hyprland.
 ---
 
-Rivet Shell is Softcore's own desktop, but Softcore doesn't need it. As of 0.5.0, Softcore speaks the Wayland protocols the usual standalone tools use on Sway, niri and Hyprland, so most bars, launchers, lockers, notification daemons and screenshot and display tools work on it too.
+Rivet Shell is Softcore's own desktop, but Softcore doesn't need it. As of 0.10.0, Softcore speaks the Wayland protocols the usual standalone tools use on Sway, niri and Hyprland, so most bars, launchers, lockers, notification daemons and screenshot and display tools work on it too.
 
 ## How they were checked
 

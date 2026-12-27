@@ -52,6 +52,8 @@ This is the biggest difference between the three, and the one you'll notice in t
 
 **Rivet** goes all in on the wallpaper. Pick one in Rivet Shell's Settings and, with [matugen](https://github.com/InioX/matugen) installed (Rivet Mixtape has it), it runs on the new wallpaper: the panels, the dock, Softcore's borders and every open Rivet app change colors on the spot, with no restart. Qt apps can follow too, through qt6ct. If you'd rather not, there are built-in palettes (Nord, Dracula, Gruvbox, Catppuccin and more) or a plain light or dark style with an accent. Every part comes in three styles: Modern; Retro, with outlines and hard shadows; and Glass, which shows what's behind it, blurred.
 
+*Update, December 26, 2026: there are four styles now. Aged Beige joined Modern, Retro and Glass.*
+
 ![Rivet Shell's Settings on the Appearance page, with a preview of the colors and a choice between the Modern and Retro styles](../../assets/shell/settings-appearance.jpg)
 
 ## Apps, and how alike they are
@@ -63,6 +65,8 @@ This is the biggest difference between the three, and the one you'll notice in t
 **Rivet** has a set of its own, written in Rust with egui, and made to look and work alike: the same colors, fonts, menus, Preferences layout and keyboard shortcuts everywhere. Stable today: [Rivet Files](/files/), [Rivet Edit](/edit/), [Rivet Terminal](/terminal/), [Rivet Notes](/notes/), [Rivet Reader](/reader/), [Rivet Greeter](/greeter/), [Rivet Manager](/manager/) and [rivetctl](/rivetctl/). Alpha: [Rivet FTP](/ftp/), [Rivet Snip](/snip/), [Rivet Vice](/vice/), [Rivet Calendar](/calendar/), [Rivet Color](/color/), [Rivet Long Shot](/longshot/), [Rivet Cinema](/cinema/) and [Rivet Fetch](/fetch/). A few more, like Rivet Mail, Rivet Contacts and Rivet Bookmarks, are built but held back from release.
 
 There are far fewer of them than either of the others has. There's no web browser, office suite or app store of ours (Rivet Mixtape ships Firefox, and an installed one has CachyOS's package installer for the rest), Rivet FTP doesn't speak FTP or FTPS yet, and you'll still use plenty of apps that aren't Rivet's.
+
+*Update, December 26, 2026: Rivet FTP has spoken FTP and FTPS since 0.7.0.*
 
 **You don't have to pick.** Each Rivet app is released on its own and runs on Plasma or GNOME too. There they keep Rivet's look rather than turning into a KDE or GNOME app, and if something like matugen writes your wallpaper's colors, they follow those.
 
@@ -81,6 +85,8 @@ There are far fewer of them than either of the others has. There's no web browse
 **GNOME Settings** is smaller and tidier, and GNOME 51 added auto-rotation, turning the touchpad off when a mouse is plugged in, and a new fingerprint setup ([GNOME 51](https://release.gnome.org/51/)).
 
 **Rivet Shell's Settings** has pages for the wallpaper and colors, panels, dock, widgets, the launcher, notifications, the lock screen, displays, sound, Wi-Fi, Bluetooth, VPN, default apps, online accounts and plugins, and under Softcore, its keys, keyboard layout and touchpad. Changes apply right away. It isn't a full settings app yet: there are no pages for printers, adding users, language and region, date and time, or accessibility. Your distribution's own tools do those.
+
+*Update, December 26, 2026: Rivet Shell 0.14 added Printers and Accessibility pages. The others are still your distribution's job.*
 
 ## Maturity and stability
 

@@ -57,12 +57,15 @@ Under Softcore, Rivet Shell's Settings has a Softcore page with these settings a
 
 | Group | Keys |
 | --- | --- |
-| Windows | `gaps`, `gaps_out`, `border`, `radius`, `retro_outline`, `border_active`, `border_inactive`, `border_active_to`, `border_inactive_to`, `border_angle`, `border_style`, `border_style_inactive`, `inactive_opacity`, `shadows`, `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`, `title_bars`, `title_bar_height`, `title_bar_active`, `title_bar_inactive`, `title_bar_text`, `title_bar_buttons`, `snap`, `xwayland`, `blur`, `blur_strength`, `blur_layers`, `lid_off_when_docked` |
+| Windows | `gaps`, `gaps_out`, `border`, `radius`, `retro_outline`, `border_active`, `border_inactive`, `border_active_to`, `border_inactive_to`, `border_angle`, `border_style`, `border_style_inactive`, `inactive_opacity`, `shadows`, `shadow_size`, `shadow_offset`, `shadow_opacity`, `shadow_color`, `title_bars`, `title_bar_height`, `title_bar_active`, `title_bar_inactive`, `title_bar_text`, `title_bar_buttons`, `snap`, `freeze_background`, `freeze_after`, `xwayland`, `blur`, `blur_strength`, `blur_layers`, `lid_off_when_docked` |
 | Columns | `layout`, `scroll`, `column_widths`, `default_width`, `center_short_columns`, `overview_zoom`, `tab_bar`, `scratchpad_size` |
-| Look | `theme`, `accent`, `follow_desktop_colors`, `background`, `screenshot_dir`, `screenshot_edit` |
+| Look | `theme`, `accent`, `follow_desktop_colors`, `background`, `screenshot_dir`, `screenshot_edit`, `sdr_white` |
 | Motion | `animations`, `animation_speed`, `spring`, `spring_strength`, `border_sweep`, `wobbly`, `open_effect`, `close_effect`, `minimize_effect` |
-| Keyboard | `mod`, `chord_panel`, `chord_vim`, `default_binds`, `xkb_layout`, `xkb_variant`, `xkb_options`, `repeat_delay`, `repeat_rate` |
+| Keyboard | `mod`, `chord_panel`, `chord_vim`, `default_binds`, `xkb_layout`, `xkb_variant`, `xkb_options`, `repeat_delay`, `repeat_rate`, `sticky_keys`, `slow_keys`, `slow_keys_delay`, `bounce_keys`, `bounce_keys_delay` |
 | Pointer | `tap_to_click`, `natural_scroll`, `cursor_theme`, `cursor_size` |
+| Gestures | `gestures`, `gesture_up_down`, `gesture_speed`, `touch_gestures`, `touch_clicks` |
+| Zoom | `zoom_follows`, `zoom_step`, `zoom_max` |
+| Session | `session_restore` |
 
 ## Displays
 

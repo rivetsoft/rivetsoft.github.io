@@ -135,12 +135,12 @@
     "message": "组成部分",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_makes_a_small_linux_a83cb0": {
-    "message": "Rivetsoft 做了一个小巧的 Linux 桌面 Shell，以及管文件、笔记、FTP、编辑和终端的应用。每个应用也都能单独运行。做着好玩，用铆钉拼起来的。",
+  "rivetsoft_makes_a_linux_desktop_5cb65a": {
+    "message": "Rivetsoft 做了一个 Linux 桌面 Shell、一个合成器，以及管文件、笔记、代码、终端、截图、视频等的应用。每个也能单独运行。做着好玩，用铆钉拼起来的。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_shell_and_the_apps_20efda": {
-    "message": "Shell 和各个应用都用 Rust 编写，用 <0>egui</0> 绘制，没有 GTK 或 Qt。它们共用菜单、工具栏、偏好设置和快捷面板（<1/>）。配色、字体和图标跟随桌面。Shell 会对壁纸运行 <2>matugen</2>，应用开着时也会跟着这些颜色变。",
+  "the_shell_and_the_apps_b2d9d0": {
+    "message": "Shell 和各个应用都用 Rust 编写，用 <0>egui</0> 绘制，没有 GTK 或 Qt。它们共用菜单、工具栏、偏好设置和Quick Actions（<1/>）。配色、字体和图标跟随桌面。Shell 会对壁纸运行 <2>matugen</2>，应用开着时也会跟着这些颜色变。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_source_is_rivetsoft_apps_a58673": {
@@ -371,8 +371,8 @@
     "message": "<0>Google 只在 Gmail 上接受应用专用密码。</0>Google 已经不允许其他应用用你的 Google 密码登录，只能用应用专用密码或登录授权。但 Google 的日历和通讯录服务器只接受登录授权：“The CalDAV server refuses to authenticate a request unless it arrives over HTTPS with OAuth 2.0 authentication of a Google Account”，通讯录方面则是“Google does not support any other authentication method”。所以应用专用密码可用于邮件，而 Calendar 需要登录授权。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "microsoft_takes_no_passwords_at_c39196": {
-    "message": "<0>Microsoft 完全不接受密码。</0>Outlook.com、Hotmail 和 Live 自 2024 年 9 月 16 日起不再接受其他应用使用密码登录。所有 Microsoft 账户都通过浏览器登录。",
+  "microsoft_takes_no_passwords_at_6dbebf": {
+    "message": "<0>Microsoft 完全不接受密码。</0>Outlook.com、Hotmail 和 Live 自 {0}起不再接受其他应用使用密码登录。所有 Microsoft 账户都通过浏览器登录。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "yahoo_has_no_documented_contacts_f177d1": {
@@ -811,8 +811,8 @@
     "message": "你桌面的密钥环",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "checked_against_the_providers_pages_188af5": {
-    "message": "已于 2026 年 12 月 15 日对照各服务商的页面核实。",
+  "checked_against_the_providers_pages_b3ba37": {
+    "message": "已于 {0}对照各服务商的页面核实。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "google_app_passwords_2c8c09": {
@@ -1727,8 +1727,8 @@
     "message": "本网站",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_is_three_repositories_on_b141bc": {
-    "message": "Rivet 由 GitHub 上的三个仓库组成：",
+  "rivet_is_four_repositories_on_2aa7f2": {
+    "message": "Rivet 由 GitHub 上的四个仓库组成：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivetsoft_apps_softcore_rivet_shell_1b805f": {
@@ -1741,6 +1741,10 @@
   },
   "rivetsoft_plugins_the_lists_of_054bcf": {
     "message": "<0>rivetsoft/plugins</0>：其他人为应用制作的插件列表，也是你提交自己插件的地方。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_rivet_mixtape_rivet_mixtape_83389e": {
+    "message": "<0>rivetsoft/rivet-mixtape</0>：Rivet Mixtape，可启动的 ISO，也能安装桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "read_the_rivet_ethos_first_f4e892": {
@@ -5647,8 +5651,8 @@
     "message": "<0>提示账户已锁定。</0>密码错太多次后，系统会把账户锁一段时间，登录界面会显示要锁多久。等它过去，或者以别人的身份登录并运行 <1/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_dark_screen_instead_of_f45c5b": {
-    "message": "<0>显示黑屏而不是你的壁纸。</0>还没有人留下壁纸。在 Rivet Shell 里换一下壁纸，或者运行 <1/>。如果 <2/> 不存在，先运行 <3/>。",
+  "dusk_or_a_plain_screen_86096a": {
+    "message": "<0>显示 Dusk 或一块素屏，而不是你的壁纸。</0>登录画面还没拿到你的壁纸。在拿到之前，如果装了 Rivet 的壁纸（rivet-wallpapers 软件包）就显示 Dusk，否则显示一块素屏。在 Rivet Shell 里换壁纸，或者运行 <1/>。如果 <2/> 不存在，先运行 <3/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_doesn_t_remember_the_f96846": {
@@ -6219,6 +6223,14 @@
     "message": "托盘",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "system_updates_d7c576": {
+    "message": "系统更新",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "building_from_source_8cd56e": {
+    "message": "从源码构建",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "from_a_terminal_3ad870": {
     "message": "在终端里",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -6235,8 +6247,8 @@
     "message": "它以前叫 Rivet Welcome。Rivet Welcome 会自己更新成 Rivet Manager，并保留设置、你固定的版本和托盘图标，<0/> 也仍然能启动它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_rivet_app_has_a_b75069": {
-    "message": "每个 Rivet 应用都有一张卡片：装了什么版本、出了什么版本，以及 Install、Update、Open 或 Remove。卡片分为 Desktop、Updates、Installed、Get more apps 和 Coming soon 几组；Desktop 组把 Rivet Shell 和 Softcore 放在最上面。卡片上的标记按发布显示 Stable 或 Alpha。",
+  "every_rivet_app_has_a_a76ec8": {
+    "message": "每个 Rivet 应用都有一张卡片：装了什么版本、出了什么版本，以及 Install、Update、Open 或 Remove。卡片分为 Desktop、Installed、Get more apps 和 Coming soon 几组，下面是 Utilities（Rivet Icons、Rivet Cursors 和 Rivet Fetch）。Desktop 组把 Rivet Shell 和 Softcore 放在最上面。卡片上的标记按发布显示 Stable 或 Alpha。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_puts_the_program_in_8015c7": {
@@ -6277,6 +6289,14 @@
   },
   "online_accounts_in_settings_lists_21c65d": {
     "message": "Settings 里的 <0>Online Accounts</0> 列出所有 Rivet 应用共用的 Google、Microsoft 和其他账户，带 Add Account、Reconnect 和 Remove。见<1>连接你的账户</1>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_lists_the_plugins_for_a9f3f5": {
+    "message": "<0>Plugins</0> 列出 Rivet Notes、Rivet Edit 和 Rivet Files 的插件：你已经有的，以及插件列表里的，带有 Install、Update、Remove 和各自的开关。一次安装会覆盖插件所加入的每个应用，每个插件都保持关闭，直到你打开它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "system_shows_on_rivet_mixtape_918730": {
+    "message": "<0>System</0> 会出现在 Rivet Mixtape 上，以及你打开系统更新的任何地方。参见系统更新。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "versions_in_settings_decides_what_278848": {
@@ -6333,6 +6353,22 @@
   },
   "it_works_in_rivet_shell_b139af": {
     "message": "它在 Rivet Shell 的面板上能用，在任何支持 StatusNotifierItem 的托盘里也能用，比如 KDE 和 waybar 的托盘。在 Settings 里你可以关掉它、关掉通知，以及选择多久检查一次：每 3、6 或 12 小时、每天，或者只在登录时。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_rivet_mixtape_rivet_manager_b8d9d6": {
+    "message": "在 Rivet Mixtape 上，Rivet Manager 也是系统的更新工具。它的 System 视图列出会改什么、要下载多少，一次 Update Now 就覆盖 CachyOS、Arch 和 Rivet 的软件包以及你的 Flatpak 应用。如果随后要重启，它会事先说明，之后列出还没合并的设置文件。托盘会在系统更新就绪时显示，通知里有一个 Update 按钮。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_other_systems_this_is_5ecdc4": {
+    "message": "在其他系统上，这项是关着的。Settings 的 Updates 页会写出你已经在用的更新工具，比如 GNOME Software 或 Discover，并有一个打开它的按钮。打开 Update the system from Rivet Manager 会改用 Rivet Manager 自己的更新，通过 PackageKit，在 FreeBSD 上则是 pkg。查找更新从不会要密码，也从不会改动系统。像 Silverblue 这样基于镜像的系统是整机更新的，所以那里不提供这个开关。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_linux_any_app_in_6a75a1": {
+    "message": "在 Linux 上，列表里的任何应用都可以在你的电脑上编译，而不用下载。在卡片菜单里选 Build from Source…，或者在 Settings 的 Updates 页打开 Build apps from source，把它们全部编译。卡片上的 Download Instead 会把那一个改回去。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "before_a_build_rivet_manager_ee6094": {
+    "message": "编译之前，Rivet Manager 会列出需要什么（git、Rust、C 编译器和该应用的系统库），以及安装所缺内容的命令。它会显示编译进度，并有一个取消按钮；取消或失败的编译会留下已安装的版本。编译结果会留给下一次，可能占几个 GB。Settings 里的 Building 卡片会说出占了多少，并有一个删除按钮。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_download_stopped_it_s_32d922": {
@@ -7971,10 +8007,6 @@
     "message": "通道",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "building_from_source_8cd56e": {
-    "message": "从源码构建",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "for_ai_assistants_4e8953": {
     "message": "给 AI 助手用",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9491,6 +9523,10 @@
     "message": "按键序列",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "sticky_slow_and_bounce_keys_ce842d": {
+    "message": "粘滞键、慢速键和筛选键",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_pointer_0b4bb9": {
     "message": "指针",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9691,6 +9727,22 @@
     "message": "立即截下整个显示器或这个窗口",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "mod_alt_8_d11032": {
+    "message": "Mod+Alt+8",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zoom_on_or_off_365a42": {
+    "message": "<0>Zoom</0> 开或关",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mod_alt_k_e2f677": {
+    "message": "Mod+Alt+K",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_on_screen_8b642a": {
+    "message": "Rivet Shell 的屏幕键盘",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "mod_shift_1eff66": {
     "message": "Mod+Shift+/",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9839,6 +9891,10 @@
     "message": "截图；指定了文件时，只保存到那里，别的什么都不做",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "zoom_is_a_level_from_a25136": {
+    "message": "<0>Zoom</0>；<1/> 是从 1 起的倍数",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "show_hotkey_overlay_91c0b5": {
     "message": "show-hotkey-overlay",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9909,6 +9965,26 @@
   },
   "keys_that_begin_a_chord_0dc12e": {
     "message": "作为序列开头的按键不再单独作为一个绑定：<0/> 会让 <1/> 不再做它原来的事。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_hands_that_find_some_7c658a": {
+    "message": "给觉得有些键难按的手。每一项都是关着的，直到你在<0>设置文件</0>里打开，改动马上生效。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shift_ctrl_alt_or_super_a1e402": {
+    "message": ": Shift、Ctrl、Alt 或 Super 单独按下再松开，会为下一个键保持按下，所以先 Ctrl 再 C 就是复制。可以同时按住几个。按两次就一直按着，直到按第三次。Softcore 自己的快捷键也能看见它们，所以先 Mod 再 Q 会关闭窗口。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_key_counts_only_once_126a62": {
+    "message": ": 一个键要按住 <0/> 毫秒（300）才算数。更早松开就什么也不输入。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_key_pressed_again_within_30a110": {
+    "message": ": 松开后 <0/> 毫秒（300）内再次按下的键会被忽略。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "they_apply_to_real_keyboards_8b612a": {
+    "message": "它们作用于真正的键盘，不作用于屏幕键盘。<0/> 会显示或隐藏<1>Rivet Shell 的屏幕键盘</1>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "mod_and_the_left_button_2ce949": {
@@ -9993,6 +10069,14 @@
   },
   "scrolling_up_and_down_581514": {
     "message": "上下滚动",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zoom_9b3cbe": {
+    "message": "Zoom",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_windows_after_a_login_90cb42": {
+    "message": "登录之后的窗口",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "windows_sit_in_columns_on_bce23f": {
@@ -10373,6 +10457,58 @@
   },
   "everything_follows_the_turn_up_5ec4a6": {
     "message": "一切都跟着转过来。上下键在行与行之间移动，左右键在同一行的窗口之间移动。列宽的设置（<0/>、<1/>、<2/>）变成了行高。按键和动作名称保持不变：<3/> 指的仍是屏幕上的左边。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_magnifier_draws_the_whole_1caa14": {
+    "message": "放大镜把整个屏幕画得更大：窗口、Shell 和光标。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turns_it_on_and_off_209545": {
+    "message": "打开或关闭它。回来时还是上次的倍数。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_zoom_in_and_out_03b03a": {
+    "message": "和 <0/> 按 <1/>（0.5）放大或缩小，最高到 <2/>（8 倍）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "says_what_the_view_follows_201206": {
+    "message": "说明画面跟着什么：<0/>（指针靠近边缘时画面跟着移），<1/>（窗口获得焦点时跳过去），或默认的 <2/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "only_what_is_drawn_changes_07fbdf": {
+    "message": "变的只是画出来的东西。指针仍在未放大时的位置移动和点击，所以穿过屏幕还是一样快。倍数对每块显示器都生效，每块有自己的画面。<0/>、<1/>、<2/>、<3/> 或 <4/> 从脚本里做同样的事。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_writes_down_which_windows_678057": {
+    "message": "Softcore 会记下哪些窗口开着、每个在哪里：它的应用、显示器、工作区、列和标签页，或者浮动的位置。每三分钟写一次，注销时也写，写在 <0/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_next_time_it_starts_73f3eb": {
+    "message": "下次启动时，<0/> 说明会发生什么：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_shell_this_is_b094ef": {
+    "message": "在 Rivet Shell 里，这是 Settings 的 Softcore 页上的<0>Reopen windows when you log in</0>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_apps_start_again_and_5511cd": {
+    "message": "应用会再次启动，每个新窗口回到原来的显示器、工作区、列和标签页，或者它浮动的位置。原来有焦点的窗口会再次获得焦点。全屏不会恢复。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_display_that_isn_t_9628fb": {
+    "message": "没接上的显示器，会把窗口交给一块接上的。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_window_that_takes_more_2b641b": {
+    "message": "应用启动后超过一分钟才打开的窗口，会像任何新窗口一样打开。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_window_had_in_e6eecf": {
+    "message": "窗口里有什么，由应用自己带回来。Rivet Files 会重新打开标签页里的文件夹，Rivet Edit 会重新打开它的文件夹和文件。自带会话的浏览器和编辑器按它们自己的设置来。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shows_what_is_kept_and_14d5e4": {
+    "message": "显示保留了什么，<0/>、<1/> 和 <2/> 会立刻写入、启动保留的应用，或停止等待窗口。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_keys_and_chords_cc4e55": {
@@ -10969,6 +11105,18 @@
   },
   "pointer_bc5de0": {
     "message": "指针",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gestures_545835": {
+    "message": "手势",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "session_f7f199": {
+    "message": "会话",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "session_restore_a8833a": {
+    "message": "session_restore",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "one_line_a_display_by_fac6b1": {

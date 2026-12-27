@@ -75,7 +75,11 @@ It isn't a contest, and every fact about Obsidian and Logseq comes from their ow
 
 Under the hood it's Rust and egui, with no Electron and no web page inside, and it wears your desktop's colors like the other Rivet apps.
 
-What it doesn't have yet: no phone app, no Windows or macOS, and no plugins of its own beyond the built-in modules. The search box finds titles, folders, tags and each note's first line, not every word inside your notes yet. There's no canvas, no flashcards and no PDF notes. And it has far fewer people using it than either of the others.
+What it doesn't have yet: no phone app, no Windows or macOS, and no plugins of its own beyond the built-in modules.
+
+*Update, December 26, 2026: Rivet Notes has had plugins since 0.9.0.*
+
+The search box finds titles, folders, tags and each note's first line, not every word inside your notes yet. There's no canvas, no flashcards and no PDF notes. And it has far fewer people using it than either of the others.
 
 ![The Todos page in Rivet Notes as a board, with To do, In progress and Done columns of cards](../../assets/screenshots/notes-todos-board-wide.png)
 

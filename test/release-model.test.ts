@@ -176,7 +176,7 @@ describe("assets", () => {
     assert.equal(appImage?.checksumUrl, "https://example.test/app.sha256");
     assert.equal(assetByKind(files, "flatpak")?.checksumUrl, undefined);
     assert.equal(files.assets.some((asset) => asset.name.endsWith(".sha256")), false);
-    assert.equal(files.dateLabel, "15 November 2026");
+    assert.equal(files.dateLabel, "November 15, 2026");
   });
 });
 

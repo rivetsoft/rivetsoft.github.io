@@ -11,7 +11,7 @@ It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Ma
 
 ## The apps
 
-Every Rivet app has a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Updates, Installed, Get more apps and Coming soon; Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.
+Every Rivet app has a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.
 
 - **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password, except when it adds Softcore to the login screen.
 - **Update All** installs every update in turn.
@@ -31,6 +31,8 @@ An app installed by Flatpak, Rivet's pacman repository, a distribution package o
 - **Burrow Bubble** pairs this computer with your own [Burrow Bubble](/docs/burrow-bubble/) server, and shows each installed app that syncs with its switches, its last sync and what AI may read.
 - **Settings** has pages for Updates, Appearance, Where apps go, Online Accounts, AI Tools (what AI assistants may do with the Rivet apps), Keyboard and About. Ctrl+, opens it, and F1 opens its Keyboard page, where any key can be changed.
 - **Online Accounts** in Settings lists the Google, Microsoft and other accounts every Rivet app shares, with Add Account, Reconnect and Remove. See [Connect your accounts](/docs/accounts/).
+- **Plugins** lists the plugins for Rivet Notes, Rivet Edit and Rivet Files: the ones you have and the ones in the plugin list, with Install, Update, Remove and each one's switch. One install reaches every app a plugin adds to, and each stays off until you turn it on.
+- **System** shows on Rivet Mixtape, and anywhere you turn system updates on. See System updates.
 
 ## Which versions
 
@@ -60,6 +62,18 @@ One app is worked on by one Rivet Manager at a time, so the window, the tray and
 The tray icon starts when you sign in. It looks for new versions then and every few hours, shows a dot when there are some, and sends a notification once. Click it to open the window. Its menu has Open Rivet Manager, Check for Updates, Install the Update (or Install N Updates) and Quit.
 
 It works in Rivet Shell's panel and in any tray that speaks StatusNotifierItem, such as KDE's and waybar's. In Settings you can turn it off, turn off the notification, and choose how often it looks: every 3, 6 or 12 hours, every day, or only when you sign in.
+
+## System updates
+
+On Rivet Mixtape, Rivet Manager is the system's updater too. Its System view lists what would change and how much it downloads, and one Update Now covers the CachyOS, Arch and Rivet packages and your Flatpak apps. It says beforehand when a restart will follow, and afterwards lists any settings files left to merge. The tray shows when system updates are ready, and its notification has an Update button.
+
+On other systems this is off. Settings' Updates page names the updater you already have, such as GNOME Software or Discover, with a button that opens it. Turning on Update the system from Rivet Manager switches to Rivet Manager's own updater, through PackageKit, or pkg on FreeBSD. Looking for updates never asks for a password and never changes the system. An image-based system such as Silverblue updates as a whole, so the switch isn't offered there.
+
+## Building from source
+
+On Linux, any app in the list can be built on your computer instead of downloaded. Choose Build from Source… in a card's menu, or turn on Build apps from source on Settings' Updates page to build them all. A card's Download Instead turns it back off for that one.
+
+Before a build, Rivet Manager lists what it needs (git, Rust, a C compiler and the app's system libraries) with the command that installs anything missing. It shows the build's progress with a button to cancel, and a canceled or failed build leaves the installed version in place. What was compiled is kept for the next build and can take a few gigabytes. The Building card in Settings says how much, with a button that removes it.
 
 ## When something goes wrong
 
