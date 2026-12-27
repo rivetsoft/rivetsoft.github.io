@@ -1,8 +1,9 @@
 name: Checks
 
-# What every pull request to main must pass before it merges: the build, the tests, the link check
-# and the visual check, the same commands run by hand (see package.json). Deploying stays in
-# deploy.yml, which runs on main only.
+# What every pull request to main must pass before it merges: the build, the tests, the words
+# check and the link check, the same commands run by hand (see package.json). The browser checks
+# (visual, layout, accessibility, contrast, language, BSD) are full-checks.yml, which runs daily on
+# main, by hand, and on a pull request labeled full-checks. Deploying stays in deploy.yml.
 on:
   pull_request:
     branches: [main]
@@ -47,40 +48,3 @@ jobs:
         run: npm run copy:check
       - name: Link check
         run: node scripts/check-links.mjs
-      - name: Cache Playwright's Chromium
-        id: playwright-cache
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
-      - name: Install Chromium
-        if: steps.playwright-cache.outputs.cache-hit != 'true'
-        run: npx playwright install --with-deps chromium
-      - name: Install Chromium's system libraries
-        if: steps.playwright-cache.outputs.cache-hit == 'true'
-        run: npx playwright install-deps chromium
-      - name: Visual check
-        run: npm run test:visual
-      # The first visit's language: a browser that prefers one of ours lands on it once.
-      - name: Language check
-        run: npm run test:language
-      # A visitor on FreeBSD gets the FreeBSD downloads, and everyone else the pages as built.
-      - name: BSD check
-        run: npm run test:bsd
-      - name: Contrast check
-        run: npm run test:contrast
-      # Every page under the Apps and Desktop menus at a phone's width and a desktop's: no page wider
-      # than the window, no sections run together, no text at the window's edge.
-      - name: Layout check
-        run: npm run test:layout
-      # One page of each template with axe-core, the menus by keyboard and the reading settings.
-      - name: Accessibility check
-        run: npm run test:a11y
-      # The new shots and the diffs, with changed pixels in red, to see what moved.
-      - name: Upload visual differences
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: visual-differences
-          path: test/visual/out/
-          if-no-files-found: ignore

@@ -1,0 +1,122 @@
+name: Full checks
+
+# The browser checks, which take most of CI's time: visual, language, BSD, contrast, layout and
+# accessibility, the same commands run by hand (see package.json). Pull requests get only the fast
+# checks in checks.yml; these run once a day on main, from the Actions tab, and on a pull request
+# labeled full-checks (again on each push while the label stays). A daily run that fails opens an
+# issue, or comments on the one still open, and the next daily run that passes closes it.
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, labeled]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: full-checks-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  full:
+    if: >-
+      github.event_name != 'pull_request' ||
+      (contains(github.event.pull_request.labels.*.name, 'full-checks') &&
+       (github.event.action != 'labeled' || github.event.label.name == 'full-checks'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install
+        run: npm ci
+      # The screenshots' AVIF and WebP copies take minutes to make; reuse the ones deploy.yml keeps.
+      - name: Cache optimized images
+        uses: actions/cache/restore@v4
+        with:
+          path: node_modules/.astro
+          key: astro-images-${{ hashFiles('src/assets/**', 'package-lock.json') }}
+          restore-keys: astro-images-
+      - name: Build
+        run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Cache Playwright's Chromium
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - name: Install Chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: npx playwright install --with-deps chromium
+      - name: Install Chromium's system libraries
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: npx playwright install-deps chromium
+      - name: Visual check
+        run: npm run test:visual
+      # The first visit's language: a browser that prefers one of ours lands on it once.
+      - name: Language check
+        if: ${{ !cancelled() }}
+        run: npm run test:language
+      # A visitor on FreeBSD gets the FreeBSD downloads, and everyone else the pages as built.
+      - name: BSD check
+        if: ${{ !cancelled() }}
+        run: npm run test:bsd
+      - name: Contrast check
+        if: ${{ !cancelled() }}
+        run: npm run test:contrast
+      # Every page under the Apps and Desktop menus at a phone's width and a desktop's: no page wider
+      # than the window, no sections run together, no text at the window's edge.
+      - name: Layout check
+        if: ${{ !cancelled() }}
+        run: npm run test:layout
+      # One page of each template with axe-core, the menus by keyboard and the reading settings.
+      - name: Accessibility check
+        if: ${{ !cancelled() }}
+        run: npm run test:a11y
+      # The new shots and the diffs, with changed pixels in red, to see what moved.
+      - name: Upload visual differences
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-differences
+          path: test/visual/out/
+          if-no-files-found: ignore
+
+  # The daily run's result where people see it: one open issue while main fails these checks.
+  report:
+    needs: full
+    if: ${{ always() && github.event_name == 'schedule' && needs.full.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      RESULT: ${{ needs.full.result }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      TITLE: Daily full checks fail on main
+    steps:
+      - name: Open, update or close the issue
+        run: |
+          open=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq "map(select(.title == env.TITLE)) | .[0].number // empty")
+          if [ "$RESULT" = success ]; then
+            if [ -n "$open" ]; then
+              gh issue close "$open" --comment "Passing again: $RUN_URL"
+            fi
+          elif [ -n "$open" ]; then
+            gh issue comment "$open" --body "Still failing on $(date -u +%F): $RUN_URL"
+          else
+            gh issue create --title "$TITLE" --body "The visual, layout, accessibility, contrast, language or BSD check failed on main: $RUN_URL
+
+          The run's log names the check, and its visual-differences artifact holds the new shots and their diffs. The next daily run that passes closes this issue."
+          fi
