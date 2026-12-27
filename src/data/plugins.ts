@@ -1,7 +1,10 @@
 import { pageApps, programFor, repoUrl } from "./apps";
 import fallback from "./plugins.index.json";
 import saved from "./plugins.official.json";
-import { readPluginConf, selectMarket, withAppPages, type PluginEntry } from "./plugin-model";
+import type { ImageMetadata } from "astro";
+import diskCover from "../assets/plugins/disk.png";
+import startMenuCover from "../assets/plugins/start-menu.png";
+import { COVER, coverOk, readPluginConf, selectMarket, withAppPages, type PluginEntry } from "./plugin-model";
 
 /** The marketplace index: every listing of the apps' list and Rivet Shell's, with the apps each is for. */
 const INDEX = "https://raw.githubusercontent.com/rivetsoft/plugins/main/index.json";
@@ -88,6 +91,32 @@ const listedPlugins: PluginEntry[] = await (async () => {
     return selectMarket(fallback);
   }
 })();
+
+/**
+ * Each listing's cover, read when the site is built. One that can't be read, or isn't a 1280×720
+ * PNG or WebP of at most 1 MiB (rivetsoft/plugins checks the same), is left out, and its card goes
+ * without, so the site still builds when a cover's host is down.
+ */
+async function readCover(address: string): Promise<boolean> {
+  try {
+    const response = await fetch(address, { signal: AbortSignal.timeout(20_000) });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    if (Number(response.headers.get("content-length") ?? 0) > COVER.maxBytes) throw new Error("too big");
+    if (!coverOk(new Uint8Array(await response.arrayBuffer()))) throw new Error("not a 1280×720 PNG or WebP of at most 1 MiB");
+    return true;
+  } catch (error) {
+    console.warn(`[plugins] no cover from ${address} (${error instanceof Error ? error.message : String(error)})`);
+    return false;
+  }
+}
+await Promise.all(
+  listedPlugins.map(async (plugin) => {
+    if (plugin.cover && !(await readCover(plugin.cover))) delete plugin.cover;
+  }),
+);
+
+/** The covers of the plugins that come with Rivet Shell, drawn with rivetsoft/plugins' template (scripts/covers.mjs). */
+export const bundledCovers: Record<string, ImageMetadata> = { disk: diskCover, "start-menu": startMenuCover };
 
 const forShell = (plugin: PluginEntry) => plugin.apps.includes("shell");
 const listedOfficial = new Set(listedPlugins.filter((plugin) => plugin.official && forShell(plugin)).map((plugin) => plugin.id));

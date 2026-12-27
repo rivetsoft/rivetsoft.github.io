@@ -30,7 +30,6 @@ Softcore is early. This page is the honest list.
 
 - Sharing more than one thing in one request, and remembering a choice.
 - Handing the GPU's own buffers to PipeWire. Frames are copied through memory.
-- Presentation timing.
 - Blur that follows a surface's round corners or its see-through parts. It fills the rectangle.
 - Animations for floating windows. They jump, as a floating window going to full screen does.
 - Regular expressions in rules, and a rule for keeping a window out of screen sharing.

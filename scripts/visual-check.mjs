@@ -48,7 +48,9 @@ async function open(width, theme, path) {
 // Each shot: the whole home page, settled. Lazy pictures are loaded by scrolling through, the
 // sections that fade in are shown, and the sticky header is pinned to the top so it is drawn once.
 // Versions and dates come from GitHub at build time, and the recolor slideshow's frame depends
-// on when its pictures finish loading, so both are covered.
+// on when its pictures finish loading, so both are covered. The Marketplace card's covers are
+// pictures fetched when the site is built, so they are covered too: a new cover must not fail
+// this check.
 for (const width of [1440, 390]) {
   for (const theme of ["light", "dark"]) {
     const name = `home-${width}-${theme}`;
@@ -75,13 +77,12 @@ for (const width of [1440, 390]) {
       window.scrollTo(0, 0);
     });
     await page.waitForTimeout(300);
-    const full = await page.screenshot({ fullPage: true, animations: "disabled", caret: "hide", mask: [page.locator(".card-version, .welcome-version, .release-meta, .recolor-slides")], maskColor: "#888888" });
+    const full = await page.screenshot({ fullPage: true, animations: "disabled", caret: "hide", mask: [page.locator(".card-version, .welcome-version, .release-meta, .recolor-slides, .callout-covers")], maskColor: "#888888" });
     const shot = await shrink(page, full);
     await context.close();
     await match(name, shot);
   }
 }
-
 // The end of a docs page, scrolled to the bottom of the window. The docs have no site footer, and
 // from 50rem the sidebars are Starlight's own fixed columns, so each one runs to the foot of the
 // window. Privacy is a page with every column: the sidebar, the page's contents and the previous

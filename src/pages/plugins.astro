@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import PluginCover from "../components/PluginCover.astro";
 import { PERMISSIONS } from "../data/plugin-model";
 import { appPageFor, isBundled, marketAppName, marketApps, officialPlugins, pluginsGuidePath, sharedPlugins } from "../data/plugins";
 import { url } from "../paths";
@@ -15,6 +16,7 @@ const shown = thirdParty.filter((plugin) => plugins.some((entry) => entry.id ===
 const filterApps = marketApps.filter((app) => app.id === "shell" || plugins.some((plugin) => plugin.apps.includes(app.id)) || ["notes", "edit", "files"].includes(app.id));
 const description = "Plugins for Rivet Shell, Rivet Notes, Rivet Edit and Rivet Files: Rivetsoft's official ones, and the ones other people have shared.";
 const forApps = (apps: string[]) => apps.map((app) => marketAppName(app)).join(", ");
+const andList = (names: string[]) => (names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`);
 ---
 
 <Base
@@ -63,6 +65,7 @@ const forApps = (apps: string[]) => apps.map((app) => marketAppName(app)).join("
           data-apps={plugin.apps.join(" ")}
           data-words={[plugin.name, plugin.description, plugin.author, forApps(plugin.apps), ...plugin.permissions.map((p) => PERMISSIONS[p]?.label ?? "")].join(" ").toLowerCase()}
         >
+          <PluginCover plugin={plugin} alt={plugin.official ? `${plugin.name} at work in ${andList(plugin.apps.map((app) => marketAppName(app)!))}` : `${plugin.name}'s cover`} sizes="(min-width: 800px) 32rem, 92vw" class="plugin-cover" />
           <div class="plugin-head">
             <h2 class="plugin-name">{plugin.name}</h2>
             <span class={`badge ${plugin.official ? "badge-released" : "badge-unreleased"}`}>
