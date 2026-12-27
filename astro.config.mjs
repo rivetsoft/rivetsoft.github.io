@@ -177,6 +177,14 @@ export default defineConfig({
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },
         {
+          label: "Plugins",
+          items: [
+            { label: "Overview", link: "/docs/plugins/" },
+            { label: "How plugins stay safe", link: "/docs/plugins/safety/" },
+            { label: "Share a plugin", link: "/docs/plugins/sharing/" },
+          ],
+        },
+        {
           label: "Burrow Bubble",
           items: [
             { label: "Overview", link: "/docs/burrow-bubble/" },

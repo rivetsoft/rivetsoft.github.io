@@ -1,8 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
 import PluginCover from "../components/PluginCover.astro";
+import MarketMore from "../components/MarketMore.astro";
 import { PERMISSIONS } from "../data/plugin-model";
-import { appPageFor, isBundled, marketAppName, marketApps, officialPlugins, pluginsGuidePath, sharedPlugins } from "../data/plugins";
+import { appPageFor, isBundled, marketAppName, marketApps, officialPlugins, sharedPlugins } from "../data/plugins";
 import { url } from "../paths";
 import { breadcrumb, siteRoot } from "../seo";
 
@@ -122,31 +123,7 @@ const andList = (names: string[]) => (names.length < 2 ? names.join("") : `${nam
     No one has shared a plugin yet. Yours can be the first.
   </p>
 
-  <h2>What the badges mean</h2>
-  <p>
-    A plugin for the apps says what it may see and change, and the app runs it in a sandbox that holds it to that:
-    <strong>Reads</strong> and <strong>Changes</strong> are about the file or note you have open, and
-    <strong>Network</strong> means it uses the internet (fully enforced where bubblewrap is installed). A Rivet Shell
-    plugin's badges say what it asks the shell for; the shell doesn't sandbox it. A plugin with no badge asked for
-    nothing. You see the same badges in the app before you install one.
-  </p>
-
-  <h2>Share a plugin</h2>
-  <p>
-    A plugin is a folder with a <code>plugin.conf</code> and a program in any language. To list yours here and
-    in the apps' Get Plugins, open a pull request on
-    <a href="https://github.com/rivetsoft/plugins">rivetsoft/plugins</a> that adds it to
-    <code>shell/registry.json</code> for Rivet Shell, or <code>apps/registry.json</code> for the apps, with each
-    release pinned: its version, download and SHA-256. An update is another pull request that adds the new release
-    at the top. Rivetsoft reviews and approves every listing and every update, and a plugin needs an open-source
-    license to be listed. The <a href={`${url(pluginsGuidePath)}#sharing-a-plugin`}>plugin guide</a> has what a
-    Rivet Shell listing needs, and how to write a plugin.
-  </p>
-  <p>
-    When a version turns out to be bad, it goes on the revoked list: the apps and Rivet Shell turn it off and stop
-    offering it. Third-party plugins are still made by other people, and a Rivet Shell plugin can do anything you
-    can on your computer, so read its source and turn on only the ones you trust.
-  </p>
+  <MarketMore />
   </div>
 </Base>
 

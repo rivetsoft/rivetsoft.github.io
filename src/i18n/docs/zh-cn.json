@@ -75,6 +75,14 @@
     "message": "保持更新",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "how_plugins_stay_safe_f4fedd": {
+    "message": "插件如何保持安全",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_a_plugin_bac69a": {
+    "message": "分享插件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "setting_it_up_eea450": {
     "message": "设置方法",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -7205,6 +7213,310 @@
   },
   "longer_notes_are_in_docs_f341de": {
     "message": "更详细的说明在 <0>docs/rivet-notes.md</0> 里。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_rivetsoft_110120": {
+    "message": "插件 | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_plugins_add_to_rivet_5135d8": {
+    "message": "插件能为 Rivet Shell、Rivet Notes、Rivet Edit 和 Rivet Files 加些什么，怎么获取，以及从哪里开始写一个。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "getting_one_e7930b": {
+    "message": "获取插件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "writing_one_6f9c4d": {
+    "message": "编写插件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_adds_to_an_4cb59a": {
+    "message": "插件为应用添加功能，而不改动应用本身。Rivet Shell 的插件往面板上放项目，往启动器里加条目。应用的插件为 Rivet Notes 的 Peek 添加卡片和笔记模板，为快速操作添加命令，为 Rivet Edit 添加格式化工具，为 Rivet Files 的右键菜单添加操作。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_plugin_is_its_own_36401d": {
+    "message": "每个插件都是独立的程序，可以用任何语言编写，所以一个插件崩溃或卡住，不会把应用一起拖垮。插件在你开启之前什么都不做。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_marketplace_lists_them_all_f5d79e": {
+    "message": "<0>Marketplace</0> 列出了全部插件：Rivetsoft 的官方插件，以及其他人分享的插件。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_an_app_on_the_307164": {
+    "message": "<0>在应用里：</0>在偏好设置的插件页面选择 Get Plugins。在这里安装的插件会出现在它所扩展的每个应用里。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_shell_on_settings_19c720": {
+    "message": "<0>在 Rivet Shell 里：</0>在 Settings 的 Plugins 页面选择 Get Plugins。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_manager_its_plugins_157706": {
+    "message": "<0>在 Rivet Manager 里：</0>它的插件视图列出你已有的和可以安装的插件。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_a_terminal_for_the_6ebffb": {
+    "message": "<0>在终端里：</0>应用用 <1/>，Rivet Shell 用 <2/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_plugin_shows_what_it_cab7a2": {
+    "message": "每个插件在你安装之前都会说明它能看到和修改什么。<0>插件如何保持安全</0>解释了这些徽章。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_is_a_folder_a3e065": {
+    "message": "插件是一个文件夹，里面有一个 <0/>，通常还有一个程序。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_rivet_shell_the_program_0d23ef": {
+    "message": "<0>对于 Rivet Shell</0>，程序输出面板项目及其菜单要显示的内容，每次一行 JSON。<1>插件和钩子</1>是完整的指南。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_the_apps_the_program_66695f": {
+    "message": "<0>对于应用</0>，程序用 JSON-RPC 回答应用的请求，每行一条消息。有些插件根本不需要程序：笔记模板就是一个 Markdown 文件，格式化工具可以直接运行你已有的工具，比如 <1/>。<2>插件设计</2>列出了每个键和每个请求，<3>扩展 API</3>列出了较新的那些。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_start_copy_one_that_71bfc5": {
+    "message": "刚开始，可以复制一个应用自带的插件：Rivet Notes 的 Readability（<0/>，用 Python 写的），或 Rivet Edit 的 Formatters（<1/>，没有程序）。把副本换个名字放进 <2/>，然后在应用偏好设置的插件页面里开启它。你的程序写到标准错误的内容，会显示在你启动应用的那个终端里。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "when_it_s_ready_share_fa49ec": {
+    "message": "做好之后，<0>分享它</0>，让它出现在 Marketplace 和 Get Plugins 里。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_how_plugins_stay_safe_58cbf7": {
+    "message": "下一页 <0/> <1>插件如何保持安全</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_plugins_stay_safe_rivetsoft_cb0a15": {
+    "message": "插件如何保持安全 | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_plugin_s_badges_7f2eba": {
+    "message": "插件徽章的含义、应用运行插件所用的沙盒，以及上架插件如何审核和撤销。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_badges_6e83f6": {
+    "message": "徽章",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_sandbox_in_the_apps_ad128d": {
+    "message": "应用中的沙盒",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_plugins_95f638": {
+    "message": "Rivet Shell 插件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_list_35fa46": {
+    "message": "插件列表",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_says_what_it_984c44": {
+    "message": "插件会声明它能看到和修改什么，你在安装前就能在 <0>Marketplace</0> 和 Get Plugins 的徽章上看到。没有徽章的插件什么都没要。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "badge_6d12c8": {
+    "message": "徽章",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_it_means_57e2a7": {
+    "message": "含义",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_1c6674": {
+    "message": "读取",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_the_file_or_note_f9aa39": {
+    "message": "读取你打开的文件或笔记",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_8aa57d": {
+    "message": "修改",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_the_file_or_note_a9aeea": {
+    "message": "修改你打开的文件或笔记",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "uses_the_internet_742453": {
+    "message": "使用互联网",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_which_apps_are_installed_d9de31": {
+    "message": "查看安装了哪些应用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_apps_f23bdf": {
+    "message": "打开应用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_apps_files_and_folders_76bfd5": {
+    "message": "打开应用、文件和文件夹",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pins_76859a": {
+    "message": "固定",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_and_changes_the_dock_0489db": {
+    "message": "查看和修改程序坞里固定的应用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "recent_files_8d5799": {
+    "message": "最近文件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_your_recent_files_939ce0": {
+    "message": "查看你最近的文件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_name_f48db7": {
+    "message": "你的名字",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sees_your_name_and_picture_e87675": {
+    "message": "查看你的名字和头像",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "locks_suspends_and_asks_to_d6c10d": {
+    "message": "锁屏、挂起，并请求注销、重启或关机",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "super_key_e4595b": {
+    "message": "Super 键",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_when_you_tap_the_3c0a04": {
+    "message": "按下 Super 键时打开",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_changes_and_network_are_748c9e": {
+    "message": "读取、修改和网络是应用插件的徽章。其余的是 Rivet Shell 插件向 Rivet Shell 请求的东西。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_notes_rivet_edit_and_033aeb": {
+    "message": "Rivet Notes、Rivet Edit 和 Rivet Files 会让插件遵守它的徽章。没有读取的插件，无论请求什么，都拿不到你打开内容的文本。在 Linux 上，它的程序还会在沙盒里运行：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_bubblewrap_installed_it_comes_229be8": {
+    "message": "装了 <0>bubblewrap</0>（随 Flatpak 一起提供）时，插件只能以只读方式看到系统文件夹和它自己的文件夹，外加一个空的主文件夹、一个它专用的临时文件夹，以及你交给它的文件。没有网络徽章，它就上不了网。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "without_bubblewrap_the_apps_use_4c9c8d": {
+    "message": "没有 bubblewrap 时，应用使用 Linux 内核自带的 <0>Landlock</0>。它把插件限制在同样的文件夹里。只有在 Linux 6.7 及以后，它才能切断网络。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "under_either_the_plugin_can_398356": {
+    "message": "无论哪一种，插件都碰不到你的会话总线、Wayland、X11 或合成器。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "where_neither_works_a_plugin_c0a9e4": {
+    "message": "两者都用不了时，运行程序的插件会在它那一行显示“此处没有沙盒”，并且不会启动。选择“无沙盒运行”会让它以你自己的权限运行，直到你关掉为止。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_the_apps_hold_74fc93": {
+    "message": "在 FreeBSD 上，应用会让插件遵守它的徽章，但还没有沙盒。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_doesn_t_sandbox_fd9980": {
+    "message": "Rivet Shell 不把它的插件放进沙盒。Rivet Shell 插件的徽章说明它向 Shell 请求什么，Shell 也会让它遵守，但它的程序能做你在电脑上能做的任何事。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_plugin_in_the_marketplace_8cc211": {
+    "message": "Marketplace 和 Get Plugins 里的每个插件都在 <0>rivetsoft/plugins</0> 中：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_reviews_every_listing_and_1e6783": {
+    "message": "每个条目和每次更新在上架前都由 Rivetsoft 审核。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_listed_plugin_is_open_fcb882": {
+    "message": "每个上架的插件都是开源的，所以你可以读到它做了什么。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_release_is_pinned_by_410642": {
+    "message": "每个版本都用 SHA-256 固定，下载内容对不上时，应用和 Shell 都会拒绝。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "when_a_release_turns_out_fea345": {
+    "message": "某个版本一旦被发现有害，就会进入撤销列表。应用和 Rivet Shell 会在装了它的地方把它关掉，保持关闭，并不再提供它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "review_only_goes_so_far_2c95f8": {
+    "message": "审核也有限度，第三方插件终究是别人的代码。开启插件之前先读读它的源代码，只开启你信得过的。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_share_a_plugin_6e77ac": {
+    "message": "下一页 <0/> <1>分享插件</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_a_plugin_rivetsoft_93c78d": {
+    "message": "分享插件 | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_to_get_your_plugin_52bef2": {
+    "message": "如何让你的插件出现在 Marketplace 和 Get Plugins 里，以及如何更新它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_listing_needs_753272": {
+    "message": "上架需要什么",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "proposing_it_b3f815": {
+    "message": "提交",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "updating_it_63fe5e": {
+    "message": "更新",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_are_listed_by_pull_38687f": {
+    "message": "插件通过向 <0>rivetsoft/plugins</0> 提交拉取请求来上架。你的请求合并之后，插件就会出现在 <1>Marketplace</1>、应用和 Rivet Shell 的 Get Plugins，以及 <2/> 中。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_archive_a_of_the_16f0fc": {
+    "message": "<0>一个压缩包。</0>插件文件夹的 <1/>，最顶层有 <2/>，不超过 32 MB，发布在一个 <3/> 地址上，比如你仓库里的一个发布版本。里面的符号链接只能指向文件夹内部。<4/> 可以生成一个，并在旁边附上它的 SHA-256。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_open_source_license_as_ea5e28": {
+    "message": "<0>一个开源许可证</0>，写成 SPDX 表达式，比如 <1/> 或 <2/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_source_at_an_address_9eeb95": {
+    "message": "<0>它的源代码</0>，放在大家能读到的 <1/> 地址上。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "open_a_pull_request_on_9970d1": {
+    "message": "在 rivetsoft/plugins 上提交一个拉取请求，把你的插件加到其中一个列表：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_plugin_for_rivet_9db277": {
+    "message": "：用于 Rivet Notes、Rivet Edit 或 Rivet Files 的插件。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_rivet_shell_plugin_0d6c3a": {
+    "message": "：用于 Rivet Shell 的插件。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_for_both_is_08781d": {
+    "message": "两边都支持的插件，两个列表都要加。每个版本写明它的版本号（与它的 <1/> 里的 <0/> 相同）、下载地址和 SHA-256。拉取请求的检查会下载你的压缩包，并按应用的规则读取它。每个条目在合并之前都由 Rivetsoft 审核。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sharing_a_plugin_in_the_2fd2bf": {
+    "message": "Rivet Shell 指南中的<0>分享插件</0>逐项讲解了一个完整的条目。rivetsoft/plugins 里的 <1>CONTRIBUTING</1> 说明了审核看什么。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "publish_the_new_archive_then_28c81d": {
+    "message": "发布新的压缩包，然后再提交一个拉取请求，把这个版本加到你插件版本列表的最前面。它会像第一次一样被审核。合并之后，装了你插件的人会看到一个“更新”按钮。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_a_release_turns_out_2244a0": {
+    "message": "如果某个版本被发现有害，Rivetsoft 会撤销它，所有装了它的地方都会把它关掉。发布一个修复后的版本，就能让你的插件回来。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_how_plugins_stay_safe_caafea": {
+    "message": "上一页 <0/> <1>插件如何保持安全</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "privacy_rivetsoft_6a1c8b": {

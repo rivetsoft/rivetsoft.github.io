@@ -1,0 +1,103 @@
+---
+// The Marketplace's last band: where to read about making, sharing and trusting plugins, in the docs.
+import Throwback from "./Throwback.astro";
+import { url } from "../paths";
+
+const cards = [
+  { label: "Make a plugin", line: "A folder, a plugin.conf and a program in any language you like.", href: url("docs/plugins/"), icon: "floppy", tint: "#fff270" },
+  { label: "Share yours", line: "One pull request, once it's reviewed, lists it here and in the apps' Get Plugins.", href: url("docs/plugins/sharing/"), icon: "pager", tint: "#3ecf9a" },
+  { label: "How plugins stay safe", line: "What the badges mean, the sandbox, and how a bad release gets pulled.", href: url("docs/plugins/safety/"), icon: "eye", tint: "#8ad4f6" },
+];
+---
+
+<section class="market-more" aria-labelledby="market-more">
+  <h2 id="market-more">More about plugins</h2>
+  <ul>
+    {cards.map((card) => (
+      <li>
+        <a href={card.href} style={`--tint: ${card.tint}`}>
+          <Throwback name={card.icon} />
+          <span class="market-more-name">{card.label}</span>
+          <span class="market-more-line">{card.line}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .market-more {
+    margin: 3.5rem 0 0;
+  }
+
+  .market-more h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+  }
+
+  .market-more ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1.25rem;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .market-more li {
+    max-width: none;
+    margin: 0;
+  }
+
+  /* Sticker cards, as on Resources: a color, an ink frame and a hard shadow. */
+  .market-more a {
+    display: grid;
+    align-content: start;
+    gap: 0.35rem;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 1.1rem 1.2rem 1.25rem;
+    border: 2px solid #24121b;
+    background: var(--tint);
+    box-shadow: 5px 5px 0 var(--shadow-hard);
+    color: #24121b;
+    text-decoration: none;
+    --throwback-shadow: #24121b;
+  }
+
+  .market-more a :global(.throwback) {
+    width: 2.6rem;
+    height: 2.6rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .market-more a:hover {
+    color: #24121b;
+    box-shadow: 2px 2px 0 var(--shadow-hard);
+  }
+
+  @media (hover: hover) and (min-width: 800px) and (prefers-reduced-motion: no-preference) {
+    .market-more a {
+      transition: transform 0.08s ease-out, box-shadow 0.08s ease-out;
+    }
+
+    .market-more a:hover {
+      transform: translate(3px, 3px);
+    }
+  }
+
+  .market-more a:focus-visible {
+    outline: 3px solid var(--pink-text);
+    outline-offset: 3px;
+  }
+
+  .market-more-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+  }
+
+  .market-more-line {
+    font-size: 0.95rem;
+  }
+</style>
