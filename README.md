@@ -28,7 +28,7 @@ Apps held back from release (`held: true` in `src/data/apps.ts`) have no page or
 
 ## Accessibility
 
-`npm run test:a11y` (after `npm run build`, with the same Chromium as the visual check) runs axe-core on one page of each template, in light and dark, at a desktop's width and a phone's, and checks the skip link, visible focus, the menus by keyboard and the reading settings. CI runs it too.
+`npm run test:a11y` (after `npm run build`, with the same Chromium as the visual check) runs axe-core on one page of each template, in light and dark, at a desktop's width and a phone's, and checks the skip link, visible focus, the menus by keyboard and the reading settings. The daily full checks run it too.
 
 The reading settings are `src/components/ReadingControls.astro`, with `src/a11y/apply.js` (applied before first paint, kept in `localStorage` as `rivet-reading`) and `src/styles/reading.css`. Write motion styles with `prefers-reduced-motion` as usual: `src/a11y/motion-postcss.mjs` makes the setting answer to them too. A script that moves things also checks for `data-a11y-motion` on `<html>`.
 
@@ -57,7 +57,9 @@ The build writes `dist/`. `npm run preview` serves that folder, also on port 431
 
 ### Checking a change
 
-After `npm run build`, run `npm test` and `node scripts/check-links.mjs`, which CI runs too.
+After `npm run build`, run `npm test` and `node scripts/check-links.mjs`, which CI runs on every pull request with the words check (`npm run copy:check`).
+
+The browser checks (visual, layout, accessibility, contrast, language and BSD) take most of CI's time, so pull requests don't wait for them. `.github/workflows/full-checks.yml` runs them once a day on main, from the Actions tab (Run workflow), and on a pull request labeled `full-checks`, again on each push while the label stays. When the daily run fails it opens an issue, "Daily full checks fail on main", or comments on the one still open, and the next daily run that passes closes it. Run the ones your change touches by hand before you open the pull request, or add the label.
 
 For anything that changes how a page looks, also run `npm run test:visual`. It needs Playwright's Chromium once (`npx playwright install chromium`). It compares the whole home page at 1440 and 390 pixels wide, in light and dark, with the saved screenshots in `test/visual/`. A gap between sections, a moved band or a clipped row fails it. It also checks that the footer fits its panel and the window on site and docs pages, from 360 to 1920 pixels wide. When it fails, `test/visual/out/` has the new shot and a diff with the changed pixels in red.
 
@@ -67,7 +69,7 @@ When the change was meant, save new baselines and commit them with the change:
 npm run test:visual -- --update
 ```
 
-The shots are kept at a quarter of their width, so text antialiasing doesn't count. Versions and dates are covered, so a new release doesn't fail it. A new app or a longer blurb does fail it, and that's a meant change: update the baselines. The baselines are made with Playwright's Chromium on Linux. Other systems draw fonts a little differently, so CI doesn't run this check.
+The shots are kept at a quarter of their width, so text antialiasing doesn't count. Versions and dates are covered, so a new release doesn't fail it. A new app or a longer blurb does fail it, and that's a meant change: update the baselines. The baselines are made with Playwright's Chromium on Linux. Other systems draw fonts a little differently, so update them on Linux.
 
 `npm run test:contrast` opens every built page in light and dark and measures each piece of text against the background behind it, against WCAG AA (4.5:1, or 3:1 for large text). It fails on pink text below AA: pink text and links use `--pink-text` from `src/styles/tokens.css` (#992f64 on light, #e07aab on dark), and the accent #d53f8c is only for fills, the logo and large type. It lists other pairings below AA without failing. `npm run test:contrast -- docs/ blog/` checks only those pages.
 
