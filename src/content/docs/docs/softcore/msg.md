@@ -14,7 +14,10 @@ softcore msg switcher           # whether the window switcher is open, and which
 softcore msg action focus-workspace 2
 softcore msg action close-window --id 4
 softcore msg overview-state
+softcore msg lock-state         # whether the screens are locked, and whether the lock screen is there
 softcore msg screenshot shot.png
+softcore msg zoom set 2         # also: zoom in, out, off, toggle; plain zoom says the level
+softcore msg session            # the last session's windows; also: session save, restore, forget
 softcore msg event-stream       # a line whenever workspaces, windows or the focus change
 softcore msg version
 ```

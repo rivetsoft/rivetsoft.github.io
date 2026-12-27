@@ -28,7 +28,11 @@ Every fact about Zed comes from its own docs and source, linked as we go and che
 
 ## Maturity first
 
-Zed is by far the more mature editor. It comes from the people who made Atom and Tree-sitter ([README](https://github.com/zed-industries/zed#readme)), and its repository has tens of thousands of commits ([GitHub](https://github.com/zed-industries/zed)). It has a debugger, a terminal, remote editing over SSH, real-time collaboration, AI tools and an extension store, all covered below. Rivet Edit has none of those. It's a young editor: a few releases old, used by few people, and missing things you may take for granted, such as split panes, a debugger and a built-in terminal.
+Zed is by far the more mature editor. It comes from the people who made Atom and Tree-sitter ([README](https://github.com/zed-industries/zed#readme)), and its repository has tens of thousands of commits ([GitHub](https://github.com/zed-industries/zed)). It has a debugger, a terminal, remote editing over SSH, real-time collaboration, AI tools and an extension store, all covered below. Rivet Edit has none of those.
+
+*Update, December 26, 2026: Rivet Edit has had a terminal panel and plugins since 0.6.0. The rest still stands.*
+
+It's a young editor: a few releases old, used by few people, and missing things you may take for granted, such as split panes, a debugger and a built-in terminal.
 
 So this isn't a contest. Rivet Edit doesn't try to be a smaller Zed. It's the code editor of a set of Linux apps that share one look, so it fits that set.
 
@@ -69,6 +73,8 @@ The [Rivet Edit docs](/docs/edit/) cover the keys and settings.
 - **Make it yours.** Extensions add languages, themes, debuggers and MCP servers ([extensions](https://zed.dev/docs/extensions)). There are hundreds of themes and a theme builder ([themes](https://zed.dev/docs/themes)), and keymaps for VS Code, JetBrains, Sublime Text, Emacs and others ([key bindings](https://zed.dev/docs/key-bindings)).
 
 **The better pick when** you want a complete editor to work in all day. That covers debugging, remote machines, pairing with other people, AI help, any of hundreds of languages, or the same editor on macOS and Windows. Zed does all of that today, and Rivet Edit does none of it.
+
+*Update, December 26, 2026: Rivet Edit has had a terminal panel and plugins since 0.6.0. The rest still stands.*
 
 ## In short
 

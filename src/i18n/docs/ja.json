@@ -127,12 +127,12 @@
     "message": "構成要素",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_makes_a_small_linux_a83cb0": {
-    "message": "Rivetsoftは、小さなLinuxデスクトップシェルと、ファイル、ノート、FTP、編集、ターミナルのアプリを作っています。どのアプリも単体で動きます。趣味で作り、リベットで留めています。",
+  "rivetsoft_makes_a_linux_desktop_5cb65a": {
+    "message": "Rivetsoftは、Linuxのデスクトップシェル、コンポジター、そしてファイル、ノート、コード、ターミナル、スクリーンショット、動画などのアプリを作っています。どれも単体で動きます。趣味で作り、リベットで留めています。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_shell_and_the_apps_20efda": {
-    "message": "シェルとアプリはRustで書かれ、<0>egui</0>で描画しています。GTKもQtも使っていません。メニュー、ツールバー、設定、クイックパネル（<1/>）を共有しています。色、フォント、アイコンはデスクトップに合わせます。シェルが壁紙に<2>matugen</2>をかけ、アプリは開いている間もその色についていきます。",
+  "the_shell_and_the_apps_b2d9d0": {
+    "message": "シェルとアプリはRustで書かれ、<0>egui</0>で描画しています。GTKもQtも使っていません。メニュー、ツールバー、設定、Quick Actions（<1/>）を共有しています。色、フォント、アイコンはデスクトップに合わせます。シェルが壁紙に<2>matugen</2>をかけ、アプリは開いている間もその色についていきます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_source_is_rivetsoft_apps_a58673": {
@@ -363,8 +363,8 @@
     "message": "<0>Googleがアプリパスワードを受け付けるのはGmailだけです。</0>Googleはもう、ほかのアプリがGoogleのパスワードでサインインすることを認めておらず、アプリパスワードかサインインのみです。しかもGoogleのカレンダーと連絡先のサーバーはサインインしか受け付けません。「The CalDAV server refuses to authenticate a request unless it arrives over HTTPS with OAuth 2.0 authentication of a Google Account」、連絡先については「Google does not support any other authentication method」。つまりアプリパスワードはメールでは使えますが、Calendarにはサインインが必要です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "microsoft_takes_no_passwords_at_c39196": {
-    "message": "<0>Microsoftはパスワードを一切受け付けません。</0>Outlook.com、Hotmail、Liveは2024年9月16日から、ほかのアプリからのパスワードを受け付けなくなりました。Microsoftアカウントはすべてブラウザーでサインインします。",
+  "microsoft_takes_no_passwords_at_6dbebf": {
+    "message": "<0>Microsoftはパスワードを一切受け付けません。</0>Outlook.com、Hotmail、Liveは{0}から、ほかのアプリからのパスワードを受け付けなくなりました。Microsoftアカウントはすべてブラウザーでサインインします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "yahoo_has_no_documented_contacts_f177d1": {
@@ -803,8 +803,8 @@
     "message": "デスクトップのキーリング",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "checked_against_the_providers_pages_188af5": {
-    "message": "2026年12月15日に各プロバイダーのページで確認しました。",
+  "checked_against_the_providers_pages_b3ba37": {
+    "message": "{0}に各プロバイダーのページで確認しました。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "google_app_passwords_2c8c09": {
@@ -1719,8 +1719,8 @@
     "message": "このWebサイト",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_is_three_repositories_on_b141bc": {
-    "message": "RivetはGitHub上の3つのリポジトリでできています：",
+  "rivet_is_four_repositories_on_2aa7f2": {
+    "message": "RivetはGitHub上の4つのリポジトリでできています：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivetsoft_apps_softcore_rivet_shell_1b805f": {
@@ -1733,6 +1733,10 @@
   },
   "rivetsoft_plugins_the_lists_of_054bcf": {
     "message": "<0>rivetsoft/plugins</0>：ほかの人が作ったアプリ用プラグインの一覧と、自分のプラグインを登録する場所。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_rivet_mixtape_rivet_mixtape_83389e": {
+    "message": "<0>rivetsoft/rivet-mixtape</0>：Rivet Mixtape。ライブISOで、デスクトップのインストールもします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "read_the_rivet_ethos_first_f4e892": {
@@ -5639,8 +5643,8 @@
     "message": "<0>アカウントがロックされていると表示される。</0>パスワードを何度も間違えると、システムがしばらくアカウントをロックし、ログイン画面に残り時間が表示されます。待つか、別の人でサインインして<1/>を実行してください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_dark_screen_instead_of_f45c5b": {
-    "message": "<0>壁紙ではなく暗い画面になる。</0>まだ誰も壁紙を残していません。Rivet Shellで壁紙を変えるか、<1/>を実行してください。<2/>がなければ、先に<3/>を実行します。",
+  "dusk_or_a_plain_screen_86096a": {
+    "message": "<0>壁紙の代わりにDuskか無地の画面になる。</0>ログイン画面はまだ壁紙を受け取っていません。受け取るまでは、Rivetの壁紙が入っていれば（rivet-wallpapersパッケージ）Duskを、なければ無地の画面を出します。Rivet Shellで壁紙を変えるか、<1/>を実行してください。<2/>がなければ、先に<3/>を実行します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_doesn_t_remember_the_f96846": {
@@ -6211,6 +6215,14 @@
     "message": "トレイ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "system_updates_d7c576": {
+    "message": "システムの更新",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "building_from_source_8cd56e": {
+    "message": "ソースからビルド",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "from_a_terminal_3ad870": {
     "message": "ターミナルから",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -6227,8 +6239,8 @@
     "message": "以前はRivet Welcomeという名前でした。Rivet Welcomeは自分でRivet Managerに更新され、設定、固定したバージョン、トレイを引き継ぎます。<0/>でも起動します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_rivet_app_has_a_b75069": {
-    "message": "Rivetアプリごとにカードがあります：インストール済みのもの、出ているもの、そしてInstall、Update、Open、Remove。カードはDesktop、Updates、Installed、Get more apps、Coming soonにまとめられ、DesktopではRivet ShellとSoftcoreが上に並びます。バッジにはリリースに応じてStableかAlphaと出ます。",
+  "every_rivet_app_has_a_a76ec8": {
+    "message": "Rivetアプリごとにカードがあります：インストール済みのもの、出ているもの、そしてInstall、Update、Open、Remove。カードはDesktop、Installed、Get more apps、Coming soonにまとめられ、その下にUtilities（Rivet Icons、Rivet Cursors、Rivet Fetch）があります。DesktopではRivet ShellとSoftcoreが上に並びます。バッジにはリリースに応じてStableかAlphaと出ます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_puts_the_program_in_8015c7": {
@@ -6269,6 +6281,14 @@
   },
   "online_accounts_in_settings_lists_21c65d": {
     "message": "Settingsの<0>Online Accounts</0>には、すべてのRivetアプリが共有するGoogle、Microsoftなどのアカウントが、Add Account、Reconnect、Removeつきで並びます。<1>アカウントを接続する</1>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_lists_the_plugins_for_a9f3f5": {
+    "message": "<0>Plugins</0>は、Rivet Notes、Rivet Edit、Rivet Filesのプラグインを一覧します。持っているものと一覧にあるもの、Install、Update、Remove、それぞれのスイッチ付きです。一度のインストールは、プラグインが加わるすべてのアプリに届き、それぞれは自分で入れるまでオフのままです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "system_shows_on_rivet_mixtape_918730": {
+    "message": "<0>System</0>はRivet Mixtapeと、システムの更新をオンにしたところに出ます。システムの更新を見てください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "versions_in_settings_decides_what_278848": {
@@ -6325,6 +6345,22 @@
   },
   "it_works_in_rivet_shell_b139af": {
     "message": "Rivet Shellのパネルや、KDEやwaybarなどStatusNotifierItemに対応したトレイで動きます。Settingsでは、トレイや通知をオフにしたり、確認の頻度（3、6、12時間ごと、毎日、サインイン時のみ）を選んだりできます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_rivet_mixtape_rivet_manager_b8d9d6": {
+    "message": "Rivet Mixtapeでは、Rivet Managerがシステムの更新もします。Systemビューには、何が変わり、どれだけダウンロードするかが出て、一つのUpdate NowがCachyOS、Arch、RivetのパッケージとFlatpakアプリをまとめます。再起動が続くときは先に言い、そのあと、まだ統合が残っている設定ファイルを一覧します。トレイはシステムの更新が用意できると示し、通知にはUpdateボタンがあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_other_systems_this_is_5ecdc4": {
+    "message": "ほかのシステムではこれはオフです。SettingsのUpdatesページは、GNOME SoftwareやDiscoverのように、すでにある更新ツールの名前と、それを開くボタンを出します。Update the system from Rivet Managerをオンにすると、Rivet Manager自身の更新に切り替わります。PackageKit経由、FreeBSDではpkgです。更新を探すときにパスワードは聞かれず、システムも変わりません。Silverblueのようなイメージ方式のシステムは全体で更新されるので、そこではこのスイッチは出ません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_linux_any_app_in_6a75a1": {
+    "message": "Linuxでは、一覧のどのアプリもダウンロードせず、自分のコンピューターでビルドできます。カードのメニューでBuild from Source…を選ぶか、SettingsのUpdatesページでBuild apps from sourceをオンにして全部ビルドします。カードのDownload Insteadは、その一つだけ元に戻します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "before_a_build_rivet_manager_ee6094": {
+    "message": "ビルドの前に、Rivet Managerは必要なもの（git、Rust、Cコンパイラ、アプリのシステムライブラリ）と、足りないものを入れるコマンドを一覧します。進行はキャンセルボタン付きで出て、キャンセルしたビルドや失敗したビルドは、入っている版を残します。コンパイルしたものは次のビルドのために残り、数ギガバイトになることがあります。SettingsのBuildingカードが容量を言い、消すボタンがあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_download_stopped_it_s_32d922": {
@@ -7657,10 +7693,6 @@
   },
   "channels_18e03e": {
     "message": "チャンネル",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "building_from_source_8cd56e": {
-    "message": "ソースからビルド",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "for_ai_assistants_4e8953": {
@@ -9179,6 +9211,10 @@
     "message": "コード入力",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "sticky_slow_and_bounce_keys_ce842d": {
+    "message": "固定キー、スローキー、バウンスキー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_pointer_0b4bb9": {
     "message": "ポインター",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9379,6 +9415,22 @@
     "message": "ディスプレイかウィンドウの画像をすぐに",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "mod_alt_8_d11032": {
+    "message": "Mod+Alt+8",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zoom_on_or_off_365a42": {
+    "message": "<0>Zoom</0>のオンとオフ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mod_alt_k_e2f677": {
+    "message": "Mod+Alt+K",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_on_screen_8b642a": {
+    "message": "Rivet Shellのオンスクリーンキーボード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "mod_shift_1eff66": {
     "message": "Mod+Shift+/",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9527,6 +9579,10 @@
     "message": "スクリーンショット。ファイルを指定すると、そこに保存するだけ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "zoom_is_a_level_from_a25136": {
+    "message": "<0>Zoom</0>。<1/>は1以上の倍率",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "show_hotkey_overlay_91c0b5": {
     "message": "show-hotkey-overlay",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9597,6 +9653,26 @@
   },
   "keys_that_begin_a_chord_0dc12e": {
     "message": "コード入力を始めるキーは、それ自体のバインディングではなくなります：<0/>は<1/>から元の動作を外します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_hands_that_find_some_7c658a": {
+    "message": "一部のキーが押しにくい手のために。どれも、<0>設定ファイル</0>でオンにするまでオフで、変更はすぐに適用されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shift_ctrl_alt_or_super_a1e402": {
+    "message": ": Shift、Ctrl、Alt、Superを単独で押して離すと、次のキーまで押されたままになります。CtrlのあとCでコピーです。いくつか同時に押せます。二度押すと、三度目まで押されたままです。Softcore自身の割り当てからも見えるので、ModのあとQでウィンドウを閉じます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_key_counts_only_once_126a62": {
+    "message": ": キーは<0/>ミリ秒（300）押し続けて初めてカウントされます。それより早く離すと、何も入力されません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_key_pressed_again_within_30a110": {
+    "message": ": 離してから<0/>ミリ秒（300）以内に同じキーを押しても無視されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "they_apply_to_real_keyboards_8b612a": {
+    "message": "実在のキーボードに適用され、オンスクリーンキーボードには適用されません。<0/>は<1>Rivet Shellのオンスクリーンキーボード</1>を出したり隠したりします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "mod_and_the_left_button_2ce949": {
@@ -9681,6 +9757,14 @@
   },
   "scrolling_up_and_down_581514": {
     "message": "上下にスクロール",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zoom_9b3cbe": {
+    "message": "Zoom",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_windows_after_a_login_90cb42": {
+    "message": "ログイン後のウィンドウ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "windows_sit_in_columns_on_bce23f": {
@@ -10061,6 +10145,58 @@
   },
   "everything_follows_the_turn_up_5ec4a6": {
     "message": "すべてが回転に従います。上下で行から行へ、左右で同じ行のウィンドウ間を移ります。列の幅の設定（<0/>、<1/>、<2/>）は行の高さになります。キーとアクション名はそのままです：<3/>は画面上の左を意味します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_magnifier_draws_the_whole_1caa14": {
+    "message": "拡大鏡は画面全体を大きく描きます。ウィンドウ、シェル、カーソルです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turns_it_on_and_off_209545": {
+    "message": "オンとオフを切り替えます。前回の倍率に戻ります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_zoom_in_and_out_03b03a": {
+    "message": "と<0/>は<1/>（0.5）ずつ拡大・縮小し、最大は<2/>（8倍）です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "says_what_the_view_follows_201206": {
+    "message": "表示が何についていくかを言います。<0/>（ポインターが端に近づくと表示が動く）、<1/>（ウィンドウがフォーカスを取るとそこへ飛ぶ）、または既定の<2/>です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "only_what_is_drawn_changes_07fbdf": {
+    "message": "変わるのは描画だけです。ポインターは拡大していないときと同じ場所を動き、同じ場所をクリックするので、画面を渡る速さは変わりません。倍率はすべてのディスプレイに適用され、それぞれ自分の表示を持ちます。<0/>、<1/>、<2/>、<3/>、<4/>はスクリプトから同じことをします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_writes_down_which_windows_678057": {
+    "message": "Softcoreは、どのウィンドウが開いていて、それぞれどこにあるかを書き留めています。アプリ、ディスプレイ、ワークスペース、列とタブ、または浮いている位置です。3分ごととログアウト時に、<0/>へ書きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_next_time_it_starts_73f3eb": {
+    "message": "次に起動すると、<0/>がどうするかを言います：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_shell_this_is_b094ef": {
+    "message": "Rivet Shellでは、これはSettingsのSoftcoreページにある<0>Reopen windows when you log in</0>です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_apps_start_again_and_5511cd": {
+    "message": "アプリはまた起動し、新しいウィンドウはそれぞれ、ディスプレイ、ワークスペース、列とタブ、または浮いていた場所へ戻ります。フォーカスのあったウィンドウが、またフォーカスを持ちます。全画面は戻りません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_display_that_isn_t_9628fb": {
+    "message": "つながっていないディスプレイのウィンドウは、つながっているものへ渡されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_window_that_takes_more_2b641b": {
+    "message": "アプリの起動から1分以上たって開くウィンドウは、普通の新しいウィンドウとして開きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_window_had_in_e6eecf": {
+    "message": "ウィンドウの中身を戻すのはアプリの仕事です。Rivet Filesはタブのフォルダーを、Rivet Editはフォルダーとファイルを開き直します。自分のセッションを持つブラウザーやエディターは、設定どおりにします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shows_what_is_kept_and_14d5e4": {
+    "message": "残しているものを表示し、<0/>、<1/>、<2/>は今すぐ書く、残したアプリを起動する、ウィンドウを待つのをやめる、です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_keys_and_chords_cc4e55": {
@@ -10657,6 +10793,18 @@
   },
   "pointer_bc5de0": {
     "message": "ポインター",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gestures_545835": {
+    "message": "ジェスチャー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "session_f7f199": {
+    "message": "セッション",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "session_restore_a8833a": {
+    "message": "session_restore",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "one_line_a_display_by_fac6b1": {

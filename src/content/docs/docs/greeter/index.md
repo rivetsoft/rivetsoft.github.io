@@ -67,7 +67,7 @@ The shared folder works like `/tmp`: anyone can add their own folder, and nobody
 ## When something goes wrong
 
 - **It says the account is locked.** After too many wrong passwords, the system locks the account for a while, and the login screen shows how long. Wait it out, or sign in as someone else and run `sudo faillock --user NAME --reset`.
-- **A dark screen instead of your wallpaper.** Nobody has left a wallpaper yet. Change yours in Rivet Shell, or run `rivet-greeter sync --wallpaper PICTURE`. If `/var/lib/rivet-greeter` isn't there, run `sudo rivet-greeter --setup` first.
+- **Dusk or a plain screen instead of your wallpaper.** The login screen hasn't been given your wallpaper yet. Until it has, it shows Dusk if Rivet's wallpapers are installed (the rivet-wallpapers package), and a plain screen if not. Change yours in Rivet Shell, or run `rivet-greeter sync --wallpaper PICTURE`. If `/var/lib/rivet-greeter` isn't there, run `sudo rivet-greeter --setup` first.
 - **It doesn't remember the desktop you picked.** Run `sudo rivet-greeter --setup` again: it gives the folder it keeps those choices in back to greetd's account.
 - **A desktop is missing from the list.** It lists the sessions in `/usr/share/wayland-sessions`, and X11 ones too when `startx` is installed. A session whose program isn't installed is left out.
 - **The login screen doesn't come up at all.** Press `Ctrl+Alt+F2`, sign in there, and run `journalctl -u greetd -b` to see what greetd said. Check that the compositor in `/etc/greetd/config.toml` is installed.

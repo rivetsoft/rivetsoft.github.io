@@ -39,7 +39,11 @@ Rivet Files is the stable app of the Rivet family: a Linux file manager written 
 - **It can be every app's file picker**, as the Open and Save window, through the desktop portal.
 - **Packaged** as an AppImage, a Flatpak and a package in Rivet's pacman repository, beside the archive Rivet Manager installs.
 
-Where it's younger than the others: its words are English only for now, and it has had far fewer years of use. The [Rivet Files docs](/docs/files/) cover the rest.
+Where it's younger than the others: its words are English only for now.
+
+*Update, December 26, 2026: Rivet Files now comes in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese too, in machine-drafted translations.*
+
+and it has had far fewer years of use. The [Rivet Files docs](/docs/files/) cover the rest.
 
 ## GNOME Files (Nautilus)
 

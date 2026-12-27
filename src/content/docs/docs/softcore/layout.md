@@ -172,3 +172,37 @@ The outer quarters of a column are for the bar, the middle for a place in it. On
 A workspace told this keeps it wherever it goes, to another display and back, until it is empty and gone. `softcore msg workspaces` gives each one's `scroll`.
 
 Everything follows the turn. Up and down go from row to row, and left and right between the windows sharing a row. A column's width settings (`default_width`, `column_widths`, `set-column-width`) are a row's height. The keys and action names stay as they are: `focus-column-left` means left on the screen.
+
+## Zoom
+
+The magnifier draws the whole screen larger: windows, the shell and the cursor.
+
+- `Mod+Alt+8` turns it on and off. It comes back at the level it was last at.
+- `Mod+Alt+Equal` and `Mod+Alt+Minus` zoom in and out by `zoom_step` (0.5), up to `zoom_max` (8 times).
+- `zoom_follows` says what the view follows: `pointer` (the view moves along as the pointer nears its edge), `focus` (it jumps to a window as it takes the focus), or `both`, the default.
+
+Only what is drawn changes. The pointer moves and clicks where it would unzoomed, so it crosses the screen as fast as ever. The level applies to every display, each with its own view. `softcore msg zoom in`, `out`, `off`, `toggle` or `set N` does the same from a script.
+
+## Your windows after a login
+
+Softcore writes down which windows are open and where each one is: its app, display, workspace, column and tabs, or where it floats. It does so every three minutes and when you log out, in `~/.local/state/softcore/session`.
+
+The next time it starts, `session_restore` says what happens:
+
+```
+# a notification asks: Restore, or Not Now (the default)
+session_restore=ask
+# the apps start again without asking
+session_restore=always
+# nothing is written down or put back
+session_restore=off
+```
+
+In Rivet Shell, this is **Reopen windows when you log in**, on Settings' Softcore page.
+
+- The apps start again, and each new window goes back to its display, workspace, column and tab, or to where it floated. The window that had the focus has it again. Full screen isn't put back.
+- A display that isn't connected hands its windows to one that is.
+- A window that takes more than a minute to open after its app starts opens like any new window.
+- What a window had in it is the app's to bring back. Rivet Files reopens its tabs' folders and Rivet Edit its folder and files. Browsers and editors with a session of their own do as they are set to.
+
+`softcore msg session` shows what is kept, and `session save`, `session restore` and `session forget` write it now, start the kept apps, or stop waiting for windows.

@@ -58,6 +58,9 @@ bind.Mod+Shift+P=title="" spawn some-script
 | `Mod+Shift+Ctrl+Left`, `Right` | Move the column to that display |
 | `Print`, `Mod+S` | [Take a screenshot](/docs/softcore/layout/#screenshots) |
 | `Ctrl+Print`, `Alt+Print` | A picture of the display, or of the window, at once |
+| `Mod+Alt+8` | [Zoom](/docs/softcore/layout/#zoom) on or off |
+| `Mod+Alt+Equal`, `Mod+Alt+Minus` | Zoom in or out |
+| `Mod+Alt+K` | Rivet Shell's on-screen keyboard |
 | `Mod+Shift+/` | Show these keys |
 | `Mod+Shift+Escape` | Give this window every key, or take them back |
 | `Mod+Escape` | Lock the screen |
@@ -98,6 +101,7 @@ Any of these can follow the keys. Anything else is an error, which the panel on 
 | `toggle-overview`, `open-overview`, `close-overview` | The overview |
 | `switch-windows`, `switch-windows-previous`, `switch-app-windows`, `switch-app-windows-previous` | The window switcher |
 | `screenshot`, `screenshot-screen [FILE]`, `screenshot-window [FILE]` | Screenshots; with a file, saved there and nothing else |
+| `toggle-zoom`, `zoom-in`, `zoom-out`, `zoom-off`, `set-zoom N` | [Zoom](/docs/softcore/layout/#zoom); `N` is a level from 1 up |
 | `show-hotkey-overlay` | Shows the keys |
 | `toggle-keyboard-shortcuts-inhibit` | Gives this window every key, or takes them back |
 | `power-off-monitors`, `power-on-monitors` | Turns the screens off or on |
@@ -126,6 +130,16 @@ The first keys open the chord, and a panel shows what can come next: each key wi
 - `chord_panel=false` shows nothing. The keys work the same, and the arrow keys are no longer taken.
 - `chord_vim=true` adds J and K for down and up, L to take and H to go back. A step of the chord on one of those letters still wins.
 - Keys that begin a chord are no longer a binding of their own: `bind.Mod+W,F=…` takes `Mod+W` away from what it did.
+
+## Sticky, slow and bounce keys
+
+For hands that find some keys hard. Each is off until you turn it on in the [settings file](/docs/softcore/settings/), and a change applies at once.
+
+- `sticky_keys=true`: Shift, Ctrl, Alt or Super pressed and let go on its own stays down for the next key, so Ctrl, then C copies. Several can be down at once. Press one twice and it stays down until you press it a third time. Softcore's own bindings see them too, so Mod, then Q closes a window.
+- `slow_keys=true`: a key counts only once it has been held for `slow_keys_delay` milliseconds (300). Let go sooner and nothing is typed.
+- `bounce_keys=true`: a key pressed again within `bounce_keys_delay` milliseconds (300) of being let go is ignored.
+
+They apply to real keyboards, not to an on-screen keyboard. `Mod+Alt+K` shows and hides [Rivet Shell's on-screen keyboard](/docs/shell/).
 
 ## The pointer
 

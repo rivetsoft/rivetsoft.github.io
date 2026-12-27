@@ -39,7 +39,9 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
       pic: await pic(overview, "The Softcore overview, with two workspaces drawn at half size over the wallpaper"),
       title: "See it all at a glance",
       line: "All workspaces all the time, all at once.",
-      points: [],
+      points: [
+        { icon: "eye", text: "Can't see it at all? Mod+Alt+8 magnifies the whole screen, and the view follows the pointer or the focus" },
+      ],
     },
     {
       pic: await pic(chords, "A chord in Softcore: after Mod+G, a panel lists Terminal, Files, Edit, Notes and Internet with their keys"),
@@ -49,6 +51,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
         { icon: "tamagotchi", text: "Chords: hit one key, then another. A panel tells you what comes next. No pressure." },
         { icon: "globe", text: "Forgot a binding? There's a panel for that too." },
         { icon: "flame", text: "Vim people, we see you. Turn on chord_vim and H, J, K and L work in the chord panel." },
+        { icon: "checkbox", text: "Sticky, slow and bounce keys, for hands that find some keys hard" },
       ],
     },
     {
@@ -69,6 +72,7 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
       { icon: "smiley", title: "Rivet Shell on top", text: "Panels, dock and launcher know its workspaces, windows and displays, and the shell's Settings has a page for Softcore." },
       { icon: "lavalamp", title: "The login screen too", text: "It hosts Rivet Greeter for greetd, and the lock screen locks it." },
       { icon: "peace", title: "Still works alone", text: "Other panels and shells run on it, and Rivet Shell runs on niri, Hyprland or Sway." },
+      { icon: "floppy", title: "Back where you left them", text: "Log in and Softcore offers to reopen your windows in the columns, workspaces and tabs they had. Rivet Files and Rivet Edit reopen what they had open." },
     ],
   }}
   gallery={{

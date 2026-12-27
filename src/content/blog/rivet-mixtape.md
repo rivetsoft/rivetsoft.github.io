@@ -18,6 +18,8 @@ Until now, trying Rivet the whole way meant some homework: install a compositor,
 
 Rivet Mixtape was created by [Luigi Maselli (grigio)](https://github.com/grigio), first as rivet-iso, and its source is in [rivetsoft/rivet-mixtape](https://github.com/rivetsoft/rivet-mixtape). The latest release is v0.1.6.
 
+*Update, December 26, 2026: newer releases are out. The releases page has the latest.*
+
 ## What's on it
 
 - **Softcore**, the compositor that keeps windows in columns on a strip you scroll through, with **Rivet Shell** on it: the panel, dock, launcher, quick settings and wallpaper.
@@ -37,7 +39,11 @@ Rivet Mixtape was created by [Luigi Maselli (grigio)](https://github.com/grigio)
 
 ![The installer's first page, with its steps down the left side and Rivet Mixtape's lockup, opened from the dock](../../assets/screenshots/mixtape-installer-start-wide.png)
 
-**Updates come with the system.** The installed system has Rivet's signed `[rivet]` repository added to pacman, so one `sudo pacman -Syu` updates CachyOS and the Rivet apps together. There's no Rivet Manager on it, because pacman does the whole job. And a new ISO comes out within a day of a Rivet package on it changing, so the download stays current too.
+**Updates come with the system.** The installed system has Rivet's signed `[rivet]` repository added to pacman, so one `sudo pacman -Syu` updates CachyOS and the Rivet apps together. There's no Rivet Manager on it, because pacman does the whole job.
+
+*Update, December 26, 2026: the installed desktop now comes with Rivet Manager as its updater. One pacman -Syu still does the same job.*
+
+And a new ISO comes out within a day of a Rivet package on it changing, so the download stays current too.
 
 ![Rivet Terminal after sudo pacman -Syu on an installed Rivet Mixtape: CachyOS's repositories and rivet are all up to date](../../assets/screenshots/mixtape-installed-update-wide.png)
 

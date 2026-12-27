@@ -3,9 +3,9 @@ title: What Rivetsoft is
 description: A small Linux desktop shell, and apps that also run on their own.
 ---
 
-Rivetsoft makes a small Linux desktop shell, and apps for files, notes, FTP, editing and the terminal. Each one also runs on its own. Built for fun, held together with rivets.
+Rivetsoft makes a Linux desktop shell, a compositor, and apps for files, notes, code, the terminal, screenshots, video and more. Each one also runs on its own. Built for fun, held together with rivets.
 
-The shell and the apps are written in Rust and drawn with [egui](https://github.com/emilk/egui). There is no GTK or Qt. They share menus, toolbars, Preferences, and the quick panel (`Ctrl+P`). Colors, fonts, and icons follow the desktop. The shell runs [matugen](https://github.com/InioX/matugen) on the wallpaper, and the apps follow those colors while they are open.
+The shell and the apps are written in Rust and drawn with [egui](https://github.com/emilk/egui). There is no GTK or Qt. They share menus, toolbars, Preferences, and Quick Actions (`Ctrl+Shift+P`). Colors, fonts, and icons follow the desktop. The shell runs [matugen](https://github.com/InioX/matugen) on the wallpaper, and the apps follow those colors while they are open.
 
 The source is [rivetsoft/apps](https://github.com/rivetsoft/apps), under MIT or Apache-2.0.
 

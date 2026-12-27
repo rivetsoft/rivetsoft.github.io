@@ -10,7 +10,8 @@ const ATTRS = ["alt", "title", "aria-label", "placeholder", "data-alt", "data-co
 const META = new Set(["description", "og:title", "og:description", "og:image:alt", "twitter:title", "twitter:description", "twitter:image:alt"]);
 const STRUCTURED = new Set(["name", "headline", "description"]);
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-const DATE = new RegExp(`\\b(\\d{1,2}) (${MONTHS.join("|")}) (\\d{4})\\b`, "g");
+const DATE_DMY = new RegExp(`\\b(\\d{1,2}) (${MONTHS.join("|")}) (\\d{4})\\b`, "g");
+const DATE_MDY = new RegExp(`\\b(${MONTHS.join("|")}) (\\d{1,2}), (\\d{4})\\b`, "g");
 // Starlight's heading anchors and the icons page's copy buttons. The third says whether the part
 // in the middle is translated too.
 const AROUND = [
@@ -31,7 +32,8 @@ const inlineOnly = (node) => !isElement(node) || (INLINE.has(node.tagName) && (n
 /** Turns the versions and dates in a string into {0}, {1}…, so a new release needs no new string. */
 function template(text, names = []) {
   const values = [];
-  let out = text.replace(DATE, (_, d, m, y) => `{${values.push({ date: Date.UTC(+y, MONTHS.indexOf(m), +d) }) - 1}}`);
+  let out = text.replace(DATE_DMY, (_, d, m, y) => `{${values.push({ date: Date.UTC(+y, MONTHS.indexOf(m), +d) }) - 1}}`);
+  out = out.replace(DATE_MDY, (_, m, d, y) => `{${values.push({ date: Date.UTC(+y, MONTHS.indexOf(m), +d) }) - 1}}`);
   out = out.replace(VERSION, (v) => `{${values.push({ text: v }) - 1}}`);
   for (const name of names) {
     out = out.split(name).join("\u0000");
