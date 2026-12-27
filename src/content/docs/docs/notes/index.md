@@ -126,6 +126,25 @@ The check box button, File, Todos, or Quick Actions opens it. It lists every sup
 
 ![The Todos page as a board](../../../../assets/screenshots/notes-todos-board-wide.png)
 
+### Journal blocks
+
+A list that works like an outliner, sitting between your paragraphs. Its bullets fold, move, indent and zoom with an outliner's keys, and each one can get a link of its own (`[[Note#^id]]`). The file stays a plain Markdown list that any app reads, and folds aren't saved in it.
+
+Turn them on in Preferences, Modules. Then `/journal`, Shift+Ctrl+J, Format, Journal Block, or typing `- ` starts one.
+
+![A daily note with prose and journal blocks, with bullet-journal marks](../../../../assets/screenshots/notes-journal-wide.png)
+
+Bullets can carry bullet-journal marks, written as check boxes so the file stays plain Markdown: `- [>]` migrated, `- [<]` scheduled, `- [-]` canceled, `- [o]` an event. To change one, right-click the bullet and choose Signifier. Migrated, scheduled and canceled todos leave the Todos page.
+
+| Keys | What |
+| --- | --- |
+| Enter | The next bullet. On an empty bullet, out a level, then out of the block. |
+| Tab, Shift+Tab | Indent, outdent, with what's under it. |
+| Alt+Up, Alt+Down | Move a bullet and what's under it. |
+| Ctrl+Up, Ctrl+Down | Fold, unfold. |
+| Alt+Right | Zoom into a bullet, or Ctrl+click its dot. |
+| Alt+Left, Esc | Zoom out a level. Ctrl+Esc zooms all the way out. |
+
 ## Quick Open and Quick Actions
 
 Ctrl+P finds a note from part of its title or folder. Letters in order are enough. With nothing typed, it lists the most recently edited notes. Shift+Ctrl+P runs a command or option by name.
