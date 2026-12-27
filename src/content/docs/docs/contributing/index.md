@@ -22,7 +22,7 @@ To make an app of your own, start with [Developers](/docs/developers/): the `riv
 - **New apps.** [Building a Rivet app](/docs/contributing/building-an-app/) is the outline.
 - **Shell plugins.** A plugin is its own program in any language. Share yours by adding it to [`shell/registry.json`](https://github.com/rivetsoft/plugins/blob/main/shell/registry.json) in a pull request on [rivetsoft/plugins](https://github.com/rivetsoft/plugins); Rivet Shell's Get Plugins list and the [Plugins page](/plugins/) read it. [Plugins and hooks](/docs/shell/plugins/) covers writing one.
 - **Docs fixes** on this site.
-- **Translations.** The apps speak Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese besides English. Each app's words are in its `locales/` folder, and [Rivet in other languages](https://github.com/rivetsoft/apps/blob/main/docs/i18n.md) has the rules for fixing or adding one.
+- **Translations.** Besides English, most of the apps come in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese. Those translations are machine-drafted, so fixes from people who speak the language are welcome. Each app's words are in its `locales/` folder, and [Rivet in other languages](https://github.com/rivetsoft/apps/blob/main/docs/i18n.md) has the rules for fixing or adding one.
 
 ## Reporting a bug
 
