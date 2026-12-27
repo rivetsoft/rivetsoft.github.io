@@ -1155,6 +1155,10 @@
     "message": "Beide",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "network_53ebc5": {
+    "message": "Netzwerk",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "commands_45e5f3": {
     "message": "Befehle",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1203,6 +1207,26 @@
     "message": "Drucken",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "accessibility_d66004": {
+    "message": "Barrierefreiheit",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "printers_eb6e4c": {
+    "message": "Drucker",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_opened_from_d7956c": {
+    "message": "Das Startmenü, vom Anfang der Leiste aus geöffnet: ein Suchfeld, angeheftete Apps, zuletzt verwendete Dateien und die Ein-/Aus-Buttons",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_power_dialog_in_the_a147a3": {
+    "message": "Der Ausschalt-Dialog mitten auf dem Bildschirm: dein Bild und dein Name neben Lock, Suspend, Log Out, Restart und Shut Down, jeweils mit einer Zeile und einer Buchstabentaste",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_docked_7f2e7a": {
+    "message": "Die Bildschirmtastatur, am unteren Bildschirmrand angedockt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_snip_asking_what_to_efdec3": {
     "message": "Rivet Snip fragt, was mit welchem Ton aufgenommen werden soll, daneben wird eine fertige Aufnahme gekürzt",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1213,6 +1237,10 @@
   },
   "displays_98d152": {
     "message": "Bildschirme",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "launcher_2aeb56": {
+    "message": "Starter",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_terminal_with_three_panes_409b85": {
@@ -2787,8 +2815,12 @@
     "message": "Ein Starter mit Befehlen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_opens_in_the_middle_872ece": {
-    "message": "Er öffnet sich mitten auf dem Bildschirm und durchsucht die installierten Apps.",
+  "it_opens_in_the_middle_db2ecd": {
+    "message": "Er öffnet sich mitten auf dem Bildschirm und durchsucht deine Apps und deine Dateien.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finds_files_in_documents_desktop_0b1902": {
+    "message": "Findet Dateien in Dokumente, Schreibtisch, Downloads und deinen Rivet-Notes-Vaults, nach Namen oder nach den Wörtern darin",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "runs_a_command_such_as_f44cee": {
@@ -2829,6 +2861,82 @@
   },
   "a_plugin_can_add_a_b938b5": {
     "message": "Ein Plugin kann ein Leisten-Element, ein Menü und Starter-Einträge hinzufügen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "get_plugins_on_settings_plugins_8327e6": {
+    "message": "Get Plugins, auf der Seite Plugins der Einstellungen, installiert sie",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_start_menu_for_people_5aa7de": {
+    "message": "Ein Startmenü für alle, die lieber klicken.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turn_it_on_from_settings_76cfba": {
+    "message": "Schalte es auf der Seite Plugins der Einstellungen ein, und sein Knopf sitzt am Anfang der Leiste.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_search_box_you_type_db2a83": {
+    "message": "Ein Suchfeld, in das du sofort tippst",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_pinned_apps_in_a_665be7": {
+    "message": "Deine angehefteten Apps im Raster, dann All Apps nach Kategorie oder von A bis Z",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_recent_files_your_name_00320e": {
+    "message": "Deine zuletzt verwendeten Dateien, dein Name und dein Bild",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_a_tap_on_1e6e22": {
+    "message": "Unter Softcore öffnet es ein Tipp auf Super",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_power_dialog_with_second_6670c5": {
+    "message": "Ein Ausschalt-Dialog, der es sich noch mal überlegt.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_suspend_log_out_restart_cbb708": {
+    "message": "Lock, Suspend, Log Out, Restart und Shut Down mitten auf dem Bildschirm, jeweils mit einer Zeile dazu, was es tut.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "restart_and_shut_down_count_6851d9": {
+    "message": "Restart und Shut Down zählen von 30 Sekunden herunter, damit du einen Ausrutscher zurücknehmen kannst",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "log_out_asks_first_ecb4bb": {
+    "message": "Log Out fragt erst nach",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_letter_key_for_each_574bb8": {
+    "message": "Eine Buchstabentaste für jede Aktion",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_style_draws_its_own_e12f64": {
+    "message": "Jeder Stil zeichnet seinen eigenen: Aged Beige bringt die Ausschalt-Dialoge seiner Jahre zurück",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "type_without_a_keyboard_well_5143c8": {
+    "message": "Tippen ohne Tastatur. Na ja, ohne echte.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_types_ae53ff": {
+    "message": "Die Bildschirmtastatur tippt in das Fenster, das du gerade benutzt, mit den Tasten deines eigenen Layouts.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "docks_along_the_bottom_or_6a1ce7": {
+    "message": "Dockt unten an oder schwebt dort, wohin du sie ziehst, in fünf Größen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dwell_typing_rest_the_pointer_9d051e": {
+    "message": "Tippen durch Verweilen: Lass den Zeiger auf einer Taste ruhen, und sie tippt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turned_on_from_settings_accessibility_1b1be7": {
+    "message": "Eingeschaltet auf der Seite Accessibility der Einstellungen, neben High contrast, größerem Text und Reduce motion",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_works_with_the_pointer_5a3f5c": {
+    "message": "Vorerst funktioniert sie mit dem Zeiger; Touch kommt in einer späteren Version",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_overview_open_on_its_97ec15": {
@@ -2915,15 +3023,15 @@
     "message": "Einstellungen für alles.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "twenty_five_pages_from_wallpaper_408a1a": {
-    "message": "Fünfundzwanzig Seiten, von Wallpaper, Appearance und Panels bis Desktop, Sound, Clipboard und Idle & Lock, und eine weitere für Softcore, wenn du es nutzt.",
+  "twenty_five_pages_from_wallpaper_42ad4d": {
+    "message": "Fünfundzwanzig Seiten, von Wallpaper, Appearance und Panels bis Network, Printers, Accessibility und Idle & Lock, und eine weitere für Softcore, wenn du es nutzt.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_8fc9a6": {
+  "rivet_shell_s_settings_on_aca3d3": {
     "message": "Einstellungen von Rivet Shell, Seite Appearance, mit der Farbvorschau, dem Stil und den Mauszeigern",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_b2ea96": {
+  "rivet_shell_s_settings_on_000040": {
     "message": "Einstellungen von Rivet Shell, Seite Appearance, mit dynamischen Icons und der Wahl von Kachelform und Finish",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2931,7 +3039,7 @@
     "message": "Dynamische Icons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_panels_page_c68359": {
+  "rivet_shell_s_settings_on_193489": {
     "message": "Einstellungen von Rivet Shell, Seite Panels, mit schwebender oberer Leiste und ihren Elementen",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2939,19 +3047,19 @@
     "message": "Leisten",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_desktop_page_6c2ca6": {
+  "rivet_shell_s_settings_on_6cfa69": {
     "message": "Einstellungen von Rivet Shell, Seite Desktop, mit dem Schalter der Übersicht und ihren Tabs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_widgets_page_e1ac4b": {
-    "message": "Einstellungen von Rivet Shell, Seite Widgets, mit Uhr und Systemwerten",
+  "rivet_shell_s_settings_on_8c0684": {
+    "message": "Einstellungen von Rivet Shell, Seite Widgets, mit Uhr, Systemwerten und Wetter auf dem Desktop",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "widgets_bf8a66": {
     "message": "Widgets",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_261531": {
+  "rivet_shell_s_settings_on_4e5d33": {
     "message": "Einstellungen von Rivet Shell, Seite Appearance, Title bars: eine Vorschau, der Look der Knöpfe, Seite und Knöpfe, der Titel, die Höhe, das App-Icon und andere Fenster",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2959,12 +3067,28 @@
     "message": "Die Seite Displays von Rivet Shell, mit drei angeordneten Bildschirmen und Auflösung, Bildwiederholrate, Skalierung und Drehung des ersten",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_plugins_page_162f45": {
-    "message": "Einstellungen von Rivet Shell, Seite Plugins, mit den offiziellen Plugins Notes und FTP",
+  "rivet_shell_s_settings_on_37303e": {
+    "message": "Einstellungen von Rivet Shell, Seite Plugins, mit Disk Space, Start Menu und Get Plugins",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "early_so_rough_edges_are_d42f00": {
-    "message": "Noch früh, also rechne mit rauen Kanten. Es lässt sich auch mit Rust 1.88 oder neuer aus dem Quellcode bauen.",
+  "rivet_shell_s_settings_on_430977": {
+    "message": "Einstellungen von Rivet Shell, Seite Launcher, mit Raster oder Liste, dem Ort, an dem er sich öffnet, und seiner Größe",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_1e9df5": {
+    "message": "Einstellungen von Rivet Shell, Seite Network, mit einer Kabelverbindung und WLAN-Netzen zum Beitreten, Vergessen oder Einrichten unter Details",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_1b5f38": {
+    "message": "Einstellungen von Rivet Shell, Seite Printers, mit zwei Druckern, einer Warteschlange und Knöpfen zum Pausieren, Abbrechen und Drucken einer Testseite",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_5746eb": {
+    "message": "Einstellungen von Rivet Shell, Seite Accessibility, mit High contrast, Text size, Reduce motion und der Bildschirmtastatur",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alpha_the_on_screen_keyboard_c1e0ed": {
+    "message": "Alpha: Die Bildschirmtastatur versteht noch kein Touch, und mehr ist unterwegs. Es lässt sich auch mit Rust 1.88 oder neuer aus dem Quellcode bauen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_to_build_and_run_835bba": {

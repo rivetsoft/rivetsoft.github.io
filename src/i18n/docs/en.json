@@ -3639,10 +3639,6 @@
     "message": "Display",
     "description": "Shown on /docs/developers/icons/."
   },
-  "network_53ebc5": {
-    "message": "Network",
-    "description": "Shown on /docs/developers/icons/, /docs/plugins/safety/."
-  },
   "bluetooth_c3b414": {
     "message": "Bluetooth",
     "description": "Shown on /docs/developers/icons/."
@@ -8143,6 +8139,30 @@
     "message": "Lock screen and idle",
     "description": "Shown on /docs/shell/."
   },
+  "start_menu_d49f88": {
+    "message": "Start Menu",
+    "description": "Shown on /docs/shell/."
+  },
+  "power_menu_e53897": {
+    "message": "Power menu",
+    "description": "Shown on /docs/shell/."
+  },
+  "files_in_the_launcher_6244e1": {
+    "message": "Files in the launcher",
+    "description": "Shown on /docs/shell/."
+  },
+  "on_screen_keyboard_fcc2ff": {
+    "message": "On-screen keyboard",
+    "description": "Shown on /docs/shell/."
+  },
+  "network_bluetooth_and_vpn_53c0fd": {
+    "message": "Network, Bluetooth and VPN",
+    "description": "Shown on /docs/shell/."
+  },
+  "on_softcore_5b1398": {
+    "message": "On Softcore",
+    "description": "Shown on /docs/shell/."
+  },
   "wallpaper_and_icons_90fade": {
     "message": "Wallpaper and icons",
     "description": "Shown on /docs/shell/."
@@ -8151,16 +8171,16 @@
     "message": "What it needs",
     "description": "Shown on /docs/shell/."
   },
-  "rivet_shell_is_a_wayland_e463b9": {
-    "message": "Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), quick settings, notifications, an on-screen display, a dock, a launcher, widgets, the HUD, an overview, a lock screen, and the wallpaper.",
+  "rivet_shell_is_a_wayland_f96671": {
+    "message": "Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), quick settings, notifications, an on-screen display, a dock, a launcher, a Start Menu, widgets, the HUD, an overview, an on-screen keyboard, a lock screen, and the wallpaper.",
     "description": "Shown on /docs/shell/."
   },
   "rivet_shell_the_panel_widgets_a4f4f2": {
     "message": "Rivet Shell: the panel, widgets and dock over a wallpaper",
     "description": "Shown on /docs/shell/."
   },
-  "the_launcher_also_evaluates_a_7533cb": {
-    "message": "The launcher also evaluates a sum. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.",
+  "the_launcher_also_finds_your_2ad7cf": {
+    "message": "The launcher also finds your files and works out sums. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.",
     "description": "Shown on /docs/shell/."
   },
   "it_talks_to_the_compositor_462758": {
@@ -8211,12 +8231,8 @@
     "message": "Arranges the desktop’s widgets",
     "description": "Shown on /docs/shell/."
   },
-  "overview_fed758": {
-    "message": "overview",
-    "description": "Shown on /docs/shell/."
-  },
-  "opens_or_closes_the_overview_63744a": {
-    "message": "Opens or closes the overview",
+  "opens_or_closes_the_overview_2815f2": {
+    "message": "Opens or closes the overview, or arranges it",
     "description": "Shown on /docs/shell/."
   },
   "control_center_b09d97": {
@@ -8237,6 +8253,22 @@
   },
   "opens_or_closes_that_popup_ef082b": {
     "message": "Opens or closes that popup",
+    "description": "Shown on /docs/shell/."
+  },
+  "plugin_id_868b45": {
+    "message": "plugin ID",
+    "description": "Shown on /docs/shell/."
+  },
+  "opens_or_closes_a_plugin_ee4c98": {
+    "message": "Opens or closes a plugin’s popup; add <0/>, <1/> or",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "softcore_597298": {
+    "message": "softcore",
+    "description": "Shown on /docs/shell/."
+  },
+  "the_softcore_item_s_popup_614598": {
+    "message": "The Softcore item’s popup, on Softcore",
     "description": "Shown on /docs/shell/."
   },
   "app_menu_724c92": {
@@ -8299,8 +8331,24 @@
     "message": ", <0/>, <1/>, or a picture’s path",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_wallpaper_from_the_wallpaper_e213f2": {
-    "message": "The wallpaper, from the wallpaper folder",
+  "the_wallpaper_from_the_wallpaper_87f0ca": {
+    "message": "The wallpaper, from the wallpaper folder; <0/> alone opens the wallpaper item’s popup",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_on_screen_keyboard_types_9b5c9f": {
+    "message": "The on-screen keyboard; <0/> types the text",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "zooms_the_screen_softcore_s_519ce7": {
+    "message": "Zooms the screen: Softcore’s magnifier, or Hyprland’s zoom. Does nothing on other compositors",
+    "description": "Shown on /docs/shell/."
+  },
+  "reindex_797161": {
+    "message": "reindex",
+    "description": "Shown on /docs/shell/."
+  },
+  "builds_the_launcher_s_file_9e98ae": {
+    "message": "Builds the launcher’s file index again",
     "description": "Shown on /docs/shell/."
   },
   "locks_or_unlocks_the_screen_26df6a": {
@@ -8346,6 +8394,86 @@
   "the_overview_is_a_dashboard_8c81bc": {
     "message": "The overview is a dashboard you can arrange, with tabs for media, the calendar, quick settings, the weather and the wallpaper. Turn it on for the clock on Settings’ Desktop page, or in the clock’s options, and a click on the clock opens it. <0/> opens it from a key. The Desktop page also holds the HUD, which moved there from Widgets.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_start_menu_is_for_297e48": {
+    "message": "The Start Menu is for anyone who’d rather click than type. Turn it on from Settings’ Plugins page and its button goes at the start of the panel.",
+    "description": "Shown on /docs/shell/."
+  },
+  "it_has_a_search_box_bf7194": {
+    "message": "It has a search box you type into right away, your pinned apps in a grid (drag to reorder, right-click to pin or unpin), All Apps by category or A to Z, your recent files, your name and picture, and Lock, Suspend, Log Out, Restart and Shut Down. On Softcore it can open when you tap Super on its own. It works from the keyboard and with a screen reader.",
+    "description": "Shown on /docs/shell/."
+  },
+  "on_a_new_setup_the_f9ede5": {
+    "message": "On a new setup, the power menu opens as a dialog in the middle of the screen, with your picture and name, a line about what each action does, and a letter key for each. Restart and Shut Down count down from 30 seconds, so you can take back a slip, and Log Out asks first. The list and the row are still there under the Power item’s settings.",
+    "description": "Shown on /docs/shell/."
+  },
+  "type_a_few_words_in_96ef53": {
+    "message": "Type a few words in the launcher and the files in Documents, Desktop, Downloads and your Rivet Notes vaults that have them in their name or their text show under Files, with the words around the match. Enter opens one, and Ctrl+Enter or its right-click menu shows it in the file manager.",
+    "description": "Shown on /docs/shell/."
+  },
+  "it_reads_plain_text_markdown_9d182e": {
+    "message": "It reads plain text, Markdown, code, OpenDocument and Office files, and PDFs when Rivet Reader’s PDF engine is installed. Hidden folders, anything a <0/> leaves out, and keys, keyrings and browser profiles are never read, and nothing it reads leaves the computer.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_index_is_built_in_bb7a09": {
+    "message": "The index is built in the background at the lowest priority, waits while the computer runs on its battery or is busy, and stays under 256 MB. The Files card on Settings’ Launcher page has the switch, folders to add or leave out, and Rebuild Index.",
+    "description": "Shown on /docs/shell/."
+  },
+  "settings_accessibility_page_has_high_b1b1f0": {
+    "message": "Settings’ Accessibility page has High contrast, a text size for the Rivet apps (up to twice the size) and Reduce motion. Running apps change at once. With high contrast on, backgrounds are plain black or white and the accent is darkened or lightened until it reads against them, in every style.",
+    "description": "Shown on /docs/shell/."
+  },
+  "settings_x27_accessibility_page_with_3572ac": {
+    "message": "Settings&#x27; Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard",
+    "description": "Shown on /docs/shell/."
+  },
+  "turn_the_on_screen_keyboard_0984b3": {
+    "message": "Turn the on-screen keyboard on from the Accessibility page. It types into whatever window has the keyboard, with the keys of your own layout, Shift and Caps Lock, a symbols page with the function keys, arrows, and Ctrl, Alt, Super and AltGr that hold for the next key. A held key repeats.",
+    "description": "Shown on /docs/shell/."
+  },
+  "it_comes_up_when_a_8fc409": {
+    "message": "It comes up when a text field is ready for typing, where the compositor says so, and from the Keyboard panel item, <0/> or Mod+Alt+K on Softcore. It docks along the bottom or floats where you drag it, in five sizes. With dwell typing, rest the pointer on a key and it types, with no button to press. It works with the pointer for now; touch comes in a later release.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "settings_has_a_page_for_3aa8ca": {
+    "message": "Settings has a page for each. Network lists wired connections and the Wi-Fi networks to join or forget.",
+    "description": "Shown on /docs/shell/."
+  },
+  "settings_x27_network_page_with_45eeb9": {
+    "message": "Settings&#x27; Network page, with a wired connection and Wi-Fi networks to join, forget or set up in Details",
+    "description": "Shown on /docs/shell/."
+  },
+  "details_on_a_wired_or_2a59a5": {
+    "message": "<0>Details</0>, on a wired or saved Wi-Fi connection, sets IPv4 and IPv6 to automatic or manual addresses, DNS servers, the proxy, whether it connects automatically and whether it’s metered.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "join_another_network_joins_a_0176a1": {
+    "message": "<0>Join Another Network</0> joins a hidden network or a WPA2 or WPA3 Enterprise one (PEAP, TTLS, or TLS with a certificate).",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "share_shows_a_saved_network_e37e73": {
+    "message": "<0>Share</0> shows a saved network as a QR code for a phone, and <1>Hotspot</1> shares this computer’s connection over Wi-Fi.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "vpn_import_a_file_adds_925585": {
+    "message": "<0>VPN</0>: Import a File adds a WireGuard <1/> or, with NetworkManager’s OpenVPN plugin installed, an OpenVPN <2/>, and Forget removes a connection.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "bluetooth_pairs_devices_that_show_0b85f0": {
+    "message": "<0>Bluetooth</0> pairs devices that show a code to compare, ask for one to be typed, or have a PIN. Devices show their battery, and Details has Connect automatically, a headset’s sound profile and Send a File.",
+    "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "settings_printers_page_shows_each_d35d03": {
+    "message": "Settings’ Printers page shows each printer’s state and queue. Pause or cancel jobs, set the default, print a test page, and add or remove printers. It works with CUPS.",
+    "description": "Shown on /docs/shell/."
+  },
+  "settings_x27_printers_page_with_2c7677": {
+    "message": "Settings&#x27; Printers page, with two printers, a queue and buttons to pause, cancel and print a test page",
+    "description": "Shown on /docs/shell/."
+  },
+  "under_softcore_settings_has_a_0491c9": {
+    "message": "Under Softcore, Settings has a Softcore page too. Its Session card chooses whether your windows reopen when you log in: ask first, always, or off. Its Keys cards change Softcore’s keys: press Change and then the new keys. Settings says when Softcore already uses them, and Reset puts back the ones Softcore starts with.",
+    "description": "Shown on /docs/shell/."
   },
   "settings_wallpaper_picks_the_picture_ff983e": {
     "message": "Settings, Wallpaper picks the picture, and the shell shows it on every screen and makes the desktop’s colors from it. The wallpaper item, added on the Panels page, shows the pictures in your wallpaper folder, with previous, random and next.",
@@ -8395,8 +8523,8 @@
     "message": "What went wrong, when the shell stopped",
     "description": "Shown on /docs/shell/."
   },
-  "if_a_tool_is_missing_b65f53": {
-    "message": "If a tool is missing, that control simply does not show. The list includes <0/>, <1/> (the Sound popup and page), <2/>, <3/>, <4/>, <5/>, <6/>, and <7/>. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens’ colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.",
+  "if_a_tool_is_missing_184046": {
+    "message": "If a tool is missing, that control simply does not show. The list includes <0/>, <1/> (the Sound popup and page), <2/>, <3/> (the Network page too), <4/> (the Bluetooth page too), <5/>, <6/>, and <7/>. The Printers page works with CUPS. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens’ colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "on_freebsd_the_battery_comes_e7bc42": {
@@ -11457,10 +11585,6 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
-    "description": "Shown on /docs/softcore/tools/."
-  },
-  "launcher_2aeb56": {
-    "message": "Launcher",
     "description": "Shown on /docs/softcore/tools/."
   },
   "wofi_363d88": {

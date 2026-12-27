@@ -1179,6 +1179,10 @@
     "message": "Both",
     "description": "Shown on /docs/developers/icons/, /releases/."
   },
+  "network_53ebc5": {
+    "message": "Network",
+    "description": "Shown on /docs/developers/icons/, /docs/plugins/safety/, /shell/."
+  },
   "commands_45e5f3": {
     "message": "Commands",
     "description": "Shown on 4 pages."
@@ -1227,6 +1231,26 @@
     "message": "Print",
     "description": "Shown on /docs/reader/, /reader/."
   },
+  "accessibility_d66004": {
+    "message": "Accessibility",
+    "description": "Shown on /docs/shell/, /shell/."
+  },
+  "printers_eb6e4c": {
+    "message": "Printers",
+    "description": "Shown on /docs/shell/, /shell/."
+  },
+  "the_start_menu_opened_from_d7956c": {
+    "message": "The Start Menu, opened from the start of the panel: a search box, pinned apps, recent files and the power buttons",
+    "description": "Shown on /docs/shell/, /shell/."
+  },
+  "the_power_dialog_in_the_a147a3": {
+    "message": "The power dialog in the middle of the screen: your picture and name beside Lock, Suspend, Log Out, Restart and Shut Down, each with a line and a letter key",
+    "description": "Shown on /docs/shell/, /shell/."
+  },
+  "the_on_screen_keyboard_docked_7f2e7a": {
+    "message": "The on-screen keyboard docked along the bottom of the screen",
+    "description": "Shown on /docs/shell/, /shell/."
+  },
   "rivet_snip_asking_what_to_efdec3": {
     "message": "Rivet Snip asking what to record and with which sound, beside a finished recording being trimmed",
     "description": "Shown on /docs/snip/, /snip/."
@@ -1238,6 +1262,10 @@
   "displays_98d152": {
     "message": "Displays",
     "description": "Shown on /docs/softcore/settings/, /docs/softcore/tools/, /shell/."
+  },
+  "launcher_2aeb56": {
+    "message": "Launcher",
+    "description": "Shown on /docs/softcore/tools/, /shell/."
   },
   "rivet_terminal_with_three_panes_409b85": {
     "message": "Rivet Terminal with three panes",
@@ -2812,8 +2840,12 @@
     "message": "A launcher with commands.",
     "description": "Shown on /shell/."
   },
-  "it_opens_in_the_middle_872ece": {
-    "message": "It opens in the middle of the screen and searches installed apps.",
+  "it_opens_in_the_middle_db2ecd": {
+    "message": "It opens in the middle of the screen and searches your apps and your files.",
+    "description": "Shown on /shell/."
+  },
+  "finds_files_in_documents_desktop_0b1902": {
+    "message": "Finds files in Documents, Desktop, Downloads and your Rivet Notes vaults, by name or by the words in them",
     "description": "Shown on /shell/."
   },
   "runs_a_command_such_as_f44cee": {
@@ -2854,6 +2886,82 @@
   },
   "a_plugin_can_add_a_b938b5": {
     "message": "A plugin can add a panel item, a menu and launcher entries",
+    "description": "Shown on /shell/."
+  },
+  "get_plugins_on_settings_plugins_8327e6": {
+    "message": "Get Plugins, on Settings' Plugins page, installs them",
+    "description": "Shown on /shell/."
+  },
+  "a_start_menu_for_people_5aa7de": {
+    "message": "A Start Menu, for people who'd rather click.",
+    "description": "Shown on /shell/."
+  },
+  "turn_it_on_from_settings_76cfba": {
+    "message": "Turn it on from Settings' Plugins page and its button goes at the start of the panel.",
+    "description": "Shown on /shell/."
+  },
+  "a_search_box_you_type_db2a83": {
+    "message": "A search box you type into right away",
+    "description": "Shown on /shell/."
+  },
+  "your_pinned_apps_in_a_665be7": {
+    "message": "Your pinned apps in a grid, then All Apps by category or A to Z",
+    "description": "Shown on /shell/."
+  },
+  "your_recent_files_your_name_00320e": {
+    "message": "Your recent files, your name and picture",
+    "description": "Shown on /shell/."
+  },
+  "on_softcore_a_tap_on_1e6e22": {
+    "message": "On Softcore, a tap on Super opens it",
+    "description": "Shown on /shell/."
+  },
+  "a_power_dialog_with_second_6670c5": {
+    "message": "A power dialog with second thoughts.",
+    "description": "Shown on /shell/."
+  },
+  "lock_suspend_log_out_restart_cbb708": {
+    "message": "Lock, Suspend, Log Out, Restart and Shut Down in the middle of the screen, each with a line about what it does.",
+    "description": "Shown on /shell/."
+  },
+  "restart_and_shut_down_count_6851d9": {
+    "message": "Restart and Shut Down count down from 30 seconds, so you can take back a slip",
+    "description": "Shown on /shell/."
+  },
+  "log_out_asks_first_ecb4bb": {
+    "message": "Log Out asks first",
+    "description": "Shown on /shell/."
+  },
+  "a_letter_key_for_each_574bb8": {
+    "message": "A letter key for each action",
+    "description": "Shown on /shell/."
+  },
+  "every_style_draws_its_own_e12f64": {
+    "message": "Every style draws its own: Aged Beige brings back the shut-down dialogs of its years",
+    "description": "Shown on /shell/."
+  },
+  "type_without_a_keyboard_well_5143c8": {
+    "message": "Type without a keyboard. Well, a real one.",
+    "description": "Shown on /shell/."
+  },
+  "the_on_screen_keyboard_types_ae53ff": {
+    "message": "The on-screen keyboard types into the window you're using, with the keys of your own layout.",
+    "description": "Shown on /shell/."
+  },
+  "docks_along_the_bottom_or_6a1ce7": {
+    "message": "Docks along the bottom or floats where you drag it, in five sizes",
+    "description": "Shown on /shell/."
+  },
+  "dwell_typing_rest_the_pointer_9d051e": {
+    "message": "Dwell typing: rest the pointer on a key and it types",
+    "description": "Shown on /shell/."
+  },
+  "turned_on_from_settings_accessibility_1b1be7": {
+    "message": "Turned on from Settings' Accessibility page, beside High contrast, bigger text and Reduce motion",
+    "description": "Shown on /shell/."
+  },
+  "it_works_with_the_pointer_5a3f5c": {
+    "message": "It works with the pointer for now; touch comes in a later release",
     "description": "Shown on /shell/."
   },
   "the_overview_open_on_its_97ec15": {
@@ -2940,56 +3048,72 @@
     "message": "Settings for all of it.",
     "description": "Shown on /shell/."
   },
-  "twenty_five_pages_from_wallpaper_408a1a": {
-    "message": "Twenty-five pages, from Wallpaper, Appearance and Panels to Desktop, Sound, Clipboard and Idle & Lock, and one more for Softcore when you run it.",
+  "twenty_five_pages_from_wallpaper_42ad4d": {
+    "message": "Twenty-five pages, from Wallpaper, Appearance and Panels to Network, Printers, Accessibility and Idle & Lock, and one more for Softcore when you run it.",
     "description": "Shown on /shell/."
   },
-  "rivet_shell_settings_appearance_page_8fc9a6": {
-    "message": "Rivet Shell settings, Appearance page, with the color preview, the style and the cursors",
+  "rivet_shell_s_settings_on_aca3d3": {
+    "message": "Rivet Shell's Settings on the Appearance page, with the color preview, the style and the cursors",
     "description": "Shown on /shell/."
   },
-  "rivet_shell_settings_appearance_page_b2ea96": {
-    "message": "Rivet Shell settings, Appearance page, with dynamic icons and their choices of tile shape and finish",
+  "rivet_shell_s_settings_on_000040": {
+    "message": "Rivet Shell's Settings on the Appearance page, with dynamic icons and their choices of tile shape and finish",
     "description": "Shown on /shell/."
   },
   "dynamic_icons_5c240d": {
     "message": "Dynamic icons",
     "description": "Shown on /shell/."
   },
-  "rivet_shell_settings_panels_page_c68359": {
-    "message": "Rivet Shell settings, Panels page, with a floating top panel and its items",
+  "rivet_shell_s_settings_on_193489": {
+    "message": "Rivet Shell's Settings on the Panels page, with a floating top panel and its items",
     "description": "Shown on /shell/."
   },
   "panels_8dfeed": {
     "message": "Panels",
     "description": "Shown on /shell/."
   },
-  "rivet_shell_settings_desktop_page_6c2ca6": {
-    "message": "Rivet Shell settings, Desktop page, with the overview's switch and its tabs",
+  "rivet_shell_s_settings_on_6cfa69": {
+    "message": "Rivet Shell's Settings on the Desktop page, with the overview's switch and its tabs",
     "description": "Shown on /shell/."
   },
-  "rivet_shell_settings_widgets_page_e1ac4b": {
-    "message": "Rivet Shell settings, Widgets page, with the clock and system readings",
+  "rivet_shell_s_settings_on_8c0684": {
+    "message": "Rivet Shell's Settings on the Widgets page, with the clock, system readings and weather on the desktop",
     "description": "Shown on /shell/."
   },
   "widgets_bf8a66": {
     "message": "Widgets",
     "description": "Shown on /shell/."
   },
-  "rivet_shell_settings_appearance_page_261531": {
-    "message": "Rivet Shell settings, Appearance page, Title bars: a preview, the button look, side and buttons, the title, the height, the app icon and other windows",
+  "rivet_shell_s_settings_on_4e5d33": {
+    "message": "Rivet Shell's Settings on the Appearance page, Title bars: a preview, the button look, side and buttons, the title, the height, the app icon and other windows",
     "description": "Shown on /shell/."
   },
   "rivet_shell_s_displays_page_741d02": {
     "message": "Rivet Shell's Displays page, with three screens arranged and the first one's resolution, refresh rate, scale and rotation",
     "description": "Shown on /shell/."
   },
-  "rivet_shell_settings_plugins_page_162f45": {
-    "message": "Rivet Shell settings, Plugins page, with the official Notes and FTP plugins",
+  "rivet_shell_s_settings_on_37303e": {
+    "message": "Rivet Shell's Settings on the Plugins page, with Disk Space, the Start Menu and Get Plugins",
     "description": "Shown on /shell/."
   },
-  "early_so_rough_edges_are_d42f00": {
-    "message": "Early, so rough edges are expected. It also builds from source with Rust 1.88 or newer.",
+  "rivet_shell_s_settings_on_430977": {
+    "message": "Rivet Shell's Settings on the Launcher page, with a grid or a list, where it opens and its size",
+    "description": "Shown on /shell/."
+  },
+  "rivet_shell_s_settings_on_1e9df5": {
+    "message": "Rivet Shell's Settings on the Network page, with a wired connection and Wi-Fi networks to join, forget or set up in Details",
+    "description": "Shown on /shell/."
+  },
+  "rivet_shell_s_settings_on_1b5f38": {
+    "message": "Rivet Shell's Settings on the Printers page, with two printers, a queue and buttons to pause, cancel and print a test page",
+    "description": "Shown on /shell/."
+  },
+  "rivet_shell_s_settings_on_5746eb": {
+    "message": "Rivet Shell's Settings on the Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard",
+    "description": "Shown on /shell/."
+  },
+  "alpha_the_on_screen_keyboard_c1e0ed": {
+    "message": "Alpha: the on-screen keyboard doesn't take touch yet, and more is on the way. It also builds from source with Rust 1.88 or newer.",
     "description": "Shown on /shell/."
   },
   "how_to_build_and_run_835bba": {

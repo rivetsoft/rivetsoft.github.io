@@ -3639,10 +3639,6 @@
     "message": "Affichage",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "network_53ebc5": {
-    "message": "Réseau",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "bluetooth_c3b414": {
     "message": "Bluetooth",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8143,6 +8139,30 @@
     "message": "Écran de verrouillage et inactivité",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "start_menu_d49f88": {
+    "message": "Menu Démarrer",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "power_menu_e53897": {
+    "message": "Menu d’alimentation",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "files_in_the_launcher_6244e1": {
+    "message": "Des fichiers dans le lanceur",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_screen_keyboard_fcc2ff": {
+    "message": "Clavier à l’écran",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "network_bluetooth_and_vpn_53c0fd": {
+    "message": "Réseau, Bluetooth et VPN",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_5b1398": {
+    "message": "Sous Softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "wallpaper_and_icons_90fade": {
     "message": "Fond d’écran et icônes",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8151,16 +8171,16 @@
     "message": "Ce qu’il lui faut",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_a_wayland_e463b9": {
-    "message": "Rivet Shell est un shell Wayland. Il dessine un panneau (tu peux en avoir plusieurs), les réglages rapides, les notifications, un affichage à l’écran, un dock, un lanceur, des widgets, le HUD, une vue d’ensemble, un écran de verrouillage et le fond d’écran.",
+  "rivet_shell_is_a_wayland_f96671": {
+    "message": "Rivet Shell est un shell Wayland. Il dessine un panneau (tu peux en avoir plusieurs), les réglages rapides, les notifications, un affichage à l’écran, un dock, un lanceur, un menu Démarrer, des widgets, le HUD, une vue d’ensemble, un clavier à l’écran, un écran de verrouillage et le fond d’écran.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_the_panel_widgets_a4f4f2": {
     "message": "Rivet Shell : le panneau, les widgets et le dock sur un fond d’écran",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_launcher_also_evaluates_a_7533cb": {
-    "message": "Le lanceur calcule aussi une opération. Les widgets comprennent horloge, CPU, mémoire et batterie. Les notifications s’effacent quand mako ou dunst tourne déjà.",
+  "the_launcher_also_finds_your_2ad7cf": {
+    "message": "Le lanceur trouve aussi tes fichiers et fait les calculs. Les widgets comprennent horloge, CPU, mémoire et batterie. Les notifications s’effacent quand mako ou dunst tourne déjà.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_talks_to_the_compositor_462758": {
@@ -8211,12 +8231,8 @@
     "message": "Dispose les widgets du bureau",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "overview_fed758": {
-    "message": "overview",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "opens_or_closes_the_overview_63744a": {
-    "message": "Ouvre ou ferme la vue d’ensemble",
+  "opens_or_closes_the_overview_2815f2": {
+    "message": "Ouvre ou ferme la vue d’ensemble, ou l’arrange",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "control_center_b09d97": {
@@ -8237,6 +8253,22 @@
   },
   "opens_or_closes_that_popup_ef082b": {
     "message": "Ouvre ou ferme ce popup",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugin_id_868b45": {
+    "message": "plugin ID",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_a_plugin_ee4c98": {
+    "message": "Ouvre ou ferme le popup d’un plugin ; ajoute <0/>, <1/> ou",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_597298": {
+    "message": "softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_softcore_item_s_popup_614598": {
+    "message": "Le popup de l’élément Softcore, sous Softcore",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "app_menu_724c92": {
@@ -8299,8 +8331,24 @@
     "message": ", <0/>, <1/>, ou le chemin d’une image",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_wallpaper_from_the_wallpaper_e213f2": {
-    "message": "Le fond d’écran, depuis le dossier des fonds",
+  "the_wallpaper_from_the_wallpaper_87f0ca": {
+    "message": "Le fond d’écran, depuis le dossier des fonds ; <0/> seul ouvre le popup de l’élément du fond d’écran",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_types_9b5c9f": {
+    "message": "Le clavier à l’écran ; <0/> tape le texte",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zooms_the_screen_softcore_s_519ce7": {
+    "message": "Zoome l’écran : la loupe de Softcore ou le zoom de Hyprland. Ne fait rien sur les autres compositeurs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reindex_797161": {
+    "message": "reindex",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "builds_the_launcher_s_file_9e98ae": {
+    "message": "Reconstruit l’index des fichiers du lanceur",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "locks_or_unlocks_the_screen_26df6a": {
@@ -8345,6 +8393,86 @@
   },
   "the_overview_is_a_dashboard_8c81bc": {
     "message": "La vue d’ensemble est un tableau de bord que tu peux organiser, avec des onglets pour les médias, le calendrier, les réglages rapides, la météo et le fond d’écran. Active-la pour l’horloge sur la page Desktop de Settings, ou dans les options de l’horloge, et un clic sur l’horloge l’ouvre. <0/> l’ouvre depuis une touche. La page Desktop contient aussi le HUD, qui y a déménagé depuis Widgets.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_is_for_297e48": {
+    "message": "Le menu Démarrer est pour ceux qui préfèrent cliquer plutôt que taper. Active-le depuis la page Plugins des Réglages et son bouton se place au début du panneau.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_has_a_search_box_bf7194": {
+    "message": "Il a un champ de recherche où tu tapes tout de suite, tes applis épinglées en grille (glisse pour réordonner, clic droit pour épingler ou désépingler), All Apps par catégorie ou de A à Z, tes fichiers récents, ton nom et ta photo, et Lock, Suspend, Log Out, Restart et Shut Down. Sous Softcore, il peut s’ouvrir quand tu appuies sur Super seule. Il fonctionne au clavier et avec un lecteur d’écran.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_a_new_setup_the_f9ede5": {
+    "message": "Sur une nouvelle installation, le menu d’alimentation s’ouvre comme une boîte de dialogue au milieu de l’écran, avec ta photo et ton nom, une ligne sur ce que fait chaque action et une touche-lettre pour chacune. Restart et Shut Down décomptent 30 secondes, pour que tu puisses rattraper un faux pas, et Log Out demande d’abord. La liste et la rangée sont toujours là, dans les réglages de l’élément Power.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "type_a_few_words_in_96ef53": {
+    "message": "Tape quelques mots dans le lanceur et les fichiers de Documents, Bureau, Téléchargements et de tes vaults Rivet Notes qui les ont dans leur nom ou leur texte s’affichent sous Files, avec les mots autour de la correspondance. Enter en ouvre un, et Ctrl+Enter ou son menu du clic droit le montre dans le gestionnaire de fichiers.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_reads_plain_text_markdown_9d182e": {
+    "message": "Il lit le texte brut, le Markdown, le code, les fichiers OpenDocument et Office, et les PDF quand le moteur PDF de Rivet Reader est installé. Les dossiers cachés, tout ce qu’un <0/> écarte, ainsi que les clés, les trousseaux et les profils de navigateur ne sont jamais lus, et rien de ce qu’il lit ne quitte l’ordinateur.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_index_is_built_in_bb7a09": {
+    "message": "L’index se construit en arrière-plan avec la priorité la plus basse, attend tant que l’ordinateur est sur batterie ou occupé, et reste sous 256 Mo. La carte Files de la page Launcher des Réglages a l’interrupteur, les dossiers à ajouter ou à écarter, et Rebuild Index.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_accessibility_page_has_high_b1b1f0": {
+    "message": "La page Accessibility des Réglages a High contrast, une taille de texte pour les applis Rivet (jusqu’au double) et Reduce motion. Les applis ouvertes changent aussitôt. Avec le contraste élevé, les fonds sont en noir ou blanc uni et la couleur d’accent est assombrie ou éclaircie jusqu’à être lisible dessus, dans tous les styles.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_accessibility_page_with_3572ac": {
+    "message": "La page Accessibility des Réglages, avec High contrast, Text size, Reduce motion et le clavier à l’écran",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turn_the_on_screen_keyboard_0984b3": {
+    "message": "Active le clavier à l’écran depuis la page Accessibility. Il tape dans la fenêtre qui a le clavier, avec les touches de ta propre disposition, Shift et Caps Lock, une page de symboles avec les touches de fonction, les flèches, et Ctrl, Alt, Super et AltGr qui tiennent pour la touche suivante. Une touche maintenue se répète.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_comes_up_when_a_8fc409": {
+    "message": "Il apparaît quand un champ de texte est prêt pour la saisie, là où le compositeur le signale, et depuis l’élément Keyboard du panneau, <0/> ou Mod+Alt+K sous Softcore. Il s’ancre en bas ou flotte là où tu le fais glisser, en cinq tailles. Avec la saisie par maintien du pointeur, laisse le pointeur sur une touche et elle se tape, sans bouton à presser. Pour l’instant il fonctionne au pointeur ; le tactile arrive dans une version ultérieure.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_has_a_page_for_3aa8ca": {
+    "message": "Les Réglages ont une page pour chacun. Network liste les connexions filaires et les réseaux Wi-Fi à rejoindre ou à oublier.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_network_page_with_45eeb9": {
+    "message": "La page Network des Réglages, avec une connexion filaire et des réseaux Wi-Fi à rejoindre, oublier ou configurer dans Details",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "details_on_a_wired_or_2a59a5": {
+    "message": "<0>Details</0>, sur une connexion filaire ou Wi-Fi enregistrée, règle IPv4 et IPv6 sur des adresses automatiques ou manuelles, les serveurs DNS, le proxy, la connexion automatique ou non et si elle est limitée.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "join_another_network_joins_a_0176a1": {
+    "message": "<0>Join Another Network</0> rejoint un réseau masqué ou un réseau WPA2 ou WPA3 Enterprise (PEAP, TTLS, ou TLS avec un certificat).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_shows_a_saved_network_e37e73": {
+    "message": "<0>Share</0> affiche un réseau enregistré sous forme de code QR pour un téléphone, et <1>Hotspot</1> partage la connexion de cet ordinateur en Wi-Fi.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "vpn_import_a_file_adds_925585": {
+    "message": "<0>VPN</0> : Import a File ajoute un <1/> WireGuard ou, avec le plugin OpenVPN de NetworkManager installé, un <2/> OpenVPN, et Forget supprime une connexion.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bluetooth_pairs_devices_that_show_0b85f0": {
+    "message": "<0>Bluetooth</0> appaire les appareils qui affichent un code à comparer, en demandent un à taper ou ont un code PIN. Les appareils montrent leur batterie, et Details a Connect automatically, le profil sonore d’un casque et Send a File.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_printers_page_shows_each_d35d03": {
+    "message": "La page Printers des Réglages montre l’état et la file d’attente de chaque imprimante. Mets en pause ou annule des tâches, choisis l’imprimante par défaut, imprime une page de test, et ajoute ou retire des imprimantes. Elle fonctionne avec CUPS.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_printers_page_with_2c7677": {
+    "message": "La page Printers des Réglages, avec deux imprimantes, une file d’attente et des boutons pour mettre en pause, annuler et imprimer une page de test",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "under_softcore_settings_has_a_0491c9": {
+    "message": "Sous Softcore, les Réglages ont aussi une page Softcore. Sa carte Session choisit si tes fenêtres se rouvrent à la connexion : demander d’abord, toujours, ou jamais. Ses cartes Keys changent les touches de Softcore : appuie sur Change puis sur les nouvelles touches. Les Réglages préviennent quand Softcore les utilise déjà, et Reset remet celles d’origine de Softcore.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "settings_wallpaper_picks_the_picture_ff983e": {
@@ -8395,8 +8523,8 @@
     "message": "Ce qui s’est mal passé, quand le shell s’est arrêté",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_a_tool_is_missing_b65f53": {
-    "message": "S’il manque un outil, la commande correspondante n’apparaît simplement pas. La liste comprend <0/>, <1/> (le popup et la page Sound), <2/>, <3/>, <4/>, <5/>, <6/> et <7/>. La musique et la vidéo demandent seulement un lecteur qui parle MPRIS. Night Light ne demande aucun outil : sur un compositeur qui laisse les programmes régler les couleurs des écrans (wlr-gamma-control), Softcore compris, le shell les teinte lui-même, depuis la page Displays. Tant qu’un autre programme de lumière nocturne comme wlsunset ou gammastep tourne, le shell lui laisse les écrans.",
+  "if_a_tool_is_missing_184046": {
+    "message": "S’il manque un outil, la commande correspondante n’apparaît simplement pas. La liste comprend <0/>, <1/> (le popup et la page Sound), <2/>, <3/> (la page Network aussi), <4/> (la page Bluetooth aussi), <5/>, <6/> et <7/>. La page Printers fonctionne avec CUPS. La musique et la vidéo demandent seulement un lecteur qui parle MPRIS. Night Light ne demande aucun outil : sur un compositeur qui laisse les programmes régler les couleurs des écrans (wlr-gamma-control), Softcore compris, le shell les teinte lui-même, depuis la page Displays. Tant qu’un autre programme de lumière nocturne comme wlsunset ou gammastep tourne, le shell lui laisse les écrans.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_freebsd_the_battery_comes_e7bc42": {
@@ -11457,10 +11585,6 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "launcher_2aeb56": {
-    "message": "Lanceur",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "wofi_363d88": {

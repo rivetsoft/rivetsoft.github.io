@@ -1155,6 +1155,10 @@
     "message": "两者",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "network_53ebc5": {
+    "message": "网络",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "commands_45e5f3": {
     "message": "命令",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1203,6 +1207,26 @@
     "message": "打印",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "accessibility_d66004": {
+    "message": "无障碍",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "printers_eb6e4c": {
+    "message": "打印机",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_opened_from_d7956c": {
+    "message": "从面板起始处打开的开始菜单：搜索框、固定的应用、最近的文件和电源按钮",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_power_dialog_in_the_a147a3": {
+    "message": "屏幕中央的电源对话框：你的头像和名字旁边是 Lock、Suspend、Log Out、Restart 和 Shut Down，每项都有一行说明和一个字母键",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_docked_7f2e7a": {
+    "message": "停靠在屏幕底部的屏幕键盘",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_snip_asking_what_to_efdec3": {
     "message": "Rivet Snip 询问录制什么、用哪种声音，旁边是一段录好的视频正在剪裁",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1213,6 +1237,10 @@
   },
   "displays_98d152": {
     "message": "显示器",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "launcher_2aeb56": {
+    "message": "启动器",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_terminal_with_three_panes_409b85": {
@@ -2787,8 +2815,12 @@
     "message": "会执行命令的启动器。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_opens_in_the_middle_872ece": {
-    "message": "它在屏幕中央打开，搜索已安装的应用。",
+  "it_opens_in_the_middle_db2ecd": {
+    "message": "它在屏幕中央打开，搜索你的应用和文件。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finds_files_in_documents_desktop_0b1902": {
+    "message": "在“文档”“桌面”“下载”和你的 Rivet Notes 笔记库里找文件，按文件名或按里面的字词都行",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "runs_a_command_such_as_f44cee": {
@@ -2829,6 +2861,82 @@
   },
   "a_plugin_can_add_a_b938b5": {
     "message": "插件可以添加面板项、菜单和启动器条目",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "get_plugins_on_settings_plugins_8327e6": {
+    "message": "设置的 Plugins 页面里的 Get Plugins 负责安装",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_start_menu_for_people_5aa7de": {
+    "message": "开始菜单，给更爱点鼠标的人。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turn_it_on_from_settings_76cfba": {
+    "message": "在设置的 Plugins 页面打开它，按钮就出现在面板的起始处。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_search_box_you_type_db2a83": {
+    "message": "一打开就能输入的搜索框",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_pinned_apps_in_a_665be7": {
+    "message": "固定的应用排成网格，然后是按分类或按 A 到 Z 排列的 All Apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_recent_files_your_name_00320e": {
+    "message": "最近的文件，还有你的名字和头像",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_a_tap_on_1e6e22": {
+    "message": "在 Softcore 上，按一下 Super 键就能打开",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_power_dialog_with_second_6670c5": {
+    "message": "允许你反悔的电源对话框。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_suspend_log_out_restart_cbb708": {
+    "message": "Lock、Suspend、Log Out、Restart 和 Shut Down 摆在屏幕中央，每项都有一行说明它做什么。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "restart_and_shut_down_count_6851d9": {
+    "message": "Restart 和 Shut Down 会从 30 秒开始倒数，手滑了还能收回",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "log_out_asks_first_ecb4bb": {
+    "message": "Log Out 会先问一声",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_letter_key_for_each_574bb8": {
+    "message": "每个操作都有一个字母键",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_style_draws_its_own_e12f64": {
+    "message": "每种风格都有自己的画法：Aged Beige 把它那个年代的关机对话框带了回来",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "type_without_a_keyboard_well_5143c8": {
+    "message": "没有键盘也能打字。好吧，是没有实体键盘。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_types_ae53ff": {
+    "message": "屏幕键盘会往你正在用的窗口里输入，用的是你自己键盘布局的按键。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "docks_along_the_bottom_or_6a1ce7": {
+    "message": "停靠在底部，或者浮在你拖到的地方，有五种大小",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dwell_typing_rest_the_pointer_9d051e": {
+    "message": "悬停输入：把指针停在某个键上，它就会输入",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turned_on_from_settings_accessibility_1b1be7": {
+    "message": "在设置的 Accessibility 页面打开，旁边还有 High contrast、更大的文字和 Reduce motion",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_works_with_the_pointer_5a3f5c": {
+    "message": "目前用指针操作；触摸会在以后的版本里加入",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_overview_open_on_its_97ec15": {
@@ -2915,15 +3023,15 @@
     "message": "什么都能设置。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "twenty_five_pages_from_wallpaper_408a1a": {
-    "message": "二十五个页面，从 Wallpaper、Appearance 和 Panels 到 Desktop、Sound、Clipboard 和 Idle & Lock，运行 Softcore 时还多一页给它。",
+  "twenty_five_pages_from_wallpaper_42ad4d": {
+    "message": "二十五个页面，从 Wallpaper、Appearance 和 Panels 到 Network、Printers、Accessibility 和 Idle & Lock，运行 Softcore 时还多一页给它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_8fc9a6": {
+  "rivet_shell_s_settings_on_aca3d3": {
     "message": "Rivet Shell 设置的 Appearance 页面，包括颜色预览、风格和光标",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_b2ea96": {
+  "rivet_shell_s_settings_on_000040": {
     "message": "Rivet Shell 设置的 Appearance 页面，包括动态图标及其底板形状和质感选项",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2931,7 +3039,7 @@
     "message": "动态图标",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_panels_page_c68359": {
+  "rivet_shell_s_settings_on_193489": {
     "message": "Rivet Shell 设置的 Panels 页面，显示悬浮的顶部面板及其项目",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2939,19 +3047,19 @@
     "message": "面板",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_desktop_page_6c2ca6": {
+  "rivet_shell_s_settings_on_6cfa69": {
     "message": "Rivet Shell 设置的 Desktop 页面，包括概览的开关和它的标签页",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_widgets_page_e1ac4b": {
-    "message": "Rivet Shell 设置的 Widgets 页面，显示时钟和系统读数",
+  "rivet_shell_s_settings_on_8c0684": {
+    "message": "Rivet Shell 设置的 Widgets 页面，显示桌面上的时钟、系统读数和天气",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "widgets_bf8a66": {
     "message": "Widgets",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_261531": {
+  "rivet_shell_s_settings_on_4e5d33": {
     "message": "Rivet Shell 设置的 Appearance 页面，Title bars 部分：预览、按钮样式、位置和按钮、标题、高度、应用图标和其他窗口",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2959,12 +3067,28 @@
     "message": "Rivet Shell 的 Displays 页面，排好了三块屏幕，显示第一块的分辨率、刷新率、缩放和旋转",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_plugins_page_162f45": {
-    "message": "Rivet Shell 设置的 Plugins 页面，显示官方的 Notes 和 FTP 插件",
+  "rivet_shell_s_settings_on_37303e": {
+    "message": "Rivet Shell 设置的 Plugins 页面，显示 Disk Space、Start Menu 和 Get Plugins",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "early_so_rough_edges_are_d42f00": {
-    "message": "还处于早期阶段，难免有些毛糙。也可以用 Rust 1.88 或更新版本从源码构建。",
+  "rivet_shell_s_settings_on_430977": {
+    "message": "Rivet Shell 设置的 Launcher 页面，包括网格或列表、打开的位置和大小",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_1e9df5": {
+    "message": "Rivet Shell 设置的 Network 页面，显示一个有线连接，以及可以加入、忘记或在 Details 里设置的 Wi-Fi 网络",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_1b5f38": {
+    "message": "Rivet Shell 设置的 Printers 页面，显示两台打印机、一个队列，以及暂停、取消和打印测试页的按钮",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_5746eb": {
+    "message": "Rivet Shell 设置的 Accessibility 页面，包括 High contrast、Text size、Reduce motion 和屏幕键盘",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alpha_the_on_screen_keyboard_c1e0ed": {
+    "message": "Alpha 版：屏幕键盘还不支持触摸，更多功能也在路上。也可以用 Rust 1.88 或更新版本从源码构建。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_to_build_and_run_835bba": {

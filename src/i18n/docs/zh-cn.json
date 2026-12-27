@@ -3639,10 +3639,6 @@
     "message": "显示",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "network_53ebc5": {
-    "message": "网络",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "bluetooth_c3b414": {
     "message": "蓝牙",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8143,6 +8139,30 @@
     "message": "锁屏和空闲",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "start_menu_d49f88": {
+    "message": "开始菜单",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "power_menu_e53897": {
+    "message": "电源菜单",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "files_in_the_launcher_6244e1": {
+    "message": "启动器里的文件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_screen_keyboard_fcc2ff": {
+    "message": "屏幕键盘",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "network_bluetooth_and_vpn_53c0fd": {
+    "message": "网络、蓝牙和 VPN",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_5b1398": {
+    "message": "在 Softcore 上",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "wallpaper_and_icons_90fade": {
     "message": "壁纸和图标",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8151,16 +8171,16 @@
     "message": "依赖项",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_a_wayland_e463b9": {
-    "message": "Rivet Shell 是一个 Wayland 桌面外壳。它绘制面板（可以不止一个）、快速设置、通知、屏幕显示、Dock、启动器、小组件、HUD、概览、锁屏和壁纸。",
+  "rivet_shell_is_a_wayland_f96671": {
+    "message": "Rivet Shell 是一个 Wayland 桌面外壳。它绘制面板（可以不止一个）、快速设置、通知、屏幕显示、Dock、启动器、开始菜单、小组件、HUD、概览、屏幕键盘、锁屏和壁纸。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_the_panel_widgets_a4f4f2": {
     "message": "Rivet Shell：壁纸上的面板、小组件和 Dock",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_launcher_also_evaluates_a_7533cb": {
-    "message": "启动器还能算算术。小组件包括时钟、CPU、内存和电池。如果 mako 或 dunst 已经在运行，通知功能会自动让开。",
+  "the_launcher_also_finds_your_2ad7cf": {
+    "message": "启动器还能找到你的文件，也能算算术。小组件包括时钟、CPU、内存和电池。如果 mako 或 dunst 已经在运行，通知功能会自动让开。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_talks_to_the_compositor_462758": {
@@ -8211,12 +8231,8 @@
     "message": "调整桌面小组件的布局",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "overview_fed758": {
-    "message": "overview",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "opens_or_closes_the_overview_63744a": {
-    "message": "打开或关闭概览",
+  "opens_or_closes_the_overview_2815f2": {
+    "message": "打开或关闭概览，或者调整它的布局",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "control_center_b09d97": {
@@ -8237,6 +8253,22 @@
   },
   "opens_or_closes_that_popup_ef082b": {
     "message": "打开或关闭那个弹出窗口",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugin_id_868b45": {
+    "message": "plugin ID",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_a_plugin_ee4c98": {
+    "message": "打开或关闭某个插件的弹窗；可加上 <0/>、<1/> 或",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_597298": {
+    "message": "softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_softcore_item_s_popup_614598": {
+    "message": "Softcore 项的弹窗（在 Softcore 上）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "app_menu_724c92": {
@@ -8299,8 +8331,24 @@
     "message": "、<0/>、<1/> 或一张图片的路径",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_wallpaper_from_the_wallpaper_e213f2": {
-    "message": "壁纸，从壁纸文件夹中选",
+  "the_wallpaper_from_the_wallpaper_87f0ca": {
+    "message": "壁纸，从壁纸文件夹中选；单独的 <0/> 会打开壁纸项的弹窗",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_types_9b5c9f": {
+    "message": "屏幕键盘；<0/> 会输入这段文字",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zooms_the_screen_softcore_s_519ce7": {
+    "message": "缩放屏幕：用 Softcore 的放大镜或 Hyprland 的缩放。在其他合成器上不起作用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reindex_797161": {
+    "message": "reindex",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "builds_the_launcher_s_file_9e98ae": {
+    "message": "重建启动器的文件索引",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "locks_or_unlocks_the_screen_26df6a": {
@@ -8345,6 +8393,86 @@
   },
   "the_overview_is_a_dashboard_8c81bc": {
     "message": "概览是一块可以自己摆布的仪表盘，有媒体、日历、快速设置、天气和壁纸的标签页。在设置的 Desktop 页面或时钟的选项里为时钟打开它，之后单击时钟就会打开概览。<0/> 用按键打开它。Desktop 页面还放着 HUD，它是从 Widgets 搬过来的。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_is_for_297e48": {
+    "message": "开始菜单是给更爱点击而不是打字的人准备的。在设置的 Plugins 页面打开它，按钮就出现在面板的起始处。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_has_a_search_box_bf7194": {
+    "message": "它有一个一打开就能输入的搜索框、排成网格的固定应用（拖动可重新排序，右键可固定或取消固定）、按分类或按 A 到 Z 排列的 All Apps、最近的文件、你的名字和头像，以及 Lock、Suspend、Log Out、Restart 和 Shut Down。在 Softcore 上，单独按一下 Super 键就能打开它。它可以用键盘操作，也支持屏幕阅读器。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_a_new_setup_the_f9ede5": {
+    "message": "在新的配置上，电源菜单会以对话框的形式在屏幕中央打开，带有你的头像和名字、每个操作做什么的一行说明，以及每个操作对应的字母键。Restart 和 Shut Down 会从 30 秒开始倒数，手滑了还能收回；Log Out 会先问一声。列表和横排样式仍然保留在 Power 项的设置里。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "type_a_few_words_in_96ef53": {
+    "message": "在启动器里输入几个词，“文档”“桌面”“下载”和你的 Rivet Notes 笔记库里文件名或正文包含这些词的文件，就会显示在 Files 下面，并带上匹配处前后的文字。按 Enter 打开文件，按 Ctrl+Enter 或用右键菜单可以在文件管理器里显示它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_reads_plain_text_markdown_9d182e": {
+    "message": "它能读纯文本、Markdown、代码、OpenDocument 和 Office 文件，装了 Rivet Reader 的 PDF 引擎后还能读 PDF。隐藏文件夹、<0/> 排除的内容，以及密钥、密钥环和浏览器配置文件一律不读，读到的内容也不会离开这台电脑。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_index_is_built_in_bb7a09": {
+    "message": "索引在后台以最低优先级建立，电脑用电池或正忙的时候会等待，大小保持在 256 MB 以内。设置的 Launcher 页面里的 Files 卡片上有开关、要添加或排除的文件夹，以及 Rebuild Index。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_accessibility_page_has_high_b1b1f0": {
+    "message": "设置的 Accessibility 页面有 High contrast、Rivet 应用的文字大小（最大两倍）和 Reduce motion。正在运行的应用会立即变化。打开高对比度后，背景是纯黑或纯白，强调色会被加深或提亮，直到在背景上清晰可读，每种风格都是如此。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_accessibility_page_with_3572ac": {
+    "message": "设置的 Accessibility 页面，包括 High contrast、Text size、Reduce motion 和屏幕键盘",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turn_the_on_screen_keyboard_0984b3": {
+    "message": "在 Accessibility 页面打开屏幕键盘。它会往当前接收键盘输入的窗口里输入，用的是你自己键盘布局的按键，还有 Shift 和 Caps Lock、带功能键的符号页、方向键，以及会保持到下一个按键的 Ctrl、Alt、Super 和 AltGr。按住一个键会连续输入。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_comes_up_when_a_8fc409": {
+    "message": "当文本框可以输入时（在合成器会告知的情况下），它会自动出现；也可以从面板的 Keyboard 项、<0/> 或 Softcore 上的 Mod+Alt+K 打开。它可以停靠在底部，或者浮在你拖到的地方，有五种大小。用悬停输入时，把指针停在某个键上，它就会输入，不用按任何按钮。目前用指针操作；触摸会在以后的版本里加入。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_has_a_page_for_3aa8ca": {
+    "message": "设置里各有一个页面。Network 列出有线连接，以及可以加入或忘记的 Wi-Fi 网络。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_network_page_with_45eeb9": {
+    "message": "设置的 Network 页面，显示一个有线连接，以及可以加入、忘记或在 Details 里设置的 Wi-Fi 网络",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "details_on_a_wired_or_2a59a5": {
+    "message": "有线连接或已保存的 Wi-Fi 连接上的 <0>Details</0>，可以把 IPv4 和 IPv6 设为自动或手动地址，还能设置 DNS 服务器、代理、是否自动连接，以及是否按流量计费。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "join_another_network_joins_a_0176a1": {
+    "message": "<0>Join Another Network</0> 可以加入隐藏网络，或 WPA2、WPA3 Enterprise 网络（PEAP、TTLS，或带证书的 TLS）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_shows_a_saved_network_e37e73": {
+    "message": "<0>Share</0> 把已保存的网络显示成给手机扫的二维码，<1>Hotspot</1> 通过 Wi-Fi 共享这台电脑的网络连接。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "vpn_import_a_file_adds_925585": {
+    "message": "<0>VPN</0>：Import a File 可以添加 WireGuard 的 <1/>，装了 NetworkManager 的 OpenVPN 插件后还能添加 OpenVPN 的 <2/>；Forget 会删除一个连接。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bluetooth_pairs_devices_that_show_0b85f0": {
+    "message": "<0>Bluetooth</0> 可以配对显示配对码供核对的设备、要求输入配对码的设备，以及带 PIN 的设备。设备会显示电量，Details 里有 Connect automatically、耳机的声音配置和 Send a File。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_printers_page_shows_each_d35d03": {
+    "message": "设置的 Printers 页面显示每台打印机的状态和队列。可以暂停或取消任务、设置默认打印机、打印测试页，以及添加或移除打印机。它通过 CUPS 工作。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_printers_page_with_2c7677": {
+    "message": "设置的 Printers 页面，显示两台打印机、一个队列，以及暂停、取消和打印测试页的按钮",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "under_softcore_settings_has_a_0491c9": {
+    "message": "在 Softcore 下，设置里还会多出一个 Softcore 页面。它的 Session 卡片决定登录时是否重新打开你的窗口：先询问、总是，或关闭。它的 Keys 卡片用来更改 Softcore 的按键：先按 Change，再按新的按键。如果 Softcore 已经在用这些按键，设置会提示你；Reset 会恢复 Softcore 一开始的按键。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "settings_wallpaper_picks_the_picture_ff983e": {
@@ -8395,8 +8523,8 @@
     "message": "Shell 停止时出了什么问题",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_a_tool_is_missing_b65f53": {
-    "message": "缺了某个工具，对应的控件就不显示，仅此而已。这些工具包括 <0/>、<1/>（Sound 弹窗和页面）、<2/>、<3/>、<4/>、<5/>、<6/> 和 <7/>。音乐和视频只需要一个支持 MPRIS 的播放器。Night Light 不需要任何工具：在允许程序设置屏幕颜色的合成器上（wlr-gamma-control，Softcore 就是其中之一），shell 会在 Displays 页面里自己给屏幕调色。当 wlsunset 或 gammastep 等其他夜间模式程序在运行时，shell 会把屏幕交给它。",
+  "if_a_tool_is_missing_184046": {
+    "message": "缺了某个工具，对应的控件就不显示，仅此而已。这些工具包括 <0/>、<1/>（Sound 弹窗和页面）、<2/>、<3/>（Network 页面也用）、<4/>（Bluetooth 页面也用）、<5/>、<6/> 和 <7/>。Printers 页面通过 CUPS 工作。音乐和视频只需要一个支持 MPRIS 的播放器。Night Light 不需要任何工具：在允许程序设置屏幕颜色的合成器上（wlr-gamma-control，Softcore 就是其中之一），shell 会在 Displays 页面里自己给屏幕调色。当 wlsunset 或 gammastep 等其他夜间模式程序在运行时，shell 会把屏幕交给它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_freebsd_the_battery_comes_e7bc42": {
@@ -11457,10 +11585,6 @@
   },
   "fuzzel_7a6ba4": {
     "message": "fuzzel",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "launcher_2aeb56": {
-    "message": "启动器",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "wofi_363d88": {

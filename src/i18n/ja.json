@@ -1155,6 +1155,10 @@
     "message": "両方",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "network_53ebc5": {
+    "message": "ネットワーク",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "commands_45e5f3": {
     "message": "コマンド",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1203,6 +1207,26 @@
     "message": "印刷",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "accessibility_d66004": {
+    "message": "アクセシビリティ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "printers_eb6e4c": {
+    "message": "プリンター",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_opened_from_d7956c": {
+    "message": "パネルの先頭から開いたスタートメニュー：検索ボックス、ピン留めしたアプリ、最近使ったファイル、電源ボタン",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_power_dialog_in_the_a147a3": {
+    "message": "画面中央の電源ダイアログ：自分の写真と名前の横にLock、Suspend、Log Out、Restart、Shut Downが並び、それぞれに説明と文字キーつき",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_docked_7f2e7a": {
+    "message": "画面の下端にドッキングしたスクリーンキーボード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_snip_asking_what_to_efdec3": {
     "message": "何をどの音で録画するか尋ねるRivet Snipと、録画を終えてトリミング中の画面",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1213,6 +1237,10 @@
   },
   "displays_98d152": {
     "message": "ディスプレイ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "launcher_2aeb56": {
+    "message": "ランチャー",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_terminal_with_three_panes_409b85": {
@@ -2787,8 +2815,12 @@
     "message": "コマンドも使えるランチャー。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_opens_in_the_middle_872ece": {
-    "message": "画面の中央に開き、インストール済みのアプリを検索します。",
+  "it_opens_in_the_middle_db2ecd": {
+    "message": "画面の中央に開き、アプリとファイルを検索します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finds_files_in_documents_desktop_0b1902": {
+    "message": "書類、デスクトップ、ダウンロードとRivet Notesの保管庫にあるファイルを、名前でも中の言葉でも見つけます",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "runs_a_command_such_as_f44cee": {
@@ -2829,6 +2861,82 @@
   },
   "a_plugin_can_add_a_b938b5": {
     "message": "プラグインはパネル項目、メニュー、ランチャーの項目を追加できます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "get_plugins_on_settings_plugins_8327e6": {
+    "message": "設定のPluginsページにあるGet Pluginsでインストールできます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_start_menu_for_people_5aa7de": {
+    "message": "クリック派のためのスタートメニュー。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turn_it_on_from_settings_76cfba": {
+    "message": "設定のPluginsページでオンにすると、ボタンがパネルの先頭に入ります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_search_box_you_type_db2a83": {
+    "message": "開いてすぐ入力できる検索ボックス",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_pinned_apps_in_a_665be7": {
+    "message": "ピン留めしたアプリのグリッド、続いてカテゴリ別またはA〜Z順のAll Apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_recent_files_your_name_00320e": {
+    "message": "最近使ったファイルと、自分の名前と写真",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_a_tap_on_1e6e22": {
+    "message": "Softcoreでは、Superキーをひと押しで開きます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_power_dialog_with_second_6670c5": {
+    "message": "思い直す余地のある電源ダイアログ。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_suspend_log_out_restart_cbb708": {
+    "message": "Lock、Suspend、Log Out、Restart、Shut Downを画面の中央に。それぞれに何をするかの一行つき。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "restart_and_shut_down_count_6851d9": {
+    "message": "RestartとShut Downは30秒のカウントダウンつきで、押し間違いを取り消せます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "log_out_asks_first_ecb4bb": {
+    "message": "Log Outは先に確認します",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_letter_key_for_each_574bb8": {
+    "message": "アクションごとに文字キー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_style_draws_its_own_e12f64": {
+    "message": "スタイルごとに専用の見た目：Aged Beigeはあの時代のシャットダウンダイアログを再現します",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "type_without_a_keyboard_well_5143c8": {
+    "message": "キーボードなしで入力。まあ、本物のはなしで。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_on_screen_keyboard_types_ae53ff": {
+    "message": "スクリーンキーボードは、使っているウィンドウに、自分のキーボード配列のキーで入力します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "docks_along_the_bottom_or_6a1ce7": {
+    "message": "下端にドッキングするか、ドラッグした場所に浮かべるか。サイズは5段階",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dwell_typing_rest_the_pointer_9d051e": {
+    "message": "滞留入力：ポインターをキーの上で止めるだけで入力",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turned_on_from_settings_accessibility_1b1be7": {
+    "message": "設定のAccessibilityページでオンに。High contrast、大きな文字、Reduce motionと同じ場所にあります",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_works_with_the_pointer_5a3f5c": {
+    "message": "いまはポインターで動きます。タッチは今後のリリースで対応します",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_overview_open_on_its_97ec15": {
@@ -2915,15 +3023,15 @@
     "message": "全部まとめて設定。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "twenty_five_pages_from_wallpaper_408a1a": {
-    "message": "Wallpaper、Appearance、PanelsからDesktop、Sound、Clipboard、Idle & Lockまで25ページ。Softcoreを使っているときはもう1ページ。",
+  "twenty_five_pages_from_wallpaper_42ad4d": {
+    "message": "Wallpaper、Appearance、PanelsからNetwork、Printers、Accessibility、Idle & Lockまで25ページ。Softcoreを使っているときはもう1ページ。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_8fc9a6": {
+  "rivet_shell_s_settings_on_aca3d3": {
     "message": "Rivet Shellの設定のAppearanceページ：色のプレビュー、スタイル、カーソル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_b2ea96": {
+  "rivet_shell_s_settings_on_000040": {
     "message": "Rivet Shellの設定のAppearanceページ。ダイナミックアイコンと、タイルの形と仕上げの選択肢",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2931,7 +3039,7 @@
     "message": "ダイナミックアイコン",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_panels_page_c68359": {
+  "rivet_shell_s_settings_on_193489": {
     "message": "Rivet Shellの設定のPanelsページ：浮かぶ上部パネルとその項目",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2939,19 +3047,19 @@
     "message": "パネル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_desktop_page_6c2ca6": {
+  "rivet_shell_s_settings_on_6cfa69": {
     "message": "Rivet Shellの設定のDesktopページ。オーバービューのスイッチとタブ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_widgets_page_e1ac4b": {
-    "message": "Rivet Shellの設定のWidgetsページ：時計とシステム情報",
+  "rivet_shell_s_settings_on_8c0684": {
+    "message": "Rivet Shellの設定のWidgetsページ：デスクトップの時計、システム情報、天気",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "widgets_bf8a66": {
     "message": "ウィジェット",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_appearance_page_261531": {
+  "rivet_shell_s_settings_on_4e5d33": {
     "message": "Rivet Shellの設定のAppearanceページ、Title bars：プレビュー、ボタンの見た目、位置とボタン、タイトル、高さ、アプリのアイコン、ほかのウィンドウ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -2959,12 +3067,28 @@
     "message": "Rivet ShellのDisplaysページ。3つの画面を並べ、1つ目の解像度、リフレッシュレート、スケール、回転を表示",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_settings_plugins_page_162f45": {
-    "message": "Rivet Shellの設定のPluginsページ：公式のNotesプラグインとFTPプラグイン",
+  "rivet_shell_s_settings_on_37303e": {
+    "message": "Rivet Shellの設定のPluginsページ：Disk Space、Start Menu、Get Plugins",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "early_so_rough_edges_are_d42f00": {
-    "message": "まだ初期段階なので、粗いところはあります。Rust 1.88以降でソースからビルドすることもできます。",
+  "rivet_shell_s_settings_on_430977": {
+    "message": "Rivet Shellの設定のLauncherページ：グリッドかリストか、開く位置、サイズ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_1e9df5": {
+    "message": "Rivet Shellの設定のNetworkページ：有線接続と、接続・削除・Detailsでの設定ができるWi-Fiネットワーク",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_1b5f38": {
+    "message": "Rivet Shellの設定のPrintersページ：2台のプリンター、印刷キュー、一時停止・キャンセル・テストページ印刷のボタン",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_on_5746eb": {
+    "message": "Rivet Shellの設定のAccessibilityページ：High contrast、Text size、Reduce motion、スクリーンキーボード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alpha_the_on_screen_keyboard_c1e0ed": {
+    "message": "アルファ版：スクリーンキーボードはまだタッチに対応しておらず、ほかにも開発中のものがあります。Rust 1.88以降でソースからビルドすることもできます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_to_build_and_run_835bba": {

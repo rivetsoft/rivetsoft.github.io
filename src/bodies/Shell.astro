@@ -22,6 +22,12 @@ import settingsPanels from "../assets/shell/settings-panels.jpg";
 import settingsPlugins from "../assets/shell/settings-plugins.jpg";
 import settingsLauncher from "../assets/shell/settings-launcher.jpg";
 import settingsWidgets from "../assets/shell/settings-widgets.jpg";
+import settingsAccessibility from "../assets/shell/settings-accessibility.jpg";
+import settingsNetwork from "../assets/shell/settings-network.jpg";
+import settingsPrinters from "../assets/shell/settings-printers.jpg";
+import startMenu from "../assets/shell/start-menu.jpg";
+import powerDialog from "../assets/shell/power-dialog.jpg";
+import osk from "../assets/shell/osk.jpg";
 
 const release = releaseFor("shell");
 
@@ -52,8 +58,9 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
     {
       pic: await pic(commandsNotes, "The launcher after @notes, listing notes and New Note"),
       title: "A launcher with commands.",
-      line: "It opens in the middle of the screen and searches installed apps.",
+      line: "It opens in the middle of the screen and searches your apps and your files.",
       points: [
+        { icon: "floppy", text: "Finds files in Documents, Desktop, Downloads and your Rivet Notes vaults, by name or by the words in them" },
         { icon: "cursor", text: "@ runs a command, such as @notes or @ftp" },
         { icon: "squiggle", text: "The same fuzzy matching as the apps' quick panel" },
         { icon: "eye", text: "A grid or a list, at the size you set" },
@@ -68,6 +75,40 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
         { icon: "cd", text: "FTP: saved connections on the panel, opened already connected" },
         { icon: "cassette", text: "Edit: your five most recent folders" },
         { icon: "alien", text: "A plugin can add a panel item, a menu and launcher entries" },
+        { icon: "globe", text: "Get Plugins, on Settings' Plugins page, installs them" },
+      ],
+    },
+    {
+      pic: await pic(startMenu, "The Start Menu, opened from the start of the panel: a search box, pinned apps, recent files and the power buttons"),
+      title: "A Start Menu, for people who'd rather click.",
+      line: "Turn it on from Settings' Plugins page and its button goes at the start of the panel.",
+      points: [
+        { icon: "cursor", text: "A search box you type into right away" },
+        { icon: "die", text: "Your pinned apps in a grid, then All Apps by category or A to Z" },
+        { icon: "floppy", text: "Your recent files, your name and picture" },
+        { icon: "bolt", text: "On Softcore, a tap on Super opens it" },
+      ],
+    },
+    {
+      pic: await pic(powerDialog, "The power dialog in the middle of the screen: your picture and name beside Lock, Suspend, Log Out, Restart and Shut Down, each with a line and a letter key"),
+      title: "A power dialog with second thoughts.",
+      line: "Lock, Suspend, Log Out, Restart and Shut Down in the middle of the screen, each with a line about what it does.",
+      points: [
+        { icon: "hourglass", text: "Restart and Shut Down count down from 30 seconds, so you can take back a slip" },
+        { icon: "checkbox", text: "Log Out asks first" },
+        { icon: "cursor", text: "A letter key for each action" },
+        { icon: "lavalamp", text: "Every style draws its own: Aged Beige brings back the shut-down dialogs of its years" },
+      ],
+    },
+    {
+      pic: await pic(osk, "The on-screen keyboard docked along the bottom of the screen"),
+      title: "Type without a keyboard. Well, a real one.",
+      line: "The on-screen keyboard types into the window you're using, with the keys of your own layout.",
+      points: [
+        { icon: "pager", text: "Docks along the bottom or floats where you drag it, in five sizes" },
+        { icon: "cursor", text: "Dwell typing: rest the pointer on a key and it types" },
+        { icon: "eye", text: "Turned on from Settings' Accessibility page, beside High contrast, bigger text and Reduce motion" },
+        { icon: "hourglass", text: "It works with the pointer for now; touch comes in a later release" },
       ],
     },
     {
@@ -106,22 +147,26 @@ async function pic(image: ImageMetadata, alt: string): Promise<Pic> {
   ]}
   gallery={{
     title: "Settings for all of it.",
-    lead: "Twenty-five pages, from Wallpaper, Appearance and Panels to Desktop, Sound, Clipboard and Idle & Lock, and one more for Softcore when you run it.",
+    lead: "Twenty-five pages, from Wallpaper, Appearance and Panels to Network, Printers, Accessibility and Idle & Lock, and one more for Softcore when you run it.",
     items: [
-      { pic: await pic(settingsAppearance, "Rivet Shell settings, Appearance page, with the color preview, the style and the cursors"), name: "Appearance" },
-      { pic: await pic(settingsIcons, "Rivet Shell settings, Appearance page, with dynamic icons and their choices of tile shape and finish"), name: "Dynamic icons" },
-      { pic: await pic(settingsPanels, "Rivet Shell settings, Panels page, with a floating top panel and its items"), name: "Panels" },
-      { pic: await pic(settingsDesktop, "Rivet Shell settings, Desktop page, with the overview's switch and its tabs"), name: "Desktop" },
-      { pic: await pic(settingsWidgets, "Rivet Shell settings, Widgets page, with the clock and system readings"), name: "Widgets" },
-      { pic: await pic(settingsTitleBars, "Rivet Shell settings, Appearance page, Title bars: a preview, the button look, side and buttons, the title, the height, the app icon and other windows"), name: "Title bars" },
+      { pic: await pic(settingsAppearance, "Rivet Shell's Settings on the Appearance page, with the color preview, the style and the cursors"), name: "Appearance" },
+      { pic: await pic(settingsIcons, "Rivet Shell's Settings on the Appearance page, with dynamic icons and their choices of tile shape and finish"), name: "Dynamic icons" },
+      { pic: await pic(settingsPanels, "Rivet Shell's Settings on the Panels page, with a floating top panel and its items"), name: "Panels" },
+      { pic: await pic(settingsDesktop, "Rivet Shell's Settings on the Desktop page, with the overview's switch and its tabs"), name: "Desktop" },
+      { pic: await pic(settingsWidgets, "Rivet Shell's Settings on the Widgets page, with the clock, system readings and weather on the desktop"), name: "Widgets" },
+      { pic: await pic(settingsTitleBars, "Rivet Shell's Settings on the Appearance page, Title bars: a preview, the button look, side and buttons, the title, the height, the app icon and other windows"), name: "Title bars" },
       { pic: await pic(settingsDisplays, "Rivet Shell's Displays page, with three screens arranged and the first one's resolution, refresh rate, scale and rotation"), name: "Displays" },
-      { pic: await pic(settingsPlugins, "Rivet Shell settings, Plugins page, with the official Notes and FTP plugins"), name: "Plugins" },
+      { pic: await pic(settingsPlugins, "Rivet Shell's Settings on the Plugins page, with Disk Space, the Start Menu and Get Plugins"), name: "Plugins" },
+      { pic: await pic(settingsLauncher, "Rivet Shell's Settings on the Launcher page, with a grid or a list, where it opens and its size"), name: "Launcher" },
+      { pic: await pic(settingsNetwork, "Rivet Shell's Settings on the Network page, with a wired connection and Wi-Fi networks to join, forget or set up in Details"), name: "Network" },
+      { pic: await pic(settingsPrinters, "Rivet Shell's Settings on the Printers page, with two printers, a queue and buttons to pause, cancel and print a test page"), name: "Printers" },
+      { pic: await pic(settingsAccessibility, "Rivet Shell's Settings on the Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard"), name: "Accessibility" },
     ],
   }}
   download={{
     lead: release
-      ? "Early, so rough edges are expected. It also builds from source with Rust 1.88 or newer."
-      : "It builds from source with Rust 1.88 or newer. Rough edges are expected.",
+      ? "Alpha: the on-screen keyboard doesn't take touch yet, and more is on the way. It also builds from source with Rust 1.88 or newer."
+      : "It builds from source with Rust 1.88 or newer. Alpha: the on-screen keyboard doesn't take touch yet, and more is on the way.",
     links: [
       { href: url("docs/shell/"), label: "How to build and run it" },
       { href: url("plugins/"), label: "Plugins" },
