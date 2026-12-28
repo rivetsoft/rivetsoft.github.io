@@ -1,6 +1,6 @@
 ---
-title: The Rivet ethos
-description: What Rivet is built on, and why each piece of it works the way it does.
+title: The Rivetsoft ethos
+description: What Rivetsoft is built on, and why each piece of it works the way it does.
 ---
 
 Rivetsoft is built for fun and held together with rivets. These are the habits that hold it together. Each one is something the code already does, so a change that breaks one needs a good reason.
@@ -15,13 +15,13 @@ Rivetsoft is built for fun and held together with rivets. These are the habits t
 
 **Light on memory, and quick.** Every app sets up memory the same way and hands what it freed back to the system. Changes that claim to be faster or smaller are measured before and after, and the numbers are written down.
 
-**General, not for one machine.** No hard-coded paths, compositors or hardware. Rivet checks what is there and leaves out what isn't, without errors on screen.
+**General, not for one machine.** No hard-coded paths, compositors or hardware. The apps check what is there and leave out what isn't, without errors on screen.
 
 **Zero telemetry.** The apps collect nothing about you or how you use them, and crash reports stay on your computer unless you choose to share one, and [Privacy](/docs/privacy/) lists what does go online.
 
 **Plain, calm words.** A label says what a thing does. An error says what happened and what to do next. The apps have no exclamation marks; the homepage keeps all of them.
 
-**Our own code.** Rivet is original work, with no fork and no copied source. Libraries come in through their licenses, and Rivet stays MIT or Apache-2.0: nothing under the GPL or LGPL is bundled or linked when building. When an app needs such a library, it uses the system's copy at run time or runs it as a separate program.
+**Our own code.** Rivetsoft is original work, with no fork and no copied source. Libraries come in through their licenses, and Rivetsoft stays MIT or Apache-2.0: nothing under the GPL or LGPL is bundled or linked when building. When an app needs such a library, it uses the system's copy at run time or runs it as a separate program.
 
 **Real screenshots, or none.** Every picture of an app is the app drawing itself, with tidy sample data. No mockups. If there is no picture yet, the page says so.
 

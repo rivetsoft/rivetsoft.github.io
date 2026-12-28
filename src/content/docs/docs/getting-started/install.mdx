@@ -64,7 +64,7 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
     </Steps>
 
-    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. `rivet-cli` is there too, with [the `rivet` command](/docs/developers/rivet-command/) for making apps. Removing an app, and building the packages yourself, are in [Rivet on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
+    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. `rivet-cli` is there too, with [the `rivet` command](/docs/developers/rivet-command/) for making apps. Removing an app, and building the packages yourself, are in [Rivetsoft on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
   </TabItem>
 </Tabs>
 

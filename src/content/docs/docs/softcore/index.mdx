@@ -51,7 +51,7 @@ cd apps/apps/softcore
 cargo build --release -p softcore  # or only build it, to run it from ../../target/release
 ```
 
-`rivetctl build softcore` builds it too, installs it for you in `~/.local/bin`, and adds it to the login screen. Softcore uses the shared Rivet crates (`rivet-look`, `rivet-kit`, `rivet-xdg`) from the same checkout.
+`rivetctl build softcore` builds it too, installs it for you in `~/.local/bin`, and adds it to the login screen. Softcore uses Rivetsoft's shared crates (`rivet-look`, `rivet-kit`, `rivet-xdg`) from the same checkout.
 
 ## Run
 
@@ -122,7 +122,7 @@ spawn=rivet-shell
 
 Softcore takes its look from the same place as the apps:
 
-- The border of the focused window is the Rivet accent, followed live. A new wallpaper or another palette in Rivet Shell recolors the borders and panels at once.
+- The border of the focused window is the Rivetsoft accent, followed live. A new wallpaper or another palette in Rivet Shell recolors the borders and panels at once.
 - The other borders, the color behind everything and the corner radius come from the same theme.
 - Softcore's own panels (the keys, the question before leaving, the note about settings that couldn't be read) are egui in that theme, painted by `rivet-kit`'s software renderer.
 

@@ -1,13 +1,13 @@
 ---
 title: How colors work
-description: The color files Rivet reads, how often they are checked, and the accent and preset names.
+description: The color files Rivetsoft's apps read, how often they are checked, and the accent and preset names.
 ---
 
 The apps follow a color file. Matugen can write it, and so can any other tool. Rivet Shell can also write a preset into its own file. The windows restyle when the file changes. You do not restart them.
 
 ## The files
 
-Both Rivet files are CSS, in your config home (usually `~/.config`):
+Both of Rivetsoft's files are CSS, in your config home (usually `~/.config`):
 
 - `rivet/palette.css` is written by Rivet Shell when the colors come from A Palette or An Accent. While it is there, it comes first. It's removed when the colors come from the wallpaper.
 - `rivet/colors.css` is the file matugen, or anything else, can write.
@@ -59,7 +59,7 @@ sudo pacman -S qt6ct        # Arch
 
 With qt6ct installed, Rivet Shell writes a color scheme from the colors above to `qt6ct/rivet-colors.conf` (and `qt5ct/rivet-colors.conf`) in your config home, and writes it again when they change. Open Qt apps restyle about 3 seconds later. The switch is in Rivet Shell settings, App Colors, Apps built with Qt, and it is on by default.
 
-- **qt6ct's own settings.** When `qt6ct/qt6ct.conf` doesn't exist yet, Rivet writes one that picks its scheme. When it does, Rivet leaves it alone until you press "Use These Colors", which sets `custom_palette` and `color_scheme_path` under `[Appearance]` and keeps every other line. A scheme you pick in qt6ct afterwards wins.
+- **qt6ct's own settings.** When `qt6ct/qt6ct.conf` doesn't exist yet, Rivetsoft's apps write one that picks its scheme. When it does, they leave it alone until you press "Use These Colors", which sets `custom_palette` and `color_scheme_path` under `[Appearance]` and keeps every other line. A scheme you pick in qt6ct afterwards wins.
 - **The session.** Qt loads qt6ct only when `QT_QPA_PLATFORMTHEME` names it. While Rivetsoft's scheme is in use, Softcore sets it to `qt5ct` (qt6ct answers to that name too) for what it starts, and Rivet Shell does the same for apps from the launcher and dock and for apps that D-Bus or systemd start. If your session already sets `QT_QPA_PLATFORMTHEME`, yours stays. Under KDE Plasma nothing is set, because Plasma colors Qt apps itself.
 - **Restarts.** Apps that were open before the scheme was in use pick it up when they start again. Turning the switch off removes the scheme; Qt apps that were started with qt6ct show qt6ct's own colors until you sign in again.
 - **Flatpak.** Flatpak's Qt runtimes don't include qt6ct, so Qt apps from Flatpak keep their own colors. They still follow dark or light from the desktop, and apps that ask the desktop for its accent (Ladybird does) get that too.

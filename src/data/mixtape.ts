@@ -16,7 +16,7 @@ export const mixtape = {
   thumbs: [
     { file: "screenshots/mixtape-installer-start-wide.png", alt: "Rivet Mixtape's installer, opened from the dock of the live session" },
     { file: "screenshots/mixtape-installed-greeter-wide.png", alt: "Rivet Greeter on an installed Rivet Mixtape, in the Retro style" },
-    { file: "screenshots/mixtape-installed-update-wide.png", alt: "sudo pacman -Syu in Rivet Terminal, updating CachyOS and Rivet together" },
+    { file: "screenshots/mixtape-installed-update-wide.png", alt: "sudo pacman -Syu in Rivet Terminal, updating CachyOS and Rivetsoft's apps together" },
   ],
   docs: "docs/mixtape/",
   live: "docs/mixtape/live/",

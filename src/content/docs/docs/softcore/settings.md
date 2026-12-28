@@ -30,7 +30,7 @@ env.MOZ_ENABLE_WAYLAND=1
 - **Every plain setting is one key with one typed value.** They are listed with type, range, default, label and group in one table (`SETTINGS` in `crates/softcore-settings`). The reader checks values against it. `softcore settings describe` prints it as JSON.
 - **Things there are many of have a name in their key**: `bind.KEYS`, `output.NAME`, `env.NAME`, `rule.NAME`, `layer.NAME`, `workspace.NAME`, `scratchpad.NAME`, `chord.KEYS`. Each is one line. `spawn` is a plain list, in order.
 - **A change touches one line.** The writer puts the new value where the old one stood. Comments, blank lines, the order, and keys it doesn't know are left alone.
-- **Order doesn't matter** between different keys. An empty value means "follow": the edges follow `gaps`, colors and the radius follow Rivet.
+- **Order doesn't matter** between different keys. An empty value means "follow": the edges follow `gaps`, colors and the radius follow Rivetsoft's look.
 - **Softcore reads the file again the moment it changes**, whoever changed it.
 
 Lines that can't be read are listed in a panel on screen, and the rest still applies. Keys Softcore doesn't know are skipped, so a newer file still loads. `include=FILE` reads another file in place.

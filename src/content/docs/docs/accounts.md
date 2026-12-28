@@ -35,7 +35,7 @@ Why the gaps:
 
 - **Google takes app passwords for Gmail only.** Google no longer lets other apps sign in with your Google password, only with an app password or a sign-in. But Google's calendar and contacts servers take only a sign-in: "The CalDAV server refuses to authenticate a request unless it arrives over HTTPS with OAuth 2.0 authentication of a Google Account", and for contacts, "Google does not support any other authentication method". So an app password works in Rivet Mail, and Calendar and Contacts need a sign-in.
 - **Microsoft takes no passwords at all.** Outlook.com, Hotmail and Live stopped taking passwords from other apps on September 16, 2024. Every Microsoft account signs in through the browser.
-- **Yahoo has no documented contacts server**, so Rivet doesn't offer Yahoo in Contacts. AOL's app passwords are for mail apps, so Rivet offers AOL in Mail only.
+- **Yahoo has no documented contacts server**, so Rivetsoft doesn't offer Yahoo in Contacts. AOL's app passwords are for mail apps, so Rivetsoft offers AOL in Mail only.
 
 ## Add an account
 
@@ -45,7 +45,7 @@ Open the account setup from any of the three places above. It's called **Add an 
 2. Otherwise, pick the provider under **Add another**: **Google**, **Microsoft**, **iCloud**, **Yahoo**, **Fastmail**, **AOL** or **Other Server**. An app shows only the providers it can use, and Rivet Calendar adds **Burrow Bubble**, for [your own server](/docs/burrow-bubble/).
 3. Fill in what it asks for, below, and click **Add Account** or **Sign In**.
 
-Rivet checks an app password with the server before it keeps it, so a typo tells you right away.
+The app checks an app password with the server before it keeps it, so a typo tells you right away.
 
 On the Online Accounts page, **Add Account…** opens the same setup. For Google and Microsoft it also asks **Use it for**: tick **Mail**, **Calendar** and **Contacts**, and one sign-in in the browser covers all of them.
 
@@ -68,24 +68,24 @@ Microsoft accounts sign in through the browser. Outlook.com doesn't take passwor
 
 ### iCloud, Yahoo, Fastmail and AOL
 
-Enter your **Address** and an **App password**: one you made for Rivet at the provider, not your usual password. **Make an App Password** opens the provider's page for it. The steps for each are under [App passwords](#app-passwords).
+Enter your **Address** and an **App password**: one you made for Rivetsoft at the provider, not your usual password. **Make an App Password** opens the provider's page for it. The steps for each are under [App passwords](#app-passwords).
 
 ### Other Server
 
-- **In Rivet Mail:** your **Address** and **Password**. Rivet looks up the servers from your address. Tick **Server settings** to check or change them: **Incoming (IMAP)** and **Outgoing (SMTP)**, each with its port and **TLS**, **STARTTLS** or **None**.
+- **In Rivet Mail:** your **Address** and **Password**. The app looks up the servers from your address. Tick **Server settings** to check or change them: **Incoming (IMAP)** and **Outgoing (SMTP)**, each with its port and **TLS**, **STARTTLS** or **None**.
 - **In Rivet Calendar and Rivet Contacts:** the **Server** (your CalDAV or CardDAV address), **User name** and **Password**.
 - **On the Online Accounts page:** the mail fields and both servers, and an optional **Calendars** server for calendars and contacts.
 
 ## App passwords
 
-An app password is a separate password you make at your provider for one app. Rivet keeps it in your keyring, and you can delete it at the provider any time without changing your real password.
+An app password is a separate password you make at your provider for one app. The app keeps it in your keyring, and you can delete it at the provider any time without changing your real password.
 
 ### Gmail
 
 1. Turn on 2-Step Verification on your Google Account, if it isn't on.
 2. Go to [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords).
 3. Give it a name, such as Rivet Mail, and create it.
-4. Copy the 16-character code into **App password** in Rivet.
+4. Copy the 16-character code into **App password** in the app.
 
 Google app passwords aren't available when your 2-Step Verification uses only security keys, or with Advanced Protection. They're revoked when you change your Google password, so make a new one then and enter it with **New Password…** on the Online Accounts page.
 
@@ -96,7 +96,7 @@ A Google app password works in Rivet Mail only. Calendar and Contacts need a sig
 1. Turn on two-factor authentication for your Apple Account, if it isn't on.
 2. Sign in at [account.apple.com](https://account.apple.com/account/manage/section/security).
 3. In **Sign-In and Security**, choose **App-Specific Passwords**, and make one.
-4. Copy it into **App password** in Rivet.
+4. Copy it into **App password** in the app.
 
 You can have up to 25. All of them are revoked when you change your Apple Account password.
 
@@ -106,7 +106,7 @@ One app-specific password covers Mail (`imap.mail.me.com` and `smtp.mail.me.com`
 
 1. Go to Yahoo's [Account Security page](https://login.yahoo.com/account/security).
 2. Under **External connections**, choose **Create app password**, and make one.
-3. Copy it into **App password** in Rivet.
+3. Copy it into **App password** in the app.
 
 Not every Yahoo account can make app passwords. A Yahoo app password keeps working after you change your Yahoo password, until you delete it.
 
@@ -117,9 +117,9 @@ It covers Mail and Calendar (`https://caldav.calendar.yahoo.com`).
 1. In Fastmail, open **Settings**, **Privacy & Security**, **Connected apps & API tokens**.
 2. Choose **Manage app passwords and access**, then **New app password**.
 3. For access, choose **Mail, Contacts & Calendars**.
-4. Copy it into **App password** in Rivet.
+4. Copy it into **App password** in the app.
 
-Fastmail's Basic plan has no IMAP, SMTP, CalDAV or CardDAV, so it can't connect to other apps. On other plans, Rivet uses `imap.fastmail.com` (993), `smtp.fastmail.com` (465), `https://caldav.fastmail.com/` and `https://carddav.fastmail.com/`.
+Fastmail's Basic plan has no IMAP, SMTP, CalDAV or CardDAV, so it can't connect to other apps. On other plans, the apps use `imap.fastmail.com` (993), `smtp.fastmail.com` (465), `https://caldav.fastmail.com/` and `https://carddav.fastmail.com/`.
 
 ### AOL
 
@@ -134,11 +134,11 @@ Your own Google app is a sign-in client in your own Google Cloud project. You ma
 
 Personal mode is the quickest, and the one to pick if you're the only person who'll sign in with it.
 
-1. Sign in to Google with the account you'll use in Rivet, and go to [console.cloud.google.com/auth/overview/personal?clientType=desktop](https://console.cloud.google.com/auth/overview/personal?clientType=desktop). The address picks **Desktop app** for you.
+1. Sign in to Google with the account you'll use in the app, and go to [console.cloud.google.com/auth/overview/personal?clientType=desktop](https://console.cloud.google.com/auth/overview/personal?clientType=desktop). The address picks **Desktop app** for you.
 2. Follow the steps. Google makes a project and a client in one go.
 3. Copy the **Client ID** and **Client secret**, or choose **Download JSON**. Do it now: the secret is shown only once.
 4. If Google says some APIs couldn't be turned on, turn them on in the API Library (see [Which APIs to turn on](#which-apis-to-turn-on)).
-5. In Rivet, choose **Your Own App** and paste the Client ID and Client secret, or paste the whole text of the JSON file into **Client ID**.
+5. In the app, choose **Your Own App** and paste the Client ID and Client secret, or paste the whole text of the JSON file into **Client ID**.
 
 A Personal mode app has no verification, no unverified-app warning, no 100-user cap and no 7-day expiry. The catch: only the Google Account that made it can sign in. Any other account gets a `client_user_mismatch` error, and a Personal mode app can't be switched to External or Internal later. For a family, make an External app instead.
 
@@ -149,7 +149,7 @@ A Personal mode app has no verification, no unverified-app warning, no 100-user 
 3. In **Google Auth Platform**, fill in **Branding** (the app's name and a support address), and set **Audience** to **External**.
 4. Under **Audience**, publish the app, so its status is **In production**.
 5. In **Clients**, choose **Create client**, with the type **Desktop app**. A desktop client takes the loopback address on any port, so there's no redirect address to enter.
-6. Copy the Client ID and Client secret, or download the JSON, and paste them into **Your Own App** in Rivet. Each person in the family does this on their own computer.
+6. Copy the Client ID and Client secret, or download the JSON, and paste them into **Your Own App** in the app. Each person in the family does this on their own computer.
 
 Because your app isn't verified by Google, everyone who signs in with it sees **Google hasn't verified this app**. It's your own app, so click **Advanced**, then **Go to** followed by your app's name. An unverified app can sign in up to 100 new people in its lifetime, which is plenty for a family.
 
@@ -172,7 +172,7 @@ A Microsoft app is a registration in Microsoft Entra. It needs a Microsoft Entra
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/).
 2. Go to **Entra ID**, **App registrations**, and choose **New registration**.
-3. Give it a name, such as Rivet.
+3. Give it a name, such as Rivetsoft.
 4. Under **Supported account types**, choose **Any Entra ID Tenant + Personal Microsoft accounts** for personal and work accounts, or **Personal accounts only** for Outlook.com, Hotmail and Live alone.
 5. Under **Redirect URI**, choose the platform **Public client/native (mobile & desktop)** and enter `http://localhost`. Microsoft lets a desktop app come back to it on any port.
 6. Choose **Register**.
@@ -180,18 +180,18 @@ A Microsoft app is a registration in Microsoft Entra. It needs a Microsoft Entra
 8. In **API permissions**, choose **Add a permission**, **Microsoft Graph**, **Delegated permissions**, and add the ones for the apps you use: `offline_access`, `openid`, `email`, `User.Read`, `Calendars.ReadWrite` (Calendar), `Contacts.ReadWrite` (Contacts), `IMAP.AccessAsUser.All` and `SMTP.Send` (Mail).
 9. Copy the **Application (client) ID** from the registration's **Overview**.
 
-There's no client secret: Rivet doesn't need one.
+There's no client secret: Rivetsoft doesn't need one.
 
-In Rivet, choose **Your Own App**, paste the Client ID, and set **Accounts** to match step 4:
+In the app, choose **Your Own App**, paste the Client ID, and set **Accounts** to match step 4:
 
-| You chose in Entra | Accounts in Rivet |
+| You chose in Entra | Accounts in Rivetsoft |
 | --- | --- |
 | Any Entra ID Tenant + Personal Microsoft accounts | **Personal and work or school** |
 | Personal accounts only | **Personal only** |
 
 Pick **Work or school only** for a registration that takes only work or school accounts.
 
-A personal-only registration has to sign in at Microsoft's address for personal accounts, and Rivet does that when you pick **Personal only**.
+A personal-only registration has to sign in at Microsoft's address for personal accounts, and the app does that when you pick **Personal only**.
 
 Signing in to IMAP and SMTP with Microsoft works for Outlook.com and Microsoft 365. A work or school organization can turn IMAP, SMTP or user consent off for its people, and only its administrator can turn them back on.
 
@@ -208,11 +208,11 @@ When you sign in, Google or Microsoft lists what the app asks to reach. These ar
 
 Why each one:
 
-- **Mail** reads and sends over IMAP and SMTP, and Gmail lets those in only with the full `https://mail.google.com/` scope. `openid email` tells Rivet which address you signed in as, which IMAP and SMTP need.
+- **Mail** reads and sends over IMAP and SMTP, and Gmail lets those in only with the full `https://mail.google.com/` scope. `openid email` tells the app which address you signed in as, which IMAP and SMTP need.
 - **Calendar** reads and changes your events, so it asks for read and write.
 - **Contacts** reads and changes your contacts. When Calendar or Mail already signed in to the account, Contacts adds its scope to that sign-in with one more consent, never a second sign-in.
 - **Riveting** only reads your calendar, so your Rivets can see what's coming up.
-- `offline_access` lets Rivet stay signed in to Microsoft without asking you again.
+- `offline_access` lets the apps stay signed in to Microsoft without asking you again.
 
 ## Why isn't Rivetsoft's own sign-in enough?
 
@@ -222,7 +222,7 @@ Gmail's `https://mail.google.com/` scope is one Google calls restricted. Before 
 
 Your own app is just as private as ours would be:
 
-- Rivet runs on your computer. The sign-in goes from your browser to Google or Microsoft and back to Rivet on your computer, over the loopback address with PKCE.
+- Rivetsoft's apps run on your computer. The sign-in goes from your browser to Google or Microsoft and back to the app on your computer, over the loopback address with PKCE.
 - Tokens, passwords and client secrets are kept in your desktop's keyring.
 - Nothing passes through Rivetsoft.
 

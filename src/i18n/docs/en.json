@@ -375,8 +375,8 @@
     "message": "<0>Microsoft takes no passwords at all.</0> Outlook.com, Hotmail and Live stopped taking passwords from other apps on {0}. Every Microsoft account signs in through the browser.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
-  "yahoo_has_no_documented_contacts_f177d1": {
-    "message": "<0>Yahoo has no documented contacts server</0>, so Rivet doesn’t offer Yahoo in Contacts. AOL’s app passwords are for mail apps, so Rivet offers AOL in Mail only.",
+  "yahoo_has_no_documented_contacts_25fe2d": {
+    "message": "<0>Yahoo has no documented contacts server</0>, so Rivetsoft doesn’t offer Yahoo in Contacts. AOL’s app passwords are for mail apps, so Rivetsoft offers AOL in Mail only.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Not released yet: leave Contacts, Mail out of the translation where it names a Rivet app."
   },
   "open_the_account_setup_from_13e745": {
@@ -391,8 +391,8 @@
     "message": "Fill in what it asks for, below, and click <0>Add Account</0> or <1>Sign In</1>.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_checks_an_app_password_585670": {
-    "message": "Rivet checks an app password with the server before it keeps it, so a typo tells you right away.",
+  "the_app_checks_an_app_19994e": {
+    "message": "The app checks an app password with the server before it keeps it, so a typo tells you right away.",
     "description": "Shown on /docs/accounts/."
   },
   "on_the_online_accounts_page_868d28": {
@@ -431,8 +431,8 @@
     "message": "Microsoft accounts sign in through the browser. Outlook.com doesn’t take passwords from mail apps.",
     "description": "Shown on /docs/accounts/."
   },
-  "enter_your_address_and_an_e12f9c": {
-    "message": "Enter your <0>Address</0> and an <1>App password</1>: one you made for Rivet at the provider, not your usual password. <2>Make an App Password</2> opens the provider’s page for it. The steps for each are under <3>App passwords</3>.",
+  "enter_your_address_and_an_fd4859": {
+    "message": "Enter your <0>Address</0> and an <1>App password</1>: one you made for Rivetsoft at the provider, not your usual password. <2>Make an App Password</2> opens the provider’s page for it. The steps for each are under <3>App passwords</3>.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "in_rivet_calendar_and_rivet_e72400": {
@@ -443,8 +443,8 @@
     "message": "<0>On the Online Accounts page:</0> the mail fields and both servers, and an optional <1>Calendars</1> server for calendars and contacts.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "an_app_password_is_a_ed68ab": {
-    "message": "An app password is a separate password you make at your provider for one app. Rivet keeps it in your keyring, and you can delete it at the provider any time without changing your real password.",
+  "an_app_password_is_a_c5c259": {
+    "message": "An app password is a separate password you make at your provider for one app. The app keeps it in your keyring, and you can delete it at the provider any time without changing your real password.",
     "description": "Shown on /docs/accounts/."
   },
   "turn_on_2_step_verification_54ea9c": {
@@ -459,8 +459,8 @@
     "message": "Give it a name, such as Rivet Mail, and create it.",
     "description": "Shown on /docs/accounts/. Not released yet: leave Rivet Mail out of the translation where it names a Rivet app."
   },
-  "copy_the_16_character_code_8a02a7": {
-    "message": "Copy the 16-character code into <0>App password</0> in Rivet.",
+  "copy_the_16_character_code_1a93ae": {
+    "message": "Copy the 16-character code into <0>App password</0> in the app.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "google_app_passwords_aren_t_dd4ff9": {
@@ -483,8 +483,8 @@
     "message": "In <0>Sign-In and Security</0>, choose <1>App-Specific Passwords</1>, and make one.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "copy_it_into_app_password_b37aa4": {
-    "message": "Copy it into <0>App password</0> in Rivet.",
+  "copy_it_into_app_password_3c0afd": {
+    "message": "Copy it into <0>App password</0> in the app.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "you_can_have_up_to_18e337": {
@@ -523,8 +523,8 @@
     "message": "For access, choose <0>Mail, Contacts & Calendars</0>.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Not released yet: leave Mail, Contacts out of the translation where it names a Rivet app."
   },
-  "fastmail_s_basic_plan_has_41a59b": {
-    "message": "Fastmail’s Basic plan has no IMAP, SMTP, CalDAV or CardDAV, so it can’t connect to other apps. On other plans, Rivet uses <0/> (993), <1/> (465), <2/> and <3/>.",
+  "fastmail_s_basic_plan_has_968c86": {
+    "message": "Fastmail’s Basic plan has no IMAP, SMTP, CalDAV or CardDAV, so it can’t connect to other apps. On other plans, the apps use <0/> (993), <1/> (465), <2/> and <3/>.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "follow_aol_s_create_and_95aaaa": {
@@ -543,8 +543,8 @@
     "message": "Personal mode is the quickest, and the one to pick if you’re the only person who’ll sign in with it.",
     "description": "Shown on /docs/accounts/."
   },
-  "sign_in_to_google_with_ed9b6a": {
-    "message": "Sign in to Google with the account you’ll use in Rivet, and go to <0>console.cloud.google.com/auth/overview/personal?clientType=desktop</0>. The address picks <1>Desktop app</1> for you.",
+  "sign_in_to_google_with_ae8289": {
+    "message": "Sign in to Google with the account you’ll use in the app, and go to <0>console.cloud.google.com/auth/overview/personal?clientType=desktop</0>. The address picks <1>Desktop app</1> for you.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "follow_the_steps_google_makes_1a6848": {
@@ -559,8 +559,8 @@
     "message": "If Google says some APIs couldn’t be turned on, turn them on in the API Library (see <0>Which APIs to turn on</0>).",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "in_rivet_choose_your_own_99ecaf": {
-    "message": "In Rivet, choose <0>Your Own App</0> and paste the Client ID and Client secret, or paste the whole text of the JSON file into <1>Client ID</1>.",
+  "in_the_app_choose_your_32af38": {
+    "message": "In the app, choose <0>Your Own App</0> and paste the Client ID and Client secret, or paste the whole text of the JSON file into <1>Client ID</1>.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_personal_mode_app_has_ce0617": {
@@ -587,8 +587,8 @@
     "message": "In <0>Clients</0>, choose <1>Create client</1>, with the type <2>Desktop app</2>. A desktop client takes the loopback address on any port, so there’s no redirect address to enter.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "copy_the_client_id_and_e1a434": {
-    "message": "Copy the Client ID and Client secret, or download the JSON, and paste them into <0>Your Own App</0> in Rivet. Each person in the family does this on their own computer.",
+  "copy_the_client_id_and_839529": {
+    "message": "Copy the Client ID and Client secret, or download the JSON, and paste them into <0>Your Own App</0> in the app. Each person in the family does this on their own computer.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "because_your_app_isn_t_1b9c78": {
@@ -623,8 +623,8 @@
     "message": "Go to <0>Entra ID</0>, <1>App registrations</1>, and choose <2>New registration</2>.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "give_it_a_name_such_807887": {
-    "message": "Give it a name, such as Rivet.",
+  "give_it_a_name_such_fb5ea1": {
+    "message": "Give it a name, such as Rivetsoft.",
     "description": "Shown on /docs/accounts/."
   },
   "under_supported_account_types_choose_cfd4ba": {
@@ -651,20 +651,20 @@
     "message": "Copy the <0>Application (client) ID</0> from the registration’s <1>Overview</1>.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "there_s_no_client_secret_c460e6": {
-    "message": "There’s no client secret: Rivet doesn’t need one.",
+  "there_s_no_client_secret_f1743d": {
+    "message": "There’s no client secret: Rivetsoft doesn’t need one.",
     "description": "Shown on /docs/accounts/."
   },
-  "in_rivet_choose_your_own_ffcf24": {
-    "message": "In Rivet, choose <0>Your Own App</0>, paste the Client ID, and set <1>Accounts</1> to match step 4:",
+  "in_the_app_choose_your_98def9": {
+    "message": "In the app, choose <0>Your Own App</0>, paste the Client ID, and set <1>Accounts</1> to match step 4:",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "you_chose_in_entra_48155f": {
     "message": "You chose in Entra",
     "description": "Shown on /docs/accounts/."
   },
-  "accounts_in_rivet_1208c1": {
-    "message": "Accounts in Rivet",
+  "accounts_in_rivetsoft_f12ab2": {
+    "message": "Accounts in Rivetsoft",
     "description": "Shown on /docs/accounts/."
   },
   "any_entra_id_tenant_personal_c7f8cb": {
@@ -687,8 +687,8 @@
     "message": "Pick <0>Work or school only</0> for a registration that takes only work or school accounts.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_personal_only_registration_has_f7ed29": {
-    "message": "A personal-only registration has to sign in at Microsoft’s address for personal accounts, and Rivet does that when you pick <0>Personal only</0>.",
+  "a_personal_only_registration_has_6ba64e": {
+    "message": "A personal-only registration has to sign in at Microsoft’s address for personal accounts, and the app does that when you pick <0>Personal only</0>.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "signing_in_to_imap_and_ba0264": {
@@ -715,8 +715,8 @@
     "message": "<0>Calendar</0> reads and changes your events, so it asks for read and write.",
     "description": "Shown on /docs/accounts/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "lets_rivet_stay_signed_in_c354e6": {
-    "message": "lets Rivet stay signed in to Microsoft without asking you again.",
+  "lets_the_apps_stay_signed_e2005c": {
+    "message": "lets the apps stay signed in to Microsoft without asking you again.",
     "description": "Shown on /docs/accounts/."
   },
   "because_google_wants_a_paid_81f226": {
@@ -731,8 +731,8 @@
     "message": "Your own app is just as private as ours would be:",
     "description": "Shown on /docs/accounts/."
   },
-  "rivet_runs_on_your_computer_b727fa": {
-    "message": "Rivet runs on your computer. The sign-in goes from your browser to Google or Microsoft and back to Rivet on your computer, over the loopback address with PKCE.",
+  "rivetsoft_s_apps_run_on_7cc57f": {
+    "message": "Rivetsoft’s apps run on your computer. The sign-in goes from your browser to Google or Microsoft and back to the app on your computer, over the loopback address with PKCE.",
     "description": "Shown on /docs/accounts/."
   },
   "tokens_passwords_and_client_secrets_31b372": {
@@ -1551,8 +1551,8 @@
     "message": "How colors work | Rivetsoft",
     "description": "Shown on /docs/colors/."
   },
-  "the_color_files_rivet_reads_7d23e7": {
-    "message": "The color files Rivet reads, how often they are checked, and the accent and preset names.",
+  "the_color_files_rivetsoft_s_370cd4": {
+    "message": "The color files Rivetsoft's apps read, how often they are checked, and the accent and preset names.",
     "description": "Shown on /docs/colors/."
   },
   "the_files_6d720f": {
@@ -1583,8 +1583,8 @@
     "message": "The apps follow a color file. Matugen can write it, and so can any other tool. Rivet Shell can also write a preset into its own file. The windows restyle when the file changes. You do not restart them.",
     "description": "Shown on /docs/colors/."
   },
-  "both_rivet_files_are_css_19c499": {
-    "message": "Both Rivet files are CSS, in your config home (usually <0/>):",
+  "both_of_rivetsoft_s_files_0ad5e0": {
+    "message": "Both of Rivetsoft’s files are CSS, in your config home (usually <0/>):",
     "description": "Shown on /docs/colors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "is_written_by_rivet_shell_5081be": {
@@ -1631,8 +1631,8 @@
     "message": "With qt6ct installed, Rivet Shell writes a color scheme from the colors above to <0/> (and <1/>) in your config home, and writes it again when they change. Open Qt apps restyle about 3 seconds later. The switch is in Rivet Shell settings, App Colors, Apps built with Qt, and it is on by default.",
     "description": "Shown on /docs/colors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "qt6ct_s_own_settings_when_a9757a": {
-    "message": "<0>qt6ct’s own settings.</0> When <1/> doesn’t exist yet, Rivet writes one that picks its scheme. When it does, Rivet leaves it alone until you press “Use These Colors”, which sets <2/> and <3/> under <4/> and keeps every other line. A scheme you pick in qt6ct afterwards wins.",
+  "qt6ct_s_own_settings_when_0188ad": {
+    "message": "<0>qt6ct’s own settings.</0> When <1/> doesn’t exist yet, Rivetsoft’s apps write one that picks its scheme. When it does, they leave it alone until you press “Use These Colors”, which sets <2/> and <3/> under <4/> and keeps every other line. A scheme you pick in qt6ct afterwards wins.",
     "description": "Shown on /docs/colors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_session_qt_loads_qt6ct_5263e3": {
@@ -1679,8 +1679,8 @@
     "message": "Contributing | Rivetsoft",
     "description": "Shown on /docs/contributing/."
   },
-  "set_up_a_computer_find_f8a36c": {
-    "message": "Set up a computer, find your way around the code, and send a change to Rivet.",
+  "set_up_a_computer_find_59e60c": {
+    "message": "Set up a computer, find your way around the code, and send a change to Rivetsoft.",
     "description": "Shown on /docs/contributing/."
   },
   "what_s_welcome_48b38c": {
@@ -1727,8 +1727,8 @@
     "message": "This website",
     "description": "Shown on /docs/contributing/."
   },
-  "rivet_is_four_repositories_on_2aa7f2": {
-    "message": "Rivet is four repositories on GitHub:",
+  "rivetsoft_is_four_repositories_on_9a4265": {
+    "message": "Rivetsoft is four repositories on GitHub:",
     "description": "Shown on /docs/contributing/."
   },
   "rivetsoft_apps_softcore_rivet_shell_1b805f": {
@@ -1747,8 +1747,8 @@
     "message": "<0>rivetsoft/rivet-mixtape</0>: Rivet Mixtape, the live ISO that also installs the desktop.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "read_the_rivet_ethos_first_f4e892": {
-    "message": "Read <0>the Rivet ethos</0> first. It’s short, and it explains most of the rules below.",
+  "read_the_rivetsoft_ethos_first_316506": {
+    "message": "Read <0>the Rivetsoft ethos</0> first. It’s short, and it explains most of the rules below.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "to_make_an_app_of_3751d5": {
@@ -1779,8 +1779,8 @@
     "message": "<0>Docs fixes</0> on this site.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "translations_besides_english_most_of_9fba1f": {
-    "message": "<0>Translations.</0> Besides English, most of the apps come in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese. Those translations are machine-drafted, so fixes from people who speak the language are welcome. Each app’s words are in its <1/> folder, and <2>Rivet in other languages</2> has the rules for fixing or adding one.",
+  "translations_besides_english_most_of_c8fee0": {
+    "message": "<0>Translations.</0> Besides English, most of the apps come in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese. Those translations are machine-drafted, so fixes from people who speak the language are welcome. Each app’s words are in its <1/> folder, and <2>Rivetsoft in other languages</2> has the rules for fixing or adding one.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -1979,8 +1979,8 @@
     "message": "For a change you can see, put a screenshot in the pull request.",
     "description": "Shown on /docs/contributing/."
   },
-  "rivet_is_clean_room_work_7916ca": {
-    "message": "Rivet is clean-room work. Don’t paste code from other projects, even ones under a permissive license. Read their documentation, then write our own. Dependencies come in as crates under their licenses, and Rivet stays MIT or Apache-2.0:",
+  "rivetsoft_is_clean_room_work_1b862b": {
+    "message": "Rivetsoft is clean-room work. Don’t paste code from other projects, even ones under a permissive license. Read their documentation, then write our own. Dependencies come in as crates under their licenses, and Rivetsoft stays MIT or Apache-2.0:",
     "description": "Shown on /docs/contributing/."
   },
   "no_dependency_under_the_gpl_f90bc9": {
@@ -2031,8 +2031,8 @@
     "message": "Building a Rivetsoft app",
     "description": "Shown on /docs/contributing/building-an-app/."
   },
-  "an_outline_for_adding_a_b4f169": {
-    "message": "An outline for adding a new app to the Rivet workspace, from the first folder to its first release.",
+  "an_outline_for_adding_a_ea8016": {
+    "message": "An outline for adding a new app to the Rivetsoft workspace, from the first folder to its first release.",
     "description": "Shown on /docs/contributing/building-an-app/."
   },
   "1_the_folder_4ad4f2": {
@@ -2223,16 +2223,16 @@
     "message": "Previous <0/> <1>Contributing</1>",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_rivet_ethos_rivetsoft_161bb9": {
-    "message": "The Rivet ethos | Rivetsoft",
+  "the_rivetsoft_ethos_rivetsoft_edf3cf": {
+    "message": "The Rivetsoft ethos | Rivetsoft",
     "description": "Shown on /docs/contributing/ethos/."
   },
-  "the_rivet_ethos_5afbc9": {
-    "message": "The Rivet ethos",
+  "the_rivetsoft_ethos_7d8b9c": {
+    "message": "The Rivetsoft ethos",
     "description": "Shown on /docs/contributing/ethos/."
   },
-  "what_rivet_is_built_on_ce478e": {
-    "message": "What Rivet is built on, and why each piece of it works the way it does.",
+  "what_rivetsoft_is_built_on_31179d": {
+    "message": "What Rivetsoft is built on, and why each piece of it works the way it does.",
     "description": "Shown on /docs/contributing/ethos/."
   },
   "rivetsoft_is_built_for_fun_09b3bc": {
@@ -2259,8 +2259,8 @@
     "message": "<0>Light on memory, and quick.</0> Every app sets up memory the same way and hands what it freed back to the system. Changes that claim to be faster or smaller are measured before and after, and the numbers are written down.",
     "description": "Shown on /docs/contributing/ethos/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "general_not_for_one_machine_959fdb": {
-    "message": "<0>General, not for one machine.</0> No hard-coded paths, compositors or hardware. Rivet checks what is there and leaves out what isn’t, without errors on screen.",
+  "general_not_for_one_machine_232cc8": {
+    "message": "<0>General, not for one machine.</0> No hard-coded paths, compositors or hardware. The apps check what is there and leave out what isn’t, without errors on screen.",
     "description": "Shown on /docs/contributing/ethos/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "zero_telemetry_the_apps_collect_2aaab7": {
@@ -2271,8 +2271,8 @@
     "message": "<0>Plain, calm words.</0> A label says what a thing does. An error says what happened and what to do next. The apps have no exclamation marks; the homepage keeps all of them.",
     "description": "Shown on /docs/contributing/ethos/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "our_own_code_rivet_is_141056": {
-    "message": "<0>Our own code.</0> Rivet is original work, with no fork and no copied source. Libraries come in through their licenses, and Rivet stays MIT or Apache-2.0: nothing under the GPL or LGPL is bundled or linked when building. When an app needs such a library, it uses the system’s copy at run time or runs it as a separate program.",
+  "our_own_code_rivetsoft_is_5b9515": {
+    "message": "<0>Our own code.</0> Rivetsoft is original work, with no fork and no copied source. Libraries come in through their licenses, and Rivetsoft stays MIT or Apache-2.0: nothing under the GPL or LGPL is bundled or linked when building. When an app needs such a library, it uses the system’s copy at run time or runs it as a separate program.",
     "description": "Shown on /docs/contributing/ethos/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "real_screenshots_or_none_every_370ff8": {
@@ -5255,8 +5255,8 @@
     "message": "Install.",
     "description": "Shown on /docs/getting-started/install/."
   },
-  "the_packages_are_they_update_0799c9": {
-    "message": "The packages are <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager’s copy in <17/> runs first. <18/> is there too, with <19>the <20/> command</19> for making apps. Removing an app, and building the packages yourself, are in <21>Rivet on Arch Linux</21>.",
+  "the_packages_are_they_update_9e6825": {
+    "message": "The packages are <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager’s copy in <17/> runs first. <18/> is there too, with <19>the <20/> command</19> for making apps. Removing an app, and building the packages yourself, are in <21>Rivetsoft on Arch Linux</21>.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -6515,8 +6515,8 @@
     "message": "<0>Install it</0>: what the installer asks and what you get.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "keeping_it_up_to_date_9ab875": {
-    "message": "<0>Keeping it up to date</0>: one command for CachyOS and Rivet.",
+  "keeping_it_up_to_date_c11a8e": {
+    "message": "<0>Keeping it up to date</0>: one command for CachyOS and Rivetsoft’s apps.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_mixtape_was_created_by_7ab295": {
@@ -9499,8 +9499,8 @@
     "message": "Build it from <0>rivetsoft/apps</0>, where it is <1/>. It needs Rust 1.88 or newer, clang (libclang, for the PipeWire bindings) and the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libdrm, libxkbcommon, EGL, Wayland, PipeWire and libdisplay-info.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "builds_it_too_installs_it_a2df31": {
-    "message": "builds it too, installs it for you in <0/>, and adds it to the login screen. Softcore uses the shared Rivet crates (<1/>, <2/>, <3/>) from the same checkout.",
+  "builds_it_too_installs_it_f14b1c": {
+    "message": "builds it too, installs it for you in <0/>, and adds it to the login screen. Softcore uses Rivetsoft’s shared crates (<1/>, <2/>, <3/>) from the same checkout.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "with_no_gpu_in_a_24198d": {
@@ -9663,8 +9663,8 @@
     "message": "Softcore takes its look from the same place as the apps:",
     "description": "Shown on /docs/softcore/."
   },
-  "the_border_of_the_focused_dd1d87": {
-    "message": "The border of the focused window is the Rivet accent, followed live. A new wallpaper or another palette in Rivet Shell recolors the borders and panels at once.",
+  "the_border_of_the_focused_93c16a": {
+    "message": "The border of the focused window is the Rivetsoft accent, followed live. A new wallpaper or another palette in Rivet Shell recolors the borders and panels at once.",
     "description": "Shown on /docs/softcore/."
   },
   "the_other_borders_the_color_af54e5": {
@@ -10411,24 +10411,24 @@
     "message": "title_bar_active",
     "description": "Shown on /docs/softcore/layout/."
   },
-  "the_focused_window_s_bar_a597fc": {
-    "message": "The focused window’s bar. Empty: from the Rivet theme.",
+  "the_focused_window_s_bar_d3b6fb": {
+    "message": "The focused window’s bar. Empty: from the Rivetsoft theme.",
     "description": "Shown on /docs/softcore/layout/."
   },
   "title_bar_inactive_a502f2": {
     "message": "title_bar_inactive",
     "description": "Shown on /docs/softcore/layout/."
   },
-  "the_other_windows_bars_empty_c6035b": {
-    "message": "The other windows’ bars. Empty: from the Rivet theme.",
+  "the_other_windows_bars_empty_2e0f43": {
+    "message": "The other windows’ bars. Empty: from the Rivetsoft theme.",
     "description": "Shown on /docs/softcore/layout/."
   },
   "title_bar_text_e0f4a4": {
     "message": "title_bar_text",
     "description": "Shown on /docs/softcore/layout/."
   },
-  "the_name_and_the_buttons_cecea5": {
-    "message": "The name and the buttons. Empty: from the Rivet theme.",
+  "the_name_and_the_buttons_e39da0": {
+    "message": "The name and the buttons. Empty: from the Rivetsoft theme.",
     "description": "Shown on /docs/softcore/layout/."
   },
   "title_bar_buttons_29db9e": {
@@ -10911,8 +10911,8 @@
     "message": "GTK",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "rivet_has_no_open_with_523410": {
-    "message": "Rivet has no “Open with” window of its own yet.",
+  "rivetsoft_has_no_open_with_6d69f3": {
+    "message": "Rivetsoft has no “Open with” window of its own yet.",
     "description": "Shown on /docs/softcore/msg/."
   },
   "notification_c18f8f": {
@@ -10927,8 +10927,8 @@
     "message": "Access, Account, Email, Print, DynamicLauncher",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "dialogs_rivet_has_no_window_73134f": {
-    "message": "Dialogs Rivet has no window of its own for. Access is the “Allow this app to…?” question the other portals ask.",
+  "dialogs_rivetsoft_has_no_window_aede5d": {
+    "message": "Dialogs Rivetsoft has no window of its own for. Access is the “Allow this app to…?” question the other portals ask.",
     "description": "Shown on /docs/softcore/msg/."
   },
   "secret_f4e7a8": {
@@ -11263,8 +11263,8 @@
     "message": "<0>A change touches one line.</0> The writer puts the new value where the old one stood. Comments, blank lines, the order, and keys it doesn’t know are left alone.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "order_doesn_t_matter_between_e04251": {
-    "message": "<0>Order doesn’t matter</0> between different keys. An empty value means “follow”: the edges follow <1/>, colors and the radius follow Rivet.",
+  "order_doesn_t_matter_between_211236": {
+    "message": "<0>Order doesn’t matter</0> between different keys. An empty value means “follow”: the edges follow <1/>, colors and the radius follow Rivetsoft’s look.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "softcore_reads_the_file_again_0a01a4": {

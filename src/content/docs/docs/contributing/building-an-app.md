@@ -1,6 +1,6 @@
 ---
 title: Building a Rivetsoft app
-description: An outline for adding a new app to the Rivet workspace, from the first folder to its first release.
+description: An outline for adding a new app to the Rivetsoft workspace, from the first folder to its first release.
 ---
 
 This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and rivetctl were added, step by step. Each step names the files to touch. Read [Contributing](/docs/contributing/) first, and open an issue to talk about the app before you write much of it.

@@ -1,6 +1,6 @@
 ---
 title: "Plasma vs GNOME vs Rivet: floating windows, an overview, or a strip that scrolls"
-shortTitle: Rivet vs Plasma, GNOME
+shortTitle: Rivetsoft vs Plasma, GNOME
 description: "KDE Plasma 6.8 vs GNOME 51: windows, looks, apps, settings and maturity, and where Rivet, a young desktop with a scrolling compositor, comes in."
 date: 2026-12-19
 author: ulinaaron

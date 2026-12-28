@@ -73,9 +73,9 @@ The bars are drawn in Rivetsoft's look, with the border around bar and window to
 | Setting | What it does |
 | --- | --- |
 | `title_bar_height` | How tall a bar is, 16 to 64 pixels. Empty (the default): as tall as Rivetsoft's look's. |
-| `title_bar_active` | The focused window's bar. Empty: from the Rivet theme. |
-| `title_bar_inactive` | The other windows' bars. Empty: from the Rivet theme. |
-| `title_bar_text` | The name and the buttons. Empty: from the Rivet theme. |
+| `title_bar_active` | The focused window's bar. Empty: from the Rivetsoft theme. |
+| `title_bar_inactive` | The other windows' bars. Empty: from the Rivetsoft theme. |
+| `title_bar_text` | The name and the buttons. Empty: from the Rivetsoft theme. |
 | `title_bar_buttons` | `right` or `left`: the side of the bar the buttons sit on. `auto` (the default): where Rivetsoft's look puts them. |
 
 Programs are asked to leave their own title bars off, as before, so a window has one bar, not two. Programs that draw theirs anyway (many GTK ones do) can be given `title-bar=off` by a rule.

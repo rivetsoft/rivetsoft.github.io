@@ -4,11 +4,11 @@
  * the blog's filter.
  */
 export const blogCategories = [
-  { id: "progress", label: "Progress", description: "Where Rivet is: what landed lately, and what comes next." },
+  { id: "progress", label: "Progress", description: "Where Rivetsoft is: what landed lately, and what comes next." },
   { id: "releases", label: "Releases", description: "What's new in a release, and how to get it." },
-  { id: "guides", label: "Guides", description: "One thing done with Rivet, step by step." },
-  { id: "comparisons", label: "Comparisons", description: "Rivet beside other apps: how each is built, and where each fits." },
-  { id: "behind-the-build", label: "Behind the build", description: "How a piece of Rivet was made, and why." },
+  { id: "guides", label: "Guides", description: "One thing done with Rivetsoft, step by step." },
+  { id: "comparisons", label: "Comparisons", description: "Rivetsoft's apps beside other apps: how each is built, and where each fits." },
+  { id: "behind-the-build", label: "Behind the build", description: "How a piece of Rivetsoft was made, and why." },
 ] as const;
 
 export type BlogCategoryId = (typeof blogCategories)[number]["id"];

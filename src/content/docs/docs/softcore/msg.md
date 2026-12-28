@@ -89,9 +89,9 @@ Every interface is named in `softcore-portals.conf`, so none falls to whatever b
 | GlobalShortcuts | Softcore | Keys are Softcore's before any window's. |
 | Wallpaper | Softcore, through Rivet Shell | The wallpaper is Rivet Shell's. |
 | FileChooser | Rivet Files, then GTK | Files is the Open and Save window when installed. |
-| AppChooser | GTK | Rivet has no "Open with" window of its own yet. |
+| AppChooser | GTK | Rivetsoft has no "Open with" window of its own yet. |
 | Notification | GTK | It passes notifications on to the desktop's notification service, which is Rivet Shell's. |
-| Access, Account, Email, Print, DynamicLauncher | GTK | Dialogs Rivet has no window of its own for. Access is the "Allow this app to…?" question the other portals ask. |
+| Access, Account, Email, Print, DynamicLauncher | GTK | Dialogs Rivetsoft has no window of its own for. Access is the "Allow this app to…?" question the other portals ask. |
 | Secret | GNOME Keyring, else oo7 | The keyring the system has; Rivetsoft's apps keep their secrets in the same one. |
 | Background | none | Running apps in the background without a window isn't tracked yet; sandboxed apps asking are told no. |
 | Lockdown | none | No locked-down settings; everything is allowed. |
