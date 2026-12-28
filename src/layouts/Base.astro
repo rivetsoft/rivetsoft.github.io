@@ -6,7 +6,7 @@ import SiteFooter from "../components/SiteFooter.astro";
 import ReadingControls from "../components/ReadingControls.astro";
 import applyReading from "../a11y/apply.js?raw";
 import { url } from "../paths";
-import { blueskyUrl, mastodonUrl, words } from "../data/apps";
+import { blueskyUrl, words } from "../data/apps";
 
 interface Props {
   title: string;
@@ -35,7 +35,6 @@ const documentTitle = current === "home" ? `Rivetsoft: ${words.home.headline.rep
     <link rel="icon" href={url("rivet-mark.svg")} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={url("apple-touch-icon.png")} />
     <link rel="alternate" type="application/rss+xml" title="Rivetsoft blog" href={url("rss.xml")} />
-    <link rel="me" href={mastodonUrl} />
     <link rel="me" href={blueskyUrl} />
     <script
       is:inline

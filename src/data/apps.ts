@@ -107,8 +107,6 @@ export interface AppEntry {
 export const repoUrl = "https://github.com/rivetsoft/apps";
 
 /** The feature request form in the apps repository, the footer's Request a Feature link. */
-/** Rivetsoft on Mastodon. The footer links it with rel="me", so the profile verifies the site. */
-export const mastodonUrl = "https://mastodon.social/@rivetsoft";
 /** Rivetsoft on Bluesky, whose handle is the site's own domain. */
 export const blueskyUrl = "https://bsky.app/profile/rivetsoft.org";
 export const youtubeUrl = "https://www.youtube.com/@rivetsoft";
