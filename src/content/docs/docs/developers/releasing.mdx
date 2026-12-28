@@ -5,7 +5,7 @@ description: How a Rivetsoft app is released, in Rivetsoft's repository today an
 
 import { Aside } from '@astrojs/starlight/components';
 
-{/* Made by npm run developers:sync from rivetsoft/apps docs/cli.md#outside-rivets-repository. Change it there, or in scripts/developers/releasing.mdx. */}
+{/* Made by npm run developers:sync from rivetsoft/apps docs/cli.md#outside-rivetsofts-repository. Change it there, or in scripts/developers/releasing.mdx. */}
 
 A release is a GitHub release with the portable build (an archive with the program and `install.sh`) and an AppImage, each with a `.sha256`.
 
@@ -45,5 +45,5 @@ it. Styles for `styles = "all"` come from the `styles` file in the rivet-look ch
 fetched.
 
 What works outside the repository today: `rivet dev`, `rivet check` (the metadata), `rivet
-doctor`, `rivet manifest` and `rivet release --dry-run`. The rest say they need Rivetsoft's workspace
-for now, until their scripts are in Rust and the crates have tags.
+doctor`, `rivet manifest`, `rivet release --dry-run` and `rivet plugin pack`. The rest say they
+need Rivetsoft's workspace for now, until their scripts are in Rust and the crates have tags.

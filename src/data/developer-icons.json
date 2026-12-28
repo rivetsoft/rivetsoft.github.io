@@ -1225,6 +1225,34 @@
   },
   {
    "set": "family",
+   "name": "window-columns",
+   "call": "icon::paint(painter, rect, Icon::WindowColumns, color, active)",
+   "label": "Windows in Columns",
+   "names": [],
+   "files": {
+    "light": "icons/family/window-columns-light.png",
+    "dark": "icons/family/window-columns-dark.png",
+    "retro-light": "icons/family/window-columns-retro-light.png",
+    "retro-dark": "icons/family/window-columns-retro-dark.png"
+   },
+   "group": "controls"
+  },
+  {
+   "set": "family",
+   "name": "window-rows",
+   "call": "icon::paint(painter, rect, Icon::WindowRows, color, active)",
+   "label": "Windows in Rows",
+   "names": [],
+   "files": {
+    "light": "icons/family/window-rows-light.png",
+    "dark": "icons/family/window-rows-dark.png",
+    "retro-light": "icons/family/window-rows-retro-light.png",
+    "retro-dark": "icons/family/window-rows-retro-dark.png"
+   },
+   "group": "controls"
+  },
+  {
+   "set": "family",
    "name": "zoom-out",
    "call": "icon::paint(painter, rect, Icon::ZoomOut, color, active)",
    "label": "Zoom Out",
@@ -2635,6 +2663,23 @@
   },
   {
    "set": "family",
+   "name": "printer",
+   "call": "icon::paint(painter, rect, Icon::Printer, color, active)",
+   "label": "Printers",
+   "names": [
+    "printer-symbolic",
+    "rivet-printers-symbolic"
+   ],
+   "files": {
+    "light": "icons/family/printer-light.png",
+    "dark": "icons/family/printer-dark.png",
+    "retro-light": "icons/family/printer-retro-light.png",
+    "retro-dark": "icons/family/printer-retro-dark.png"
+   },
+   "group": "display"
+  },
+  {
+   "set": "family",
    "name": "scale",
    "call": "icon::paint(painter, rect, Icon::Scale, color, active)",
    "label": "Scale",
@@ -3504,6 +3549,8 @@
    "call": "icon::paint(painter, rect, Icon::Accessibility, color, active)",
    "label": "Accessibility",
    "names": [
+    "preferences-desktop-accessibility-symbolic",
+    "rivet-accessibility-symbolic",
     "preferences-desktop-accessibility"
    ],
    "files": {
@@ -3703,7 +3750,9 @@
    "name": "overview",
    "call": "icon::paint(painter, rect, Icon::Overview, color, active)",
    "label": "Overview",
-   "names": [],
+   "names": [
+    "rivet-overview-symbolic"
+   ],
    "files": {
     "light": "icons/family/overview-light.png",
     "dark": "icons/family/overview-dark.png",
@@ -4617,6 +4666,22 @@
   },
   {
    "set": "family",
+   "name": "graph",
+   "call": "icon::paint(painter, rect, Icon::Graph, color, active)",
+   "label": "Graph",
+   "names": [
+    "rivet-graph-symbolic"
+   ],
+   "files": {
+    "light": "icons/family/graph-light.png",
+    "dark": "icons/family/graph-dark.png",
+    "retro-light": "icons/family/graph-retro-light.png",
+    "retro-dark": "icons/family/graph-retro-dark.png"
+   },
+   "group": "notes"
+  },
+  {
+   "set": "family",
    "name": "terminal-new",
    "call": "icon::paint(painter, rect, Icon::TerminalNew, color, active)",
    "label": "New Terminal",
@@ -5242,7 +5307,10 @@
    "name": "account-add",
    "call": "icon::paint(painter, rect, Icon::AccountAdd, color, active)",
    "label": "Add Account",
-   "names": [],
+   "names": [
+    "rivet-accounts-symbolic",
+    "goa-panel-symbolic"
+   ],
    "files": {
     "light": "icons/family/account-add-light.png",
     "dark": "icons/family/account-add-dark.png",
@@ -5284,7 +5352,9 @@
    "name": "cloud",
    "call": "icon::paint(painter, rect, Icon::Cloud, color, active)",
    "label": "Burrow Bubble",
-   "names": [],
+   "names": [
+    "rivet-burrow-bubble-symbolic"
+   ],
    "files": {
     "light": "icons/family/cloud-light.png",
     "dark": "icons/family/cloud-dark.png",
@@ -5541,6 +5611,20 @@
     "dark": "icons/family/spark-dark.png",
     "retro-light": "icons/family/spark-retro-light.png",
     "retro-dark": "icons/family/spark-retro-dark.png"
+   },
+   "group": "ai"
+  },
+  {
+   "set": "family",
+   "name": "ai-off",
+   "call": "icon::paint(painter, rect, Icon::AiOff, color, active)",
+   "label": "Hidden from AI",
+   "names": [],
+   "files": {
+    "light": "icons/family/ai-off-light.png",
+    "dark": "icons/family/ai-off-dark.png",
+    "retro-light": "icons/family/ai-off-retro-light.png",
+    "retro-dark": "icons/family/ai-off-retro-dark.png"
    },
    "group": "ai"
   },
@@ -7306,6 +7390,36 @@
   },
   {
    "set": "symbolic",
+   "name": "accessibility",
+   "call": "icons.symbol(ctx, &[\"preferences-desktop-accessibility-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "preferences-desktop-accessibility-symbolic",
+    "rivet-accessibility-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/accessibility-light.png",
+    "dark": "icons/symbolic/accessibility-dark.png"
+   },
+   "drawnBy": "accessibility"
+  },
+  {
+   "set": "symbolic",
+   "name": "account-add",
+   "call": "icons.symbol(ctx, &[\"rivet-accounts-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-accounts-symbolic",
+    "goa-panel-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/account-add-light.png",
+    "dark": "icons/symbolic/account-add-dark.png"
+   },
+   "drawnBy": "account-add"
+  },
+  {
+   "set": "symbolic",
    "name": "add",
    "call": "icons.symbol(ctx, &[\"tab-new-symbolic\"], 16.0)",
    "label": "",
@@ -7558,6 +7672,20 @@
     "dark": "icons/symbolic/close-dark.png"
    },
    "drawnBy": "close"
+  },
+  {
+   "set": "symbolic",
+   "name": "cloud",
+   "call": "icons.symbol(ctx, &[\"rivet-burrow-bubble-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-burrow-bubble-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/cloud-light.png",
+    "dark": "icons/symbolic/cloud-dark.png"
+   },
+   "drawnBy": "cloud"
   },
   {
    "set": "symbolic",
@@ -7882,6 +8010,20 @@
   },
   {
    "set": "symbolic",
+   "name": "graph",
+   "call": "icons.symbol(ctx, &[\"rivet-graph-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-graph-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/graph-light.png",
+    "dark": "icons/symbolic/graph-dark.png"
+   },
+   "drawnBy": "graph"
+  },
+  {
+   "set": "symbolic",
    "name": "grid",
    "call": "icons.symbol(ctx, &[\"view-grid-symbolic\"], 16.0)",
    "label": "",
@@ -8198,6 +8340,20 @@
   },
   {
    "set": "symbolic",
+   "name": "overview",
+   "call": "icons.symbol(ctx, &[\"rivet-overview-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-overview-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/overview-light.png",
+    "dark": "icons/symbolic/overview-dark.png"
+   },
+   "drawnBy": "overview"
+  },
+  {
+   "set": "symbolic",
    "name": "panel",
    "call": "icons.symbol(ctx, &[\"rivet-panel-symbolic\"], 16.0)",
    "label": "",
@@ -8254,6 +8410,21 @@
     "dark": "icons/symbolic/pop-out-dark.png"
    },
    "drawnBy": "pop-out"
+  },
+  {
+   "set": "symbolic",
+   "name": "printer",
+   "call": "icons.symbol(ctx, &[\"printer-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "printer-symbolic",
+    "rivet-printers-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/printer-light.png",
+    "dark": "icons/symbolic/printer-dark.png"
+   },
+   "drawnBy": "printer"
   },
   {
    "set": "symbolic",

@@ -319,6 +319,7 @@ dialog::info(ctx, "facts", "Garden plan.pdf", |ui| prefs::grid(ui, "facts", |ui|
 ```rust
 widgets::primary_button(ui, "Save");
 widgets::danger_button(ui, "Delete");
+ui.add(widgets::with_role(ui, egui::Button::new("Remove Account…"), glow::Role::Danger));
 widgets::switch(ui, &mut on, true, "Sync");
 widgets::checkbox(ui, &mut on, None, "Show hidden files");
 widgets::segmented(ui, &mut view, &[(View::Icons, "Icons"), (View::List, "List")]);
@@ -326,6 +327,8 @@ widgets::tag(ui, "Alpha", color);
 ```
 
 **When:** One primary button per dialog or page; danger only for what removes something. `segmented` picks one of a few views.
+
+**Glow:** primary and danger buttons glow under the pointer, in the accent and red (`glow`). `with_role` gives a button that keeps its plain look a glow of its own: `Danger` for Remove or Forget, `Confirm` (green) for a yes such as Allow. Ordinary buttons don't glow. The desktop turns it off with `glow=off` in its look file, which every app's Appearance page and Rivet Shell's Settings switch.
 
 **Check:** `own-color`, `own-radius`, `own-font`, `own-on-color` (text on a fill is `theme::on`).
 
@@ -372,14 +375,16 @@ Page::About => prefs::about(ui, icon.as_ref(), "Rivet Stopwatch", env!("CARGO_PK
 
 ## Icons
 
-Rivet has five sets of icons, each for its own job. [Icons](/docs/developers/icons/) lists every one by name, with
+Rivetsoft has five sets of icons, each for its own job. [Icons](/docs/developers/icons/) lists every one by name, with
 the call that draws it, in light and dark, Modern and Retro.
+
+Which icons an app draws files with is one choice, `rivet_look::icons::IconSet`: Rivet's set (the default, an empty `icon_theme=`), the desktop's theme (`system`) or an installed theme by name. An app with no setting for it uses `IconSet::default()`.
 
 | Set | For | Draw it with |
 | --- | --- | --- |
 | `rivet_look::glyphs` | Controls: toolbar buttons, player controls, close, find, zoom, the Keyboard and About pages' symbols | `toolbar::icon_button(ui, Glyph::…, …)`, `glyphs::paint(painter, rect, glyph, color)`, `glyphs::show(ui, glyph, size)` |
-| `rivet_look::builtin_icons` | Files, folders, drives and places in Rivetsoft's own color icons, colored from the palette; and symbolic icons for toolbars, sidebars and Preferences by freedesktop name | `IconTheme::texture` with the built-in set on (`set_builtin`), `IconTheme::symbol` for its symbolic icons |
-| The desktop's icon theme | Apps and files in the theme the person chose (Papirus, Adwaita and the rest), found through `rivet_look::icons` | `IconTheme::new(name)`, `texture`, `mask` |
+| `rivet_look::builtin_icons` | Files, folders, drives and places in Rivet's own color icons, colored from the palette: the default in every app; and symbolic icons for toolbars, sidebars and Preferences by freedesktop name | `IconTheme::for_set(&set)` and `use_set(&set, BuiltinColors::new(accent, visuals))` each frame, then `texture`; `IconTheme::symbol` for its symbolic icons |
+| The desktop's icon theme | App icons, names Rivet's set has no icon for, and files when the person picks a theme (`IconSet::System` or `IconSet::Theme`), found through `rivet_look::icons` | `IconTheme::for_set`, `texture`, `mask` |
 | `rivet_look::mdi` | File types in Rivet Edit's file tree and tabs (Material Design Icons, one color each) | Edit's own code |
 | `rivet_look::nerd` | Terminal mode: every built-in icon name mapped to a Nerd Font glyph | `IconTheme::set_nerd` |
 
