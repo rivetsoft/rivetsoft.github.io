@@ -5,7 +5,7 @@
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Throwback from "../components/Throwback.astro";
-import { blueskyUrl, mastodonUrl, repoUrl, xUrl, youtubeUrl } from "../data/apps";
+import { blueskyUrl, repoUrl, xUrl, youtubeUrl } from "../data/apps";
 import { resources } from "../data/resources";
 import { url } from "../paths";
 import { breadcrumb, siteRoot } from "../seo";
@@ -61,7 +61,6 @@ const community: Card[] = [
   { label: "Discussions", line: "Suggest an idea or ask a question.", href: `${repoUrl}/discussions`, icon: "smiley" },
 ];
 const socials = [
-  { label: "Mastodon", href: mastodonUrl },
   { label: "Bluesky", href: blueskyUrl },
   { label: "YouTube", href: youtubeUrl },
   { label: "X", href: xUrl },
