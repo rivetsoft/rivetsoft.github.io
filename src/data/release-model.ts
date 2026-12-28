@@ -209,7 +209,8 @@ function isNewer(candidate: RawRelease, current: RawRelease): boolean {
 const oldBackupNote = /: keep backups of what you use it with\./g;
 
 /** Release notes end with a "Follow along" line that still links Mastodon; the site leaves that link out. */
-const mastodonFollow = /\[Mastodon\]\(https:\/\/mastodon\.social\/@rivetsoft\)(?: · )?/g;
+const mastodonLink = String.raw`\[Mastodon\]\(https:\/\/mastodon\.social\/@rivetsoft\)`;
+const mastodonFollow = new RegExp(`${mastodonLink} · | · ${mastodonLink}|${mastodonLink}`, "g");
 
 function toAppRelease(slug: string, release: RawRelease): AppRelease {
   const tag = release.tag_name ?? "";
