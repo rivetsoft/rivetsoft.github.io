@@ -11,16 +11,16 @@ The source is [rivetsoft/apps](https://github.com/rivetsoft/apps), under MIT or 
 
 ## Get started
 
-Download the Rivet Manager AppImage, make it executable, and run it. Rivet Manager then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started). On Arch, pacman can install the apps from [Rivet's repository](/docs/getting-started/install/#get-started) instead.
+Download the Rivet Manager AppImage, make it executable, and run it. Rivet Manager then installs the apps. The steps are on the [install page](/docs/getting-started/install/#get-started). On Arch, pacman can install the apps from [Rivetsoft's repository](/docs/getting-started/install/#get-started) instead.
 
-To try the whole desktop before installing anything, [start Rivet Mixtape](/docs/mixtape/live/) from a USB stick or a virtual machine. It installs too, as CachyOS with the Rivet desktop.
+To try the whole desktop before installing anything, [start Rivet Mixtape](/docs/mixtape/live/) from a USB stick or a virtual machine. It installs too, as CachyOS with the Rivetsoft desktop.
 
 ## Pieces
 
 - **Rivet Shell** is the Wayland desktop: panel, dock, launcher, widgets, wallpaper.
 - **Softcore** is the compositor: windows in columns on a strip you scroll through. Rivet Shell runs on it, or on niri, Hyprland or Sway.
 - **Rivet Manager** installs and updates the shell and the apps from GitHub releases, and **rivetctl** does the same in the terminal.
-- **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader**, **Long Shot** and **Cinema** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal. **Rivet Icons** and **Rivet Cursors** bring Rivet's icons and pointers to other desktops.
+- **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader**, **Long Shot** and **Cinema** are the apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal. **Rivet Icons** and **Rivet Cursors** bring Rivetsoft's icons and pointers to other desktops.
 - **Rivet Greeter** is the login screen for greetd, in the wallpaper and colors you chose last.
 - **[Rivet Mixtape](/docs/mixtape/)** is the whole desktop on one disc, based on CachyOS: try it live, then install it.
 

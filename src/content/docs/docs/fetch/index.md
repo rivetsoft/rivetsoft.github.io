@@ -11,7 +11,7 @@ The mascot is drawn from his pixel art, two pixels to a character cell. It needs
 
 ## What it shows
 
-By default: OS, host, kernel, uptime, packages, shell, window manager, CPU, GPU and memory. `rivetfetch --list-modules` lists the rest: screens, theme, icons, font, cursor, terminal, swap, disk, battery, locale, the Rivet apps installed, and the terminal's 16 colors.
+By default: OS, host, kernel, uptime, packages, shell, window manager, CPU, GPU and memory. `rivetfetch --list-modules` lists the rest: screens, theme, icons, font, cursor, terminal, swap, disk, battery, locale, Rivetsoft's apps installed, and the terminal's 16 colors.
 
 ```sh
 rivetfetch --logo none                       # the facts alone

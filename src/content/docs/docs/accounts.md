@@ -3,7 +3,7 @@ title: Connect your accounts
 description: Add a Google, Microsoft, iCloud, Yahoo, Fastmail, AOL or other account once, and Rivet Mail, Calendar, Contacts and Riveting can all use it.
 ---
 
-Add your account once in Rivet Manager → Online Accounts (or in any Rivet app), and every Rivet app can use it.
+Add your account once in Rivet Manager → Online Accounts (or in any Rivetsoft app), and Rivetsoft's apps can use it.
 
 There are three ways in, and they all lead to the same list:
 
@@ -53,15 +53,15 @@ On the Online Accounts page, **Add Account…** opens the same setup. For Google
 
 Google has up to three choices across the top:
 
-- **Quick Sign-In:** Rivet's own Google app. It's limited to 100 people, and Google shows a warning before you sign in. See [Why isn't Rivet's own sign-in enough?](#why-isnt-rivets-own-sign-in-enough) Builds without Rivet's app don't show it.
-- **Your Own App:** paste your app's **Client ID** and **Client secret**. Paste the text of the JSON file Google gives you into **Client ID**, and both fields fill in. You set it up once, and every Rivet app uses it. See [Make your own Google app](#make-your-own-google-app).
+- **Quick Sign-In:** Rivetsoft's own Google app. It's limited to 100 people, and Google shows a warning before you sign in. See [Why isn't Rivetsoft's own sign-in enough?](#why-isnt-rivetsofts-own-sign-in-enough) Builds without Rivetsoft's app don't show it.
+- **Your Own App:** paste your app's **Client ID** and **Client secret**. Paste the text of the JSON file Google gives you into **Client ID**, and both fields fill in. You set it up once, and Rivetsoft's apps use it. See [Make your own Google app](#make-your-own-google-app).
 - **App Password:** Mail only. Enter your Gmail **Address** and the **App password**. It needs 2-Step Verification on your Google Account. See [Gmail app passwords](#gmail).
 
 ![Adding a Google account in Rivet Calendar with Your Own App: Client ID and Client secret filled in, and Sign In](../../../assets/screenshots/accounts-google-own-app.png)
 
 ### Microsoft
 
-- **Quick Sign-In:** only in builds that have Rivet's own Microsoft app. The current releases don't have one yet.
+- **Quick Sign-In:** only in builds that have Rivetsoft's own Microsoft app. The current releases don't have one yet.
 - **Your Own App:** paste your app's **Client ID**, and set **Accounts** to match your registration: **Personal and work or school**, **Personal only** or **Work or school only**. See [Make your own Microsoft app](#make-your-own-microsoft-app).
 
 Microsoft accounts sign in through the browser. Outlook.com doesn't take passwords from mail apps.
@@ -128,7 +128,7 @@ Fastmail's Basic plan has no IMAP, SMTP, CalDAV or CardDAV, so it can't connect 
 
 ## Make your own Google app
 
-Your own Google app is a sign-in client in your own Google Cloud project. You make it once, paste it into **Your Own App**, and every Rivet app signs in with it.
+Your own Google app is a sign-in client in your own Google Cloud project. You make it once, paste it into **Your Own App**, and Rivetsoft's apps sign in with it.
 
 ### For you alone: Personal mode
 
@@ -157,7 +157,7 @@ You could leave the app in **Testing** instead and list each person as a test us
 
 ### Which APIs to turn on
 
-In the Google Cloud console's API Library, turn on what your Rivet apps use:
+In the Google Cloud console's API Library, turn on what your Rivetsoft apps use:
 
 | App | APIs |
 | --- | --- |
@@ -197,7 +197,7 @@ Signing in to IMAP and SMTP with Microsoft works for Outlook.com and Microsoft 3
 
 ## What each app asks for
 
-When you sign in, Google or Microsoft lists what the app asks to reach. These are the scopes, straight from Rivet's code:
+When you sign in, Google or Microsoft lists what the app asks to reach. These are the scopes, straight from Rivetsoft's code:
 
 | App | Google | Microsoft |
 | --- | --- | --- |
@@ -214,11 +214,11 @@ Why each one:
 - **Riveting** only reads your calendar, so your Rivets can see what's coming up.
 - `offline_access` lets Rivet stay signed in to Microsoft without asking you again.
 
-## Why isn't Rivet's own sign-in enough?
+## Why isn't Rivetsoft's own sign-in enough?
 
 Because Google wants a paid security audit for it, and we haven't bought one.
 
-Gmail's `https://mail.google.com/` scope is one Google calls restricted. Before an app with it can sign in anyone who asks, Google wants a verification and a yearly security assessment (CASA), paid for by the app's maker. Rivet isn't paying for those, so Rivet's own Google app, **Quick Sign-In**, shows Google's unverified-app warning and can sign in only 100 people in total. When those are used up, they're used up.
+Gmail's `https://mail.google.com/` scope is one Google calls restricted. Before an app with it can sign in anyone who asks, Google wants a verification and a yearly security assessment (CASA), paid for by the app's maker. Rivetsoft isn't paying for those, so Rivetsoft's own Google app, **Quick Sign-In**, shows Google's unverified-app warning and can sign in only 100 people in total. When those are used up, they're used up.
 
 Your own app is just as private as ours would be:
 

@@ -6,7 +6,7 @@ import SiteFooter from "../components/SiteFooter.astro";
 import ReadingControls from "../components/ReadingControls.astro";
 import applyReading from "../a11y/apply.js?raw";
 import { url } from "../paths";
-import { blueskyUrl, mastodonUrl, words } from "../data/apps";
+import { blueskyUrl, mastodonUrl } from "../data/apps";
 
 interface Props {
   title: string;
@@ -19,8 +19,8 @@ interface Props {
 }
 
 const { title, description, current = "", jsonLd = [], ogType = "website", image, article } = Astro.props;
-// The home page's title is its headline (src/data/copy.json).
-const documentTitle = current === "home" ? `Rivetsoft: ${words.home.headline.replace(/[.!…]$/, "").replace(/^./, (c) => c.toLowerCase())}` : `${title} | Rivetsoft`;
+// The home page's title says what Rivetsoft is, then plays on its headline.
+const documentTitle = current === "home" ? "Rivetsoft: Linux apps and a desktop. Use one, or use them all" : `${title} | Rivetsoft`;
 ---
 
 <!doctype html>

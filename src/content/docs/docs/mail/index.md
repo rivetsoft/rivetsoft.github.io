@@ -13,7 +13,7 @@ Rivet Mail is in early alpha and isn't released yet. See [Get it](#get-it).
 
 Open Rivet Mail and add an account. Google and Microsoft sign in in your browser, and the sign-in is shared with Rivet Calendar, so an account used in both signs in once. Any other address signs in with a password, kept in the keyring. Its servers are found from the address, and **Server settings** shows them to check or change.
 
-Gmail takes an app password, and Microsoft and Google can sign in with your own app: [Connect your accounts](/docs/accounts/) has the steps, and an account added there is ready in every Rivet app.
+Gmail takes an app password, and Microsoft and Google can sign in with your own app: [Connect your accounts](/docs/accounts/) has the steps, and an account added there is ready in Rivetsoft's other apps.
 
 ```sh
 rivet-mail                                 # the window
@@ -111,10 +111,10 @@ Accepting invitations and PGP.
 
 ## Get it
 
-Rivet Mail is in early alpha and isn't released yet. To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin`, adds it to the app launcher and makes it the app for email links:
+Rivet Mail is in early alpha and isn't released yet. To build it from source, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin`, adds it to the app launcher and makes it the app for email links:
 
 ```sh
 utilities/rivet-dev install mail
 ```
 
-A build without Rivet's Google and Microsoft client IDs, which aren't in the repository, asks for your own the first time you add one of those accounts. More is in the [Mail README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-mail/README.md).
+A build without Rivetsoft's Google and Microsoft client IDs, which aren't in the repository, asks for your own the first time you add one of those accounts. More is in the [Mail README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-mail/README.md).

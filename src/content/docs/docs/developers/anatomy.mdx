@@ -1,6 +1,6 @@
 ---
-title: Anatomy of a Rivet app window
-description: The parts every Rivet app window shares, numbered, with the crate and function that draws each one.
+title: Anatomy of a Rivetsoft app window
+description: The parts the windows of Rivetsoft's apps share, numbered, with the crate and function that draws each one.
 ---
 
 import ThemeShot from '../../../../components/ThemeShot.astro';
@@ -13,12 +13,12 @@ import shot5 from '../../../../assets/screenshots/developers/app-anatomy-states-
 
 {/* Made by npm run developers:sync from rivetsoft/apps docs/ecosystem.md#anatomy-of-a-rivet-app-window. Change it there, or in scripts/developers/anatomy.mdx. */}
 
-Every Rivet app is built from the same parts. The pictures below are drawn by the crates
+Rivetsoft's apps are built from the same parts. The pictures below are drawn by the crates
 themselves (`rivet doc-pictures`, from `utilities/gallery`), so they show what the parts look
 like today, with each part numbered and the call that draws it. [Components](/docs/developers/components/) shows
 each part on its own, in light and dark.
 
-<ThemeShot dark={shot0} light={shot1} alt="A Rivet app window, each shared part numbered with the call that draws it" />
+<ThemeShot dark={shot0} light={shot1} alt="A Rivetsoft app window, each shared part numbered with the call that draws it" />
 
 <ThemeShot dark={shot2} light={shot3} alt="Preferences on its Keyboard and Appearance pages, each part numbered" />
 
@@ -72,7 +72,7 @@ An app must use these instead of drawing its own:
   `icon_menu_button` at `toolbar::BUTTON` (34×32), with the three-bar `toolbar::menu_button`
   at the right end. Any app with a row of buttons above its content uses it, the media apps
   included.
-- **Symbols:** `rivet_look::glyphs` is Rivet's one painted set (play, pause, next, previous,
+- **Symbols:** `rivet_look::glyphs` is Rivetsoft's one painted set (play, pause, next, previous,
   close, find, zoom, turn, open, save, back, forward, record, more and the rest of
   `Glyph::ALL`), with one line weight from the theme (`glyphs::weight`, heavier in Retro).
   Pass a `Glyph` straight to `icon_button`, or draw one with `glyphs::paint` or `show`.

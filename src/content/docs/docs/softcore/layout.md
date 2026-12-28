@@ -68,19 +68,19 @@ Softcore can draw title bars of its own. `title_bars=floating` gives floating wi
 - Dragging the bar moves a floating window and picks up a window in a column, as Mod and the left button do; a double click fills the screen.
 - A [rule's](/docs/softcore/rules/) `title-bar=on` or `off` decides for the windows it fits.
 
-The bars are drawn in the Rivet look, with the border around bar and window together, so they follow the desktop's colors and the wallpaper as the borders do. Each style carries its own bars (Retro's beveled boxes, Modern's circles, Glass's see-through pill, Aged Beige's square buttons on a bar that fades from deep blue to teal), and Rivet Shell's Appearance, under Title bars, changes the button look, side and buttons, the title's place, the height and how other windows' bars look, for Softcore and Rivet's apps alike. Each part can be given a color of its own:
+The bars are drawn in Rivetsoft's look, with the border around bar and window together, so they follow the desktop's colors and the wallpaper as the borders do. Each style carries its own bars (Retro's beveled boxes, Modern's circles, Glass's see-through pill, Aged Beige's square buttons on a bar that fades from deep blue to teal), and Rivet Shell's Appearance, under Title bars, changes the button look, side and buttons, the title's place, the height and how other windows' bars look, for Softcore and Rivetsoft's apps alike. Each part can be given a color of its own:
 
 | Setting | What it does |
 | --- | --- |
-| `title_bar_height` | How tall a bar is, 16 to 64 pixels. Empty (the default): as tall as the Rivet look's. |
+| `title_bar_height` | How tall a bar is, 16 to 64 pixels. Empty (the default): as tall as Rivetsoft's look's. |
 | `title_bar_active` | The focused window's bar. Empty: from the Rivet theme. |
 | `title_bar_inactive` | The other windows' bars. Empty: from the Rivet theme. |
 | `title_bar_text` | The name and the buttons. Empty: from the Rivet theme. |
-| `title_bar_buttons` | `right` or `left`: the side of the bar the buttons sit on. `auto` (the default): where the Rivet look puts them. |
+| `title_bar_buttons` | `right` or `left`: the side of the bar the buttons sit on. `auto` (the default): where Rivetsoft's look puts them. |
 
 Programs are asked to leave their own title bars off, as before, so a window has one bar, not two. Programs that draw theirs anyway (many GTK ones do) can be given `title-bar=off` by a rule.
 
-Rivet Shell writes its Title bars choices into the desktop's look file, `~/.config/rivet/look`, which Softcore and Rivet's apps read. A line left out matches the style:
+Rivet Shell writes its Title bars choices into the desktop's look file, `~/.config/rivet/look`, which Softcore and Rivetsoft's apps read. A line left out matches the style:
 
 | Line | Values |
 | --- | --- |

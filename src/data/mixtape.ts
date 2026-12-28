@@ -7,7 +7,7 @@ export const mixtape = {
   headline: "Try the whole desktop. Commit to nothing.",
   points: [
     { icon: "cd", text: "Runs live from a USB stick or a virtual machine" },
-    { icon: "floppy", text: "Installs as CachyOS with the Rivet desktop" },
+    { icon: "floppy", text: "Installs as CachyOS with the Rivetsoft desktop" },
     { icon: "bolt", text: "One pacman -Syu updates all of it" },
   ],
   icon: "brand/rivet-mixtape/mark/rivet-mixtape-mark-light.svg",

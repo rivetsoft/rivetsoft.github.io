@@ -9,7 +9,7 @@ Rivetsoft is built for fun and held together with rivets. These are the habits t
 
 **Rust and egui, no GTK or Qt.** Every app is drawn by the same toolkit, so menus, Preferences and the quick panel (`Ctrl+P`) are the same everywhere. A fix in a shared crate reaches every app at once.
 
-**Standard ways over private ones.** Notifications, the tray, media keys, the file picker, bookmarks and default apps go through the freedesktop interfaces and the desktop's own files. Rivet apps work with other desktops' apps, and theirs work with Rivet.
+**Standard ways over private ones.** Notifications, the tray, media keys, the file picker, bookmarks and default apps go through the freedesktop interfaces and the desktop's own files. Rivetsoft's apps work with other desktops' apps, and the other way around.
 
 **A frame never waits.** Reading a folder, decoding a picture or running a program happens on a thread that reports back, so the window keeps drawing while the work goes on.
 
@@ -29,4 +29,4 @@ Rivetsoft is built for fun and held together with rivets. These are the habits t
 
 **Robots, under human direction.** As the homepage says, we use robots to do our bidding. AI agents write much of the code, and a human chooses what gets built, looks at the results and decides what ships. Proudly vibe-coded with sloppy love. Rivet, the mascot, did not read the code. He's a rivet.
 
-Ready to help? [Contributing](/docs/contributing/) has the steps, and [Building a Rivet app](/docs/contributing/building-an-app/) walks through a new app.
+Ready to help? [Contributing](/docs/contributing/) has the steps, and [Building a Rivetsoft app](/docs/contributing/building-an-app/) walks through a new app.

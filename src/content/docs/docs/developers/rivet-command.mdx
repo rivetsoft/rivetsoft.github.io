@@ -1,11 +1,11 @@
 ---
 title: The rivet command
-description: The rivet command makes a new Rivet app, runs it, checks it, draws its pictures, bundles it and releases it.
+description: The rivet command makes a new Rivetsoft app, runs it, checks it, draws its pictures, bundles it and releases it.
 ---
 
 {/* Made by npm run developers:sync from rivetsoft/apps docs/cli.md. Change it there, or in scripts/developers/rivet-command.mdx. */}
 
-`rivet` (apps/rivet-cli) is the command for Rivet apps: it makes a new app, runs it, checks it
+`rivet` (apps/rivet-cli) is the command for Rivetsoft's apps: it makes a new app, runs it, checks it
 against the shared crates, draws its pictures, bundles it and releases it. It works on a **Rivet
 app project**, a Cargo package with a `[package.metadata.rivet]` table, and on a **workspace** of
 them with a `rivet.toml` at the top. This repository is the workspace, and it's the main case:
@@ -188,7 +188,7 @@ These are later pull requests, one at a time:
 2. Commands move from `utilities/lib` into Rust one at a time, starting with `changes`, `bump`,
    `apps` and `app-shot`, then the release and bundle scripts. `utilities/rivet-dev` then forwards to
    `rivet` instead of the other way round, and is removed when it's empty.
-3. Rivet's crates get version tags (`rivet-look-v0.1.0`, `rivet-kit-v…`, `rivet-xdg-v…`,
+3. Rivetsoft's crates get version tags (`rivet-look-v0.1.0`, `rivet-kit-v…`, `rivet-xdg-v…`,
    `rivet-menu-v…`), so `rivet new` outside this repository makes a project that depends on them by
    tag, and `rivet bundle`, `shot` and `release` work there with a plain GitHub release at the end.
 4. `rivet new --kind tui`, `cli` and `server` templates.

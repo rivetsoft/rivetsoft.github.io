@@ -19,7 +19,7 @@ To make an app of your own, start with [Developers](/docs/developers/): the `riv
 - **Bug reports**, with the steps that make it happen. See [Reporting a bug](#reporting-a-bug).
 - **Feature requests.** Ask with the [feature request form](https://github.com/rivetsoft/apps/issues/new?template=feature_request.yml) for the apps, the shell and Softcore. Every app's page has a Request a Feature link that fills in the app's name.
 - **Fixes and features** for an app, the shell or a shared crate. For anything big, open an issue first so we can agree on the shape.
-- **New apps.** [Building a Rivet app](/docs/contributing/building-an-app/) is the outline.
+- **New apps.** [Building a Rivetsoft app](/docs/contributing/building-an-app/) is the outline.
 - **Shell plugins.** A plugin is its own program in any language. Share yours by adding it to [`shell/registry.json`](https://github.com/rivetsoft/plugins/blob/main/shell/registry.json) in a pull request on [rivetsoft/plugins](https://github.com/rivetsoft/plugins); Rivet Shell's Get Plugins list and the [Plugins page](/plugins/) read it. [Plugins and hooks](/docs/shell/plugins/) covers writing one.
 - **Docs fixes** on this site.
 - **Translations.** Besides English, most of the apps come in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese. Those translations are machine-drafted, so fixes from people who speak the language are welcome. Each app's words are in its `locales/` folder, and [Rivet in other languages](https://github.com/rivetsoft/apps/blob/main/docs/i18n.md) has the rules for fixing or adding one.
@@ -53,7 +53,7 @@ To push or make releases you also need a git identity, an SSH remote (`git@githu
 
 | Crate | What it holds |
 | --- | --- |
-| `rivet-look` | The shared look: the theme, the desktop's colors followed live, fonts, icon themes, Rivet's own icons, the quick panel, windows inside an app, code colors |
+| `rivet-look` | The shared look: the theme, the desktop's colors followed live, fonts, icon themes, Rivetsoft's own icons, the quick panel, windows inside an app, code colors |
 | `rivet-kit` | The software renderer that draws a window in memory, for screenshots and checks |
 | `rivet-mem` | Memory: the allocator's setup, caches kept to a size, handing freed memory back |
 | `rivet-xdg` | Desktop plumbing: folders, bookmarks, drives, file types, default apps, launching, the trash, the keyring |

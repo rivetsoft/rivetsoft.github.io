@@ -10,7 +10,7 @@ import { resources } from "../data/resources";
 import { url } from "../paths";
 import { breadcrumb, siteRoot } from "../seo";
 
-const description = "Rivet's docs, guides for making apps, the blog, the roadmap, every release, brand assets and where to find Rivetsoft.";
+const description = "Rivetsoft's docs, guides for making apps, the blog, the roadmap, every release, brand assets and where to find Rivetsoft.";
 const resource = (id: string) => resources.find((item) => item.id === id)!;
 const latest = (await getCollection("blog")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
 const dateOf = (date: Date) => date.toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" });
