@@ -84,11 +84,11 @@ xdg-mime default rivet-longshot.desktop image/png image/jpeg image/webp image/gi
 
 ## Settings
 
-`~/.config/rivet-longshot/settings` holds `key=value` lines: `theme`, `accent`, `follow_desktop_colors` and `text_size` as in the other Rivet apps, `details` (the panel is open), `strip` (the row of pictures along the bottom) and `slideshow_seconds`.
+`~/.config/rivet-longshot/settings` holds `key=value` lines: `theme`, `accent`, `follow_desktop_colors` and `text_size` as in Rivetsoft's other apps, `details` (the panel is open), `strip` (the row of pictures along the bottom) and `slideshow_seconds`.
 
 ## Get it
 
-The current downloads are on the [Long Shot page](/longshot/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+The current downloads are on the [Long Shot page](/longshot/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install longshot

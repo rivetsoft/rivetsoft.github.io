@@ -27,7 +27,7 @@ const filterCategories = releaseCategories.filter((category) => releases.some((e
 const latest = new Set(Object.values(catalog.bySlug).map((release) => release.tag));
 // The newest release of each app, by name, for the summary at the top.
 const newest = releases.filter(({ release }) => latest.has(release.tag)).sort((a, b) => a.app.name.localeCompare(b.app.name));
-const description = "Every Rivet app and Softcore release, newest first, with its downloads, checksums and notes.";
+const description = "Releases of Rivetsoft's apps and Softcore, newest first, with their downloads, checksums and notes.";
 ---
 
 <Base
@@ -46,7 +46,7 @@ const description = "Every Rivet app and Softcore release, newest first, with it
     <p>
       Every release of the apps and Softcore, newest first. An AppImage is one file you run; a portable build is an
       archive with <code>install.sh</code>. <a href={url("manager/")}>Rivet Manager</a> installs and updates them for
-      you. On Arch, pacman installs them from Rivet's repository. The
+      you. On Arch, pacman installs them from Rivetsoft's repository. The
       <a href={url("docs/getting-started/install/")}>install guide</a> has the steps.
     </p>
     {

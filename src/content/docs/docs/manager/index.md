@@ -1,9 +1,9 @@
 ---
 title: Rivet Manager
-description: How Rivet Manager installs and updates the Rivet apps, which versions it offers, what it checks, and what to do when something goes wrong.
+description: How Rivet Manager installs and updates Rivetsoft's apps, which versions it offers, what it checks, and what to do when something goes wrong.
 ---
 
-Rivet Manager installs and updates the Rivet apps, and tells you when there's something new. It's optional: every app can still be installed by hand from its release. The current downloads are on the [Rivet Manager page](/manager/), and the usual way to start is its AppImage, from the [install page](/docs/getting-started/install/#get-started).
+Rivet Manager installs and updates Rivetsoft's apps, and tells you when there's something new. It's optional: every app can still be installed by hand from its release. The current downloads are on the [Rivet Manager page](/manager/), and the usual way to start is its AppImage, from the [install page](/docs/getting-started/install/#get-started).
 
 It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Manager and keeps its settings, the versions you kept and the tray, and `rivet-welcome` still starts it.
 
@@ -11,7 +11,7 @@ It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Ma
 
 ## The apps
 
-Every Rivet app has a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.
+Rivetsoft's apps each have a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.
 
 - **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password, except when it adds Softcore to the login screen.
 - **Update All** installs every update in turn.
@@ -23,14 +23,14 @@ An app released after your copy of Rivet Manager shows up too, so nothing waits 
 
 ### Apps installed another way
 
-An app installed by Flatpak, Rivet's pacman repository, a distribution package or a build in `/usr/local/bin` is shown with its version and where it came from, but never updated or removed here. Update it the way you installed it.
+An app installed by Flatpak, Rivetsoft's pacman repository, a distribution package or a build in `/usr/local/bin` is shown with its version and where it came from, but never updated or removed here. Update it the way you installed it.
 
 ## The other views
 
 - **Doctor** lists what the installed apps need from the system and don't have here, such as a library or a tool, with the command that installs it.
 - **Burrow Bubble** pairs this computer with your own [Burrow Bubble](/docs/burrow-bubble/) server, and shows each installed app that syncs with its switches, its last sync and what AI may read.
-- **Settings** has pages for Updates, Appearance, Where apps go, Online Accounts, AI Tools (what AI assistants may do with the Rivet apps), Keyboard and About. Ctrl+, opens it, and F1 opens its Keyboard page, where any key can be changed.
-- **Online Accounts** in Settings lists the Google, Microsoft and other accounts every Rivet app shares, with Add Account, Reconnect and Remove. See [Connect your accounts](/docs/accounts/).
+- **Settings** has pages for Updates, Appearance, Where apps go, Online Accounts, AI Tools (what AI assistants may do with Rivetsoft's apps), Keyboard and About. Ctrl+, opens it, and F1 opens its Keyboard page, where any key can be changed.
+- **Online Accounts** in Settings lists the Google, Microsoft and other accounts Rivetsoft's apps share, with Add Account, Reconnect and Remove. See [Connect your accounts](/docs/accounts/).
 - **Plugins** lists the plugins for Rivet Notes, Rivet Edit and Rivet Files: the ones you have and the ones in the plugin list, with Install, Update, Remove and each one's switch. One install reaches every app a plugin adds to, and each stays off until you turn it on.
 - **System** shows on Rivet Mixtape, and anywhere you turn system updates on. See System updates.
 
@@ -65,7 +65,7 @@ It works in Rivet Shell's panel and in any tray that speaks StatusNotifierItem, 
 
 ## System updates
 
-On Rivet Mixtape, Rivet Manager is the system's updater too. Its System view lists what would change and how much it downloads, and one Update Now covers the CachyOS, Arch and Rivet packages and your Flatpak apps. It says beforehand when a restart will follow, and afterwards lists any settings files left to merge. The tray shows when system updates are ready, and its notification has an Update button.
+On Rivet Mixtape, Rivet Manager is the system's updater too. Its System view lists what would change and how much it downloads, and one Update Now covers the CachyOS, Arch and Rivetsoft packages and your Flatpak apps. It says beforehand when a restart will follow, and afterwards lists any settings files left to merge. The tray shows when system updates are ready, and its notification has an Update button.
 
 On other systems this is off. Settings' Updates page names the updater you already have, such as GNOME Software or Discover, with a button that opens it. Turning on Update the system from Rivet Manager switches to Rivet Manager's own updater, through PackageKit, or pkg on FreeBSD. Looking for updates never asks for a password and never changes the system. An image-based system such as Silverblue updates as a whole, so the switch isn't offered there.
 

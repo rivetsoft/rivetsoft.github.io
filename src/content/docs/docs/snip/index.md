@@ -65,7 +65,7 @@ Copy puts the finished picture on the clipboard as a PNG. With `wl-clipboard` in
 
 ## Get it
 
-Rivet Snip is an alpha: its releases are pre-releases. The current downloads are on the [Snip page](/snip/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+Rivet Snip is an alpha: its releases are pre-releases. The current downloads are on the [Snip page](/snip/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install snip

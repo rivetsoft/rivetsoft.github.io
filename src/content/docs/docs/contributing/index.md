@@ -1,16 +1,16 @@
 ---
 title: Contributing
-description: Set up a computer, find your way around the code, and send a change to Rivet.
+description: Set up a computer, find your way around the code, and send a change to Rivetsoft.
 ---
 
-Rivet is four repositories on GitHub:
+Rivetsoft is four repositories on GitHub:
 
 - [rivetsoft/apps](https://github.com/rivetsoft/apps): Softcore, Rivet Shell, the apps, Rivet Manager and the crates they share.
 - [rivetsoft/rivetsoft.github.io](https://github.com/rivetsoft/rivetsoft.github.io): this website and these docs.
 - [rivetsoft/plugins](https://github.com/rivetsoft/plugins): the lists of plugins other people make for the apps, and where you submit yours.
 - [rivetsoft/rivet-mixtape](https://github.com/rivetsoft/rivet-mixtape): Rivet Mixtape, the live ISO that also installs the desktop.
 
-Read [the Rivet ethos](/docs/contributing/ethos/) first. It's short, and it explains most of the rules below.
+Read [the Rivetsoft ethos](/docs/contributing/ethos/) first. It's short, and it explains most of the rules below.
 
 To make an app of your own, start with [Developers](/docs/developers/): the `rivet` command, the parts of an app window, and the crates.
 
@@ -19,10 +19,10 @@ To make an app of your own, start with [Developers](/docs/developers/): the `riv
 - **Bug reports**, with the steps that make it happen. See [Reporting a bug](#reporting-a-bug).
 - **Feature requests.** Ask with the [feature request form](https://github.com/rivetsoft/apps/issues/new?template=feature_request.yml) for the apps, the shell and Softcore. Every app's page has a Request a Feature link that fills in the app's name.
 - **Fixes and features** for an app, the shell or a shared crate. For anything big, open an issue first so we can agree on the shape.
-- **New apps.** [Building a Rivet app](/docs/contributing/building-an-app/) is the outline.
+- **New apps.** [Building a Rivetsoft app](/docs/contributing/building-an-app/) is the outline.
 - **Shell plugins.** A plugin is its own program in any language. Share yours by adding it to [`shell/registry.json`](https://github.com/rivetsoft/plugins/blob/main/shell/registry.json) in a pull request on [rivetsoft/plugins](https://github.com/rivetsoft/plugins); Rivet Shell's Get Plugins list and the [Plugins page](/plugins/) read it. [Plugins and hooks](/docs/shell/plugins/) covers writing one.
 - **Docs fixes** on this site.
-- **Translations.** Besides English, most of the apps come in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese. Those translations are machine-drafted, so fixes from people who speak the language are welcome. Each app's words are in its `locales/` folder, and [Rivet in other languages](https://github.com/rivetsoft/apps/blob/main/docs/i18n.md) has the rules for fixing or adding one.
+- **Translations.** Besides English, most of the apps come in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese. Those translations are machine-drafted, so fixes from people who speak the language are welcome. Each app's words are in its `locales/` folder, and [Rivetsoft in other languages](https://github.com/rivetsoft/apps/blob/main/docs/i18n.md) has the rules for fixing or adding one.
 
 ## Reporting a bug
 
@@ -53,7 +53,7 @@ To push or make releases you also need a git identity, an SSH remote (`git@githu
 
 | Crate | What it holds |
 | --- | --- |
-| `rivet-look` | The shared look: the theme, the desktop's colors followed live, fonts, icon themes, Rivet's own icons, the quick panel, windows inside an app, code colors |
+| `rivet-look` | The shared look: the theme, the desktop's colors followed live, fonts, icon themes, Rivetsoft's own icons, the quick panel, windows inside an app, code colors |
 | `rivet-kit` | The software renderer that draws a window in memory, for screenshots and checks |
 | `rivet-mem` | Memory: the allocator's setup, caches kept to a size, handing freed memory back |
 | `rivet-xdg` | Desktop plumbing: folders, bookmarks, drives, file types, default apps, launching, the trash, the keyring |
@@ -112,7 +112,7 @@ Plain, calm and direct. Labels in sentence case, buttons and menu items in Title
 
 ## Your own code
 
-Rivet is clean-room work. Don't paste code from other projects, even ones under a permissive license. Read their documentation, then write our own. Dependencies come in as crates under their licenses, and Rivet stays MIT or Apache-2.0:
+Rivetsoft is clean-room work. Don't paste code from other projects, even ones under a permissive license. Read their documentation, then write our own. Dependencies come in as crates under their licenses, and Rivetsoft stays MIT or Apache-2.0:
 
 - No dependency under the GPL, AGPL or LGPL is bundled or linked when building.
 - When an app needs such a library, it uses the system's copy: loaded at run time (Rivet Cinema and libmpv), or run as its own program (Rivet Long Shot and `heif-dec`).

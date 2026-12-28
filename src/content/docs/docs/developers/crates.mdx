@@ -1,17 +1,17 @@
 ---
 title: The crates
-description: What each of Rivet's shared Rust crates is for, from the look of a window to mail and calendars.
+description: What each of Rivetsoft's shared Rust crates is for, from the look of a window to mail and calendars.
 ---
 
 {/* Made by npm run developers:sync from rivetsoft/apps AGENTS.md (the crate table). Change it there, or in scripts/developers/crates.mdx. */}
 
-Rivet's apps share their code through crates in the [apps repository](https://github.com/rivetsoft/apps/tree/main/crates). Most apps start with four: `rivet-look` for the window and its look, `rivet-kit` for screenshots and checks, `rivet-xdg` for the desktop's folders and files, and `rivet-menu` for menus. [`rivet new`](/docs/developers/) adds them for you.
+Rivetsoft's apps share their code through crates in the [apps repository](https://github.com/rivetsoft/apps/tree/main/crates). Most apps start with four: `rivet-look` for the window and its look, `rivet-kit` for screenshots and checks, `rivet-xdg` for the desktop's folders and files, and `rivet-menu` for menus. [`rivet new`](/docs/developers/) adds them for you.
 
 ## Crates that draw
 
 | Crate | What it's for |
 | --- | --- |
-| [`rivet-look`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-look) | The shared look: live desktop colors, fonts, icon themes, Rivet's own icons, code colors, the egui theme, in-app windows. |
+| [`rivet-look`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-look) | The shared look: live desktop colors, fonts, icon themes, Rivetsoft's own icons, code colors, the egui theme, in-app windows. |
 | [`rivet-kit`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-kit) | Checks and screenshots: the software renderer that draws a window in memory. |
 | [`rivet-media`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-media) | Previews: pictures, video frames, audio, text, thumbnails, the light box; full-size pictures with their frames and camera details. |
 | [`rivet-term`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-term) | The terminal: a shell in a pseudo-terminal, drawn as an egui widget. |
@@ -37,7 +37,7 @@ These hold the work behind a window: files, accounts, sync and the rest. An app 
 | [`rivet-mailbox`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-mailbox) | Mail: IMAP, SMTP and TLS, MIME read and written, HTML made into formatted text, conversations, the accounts and finding a provider's servers. |
 | [`rivet-install`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-install) | Installing, updating and removing the apps from their GitHub releases: the catalog, channels, the releases list, downloads checked against their sums. |
 | [`rivet-team`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-team) | Riveting with no window: the Rivets, their chats, rooms and side conversations, the lead's routing and hand-offs, the board, each Rivet's and each room's memory. |
-| [`rivet-computer`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-computer) | A Rivet's own computer: a container through Podman or Docker, with its own home volume, limits, network and an optional shared folder. |
+| [`rivet-computer`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-computer) | A Rivetsoft's own computer: a container through Podman or Docker, with its own home volume, limits, network and an optional shared folder. |
 | [`rivet-computer-session`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-computer-session) | A program inside a Rivet's computer, not a library: it starts the screen on the first call and stops it after 5 minutes unused. |
 | [`rivet-integrations`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-integrations) | What a Rivet can reach outside Riveting: the library, the integrations file, their keys in the keyring, an MCP server at an address through `curl`. |
 | [`rivet-engine`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-engine) | Talking to the `claude`, `codex`, `grok` and `opencode` commands: one process per Rivet that stays up between turns, replies streamed or whole, the token form's hand-off. |

@@ -26,6 +26,8 @@ export interface AppEntry {
   /** Route slug. The page is /{slug}/ */
   slug: string;
   name: string;
+  /** The page's title before "| Rivetsoft", when the name alone doesn't say what it is. */
+  pageTitle?: string;
   /**
    * GitHub release tag prefixes. The longest match wins.
    * "v" matches only a bare tag such as v0.6.0, not rivet-notes-v0.1.0.
@@ -141,11 +143,12 @@ const listed: Omit<AppEntry, "line" | "summary">[] = [
   {
     slug: "shell",
     homeShots: [
-      { file: "shell/launcher.jpg", alt: "The Rivet Shell launcher open over a sunset wallpaper, with the Rivet apps in a grid" },
+      { file: "shell/launcher.jpg", alt: "The Rivet Shell launcher open over a sunset wallpaper, with Rivetsoft's apps in a grid" },
       { file: "shell/quick-settings.jpg", alt: "Rivet Shell quick settings: volume, brightness, toggles, and what is playing" },
       { file: "shell/settings-appearance.jpg", alt: "Rivet Shell settings, Appearance page, with the color preview, the style and the cursors" },
     ],
     name: "Rivet Shell",
+    pageTitle: "Rivet Shell, a Linux desktop shell",
     tagPrefixes: ["rivet-shell-v"],
     nav: true,
     navLabel: "Shell",
@@ -166,7 +169,7 @@ const listed: Omit<AppEntry, "line" | "summary">[] = [
       "A panel with workspaces, the focused window, clock, volume, battery, notifications and a power menu. On any edge: floating, edge to edge or as islands.",
       "A dock of pinned apps, then open ones. A dot shows when a window is open. Files, Terminal, Edit, Notes and Firefox start pinned.",
       "A launcher that searches installed apps.",
-      "Wallpaper on every screen. matugen colors the desktop from that picture, and the Rivet apps follow it.",
+      "Wallpaper on every screen. matugen colors the desktop from that picture, and Rivetsoft's apps follow it.",
       "A settings window for wallpaper, colors, panels, dock, widgets and notifications.",
     ],
     source: `cargo build --release -p rivet-shell
@@ -183,6 +186,7 @@ utilities/rivet-dev install shell`,
     ],
     template: "softcore",
     name: "Softcore",
+    pageTitle: "Softcore, a scrolling Wayland compositor",
     tagPrefixes: ["softcore-v"],
     program: "softcore",
     nav: true,
@@ -217,7 +221,7 @@ utilities/rivet-dev install shell`,
     icon: "rivet-manager.svg",
     readme: "apps/rivet-manager/README.md",
     points: [
-      "Lists every Rivet app, with Install, Update, Open or Remove. A later app with a rivet-something-v tag and a Linux archive shows up too.",
+      "Lists Rivetsoft's apps, with Install, Update, Open or Remove. A later app with a rivet-something-v tag and a Linux archive shows up too.",
       "Downloads the archive for this computer, checks the published sha256, and runs install.sh. The program goes in ~/.local/bin. No password.",
       "An app installed by a package (pacman, a distribution, a build in /usr/local/bin) is shown and left alone.",
       "A tray icon checks at sign-in and on a schedule. It works with Rivet Shell, KDE, waybar and other StatusNotifierItem trays.",
@@ -241,6 +245,7 @@ utilities/rivet-dev install manager`,
       { icon: "alien", text: "A file picker for the whole desktop, over xdg-desktop-portal" },
     ],
     name: "Rivet Files",
+    pageTitle: "Rivet Files, a file manager for Linux",
     tagPrefixes: ["rivet-files-v", "v"],
     program: "rivet-files",
     nav: true,
@@ -470,7 +475,7 @@ utilities/rivet-dev install color`,
   {
     slug: "fetch",
     homeShots: [
-      { file: "screenshots/rivet-fetch-wide.png", alt: "rivetfetch in Rivet Terminal: the mascot beside the computer's OS, kernel, CPU, memory and Rivet apps" },
+      { file: "screenshots/rivet-fetch-wide.png", alt: "rivetfetch in Rivet Terminal: the mascot beside the computer's OS, kernel, CPU, memory and Rivetsoft's apps" },
     ],
     homePoints: [
       { icon: "pager", text: "OS, CPU, GPU, memory and more" },
@@ -485,11 +490,11 @@ utilities/rivet-dev install color`,
     nav: false,
     applicationCategory: "UtilitiesApplication",
     cardShot: "rivet-fetch-wide.png",
-    cardAlt: "rivetfetch in Rivet Terminal: the mascot beside the computer's OS, kernel, CPU, memory and Rivet apps",
+    cardAlt: "rivetfetch in Rivet Terminal: the mascot beside the computer's OS, kernel, CPU, memory and Rivetsoft's apps",
     cardCaption: "rivetfetch in Rivet Terminal.",
     readme: "apps/rivet-fetch/README.md",
     points: [
-      "Screens, theme, disk, battery and the Rivet apps installed are there to add.",
+      "Screens, theme, disk, battery and Rivetsoft's apps installed are there to add.",
       "Choose what to show and in what order, and the picture beside it: the mascot, none, or a fastfetch logo file.",
       "Every module runs at once, in about 30 ms.",
     ],
@@ -516,7 +521,7 @@ utilities/rivet-dev install color`,
     cardCaption: "rivet-icons in Rivet Terminal.",
     readme: "crates/rivet-icons/README.md",
     points: [
-      "Writes an ordinary icon theme, Rivet Dynamic, that GTK, Qt and Rivet apps read.",
+      "Writes an ordinary icon theme, Rivet Dynamic, that GTK, Qt and Rivetsoft's apps read.",
       "rivet-icons follow draws it again when your colors, your style or your apps change.",
       "Pick the tile's shape, finish and color, how apps are drawn and how folders look. Each follows your style until you choose.",
       "Rivet Shell draws the same theme itself, from its Appearance page.",
@@ -696,12 +701,12 @@ utilities/rivet-dev install cinema`,
       { icon: "tamagotchi", text: "Build an app from any branch, tag or commit" },
     ],
     homeShots: [
-      { file: "screenshots/rivetctl-wide.png", alt: "rivetctl's list of the Rivet apps in Rivet Terminal, with two updates" },
+      { file: "screenshots/rivetctl-wide.png", alt: "rivetctl's list of Rivetsoft's apps in Rivet Terminal, with two updates" },
       { file: "screenshots/rivetctl-progress-wide.png", alt: "rivetctl updating Rivet Notes and Rivet Terminal, with the download's progress" },
       { file: "screenshots/rivetctl-build-wide.png", alt: "rivetctl building Rivet Notes from source, 107 of 336 crates" },
     ],
     cardShot: "rivetctl-wide.png",
-    cardAlt: "rivetctl's list of the Rivet apps in Rivet Terminal, with two updates",
+    cardAlt: "rivetctl's list of Rivetsoft's apps in Rivet Terminal, with two updates",
     cardCaption: "rivetctl in Rivet Terminal, with two updates.",
     source: `cargo build --release -p rivetctl
 ./target/release/rivetctl

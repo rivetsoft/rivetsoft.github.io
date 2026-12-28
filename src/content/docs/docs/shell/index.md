@@ -13,9 +13,9 @@ It talks to the compositor with the layer-shell protocol. That covers Softcore, 
 
 ## Get it
 
-Rivet Shell is an alpha: its releases are pre-releases. Install it with Rivet Manager or `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivet's repository](/docs/getting-started/install/). [Shell or standalone](/docs/getting-started/on-your-own/) has the line that starts it with your compositor. To try it on Softcore without installing anything, [start Rivet Mixtape](/docs/mixtape/live/), the live ISO.
+Rivet Shell is an alpha: its releases are pre-releases. Install it with Rivet Manager or `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivetsoft's repository](/docs/getting-started/install/). [Shell or standalone](/docs/getting-started/on-your-own/) has the line that starts it with your compositor. To try it on Softcore without installing anything, [start Rivet Mixtape](/docs/mixtape/live/), the live ISO.
 
-To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts it in `~/.local/bin` with the plugins that come with it, and adds Rivet Shell Settings to the app launcher:
+To build it from source, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts it in `~/.local/bin` with the plugins that come with it, and adds Rivet Shell Settings to the app launcher:
 
 ```sh
 utilities/rivet-dev install shell
@@ -114,7 +114,7 @@ The index is built in the background at the lowest priority, waits while the com
 
 ## Accessibility
 
-Settings' Accessibility page has High contrast, a text size for the Rivet apps (up to twice the size) and Reduce motion. Running apps change at once. With high contrast on, backgrounds are plain black or white and the accent is darkened or lightened until it reads against them, in every style.
+Settings' Accessibility page has High contrast, a text size for Rivetsoft's apps (up to twice the size) and Reduce motion. Running apps change at once. With high contrast on, backgrounds are plain black or white and the accent is darkened or lightened until it reads against them, in every style.
 
 ![Settings' Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard](../../../../assets/shell/settings-accessibility.jpg)
 
@@ -152,11 +152,11 @@ Under Softcore, Settings has a Softcore page too. Its Session card chooses wheth
 
 Settings, Wallpaper picks the picture, and the shell shows it on every screen and makes the desktop's colors from it. The wallpaper item, added on the Panels page, shows the pictures in your wallpaper folder, with previous, random and next.
 
-Dynamic icons, on the Appearance page, put your apps' icons on matching tiles, with folders, the trash and file types drawn to match, all in your colors. They become the icon theme for GTK, Qt and Rivet apps, and are drawn again when the wallpaper, accent or style changes. Pick the tile's shape, finish and color, how apps are drawn and how folders look; each follows the style until you choose. On another desktop, [Rivet Icons](/docs/icons/) draws the same theme.
+Dynamic icons, on the Appearance page, put your apps' icons on matching tiles, with folders, the trash and file types drawn to match, all in your colors. They become the icon theme for GTK, Qt and Rivetsoft's apps, and are drawn again when the wallpaper, accent or style changes. Pick the tile's shape, finish and color, how apps are drawn and how folders look; each follows the style until you choose. On another desktop, [Rivet Icons](/docs/icons/) draws the same theme.
 
 ## Style
 
-Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the shell and the Rivet apps. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. Glass shows the desktop through the windows, blurred. Aged Beige is a nod to late-90s desktops: warm beige windows, beveled buttons that press in, sunken fields and title bars that fade from deep blue to teal, with a charcoal dark version. Each style shapes the panel and dock too, not only their colors. The choice is kept in `~/.config/rivet/look` (`style=retro`, `glass` or `beige`, and `retro=loud` for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. Pop-ups set to Spring, under Light and motion on the same page, come in Soft, Medium or Bouncy; Medium is the default. [Desktop colors](/docs/colors/) covers the colors.
+Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the shell and Rivetsoft's apps. Retro draws ink outlines and hard shadows, as on this site, and has Calm and Loud. Glass shows the desktop through the windows, blurred. Aged Beige is a nod to late-90s desktops: warm beige windows, beveled buttons that press in, sunken fields and title bars that fade from deep blue to teal, with a charcoal dark version. Each style shapes the panel and dock too, not only their colors. The choice is kept in `~/.config/rivet/look` (`style=retro`, `glass` or `beige`, and `retro=loud` for Loud), which running apps follow straight away. Each app can keep its own style in its Preferences. Pop-ups set to Spring, under Light and motion on the same page, come in Soft, Medium or Bouncy; Medium is the default. [Desktop colors](/docs/colors/) covers the colors.
 
 ## Files
 
@@ -177,6 +177,6 @@ On FreeBSD, the battery comes from ACPI, the network from the system's interface
 
 A plugin adds an item to a panel and entries to the launcher. Disk Space and the Start Menu come with the shell, and the Notes, FTP, Edit, Calendar, Color and 1Password plugins install from Get Plugins. Each one is turned on from Settings' Plugins page. Other people can share theirs. [Plugins and hooks](/docs/shell/plugins/) covers installing one, writing one, and running your own commands on the shell's events.
 
-The shell sits still when you do: while nothing on screen changes, it uses no CPU and no GPU. It paints with Rivet's own software renderer (`rivet_kit::soft`) into shared memory, and paints again only when something moves: the clock each minute, a status, a hover.
+The shell sits still when you do: while nothing on screen changes, it uses no CPU and no GPU. It paints with Rivetsoft's own software renderer (`rivet_kit::soft`) into shared memory, and paints again only when something moves: the clock each minute, a status, a hover.
 
 Panels, the launcher, widgets, the HUD and colors for other apps don't have pages of their own yet. The [Shell README](https://github.com/rivetsoft/apps/blob/main/apps/rivet-shell/README.md) and its [changelog](https://github.com/rivetsoft/apps/blob/main/apps/rivet-shell/CHANGELOG.md) have the full list.

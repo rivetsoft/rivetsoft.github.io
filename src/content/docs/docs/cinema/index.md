@@ -18,7 +18,7 @@ Rivet Cinema plays through libmpv, the library behind the mpv player. Its downlo
 | Fedora | `mpv-libs` |
 | Debian, Ubuntu 24.04 and later | `libmpv2` |
 | Ubuntu 22.04, Linux Mint 21 | `libmpv1` |
-| Arch | `mpv` (Rivet's Arch package brings it) |
+| Arch | `mpv` (Rivetsoft's Arch package brings it) |
 
 On Fedora, the `mpv` package doesn't bring `mpv-libs` with it, so install `mpv-libs` too. Without it the window still opens, says what to install and why libmpv didn't load, and the Doctor in Rivet Manager and rivetctl gives the command for your system. The seek bar's frames come from `ffmpeg` when it's installed.
 
@@ -115,7 +115,7 @@ Streams and web addresses, a saved queue between runs, an equalizer, and a menu 
 
 ## Get it
 
-The current downloads are on the [Cinema page](/cinema/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+The current downloads are on the [Cinema page](/cinema/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install cinema

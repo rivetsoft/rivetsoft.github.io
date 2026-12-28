@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // The words check, the site's half of `rivet check-copy` in rivetsoft/apps (docs/copy.md there).
-// Every app's card line and summary, each app page's hero, the home page's title, description and
+// Every app's card line and summary, each app page's hero, the home page's description and
 // call to action, and the brand book's one-line description come from src/data/copy.json; this
 // fails when a page says them in its own words instead, and holds every lead to the same rules as
 // the apps repository, read from the same file:

@@ -58,11 +58,11 @@ For apps to reach the portal, `softcore.portal`, `softcore-portals.conf` and `so
 
 Frames are copied through memory. That works everywhere, and costs more than it should on a 4K display.
 
-## What apps that aren't Rivet's get
+## What apps that aren't Rivetsoft's get
 
 `softcore portal` answers several of xdg-desktop-portal's questions, so GTK, libadwaita, Qt, Firefox, Chromium and Electron apps fit in without settings of their own.
 
-- **Dark or light, the accent and the contrast.** They come from where Rivet's apps take theirs: Softcore's `theme` setting (with `system`, the desktop's GTK settings), and the desktop's colors when they are followed, else the `accent` setting. Running apps change with them.
+- **Dark or light, the accent and the contrast.** They come from where Rivetsoft's apps take theirs: Softcore's `theme` setting (with `system`, the desktop's GTK settings), and the desktop's colors when they are followed, else the `accent` setting. Running apps change with them.
 - **Screenshots.** An app that lets you choose gets Softcore's own chooser: drag out an area, click a window, or press Enter for the whole display. One that asks for the screen at once gets the focused display, after you have allowed that app once. The picture is saved with your other screenshots.
 - **Picking a color.** The screen stays as it is until you click, and the app gets the color under the pointer.
 - **Keeping the screen awake** for a video or a call in a window that isn't in front, and keeping the computer from suspending.
@@ -89,10 +89,10 @@ Every interface is named in `softcore-portals.conf`, so none falls to whatever b
 | GlobalShortcuts | Softcore | Keys are Softcore's before any window's. |
 | Wallpaper | Softcore, through Rivet Shell | The wallpaper is Rivet Shell's. |
 | FileChooser | Rivet Files, then GTK | Files is the Open and Save window when installed. |
-| AppChooser | GTK | Rivet has no "Open with" window of its own yet. |
+| AppChooser | GTK | Rivetsoft has no "Open with" window of its own yet. |
 | Notification | GTK | It passes notifications on to the desktop's notification service, which is Rivet Shell's. |
-| Access, Account, Email, Print, DynamicLauncher | GTK | Dialogs Rivet has no window of its own for. Access is the "Allow this app to…?" question the other portals ask. |
-| Secret | GNOME Keyring, else oo7 | The keyring the system has; Rivet's apps keep their secrets in the same one. |
+| Access, Account, Email, Print, DynamicLauncher | GTK | Dialogs Rivetsoft has no window of its own for. Access is the "Allow this app to…?" question the other portals ask. |
+| Secret | GNOME Keyring, else oo7 | The keyring the system has; Rivetsoft's apps keep their secrets in the same one. |
 | Background | none | Running apps in the background without a window isn't tracked yet; sandboxed apps asking are told no. |
 | Lockdown | none | No locked-down settings; everything is allowed. |
 | RemoteDesktop, Clipboard, InputCapture | none | Remote control and sharing input aren't built. |
@@ -111,4 +111,4 @@ To change one, copy `softcore-portals.conf` to `~/.config/xdg-desktop-portal/` a
 | Input | Virtual keyboards and pointers, pointer constraints, relative pointer, pointer gestures, tablet, text-input and input-method, cursor-shape |
 | Drawing | Fractional scale, viewporter, single-pixel buffers, linux-dmabuf |
 
-A bar or dock that isn't Rivet's can list and switch workspaces through ext-workspace-v1. Each display is a group, and its workspaces are named by their place in the stack (1, 2, …), the empty last one included. A client can ask for a workspace to be shown. Making, removing and moving workspaces aren't offered, as Softcore makes and drops them itself.
+A bar or dock that isn't Rivetsoft's can list and switch workspaces through ext-workspace-v1. Each display is a group, and its workspaces are named by their place in the stack (1, 2, …), the empty last one included. A client can ask for a workspace to be shown. Making, removing and moving workspaces aren't offered, as Softcore makes and drops them itself.

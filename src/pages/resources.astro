@@ -10,7 +10,7 @@ import { resources } from "../data/resources";
 import { url } from "../paths";
 import { breadcrumb, siteRoot } from "../seo";
 
-const description = "Rivet's docs, guides for making apps, the blog, the roadmap, every release, brand assets and where to find Rivetsoft.";
+const description = "Rivetsoft's docs, guides for making apps, the blog, the roadmap, every release, brand assets and where to find Rivetsoft.";
 const resource = (id: string) => resources.find((item) => item.id === id)!;
 const latest = (await getCollection("blog")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime()).slice(0, 3);
 const dateOf = (date: Date) => date.toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" });
@@ -26,7 +26,7 @@ const groups: { id: string; label: string; tone: string; cards: Card[] }[] = [
       { label: "Install", line: "Rivet Manager, an AppImage or pacman on Arch.", href: url("docs/getting-started/install/"), icon: "cd" },
       { label: "Shortcuts", line: "The keys the apps share, and how to change them.", href: url("docs/keys/"), icon: "cursor" },
       { label: "Connect accounts", line: "Add an account once, and Rivet Calendar and every other app that signs in can use it.", href: url("docs/accounts/"), icon: "globe" },
-      { label: "How colors work", line: "The color files Rivet reads, and the accent and preset names.", href: url("docs/colors/"), icon: "yinyang" },
+      { label: "How colors work", line: "The color files Rivetsoft's apps read, and the accent and preset names.", href: url("docs/colors/"), icon: "yinyang" },
       { label: "Burrow Bubble docs", line: "Set up the early build on your own server and connect the apps to it.", href: url("docs/burrow-bubble/"), icon: "alien" },
     ],
   },
