@@ -2515,6 +2515,10 @@
     "message": "Listen und kleine Bedienelemente",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "every_rivetsoft_app_is_built_48a292": {
+    "message": "Jede App von Rivetsoft ist aus denselben Teilen gebaut. Die Bilder unten zeichnen die Crates selbst (<0/>, aus <1/>), sie zeigen also, wie die Teile heute aussehen, mit jedem Teil nummeriert und dem Aufruf, der es zeichnet. <2>Komponenten</2> zeigt jedes Teil einzeln, hell und dunkel.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_rivetsoft_app_window_each_67fbd9": {
     "message": "Ein Rivetsoft-App-Fenster, jedes gemeinsame Teil nummeriert mit dem Aufruf, der es zeichnet",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3187,6 +3191,10 @@
     "message": "<0>Wann:</0> Ein Hauptbutton pro Dialog oder Seite; der Gefahren-Button nur für das, was etwas entfernt. <1/> wählt eine von wenigen Ansichten.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "glow_primary_and_danger_buttons_a59023": {
+    "message": "<0>Leuchten:</0> Haupt- und Gefahrenknöpfe leuchten unter dem Zeiger, in der Akzentfarbe und in Rot (<1/>). <2/> gibt einem Knopf, der sein schlichtes Aussehen behält, ein eigenes Leuchten: <3/> für Remove oder Forget, <4/> (grün) für ein Ja wie Allow. Gewöhnliche Knöpfe leuchten nicht. Der Desktop schaltet es mit <5/> in seiner Look-Datei aus, die die Seite Appearance jeder App und die Settings von Rivet Shell umschalten.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "check_text_on_a_fill_0a7cd4": {
     "message": "<0>Prüfung:</0> <1/>, <2/>, <3/>, <4/> (Text auf Füllfarbe ist <5/>).",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3227,6 +3235,10 @@
     "message": "Rivetsoft hat fünf Icon-Sätze, jeder für seine Aufgabe. <0>Icons</0> listet alle nach Namen, mit dem Aufruf, der sie zeichnet, hell und dunkel, Modern und Retro.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "which_icons_an_app_draws_ef1403": {
+    "message": "Mit welchen Symbolen eine App Dateien zeichnet, ist eine einzige Wahl, <0/>: Rivets Satz (die Vorgabe, ein leeres <1/>), das Thema des Desktops (<2/>) oder ein installiertes Thema nach Namen. Eine App ohne Einstellung dafür nutzt <3/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "set_448ab7": {
     "message": "Satz",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3251,8 +3263,20 @@
     "message": "rivet_look::builtin_icons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "files_folders_drives_and_places_4ea372": {
+    "message": "Dateien, Ordner, Laufwerke und Orte in Rivets eigenen farbigen Symbolen, eingefärbt aus der Palette: die Vorgabe in jeder App; und symbolische Symbole für Werkzeugleisten, Seitenleisten und Einstellungen nach freedesktop-Namen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_each_frame_then_for_897737": {
+    "message": "und <0/> in jedem Frame, dann <1/>; <2/> für seine symbolischen Symbole",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_desktop_s_icon_theme_986b9f": {
     "message": "Das Icon-Design des Desktops",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "app_icons_names_rivet_s_eb1af5": {
+    "message": "App-Symbole, Namen, für die Rivets Satz kein Symbol hat, und Dateien, wenn die Person ein Thema wählt (<0/> oder <1/>), gefunden über",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_look_mdi_7ce9e7": {
@@ -3371,12 +3395,32 @@
     "message": "Die Menüs einer App, einmal geschrieben: als Menüleiste im Fenster gezeichnet oder als Baum erfasst und über <0/> bereitgestellt.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_ext_protocol_7a130d": {
+    "message": "rivet-ext-protocol",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_plugin_api_as_data_8660e1": {
+    "message": "Die Plugin-API als Daten, mit nur <0/> darunter: Versionen, Fähigkeiten, Ereignisse, Dokumente, zusammen vorgenommene Änderungen in Zeichen.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_plugin_cdc627": {
+    "message": "rivet-plugin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "writing_a_plugin_in_rust_626bb0": {
+    "message": "Ein Plugin in Rust schreiben: die Seite des Programms in der API, und Beispiele mit ihrer plugin.conf, die <0/> unter dem Host von <1/> ausführt.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "these_hold_the_work_behind_06acfc": {
     "message": "Diese erledigen die Arbeit hinter einem Fenster: Dateien, Konten, Synchronisierung und der Rest. Eine App zeichnet sie mit den Crates oben.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "memory_hygiene_the_allocator_s_0c2a2f": {
     "message": "Speicherhygiene: Einrichtung des Allokators, Rückgabe freigegebenen Speichers, Caches mit fester Bytegröße, Dateiinhalte nur einmal pro Prozess gelesen und wie viel Speicher ein Prozess nutzt.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "desktop_plumbing_xdg_folders_bookmarks_7ed5a0": {
+    "message": "Die Rohrleitungen des Desktops: XDG-Ordner, Lesezeichen, Laufwerke, Dateitypen, Standard-Apps, Starten, der Papierkorb, Geheimnisse im Schlüsselbund und was eine App offen hatte.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_capture_9ea975": {
@@ -3423,6 +3467,14 @@
     "message": "Online-Konten: die Google- und Microsoft-Anmeldung im Browser, Anmeldungen, die eine App anlegt und eine andere nutzt.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_html_de86b5": {
+    "message": "rivet-html",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "html_made_into_formatted_text_6cf0bb": {
+    "message": "HTML als formatierter Text: Blöcke, Abschnitte mit Links, Tabellen, zurückgehaltene Bilder und entfernte Tracker.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "installing_updating_and_removing_the_aec10e": {
     "message": "Installieren, Aktualisieren und Entfernen der Apps aus ihren GitHub-Releases: der Katalog, Kanäle, die Release-Liste, gegen Prüfsummen geprüfte Downloads.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3455,12 +3507,68 @@
     "message": "App-Werkzeuge für KI-Assistenten: Eine App deklariert jedes Werkzeug einmal, und <0/> ist ihr <1/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_spell_35326b": {
+    "message": "rivet-spell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "spell_checking_the_system_s_712349": {
+    "message": "Rechtschreibprüfung: die eigenen Hunspell-Wörterbücher des Systems, gefunden in <0/>, <1/> und den Ordnern <2/> und <3/> des Systems.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_i18n_876c5e": {
+    "message": "rivet-i18n",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_words_in_the_person_56de46": {
+    "message": "Die Wörter in der Sprache der Person: die Fluent-Meldungen jedes Crates und jeder App in <0/>, eingebettet mit <1/> und angezeigt mit <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursor_6684cb": {
+    "message": "rivet-cursor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_pointer_s_pictures_rivetsoft_95cb7b": {
+    "message": "Die Bilder des Zeigers: Rivetsofts eigene Zeigerthemen, eins pro Stil, als SVG in jeder Größe und Bildschirmskalierung gezeichnet, und das Thema eines Plugins.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_c8f53e": {
+    "message": "rivet-icons",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_s_dynamic_icon_theme_359c79": {
+    "message": "Rivets dynamisches Symbolthema: die eigenen Bilder installierter Apps auf passenden Kacheln, dazu Ordner, Orte, der Papierkorb und Dateitypen, hier gezeichnet.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_meter_a46bd9": {
+    "message": "rivet-meter",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_busy_the_computer_is_eb907b": {
+    "message": "Wie ausgelastet der Computer ist: der Prozessor und jeder Kern mit seinem Takt, die Last, Speicher und Swap, der Verkehr jedes Laufwerks und jeder Netzwerkschnittstelle, der Platz der Dateisysteme.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_usage_7e2cb4": {
     "message": "rivet-usage",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ai_plan_usage_how_much_aed5da": {
     "message": "Verbrauch von KI-Tarifen: wie viel jedes Limits genutzt ist und wann es zurückgesetzt wird, für Claude, Codex, Grok, OpenRouter und DeepSeek, und die letzte Woche von Hermes Agent.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_search_3f4125": {
+    "message": "rivet-search",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finding_files_by_their_names_8e098e": {
+    "message": "Dateien nach Namen und Inhalt finden: ein Indexer, der als Hilfsprozess mit der niedrigsten CPU- und Festplattenpriorität läuft.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_ext_5945d9": {
+    "message": "rivet-ext",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_for_the_apps_read_8b1289": {
+    "message": "Plugins für die Apps: <0/>, gelesen als Manifest dessen, was ein Plugin jeder App hinzufügt, und die Liste, aus der Plugins installiert werden.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "need_something_an_app_already_68408c": {
@@ -3487,6 +3595,10 @@
     "message": "Jedes Icon, das Rivetsoft zeichnet, nach Namen, mit dem Aufruf, der es zeichnet. Jeder Satz hat seine eigene Aufgabe:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_icons_391_e6935d": {
+    "message": "<0>Rivet-Symbole</0> (391)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_icon_family_every_set_631875": {
     "message": "Die Icon-Familie, zu der alle Sätze wechseln: eine Quelle je Icon, in Modern eine dünne Linie mit zweitem Ton in Akzentfarbe, in Retro eine kräftigere Linie mit Punktraster in größeren Flächen (crates/rivet-look/icons)",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3497,6 +3609,14 @@
   },
   "controls_toolbar_buttons_player_controls_66c8e6": {
     "message": "Bedienelemente: Werkzeugleisten-Buttons, Player-Tasten, Schließen, Suchen, Zoom. Eine Glyphe mit Rivet-Icon wird davon gezeichnet; der Rest sind gemalte Formen, in Retro ein Fünftel kräftiger",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "symbolic_icons_106_5c7bbf": {
+    "message": "<0>Symbolische Symbole</0> (106)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_s_own_icons_for_dd928c": {
+    "message": "Rivets eigene Symbole für die Werkzeugleiste, Seitenleiste und Einstellungen einer App, nach freedesktop-Symbolnamen, in der Textfarbe getönt",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "color_icons_30_fc76fe": {
@@ -3541,6 +3661,10 @@
   },
   "shown_of_n_icons_780db7": {
     "message": "{shown} von {n} Icons",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "593_icons_0810b4": {
+    "message": "593 Symbole",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_cf6acc": {
@@ -3739,6 +3863,10 @@
     "message": "Cargo findet jedes Crate nach Namen im Repository. crates.io kann später kommen; nichts hier braucht es. Stile für <0/> kommen aus der Datei <1/> im rivet-look-Checkout, den Cargo geholt hat.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "what_works_outside_the_repository_e76408": {
+    "message": "Was heute außerhalb des Repositorys funktioniert: <0/>, <1/> (die Metadaten), <2/>, <3/>, <4/> und <5/>. Die übrigen sagen, dass sie vorerst den Workspace von Rivetsoft brauchen, bis ihre Skripte in Rust sind und die Crates Tags haben.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "previous_the_rivet_command_a9045e": {
     "message": "Zurück <0/> <1>Der Befehl rivet</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3785,6 +3913,10 @@
   },
   "what_comes_next_fd7ff4": {
     "message": "Was als Nächstes kommt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_rivet_cli_is_the_25ca8f": {
+    "message": "(apps/rivet-cli) ist der Befehl für Rivetsofts Apps: Er legt eine neue App an, startet sie, prüft sie gegen die gemeinsamen Crates, zeichnet ihre Bilder, bündelt sie und veröffentlicht sie. Er arbeitet mit einem <0>Rivet-App-Projekt</0>, einem Cargo-Paket mit einer Tabelle <1/>, und mit einem <2>Workspace</2> davon mit einer <3/> ganz oben. Dieses Repository ist der Workspace, und das ist der Hauptfall: Rivetsoft Apps ist ein großes Monorepo. Ein Repository mit einer einzigen eigenen App, der eines externen Entwicklers, ist der Sonderfall.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "was_the_entry_point_before_50bc0a": {
@@ -3879,12 +4011,44 @@
     "message": "Was dieser Computer hat und was fehlt: die Werkzeuge (Rust, git, squashfs-tools, Zig, gh) und die Systembibliotheken jeder App (PDFium, mpv, die des Compositors), mit dem Installationsbefehl für diese Distribution.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_catalog_check_publish_dir_135ef4": {
+    "message": "rivet catalog [--check | --publish DIR]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_catalog_of_apps_rivet_4f6758": {
+    "message": "Der Katalog der Apps, den Rivet Manager und rivetctl abrufen (<0>catalog.md</0>), aus den Metadaten jeder App und <1/>: schreibt die eingebaute Kopie <2/>, prüft sie (<3/>) oder schreibt den veröffentlichten Katalog, mit Zeit und Commit versehen, und die Symbole der Apps nach <4/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_manifest_app_sh_c25735": {
     "message": "rivet manifest [APP] [--sh]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_knows_about_the_60962a": {
     "message": "Was rivet über die Apps weiß; <0/> gibt die einer App als Variablen der Release-Skripte aus.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_plugin_pack_dir_download_b12a6e": {
+    "message": "rivet plugin pack [DIR] [--download URL] [--min-version VERSION]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_s_folder_or_c6df71": {
+    "message": "Der Ordner eines Plugins (<0/> oder dieser) als <1/> im aktuellen Ordner, der den Ordner <2/> enthält, mit seiner SHA-256 in <3/> daneben (docs/extensions.md, Packages): Die ID ist der Name des Ordners, und <4/> in seiner <5/> muss gleich sein, wenn es dort steht; die Version ist <6/>. Es braucht <7/> (die von Rivet Shell), <8/> (die der Apps) oder eine Vorlage, einen Formatierer oder ein Zeigerthema. Lehnt Links ab, die aus dem Ordner hinausreichen, und alles, was keine Datei, kein Ordner und kein Link ist, wie die Shell, und lässt <9/> weg. Gibt die SHA-256 des Archivs aus und das Release, das oben in die <10/> des Eintrags in rivetsoft/plugins gehört (apps/rivet-shell/PLUGINS.md). Braucht keinen Workspace.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_copy_sync_app_e5f7dd": {
+    "message": "rivet copy sync [APP…]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "write_every_summary_readme_lead_1fc0a5": {
+    "message": "Schreibt jede Zusammenfassung, jeden README-Einstieg und jeden Eintrag aus den Textblöcken der Apps, und den Export der Website (<0>copy.md</0>). <1/> und <2/> lesen sie.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_check_copy_app_2cd188": {
+    "message": "rivet check-copy [APP…]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fail_when_one_of_those_d52393": {
+    "message": "Schlägt fehl, wenn einer davon von seinem Textblock abweicht oder die Wörter eine Regel in <1/> von <0/> brechen. <2/> führt es ebenfalls aus.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_command_05f54a": {
@@ -8687,6 +8851,10 @@
     "message": "Kalendertermine",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_the_overview_545ef3": {
+    "message": "In der Übersicht",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "settings_of_its_own_6fcdc1": {
     "message": "Eigene Einstellungen",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8697,6 +8865,22 @@
   },
   "what_a_plugin_is_told_fce5a8": {
     "message": "Was ein Plugin erfährt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "api_2_popups_menu_slots_538c80": {
+    "message": "API 2: Popups, Menüplätze und Aufrufe",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_popup_7c1709": {
+    "message": "Ein eigenes Popup",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "entries_in_the_shell_s_8cd568": {
+    "message": "Einträge in den Menüs der Shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "calls_0a19b7": {
+    "message": "Aufrufe",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_one_cb4296": {
@@ -8733,6 +8917,10 @@
   },
   "beside_the_program_when_that_4db29f": {
     "message": "(neben dem Programm, wenn das nicht dein eigener Plugin-Ordner ist, und jeder von <0/>)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_ones_that_come_with_14d4c0": {
+    "message": "Die, die mit der Shell kommen: Disk Space und das Start Menu",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "local_share_rivet_shell_included_13c378": {
@@ -8901,6 +9089,42 @@
   },
   "a_plugin_that_lists_in_ba45e5": {
     "message": "Einem Plugin, das <0/> in <1/> nennt, wird gesagt, welche Tage der Kalender der Leiste zeigt, jedes Mal wenn er öffnet oder zu einem anderen Monat wechselt: <2/> (<3/> ist der Tag nach dem letzten). Es antwortet mit <4/>, seinen Terminen an diesen Tagen:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_event_with_an_online_03502b": {
+    "message": "Ein Termin mit einem Online-Meeting kann <0/> hinzufügen, den <1/>-Link des Meetings, und <2/>, seinen Namen (<3/>): Die Zeile hat dann einen Knopf Join, der den Link öffnet. Ein Termin über mehrere Tage kommt einmal für jeden Tag. <4/> ist leer bei einem ganzen Tag (und an den Tagen nach dem ersten eines Termins, der über Mitternacht geht). Der Kalender setzt einen Punkt unter jeden Tag mit Terminen, einen pro Farbe, und listet die des gewählten Tages unter dem Monat auf; ein Klick auf einen meldet dem Plugin <5/> mit seiner <6/>. Jede Liste ersetzt die vorherige. <7/> hält ein Plugin, das nur Termine liefert, von der Leiste fern. Das Plugin von Rivet Calendar ist eines (<8/>).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_overview_the_clock_opens_bf30a7": {
+    "message": "Die Übersicht (die Uhr öffnet sie, wenn Settings, Desktop es so sagt) hat ein Dashboard aus Karten, und jedes eingeschaltete Plugin kann eine davon sein: Customize, dann hinzufügen. In <0/> oder in den Antworten des Plugins ist nichts weiter anzugeben. Die Karte entsteht aus dem, was das Element schon sagt:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "card_4d4ce7": {
+    "message": "Karte",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_3f6605": {
+    "message": "Aus",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "title_768e0c": {
+    "message": "Titel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_plugin_s_and_bd8460": {
+    "message": ", <0/> des Plugins und",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_52d0b3": {
+    "message": "Zeilen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_first_4_rows_of_832bc6": {
+    "message": "Die ersten 4 Zeilen von <0/>, die ein",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "clicking_the_title_tells_the_69d9b2": {
+    "message": "Ein Klick auf den Titel meldet dem Plugin <0/> mit <1/> <2/>. Ein Klick auf eine Zeile meldet <3/> mit dem <4/> der Zeile; eine Zeile mit eigenem <5/> öffnet stattdessen das Menü des Elements. Ein Plugin, das <6/> ist, hat keine Karte. Das Plugin muss nicht auf einer Leiste sein.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_asks_for_settings_4962f0": {
@@ -9081,6 +9305,310 @@
   },
   "in_the_environment_poll_plugins_e7df38": {
     "message": "In der Umgebung (poll-Plugins, Hooks) kommt jedes als <0/> und sein Name in Großbuchstaben: <1/>. Jedes Plugin bekommt außerdem <2/> (seine ID) und <3/> (seinen Ordner).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_written_for_this_9a554d": {
+    "message": "Ein Plugin, das für diese Shell geschrieben ist, sagt das in seiner <0/>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_shell_s_own_aa2c83": {
+    "message": "ist die eigene Plugin-API der Shell, getrennt von <0/>, der der Apps (ein Plugin für beide nennt beide). Ein Plugin ohne <1/> ist API 1 und wird genau wie oben angesprochen. Eines, das eine neuere API verlangt als die der Shell, wird nicht ausgeführt, und Settings, Plugins sagt, dass es eine neuere Rivet Shell braucht; ebenso eines, dessen <2/> oder <3/> keine Zahl ist. Das Ereignis <4/> eines API-2-Plugins trägt <5/>, die der Shell selbst. Alles unten gilt für Stream-Plugins; die Antworten eines Poll-Plugins auf Aufrufe werden verworfen.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_shared_with_the_apps_32f87f": {
+    "message": "wird auch mit den Apps geteilt: Jede Seite liest ihre eigenen Namen darin und übergeht die der anderen. Die der Shell sind <0/>, <1/>, <2/>, <3/>, <4/>, <5/> und <6/>, und Settings, Plugins zeigt sie unter dem Plugin, bevor es eingeschaltet wird.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_plugin_prints_is_a71052": {
+    "message": "Was ein Plugin ausgibt, wird Zeile für Zeile gelesen, und eine Zeile darf höchstens 1 MB groß sein (auch die ganze Antwort eines Poll-Plugins): Eine längere wird übersprungen. In einem Popup oder Menüeintrag wird ein Text nach 500 Zeichen abgeschnitten.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_in_what_it_says_409155": {
+    "message": "Mit <0/> in dem, was es sagt, öffnet ein Klick auf das Element des Plugins ein Popup am Rand der Leiste statt seines <1/>. Das Plugin sagt, was darin ist; die Shell zeichnet es in jedem Stil, ergänzt, was nur sie weiß (die Apps und ihre Symbole, deinen Namen und dein Bild, die Energieaktionen, die dieser Computer erlaubt), und übernimmt die Suche, die Tastatur und die Namen für den Bildschirmleser selbst. <2/> nimmt es wieder weg.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "title_3c6de1": {
+    "message": "title",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_name_for_the_screen_2dddc1": {
+    "message": "Sein Name für den Bildschirmleser",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_points_280_to_900_71a6a5": {
+    "message": "In Punkten: 280 bis 900 breit (560, wenn weggelassen), 200 bis 1000 hoch (620)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "back_61bb8d": {
+    "message": "back",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_node_s_esc_with_bc7285": {
+    "message": "Das <0/> eines Knotens: Esc ohne Eingabe meldet dem Plugin <1/> dafür, statt zu schließen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "banner_37f93a": {
+    "message": "banner",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "words_down_the_left_side_97912d": {
+    "message": "Wörter an der linken Seite entlang, nur in Aged Beige gezeichnet",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "body_02083f": {
+    "message": "body",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_nodes_top_to_bottom_a81bf9": {
+    "message": "Die Knoten, von oben nach unten: höchstens 400, zwei Ebenen tief verschachtelt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "node_260f7a": {
+    "message": "Knoten",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "search_3559d7": {
+    "message": "search",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hint_734c3c": {
+    "message": "hint",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_search_field_the_keyboard_92b512": {
+    "message": "Ein Suchfeld, in das die Tastatur schreibt, sobald sich das Popup öffnet. Solange etwas eingetippt ist, zeigt die Shell statt des Inhalts, was passt: Apps nach Name oder Kategorie, dann die eigenen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "section_20182f": {
+    "message": "section",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_heading_with_a_button_e044af": {
+    "message": "Eine Überschrift mit einem Knopf an ihrem Ende; <0/> setzt einen Pfeil vor die Beschriftung des Knopfs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_802508": {
+    "message": "apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_by_desktop_id_without_d5a27e": {
+    "message": "Apps nach Desktop-ID (ohne <0/>: jede App, die der Starter zeigt). <1/> ist <2/> oder <3/>, <4/> ist <5/>, <6/> oder <7/>. Mit <8/> lassen sie sich in eine andere Reihenfolge ziehen. <9/> fügt dem Rechtsklickmenü einer App Einträge hinzu, jeder <10/> gezeigt, oder nur für Apps, die (<11/>) oder nicht (<12/>) in <13/> sind. <14/> wird gezeigt, wenn es keine gibt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_6c30d2": {
+    "message": "rows",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_in_the_form_of_08e623": {
+    "message": "Zeilen in der Form der des Elements",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choice_630af5": {
+    "message": "choice",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "up_to_six_buttons_side_f78f36": {
+    "message": "Bis zu sechs Knöpfe nebeneinander, einer gewählt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_line_of_text_715fa3": {
+    "message": "Eine Zeile Text",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nodes_that_scroll_filling_the_d72acb": {
+    "message": "Knoten, die scrollen und den übrigen Platz füllen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "strip_1a942e": {
+    "message": "strip",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "items_7316c8": {
+    "message": "items",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_row_along_the_bottom_9808ca": {
+    "message": "Eine Reihe unten entlang, für <0/> und",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "user_12dea9": {
+    "message": "user",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_picture_and_name_901f9b": {
+    "message": "Dein Bild und Name",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "power_b573f2": {
+    "message": "power",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "actions_326b42": {
+    "message": "actions",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "buttons_for_the_ones_this_4fa3f1": {
+    "message": "Knöpfe für <0/>, <1/>, <2/>, <3/>, <4/>, die dieser Computer anbietet. Jeder verlangt einen zweiten Klick, bevor er die Sitzung beendet, wie das Energiemenü, und die Shell führt es aus: Das Plugin wird nie gefragt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_node_of_a_kind_62a27f": {
+    "message": "Ein Knoten einer Art, die die Shell nicht kennt, wird weggelassen, sodass ein neueres Plugin trotzdem angezeigt wird. Was du im Popup tust, wird dem Plugin als Ereignis <0/> gemeldet, mit der <1/> des Knotens und einer <2/>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "action_34eb4c": {
+    "message": "action",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "app_7d1043": {
+    "message": "app",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_was_opened_the_9b1b8e": {
+    "message": "Eine App wurde geöffnet (die Shell hat sie schon gestartet)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_row_s_none_for_ec2ed3": {
+    "message": ": das <0/> einer Zeile (keins für den Knopf eines Abschnitts)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_button_or_row_was_3ce71b": {
+    "message": "Ein Knopf oder eine Zeile wurde gewählt",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choose_9477fd": {
+    "message": "choose",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "value_f32b67": {
+    "message": "value",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "another_option_of_a_551d36": {
+    "message": "Eine andere Option eines",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "move_379d6c": {
+    "message": "move",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_new_place_from_0_a8ce99": {
+    "message": ", <0/> (sein neuer Platz, ab 0)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_was_dragged_in_9f6164": {
+    "message": "Eine App wurde in einem Knoten <0/> gezogen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_entry_s_1033e0": {
+    "message": "(das <0/> des Eintrags),",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_of_the_node_s_9d829f": {
+    "message": "Einer der Einträge <0/> des Knotens",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "esc_with_set_d6d8d6": {
+    "message": "Esc, mit gesetztem <0/>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_typed_in_the_f3b0f4": {
+    "message": "Was in die Suche getippt wird, bleibt bei der Shell: Dem Plugin wird gesagt, was gewählt wurde, nie die Tasten. Das Plugin antwortet mit einem neuen <0/>, wenn sich das Popup ändern soll. Wenn sich das Popup öffnet, wird dem Plugin <1/> gemeldet.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "puts_entries_in_the_shell_a9c324": {
+    "message": "setzt Einträge in die eigenen Menüs der Shell. Die Wahl eines Eintrags meldet dem Plugin <0/>, mit <1/> im Menü einer App.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_s_right_click_7b7550": {
+    "message": "Das Rechtsklickmenü einer App im Starter, im Dock und in den Popups anderer Plugins. <0/> und <1/> (Listen von Desktop-IDs) wählen die Apps, für die es gezeigt wird",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_s_entries_come_873348": {
+    "message": "Die Einträge eines Plugins kommen nach den eigenen der Shell und zeigen seinen Namen dahinter, <0/>, damit keiner als einer der Shell durchgeht; nur die Plugins, die mit der Shell kommen, gehen ohne. Eine Beschriftung (und <1/>) wird nach 60 Zeichen abgeschnitten. | <2/> | Das Rivet-Menü des Elements App Menu der Leiste; Einträge mit demselben <3/> bilden ein Untermenü | | <4/> | Das Energiemenü, in seinem Stil List |",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_list_replaces_the_one_a68222": {
+    "message": "Jede Liste ersetzt die vorherige; <0/> nimmt sie alle weg. Höchstens 40.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_stream_plugin_asks_the_643875": {
+    "message": "Ein Stream-Plugin bittet die Shell mit einer eigenen Zeile um etwas: <0/>. Die Antwort kommt über seine Eingabe, mit derselben <1/> wie <2/>: <3/>. Jeder Aufruf wird beantwortet, mit <4/>, wenn er nicht ausführbar ist: <5/> für einen Aufruf, den diese Shell nicht hat, <6/> für einen, den seine <7/> nicht erlaubt. Ein Plugin hat höchstens 32 Aufrufe, die auf Antwort warten; weitere werden mit <8/> beantwortet, und sobald es ebenso viele ungelesene <9/>-Antworten hat, verworfen. Lies deine Eingabe.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "call_291a0a": {
+    "message": "Aufruf",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "permission_178571": {
+    "message": "Berechtigung",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "answer_a16a4e": {
+    "message": "Antwort",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_app_s_and_left_9c4f6f": {
+    "message": ": von jeder App <0/>, <1/>, <2/>, <3/> und <4/> (aus dem Starter ausgelassen)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_desktop_id_or_a_f5323a": {
+    "message": "(eine Desktop-ID) oder <0/> (ein Dokument oder Ordner, in seiner App geöffnet; nie ein Programm, Skript oder eine <1/>-Datei)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pins_740fda": {
+    "message": "pins",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_dock_s_pinned_apps_f47768": {
+    "message": ": die angehefteten Apps des Docks, in Reihenfolge",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pinned_to_the_dock_or_49e5b9": {
+    "message": "Ans Dock angeheftet oder davon gelöst",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "recent_7a7d1b": {
+    "message": "recent",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_the_desktop_s_history_dee575": {
+    "message": "(<0/>, <1/>, <2/>) aus dem Verlauf des Desktops und <3/>, die aus der Shell gestartet wurden, die neuesten zuerst",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_picture_s_path_or_e72702": {
+    "message": ", <0/>, <1/> (der Pfad eines Bildes oder leer)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_and_suspend_happen_at_c4e38b": {
+    "message": "Sperren und Bereitschaft geschehen sofort. Abmelden, Neustarten und Herunterfahren öffnen das Energiemenü und fragen die Person, immer (<0/>): Das Plugin beendet die Sitzung nie selbst. <1/>, wo das Energiemenü es nicht anbietet, mit seinen Prüfungen",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_the_plugin_14555f": {
+    "message": "Öffnet oder schließt das Popup des Plugins",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "key_a62f22": {
+    "message": "key",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keys_5944ae": {
+    "message": "keys",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_empty_201660": {
+    "message": ": <0/> oder leer",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_tapping_super_on_17f975": {
+    "message": "In Softcore öffnet ein Tippen auf Super allein das Popup des Plugins (leer: nicht mehr). <0/> anderswo, <1/> für ein Plugin, dessen Ordnername nicht nur aus Kleinbuchstaben, Ziffern, <2/> und <3/> besteht. Softcore behält eine Super-Belegung, die jemand anderes gesetzt hat",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_from_a_02a690": {
+    "message": "tut dasselbe aus einem Terminal oder einer Tastenbelegung (<0/>, wenn weggelassen).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_that_comes_d4d313": {
+    "message": "Das Start Menu, das mit der Shell kommt, ist ein API-2-Plugin: Sein Programm ist <0/>, und seine <1/> liegt in <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_settings_plugins_get_plugins_b27544": {

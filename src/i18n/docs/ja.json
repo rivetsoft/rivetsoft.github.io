@@ -2515,6 +2515,10 @@
     "message": "リストと小さなコントロール",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "every_rivetsoft_app_is_built_48a292": {
+    "message": "Rivetsoft のアプリはどれも同じ部品でできています。下の画像は crate 自身が描いたもの（<0/>、<1/> から）なので、部品の今の姿を示しています。各部品には番号と、それを描く呼び出しが付いています。<2>コンポーネント</2>では、各部品を単独で、ライトとダークで表示します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_rivetsoft_app_window_each_67fbd9": {
     "message": "共有の各部分に番号と描画の呼び出しを添えたRivetsoftアプリのウィンドウ",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3187,6 +3191,10 @@
     "message": "<0>使いどころ：</0>主ボタンはダイアログやページごとに1つ。危険ボタンは何かを削除するものだけに。<1/>は少数の表示から1つを選びます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "glow_primary_and_danger_buttons_a59023": {
+    "message": "<0>グロー：</0>主ボタンと危険ボタンは、ポインターの下でアクセントカラーと赤に光ります（<1/>）。<2/> は、見た目はシンプルなままのボタンに独自のグローを付けます。Remove や Forget には <3/>、Allow のような「はい」には <4/>（緑）。普通のボタンは光りません。デスクトップは外観ファイルの <5/> でこれをオフにし、各アプリの Appearance ページと Rivet Shell の Settingsがそれを切り替えます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "check_text_on_a_fill_0a7cd4": {
     "message": "<0>チェック：</0><1/>、<2/>、<3/>、<4/>（塗りの上の文字は<5/>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3227,6 +3235,10 @@
     "message": "Rivetsoftにはそれぞれ役割の違う5つのアイコンセットがあります。<0>アイコン</0>では、すべてを名前と描画の呼び出しつきで、ライトとダーク、ModernとRetroで一覧にしています。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "which_icons_an_app_draws_ef1403": {
+    "message": "アプリがファイルをどのアイコンで描くかは、<0/> というひとつの選択です。Rivet のセット（既定、空の <1/>）、デスクトップのテーマ（<2/>）、またはインストール済みテーマの名前。この設定のないアプリは <3/> を使います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "set_448ab7": {
     "message": "セット",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3251,8 +3263,20 @@
     "message": "rivet_look::builtin_icons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "files_folders_drives_and_places_4ea372": {
+    "message": "ファイル、フォルダー、ドライブ、場所を、パレットで色付けされた Rivet 独自のカラーアイコンで。各アプリの既定です。さらに、ツールバー、サイドバー、設定用のシンボリックアイコンを freedesktop 名で",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_each_frame_then_for_897737": {
+    "message": "とフレームごとの <0/>、そのあと <1/>。シンボリックアイコンには <2/>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_desktop_s_icon_theme_986b9f": {
     "message": "デスクトップのアイコンテーマ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "app_icons_names_rivet_s_eb1af5": {
+    "message": "アプリのアイコン、Rivet のセットにアイコンのない名前、そして利用者がテーマを選んだとき（<0/> または <1/>）のファイル。見つける手段は",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_look_mdi_7ce9e7": {
@@ -3371,12 +3395,32 @@
     "message": "アプリのメニューを一度だけ書く：ウィンドウ内のメニューバーとして描くか、ツリーとして記録して<0/>で提供します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_ext_protocol_7a130d": {
+    "message": "rivet-ext-protocol",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_plugin_api_as_data_8660e1": {
+    "message": "データとしてのプラグイン API。下にあるのは <0/> だけ：バージョン、機能、イベント、ドキュメント、文字単位でまとめて行う編集。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_plugin_cdc627": {
+    "message": "rivet-plugin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "writing_a_plugin_in_rust_626bb0": {
+    "message": "Rust でプラグインを書く：API のプログラム側と、plugin.conf 付きの例。<0/> がそれを <1/> のホストのもとで実行します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "these_hold_the_work_behind_06acfc": {
     "message": "ウィンドウの裏の仕事を担うクレート：ファイル、アカウント、同期など。アプリは上のクレートでそれらを描きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "memory_hygiene_the_allocator_s_0c2a2f": {
     "message": "メモリの衛生管理：アロケーターの設定、解放したメモリの返却、バイト数で上限を決めたキャッシュ、プロセスごとに1回だけ読むファイル、プロセスのメモリ使用量。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "desktop_plumbing_xdg_folders_bookmarks_7ed5a0": {
+    "message": "デスクトップの配管：XDG フォルダー、ブックマーク、ドライブ、ファイルの種類、既定のアプリ、起動、ごみ箱、キーリングの秘密情報、そしてアプリが開いていたもの。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_capture_9ea975": {
@@ -3423,6 +3467,14 @@
     "message": "オンラインアカウント：GoogleとMicrosoftのブラウザーでのサインイン、あるアプリで行ったサインインを別のアプリでも使う仕組み。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_html_de86b5": {
+    "message": "rivet-html",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "html_made_into_formatted_text_6cf0bb": {
+    "message": "HTML を書式付きテキストに：ブロック、リンク付きの範囲、表、読み込みを保留した画像、取り除いたトラッカー。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "installing_updating_and_removing_the_aec10e": {
     "message": "GitHubのリリースからのアプリのインストール、更新、削除：カタログ、チャンネル、リリース一覧、チェックサムで確認するダウンロード。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3455,12 +3507,68 @@
     "message": "AIアシスタント向けのアプリツール：アプリは各ツールを一度だけ宣言し、<0/>がその<1/>になります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_spell_35326b": {
+    "message": "rivet-spell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "spell_checking_the_system_s_712349": {
+    "message": "スペルチェック：システム自身の Hunspell 辞書を、<0/>、<1/>、システムの <2/> と <3/> フォルダーから見つけます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_i18n_876c5e": {
+    "message": "rivet-i18n",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_words_in_the_person_56de46": {
+    "message": "利用者の言語の言葉：各 crate と各アプリの Fluent メッセージを <0/> に置き、<1/> で埋め込み、<2/> で表示します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursor_6684cb": {
+    "message": "rivet-cursor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_pointer_s_pictures_rivetsoft_95cb7b": {
+    "message": "ポインターの画像：Rivetsoft 独自のカーソルテーマ（スタイルごとにひとつ）を、どのサイズや表示倍率でも SVG で描きます。プラグインのテーマも。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_c8f53e": {
+    "message": "rivet-icons",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_s_dynamic_icon_theme_359c79": {
+    "message": "Rivet の動的アイコンテーマ：インストール済みアプリ自身の画像を合うタイルに収め、フォルダー、場所、ごみ箱、ファイルの種類はここで描きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_meter_a46bd9": {
+    "message": "rivet-meter",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_busy_the_computer_is_eb907b": {
+    "message": "コンピューターの忙しさ：プロセッサーと各コアのクロック、負荷、メモリーとスワップ、各ディスクと各ネットワークインターフェースの通信量、ファイルシステムの空き。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_usage_7e2cb4": {
     "message": "rivet-usage",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ai_plan_usage_how_much_aed5da": {
     "message": "AIプランの使用量：Claude、Codex、Grok、OpenRouter、DeepSeekの各上限の使用量とリセット時刻、そしてHermes Agentの直近1週間。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_search_3f4125": {
+    "message": "rivet-search",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finding_files_by_their_names_8e098e": {
+    "message": "ファイルを名前と中身で探す：CPU とディスクの優先度を最低にしたヘルパープロセスとして動くインデクサー。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_ext_5945d9": {
+    "message": "rivet-ext",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_for_the_apps_read_8b1289": {
+    "message": "アプリ用のプラグイン：<0/> を、プラグインが各アプリに追加するものの一覧として読みます。プラグインのインストール元になる一覧です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "need_something_an_app_already_68408c": {
@@ -3487,6 +3595,10 @@
     "message": "Rivetsoftが描くすべてのアイコンを、名前と描画の呼び出しつきで。セットごとに役割があります：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_icons_391_e6935d": {
+    "message": "<0>Rivet アイコン</0>（391）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_icon_family_every_set_631875": {
     "message": "すべてのセットの移行先になるアイコンファミリー：アイコンごとにソースは1つ。Modernでは細い線にアクセントの2色目、Retroでは太めの線で広い面に網点（crates/rivet-look/icons）",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3497,6 +3609,14 @@
   },
   "controls_toolbar_buttons_player_controls_66c8e6": {
     "message": "コントロール：ツールバーのボタン、プレーヤーの操作、閉じる、検索、ズーム。Rivetアイコンのあるグリフはそれで描き、残りは描画した図形で、Retroでは5分の1太くなります",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "symbolic_icons_106_5c7bbf": {
+    "message": "<0>シンボリックアイコン</0>（106）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_s_own_icons_for_dd928c": {
+    "message": "アプリのツールバー、サイドバー、設定用の Rivet 独自のアイコン。freedesktop のアイコン名で引き、文字色で着色します",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "color_icons_30_fc76fe": {
@@ -3541,6 +3661,10 @@
   },
   "shown_of_n_icons_780db7": {
     "message": "{n}個中{shown}個のアイコン",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "593_icons_0810b4": {
+    "message": "593 個のアイコン",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_cf6acc": {
@@ -3739,6 +3863,10 @@
     "message": "Cargoはリポジトリ内で各クレートを名前で見つけます。crates.ioは後からでも構いませんし、ここでは必要ありません。<0/>のスタイルは、Cargoが取得したrivet-lookのチェックアウトにある<1/>ファイルから来ます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "what_works_outside_the_repository_e76408": {
+    "message": "今リポジトリの外で動くもの：<0/>、<1/>（メタデータ）、<2/>、<3/>、<4/>、<5/>。ほかは、スクリプトが Rust になり crate にタグが付くまで、今のところ Rivetsoft のワークスペースが必要だと表示します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "previous_the_rivet_command_a9045e": {
     "message": "前へ<0/><1>rivetコマンド</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3785,6 +3913,10 @@
   },
   "what_comes_next_fd7ff4": {
     "message": "今後の予定",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_rivet_cli_is_the_25ca8f": {
+    "message": "（apps/rivet-cli）は Rivetsoft のアプリのためのコマンドです。新しいアプリを作り、実行し、共有 crate に照らしてチェックし、画像を描き、まとめ、リリースします。対象は <0>Rivet アプリプロジェクト</0>（<1/> テーブルを持つ Cargo パッケージ）と、最上位に <3/> を持つそれらの<2>ワークスペース</2>です。このリポジトリがそのワークスペースで、これが主なケースです。Rivetsoft Apps はひとつの大きなモノレポです。外部の開発者のアプリがひとつだけ入ったリポジトリは特別なケースです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "was_the_entry_point_before_50bc0a": {
@@ -3879,12 +4011,44 @@
     "message": "このコンピューターにあるもの、足りないもの：ツール（Rust、git、squashfs-tools、Zig、gh）と各アプリのシステムライブラリ（PDFium、mpv、コンポジタのもの）。このディストリビューション用のインストールコマンドつき。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_catalog_check_publish_dir_135ef4": {
+    "message": "rivet catalog [--check | --publish DIR]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_catalog_of_apps_rivet_4f6758": {
+    "message": "Rivet Manager と rivetctl が取得するアプリのカタログ（<0>catalog.md</0>）を、各アプリのメタデータと <1/> から作ります。組み込みのコピー <2/> を書き出す、それをチェックする（<3/>）、または時刻とコミットを記した公開カタログとアプリのアイコンを <4/> に書き出す、のいずれかです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_manifest_app_sh_c25735": {
     "message": "rivet manifest [APP] [--sh]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_knows_about_the_60962a": {
     "message": "rivetがアプリについて知っていること。<0/>は1つのアプリの情報をリリース用スクリプトの変数として出力します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_plugin_pack_dir_download_b12a6e": {
+    "message": "rivet plugin pack [DIR] [--download URL] [--min-version VERSION]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_s_folder_or_c6df71": {
+    "message": "プラグインのフォルダー（<0/>、またはこのフォルダー）を、現在のフォルダーに <1/> としてまとめます。中身はフォルダー <2/> で、隣の <3/> にその SHA-256 を置きます（docs/extensions.md、Packages）。id はフォルダーの名前で、<5/> に <4/> があるなら同じでなければなりません。バージョンは <6/> です。<7/>（Rivet Shell のもの）、<8/>（アプリのもの）、またはテンプレート、フォーマッター、カーソルテーマが必要です。シェルと同じく、フォルダーの外を指すリンクや、ファイル・フォルダー・リンク以外のものは拒否し、<9/> は除きます。アーカイブの SHA-256 と、rivetsoft/plugins の掲載の <10/> の先頭に書くリリースを表示します（apps/rivet-shell/PLUGINS.md）。ワークスペースは不要です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_copy_sync_app_e5f7dd": {
+    "message": "rivet copy sync [APP…]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "write_every_summary_readme_lead_1fc0a5": {
+    "message": "アプリのコピーブロックから、すべての概要、README の導入、掲載文を書き出し、サイト用のエクスポート（<0>copy.md</0>）も書き出します。<1/> と <2/> がそれを読みます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_check_copy_app_2cd188": {
+    "message": "rivet check-copy [APP…]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fail_when_one_of_those_d52393": {
+    "message": "そのどれかがコピーブロックからずれたとき、または言葉が <0/> の <1/> のルールに反したときに失敗します。<2/> もこれを実行します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_command_05f54a": {
@@ -8687,6 +8851,10 @@
     "message": "カレンダーの予定",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_the_overview_545ef3": {
+    "message": "オーバービューに",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "settings_of_its_own_6fcdc1": {
     "message": "独自の設定",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8697,6 +8865,22 @@
   },
   "what_a_plugin_is_told_fce5a8": {
     "message": "プラグインに伝えられること",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "api_2_popups_menu_slots_538c80": {
+    "message": "API 2：ポップアップ、メニュー枠、呼び出し",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_popup_7c1709": {
+    "message": "独自のポップアップ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "entries_in_the_shell_s_8cd568": {
+    "message": "シェルのメニューの項目",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "calls_0a19b7": {
+    "message": "呼び出し",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_one_cb4296": {
@@ -8733,6 +8917,10 @@
   },
   "beside_the_program_when_that_4db29f": {
     "message": "（自分のプラグインフォルダーでないときはプログラムの隣、そして<0/>のそれぞれ）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_ones_that_come_with_14d4c0": {
+    "message": "シェルに付属するもの：Disk Space と Start Menu",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "local_share_rivet_shell_included_13c378": {
@@ -8901,6 +9089,42 @@
   },
   "a_plugin_that_lists_in_ba45e5": {
     "message": "<1/>に<0/>を挙げたプラグインには、パネルのカレンダーが開くか別の月に移るたびに、表示する日付が伝えられます：<2/>（<3/>は最終日の翌日）。プラグインは<4/>、つまりその日付の予定で答えます：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_event_with_an_online_03502b": {
+    "message": "オンライン会議のある予定は、会議の <1/> リンクである <0/> と、その名前である <2/>（<3/>）を追加できます。すると行に、リンクを開くJoin ボタンが付きます。複数日にわたる予定は、日ごとに一度ずつ出てきます。終日の予定では <4/> は空です（日付をまたぐ予定の初日より後の日も同じ）。カレンダーは予定のある日の下に色ごとにひとつ点を付け、選んだ日の予定を月の下に並べます。予定をクリックすると、プラグインにその <6/> とともに <5/> が伝わります。各一覧は前の一覧を置き換えます。<7/> を使うと、予定だけを提供するプラグインをパネルに出さずにおけます。Rivet Calendar のプラグインがその例です（<8/>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_overview_the_clock_opens_bf30a7": {
+    "message": "オーバービュー（Settings、Desktopでそう指定すると時計が開きます）にはカードのダッシュボードがあり、オンになっているプラグインはどれもそのひとつにできます。Customize で追加するだけです。<0/> にもプラグインの応答にも、追加で書くことはありません。カードは項目がすでに伝えている内容から作られます：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "card_4d4ce7": {
+    "message": "カード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_3f6605": {
+    "message": "元",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "title_768e0c": {
+    "message": "タイトル",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_plugin_s_and_bd8460": {
+    "message": "、プラグインの <0/>、そして",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_52d0b3": {
+    "message": "行",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_first_4_rows_of_832bc6": {
+    "message": "<0/> のうち、次を持つ最初の 4 行：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "clicking_the_title_tells_the_69d9b2": {
+    "message": "タイトルをクリックすると、プラグインに <1/> <2/> とともに <0/> が伝わります。行をクリックすると、その行の <4/> とともに <3/> が伝わります。独自の <5/> を持つ行は、代わりに項目のメニューを開きます。<6/> であるプラグインにはカードがありません。プラグインはパネル上にある必要はありません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_asks_for_settings_4962f0": {
@@ -9081,6 +9305,310 @@
   },
   "in_the_environment_poll_plugins_e7df38": {
     "message": "環境変数（pollプラグイン、フック）では、それぞれ<0/>と名前の大文字で届きます：<1/>。どのプラグインにも<2/>（ID）と<3/>（フォルダー）も渡されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_written_for_this_9a554d": {
+    "message": "このシェル向けに書かれたプラグインは、<0/> でそう宣言します：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_shell_s_own_aa2c83": {
+    "message": "はシェル独自のプラグイン API で、アプリ用の <0/> とは別です（両方向けのプラグインはそれぞれを書きます）。<1/> のないプラグインは API 1 で、上で説明したとおりに扱われます。シェルより新しい API を求めるプラグインは実行されず、Settings、Pluginsに、より新しい Rivet Shell が必要だと表示されます。<2/> や <3/> が数値でないものも同じです。API 2 プラグインの <4/> イベントには、シェル自身の <5/> が付きます。以下はすべてストリーム型プラグイン向けです。ポーリング型プラグインの呼び出しへの応答は捨てられます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_shared_with_the_apps_32f87f": {
+    "message": "はアプリとも共有されます。それぞれが自分の名前だけを読み、相手のものは読み飛ばします。シェルのものは <0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/> で、Settings、Pluginsはオンにする前にそれらをプラグインの下に表示します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_plugin_prints_is_a71052": {
+    "message": "プラグインの出力は 1 行ずつ読まれ、1 行は最大 1 MB です（ポーリング型プラグインの応答全体も同じ）。それより長い行は読み飛ばされます。ポップアップやメニュー項目では、テキストは 500 文字で切られます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_in_what_it_says_409155": {
+    "message": "出力に <0/> があると、プラグインの項目をクリックしたとき、<1/> の代わりにパネルの端にポップアップが開きます。中身はプラグインが伝え、シェルがどのスタイルでも描き、シェルしか知らないこと（アプリとそのアイコン、あなたの名前と写真、このコンピューターで使える電源操作）を補い、検索、キーボード、スクリーンリーダー用の名前も自分で扱います。<2/> でまた消せます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "title_3c6de1": {
+    "message": "title",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_name_for_the_screen_2dddc1": {
+    "message": "スクリーンリーダー用の名前",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_points_280_to_900_71a6a5": {
+    "message": "ポイント単位：幅 280〜900（省略時 560）、高さ 200〜1000（620）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "back_61bb8d": {
+    "message": "back",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_node_s_esc_with_bc7285": {
+    "message": "ノードの <0/>：何も入力していないときの Esc は、閉じる代わりにプラグインにそのノードの <1/> を伝えます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "banner_37f93a": {
+    "message": "banner",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "words_down_the_left_side_97912d": {
+    "message": "左端に縦に並ぶ言葉。Aged Beige でのみ描かれます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "body_02083f": {
+    "message": "body",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_nodes_top_to_bottom_a81bf9": {
+    "message": "上から下へのノード：最大 400、入れ子は 2 段まで",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "node_260f7a": {
+    "message": "ノード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "search_3559d7": {
+    "message": "search",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hint_734c3c": {
+    "message": "hint",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_search_field_the_keyboard_92b512": {
+    "message": "ポップアップが開くとすぐにキーボード入力が入る検索欄。何か入力されている間、シェルは本文の代わりに一致するものを表示します。名前やカテゴリーで一致するアプリ、その次にポップアップ自身の",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "section_20182f": {
+    "message": "section",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_heading_with_a_button_e044af": {
+    "message": "末尾にボタンの付いた見出し。<0/> はボタンのラベルの前に矢印を付けます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_802508": {
+    "message": "apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_by_desktop_id_without_d5a27e": {
+    "message": "デスクトップ id で指定するアプリ（<0/> なし：ランチャーが表示するすべてのアプリ）。<1/> は <2/> か <3/>、<4/> は <5/>、<6/>、<7/> のいずれかです。<8/> があると、ドラッグで並べ替えられます。<9/> はアプリの右クリックメニューに項目を追加します。各項目は <10/> 表示するか、<13/> にあるアプリ（<11/>）またはないアプリ（<12/>）だけに表示します。ひとつもないときは <14/> が表示されます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_6c30d2": {
+    "message": "rows",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_in_the_form_of_08e623": {
+    "message": "項目の次と同じ形の行：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choice_630af5": {
+    "message": "choice",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "up_to_six_buttons_side_f78f36": {
+    "message": "横に並ぶ最大 6 個のボタン。ひとつが選択状態",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_line_of_text_715fa3": {
+    "message": "1 行のテキスト",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nodes_that_scroll_filling_the_d72acb": {
+    "message": "スクロールするノード。残りの領域を埋めます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "strip_1a942e": {
+    "message": "strip",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "items_7316c8": {
+    "message": "items",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_row_along_the_bottom_9808ca": {
+    "message": "下端に並ぶ列。<0/> と次のため：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "user_12dea9": {
+    "message": "user",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_picture_and_name_901f9b": {
+    "message": "あなたの写真と名前",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "power_b573f2": {
+    "message": "power",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "actions_326b42": {
+    "message": "actions",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "buttons_for_the_ones_this_4fa3f1": {
+    "message": "<0/>、<1/>、<2/>、<3/>、<4/> のうち、このコンピューターで使えるもののボタン。電源メニューと同じく、セッションを終える前にもう一度クリックを求め、実行するのはシェルです。プラグインに尋ねることはありません",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_node_of_a_kind_62a27f": {
+    "message": "シェルの知らない種類のノードは省かれるので、新しいプラグインでも表示されます。ポップアップでの操作は、ノードの <1/> と <2/> を付けた <0/> イベントとしてプラグインに伝わります：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "action_34eb4c": {
+    "message": "action",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "app_7d1043": {
+    "message": "app",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_was_opened_the_9b1b8e": {
+    "message": "アプリが開かれた（シェルがすでに起動済み）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_row_s_none_for_ec2ed3": {
+    "message": "：行の <0/>（セクションのボタンにはなし）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_button_or_row_was_3ce71b": {
+    "message": "ボタンか行が選ばれた",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choose_9477fd": {
+    "message": "choose",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "value_f32b67": {
+    "message": "value",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "another_option_of_a_551d36": {
+    "message": "次の別の選択肢：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "move_379d6c": {
+    "message": "move",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_new_place_from_0_a8ce99": {
+    "message": "、<0/>（新しい位置、0 から）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_was_dragged_in_9f6164": {
+    "message": "<0/> ノードの中でアプリがドラッグされた",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_entry_s_1033e0": {
+    "message": "（項目の <0/>）、",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_of_the_node_s_9d829f": {
+    "message": "ノードの <0/> 項目のひとつ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "esc_with_set_d6d8d6": {
+    "message": "<0/> を設定したときの Esc",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_typed_in_the_f3b0f4": {
+    "message": "検索に入力した内容はシェルの中にとどまります。プラグインに伝わるのは選ばれたものだけで、キーは伝わりません。ポップアップを変えたいとき、プラグインは新しい <0/> で応えます。ポップアップが開くと、プラグインに <1/> が伝わります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "puts_entries_in_the_shell_a9c324": {
+    "message": "はシェル自身のメニューに項目を加えます。項目を選ぶとプラグインに <0/> が伝わり、アプリのメニューでは <1/> も付きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_s_right_click_7b7550": {
+    "message": "ランチャー、ドック、ほかのプラグインのポップアップにある、アプリの右クリックメニュー。<0/> と <1/>（デスクトップ id の一覧）で、表示する対象のアプリを選びます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_s_entries_come_873348": {
+    "message": "プラグインの項目はシェル自身の項目の後に並び、後ろにプラグインの名前 <0/> が付くので、シェルの項目と紛れることはありません。名前が付かないのはシェルに付属するプラグインだけです。ラベル（と <1/>）は 60 文字で切られます。| <2/> | パネルの App Menu 項目の Rivet メニュー。同じ <3/> の項目はサブメニューになります | | <4/> | 電源メニュー（List スタイル） |",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_list_replaces_the_one_a68222": {
+    "message": "各一覧は前の一覧を置き換えます。<0/> ですべて消せます。最大 40。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_stream_plugin_asks_the_643875": {
+    "message": "ストリーム型プラグインは、専用の 1 行でシェルに依頼します：<0/>。答えは入力に届き、<2/> と同じ <1/> が付きます：<3/>。どの呼び出しにも応答があり、実行できないときは <4/> になります。このシェルにない呼び出しには <5/>、<7/> で許されていない呼び出しには <6/>。応答待ちの呼び出しは 1 プラグインにつき最大 32 個で、それ以上は <8/> で応答されます。さらに未読の <9/> 応答も同じ数だけたまると、捨てられます。入力は読みましょう。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "call_291a0a": {
+    "message": "呼び出し",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "permission_178571": {
+    "message": "権限",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "answer_a16a4e": {
+    "message": "応答",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_app_s_and_left_9c4f6f": {
+    "message": "：各アプリの <0/>、<1/>、<2/>、<3/>、<4/>（ランチャーから除外）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_desktop_id_or_a_f5323a": {
+    "message": "（デスクトップ id）、または <0/>（ドキュメントやフォルダー。そのアプリで開きます。プログラム、スクリプト、<1/> ファイルは不可）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pins_740fda": {
+    "message": "pins",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_dock_s_pinned_apps_f47768": {
+    "message": "：ドックに固定されたアプリ（順番どおり）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pinned_to_the_dock_or_49e5b9": {
+    "message": "ドックに固定された、または外された",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "recent_7a7d1b": {
+    "message": "recent",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_the_desktop_s_history_dee575": {
+    "message": "（<0/>、<1/>、<2/>）デスクトップの履歴と、シェルから起動した <3/> から。新しい順",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_picture_s_path_or_e72702": {
+    "message": "、<0/>、<1/>（画像のパス、または空）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_and_suspend_happen_at_c4e38b": {
+    "message": "ロックとサスペンドはすぐに実行されます。ログアウト、再起動、シャットダウンは、必ず電源メニューを開いて利用者に確認します（<0/>）。プラグインが自分でセッションを終えることはありません。電源メニューに出ない場所では <1/>（チェック付き）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_the_plugin_14555f": {
+    "message": "プラグインのポップアップを開く、または閉じる",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "key_a62f22": {
+    "message": "key",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keys_5944ae": {
+    "message": "keys",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_empty_201660": {
+    "message": "：<0/>、または空",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_tapping_super_on_17f975": {
+    "message": "Softcore では、Super キーだけを押すとプラグインのポップアップが開きます（空：もう開かない）。それ以外の環境では <0/>、フォルダー名が小文字・数字・<2/>・<3/> だけでないプラグインには <1/>。ほかの誰かが設定した Super の割り当ては Softcore がそのまま残します",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_from_a_02a690": {
+    "message": "は、ターミナルやキー割り当てから同じことをします（省略時は <0/>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_that_comes_d4d313": {
+    "message": "シェルに付属する Start Menu は API 2 プラグインです。プログラムは <0/> で、その <1/> は <2/> にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_settings_plugins_get_plugins_b27544": {

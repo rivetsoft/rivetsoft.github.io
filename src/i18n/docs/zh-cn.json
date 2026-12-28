@@ -2515,6 +2515,10 @@
     "message": "列表和小控件",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "every_rivetsoft_app_is_built_48a292": {
+    "message": "Rivetsoft 的每个应用都由同样的部件构成。下面的图片由 crate 自己绘制（<0/>，来自 <1/>），所以展示的是部件现在的样子，每个部件都标了编号和绘制它的调用。<2>组件</2>单独展示每个部件，分浅色和深色。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_rivetsoft_app_window_each_67fbd9": {
     "message": "一个 Rivetsoft 应用窗口，每个共享部件都标了编号和绘制它的调用",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3187,6 +3191,10 @@
     "message": "<0>何时用：</0>每个对话框或页面只有一个主按钮；危险按钮只用于删除东西的操作。<1/> 在少数几个视图中选一个。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "glow_primary_and_danger_buttons_a59023": {
+    "message": "<0>光晕：</0>主按钮和危险按钮在指针下发光，颜色为强调色和红色（<1/>）。<2/> 给保持朴素外观的按钮加上自己的光晕：<3/> 用于 Remove 或 Forget，<4/>（绿色）用于 Allow 之类的肯定操作。普通按钮不发光。桌面在其外观文件中用 <5/> 关闭它，每个应用的 Appearance 页面和 Rivet Shell 的 Settings都可以切换。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "check_text_on_a_fill_0a7cd4": {
     "message": "<0>检查：</0><1/>、<2/>、<3/>、<4/>（填充色上的文字用 <5/>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3227,6 +3235,10 @@
     "message": "Rivetsoft 有五套图标，各司其职。<0>图标</0>按名称列出了每一个，以及绘制它的调用，浅色、深色、Modern 和 Retro 都有。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "which_icons_an_app_draws_ef1403": {
+    "message": "应用用哪套图标绘制文件只是一个选项，<0/>：Rivet 的图标集（默认，即空的 <1/>）、桌面的主题（<2/>）或按名称指定的已安装主题。没有这个设置的应用使用 <3/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "set_448ab7": {
     "message": "图标集",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3251,8 +3263,20 @@
     "message": "rivet_look::builtin_icons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "files_folders_drives_and_places_4ea372": {
+    "message": "文件、文件夹、驱动器和位置使用 Rivet 自己的彩色图标，按调色板上色：每个应用的默认选择；另有按 freedesktop 名称提供的符号图标，用于工具栏、侧边栏和偏好设置",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_each_frame_then_for_897737": {
+    "message": "并在每一帧 <0/>，然后 <1/>；符号图标用 <2/>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_desktop_s_icon_theme_986b9f": {
     "message": "桌面的图标主题",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "app_icons_names_rivet_s_eb1af5": {
+    "message": "应用图标、Rivet 图标集里没有图标的名称，以及用户选择主题时的文件（<0/> 或 <1/>），通过以下方式查找",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_look_mdi_7ce9e7": {
@@ -3371,12 +3395,32 @@
     "message": "应用的菜单只写一次：绘制成窗口内的菜单栏，或记录成树并通过 <0/> 提供出去。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_ext_protocol_7a130d": {
+    "message": "rivet-ext-protocol",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_plugin_api_as_data_8660e1": {
+    "message": "以数据形式表示的插件 API，底下只有 <0/>：版本、能力、事件、文档、以字符为单位一起完成的编辑。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_plugin_cdc627": {
+    "message": "rivet-plugin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "writing_a_plugin_in_rust_626bb0": {
+    "message": "用 Rust 编写插件：API 中程序的一侧，以及带 plugin.conf 的示例，<0/> 在 <1/> 的宿主下运行它们。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "these_hold_the_work_behind_06acfc": {
     "message": "这些 crate 负责窗口背后的活：文件、账户、同步等等。应用用上面那些 crate 把它们画出来。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "memory_hygiene_the_allocator_s_0c2a2f": {
     "message": "内存卫生：分配器设置、归还已释放的内存、按字节数限定大小的缓存、每个进程只读一次文件内容，以及进程用了多少内存。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "desktop_plumbing_xdg_folders_bookmarks_7ed5a0": {
+    "message": "桌面的底层管道：XDG 文件夹、书签、驱动器、文件类型、默认应用、启动、回收站、钥匙环里的机密，以及应用之前打开的内容。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_capture_9ea975": {
@@ -3423,6 +3467,14 @@
     "message": "在线账户：Google 和 Microsoft 的浏览器登录，一个应用登录、其他应用复用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_html_de86b5": {
+    "message": "rivet-html",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "html_made_into_formatted_text_6cf0bb": {
+    "message": "把 HTML 变成格式化文本：块、带链接的片段、表格、暂不加载的图片，并去掉跟踪器。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "installing_updating_and_removing_the_aec10e": {
     "message": "从 GitHub 发布页安装、更新和移除应用：目录、通道、发布列表、对照校验和验证的下载。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3455,12 +3507,68 @@
     "message": "给 AI 助手用的应用工具：应用把每个工具声明一次，<0/> 就是它的 <1/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_spell_35326b": {
+    "message": "rivet-spell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "spell_checking_the_system_s_712349": {
+    "message": "拼写检查：系统自带的 Hunspell 词典，在 <0/>、<1/> 以及系统的 <2/> 和 <3/> 文件夹中查找。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_i18n_876c5e": {
+    "message": "rivet-i18n",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_words_in_the_person_56de46": {
+    "message": "用户语言中的文字：每个 crate 和每个应用的 Fluent 消息放在 <0/>，用 <1/> 嵌入，用 <2/> 显示。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursor_6684cb": {
+    "message": "rivet-cursor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_pointer_s_pictures_rivetsoft_95cb7b": {
+    "message": "指针的图片：Rivetsoft 自己的光标主题，每种风格一套，以 SVG 按任意尺寸和显示缩放绘制，还有插件提供的主题。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_c8f53e": {
+    "message": "rivet-icons",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_s_dynamic_icon_theme_359c79": {
+    "message": "Rivet 的动态图标主题：已安装应用自己的图片放在相配的底块上，文件夹、位置、回收站和文件类型在这里绘制。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_meter_a46bd9": {
+    "message": "rivet-meter",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_busy_the_computer_is_eb907b": {
+    "message": "电脑有多忙：处理器和每个核心及其频率、负载、内存和交换空间、每个磁盘和网络接口的流量、文件系统的空间。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_usage_7e2cb4": {
     "message": "rivet-usage",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ai_plan_usage_how_much_aed5da": {
     "message": "AI 套餐用量：Claude、Codex、Grok、OpenRouter 和 DeepSeek 每项限额用了多少、何时重置，以及 Hermes Agent 最近一周的用量。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_search_3f4125": {
+    "message": "rivet-search",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finding_files_by_their_names_8e098e": {
+    "message": "按名称和内容查找文件：一个以辅助进程运行的索引器，使用最低的 CPU 和磁盘优先级。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_ext_5945d9": {
+    "message": "rivet-ext",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_for_the_apps_read_8b1289": {
+    "message": "应用的插件：把 <0/> 读作清单，列出插件为每个应用添加的内容，也是安装插件的来源列表。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "need_something_an_app_already_68408c": {
@@ -3487,6 +3595,10 @@
     "message": "Rivetsoft 绘制的每个图标，按名称排列，附带绘制它的调用。每套各司其职：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_icons_391_e6935d": {
+    "message": "<0>Rivet 图标</0>（391）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_icon_family_every_set_631875": {
     "message": "所有图标集都在向它迁移的图标家族：每个图标一个源文件，Modern 下是细线条加强调色的第二色调，Retro 下是更粗的线条，大面积处加网点（crates/rivet-look/icons）",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3497,6 +3609,14 @@
   },
   "controls_toolbar_buttons_player_controls_66c8e6": {
     "message": "控件：工具栏按钮、播放控制、关闭、查找、缩放。有对应 Rivet 图标的符号用它来画；其余的是绘制的形状，Retro 下粗五分之一",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "symbolic_icons_106_5c7bbf": {
+    "message": "<0>符号图标</0>（106）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_s_own_icons_for_dd928c": {
+    "message": "Rivet 自己的图标，用于应用的工具栏、侧边栏和偏好设置，按 freedesktop 图标名称提供，随文字颜色着色",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "color_icons_30_fc76fe": {
@@ -3541,6 +3661,10 @@
   },
   "shown_of_n_icons_780db7": {
     "message": "{n} 个图标中的 {shown} 个",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "593_icons_0810b4": {
+    "message": "593 个图标",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_cf6acc": {
@@ -3739,6 +3863,10 @@
     "message": "Cargo 会在仓库里按名称找到每个 crate。crates.io 以后再说；这里用不着。<0/> 的样式来自 Cargo 拉取的 rivet-look 检出中的 <1/> 文件。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "what_works_outside_the_repository_e76408": {
+    "message": "目前在仓库之外可用的：<0/>、<1/>（元数据）、<2/>、<3/>、<4/> 和 <5/>。其余命令会提示暂时需要 Rivetsoft 的工作区，直到它们的脚本改用 Rust、crate 有了标签为止。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "previous_the_rivet_command_a9045e": {
     "message": "上一页 <0/> <1>rivet 命令</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3785,6 +3913,10 @@
   },
   "what_comes_next_fd7ff4": {
     "message": "接下来的计划",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_rivet_cli_is_the_25ca8f": {
+    "message": "（apps/rivet-cli）是 Rivetsoft 应用的命令：新建应用、运行、对照共享 crate 检查、绘制图片、打包并发布。它作用于一个 <0>Rivet 应用项目</0>，即带有 <1/> 表的 Cargo 包，也作用于由这些项目组成、顶层有 <3/> 的<2>工作区</2>。本仓库就是这个工作区，这也是主要情况：Rivetsoft Apps 是一个大型单体仓库。只包含一个自己应用的仓库，比如外部开发者的，属于特殊情况。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "was_the_entry_point_before_50bc0a": {
@@ -3879,12 +4011,44 @@
     "message": "这台电脑有什么、缺什么：工具（Rust、git、squashfs-tools、Zig、gh）和每个应用的系统库（PDFium、mpv、合成器的库），附带适用于这个发行版的安装命令。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_catalog_check_publish_dir_135ef4": {
+    "message": "rivet catalog [--check | --publish DIR]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_catalog_of_apps_rivet_4f6758": {
+    "message": "Rivet Manager 和 rivetctl 获取的应用目录（<0>catalog.md</0>），由每个应用的元数据和 <1/> 生成：写出内置副本 <2/>、检查它（<3/>），或写出带时间和提交标记的发布目录，并把应用图标写入 <4/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_manifest_app_sh_c25735": {
     "message": "rivet manifest [APP] [--sh]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_knows_about_the_60962a": {
     "message": "rivet 对各应用的了解；<0/> 把某个应用的信息输出为发布脚本用的变量。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_plugin_pack_dir_download_b12a6e": {
+    "message": "rivet plugin pack [DIR] [--download URL] [--min-version VERSION]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_s_folder_or_c6df71": {
+    "message": "把插件的文件夹（<0/>，或当前这个）打包为当前文件夹中的 <1/>，其中包含文件夹 <2/>，旁边的 <3/> 中放它的 SHA-256（docs/extensions.md，Packages）：id 是文件夹的名称，若 <5/> 中有 <4/>，必须与之相同；版本是 <6/>。需要 <7/>（Rivet Shell 的）、<8/>（应用的），或者一个模板、格式化器或光标主题。和 shell 一样，拒绝指向文件夹之外的链接以及任何不是文件、文件夹或链接的东西，并排除 <9/>。打印归档的 SHA-256，以及要放在 rivetsoft/plugins 中条目的 <10/> 顶部的发布版本（apps/rivet-shell/PLUGINS.md）。不需要工作区。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_copy_sync_app_e5f7dd": {
+    "message": "rivet copy sync [APP…]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "write_every_summary_readme_lead_1fc0a5": {
+    "message": "根据应用的文案块写出每段摘要、README 开头和商店条目，以及网站的导出（<0>copy.md</0>）。<1/> 和 <2/> 会读取它们。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_check_copy_app_2cd188": {
+    "message": "rivet check-copy [APP…]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fail_when_one_of_those_d52393": {
+    "message": "当其中任何一项偏离其文案块，或文字违反 <0/> 的 <1/> 中的规则时失败。<2/> 也会运行它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_command_05f54a": {
@@ -8687,6 +8851,10 @@
     "message": "日历事件",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_the_overview_545ef3": {
+    "message": "在概览中",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "settings_of_its_own_6fcdc1": {
     "message": "插件自己的设置",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8697,6 +8865,22 @@
   },
   "what_a_plugin_is_told_fce5a8": {
     "message": "插件会收到什么",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "api_2_popups_menu_slots_538c80": {
+    "message": "API 2：弹出窗口、菜单位置和调用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_popup_7c1709": {
+    "message": "自己的弹出窗口",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "entries_in_the_shell_s_8cd568": {
+    "message": "shell 菜单中的条目",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "calls_0a19b7": {
+    "message": "调用",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_one_cb4296": {
@@ -8733,6 +8917,10 @@
   },
   "beside_the_program_when_that_4db29f": {
     "message": "（程序旁边的，前提是那里不是你自己的插件文件夹，以及 <0/> 中的每一个）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_ones_that_come_with_14d4c0": {
+    "message": "shell 自带的：Disk Space 和 Start Menu",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "local_share_rivet_shell_included_13c378": {
@@ -8901,6 +9089,42 @@
   },
   "a_plugin_that_lists_in_ba45e5": {
     "message": "在 <1/> 里列出 <0/> 的插件，每当面板日历打开或切换到另一个月时，都会收到日历显示的是哪些日子：<2/>（<3/> 是最后一天的后一天）。它用 <4/> 回答，也就是它在这些日子里的事件：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_event_with_an_online_03502b": {
+    "message": "带在线会议的日程可以添加 <0/>，即会议的 <1/> 链接，以及 <2/>，即会议名称（<3/>）：这一行就会有一个打开链接的Join 按钮。跨越多天的日程每天出现一次。全天日程的 <4/> 为空（跨过午夜的日程在第一天之后的日子也是）。日历在每个有日程的日子下方按颜色各加一个点，并在月份下方列出所选日期的日程；点击其中一个会把 <5/> 连同它的 <6/> 告诉插件。每个列表都会替换之前的列表。<7/> 让只提供日程的插件不出现在面板上。Rivet Calendar 的插件就是这样（<8/>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_overview_the_clock_opens_bf30a7": {
+    "message": "概览（当Settings 的 Desktop中这样指定时，由时钟打开）有一个卡片仪表盘，任何已开启的插件都可以成为其中一张：Customize，然后添加。<0/> 和插件的回应中都不需要额外说明。卡片由项目已经提供的内容生成：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "card_4d4ce7": {
+    "message": "卡片",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_3f6605": {
+    "message": "来源",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "title_768e0c": {
+    "message": "标题",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_plugin_s_and_bd8460": {
+    "message": "、插件的 <0/> 以及",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_52d0b3": {
+    "message": "行",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_first_4_rows_of_832bc6": {
+    "message": "<0/> 中前 4 个带有以下内容的行：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "clicking_the_title_tells_the_69d9b2": {
+    "message": "点击标题会把 <0/> 连同 <1/> <2/> 告诉插件。点击一行会把 <3/> 连同该行的 <4/> 告诉插件；有自己 <5/> 的行则会打开项目的菜单。属于 <6/> 的插件没有卡片。插件不需要在面板上。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_asks_for_settings_4962f0": {
@@ -9081,6 +9305,310 @@
   },
   "in_the_environment_poll_plugins_e7df38": {
     "message": "在环境变量里（poll 插件、钩子），每一项都以 <0/> 加大写名称的形式出现：<1/>。每个插件还会得到 <2/>（它的 id）和 <3/>（它的文件夹）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_written_for_this_9a554d": {
+    "message": "为这个 shell 编写的插件会在它的 <0/> 中声明：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_shell_s_own_aa2c83": {
+    "message": "是 shell 自己的插件 API，独立于应用的 <0/>（同时面向两者的插件分别声明）。没有 <1/> 的插件是 API 1，按上文的方式与之通信。要求比 shell 更新的 API 的插件不会运行，Settings 的 Plugins 页会提示它需要更新的 Rivet Shell；<2/> 或 <3/> 不是数字的插件也一样。API 2 插件的 <4/> 事件带有 <5/>，即 shell 自己的。以下内容都针对流式插件；轮询式插件对调用的回应会被丢弃。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_shared_with_the_apps_32f87f": {
+    "message": "也与应用共用：各自只读其中自己的名称，跳过对方的。shell 的有 <0/>、<1/>、<2/>、<3/>、<4/>、<5/> 和 <6/>，Settings 的 Plugins 页会在开启插件前把它们显示在插件下方。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_plugin_prints_is_a71052": {
+    "message": "插件输出的内容按行读取，每行最多 1 MB（轮询式插件的整个回应也是）：超出的行会被跳过。在弹出窗口或菜单条目中，文字在 500 个字符处截断。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_in_what_it_says_409155": {
+    "message": "输出中带有 <0/> 时，点击插件的项目会在面板边缘打开一个弹出窗口，而不是它的 <1/>。内容由插件说明；shell 用每种风格绘制它，补上只有 shell 知道的信息（应用及其图标、你的名字和照片、这台电脑允许的电源操作），并自己处理搜索、键盘和读屏名称。<2/> 会再次移除它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "title_3c6de1": {
+    "message": "title",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_name_for_the_screen_2dddc1": {
+    "message": "给读屏软件的名称",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_points_280_to_900_71a6a5": {
+    "message": "以点为单位：宽 280 到 900（省略时为 560），高 200 到 1000（620）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "back_61bb8d": {
+    "message": "back",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_node_s_esc_with_bc7285": {
+    "message": "节点的 <0/>：未输入任何内容时按 Esc，会把该节点的 <1/> 告诉插件，而不是关闭",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "banner_37f93a": {
+    "message": "banner",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "words_down_the_left_side_97912d": {
+    "message": "沿左侧竖排的文字，只在 Aged Beige 中绘制",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "body_02083f": {
+    "message": "body",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_nodes_top_to_bottom_a81bf9": {
+    "message": "从上到下的节点：最多 400 个，最多嵌套两层",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "node_260f7a": {
+    "message": "节点",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "search_3559d7": {
+    "message": "search",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hint_734c3c": {
+    "message": "hint",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_search_field_the_keyboard_92b512": {
+    "message": "弹出窗口一打开，键盘输入就进入的搜索框。只要输入了内容，shell 就用匹配结果代替正文：先是按名称或类别匹配的应用，然后是弹出窗口自己的",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "section_20182f": {
+    "message": "section",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_heading_with_a_button_e044af": {
+    "message": "一个标题，末尾带一个按钮；<0/> 会在按钮标签前加一个箭头",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_802508": {
+    "message": "apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_by_desktop_id_without_d5a27e": {
+    "message": "按桌面 id 指定的应用（没有 <0/> 时：启动器显示的所有应用）。<1/> 为 <2/> 或 <3/>，<4/> 为 <5/>、<6/> 或 <7/>。有 <8/> 时，可以拖动调整顺序。<9/> 为应用的右键菜单添加条目，每个条目 <10/> 显示，或只对在 <13/> 中（<11/>）或不在其中（<12/>）的应用显示。一个都没有时显示 <14/>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_6c30d2": {
+    "message": "rows",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_in_the_form_of_08e623": {
+    "message": "形式与项目的以下内容相同的行：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choice_630af5": {
+    "message": "choice",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "up_to_six_buttons_side_f78f36": {
+    "message": "最多六个并排的按钮，其中一个被选中",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_line_of_text_715fa3": {
+    "message": "一行文字",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nodes_that_scroll_filling_the_d72acb": {
+    "message": "可滚动的节点，填满剩余空间",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "strip_1a942e": {
+    "message": "strip",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "items_7316c8": {
+    "message": "items",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_row_along_the_bottom_9808ca": {
+    "message": "底部的一排，用于 <0/> 以及",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "user_12dea9": {
+    "message": "user",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_picture_and_name_901f9b": {
+    "message": "你的照片和名字",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "power_b573f2": {
+    "message": "power",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "actions_326b42": {
+    "message": "actions",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "buttons_for_the_ones_this_4fa3f1": {
+    "message": "<0/>、<1/>、<2/>、<3/>、<4/> 中这台电脑提供的操作的按钮。和电源菜单一样，结束会话前都要求再点一次，并由 shell 执行：从不询问插件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_node_of_a_kind_62a27f": {
+    "message": "shell 不认识的节点类型会被略过，因此较新的插件仍能显示。你在弹出窗口中的操作会以 <0/> 事件告诉插件，带上节点的 <1/> 和一个 <2/>：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "action_34eb4c": {
+    "message": "action",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "app_7d1043": {
+    "message": "app",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_was_opened_the_9b1b8e": {
+    "message": "打开了一个应用（shell 已经启动它）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_row_s_none_for_ec2ed3": {
+    "message": "：一行的 <0/>（区段的按钮没有）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_button_or_row_was_3ce71b": {
+    "message": "选中了一个按钮或一行",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choose_9477fd": {
+    "message": "choose",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "value_f32b67": {
+    "message": "value",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "another_option_of_a_551d36": {
+    "message": "以下内容的另一个选项：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "move_379d6c": {
+    "message": "move",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_new_place_from_0_a8ce99": {
+    "message": "、<0/>（新的位置，从 0 开始）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_was_dragged_in_9f6164": {
+    "message": "在 <0/> 节点中拖动了一个应用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_entry_s_1033e0": {
+    "message": "（条目的 <0/>），",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_of_the_node_s_9d829f": {
+    "message": "节点的某个 <0/> 条目",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "esc_with_set_d6d8d6": {
+    "message": "设置了 <0/> 时的 Esc",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_typed_in_the_f3b0f4": {
+    "message": "搜索中输入的内容留在 shell 里：插件只会得知选了什么，永远不会得知按键。插件想让弹出窗口变化时，就回应一个新的 <0/>。弹出窗口打开时，插件会收到 <1/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "puts_entries_in_the_shell_a9c324": {
+    "message": "把条目放进 shell 自己的菜单。选择其中一个会把 <0/> 告诉插件，在应用的菜单中还带有 <1/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_s_right_click_7b7550": {
+    "message": "启动器、程序坞和其他插件弹出窗口中应用的右键菜单。<0/> 和 <1/>（桌面 id 列表）选择它针对哪些应用显示",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_s_entries_come_873348": {
+    "message": "插件的条目排在 shell 自己的条目之后，后面显示插件名称 <0/>，所以不会被当成 shell 的条目；只有 shell 自带的插件不显示名称。标签（和 <1/>）在 60 个字符处截断。| <2/> | 面板 App Menu 项目中的 Rivet 菜单；<3/> 相同的条目组成子菜单 | | <4/> | 电源菜单，List 样式 |",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_list_replaces_the_one_a68222": {
+    "message": "每个列表都会替换之前的列表；<0/> 会全部移除。最多 40 个。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_stream_plugin_asks_the_643875": {
+    "message": "流式插件用单独的一行向 shell 请求：<0/>。答复从它的输入到达，带着与 <2/> 相同的 <1/>：<3/>。每个调用都会得到答复，无法完成时为 <4/>：shell 没有的调用为 <5/>，其 <7/> 不允许的调用为 <6/>。一个插件最多有 32 个调用在等待答复；超出的调用会答复 <8/>，而当它还有同样多未读的 <9/> 答复时，就直接丢弃。记得读取你的输入。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "call_291a0a": {
+    "message": "调用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "permission_178571": {
+    "message": "权限",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "answer_a16a4e": {
+    "message": "答复",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_app_s_and_left_9c4f6f": {
+    "message": "：每个应用的 <0/>、<1/>、<2/>、<3/> 和 <4/>（不在启动器中显示）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_desktop_id_or_a_f5323a": {
+    "message": "（桌面 id），或 <0/>（文档或文件夹，在对应应用中打开；绝不能是程序、脚本或 <1/> 文件）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pins_740fda": {
+    "message": "pins",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_dock_s_pinned_apps_f47768": {
+    "message": "：程序坞中固定的应用，按顺序",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pinned_to_the_dock_or_49e5b9": {
+    "message": "固定到程序坞，或从中取消",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "recent_7a7d1b": {
+    "message": "recent",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_the_desktop_s_history_dee575": {
+    "message": "（<0/>、<1/>、<2/>）来自桌面的历史记录以及从 shell 启动的 <3/>，最新的在前",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_picture_s_path_or_e72702": {
+    "message": "、<0/>、<1/>（图片的路径，或为空）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_and_suspend_happen_at_c4e38b": {
+    "message": "锁定和挂起会立即执行。注销、重启和关机总是打开电源菜单询问用户（<0/>）：插件从不自己结束会话。电源菜单不提供时为 <1/>，附带检查",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_the_plugin_14555f": {
+    "message": "打开或关闭插件的弹出窗口",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "key_a62f22": {
+    "message": "key",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keys_5944ae": {
+    "message": "keys",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_empty_201660": {
+    "message": "：<0/>，或为空",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_tapping_super_on_17f975": {
+    "message": "在 Softcore 上，单独轻按 Super 会打开插件的弹出窗口（为空：不再打开）。在其他环境为 <0/>，文件夹名称不只由小写字母、数字、<2/> 和 <3/> 组成的插件为 <1/>。别人设置的 Super 绑定，Softcore 会保留",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_from_a_02a690": {
+    "message": "在终端或快捷键中做同样的事（省略时为 <0/>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_that_comes_d4d313": {
+    "message": "shell 自带的 Start Menu 是一个 API 2 插件：它的程序是 <0/>，它的 <1/> 在 <2/> 中。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_settings_plugins_get_plugins_b27544": {
