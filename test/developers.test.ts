@@ -38,7 +38,7 @@ describe("the Developers pages", () => {
 
 describe("developers-sync", () => {
   it("makes GitHub's heading anchors", () => {
-    assert.equal(slug("Outside Rivet's repository"), "outside-rivets-repository");
+    assert.equal(slug("Outside Rivetsoft's repository"), "outside-rivetsofts-repository");
     assert.equal(slug("The manifest: `[package.metadata.rivet]`"), "the-manifest-packagemetadatarivet");
   });
 

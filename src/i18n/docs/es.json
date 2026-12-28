@@ -2515,10 +2515,6 @@
     "message": "Listas y controles pequeños",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_s_apps_are_built_c33712": {
-    "message": "Todas las apps de Rivetsoft se construyen con las mismas partes. Las imágenes de abajo las dibujan los propios crates (<0/>, desde <1/>), así que muestran cómo se ven hoy, con cada parte numerada y la llamada que la dibuja. <2>Componentes</2> muestra cada parte por separado, en claro y oscuro.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "a_rivetsoft_app_window_each_67fbd9": {
     "message": "La ventana de una app de Rivetsoft, con cada parte compartida numerada y la llamada que la dibuja",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3227,8 +3223,8 @@
     "message": "<0>Cuándo:</0> Al final de la barra lateral, aparte (<1/>), sin encabezado.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_has_five_sets_of_8f30de": {
-    "message": "Rivet tiene cinco juegos de iconos, cada uno para su trabajo. <0>Iconos</0> los enumera todos por nombre, con la llamada que los dibuja, en claro y oscuro, Modern y Retro.",
+  "rivetsoft_has_five_sets_of_2e5a8a": {
+    "message": "Rivetsoft tiene cinco juegos de iconos, cada uno para su trabajo. <0>Iconos</0> los enumera todos por nombre, con la llamada que los dibuja, en claro y oscuro, Modern y Retro.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "set_448ab7": {
@@ -3255,20 +3251,8 @@
     "message": "rivet_look::builtin_icons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "files_folders_drives_and_places_ff86ff": {
-    "message": "Archivos, carpetas, unidades y lugares en los iconos de color propios de Rivetsoft, coloreados con la paleta; e iconos simbólicos para barras de herramientas, barras laterales y Preferencias por nombre de freedesktop",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "with_the_built_in_set_cff7c5": {
-    "message": "con el juego integrado activado (<0/>), <1/> para sus iconos simbólicos",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "the_desktop_s_icon_theme_986b9f": {
     "message": "El tema de iconos del escritorio",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "apps_and_files_in_the_91cc41": {
-    "message": "Apps y archivos con el tema que eligió la persona (Papirus, Adwaita y demás), encontrados mediante",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_look_mdi_7ce9e7": {
@@ -3395,10 +3379,6 @@
     "message": "Higiene de memoria: la preparación del asignador, devolución de la memoria liberada, cachés limitadas a un tamaño en bytes, bytes de archivo leídos una vez por proceso y cuánta memoria usa un proceso.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "desktop_plumbing_xdg_folders_bookmarks_28cdce": {
-    "message": "Fontanería del escritorio: carpetas XDG, marcadores, unidades, tipos de archivo, apps predeterminadas, lanzamiento, la papelera y secretos en el llavero.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "rivet_capture_9ea975": {
     "message": "rivet-capture",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3503,12 +3483,8 @@
     "message": "Todos los iconos de los crates de Rivetsoft por nombre, con la llamada que los dibuja, en claro y oscuro, Modern y Retro.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_icon_rivet_draws_by_c9e39b": {
-    "message": "Todos los iconos que dibuja Rivet, por nombre, con la llamada que los dibuja. Cada juego tiene su trabajo:",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_icons_386_99492a": {
-    "message": "<0>Iconos de Rivet</0> (386)",
+  "every_icon_rivetsoft_draws_by_7c723d": {
+    "message": "Todos los iconos que dibuja Rivetsoft, por nombre, con la llamada que los dibuja. Cada juego tiene su trabajo:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_icon_family_every_set_631875": {
@@ -3521,14 +3497,6 @@
   },
   "controls_toolbar_buttons_player_controls_66c8e6": {
     "message": "Controles: botones de barra de herramientas, controles de reproducción, cerrar, buscar, zoom. Un glifo con icono de Rivet se dibuja con él; el resto son formas pintadas, una quinta parte más gruesas en Retro",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "symbolic_icons_100_040380": {
-    "message": "<0>Iconos simbólicos</0> (100)",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetsoft_s_own_icons_for_5b3675": {
-    "message": "Los iconos propios de Rivetsoft para la barra de herramientas, la barra lateral y las Preferencias de una app, por nombre de icono de freedesktop, teñidos como el texto",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "color_icons_30_fc76fe": {
@@ -3573,10 +3541,6 @@
   },
   "shown_of_n_icons_780db7": {
     "message": "{shown} de {n} iconos",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "582_icons_27145a": {
-    "message": "582 iconos",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_cf6acc": {
@@ -3775,10 +3739,6 @@
     "message": "Cargo encuentra cada crate por su nombre dentro del repositorio. crates.io puede llegar después; nada de aquí lo necesita. Los estilos de <0/> salen del archivo <1/> del clon de rivet-look que Cargo descargó.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_works_outside_the_repository_25ab77": {
-    "message": "Lo que funciona fuera del repositorio hoy: <0/>, <1/> (los metadatos), <2/>, <3/> y <4/>. El resto dice que de momento necesita el workspace de Rivetsoft, hasta que sus scripts estén en Rust y los crates tengan etiquetas.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "previous_the_rivet_command_a9045e": {
     "message": "Anterior <0/> <1>El comando rivet</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3825,10 +3785,6 @@
   },
   "what_comes_next_fd7ff4": {
     "message": "Lo que viene",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "apps_rivet_cli_is_the_d4d909": {
-    "message": "(apps/rivet-cli) es el comando para las apps de Rivetsoft: crea una app, la ejecuta, la comprueba contra los crates compartidos, dibuja sus imágenes, la empaqueta y la publica. Trabaja con un <0>proyecto de app de Rivet</0>, un paquete de Cargo con una tabla <1/>, y con un <2>workspace</2> de ellos con un <3/> en la raíz. Este repositorio es el workspace, y es el caso principal: Rivet es un gran monorepo. Un repositorio con una sola app propia, la de un desarrollador externo, es el caso especial.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "was_the_entry_point_before_50bc0a": {
@@ -8779,10 +8735,6 @@
     "message": "(junto al programa, cuando esa no es tu propia carpeta de plugins, y cada una de <0/>)",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_one_that_comes_with_0a1aa4": {
-    "message": "El que viene con el shell: Disk Space",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "local_share_rivet_shell_included_13c378": {
     "message": "~/.local/share/rivet-shell/included/NAME/",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8949,10 +8901,6 @@
   },
   "a_plugin_that_lists_in_ba45e5": {
     "message": "A un plugin que incluye <0/> en <1/> se le dice qué días muestra el calendario del panel cada vez que se abre o cambia de mes: <2/> (<3/> es el día siguiente al último). Responde con <4/>, sus eventos de esos días:",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "an_event_over_several_days_b14984": {
-    "message": "Un evento de varios días viene una vez por cada día. <0/> está vacío para un día entero (y para los días siguientes al primero de uno que cruza la medianoche). El calendario pone un punto bajo cada día con eventos, uno por color, y enumera los del día elegido bajo el mes; hacer clic en uno le dice al plugin <1/> con su <2/>. Cada lista reemplaza la anterior. <3/> mantiene fuera del panel un plugin que solo da eventos. El plugin de Rivet Calendar es uno (<4/>).",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_asks_for_settings_4962f0": {

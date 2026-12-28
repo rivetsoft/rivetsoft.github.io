@@ -4,7 +4,7 @@
 // scripts/developers/: frontmatter and the site's own words, with lines that pull in the repo's
 // docs:
 //
-//   @include docs/cli.md#outside-rivets-repository   one section (or the whole file, with no #)
+//   @include docs/cli.md#outside-rivetsofts-repository   one section (or the whole file, with no #)
 //   @include docs/cli.md without=how-its-built        the same, less some sections
 //   @include? docs/components.md                     optional: with no such file, no page
 //   @crates AGENTS.md                                the crate table, shortened
@@ -38,11 +38,11 @@ const repoUrl = "https://github.com/rivetsoft/apps";
 // Repo docs that are pages here. The rest of the repository is linked on GitHub.
 const sitePages = {
   "docs/cli.md": "/docs/developers/rivet-command/",
-  "docs/cli.md#outside-rivets-repository": "/docs/developers/releasing/",
+  "docs/cli.md#outside-rivetsofts-repository": "/docs/developers/releasing/",
   "docs/components.md": "/docs/developers/components/",
   "docs/icons.md": "/docs/developers/icons/",
   "docs/new-app.md": "/docs/developers/",
-  "docs/ecosystem.md#anatomy-of-a-rivet-app-window": "/docs/developers/anatomy/",
+  "docs/ecosystem.md#anatomy-of-a-rivetsoft-app-window": "/docs/developers/anatomy/",
   "AGENTS.md": "/docs/developers/crates/",
   "apps/rivet-shell/PLUGINS.md": "/docs/shell/plugins/",
 };

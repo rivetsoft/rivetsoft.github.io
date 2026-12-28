@@ -777,7 +777,7 @@
   },
   "where_525f61": {
     "message": "Where",
-    "description": "Shown on /docs/accounts/, /docs/manager/, /docs/softcore/."
+    "description": "Shown on 4 pages."
   },
   "sign_ins_which_account_which_8dda55": {
     "message": "Sign-ins (which account, which apps)",
@@ -945,7 +945,7 @@
   },
   "keys_e5651c": {
     "message": "Keys",
-    "description": "Shown on 15 pages."
+    "description": "Shown on 16 pages."
   },
   "in_the_terminal_482716": {
     "message": "In the terminal",
@@ -2515,8 +2515,8 @@
     "message": "Lists and small controls",
     "description": "Shown on /docs/developers/anatomy/."
   },
-  "rivetsoft_s_apps_are_built_c33712": {
-    "message": "Rivetsoft’s apps are built from the same parts. The pictures below are drawn by the crates themselves (<0/>, from <1/>), so they show what the parts look like today, with each part numbered and the call that draws it. <2>Components</2> shows each part on its own, in light and dark.",
+  "every_rivetsoft_app_is_built_48a292": {
+    "message": "Every Rivetsoft app is built from the same parts. The pictures below are drawn by the crates themselves (<0/>, from <1/>), so they show what the parts look like today, with each part numbered and the call that draws it. <2>Components</2> shows each part on its own, in light and dark.",
     "description": "Shown on /docs/developers/anatomy/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_rivetsoft_app_window_each_67fbd9": {
@@ -3191,6 +3191,10 @@
     "message": "<0>When:</0> One primary button per dialog or page; danger only for what removes something. <1/> picks one of a few views.",
     "description": "Shown on /docs/developers/components/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "glow_primary_and_danger_buttons_a59023": {
+    "message": "<0>Glow:</0> primary and danger buttons glow under the pointer, in the accent and red (<1/>). <2/> gives a button that keeps its plain look a glow of its own: <3/> for Remove or Forget, <4/> (green) for a yes such as Allow. Ordinary buttons don’t glow. The desktop turns it off with <5/> in its look file, which every app’s Appearance page and Rivet Shell’s Settings switch.",
+    "description": "Shown on /docs/developers/components/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "check_text_on_a_fill_0a7cd4": {
     "message": "<0>Check:</0> <1/>, <2/>, <3/>, <4/> (text on a fill is <5/>).",
     "description": "Shown on /docs/developers/components/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
@@ -3227,8 +3231,12 @@
     "message": "<0>When:</0> Last in the sidebar, set apart (<1/>), with no heading.",
     "description": "Shown on /docs/developers/components/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_has_five_sets_of_8f30de": {
-    "message": "Rivet has five sets of icons, each for its own job. <0>Icons</0> lists every one by name, with the call that draws it, in light and dark, Modern and Retro.",
+  "rivetsoft_has_five_sets_of_2e5a8a": {
+    "message": "Rivetsoft has five sets of icons, each for its own job. <0>Icons</0> lists every one by name, with the call that draws it, in light and dark, Modern and Retro.",
+    "description": "Shown on /docs/developers/components/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "which_icons_an_app_draws_ef1403": {
+    "message": "Which icons an app draws files with is one choice, <0/>: Rivet’s set (the default, an empty <1/>), the desktop’s theme (<2/>) or an installed theme by name. An app with no setting for it uses <3/>.",
     "description": "Shown on /docs/developers/components/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "set_448ab7": {
@@ -3255,21 +3263,21 @@
     "message": "rivet_look::builtin_icons",
     "description": "Shown on /docs/developers/components/."
   },
-  "files_folders_drives_and_places_ff86ff": {
-    "message": "Files, folders, drives and places in Rivetsoft’s own color icons, colored from the palette; and symbolic icons for toolbars, sidebars and Preferences by freedesktop name",
+  "files_folders_drives_and_places_4ea372": {
+    "message": "Files, folders, drives and places in Rivet’s own color icons, colored from the palette: the default in every app; and symbolic icons for toolbars, sidebars and Preferences by freedesktop name",
     "description": "Shown on /docs/developers/components/."
   },
-  "with_the_built_in_set_cff7c5": {
-    "message": "with the built-in set on (<0/>), <1/> for its symbolic icons",
+  "and_each_frame_then_for_897737": {
+    "message": "and <0/> each frame, then <1/>; <2/> for its symbolic icons",
     "description": "Shown on /docs/developers/components/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_desktop_s_icon_theme_986b9f": {
     "message": "The desktop’s icon theme",
     "description": "Shown on /docs/developers/components/."
   },
-  "apps_and_files_in_the_91cc41": {
-    "message": "Apps and files in the theme the person chose (Papirus, Adwaita and the rest), found through",
-    "description": "Shown on /docs/developers/components/."
+  "app_icons_names_rivet_s_eb1af5": {
+    "message": "App icons, names Rivet’s set has no icon for, and files when the person picks a theme (<0/> or <1/>), found through",
+    "description": "Shown on /docs/developers/components/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_look_mdi_7ce9e7": {
     "message": "rivet_look::mdi",
@@ -3387,6 +3395,22 @@
     "message": "An app’s menus written once: drawn as its in-window menu bar, or recorded as a tree and served over <0/>.",
     "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "rivet_ext_protocol_7a130d": {
+    "message": "rivet-ext-protocol",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "the_plugin_api_as_data_8660e1": {
+    "message": "The plugin API as data, with only <0/> under it: versions, capabilities, events, documents, edits made together in characters.",
+    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_plugin_cdc627": {
+    "message": "rivet-plugin",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "writing_a_plugin_in_rust_626bb0": {
+    "message": "Writing a plugin in Rust: the program’s side of the API, and examples with their plugin.conf, which <0/> runs under <1/>’s host.",
+    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "these_hold_the_work_behind_06acfc": {
     "message": "These hold the work behind a window: files, accounts, sync and the rest. An app draws them with the crates above.",
     "description": "Shown on /docs/developers/crates/."
@@ -3395,8 +3419,8 @@
     "message": "Memory hygiene: the allocator’s setup, handing freed memory back, caches kept to a size in bytes, file bytes read once per process, and how much memory a process uses.",
     "description": "Shown on /docs/developers/crates/."
   },
-  "desktop_plumbing_xdg_folders_bookmarks_28cdce": {
-    "message": "Desktop plumbing: XDG folders, bookmarks, drives, file types, default apps, launching, the trash, secrets in the keyring.",
+  "desktop_plumbing_xdg_folders_bookmarks_7ed5a0": {
+    "message": "Desktop plumbing: XDG folders, bookmarks, drives, file types, default apps, launching, the trash, secrets in the keyring, and what an app had open.",
     "description": "Shown on /docs/developers/crates/."
   },
   "rivet_capture_9ea975": {
@@ -3443,6 +3467,14 @@
     "message": "Online accounts, shared by Calendar, Mail, Contacts and Riveting: the Google and Microsoft browser sign-in, sign-ins one app makes and the other uses.",
     "description": "Shown on /docs/developers/crates/. Not released yet: leave Mail, Contacts, Riveting out of the translation where it names a Rivet app."
   },
+  "rivet_html_de86b5": {
+    "message": "rivet-html",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "html_made_into_formatted_text_6cf0bb": {
+    "message": "HTML made into formatted text: blocks, spans with links, tables, pictures held back and trackers dropped.",
+    "description": "Shown on /docs/developers/crates/."
+  },
   "installing_updating_and_removing_the_aec10e": {
     "message": "Installing, updating and removing the apps from their GitHub releases: the catalog, channels, the releases list, downloads checked against their sums.",
     "description": "Shown on /docs/developers/crates/."
@@ -3475,6 +3507,46 @@
     "message": "App tools for AI assistants: an app declares each tool once, and <0/> is its <1/>.",
     "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "rivet_spell_35326b": {
+    "message": "rivet-spell",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "spell_checking_the_system_s_712349": {
+    "message": "Spell checking: the system’s own Hunspell dictionaries found in <0/>, <1/> and the system’s <2/> and <3/> folders.",
+    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_i18n_876c5e": {
+    "message": "rivet-i18n",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "the_words_in_the_person_56de46": {
+    "message": "The words in the person’s language: each crate’s and app’s Fluent messages in <0/>, embedded with <1/> and shown with <2/>.",
+    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_cursor_6684cb": {
+    "message": "rivet-cursor",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "the_pointer_s_pictures_rivetsoft_95cb7b": {
+    "message": "The pointer’s pictures: Rivetsoft’s own cursor themes, one per style, drawn as SVG at any size and display scale, a plugin’s theme.",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "rivet_icons_c8f53e": {
+    "message": "rivet-icons",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "rivet_s_dynamic_icon_theme_359c79": {
+    "message": "Rivet’s dynamic icon theme: installed apps’ own pictures framed on matching tiles, folders, places, the trash and file types drawn here.",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "rivet_meter_a46bd9": {
+    "message": "rivet-meter",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "how_busy_the_computer_is_eb907b": {
+    "message": "How busy the computer is: the processor and each core with its clock, the load, memory and swap, each disk’s and network interface’s traffic, file systems’ space.",
+    "description": "Shown on /docs/developers/crates/."
+  },
   "rivet_usage_7e2cb4": {
     "message": "rivet-usage",
     "description": "Shown on /docs/developers/crates/."
@@ -3482,6 +3554,22 @@
   "ai_plan_usage_how_much_aed5da": {
     "message": "AI plan usage: how much of each limit is used and when it resets, for Claude, Codex, Grok, OpenRouter and DeepSeek, and Hermes Agent’s last week.",
     "description": "Shown on /docs/developers/crates/."
+  },
+  "rivet_search_3f4125": {
+    "message": "rivet-search",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "finding_files_by_their_names_8e098e": {
+    "message": "Finding files by their names and what’s in them: an indexer that runs as a helper process at the lowest CPU and disk priority.",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "rivet_ext_5945d9": {
+    "message": "rivet-ext",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "plugins_for_the_apps_read_8b1289": {
+    "message": "Plugins for the apps: <0/> read as a manifest of what a plugin adds to each app, the list plugins are installed from.",
+    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "need_something_an_app_already_68408c": {
     "message": "Need something an app already has but no crate does? Move it into a crate first, in its own commit, and say so in the crate’s README.",
@@ -3503,12 +3591,12 @@
     "message": "Every icon in Rivetsoft's crates by name, with the call that draws it, in light and dark, Modern and Retro.",
     "description": "Shown on /docs/developers/icons/."
   },
-  "every_icon_rivet_draws_by_c9e39b": {
-    "message": "Every icon Rivet draws, by name, with the call that draws it. Each set has its own job:",
+  "every_icon_rivetsoft_draws_by_7c723d": {
+    "message": "Every icon Rivetsoft draws, by name, with the call that draws it. Each set has its own job:",
     "description": "Shown on /docs/developers/icons/."
   },
-  "rivet_icons_386_99492a": {
-    "message": "<0>Rivet icons</0> (386)",
+  "rivet_icons_391_e6935d": {
+    "message": "<0>Rivet icons</0> (391)",
     "description": "Shown on /docs/developers/icons/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_icon_family_every_set_631875": {
@@ -3523,12 +3611,12 @@
     "message": "Controls: toolbar buttons, player controls, close, find, zoom. A glyph with a Rivet icon is drawn by it; the rest are painted shapes, a fifth heavier in Retro",
     "description": "Shown on /docs/developers/icons/."
   },
-  "symbolic_icons_100_040380": {
-    "message": "<0>Symbolic icons</0> (100)",
+  "symbolic_icons_106_5c7bbf": {
+    "message": "<0>Symbolic icons</0> (106)",
     "description": "Shown on /docs/developers/icons/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivetsoft_s_own_icons_for_5b3675": {
-    "message": "Rivetsoft’s own icons for an app’s toolbar, sidebar and Preferences, by freedesktop icon name, tinted with the text",
+  "rivet_s_own_icons_for_dd928c": {
+    "message": "Rivet’s own icons for an app’s toolbar, sidebar and Preferences, by freedesktop icon name, tinted with the text",
     "description": "Shown on /docs/developers/icons/."
   },
   "color_icons_30_fc76fe": {
@@ -3575,8 +3663,8 @@
     "message": "{shown} of {n} icons",
     "description": "Shown on /docs/developers/icons/."
   },
-  "582_icons_27145a": {
-    "message": "582 icons",
+  "593_icons_0810b4": {
+    "message": "593 icons",
     "description": "Shown on /docs/developers/icons/."
   },
   "rivet_icons_cf6acc": {
@@ -3775,8 +3863,8 @@
     "message": "Cargo finds each crate by name inside the repository. crates.io can come later; nothing here needs it. Styles for <0/> come from the <1/> file in the rivet-look checkout Cargo fetched.",
     "description": "Shown on /docs/developers/releasing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "what_works_outside_the_repository_25ab77": {
-    "message": "What works outside the repository today: <0/>, <1/> (the metadata), <2/>, <3/> and <4/>. The rest say they need Rivetsoft’s workspace for now, until their scripts are in Rust and the crates have tags.",
+  "what_works_outside_the_repository_e76408": {
+    "message": "What works outside the repository today: <0/>, <1/> (the metadata), <2/>, <3/>, <4/> and <5/>. The rest say they need Rivetsoft’s workspace for now, until their scripts are in Rust and the crates have tags.",
     "description": "Shown on /docs/developers/releasing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "previous_the_rivet_command_a9045e": {
@@ -3827,8 +3915,8 @@
     "message": "What comes next",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "apps_rivet_cli_is_the_d4d909": {
-    "message": "(apps/rivet-cli) is the command for Rivetsoft’s apps: it makes a new app, runs it, checks it against the shared crates, draws its pictures, bundles it and releases it. It works on a <0>Rivet app project</0>, a Cargo package with a <1/> table, and on a <2>workspace</2> of them with a <3/> at the top. This repository is the workspace, and it’s the main case: Rivet is one big monorepo. A repository holding one app of its own, an outside developer’s, is the special case.",
+  "apps_rivet_cli_is_the_25ca8f": {
+    "message": "(apps/rivet-cli) is the command for Rivetsoft’s apps: it makes a new app, runs it, checks it against the shared crates, draws its pictures, bundles it and releases it. It works on a <0>Rivet app project</0>, a Cargo package with a <1/> table, and on a <2>workspace</2> of them with a <3/> at the top. This repository is the workspace, and it’s the main case: Rivetsoft Apps is one big monorepo. A repository holding one app of its own, an outside developer’s, is the special case.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "was_the_entry_point_before_50bc0a": {
@@ -3923,12 +4011,44 @@
     "message": "What this computer has and is missing: the tools (Rust, git, squashfs-tools, Zig, gh) and each app’s system libraries (PDFium, mpv, the compositor’s), with the install command for this distribution.",
     "description": "Shown on /docs/developers/rivet-command/."
   },
+  "rivet_catalog_check_publish_dir_135ef4": {
+    "message": "rivet catalog [--check | --publish DIR]",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "the_catalog_of_apps_rivet_4f6758": {
+    "message": "The catalog of apps Rivet Manager and rivetctl fetch (<0>catalog.md</0>), from every app’s metadata and <1/>: writes the built-in copy <2/>, checks it (<3/>), or writes the published catalog, stamped with the time and commit, and the apps’ icons into <4/>.",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "rivet_manifest_app_sh_c25735": {
     "message": "rivet manifest [APP] [--sh]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "what_rivet_knows_about_the_60962a": {
     "message": "What rivet knows about the apps; <0/> prints one app’s as the release scripts’ variables.",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_plugin_pack_dir_download_b12a6e": {
+    "message": "rivet plugin pack [DIR] [--download URL] [--min-version VERSION]",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "a_plugin_s_folder_or_c6df71": {
+    "message": "A plugin’s folder (<0/>, or this one) as <1/> in the current folder, holding the folder <2/>, with its SHA-256 in <3/> beside it (docs/extensions.md, Packages): the id is the folder’s name, and <4/> in its <5/> must be the same when it’s there; the version is <6/>. It needs <7/> (Rivet Shell’s), <8/> (the apps’) or a template, formatter or cursor theme. Refuses links that reach outside the folder and anything that isn’t a file, a folder or a link, as the shell does, and leaves out <9/>. Prints the archive’s SHA-256 and the release to put at the top of the listing’s <10/> in rivetsoft/plugins (apps/rivet-shell/PLUGINS.md). Needs no workspace.",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_copy_sync_app_e5f7dd": {
+    "message": "rivet copy sync [APP…]",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "write_every_summary_readme_lead_1fc0a5": {
+    "message": "Write every summary, README lead and listing from the apps’ copy blocks, and the site’s export (<0>copy.md</0>). <1/> and <2/> read them.",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_check_copy_app_2cd188": {
+    "message": "rivet check-copy [APP…]",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "fail_when_one_of_those_d52393": {
+    "message": "Fail when one of those drifts from its copy block, or the words break a rule in <0/>’s <1/>. <2/> runs it too.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_command_05f54a": {
@@ -8731,6 +8851,10 @@
     "message": "Calendar events",
     "description": "Shown on /docs/shell/plugins/."
   },
+  "on_the_overview_545ef3": {
+    "message": "On the overview",
+    "description": "Shown on /docs/shell/plugins/."
+  },
   "settings_of_its_own_6fcdc1": {
     "message": "Settings of its own",
     "description": "Shown on /docs/shell/plugins/."
@@ -8741,6 +8865,22 @@
   },
   "what_a_plugin_is_told_fce5a8": {
     "message": "What a plugin is told",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "api_2_popups_menu_slots_538c80": {
+    "message": "API 2: popups, menu slots and calls",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "its_own_popup_7c1709": {
+    "message": "Its own popup",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "entries_in_the_shell_s_8cd568": {
+    "message": "Entries in the shell’s menus",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "calls_0a19b7": {
+    "message": "Calls",
     "description": "Shown on /docs/shell/plugins/."
   },
   "installing_one_cb4296": {
@@ -8779,8 +8919,8 @@
     "message": "(beside the program, when that isn’t your own plugins folder, and each of <0/>)",
     "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_one_that_comes_with_0a1aa4": {
-    "message": "The one that comes with the shell: Disk Space",
+  "the_ones_that_come_with_14d4c0": {
+    "message": "The ones that come with the shell: Disk Space and the Start Menu",
     "description": "Shown on /docs/shell/plugins/."
   },
   "local_share_rivet_shell_included_13c378": {
@@ -8951,8 +9091,40 @@
     "message": "A plugin that lists <0/> in <1/> is told which days the panel’s calendar shows each time it opens or moves to another month: <2/> (<3/> is the day after the last). It answers with <4/>, its events on those days:",
     "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "an_event_over_several_days_b14984": {
-    "message": "An event over several days comes once for each day. <0/> is empty for a whole day (and for the days after the first of one that runs over midnight). The calendar puts a dot under each day with events, one for each color, and lists the chosen day’s under the month; clicking one tells the plugin <1/> with its <2/>. Each list replaces the one before. <3/> keeps a plugin that only gives events off the panel. Rivet Calendar’s plugin is one (<4/>).",
+  "an_event_with_an_online_03502b": {
+    "message": "An event with an online meeting may add <0/>, the meeting’s <1/> link, and <2/>, its name (<3/>): the row then has a Join button that opens the link. An event over several days comes once for each day. <4/> is empty for a whole day (and for the days after the first of one that runs over midnight). The calendar puts a dot under each day with events, one for each color, and lists the chosen day’s under the month; clicking one tells the plugin <5/> with its <6/>. Each list replaces the one before. <7/> keeps a plugin that only gives events off the panel. Rivet Calendar’s plugin is one (<8/>).",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_overview_the_clock_opens_bf30a7": {
+    "message": "The overview (the clock opens it when Settings, Desktop says so) has a dashboard of cards, and any plugin that’s on can be one of them: Customize, then add it. There’s nothing extra to say in <0/> or in the plugin’s answers. The card is made from what the item already says:",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "card_4d4ce7": {
+    "message": "Card",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "from_3f6605": {
+    "message": "From",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "title_768e0c": {
+    "message": "Title",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "the_plugin_s_and_bd8460": {
+    "message": ", the plugin’s <0/> and",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rows_52d0b3": {
+    "message": "Rows",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "the_first_4_rows_of_832bc6": {
+    "message": "The first 4 rows of <0/> that have a",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "clicking_the_title_tells_the_69d9b2": {
+    "message": "Clicking the title tells the plugin <0/> with <1/> <2/>. Clicking a row tells it <3/> with the row’s <4/>; a row with a <5/> of its own opens the item’s menu instead. A plugin that is <6/> has no card. The plugin doesn’t need to be on a panel.",
     "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_plugin_asks_for_settings_4962f0": {
@@ -9133,6 +9305,310 @@
   },
   "in_the_environment_poll_plugins_e7df38": {
     "message": "In the environment (poll plugins, hooks) each comes as <0/> and its name in capitals: <1/>. Every plugin also gets <2/> (its id) and <3/> (its folder).",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_plugin_written_for_this_9a554d": {
+    "message": "A plugin written for this shell says so in its <0/>:",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "is_the_shell_s_own_aa2c83": {
+    "message": "is the shell’s own plugin API, apart from <0/>, which is the apps’ (a plugin for both says each). A plugin without <1/> is API 1 and is spoken to exactly as above. One that asks for a newer API than the shell’s isn’t run, and Settings, Plugins says it needs a newer Rivet Shell; so is one whose <2/> or <3/> isn’t a number. An API 2 plugin’s <4/> event carries <5/>, the shell’s own. Everything below is for stream plugins; a poll plugin’s answers to calls are dropped.",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "is_shared_with_the_apps_32f87f": {
+    "message": "is shared with the apps too: each reads its own names in it and passes over the other’s. The shell’s are <0/>, <1/>, <2/>, <3/>, <4/>, <5/> and <6/>, and Settings, Plugins shows them under the plugin before it’s turned on.",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "what_a_plugin_prints_is_a71052": {
+    "message": "What a plugin prints is read a line at a time, and a line may be at most 1 MB (a poll plugin’s whole answer too): a longer one is skipped. In a popup or a menu entry, a text is cut at 500 characters.",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "with_in_what_it_says_409155": {
+    "message": "With <0/> in what it says, clicking the plugin’s item opens a popup at the panel’s edge instead of its <1/>. The plugin says what’s in it; the shell draws it in every style, fills in what only it knows (the apps and their icons, your name and picture, the power actions this computer allows), and does the searching, the keyboard and the screen reader’s names itself. <2/> takes it away again.",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "title_3c6de1": {
+    "message": "title",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "its_name_for_the_screen_2dddc1": {
+    "message": "Its name for the screen reader",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "in_points_280_to_900_71a6a5": {
+    "message": "In points: 280 to 900 wide (560 when left out), 200 to 1000 high (620)",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "back_61bb8d": {
+    "message": "back",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "a_node_s_esc_with_bc7285": {
+    "message": "A node’s <0/>: Esc with nothing typed tells the plugin <1/> for it instead of closing",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "banner_37f93a": {
+    "message": "banner",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "words_down_the_left_side_97912d": {
+    "message": "Words down the left side, drawn in Aged Beige only",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "body_02083f": {
+    "message": "body",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "the_nodes_top_to_bottom_a81bf9": {
+    "message": "The nodes, top to bottom: at most 400, nested two deep",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "node_260f7a": {
+    "message": "Node",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "search_3559d7": {
+    "message": "search",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "hint_734c3c": {
+    "message": "hint",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "a_search_field_the_keyboard_92b512": {
+    "message": "A search field the keyboard types into as soon as the popup opens. While something is typed, the shell shows what matches in place of the body: apps by name or category, then the popup’s own",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "section_20182f": {
+    "message": "section",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "a_heading_with_a_button_e044af": {
+    "message": "A heading, with a button at its end; <0/> puts an arrow before the button’s label",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "apps_802508": {
+    "message": "apps",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "apps_by_desktop_id_without_d5a27e": {
+    "message": "Apps by desktop id (without <0/>: every app the launcher shows). <1/> is <2/> or <3/>, <4/> is <5/>, <6/> or <7/>. With <8/>, they can be dragged into another order. <9/> adds entries to an app’s right-click menu, each shown <10/>, or only for apps that are (<11/>) or aren’t (<12/>) in <13/>. <14/> is shown when there are none",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rows_6c30d2": {
+    "message": "rows",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "rows_in_the_form_of_08e623": {
+    "message": "Rows in the form of the item’s",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "choice_630af5": {
+    "message": "choice",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "up_to_six_buttons_side_f78f36": {
+    "message": "Up to six buttons side by side, one chosen",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "a_line_of_text_715fa3": {
+    "message": "A line of text",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "nodes_that_scroll_filling_the_d72acb": {
+    "message": "Nodes that scroll, filling the room that’s left",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "strip_1a942e": {
+    "message": "strip",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "items_7316c8": {
+    "message": "items",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "a_row_along_the_bottom_9808ca": {
+    "message": "A row along the bottom, for <0/> and",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "user_12dea9": {
+    "message": "user",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "your_picture_and_name_901f9b": {
+    "message": "Your picture and name",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "power_b573f2": {
+    "message": "power",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "actions_326b42": {
+    "message": "actions",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "buttons_for_the_ones_this_4fa3f1": {
+    "message": "Buttons for <0/>, <1/>, <2/>, <3/>, <4/>, the ones this computer offers. Each asks for a second click before it ends the session, as the power menu does, and the shell does it: the plugin is never asked",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_node_of_a_kind_62a27f": {
+    "message": "A node of a kind the shell doesn’t know is left out, so a newer plugin still shows. What you do in the popup is told to the plugin as a <0/> event, with the node’s <1/> and an <2/>:",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "action_34eb4c": {
+    "message": "action",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "app_7d1043": {
+    "message": "app",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "an_app_was_opened_the_9b1b8e": {
+    "message": "An app was opened (the shell has already started it)",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "a_row_s_none_for_ec2ed3": {
+    "message": ": a row’s <0/> (none for a section’s button)",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_button_or_row_was_3ce71b": {
+    "message": "A button or row was chosen",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "choose_9477fd": {
+    "message": "choose",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "value_f32b67": {
+    "message": "value",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "another_option_of_a_551d36": {
+    "message": "Another option of a",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "move_379d6c": {
+    "message": "move",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "its_new_place_from_0_a8ce99": {
+    "message": ", <0/> (its new place, from 0)",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "an_app_was_dragged_in_9f6164": {
+    "message": "An app was dragged in a <0/> node",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_entry_s_1033e0": {
+    "message": "(the entry’s <0/>),",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "one_of_the_node_s_9d829f": {
+    "message": "One of the node’s <0/> entries",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "esc_with_set_d6d8d6": {
+    "message": "Esc, with <0/> set",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "what_s_typed_in_the_f3b0f4": {
+    "message": "What’s typed in the search stays with the shell: the plugin is told what was chosen, never the keys. The plugin answers with a new <0/> when it wants the popup to change. When the popup opens, the plugin is told <1/>.",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "puts_entries_in_the_shell_a9c324": {
+    "message": "puts entries in the shell’s own menus. Choosing one tells the plugin <0/>, with <1/> in an app’s menu.",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "an_app_s_right_click_7b7550": {
+    "message": "An app’s right-click menu in the launcher, the dock and other plugins’ popups. <0/> and <1/> (lists of desktop ids) choose the apps it shows for",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_plugin_s_entries_come_873348": {
+    "message": "A plugin’s entries come after the shell’s own and show with its name after them, <0/>, so none passes for the shell’s; only the plugins that come with the shell go without. A label (and <1/>) is cut at 60 characters. | <2/> | The Rivet menu of the panel’s App Menu item; entries with the same <3/> make a submenu | | <4/> | The power menu, in its List style |",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "each_list_replaces_the_one_a68222": {
+    "message": "Each list replaces the one before; <0/> takes them all away. At most 40.",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_stream_plugin_asks_the_643875": {
+    "message": "A stream plugin asks the shell for something with a line of its own: <0/>. The answer comes on its input, with the same <1/> as <2/>: <3/>. Every call is answered, with <4/> when it can’t be done: <5/> for a call this shell doesn’t have, <6/> for one its <7/> doesn’t allow. A plugin has at most 32 calls waiting for their answers; more are answered <8/>, and once it has as many <9/> answers unread too, dropped. Read your input.",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "call_291a0a": {
+    "message": "Call",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "permission_178571": {
+    "message": "Permission",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "answer_a16a4e": {
+    "message": "Answer",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "each_app_s_and_left_9c4f6f": {
+    "message": ": each app’s <0/>, <1/>, <2/>, <3/> and <4/> (left out of the launcher)",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_desktop_id_or_a_f5323a": {
+    "message": "(a desktop id), or <0/> (a document or folder, opened in its app; never a program, script or <1/> file)",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "pins_740fda": {
+    "message": "pins",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "the_dock_s_pinned_apps_f47768": {
+    "message": ": the dock’s pinned apps, in order",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "pinned_to_the_dock_or_49e5b9": {
+    "message": "Pinned to the dock, or taken off it",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "recent_7a7d1b": {
+    "message": "recent",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "from_the_desktop_s_history_dee575": {
+    "message": "(<0/>, <1/>, <2/>) from the desktop’s history and <3/> started from the shell, newest first",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_picture_s_path_or_e72702": {
+    "message": ", <0/>, <1/> (a picture’s path, or empty)",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "lock_and_suspend_happen_at_c4e38b": {
+    "message": "Lock and suspend happen at once. Logging out, restarting and shutting down open the power menu asking the person, always (<0/>): the plugin never ends the session itself. <1/> where the power menu doesn’t offer it, with its checks",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "opens_or_closes_the_plugin_14555f": {
+    "message": "Opens or closes the plugin’s popup",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "key_a62f22": {
+    "message": "key",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "keys_5944ae": {
+    "message": "keys",
+    "description": "Shown on /docs/shell/plugins/."
+  },
+  "or_empty_201660": {
+    "message": ": <0/>, or empty",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "on_softcore_tapping_super_on_17f975": {
+    "message": "On Softcore, tapping Super on its own opens the plugin’s popup (empty: no longer). <0/> elsewhere, <1/> for a plugin whose folder’s name isn’t small letters, digits, <2/> and <3/>. Softcore keeps a Super binding someone else set",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "does_the_same_from_a_02a690": {
+    "message": "does the same from a terminal or a key binding (<0/> when left out).",
+    "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_start_menu_that_comes_d4d313": {
+    "message": "The Start Menu that comes with the shell is an API 2 plugin: its program is <0/>, and its <1/> is in <2/>.",
     "description": "Shown on /docs/shell/plugins/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "in_settings_plugins_get_plugins_b27544": {
