@@ -208,6 +208,9 @@ function isNewer(candidate: RawRelease, current: RawRelease): boolean {
 /** Older release notes told people to keep backups; the site keeps only the early-alpha warning. */
 const oldBackupNote = /: keep backups of what you use it with\./g;
 
+/** Release notes end with a "Follow along" line that still links Mastodon; the site leaves that link out. */
+const mastodonFollow = /\[Mastodon\]\(https:\/\/mastodon\.social\/@rivetsoft\)(?: · )?/g;
+
 function toAppRelease(slug: string, release: RawRelease): AppRelease {
   const tag = release.tag_name ?? "";
   const publishedAt = release.published_at ?? "";
@@ -220,7 +223,7 @@ function toAppRelease(slug: string, release: RawRelease): AppRelease {
     publishedAt,
     dateLabel: formatReleaseDate(publishedAt),
     htmlUrl: release.html_url ?? "",
-    notes: (release.body ?? "").replace(/\r\n/g, "\n").replace(oldBackupNote, ".").trim(),
+    notes: (release.body ?? "").replace(/\r\n/g, "\n").replace(oldBackupNote, ".").replace(mastodonFollow, "").trim(),
     assets: toAssets(release.assets),
   };
 }

@@ -47,7 +47,7 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
       <p>How Rivetsoft, Rivet and Burrow Bubble look, sound and show up: the logo, colors, type, the two styles, Rivet the mascot, the Rivets, Burrow Bubble, Rivet Mixtape and how we write. 102 pages.</p>
       <p class="as-book-get">
         <a class="btn btn-primary" href={url("brand/")}>Read online</a>
-        <a class="btn btn-secondary" href={url("brand/rivetsoft-brand-book.pdf")} download>Download PDF<span class="as-book-size">7.4 MB</span></a>
+        <a class="btn btn-secondary" href={url("brand/rivetsoft-brand-book.pdf")} download>Download PDF<span class="as-book-size">7.2 MB</span></a>
       </p>
     </div>
   </section>
@@ -378,7 +378,7 @@ const kind = (path: string) => path.split(".").pop()!.toUpperCase();
         links.map((link) => (
           <li>
             <strong>{link.name}</strong>
-            <a href={link.url.startsWith("/") ? url(link.url.slice(1)) : link.url} rel={link.name === "Mastodon" || link.name === "Bluesky" ? "me" : undefined}>{link.label}</a>
+            <a href={link.url.startsWith("/") ? url(link.url.slice(1)) : link.url} rel={link.name === "Bluesky" ? "me" : undefined}>{link.label}</a>
           </li>
         ))
       }

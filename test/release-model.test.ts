@@ -220,6 +220,14 @@ describe("markdown", () => {
   });
 });
 
+describe("follow links", () => {
+  it("leaves Mastodon out of a release's Follow along line", () => {
+    const body = "Notes.\n\nFollow along: [Mastodon](https://mastodon.social/@rivetsoft) · [Bluesky](https://bsky.app/profile/rivetsoft.org)";
+    const [item] = listReleases([release({ tag_name: "rivet-notes-v1.0.0", body })], tagApps);
+    assert.equal(item?.notes, "Notes.\n\nFollow along: [Bluesky](https://bsky.app/profile/rivetsoft.org)");
+  });
+});
+
 describe("saved releases", () => {
   it("keeps each app's downloads at its tag, in the release contract's names", () => {
     const raw = JSON.parse(readFileSync(new URL("../src/data/releases.fallback.json", import.meta.url), "utf8")) as RawRelease[];
