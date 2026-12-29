@@ -61,7 +61,12 @@ for (const width of [1440, 390]) {
     await page.waitForLoadState("networkidle");
     await page.evaluate(async () => {
       document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-in", "in", "visible"));
-      document.querySelectorAll("img").forEach((img) => (img.loading = "eager"));
+      // A picture left to decode on its own time (decoding="async", as astro:assets writes) can be
+      // missing from the screenshot even once it has loaded, so decode in step with the paint.
+      document.querySelectorAll("img").forEach((img) => {
+        img.loading = "eager";
+        img.decoding = "sync";
+      });
       // decode() gives up on a picture whose download hasn't started (one in a row that scrolls
       // sideways, still lazy when the page scrolled past it), so wait for it to load first.
       const loaded = (img) => img.complete || new Promise((done) => { img.addEventListener("load", done, { once: true }); img.addEventListener("error", done, { once: true }); setTimeout(done, 5000); });
