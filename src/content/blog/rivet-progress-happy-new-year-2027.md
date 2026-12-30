@@ -1,6 +1,6 @@
 ---
-title: "Happy new year from Rivetsoft: a desktop that stands on its own"
-description: "Week of December 28: 15 releases, screen recording, and a desktop that leans on no other, with apps that still get along with yours."
+title: "Happy new year from Rivetsoft: a desktop learning to stand on its own"
+description: "Week of December 28: 15 apps updated, screen recording, and work toward a desktop that leans on no other, with apps that still get along with yours."
 date: 2026-12-31
 author: ulinaaron
 category: progress
@@ -32,7 +32,7 @@ Standing on our own doesn't mean moving out. Rivetsoft's everyday apps, from Riv
 
 ## Fresh out of the box
 
-On December 25 we shipped 15 releases in one round, among them Rivet Shell 0.14.0, Softcore 0.10.0, Rivet Files 0.16.0, Rivet Manager 0.11.0 and rivetctl 0.9.0. The [releases page](/releases/) has every one.
+On December 25 we shipped new versions of 15 apps in one round, among them Rivet Shell 0.14.0, Softcore 0.10.0, Rivet Files 0.16.0, Rivet Manager 0.11.0 and rivetctl 0.9.0. The [releases page](/releases/) has every one.
 
 Rivet Snip 0.6.0 now records the screen: the whole screen, one window or a region you drag, with the microphone, the computer's sound or both, as MP4 or WebM. Once it's saved, trim the start and end, including the part where you went looking for the right window.
 
@@ -42,7 +42,7 @@ Rivet Snip 0.6.0 now records the screen: the whole screen, one window or a regio
 
 Merged, and on its way:
 
-- In Rivet Shell's Settings, the Modern style shows each page's symbol in white on a small tile in your accent's colors, and Glass puts it in a see-through bubble. Desktop, Printers and Accessibility now draw their icons with the same line as the rest.
+- In Rivet Shell's Settings, the Modern style shows each page's symbol in white on a small tile in your accent's colors, and Glass puts it in a see-through circle. Desktop, Printers and Accessibility now draw their icons with the same line as the rest.
 - Settings' Plugins page is calmer: each plugin's own settings fold away until you open them.
 - Get Plugins shows each plugin's cover, and keeps it for a week so it still shows offline.
 - Rivet Notes' journal blocks are out of alpha. They're still off until you turn them on.
