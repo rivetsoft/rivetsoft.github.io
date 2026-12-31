@@ -24,7 +24,7 @@ const description = "What this website records when you visit: a visit counter w
     <p>
       This page is about this website. The apps are a different story, and a shorter one: they send us nothing. <a href={url("docs/privacy/")}>Privacy in the apps</a> has the details, and Burrow Bubble has <a href={url("burrow-bubble/privacy/")}>its own page</a>.
     </p>
-    <p>Last changed: <time datetime="2026-12-11">December 11, 2026</time>.</p>
+    <p>Last changed: <time datetime="2026-12-31">December 31, 2026</time>.</p>
 
     <h2>The short version</h2>
     <ul>
@@ -39,9 +39,12 @@ const description = "What this website records when you visit: a visit counter w
     <p>
       We count visits with <a href="https://umami.is/">Umami</a>, an open source counter, on a server we run ourselves. It's there so we know which pages get read and whether anyone found the download button.
     </p>
-    <p>When you open a page, your browser sends the counter:</p>
+    <p>
+      We'd rather count people, so robots don't get a tally. A page counts once it's been on your screen for a couple of seconds, or sooner if you move the mouse, scroll, type or touch it. Browsers run by software and crawlers that say who they are don't count at all. Your browser works that out by itself.
+    </p>
+    <p>When a page counts, your browser sends the counter:</p>
     <ul>
-      <li>the page's address and title, including anything after a <code>?</code>, such as the filters you pick on the Releases page</li>
+      <li>the page's address and title, including anything after a <code>?</code>, such as the filters in a link to the Releases page</li>
       <li>the page you came from, if your browser says</li>
       <li>your screen's size and your browser's language</li>
     </ul>
@@ -49,7 +52,7 @@ const description = "What this website records when you visit: a visit counter w
       Like any web server, ours also sees your IP address and what browser you use while it answers. Umami uses those to work out a country, a browser, an operating system and a kind of device, and to tell one visit from another for a while. It doesn't keep the IP address.
     </p>
     <p>It sets no cookies and stores nothing in your browser. We can't tell who you are, and we haven't tried.</p>
-    <p><strong>To opt out,</strong> turn on Do Not Track in your browser and the counter stays quiet. Blocking it in an ad blocker works too.</p>
+    <p><strong>To opt out,</strong> turn on Do Not Track or Global Privacy Control in your browser and the counter stays quiet. Blocking it in an ad blocker works too.</p>
 
     <h2>The host</h2>
     <p>
