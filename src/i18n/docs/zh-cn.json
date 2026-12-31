@@ -5335,8 +5335,8 @@
     "message": "在 Arch 上，也可以用 pacman 从 Rivetsoft 签名的软件仓库安装：见<0>开始使用</0>下的 Arch 标签页。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_b1e848": {
-    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore；Rivet Greeter 从压缩包安装，在 Arch 上也可以用 <2/> 软件包安装。",
+  "softcore_and_rivet_greeter_install_eb517f": {
+    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore，并把 Rivetsoft 加到登录界面；Rivet Greeter 从压缩包安装，在 Arch 上也可以用 <2/> 软件包安装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_set_up_a_whole_1e04a6": {
@@ -5359,8 +5359,8 @@
     "message": "从发布页面的 <1>{1} {0}</1> 下载 <0/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "in_rivet_manager_install_the_39cced": {
-    "message": "在 Rivet Manager 里安装应用。它们会装到 <0/>，并出现在你的启动器里。它不会要密码，只有把 Softcore 加到登录界面时例外。",
+  "in_rivet_manager_install_the_baabeb": {
+    "message": "在 Rivet Manager 里安装应用。它们会装到 <0/>，并出现在你的启动器里。它不会要密码，只有在安装 Softcore 时把 Rivetsoft 加到登录界面例外。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "trust_the_signing_key_a3ecd8": {
@@ -5679,6 +5679,10 @@
     "message": "一个用你上次选的壁纸和配色的登录界面，以 Rivet Shell 的锁屏为脸面，以及如何配合 greetd 设置它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "from_rivet_shell_s_settings_c08c13": {
+    "message": "从 Rivet Shell 的设置里操作",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "your_wallpaper_without_rivet_shell_67e53b": {
     "message": "没有 Rivet Shell 也能用上你的壁纸",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5715,8 +5719,8 @@
     "message": "<0>没有 Rivet Shell 也能用。</0>你的壁纸和外观一变，Rivet Shell 就会给登录界面留一份。在其他任何桌面上，<1/> 也能做同样的事。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "signs_in_through_greetd_which_fffec6": {
-    "message": "<0>通过 greetd 登录</0>，它会启动你选的桌面，没选就启动上次用的，再没有就启动第一个已安装的 Wayland 会话。",
+  "signs_in_through_greetd_which_9ecdad": {
+    "message": "<0>通过 greetd 登录</0>，它会启动你选的桌面，没选就启动上次用的，再没有就启动 Rivetsoft 桌面，然后是 Softcore，最后是第一个已安装的 Wayland 会话。如果你在安装 Rivetsoft 之前登录的是 Softcore，它会提示一次 Rivetsoft。之后再选 Softcore，就会一直保持。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_wrong_password_the_field_e9f712": {
@@ -5741,6 +5745,18 @@
   },
   "with_sway_put_in_a_0a9194": {
     "message": "用 Sway 的话，把 <0/> 写进一个文件，然后用 <1/>。接着换一下壁纸（或运行 <2/>），让你的壁纸出现在那里，再重启 greetd。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_rivet_greeter_installed_rivet_94763e": {
+    "message": "装了 Rivet Greeter 之后，Rivet Shell 的设置里会有一个“登录界面”页面。在那里可以设置 Rivet Greeter、让 greetd 显示它、让它跟随你的壁纸和颜色、选择它默认给你的桌面、设置自动登录，以及决定列出哪些人。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_to_greetd_s_settings_1fca6d": {
+    "message": "对 greetd 设置的改动会以 root 身份通过 <0/> 完成，所以会要你的密码。你也可以自己运行同样的命令：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_desktop_given_to_is_365d60": {
+    "message": "传给 <0/> 的桌面，是 <2/> 里某个会话文件的 <1/> 行，按原样填写。写入之前，新文件会按 greetd 的读取方式检查，原来的文件会保留为 <3/>（如果 greetd 读的是另一个文件，则为 <4/>）。这些操作都不会改变电脑启动哪个登录管理器。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "takes_your_desktop_s_colors_db6f70": {
@@ -6367,8 +6383,8 @@
     "message": "每个 Rivetsoft 应用都有一张卡片：装了什么版本、出了什么版本，以及 Install、Update、Open 或 Remove。卡片分为 Desktop、Installed、Get more apps 和 Coming soon 几组，下面是 Utilities（Rivet Icons、Rivet Cursors 和 Rivet Fetch）。Desktop 组把 Rivet Shell 和 Softcore 放在最上面。卡片上的标记按发布显示 Stable 或 Alpha。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_puts_the_program_in_8015c7": {
-    "message": "<0>Install</0> 把程序放进 <1/>，把应用放进你的启动器。它不会要密码，只有把 Softcore 加到登录界面时例外。",
+  "install_puts_the_program_in_c73696": {
+    "message": "<0>Install</0> 把程序放进 <1/>，把应用放进你的启动器。它不会要密码，只有安装 Softcore 时把 Rivetsoft 加到登录界面例外。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "update_all_installs_every_update_9a5252": {
@@ -6595,6 +6611,10 @@
     "message": "登录界面 <0>Rivet Greeter</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_lockbox_the_keyring_that_9e9ef0": {
+    "message": "<0>Rivet Lockbox</0>，保存应用所存密码的密钥环。目前是早期 alpha。Live 会话登录时不用密码，所以当应用第一次需要时，Rivet Lockbox 会向你要一个密码。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_files_rivet_edit_rivet_2a2fea": {
     "message": "<0>Rivet Files、Rivet Edit、Rivet Terminal、Rivet Notes、Rivet FTP、Rivet Snip、Rivet Vice、Rivet Calendar、Rivet Color、Rivet Long Shot、Rivet Reader、Rivet Cinema 和 Rivet Fetch</0>，外加 rivetctl 和 <1/> 命令。它们也是打开你文件的默认应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -6719,12 +6739,16 @@
     "message": "<0>CachyOS，和 CachyOS 自己装出来的一样。</0>它的软件仓库、镜像和密钥、内核，还有名字：系统自称 CachyOS，而不是 Rivet Mixtape。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivetsoft_desktop_the_package_7e2836": {
-    "message": "<0>Rivetsoft 桌面。</0><1/> 软件包会带来 Softcore、Rivet Shell、Rivet Greeter 以及 Live 会话里的所有应用，还有 <2/>，也就是 Rivetsoft 软件包的签名密钥。Rivetsoft 的 <3/> 软件仓库会加到 pacman 里，所以 Rivetsoft 应用会和其他东西一起更新（<4>保持更新</4>）。",
+  "the_rivetsoft_desktop_the_package_34113f": {
+    "message": "<0>Rivetsoft 桌面。</0><1/> 软件包会带来 Softcore、Rivet Shell、Rivet Greeter、Rivet Lockbox 以及 Live 会话里的应用，还有 <2/>，也就是 Rivetsoft 软件包的签名密钥。Rivetsoft 的 <3/> 软件仓库会加到 pacman 里，所以 Rivetsoft 应用会和其他东西一起更新（<4>保持更新</4>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_as_the_login_08d710": {
     "message": "<0>Rivet Greeter 作为登录界面</0>，通过 greetd 让你登录到 Softcore 和 Rivet Shell。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_as_the_keyring_aa6718": {
+    "message": "<0>以 Rivet Lockbox 作为密钥环</0>，目前是早期 alpha。用你的登录密码即可解锁。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_live_session_s_look_ec4413": {
@@ -8199,8 +8223,8 @@
     "message": "Rivet Terminal 中 rivetctl 的 Rivetsoft 应用列表，有两个更新",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_runs_on_the_same_a15c2b": {
-    "message": "它和 Rivet Manager 用的是同一个引擎：同样的发布、通道、固定版本和 <0/> 里的安装，以及同一把锁，所以两者永远不会打架，也永远不会同时处理同一个应用。它安装的所有东西都只给你一个人用，不需要密码，只有把 Softcore 加到登录界面时例外。",
+  "it_runs_on_the_same_58bb65": {
+    "message": "它和 Rivet Manager 用的是同一个引擎：同样的发布、通道、固定版本和 <0/> 里的安装，以及同一把锁，所以两者永远不会打架，也永远不会同时处理同一个应用。它安装的所有东西都只给你一个人用，不需要密码，只有把 Rivetsoft 加到登录界面时例外。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_installs_it_find_6859c1": {
@@ -9947,8 +9971,8 @@
     "message": "自带面板也行：Rivet Shell 不是必需的，<0>其他 Wayland 工具</0>列出了在 Softcore 上检查过的面板、启动器、锁屏和其他工具，以及它们的表现。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_softcore_and_ac4379": {
-    "message": "<0>Rivet Manager</0> 会安装 Softcore 并把它加到登录界面，只问一次你的密码。也可以直接下载：每个发布都有一个 x86_64 的便携版。它的 <1/> 会问你的密码，为这台电脑上的所有人安装 Softcore，并把它加进登录界面的会话列表。注销后在那里选 Softcore 就行。目前的发布都是预发布版。",
+  "rivet_manager_installs_softcore_as_5fae35": {
+    "message": "<0>Rivet Manager</0> 会把 Softcore 作为 Rivetsoft 桌面的一部分安装，并把 Rivetsoft 加到登录界面，只问一次你的密码。如果想单独使用 Softcore，请直接下载：每个发布都有一个 x86_64 的便携版。它的 <1/> 会问你的密码，为这台电脑上的所有人安装 Softcore，并把它加进登录界面的会话列表。注销后在那里选 Softcore 就行。目前的发布都是预发布版。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "takes_it_all_away_again_7278ba": {
@@ -9975,8 +9999,8 @@
     "message": "从 <0>rivetsoft/apps</0> 构建它，它在里面的 <1/>。需要 Rust 1.88 或更新、clang（libclang，用于 PipeWire 绑定），以及常见的合成器库和它们的头文件：libseat、libinput、libudev、libgbm、libdrm、libxkbcommon、EGL、Wayland、PipeWire 和 libdisplay-info。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "builds_it_too_installs_it_f14b1c": {
-    "message": "也会构建它，替你安装到 <0/>，并加到登录界面。Softcore 使用同一个检出目录里的共享 Rivetsoft crate（<1/>、<2/>、<3/>）。",
+  "builds_it_too_installs_it_cc65af": {
+    "message": "也会构建它，替你安装到 <0/>，并把 Rivetsoft 加到登录界面。Softcore 使用同一个检出目录里的共享 Rivetsoft crate（<1/>、<2/>、<3/>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "with_no_gpu_in_a_24198d": {
@@ -9987,8 +10011,8 @@
     "message": "和 <0/> 可以手动选择后端。<1/> 还会运行 Softcore 的 portal 服务（屏幕共享、截图、深色或浅色，以及<2>更多</2>），当 Softcore 拥有自己的显示器时它总是开着的。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_prints_and_in_its_93c540": {
-    "message": "Softcore 会在最开始几行打印 <0/> 和 <1/>，并为它启动的所有程序设置这两个变量。它会把自己加到所启动程序的 <2/> 里，所以无论 Softcore 是从哪里启动的，都能找到 <3/>。在 X11 程序可以打开时，它还会把 <4/> 和 <5/> 设为 <6/>、<7/>、<8/>（也会打印在最开始几行），并且在 Rivet Shell 维护<10>给 Qt 应用的配色方案</10>时设置 <9/>。",
+  "softcore_prints_and_in_its_506b17": {
+    "message": "Softcore 会在最开始几行打印 <0/> 和 <1/>，并为它启动的所有程序设置这两个变量。它会把自己加到所启动程序的 <2/> 里，所以无论 Softcore 是从哪里启动的，都能找到 <3/>。在 X11 程序可以打开时，它还会把 <4/> 和 <5/> 设为 <6/>、<7/>、<8/>（也会打印在最开始几行），并且在 Rivet Shell 维护<10>给 Qt 应用的配色方案</10>时设置 <9/>。在 Rivetsoft 会话中，<11/> 是 <12/>，<13/> 是 <14/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_a_window_mod_is_8cdf15": {
@@ -9999,8 +10023,8 @@
     "message": "想在正在运行的 Softcore 里试一个新构建，就从那里的终端启动它，然后在它的窗口上按 <0/>。这样里面那个会收到所有按键，包括外面那个的快捷键，它的边框也会变成相反的颜色。再按同样的键就把按键还回去。在里面那个的设置（<2/>）里加上 <1/>，它就会响应它在自己显示器上才会有的按键。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "puts_these_files_in_place_cbca17": {
-    "message": "会通过 <0/> 把这些文件放到位。有了它们，Softcore 就成了登录管理器可以启动的会话，应用也能用上它的屏幕共享。",
+  "puts_these_files_in_place_cab5ef": {
+    "message": "会通过 <0/> 把这些文件放到位。有了它们，登录管理器就能单独启动 Softcore，应用也能用上它的屏幕共享。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_program_b21468": {
@@ -10037,6 +10061,10 @@
   },
   "the_portal_s_files_0be302": {
     "message": "portal 的文件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_and_rivetctl_list_cb87c8": {
+    "message": "Rivet Manager 和 rivetctl 列出的则是 Rivetsoft。它们的条目 <0/> 会启动 <1/>，运行的是同一个 Softcore。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "without_writes_the_session_target_2ed878": {
@@ -11263,8 +11291,8 @@
     "message": "直接截取屏幕的程序（<0/>，以及在 shell 里截图）也可以通过 ext-image-copy-capture 正常工作。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_apps_to_reach_the_395c01": {
-    "message": "要让应用能用上 portal，需要安装 <0/>、<1/> 和 <2/>：xdg-desktop-portal 会等待图形会话，而那个 target 正是用来启动图形会话的。安装位置见 <3>Softcore</3>。在它自己的显示器上，Softcore 会自己运行 <4/>；在窗口中运行时，由 <5/> 来运行。",
+  "for_apps_to_reach_the_c44c4f": {
+    "message": "要让应用能用上 portal，需要安装 <0/>、<1/> 和 <2/>：xdg-desktop-portal 会等待图形会话，而那个 target 正是用来启动图形会话的。安装位置见 <3>Softcore</3>。Rivet Shell 和 Rivet Files 自带各自的 portal 文件。在它自己的显示器上，Softcore 会自己运行 <4/>；在窗口中运行时，由 <5/> 来运行。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "frames_are_copied_through_memory_daacde": {
@@ -11331,12 +11359,8 @@
     "message": "用它自己的选择器，画在所有东西之上。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_then_gtk_f91f3d": {
-    "message": "Softcore，其次是 GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "dark_or_light_the_accent_ff2a80": {
-    "message": "深色或浅色、强调色和对比度由 Rivet 决定；GTK 排在后面，负责字体和 GNOME 自己的设置项。",
+  "apps_go_dark_or_light_f5ba33": {
+    "message": "应用会切换深色或浅色，并采用桌面的强调色、字体、光标和时钟格式。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "inhibit_28b9e1": {
@@ -11371,52 +11395,44 @@
     "message": "FileChooser",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_then_gtk_e03e1c": {
-    "message": "Rivet Files，其次是 GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "files_is_the_open_and_b87e8a": {
-    "message": "装了 Files 时，由它来当打开和保存窗口。",
+  "rivet_files_is_the_open_0720f5": {
+    "message": "Rivet Files 就是打开和保存窗口。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "appchooser_66c1bd": {
     "message": "AppChooser",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "gtk_86aa80": {
-    "message": "GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetsoft_has_no_open_with_6d69f3": {
-    "message": "Rivetsoft 还没有自己的“打开方式”窗口。",
+  "rivet_shell_s_list_of_7bdf63": {
+    "message": "Rivet Shell 列出能打开该文件的应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "notification_c18f8f": {
     "message": "Notification",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_passes_notifications_on_to_90686e": {
-    "message": "它把通知转交给桌面的通知服务，也就是 Rivet Shell 的。",
+  "shown_as_rivet_shell_s_6a4699": {
+    "message": "以 Rivet Shell 自己的通知显示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "access_account_email_print_dynamiclauncher_dd2c12": {
     "message": "Access、Account、Email、Print、DynamicLauncher",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "dialogs_rivetsoft_has_no_window_aede5d": {
-    "message": "Rivetsoft 还没有自己窗口的那些对话框。Access 就是其他 portal 会问的“允许这个应用……吗？”。",
+  "rivet_shell_s_own_windows_e8270f": {
+    "message": "Rivet Shell 自己的窗口。Access 是“允许这个应用……吗？”这个询问，其他 portal 通过它来提问。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "secret_f4e7a8": {
     "message": "Secret",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "gnome_keyring_else_oo7_a6507d": {
-    "message": "GNOME Keyring，没有的话用 oo7",
+  "rivet_lockbox_else_gnome_keyring_e30cee": {
+    "message": "Rivet Lockbox，没有的话用 GNOME Keyring，再没有用 oo7",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_keyring_the_system_has_de287d": {
-    "message": "系统自带的密钥环；Rivetsoft 应用也把它们的机密存在同一个密钥环里。",
+  "rivet_lockbox_is_rivetsoft_s_2bb2f7": {
+    "message": "Rivet Lockbox 是 Rivetsoft 自己的密钥环，目前处于早期 alpha。没有安装它时，由 GNOME Keyring 或 oo7 应答。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "background_64dd60": {

@@ -5335,8 +5335,8 @@
     "message": "No Arch, o pacman também pode instalá-los pelo repositório assinado da Rivetsoft: a aba Arch em <0>Primeiros passos</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_b1e848": {
-    "message": "Softcore e Rivet Greeter são instalados para todos do computador a partir do arquivo deles, já que a tela de login os inicia: veja <0>Softcore</0> e <1>Rivet Greeter</1>. O Rivet Manager também instala o Softcore; o Rivet Greeter vem no arquivo dele ou, no Arch, no pacote <2/>.",
+  "softcore_and_rivet_greeter_install_eb517f": {
+    "message": "Softcore e Rivet Greeter são instalados para todos do computador a partir do arquivo deles, já que a tela de login os inicia: veja <0>Softcore</0> e <1>Rivet Greeter</1>. O Rivet Manager também instala o Softcore e adiciona o Rivetsoft à tela de login; o Rivet Greeter vem no arquivo dele ou, no Arch, no pacote <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_set_up_a_whole_1e04a6": {
@@ -5359,8 +5359,8 @@
     "message": "Baixe <0/> de <1>{1} {0}</1> na página de versões.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "in_rivet_manager_install_the_39cced": {
-    "message": "No Rivet Manager, instale os apps. Eles vão para <0/> e para o seu lançador. Ele não pede senha, a não ser para colocar o Softcore na tela de login.",
+  "in_rivet_manager_install_the_baabeb": {
+    "message": "No Rivet Manager, instale os apps. Eles vão para <0/> e para o seu lançador. Ele não pede senha, a não ser para adicionar o Rivetsoft à tela de login quando você instala o Softcore.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "trust_the_signing_key_a3ecd8": {
@@ -5679,6 +5679,10 @@
     "message": "Uma tela de login com o papel de parede e as cores que você escolheu por último, com a tela de bloqueio do Rivet Shell como rosto, e como configurá-la com o greetd.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "from_rivet_shell_s_settings_c08c13": {
+    "message": "Pelas Configurações do Rivet Shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "your_wallpaper_without_rivet_shell_67e53b": {
     "message": "Seu papel de parede sem o Rivet Shell",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5715,8 +5719,8 @@
     "message": "<0>Funciona sem o Rivet Shell.</0> O Rivet Shell deixa seu papel de parede e aparência para o greeter sempre que mudam. Em qualquer outro desktop, <1/> faz o mesmo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "signs_in_through_greetd_which_fffec6": {
-    "message": "<0>Entra pelo greetd</0>, que inicia o desktop escolhido, senão o último usado, senão a primeira sessão Wayland instalada.",
+  "signs_in_through_greetd_which_9ecdad": {
+    "message": "<0>Entra pelo greetd</0>, que inicia o desktop escolhido, senão o último usado, senão o desktop Rivetsoft, senão o Softcore, senão a primeira sessão Wayland instalada. Se você entrava no Softcore antes de o Rivetsoft ser instalado, ele oferece o Rivetsoft uma vez. Escolha o Softcore depois disso e a escolha fica.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_wrong_password_the_field_e9f712": {
@@ -5741,6 +5745,18 @@
   },
   "with_sway_put_in_a_0a9194": {
     "message": "Com o Sway, coloque <0/> num arquivo e use <1/>. Depois troque seu papel de parede (ou rode <2/>) para o seu estar lá, e reinicie o greetd.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_rivet_greeter_installed_rivet_94763e": {
+    "message": "Com o Rivet Greeter instalado, as Configurações do Rivet Shell têm uma página Tela de login. Lá você pode configurar o Rivet Greeter, fazer o greetd mostrá-lo, mantê-lo com seu papel de parede e suas cores, escolher o desktop que ele oferece, entrar automaticamente e escolher quem aparece na lista.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_to_greetd_s_settings_1fca6d": {
+    "message": "As mudanças nas configurações do greetd passam pelo <0/> como root, então sua senha é pedida. Você mesmo pode rodar os mesmos comandos:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_desktop_given_to_is_365d60": {
+    "message": "O desktop passado para <0/> é a linha <1/> de um arquivo de sessão em <2/>, como está escrita lá. Antes de gravar, o arquivo novo é conferido do jeito que o greetd o lê, e o anterior é guardado como <3/> (<4/> onde o greetd lê esse arquivo). Nada disso muda qual gerenciador de login o computador inicia.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "takes_your_desktop_s_colors_db6f70": {
@@ -6367,8 +6383,8 @@
     "message": "Todo app Rivetsoft tem um cartão: o que está instalado, o que saiu, e Install, Update, Open ou Remove. Os cartões são agrupados em Desktop, Installed, Get more apps e Coming soon, com Utilities (Rivet Icons, Rivet Cursors e Rivet Fetch) abaixo. Desktop mantém o Rivet Shell e o Softcore juntos no topo. O selo diz Stable ou Alpha, conforme a versão.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_puts_the_program_in_8015c7": {
-    "message": "<0>Install</0> coloca o programa em <1/> e o app no seu lançador. Não pede senha, a não ser quando adiciona o Softcore à tela de login.",
+  "install_puts_the_program_in_c73696": {
+    "message": "<0>Install</0> coloca o programa em <1/> e o app no seu lançador. Não pede senha, a não ser quando a instalação do Softcore adiciona o Rivetsoft à tela de login.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "update_all_installs_every_update_9a5252": {
@@ -6595,6 +6611,10 @@
     "message": "O <0>Rivet Greeter</0>, a tela de login.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_lockbox_the_keyring_that_9e9ef0": {
+    "message": "<0>Rivet Lockbox</0>, o chaveiro que guarda as senhas que os apps salvam. É um alfa inicial. A sessão ao vivo entra sem senha, então o Rivet Lockbox pede uma na primeira vez que um app precisar.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_files_rivet_edit_rivet_2a2fea": {
     "message": "<0>Rivet Files, Rivet Edit, Rivet Terminal, Rivet Notes, Rivet FTP, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Color, Rivet Long Shot, Rivet Reader, Rivet Cinema e Rivet Fetch</0>, com o rivetctl e o comando <1/>. São também os apps que abrem seus arquivos.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -6719,12 +6739,16 @@
     "message": "<0>CachyOS, como o CachyOS instala.</0> Os repositórios, espelhos e chaves dele, o kernel e o nome: o sistema se chama CachyOS, não Rivet Mixtape.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivetsoft_desktop_the_package_7e2836": {
-    "message": "<0>O desktop Rivetsoft.</0> O pacote <1/>, que traz o Softcore, o Rivet Shell, o Rivet Greeter e todos os apps da sessão ao vivo, e <2/>, a chave que assina os pacotes da Rivetsoft. O repositório <3/> da Rivetsoft é adicionado ao pacman, então os apps Rivetsoft atualizam com todo o resto (<4>Mantendo em dia</4>).",
+  "the_rivetsoft_desktop_the_package_34113f": {
+    "message": "<0>O desktop Rivetsoft.</0> O pacote <1/>, que traz o Softcore, o Rivet Shell, o Rivet Greeter, o Rivet Lockbox e os apps que estavam na sessão ao vivo, e <2/>, a chave que assina os pacotes da Rivetsoft. O repositório <3/> da Rivetsoft é adicionado ao pacman, então os apps Rivetsoft atualizam com todo o resto (<4>Mantendo em dia</4>).",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_as_the_login_08d710": {
     "message": "<0>Rivet Greeter como tela de login</0>, pelo greetd, entrando no Softcore e no Rivet Shell.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_as_the_keyring_aa6718": {
+    "message": "<0>Rivet Lockbox como chaveiro</0>, um alfa inicial. Sua senha de login o destrava.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_live_session_s_look_ec4413": {
@@ -8199,8 +8223,8 @@
     "message": "A lista de apps Rivetsoft do rivetctl no Rivet Terminal, com duas atualizações",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_runs_on_the_same_a15c2b": {
-    "message": "Ele roda no mesmo motor do Rivet Manager: as mesmas releases, canais, versões travadas e instalações em <0/>, e a mesma trava, então os dois nunca discordam nem mexem no mesmo app ao mesmo tempo. Tudo o que ele instala é só para você, sem senha, a não ser o lugar do Softcore na tela de login.",
+  "it_runs_on_the_same_58bb65": {
+    "message": "Ele roda no mesmo motor do Rivet Manager: as mesmas releases, canais, versões travadas e instalações em <0/>, e a mesma trava, então os dois nunca discordam nem mexem no mesmo app ao mesmo tempo. Tudo o que ele instala é só para você, sem senha, a não ser para adicionar o Rivetsoft à tela de login.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_installs_it_find_6859c1": {
@@ -9947,8 +9971,8 @@
     "message": "Traga sua própria barra: o Rivet Shell é opcional, e <0>outras ferramentas Wayland</0> lista as barras, lançadores, bloqueadores e outras ferramentas testadas no Softcore, e como se saíram.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_softcore_and_ac4379": {
-    "message": "O <0>Rivet Manager</0> instala o Softcore e o adiciona à tela de login, pedindo sua senha uma vez. Ou baixe: cada release tem uma versão portátil para x86_64. O <1/> pede sua senha, instala o Softcore para todos no computador e o adiciona à lista de sessões da tela de login. Saia e escolha Softcore lá. Por enquanto as releases são pré-lançamentos.",
+  "rivet_manager_installs_softcore_as_5fae35": {
+    "message": "O <0>Rivet Manager</0> instala o Softcore como parte do desktop Rivetsoft e adiciona o Rivetsoft à tela de login, pedindo sua senha uma vez. Para usar o Softcore sozinho, baixe-o: cada release tem uma versão portátil para x86_64. O <1/> pede sua senha, instala o Softcore para todos no computador e o adiciona à lista de sessões da tela de login. Saia e escolha Softcore lá. Por enquanto as releases são pré-lançamentos.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "takes_it_all_away_again_7278ba": {
@@ -9975,8 +9999,8 @@
     "message": "Compile a partir de <0>rivetsoft/apps</0>, onde ele é <1/>. Precisa do Rust 1.88 ou mais novo, clang (libclang, para os bindings do PipeWire) e as bibliotecas usuais de compositor com cabeçalhos: libseat, libinput, libudev, libgbm, libdrm, libxkbcommon, EGL, Wayland, PipeWire e libdisplay-info.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "builds_it_too_installs_it_f14b1c": {
-    "message": "também o compila, instala para você em <0/> e o adiciona à tela de login. O Softcore usa os crates compartilhados da Rivetsoft (<1/>, <2/>, <3/>) do mesmo clone.",
+  "builds_it_too_installs_it_cc65af": {
+    "message": "também o compila, instala para você em <0/> e adiciona o Rivetsoft à tela de login. O Softcore usa os crates compartilhados da Rivetsoft (<1/>, <2/>, <3/>) do mesmo clone.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "with_no_gpu_in_a_24198d": {
@@ -9987,8 +10011,8 @@
     "message": "e <0/> escolhem o backend à mão. <1/> também roda o serviço de portal do Softcore (compartilhamento de tela, capturas, escuro ou claro e <2>mais</2>), sempre ligado quando o Softcore tem telas próprias.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_prints_and_in_its_93c540": {
-    "message": "O Softcore imprime <0/> e <1/> nas primeiras linhas e define os dois para tudo o que inicia. Ele se coloca no <2/> do que inicia, então <3/> é achado de onde quer que o Softcore tenha sido iniciado. Também define <4/> e <5/> como <6/>, <7/>, <8/> quando programas X11 podem abrir (impresso nas primeiras linhas também), e <9/> enquanto o Rivet Shell mantém um <10>esquema de cores para apps Qt</10>.",
+  "softcore_prints_and_in_its_506b17": {
+    "message": "O Softcore imprime <0/> e <1/> nas primeiras linhas e define os dois para tudo o que inicia. Ele se coloca no <2/> do que inicia, então <3/> é achado de onde quer que o Softcore tenha sido iniciado. Também define <4/> e <5/> como <6/>, <7/>, <8/> quando programas X11 podem abrir (impresso nas primeiras linhas também), e <9/> enquanto o Rivet Shell mantém um <10>esquema de cores para apps Qt</10>. Na sessão Rivetsoft, <11/> é <12/> e <13/> é <14/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_a_window_mod_is_8cdf15": {
@@ -9999,8 +10023,8 @@
     "message": "Para testar uma compilação nova dentro de um Softcore rodando, inicie-a de um terminal lá e aperte <0/> na janela dela. A de dentro passa a receber todas as teclas, inclusive as da de fora, e a borda muda para a cor oposta. As mesmas teclas devolvem. <1/> nas configurações da de dentro (<2/>) faz ela responder às teclas que terá em telas próprias.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "puts_these_files_in_place_cbca17": {
-    "message": "coloca estes arquivos no lugar, por <0/>. Eles fazem do Softcore uma sessão que um gerenciador de login pode iniciar e deixam os apps alcançar o compartilhamento de tela.",
+  "puts_these_files_in_place_cab5ef": {
+    "message": "coloca estes arquivos no lugar, por <0/>. Eles permitem que um gerenciador de login inicie o Softcore sozinho e que os apps alcancem o compartilhamento de tela.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_program_b21468": {
@@ -10037,6 +10061,10 @@
   },
   "the_portal_s_files_0be302": {
     "message": "Os arquivos do portal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_and_rivetctl_list_cb87c8": {
+    "message": "Já o Rivet Manager e o rivetctl listam o Rivetsoft. A entrada deles, <0/>, inicia <1/>, que roda o mesmo Softcore.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "without_writes_the_session_target_2ed878": {
@@ -11263,8 +11291,8 @@
     "message": "Programas que capturam a tela direto (<0/>, e capturas de um shell) também funcionam, por ext-image-copy-capture.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_apps_to_reach_the_395c01": {
-    "message": "Para os apps alcançarem o portal, <0/>, <1/> e <2/> precisam estar instalados: o xdg-desktop-portal espera a sessão gráfica, que esse target sobe. <3>Softcore</3> diz onde. Em telas próprias, o Softcore roda <4/> ele mesmo. Numa janela, <5/> faz isso.",
+  "for_apps_to_reach_the_c44c4f": {
+    "message": "Para os apps alcançarem o portal, <0/>, <1/> e <2/> precisam estar instalados: o xdg-desktop-portal espera a sessão gráfica, que esse target sobe. <3>Softcore</3> diz onde. O Rivet Shell e o Rivet Files trazem os próprios arquivos de portal. Em telas próprias, o Softcore roda <4/> ele mesmo. Numa janela, <5/> faz isso.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "frames_are_copied_through_memory_daacde": {
@@ -11331,12 +11359,8 @@
     "message": "Seletor próprio, desenhado por cima de tudo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_then_gtk_f91f3d": {
-    "message": "Softcore, depois GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "dark_or_light_the_accent_ff2a80": {
-    "message": "Escuro ou claro, destaque e contraste são da Rivet; os do GTK vêm depois para fontes e as chaves do GNOME.",
+  "apps_go_dark_or_light_f5ba33": {
+    "message": "Os apps ficam escuros ou claros e pegam o destaque, a fonte, o cursor e o relógio do desktop.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "inhibit_28b9e1": {
@@ -11371,52 +11395,44 @@
     "message": "FileChooser",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_then_gtk_e03e1c": {
-    "message": "Rivet Files, depois GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "files_is_the_open_and_b87e8a": {
-    "message": "O Files é a janela de Abrir e Salvar quando instalado.",
+  "rivet_files_is_the_open_0720f5": {
+    "message": "O Rivet Files é a janela de Abrir e Salvar.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "appchooser_66c1bd": {
     "message": "AppChooser",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "gtk_86aa80": {
-    "message": "GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetsoft_has_no_open_with_6d69f3": {
-    "message": "A Rivetsoft ainda não tem janela própria de “Abrir com”.",
+  "rivet_shell_s_list_of_7bdf63": {
+    "message": "A lista do Rivet Shell com os apps que podem abrir o arquivo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "notification_c18f8f": {
     "message": "Notification",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_passes_notifications_on_to_90686e": {
-    "message": "Ele repassa as notificações ao serviço de notificações do desktop, que é o do Rivet Shell.",
+  "shown_as_rivet_shell_s_6a4699": {
+    "message": "Aparecem como notificações do próprio Rivet Shell.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "access_account_email_print_dynamiclauncher_dd2c12": {
     "message": "Access, Account, Email, Print, DynamicLauncher",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "dialogs_rivetsoft_has_no_window_aede5d": {
-    "message": "Diálogos para os quais a Rivetsoft não tem janela. Access é a pergunta “Permitir que este app…?” que os outros portais fazem.",
+  "rivet_shell_s_own_windows_e8270f": {
+    "message": "Janelas do próprio Rivet Shell. Access é a pergunta “Permitir que este app…?” pela qual os outros portais perguntam.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "secret_f4e7a8": {
     "message": "Secret",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "gnome_keyring_else_oo7_a6507d": {
-    "message": "GNOME Keyring, senão oo7",
+  "rivet_lockbox_else_gnome_keyring_e30cee": {
+    "message": "Rivet Lockbox, senão GNOME Keyring, senão oo7",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_keyring_the_system_has_de287d": {
-    "message": "O chaveiro que o sistema tem; os apps Rivetsoft guardam os segredos no mesmo.",
+  "rivet_lockbox_is_rivetsoft_s_2bb2f7": {
+    "message": "O Rivet Lockbox é o chaveiro da própria Rivetsoft, em alfa inicial. O GNOME Keyring ou o oo7 responde onde ele não está instalado.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "background_64dd60": {

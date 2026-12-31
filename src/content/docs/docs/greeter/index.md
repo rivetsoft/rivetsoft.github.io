@@ -14,7 +14,7 @@ Rivet Greeter has stable releases. Not there yet: a keyboard layout switch, sign
 - **Everyone's own wallpaper.** It shows whoever changed their wallpaper last, in their colors and with their clock. `Up` or `Down` goes to the next account.
 - **Pick the desktop.** With more than one installed, the end of the password field names the desktop you'll sign in to. Click it, or press `Left` or `Right`, to change it. It remembers each person's choice.
 - **Works without Rivet Shell.** Rivet Shell leaves your wallpaper and look for the greeter whenever they change. On any other desktop, `rivet-greeter sync` does the same.
-- **Signs in through greetd**, which starts the desktop you picked, else the one you used last, else the first Wayland session installed.
+- **Signs in through greetd**, which starts the desktop you picked, else the one you used last, else the Rivetsoft desktop, else Softcore, else the first Wayland session installed. If you signed in to Softcore before Rivetsoft was installed, it offers Rivetsoft once. Pick Softcore after that and it stays picked.
 
 ![A wrong password: the field turns red and says so](../../../../assets/screenshots/rivet-greeter-error-wide.png)
 
@@ -42,6 +42,22 @@ user = "greeter"
 ```
 
 With Sway, put `exec "rivet-greeter; swaymsg exit"` in a file and use `command = "sway --config FILE"`. Then change your wallpaper (or run `rivet-greeter sync`) so yours is there, and restart greetd.
+
+## From Rivet Shell's Settings
+
+With Rivet Greeter installed, Rivet Shell's Settings has a Login Screen page. There you can set Rivet Greeter up, have greetd show it, keep it in your wallpaper and colors, choose the desktop it offers you, sign in automatically and choose who it lists.
+
+Changes to greetd's settings go through `rivet-greeter configure` as root, so you're asked for your password. You can run the same commands yourself:
+
+```sh
+sudo rivet-greeter configure --use                  # greetd shows Rivet Greeter
+sudo rivet-greeter configure --auto sam /usr/bin/rivetsoft-session   # sign sam in without asking
+sudo rivet-greeter configure --no-auto
+sudo rivet-greeter configure --hide kim             # leave kim off the login screen
+sudo rivet-greeter configure --undo                 # put back greetd's previous settings
+```
+
+The desktop given to `--auto` is the `Exec` line of a session file in `/usr/share/wayland-sessions`, as written there. Before writing, the new file is checked the way greetd reads it, and the previous one is kept as `config.toml.rivet-backup` (`greetd.conf.rivet-backup` where greetd reads that file). None of this changes which login manager the computer starts.
 
 ## Your wallpaper without Rivet Shell
 

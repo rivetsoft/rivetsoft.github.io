@@ -13,7 +13,7 @@ It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Ma
 
 Rivetsoft's apps each have a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.
 
-- **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password, except when it adds Softcore to the login screen.
+- **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password, except when installing Softcore adds Rivetsoft to the login screen.
 - **Update All** installs every update in turn.
 - **Remove** (in the card's menu) takes the program, its launcher entry and its icon. Its settings and your documents stay. Removing Rivet Files first stops it from being the Open and Save window, so other apps' file pickers keep working.
 - **What's New** (in the card's menu) shows the release notes.

@@ -19,7 +19,7 @@ There are three ways to install a Rivetsoft app, and every app but Softcore and 
 
 On Arch, pacman can also install them from Rivetsoft's signed repository: the Arch tab under [Get started](#get-started).
 
-Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see [Softcore](/docs/softcore/) and [Rivet Greeter](/docs/greeter/). Rivet Manager installs Softcore too; Rivet Greeter comes from its archive, or on Arch from the `rivet-greeter` package.
+Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see [Softcore](/docs/softcore/) and [Rivet Greeter](/docs/greeter/). Rivet Manager installs Softcore too, and adds Rivetsoft to the login screen; Rivet Greeter comes from its archive, or on Arch from the `rivet-greeter` package.
 
 To set up a whole computer with the Rivetsoft desktop, [Rivet Mixtape](/docs/mixtape/) installs CachyOS with all of it, kept up to date by pacman.
 
@@ -43,7 +43,7 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
        <InstallDownloads kind="appimage" slug="manager" />
 
-    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password, except for Softcore's place on the login screen.
+    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password, except to add Rivetsoft to the login screen when you install Softcore.
 
     </Steps>
   </TabItem>
