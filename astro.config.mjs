@@ -114,16 +114,7 @@ export default defineConfig({
         // the icon iOS puts on the home screen.
         { tag: "link", attrs: { rel: "icon", href: "/favicon.ico", sizes: "16x16 32x32 48x48" } },
         { tag: "link", attrs: { rel: "apple-touch-icon", href: "/apple-touch-icon.png" } },
-        {
-          tag: "script",
-          attrs: {
-            defer: true,
-            src: "https://analytics.rivetsoft.org/script.js",
-            "data-website-id": "6e7cbc54-64b7-4cc5-9304-d5c2dc7a08a0",
-            "data-domains": "rivetsoft.org",
-            "data-do-not-track": "true",
-          },
-        },
+        { tag: "script", attrs: { defer: true, src: "/visits.js" } },
       ],
       sidebar: [
         {
