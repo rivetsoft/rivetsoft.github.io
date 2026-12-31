@@ -17,7 +17,7 @@ function page({ navigator = {}, hostname = "rivetsoft.org", state = "visible", w
   const timers = new Map<number, { at: number; run: () => void }>();
   const scripts: { src?: string; onload?: () => void; attributes: Record<string, string> }[] = [];
   let tracked = 0;
-  const window = { ...target, innerWidth: width, innerHeight: height, umami: { track: () => void tracked++ } };
+  const window: Record<string, unknown> = { ...target, innerWidth: width, innerHeight: height, umami: { track: () => void tracked++ } };
   const document = {
     ...target,
     visibilityState: state,
@@ -41,6 +41,7 @@ function page({ navigator = {}, hostname = "rivetsoft.org", state = "visible", w
     scripts,
     emit,
     tracked: () => tracked,
+    window,
     pass(ms: number) {
       now += ms;
       for (const [id, timer] of timers) {
@@ -70,6 +71,27 @@ test("a page left on screen is counted after a moment, once", () => {
   view.pass(60000);
   assert.equal(view.scripts.length, 1);
   assert.equal(view.tracked(), 1);
+});
+
+test("a counter that loads but doesn't start breaks nothing", () => {
+  const view = page();
+  view.emit("keydown");
+  delete view.window.umami;
+  assert.doesNotThrow(() => view.scripts[0].onload!());
+  assert.equal(view.tracked(), 0);
+});
+
+test("a window that had no size is counted once it's drawn", () => {
+  const view = page();
+  view.show("hidden");
+  view.window.innerWidth = 0;
+  view.show("visible");
+  view.pass(5000);
+  assert.equal(view.scripts.length, 0);
+  view.window.innerWidth = 1280;
+  view.emit("resize");
+  view.pass(2500);
+  assert.equal(view.scripts.length, 1);
 });
 
 test("using the page counts it straight away", () => {

@@ -11,7 +11,7 @@
   if (navigator.globalPrivacyControl || [navigator.doNotTrack, window.doNotTrack, navigator.msDoNotTrack].some(function (v) { return v === "1" || v === "yes"; })) return;
 
   var counted = false;
-  var timer;
+  var timer = 0;
   var pointer;
 
   function onScreen() {
@@ -30,7 +30,7 @@
     script.setAttribute("data-do-not-track", "true");
     // Left to itself the counter also reports every change of address within the page.
     script.setAttribute("data-auto-track", "false");
-    script.onload = function () { window.umami.track(); };
+    script.onload = function () { if (window.umami) window.umami.track(); };
     document.head.appendChild(script);
   }
 
@@ -47,7 +47,7 @@
 
   function watch() {
     clearTimeout(timer);
-    if (!counted && onScreen()) timer = setTimeout(count, wait);
+    timer = !counted && onScreen() ? setTimeout(count, wait) : 0;
   }
 
   signs.forEach(function (sign) { window.addEventListener(sign, used, { capture: true, passive: true }); });
