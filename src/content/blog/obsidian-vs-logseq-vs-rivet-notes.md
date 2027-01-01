@@ -79,7 +79,7 @@ What it doesn't have yet: no phone app, no Windows or macOS, and no plugins of i
 
 *Update, December 26, 2026: Rivet Notes has had plugins since 0.9.0.*
 
-*Update, December 27, 2026: journal blocks are out of alpha since Rivet Notes 0.12.0. They're a regular module now, still off until you turn them on.*
+*Update, December 31, 2026: journal blocks are out of alpha since Rivet Notes 0.12.0. They're a regular module now, still off until you turn them on.*
 
 The search box finds titles, folders, tags and each note's first line, not every word inside your notes yet. There's no canvas, no flashcards and no PDF notes. And it has far fewer people using it than either of the others.
 
