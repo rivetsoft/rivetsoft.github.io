@@ -41,7 +41,7 @@ Rivet Files can be the window other apps show for Open and Save, through xdg-des
 rivet-files --file-picker on
 ```
 
-The picker you had stays as the fallback. This is not available inside the Flatpak.
+The picker you had stays as the fallback.
 
 ## Your own actions in the right-click menu
 
@@ -150,18 +150,14 @@ It copies the program to `~/.local/bin/rivet-files`, writes `~/.local/share/appl
 
 Before 0.13.0 the program was `rivet`, and its settings were in `~/.config/rivet`. Rivet Files copies them to `~/.config/rivet-files` on its first start. Run over the old version, `install.sh` leaves `rivet` as a link to `rivet-files`, and Rivet Manager and rivetctl take it away when they update Rivet Files.
 
-### Flatpak
+### Fedora
 
-A `.flatpak` bundle is attached to a GitHub release once CI has built it. It is not on Flathub yet. The manifest and the steps are in [packaging/README.md](https://github.com/rivetsoft/apps/blob/main/apps/rivet-files/packaging/README.md). The app id is `io.github.rivetsoft.rivet-files`.
-
-Bundles up to 0.10.0 used `io.github.ulinaaron.rivet-files`. To move to the new id, install the new bundle and remove the old app. Your settings, bookmarks and Trash stay where they are, because Rivet keeps them in your home folder rather than the Flatpak's own folder.
+Rivet Files is `rivet-files` in Rivetsoft's [Fedora packages](https://github.com/rivetsoft/apps/blob/main/docs/fedora.md), built on Fedora COPR.
 
 ```sh
-flatpak install --user rivet-files.flatpak
-flatpak uninstall --user --delete-data io.github.ulinaaron.rivet-files
+sudo dnf copr enable ulinaaron/rivetsoft
+sudo dnf install rivet-files
 ```
-
-Inside the sandbox, home, other disks, Trash, and the theme files in `~/.config` are the real ones. The host's `/usr` and `/etc` are under Host system files (`/run/host`). Open With, Run, Open in Terminal and Connect to Server are hidden, because the sandbox can't start the computer's programs. Opening a file still works through the desktop portal. The file picker is not available.
 
 ### Arch Linux
 

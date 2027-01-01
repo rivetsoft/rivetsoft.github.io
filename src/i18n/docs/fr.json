@@ -1967,8 +1967,8 @@
     "message": "Ne committe que les fichiers de ton changement.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "ci_builds_tests_and_lints_819dda": {
-    "message": "La CI compile, teste et analyse tout le workspace avec <0/> : committe donc <1/> avec tout changement de dépendance. Un nouveau crate va aussi dans la liste Flatpak de Rivet Files : lance <2/> et committe ce qu’il change.",
+  "ci_builds_tests_and_lints_517e0e": {
+    "message": "La CI compile, teste et analyse tout le workspace avec <0/> : committe donc <1/> avec tout changement de dépendance.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ci_also_builds_every_app_86688d": {
@@ -2193,10 +2193,6 @@
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>Le README racine</0> : une entrée sous Not released yet, avec sa capture.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "flatpak_crate_list_if_the_097ed2": {
-    "message": "<0>Liste des crates Flatpak</0> : si l’appli a apporté de nouveaux crates dans <1/>, lance <2/> et committe le résultat. La CI le vérifie.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "docs_a_line_in_for_db09c6": {
@@ -4243,16 +4239,16 @@
     "message": "non : pareil",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_linux_and_are_built_f93bc4": {
-    "message": "Sous Linux, <0/> et <1/> sont construits ici ; <2/> construit le Dockerfile d’un serveur avec podman ou docker ; <3/> lance <4/> (il faut makepkg) ; <5/> se fait avec une version, à partir d’un tag (<6/>) ; <7/> est celui de Rivet Files, construit par la CI. Une cible de publication vaut aussi pour une plateforme (<8/>, Linux si rien n’est dit), et n’atteint que les applis publiées là.",
+  "on_linux_and_are_built_667afc": {
+    "message": "Sous Linux, <0/> et <1/> sont construits ici ; <2/> construit le Dockerfile d’un serveur avec podman ou docker ; <3/> lance <4/> (il faut makepkg) ; <5/> se fait avec une version, à partir d’un tag (<6/>). Une cible de publication vaut aussi pour une plateforme (<7/>, Linux si rien n’est dit), et n’atteint que les applis publiées là.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_workspace_cfd2d8": {
     "message": "Le workspace :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_targets_are_this_repository_0d57ca": {
-    "message": "Les cibles sont les <0>cibles de publication internes</0> de ce dépôt : ce qui se passe après la release GitHub d’une appli, et seulement ici. Les nôtres : la reconstruction du site, le catalogue et les canaux de Rivet Manager, le dépôt Arch et sa signature, la recette AUR et le Flatpak de Rivet Files, et les builds edge de chaque nuit. Elles tournent comme toujours (<1/>, et les workflows GitHub qu’une release publiée démarre) ; <2/> les nomme pour que <3/> et <4/> puissent dire ce qui va se passer. Une appli retenue n’en a aucune, et une appli retenue sur edge n’a que les builds edge.",
+  "the_targets_are_this_repository_5d5f28": {
+    "message": "Les cibles sont les <0>cibles de publication internes</0> de ce dépôt : ce qui se passe après la release GitHub d’une appli, et seulement ici. Les nôtres : la reconstruction du site, le catalogue et les canaux de Rivet Manager, le dépôt Arch et sa signature, la recette AUR de Rivet Files, et les builds edge de chaque nuit. Elles tournent comme toujours (<1/>, et les workflows GitHub qu’une release publiée démarre) ; <2/> les nomme pour que <3/> et <4/> puissent dire ce qui va se passer. Une appli retenue n’en a aucune, et une appli retenue sur edge n’a que les builds edge.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "these_are_later_pull_requests_214260": {
@@ -4631,8 +4627,8 @@
     "message": "Rivet Files peut être la fenêtre que les autres applis affichent pour Ouvrir et Enregistrer, via xdg-desktop-portal. Active-le dans Préférences, System, File picker, ou depuis un terminal :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_picker_you_had_stays_958e44": {
-    "message": "Le sélecteur que tu avais reste en secours. Ce n’est pas disponible dans le Flatpak.",
+  "the_picker_you_had_stays_4eaa64": {
+    "message": "Le sélecteur que tu avais reste en secours.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_custom_action_is_one_d4dd4e": {
@@ -4903,16 +4899,8 @@
     "message": "Avant {0}, le programme s’appelait <0/> et ses réglages étaient dans <1/>. Rivet Files les copie dans <2/> à son premier démarrage. Lancé par-dessus l’ancienne version, <3/> laisse <4/> comme lien vers <5/>, et Rivet Manager et rivetctl le retirent quand ils mettent à jour Rivet Files.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_bundle_is_attached_to_b19a31": {
-    "message": "Un paquet <0/> est joint à une release GitHub une fois que la CI l’a construit. Il n’est pas encore sur Flathub. Le manifeste et les étapes sont dans <1>packaging/README.md</1>. L’identifiant de l’appli est <2/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "bundles_up_to_used_to_0f9e79": {
-    "message": "Les paquets jusqu’à {0} utilisaient <0/>. Pour passer au nouvel identifiant, installe le nouveau paquet et retire l’ancienne appli. Tes réglages, signets et la corbeille restent où ils sont, car Rivet les garde dans ton dossier personnel et non dans le dossier propre au Flatpak.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "inside_the_sandbox_home_other_db4f98": {
-    "message": "Dans le bac à sable, le dossier personnel, les autres disques, la corbeille et les fichiers de thème dans <0/> sont les vrais. Les <1/> et <2/> de l’hôte sont sous Host system files (<3/>). Open With, Run, Open in Terminal et Connect to Server sont masqués, car le bac à sable ne peut pas lancer les programmes de l’ordinateur. Ouvrir un fichier fonctionne toujours via le portail du bureau. Le sélecteur de fichiers n’est pas disponible.",
+  "rivet_files_is_in_rivetsoft_c9f7c0": {
+    "message": "Rivet Files, c’est <0/> dans les <1>paquets Fedora</1> de Rivetsoft, construits sur Fedora COPR.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivetsoft_b09de7": {

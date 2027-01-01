@@ -1967,8 +1967,8 @@
     "message": "Commit only the files of your change.",
     "description": "Shown on /docs/contributing/."
   },
-  "ci_builds_tests_and_lints_819dda": {
-    "message": "CI builds, tests and lints the whole workspace with <0/>, so commit <1/> with any dependency change. A new crate also goes in Rivet Files’ Flatpak list: run <2/> and commit what it changes.",
+  "ci_builds_tests_and_lints_517e0e": {
+    "message": "CI builds, tests and lints the whole workspace with <0/>, so commit <1/> with any dependency change.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "ci_also_builds_every_app_86688d": {
@@ -2193,10 +2193,6 @@
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>The top README</0>: an entry under Not released yet, with its screenshot.",
-    "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "flatpak_crate_list_if_the_097ed2": {
-    "message": "<0>Flatpak crate list</0>: if the app brought new crates into <1/>, run <2/> and commit the result. CI checks it.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "docs_a_line_in_for_db09c6": {
@@ -4243,16 +4239,16 @@
     "message": "no: the same",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "on_linux_and_are_built_f93bc4": {
-    "message": "On Linux, <0/> and <1/> are built here; <2/> builds a server’s Dockerfile with podman or docker; <3/> runs <4/> (it needs makepkg); <5/> is made with a release, from a tag (<6/>); <7/> is Rivet Files’ and built by CI. A release target is for one platform too (<8/>, Linux when not said), and reaches only apps released there.",
+  "on_linux_and_are_built_667afc": {
+    "message": "On Linux, <0/> and <1/> are built here; <2/> builds a server’s Dockerfile with podman or docker; <3/> runs <4/> (it needs makepkg); <5/> is made with a release, from a tag (<6/>). A release target is for one platform too (<7/>, Linux when not said), and reaches only apps released there.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_workspace_cfd2d8": {
     "message": "The workspace:",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "the_targets_are_this_repository_0d57ca": {
-    "message": "The targets are this repository’s <0>internal release targets</0>: what happens after an app’s GitHub release, and only here. Ours are the website’s rebuild, Rivet Manager’s catalog and channels, the Arch repository and its signing, Rivet Files’ AUR recipe and Flatpak, and the nightly edge builds. They run as they always have (<1/>, and the GitHub workflows a published release starts); <2/> names them so <3/> and <4/> can say what will happen. A held app gets none, and one on edge while held gets the edge builds only.",
+  "the_targets_are_this_repository_5d5f28": {
+    "message": "The targets are this repository’s <0>internal release targets</0>: what happens after an app’s GitHub release, and only here. Ours are the website’s rebuild, Rivet Manager’s catalog and channels, the Arch repository and its signing, Rivet Files’ AUR recipe, and the nightly edge builds. They run as they always have (<1/>, and the GitHub workflows a published release starts); <2/> names them so <3/> and <4/> can say what will happen. A held app gets none, and one on edge while held gets the edge builds only.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "these_are_later_pull_requests_214260": {
@@ -4631,8 +4627,8 @@
     "message": "Rivet Files can be the window other apps show for Open and Save, through xdg-desktop-portal. Turn it on in Preferences, System, File picker, or from a terminal:",
     "description": "Shown on /docs/files/."
   },
-  "the_picker_you_had_stays_958e44": {
-    "message": "The picker you had stays as the fallback. This is not available inside the Flatpak.",
+  "the_picker_you_had_stays_4eaa64": {
+    "message": "The picker you had stays as the fallback.",
     "description": "Shown on /docs/files/."
   },
   "a_custom_action_is_one_d4dd4e": {
@@ -4903,16 +4899,8 @@
     "message": "Before {0} the program was <0/>, and its settings were in <1/>. Rivet Files copies them to <2/> on its first start. Run over the old version, <3/> leaves <4/> as a link to <5/>, and Rivet Manager and rivetctl take it away when they update Rivet Files.",
     "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
-  "a_bundle_is_attached_to_b19a31": {
-    "message": "A <0/> bundle is attached to a GitHub release once CI has built it. It is not on Flathub yet. The manifest and the steps are in <1>packaging/README.md</1>. The app id is <2/>.",
-    "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "bundles_up_to_used_to_0f9e79": {
-    "message": "Bundles up to {0} used <0/>. To move to the new id, install the new bundle and remove the old app. Your settings, bookmarks and Trash stay where they are, because Rivet keeps them in your home folder rather than the Flatpak’s own folder.",
-    "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
-  },
-  "inside_the_sandbox_home_other_db4f98": {
-    "message": "Inside the sandbox, home, other disks, Trash, and the theme files in <0/> are the real ones. The host’s <1/> and <2/> are under Host system files (<3/>). Open With, Run, Open in Terminal and Connect to Server are hidden, because the sandbox can’t start the computer’s programs. Opening a file still works through the desktop portal. The file picker is not available.",
+  "rivet_files_is_in_rivetsoft_c9f7c0": {
+    "message": "Rivet Files is <0/> in Rivetsoft’s <1>Fedora packages</1>, built on Fedora COPR.",
     "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_files_is_in_rivetsoft_b09de7": {

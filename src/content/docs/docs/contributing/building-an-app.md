@@ -271,8 +271,7 @@ A new app stays held until it's ready: built and checked like the others, but ne
 4. **Rivet Manager**: add it to `order` under `[catalog]` in `rivet.toml` and run `rivet catalog`, which writes `crates/rivet-install/catalog.json` from each app's metadata, and add a line in Rivet Manager's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
 5. **AGENTS.md**: a row in the table of apps, and in the "used by" table for each crate it uses.
 6. **The top README**: an entry under Not released yet, with its screenshot.
-7. **Flatpak crate list**: if the app brought new crates into `Cargo.lock`, run `rivet flatpak-sources` and commit the result. CI checks it.
-8. **docs/**: a line in `docs/shared-crates.md` for anything added to a crate, and notes for the user docs in `docs/guide-backlog.md`.
+7. **docs/**: a line in `docs/shared-crates.md` for anything added to a crate, and notes for the user docs in `docs/guide-backlog.md`.
 
 ## 10. A Shell plugin, if it fits
 

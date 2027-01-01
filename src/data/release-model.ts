@@ -22,7 +22,7 @@ export interface RawRelease {
   assets?: RawAsset[];
 }
 
-export type AssetKind = "appimage" | "flatpak" | "archive" | "other";
+export type AssetKind = "appimage" | "archive" | "other";
 
 export interface ReleaseAsset {
   name: string;
@@ -142,7 +142,7 @@ function checksumTarget(name: string): string | undefined {
   return match?.[1] || undefined;
 }
 
-function assetKind(name: string): AssetKind | "checksum" {
+function assetKind(name: string): AssetKind | "checksum" | "flatpak" {
   const lower = name.toLowerCase();
   if (checksumTarget(name)) return "checksum";
   if (lower.endsWith(".appimage")) return "appimage";
@@ -158,7 +158,6 @@ export function isFreeBSD(name: string): boolean {
 
 function assetLabel(kind: AssetKind, name: string): string {
   if (kind === "appimage") return "AppImage";
-  if (kind === "flatpak") return "Flatpak";
   if (kind === "archive") return isFreeBSD(name) ? "FreeBSD build (tar.gz)" : "Portable build (tar.gz)";
   const ext = name.includes(".") ? name.split(".").pop() : "";
   return ext || "File";
@@ -167,8 +166,7 @@ function assetLabel(kind: AssetKind, name: string): string {
 const kindOrder: Record<AssetKind, number> = {
   appimage: 0,
   archive: 1,
-  flatpak: 2,
-  other: 3,
+  other: 2,
 };
 
 function toAssets(raw: RawAsset[] | undefined): ReleaseAsset[] {
@@ -181,7 +179,7 @@ function toAssets(raw: RawAsset[] | undefined): ReleaseAsset[] {
   const assets: ReleaseAsset[] = [];
   for (const asset of uploaded) {
     const kind = assetKind(asset.name);
-    if (kind === "checksum") continue;
+    if (kind === "checksum" || kind === "flatpak") continue;
     const checksum = checksums.get(asset.name);
     assets.push({
       name: asset.name,

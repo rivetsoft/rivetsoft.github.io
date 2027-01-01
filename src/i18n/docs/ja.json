@@ -1967,8 +1967,8 @@
     "message": "コミットするのは変更に関係するファイルだけにしてください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "ci_builds_tests_and_lints_819dda": {
-    "message": "CIは<0/>でワークスペース全体をビルド、テスト、lintするので、依存関係を変えたら<1/>もコミットしてください。新しいクレートはRivet FilesのFlatpak一覧にも入れます：<2/>を実行して、変わったものをコミットしてください。",
+  "ci_builds_tests_and_lints_517e0e": {
+    "message": "CIは<0/>でワークスペース全体をビルド、テスト、lintするので、依存関係を変えたら<1/>もコミットしてください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ci_also_builds_every_app_86688d": {
@@ -2193,10 +2193,6 @@
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>最上位のREADME</0>：Not released yetの下にスクリーンショットつきの項目。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "flatpak_crate_list_if_the_097ed2": {
-    "message": "<0>Flatpakのクレート一覧</0>：アプリが<1/>に新しいクレートを持ち込んだら、<2/>を実行して結果をコミットします。CIがチェックします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "docs_a_line_in_for_db09c6": {
@@ -4243,16 +4239,16 @@
     "message": "なし：同上",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_linux_and_are_built_f93bc4": {
-    "message": "Linuxでは、<0/>と<1/>はここでビルドします。<2/>はpodmanかdockerでサーバーのDockerfileをビルドし、<3/>は<4/>を実行し（makepkgが必要）、<5/>はリリース時にタグから作られ（<6/>）、<7/>はRivet Filesのもので、CIがビルドします。リリースターゲットも1つのプラットフォーム向けで（<8/>、指定がなければLinux）、そこでリリースされたアプリにだけ届きます。",
+  "on_linux_and_are_built_667afc": {
+    "message": "Linuxでは、<0/>と<1/>はここでビルドします。<2/>はpodmanかdockerでサーバーのDockerfileをビルドし、<3/>は<4/>を実行し（makepkgが必要）、<5/>はリリース時にタグから作られ（<6/>）します。リリースターゲットも1つのプラットフォーム向けで（<7/>、指定がなければLinux）、そこでリリースされたアプリにだけ届きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_workspace_cfd2d8": {
     "message": "ワークスペース：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_targets_are_this_repository_0d57ca": {
-    "message": "ターゲットは、このリポジトリの<0>内部用リリースターゲット</0>です：アプリのGitHubリリースの後に、ここでだけ起きること。私たちのものは、Webサイトの再ビルド、Rivet Managerのカタログとチャンネル、Archリポジトリとその署名、Rivet FilesのAURレシピとFlatpak、そして毎晩のedgeビルドです。これまでどおりに動き（<1/>と、公開されたリリースが起動するGitHubのワークフロー）、<2/>はそれらに名前をつけて、<3/>と<4/>が何が起きるかを示せるようにします。保留中のアプリには何も実行されず、保留中でedgeにあるものはedgeビルドだけが実行されます。",
+  "the_targets_are_this_repository_5d5f28": {
+    "message": "ターゲットは、このリポジトリの<0>内部用リリースターゲット</0>です：アプリのGitHubリリースの後に、ここでだけ起きること。私たちのものは、Webサイトの再ビルド、Rivet Managerのカタログとチャンネル、Archリポジトリとその署名、Rivet FilesのAURレシピ、そして毎晩のedgeビルドです。これまでどおりに動き（<1/>と、公開されたリリースが起動するGitHubのワークフロー）、<2/>はそれらに名前をつけて、<3/>と<4/>が何が起きるかを示せるようにします。保留中のアプリには何も実行されず、保留中でedgeにあるものはedgeビルドだけが実行されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "these_are_later_pull_requests_214260": {
@@ -4631,8 +4627,8 @@
     "message": "Rivet Filesは、xdg-desktop-portalを通じて、ほかのアプリが表示する開く・保存のウィンドウになれます。設定のSystem、File pickerで、またはターミナルからオンにします：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_picker_you_had_stays_958e44": {
-    "message": "元のピッカーは予備として残ります。Flatpak版では使えません。",
+  "the_picker_you_had_stays_4eaa64": {
+    "message": "元のピッカーは予備として残ります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_custom_action_is_one_d4dd4e": {
@@ -4903,16 +4899,8 @@
     "message": "{0}より前はプログラムが<0/>で、設定は<1/>にありました。Rivet Filesは最初の起動時にそれを<2/>にコピーします。古いバージョンの上から実行すると、<3/>は<4/>を<5/>へのリンクとして残し、Rivet ManagerとrivetctlはRivet Filesを更新するときにそれを取り除きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_bundle_is_attached_to_b19a31": {
-    "message": "<0/>バンドルは、CIがビルドするとGitHubのリリースに添付されます。Flathubにはまだありません。マニフェストと手順は<1>packaging/README.md</1>にあります。アプリIDは<2/>です。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "bundles_up_to_used_to_0f9e79": {
-    "message": "{0}までのバンドルは<0/>を使っていました。新しいIDに移るには、新しいバンドルをインストールして古いアプリを削除します。設定、ブックマーク、ゴミ箱はそのまま残ります。RivetはそれらをFlatpak専用のフォルダーではなく、ホームフォルダーに置いているからです。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "inside_the_sandbox_home_other_db4f98": {
-    "message": "サンドボックスの中でも、ホーム、ほかのディスク、ゴミ箱、<0/>のテーマファイルは本物です。ホストの<1/>と<2/>はHost system files（<3/>）の下にあります。サンドボックスはコンピューターのプログラムを起動できないので、Open With、Run、Open in Terminal、Connect to Serverは表示されません。ファイルを開くことは、デスクトップのポータル経由で引き続きできます。ファイルピッカーは使えません。",
+  "rivet_files_is_in_rivetsoft_c9f7c0": {
+    "message": "Rivet Filesは、Fedora COPRでビルドするRivetsoftの<1>Fedoraパッケージ</1>では<0/>です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivetsoft_b09de7": {
