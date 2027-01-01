@@ -1,6 +1,6 @@
 ---
 title: Install
-description: Install the Rivet apps with Rivet Manager, an AppImage, the portable build, or pacman on Arch.
+description: Install Rivetsoft's apps with Rivet Manager, an AppImage, the portable build, or pacman on Arch.
 ---
 
 import { Aside, Code, Steps, TabItem, Tabs } from '@astrojs/starlight/components';
@@ -11,17 +11,17 @@ import { releaseFor, releasesLink } from '../../../../data/releases';
 export const manager = releaseFor('manager');
 export const arch = archSteps(['rivet-files']);
 
-There are three ways to install a Rivet app, and every app but Softcore and Rivet Greeter has all three:
+There are three ways to install a Rivetsoft app, and every app but Softcore and Rivet Greeter has all three:
 
 - **Rivet Manager** installs and updates the apps for you. This is the usual way.
 - **An AppImage** is one file you run. Nothing is installed.
 - **The portable build** is an archive with `install.sh`, which installs the app for your user. It is the same file Rivet Manager installs.
 
-On Arch, pacman can also install them from Rivet's signed repository: the Arch tab under [Get started](#get-started).
+On Arch, pacman can also install them from Rivetsoft's signed repository: the Arch tab under [Get started](#get-started).
 
-Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see [Softcore](/docs/softcore/) and [Rivet Greeter](/docs/greeter/). Rivet Manager installs Softcore too; Rivet Greeter comes from its archive, or on Arch from the `rivet-greeter` package.
+Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see [Softcore](/docs/softcore/) and [Rivet Greeter](/docs/greeter/). Rivet Manager installs Softcore too, and adds Rivetsoft to the login screen; Rivet Greeter comes from its archive, or on Arch from the `rivet-greeter` package.
 
-To set up a whole computer with the Rivet desktop, [Rivet Mixtape](/docs/mixtape/) installs CachyOS with all of it, kept up to date by pacman.
+To set up a whole computer with the Rivetsoft desktop, [Rivet Mixtape](/docs/mixtape/) installs CachyOS with all of it, kept up to date by pacman.
 
 The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, with its downloads, checksums, notes and GitHub's archive of the source code at its tag, is on the [releases page](/releases/).
 
@@ -43,7 +43,7 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
        <InstallDownloads kind="appimage" slug="manager" />
 
-    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password, except for Softcore's place on the login screen.
+    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password, except to add Rivetsoft to the login screen when you install Softcore.
 
     </Steps>
   </TabItem>
@@ -64,7 +64,7 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
     </Steps>
 
-    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. `rivet-cli` is there too, with [the `rivet` command](/docs/developers/rivet-command/) for making apps. Removing an app, and building the packages yourself, are in [Rivet on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
+    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. `rivet-cli` is there too, with [the `rivet` command](/docs/developers/rivet-command/) for making apps. Removing an app, and building the packages yourself, are in [Rivetsoft on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
   </TabItem>
 </Tabs>
 
@@ -113,7 +113,7 @@ Run the AppImage with `--install-desktop-entry` to put it in your menus. In Rive
 
 ## FreeBSD
 
-Most Rivet apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and rivetctl have FreeBSD builds too, and install and update the others for you.
+Most of Rivetsoft's apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and rivetctl have FreeBSD builds too, and install and update the others for you.
 
 <Steps>
 
@@ -147,7 +147,7 @@ The packages it needs are on [Softcore's page](/docs/softcore/#on-freebsd).
 
 ## Updating
 
-Rivet Manager checks for new versions from its tray icon and updates the apps it installed. Apps from Rivet's Arch repository update with the rest of your system, through `sudo pacman -Syu`. For an AppImage, download the new one and run it in place of the old. For the portable build, run the new release's `install.sh` the same way; it replaces the old version.
+Rivet Manager checks for new versions from its tray icon and updates the apps it installed. Apps from Rivetsoft's Arch repository update with the rest of your system, through `sudo pacman -Syu`. For an AppImage, download the new one and run it in place of the old. For the portable build, run the new release's `install.sh` the same way; it replaces the old version.
 
 ## From source
 

@@ -6,7 +6,7 @@ import rehypeBlogTables from "./src/rehype-blog-tables.mjs";
 import reducedMotionSetting from "./src/a11y/motion-postcss.mjs";
 import { locales } from "./src/i18n/config.ts";
 
-import { allApps, mastodonUrl } from "./src/data/apps.ts";
+import { allApps } from "./src/data/apps.ts";
 
 // The docs sidebar's Apps section: every app with a docs page, by name, held ones too. The shell,
 // Softcore and Rivet Greeter have the Desktop section, and Rivet Manager is with Getting started.
@@ -114,17 +114,7 @@ export default defineConfig({
         // the icon iOS puts on the home screen.
         { tag: "link", attrs: { rel: "icon", href: "/favicon.ico", sizes: "16x16 32x32 48x48" } },
         { tag: "link", attrs: { rel: "apple-touch-icon", href: "/apple-touch-icon.png" } },
-        { tag: "link", attrs: { rel: "me", href: mastodonUrl } },
-        {
-          tag: "script",
-          attrs: {
-            defer: true,
-            src: "https://analytics.rivetsoft.org/script.js",
-            "data-website-id": "6e7cbc54-64b7-4cc5-9304-d5c2dc7a08a0",
-            "data-domains": "rivetsoft.org",
-            "data-do-not-track": "true",
-          },
-        },
+        { tag: "script", attrs: { defer: true, src: "/visits.js" } },
       ],
       sidebar: [
         {

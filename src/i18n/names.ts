@@ -11,7 +11,6 @@ export const names: string[] = [
     "Rivet",
     "Softcore",
     "GitHub",
-    "Mastodon",
     "Bluesky",
     "YouTube",
     "CachyOS",

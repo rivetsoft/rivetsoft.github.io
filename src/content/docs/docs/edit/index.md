@@ -72,7 +72,7 @@ Preferences, AI Tools turns them on or off, one by one, and whether a change wai
 
 ## Build from source
 
-To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+To build it from source, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install edit

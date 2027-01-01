@@ -151,12 +151,12 @@
     "message": "标题为“{0}”的章节",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "download_the_rivet_manager_appimage_5d2c68": {
-    "message": "下载 Rivet Manager 的 AppImage，赋予执行权限，然后运行。接下来由 Rivet Manager 安装各个应用。步骤见<0>安装页面</0>。在 Arch 上，也可以改用 pacman 从 <1>Rivet 的软件仓库</1>安装应用。",
+  "download_the_rivet_manager_appimage_3d8dfa": {
+    "message": "下载 Rivet Manager 的 AppImage，赋予执行权限，然后运行。接下来由 Rivet Manager 安装各个应用。步骤见<0>安装页面</0>。在 Arch 上，也可以改用 pacman 从 <1>Rivetsoft 的软件仓库</1>安装应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "to_try_the_whole_desktop_9b0bbc": {
-    "message": "想在安装任何东西之前先试试整个桌面，可以从 U 盘或虚拟机<0>启动 Rivet Mixtape</0>。它也能安装，装好就是带 Rivet 桌面的 CachyOS。",
+  "to_try_the_whole_desktop_bca0b8": {
+    "message": "想在安装任何东西之前先试试整个桌面，可以从 U 盘或虚拟机<0>启动 Rivet Mixtape</0>。它也能安装，装好就是带 Rivetsoft 桌面的 CachyOS。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_is_the_wayland_68c690": {
@@ -171,8 +171,8 @@
     "message": "<0>Rivet Manager</0> 从 GitHub 发布页安装和更新 Shell 及各个应用，<1>rivetctl</1> 在终端里做同样的事。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_d88862": {
-    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10> 和 <11>Cinema</11> 是应用，<12>Rivet Fetch</12>（<13/>）是终端里的系统概要。<14>Rivet Icons</14> 和 <15>Rivet Cursors</15> 把 Rivet 的图标和指针带到其他桌面。",
+  "rivet_files_ftp_notes_edit_9b425f": {
+    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10> 和 <11>Cinema</11> 是应用，<12>Rivet Fetch</12>（<13/>）是终端里的系统概要。<14>Rivet Icons</14> 和 <15>Rivet Cursors</15> 把 Rivetsoft 的图标和指针带到其他桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
@@ -275,8 +275,8 @@
     "message": "每个应用要求什么权限",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "why_isn_t_rivet_s_cb2105": {
-    "message": "为什么 Rivet 自己的登录还不够？",
+  "why_isn_t_rivetsoft_s_ed0aa0": {
+    "message": "为什么 Rivetsoft 自己的登录还不够？",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_online_accounts_page_7c6c8a": {
@@ -291,8 +291,8 @@
     "message": "资料来源",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "add_your_account_once_in_0376d9": {
-    "message": "在 Rivet Manager → Online Accounts（或任何 Rivet 应用）里添加一次账户，所有 Rivet 应用就都能使用它。",
+  "add_your_account_once_in_e8873f": {
+    "message": "在 Rivet Manager → Online Accounts（或任何 Rivetsoft 应用）里添加一次账户，所有 Rivetsoft 应用就都能使用它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "there_are_three_ways_in_a2bc61": {
@@ -375,8 +375,8 @@
     "message": "<0>Microsoft 完全不接受密码。</0>Outlook.com、Hotmail 和 Live 自 {0}起不再接受其他应用使用密码登录。所有 Microsoft 账户都通过浏览器登录。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "yahoo_has_no_documented_contacts_f177d1": {
-    "message": "<0>Yahoo 没有公开文档说明的通讯录服务器</0>，所以 Rivet 不提供 Yahoo 通讯录。AOL 的应用专用密码只给邮件应用用，所以 Rivet 只在邮件上提供 AOL。",
+  "yahoo_has_no_documented_contacts_25fe2d": {
+    "message": "<0>Yahoo 没有公开文档说明的通讯录服务器</0>，所以 Rivetsoft 不提供 Yahoo 通讯录。AOL 的应用专用密码只给邮件应用用，所以 Rivetsoft 只在邮件上提供 AOL。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "open_the_account_setup_from_13e745": {
@@ -391,8 +391,8 @@
     "message": "按下面的说明填好要求的信息，然后点 <0>Add Account</0> 或 <1>Sign In</1>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_checks_an_app_password_585670": {
-    "message": "Rivet 会先用服务器验证应用专用密码再保存，所以打错了马上就知道。",
+  "the_app_checks_an_app_19994e": {
+    "message": "应用会先用服务器验证应用专用密码再保存，所以打错了马上就知道。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_the_online_accounts_page_868d28": {
@@ -403,12 +403,12 @@
     "message": "Google 顶部最多有三个选项：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "quick_sign_in_rivet_s_7b7b0b": {
-    "message": "<0>Quick Sign-In：</0>Rivet 自己的 Google 应用。它限 100 人使用，登录前 Google 会显示一个警告。见<1>为什么 Rivet 自己的登录还不够？</1>不含 Rivet 应用的构建不会显示这个选项。",
+  "quick_sign_in_rivetsoft_s_703e68": {
+    "message": "<0>Quick Sign-In：</0>Rivetsoft 自己的 Google 应用。它限 100 人使用，登录前 Google 会显示一个警告。见<1>为什么 Rivetsoft 自己的登录还不够？</1>不含 Rivetsoft 应用的构建不会显示这个选项。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "your_own_app_paste_your_ecc498": {
-    "message": "<0>Your Own App：</0>粘贴你应用的 <1>Client ID</1> 和 <2>Client secret</2>。把 Google 给你的 JSON 文件内容粘贴到 <3>Client ID</3> 里，两个字段就会自动填好。设置一次，所有 Rivet 应用都能用。见<4>创建你自己的 Google 应用</4>。",
+  "your_own_app_paste_your_d6d1a8": {
+    "message": "<0>Your Own App：</0>粘贴你应用的 <1>Client ID</1> 和 <2>Client secret</2>。把 Google 给你的 JSON 文件内容粘贴到 <3>Client ID</3> 里，两个字段就会自动填好。设置一次，所有 Rivetsoft 应用都能用。见<4>创建你自己的 Google 应用</4>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "app_password_mail_only_enter_0af952": {
@@ -419,8 +419,8 @@
     "message": "在 Rivet Calendar 中用 Your Own App 添加 Google 账户：已填好 Client ID 和 Client secret，以及 Sign In 按钮",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "quick_sign_in_only_in_dff72c": {
-    "message": "<0>Quick Sign-In：</0>只在包含 Rivet 自己的 Microsoft 应用的构建里才有。目前的发布还没有。",
+  "quick_sign_in_only_in_f7f665": {
+    "message": "<0>Quick Sign-In：</0>只在包含 Rivetsoft 自己的 Microsoft 应用的构建里才有。目前的发布还没有。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "your_own_app_paste_your_51486f": {
@@ -431,8 +431,8 @@
     "message": "Microsoft 账户通过浏览器登录。Outlook.com 不接受邮件应用使用密码。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "enter_your_address_and_an_e12f9c": {
-    "message": "输入你的 <0>Address</0> 和 <1>App password</1>：这是你在服务商那里专门为 Rivet 生成的密码，不是你平时用的密码。<2>Make an App Password</2> 会打开服务商对应的页面。各家的步骤见<3>应用专用密码</3>。",
+  "enter_your_address_and_an_fd4859": {
+    "message": "输入你的 <0>Address</0> 和 <1>App password</1>：这是你在服务商那里专门为 Rivetsoft 生成的密码，不是你平时用的密码。<2>Make an App Password</2> 会打开服务商对应的页面。各家的步骤见<3>应用专用密码</3>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_rivet_calendar_and_rivet_e72400": {
@@ -443,8 +443,8 @@
     "message": "<0>在 Online Accounts 页面上：</0>邮件相关字段和两个服务器，以及一个可选的 <1>Calendars</1> 服务器，用于日历和通讯录。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_password_is_a_ed68ab": {
-    "message": "应用专用密码是你在服务商那里为某一个应用单独生成的密码。Rivet 把它存在你的密钥环里，你随时可以在服务商那里删掉它，不用改你的真实密码。",
+  "an_app_password_is_a_c5c259": {
+    "message": "应用专用密码是你在服务商那里为某一个应用单独生成的密码。应用把它存在你的密钥环里，你随时可以在服务商那里删掉它，不用改你的真实密码。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "turn_on_2_step_verification_54ea9c": {
@@ -459,8 +459,8 @@
     "message": "给它起个名字，比如 Rivet，然后创建。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "copy_the_16_character_code_8a02a7": {
-    "message": "把那串 16 位的代码复制到 Rivet 的 <0>App password</0> 里。",
+  "copy_the_16_character_code_1a93ae": {
+    "message": "把那串 16 位的代码复制到应用的 <0>App password</0> 里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "google_app_passwords_aren_t_dd4ff9": {
@@ -483,8 +483,8 @@
     "message": "在 <0>Sign-In and Security</0> 中选择 <1>App-Specific Passwords</1>，生成一个。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "copy_it_into_app_password_b37aa4": {
-    "message": "把它复制到 Rivet 的 <0>App password</0> 里。",
+  "copy_it_into_app_password_3c0afd": {
+    "message": "把它复制到应用的 <0>App password</0> 里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "you_can_have_up_to_18e337": {
@@ -523,8 +523,8 @@
     "message": "访问权限选择 <0>Mail, Contacts & Calendars</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "fastmail_s_basic_plan_has_41a59b": {
-    "message": "Fastmail 的 Basic 套餐不支持 IMAP、SMTP、CalDAV 和 CardDAV，所以连不上其他应用。在其他套餐上，Rivet 使用 <0/>（993）、<1/>（465）、<2/> 和 <3/>。",
+  "fastmail_s_basic_plan_has_968c86": {
+    "message": "Fastmail 的 Basic 套餐不支持 IMAP、SMTP、CalDAV 和 CardDAV，所以连不上其他应用。在其他套餐上，应用使用 <0/>（993）、<1/>（465）、<2/> 和 <3/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "follow_aol_s_create_and_95aaaa": {
@@ -535,16 +535,16 @@
     "message": "把密码复制到 Rivet 的 <0>App password</0> 里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "your_own_google_app_is_bcdd60": {
-    "message": "你自己的 Google 应用，是你自己的 Google Cloud 项目里的一个登录客户端。创建一次，粘贴到 <0>Your Own App</0> 里，所有 Rivet 应用就都用它登录。",
+  "your_own_google_app_is_b633e7": {
+    "message": "你自己的 Google 应用，是你自己的 Google Cloud 项目里的一个登录客户端。创建一次，粘贴到 <0>Your Own App</0> 里，所有 Rivetsoft 应用就都用它登录。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "personal_mode_is_the_quickest_c8151e": {
     "message": "Personal 模式最快，如果只有你一个人用它登录，就选这个。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "sign_in_to_google_with_ed9b6a": {
-    "message": "用你要在 Rivet 里使用的账户登录 Google，然后前往 <0>console.cloud.google.com/auth/overview/personal?clientType=desktop</0>。这个地址会替你选好 <1>Desktop app</1>。",
+  "sign_in_to_google_with_ae8289": {
+    "message": "用你要在应用里使用的账户登录 Google，然后前往 <0>console.cloud.google.com/auth/overview/personal?clientType=desktop</0>。这个地址会替你选好 <1>Desktop app</1>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "follow_the_steps_google_makes_1a6848": {
@@ -559,8 +559,8 @@
     "message": "如果 Google 提示某些 API 没能开启，就去 API Library 里手动开启（见<0>要开启哪些 API</0>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "in_rivet_choose_your_own_99ecaf": {
-    "message": "在 Rivet 中选择 <0>Your Own App</0>，粘贴 Client ID 和 Client secret，或者把 JSON 文件的全部内容粘贴到 <1>Client ID</1> 里。",
+  "in_the_app_choose_your_32af38": {
+    "message": "在应用中选择 <0>Your Own App</0>，粘贴 Client ID 和 Client secret，或者把 JSON 文件的全部内容粘贴到 <1>Client ID</1> 里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_personal_mode_app_has_ce0617": {
@@ -587,8 +587,8 @@
     "message": "在 <0>Clients</0> 中选择 <1>Create client</1>，类型选 <2>Desktop app</2>。桌面客户端接受任意端口的回环地址，所以不用填重定向地址。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "copy_the_client_id_and_e1a434": {
-    "message": "复制 Client ID 和 Client secret，或者下载 JSON，粘贴到 Rivet 的 <0>Your Own App</0> 里。家里每个人都在自己的电脑上做一遍。",
+  "copy_the_client_id_and_839529": {
+    "message": "复制 Client ID 和 Client secret，或者下载 JSON，粘贴到应用的 <0>Your Own App</0> 里。家里每个人都在自己的电脑上做一遍。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "because_your_app_isn_t_1b9c78": {
@@ -599,8 +599,8 @@
     "message": "你也可以把应用留在 <0>Testing</0> 状态，把每个人加为测试用户（最多 100 人）。但在 Testing 状态下，Google 会在每次授权 7 天后让登录失效，所以每个人每周都得点一次 <1>Reconnect</1>。In production 省事得多。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "in_the_google_cloud_console_931805": {
-    "message": "在 Google Cloud 控制台的 API Library 中，开启你的 Rivet 应用要用的 API：",
+  "in_the_google_cloud_console_3c3244": {
+    "message": "在 Google Cloud 控制台的 API Library 中，开启你的 Rivetsoft 应用要用的 API：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "apis_4ca0a1": {
@@ -623,8 +623,8 @@
     "message": "前往 <0>Entra ID</0>、<1>App registrations</1>，选择 <2>New registration</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "give_it_a_name_such_807887": {
-    "message": "给它起个名字，比如 Rivet。",
+  "give_it_a_name_such_fb5ea1": {
+    "message": "给它起个名字，比如 Rivetsoft。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "under_supported_account_types_choose_cfd4ba": {
@@ -651,20 +651,20 @@
     "message": "从注册的 <1>Overview</1> 中复制 <0>Application (client) ID</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "there_s_no_client_secret_c460e6": {
-    "message": "没有 client secret：Rivet 用不着。",
+  "there_s_no_client_secret_f1743d": {
+    "message": "没有 client secret：Rivetsoft 用不着。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "in_rivet_choose_your_own_ffcf24": {
-    "message": "在 Rivet 中选择 <0>Your Own App</0>，粘贴 Client ID，并把 <1>Accounts</1> 设成和第 4 步一致：",
+  "in_the_app_choose_your_98def9": {
+    "message": "在应用中选择 <0>Your Own App</0>，粘贴 Client ID，并把 <1>Accounts</1> 设成和第 4 步一致：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "you_chose_in_entra_48155f": {
     "message": "你在 Entra 中选的",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "accounts_in_rivet_1208c1": {
-    "message": "Rivet 中的 Accounts",
+  "accounts_in_rivetsoft_f12ab2": {
+    "message": "Rivetsoft 中的 Accounts",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "any_entra_id_tenant_personal_c7f8cb": {
@@ -687,16 +687,16 @@
     "message": "如果注册只接受工作或学校账户，就选 <0>Work or school only</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_personal_only_registration_has_f7ed29": {
-    "message": "只限个人账户的注册必须在 Microsoft 的个人账户地址登录，你选 <0>Personal only</0> 时 Rivet 就会这么做。",
+  "a_personal_only_registration_has_6ba64e": {
+    "message": "只限个人账户的注册必须在 Microsoft 的个人账户地址登录，你选 <0>Personal only</0> 时应用就会这么做。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "signing_in_to_imap_and_ba0264": {
     "message": "用 Microsoft 登录 IMAP 和 SMTP 适用于 Outlook.com 和 Microsoft 365。工作或学校组织可以为其成员关闭 IMAP、SMTP 或用户同意，而且只有其管理员能重新打开。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "when_you_sign_in_google_b90cf1": {
-    "message": "登录时，Google 或 Microsoft 会列出应用请求访问的内容。下面就是这些作用域，直接取自 Rivet 的代码：",
+  "when_you_sign_in_google_64965c": {
+    "message": "登录时，Google 或 Microsoft 会列出应用请求访问的内容。下面就是这些作用域，直接取自 Rivetsoft 的代码：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "https_www_googleapis_com_auth_b6c69a": {
@@ -715,24 +715,24 @@
     "message": "<0>Calendar</0> 要读取和修改你的事件，所以请求读写权限。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "lets_rivet_stay_signed_in_c354e6": {
-    "message": "让 Rivet 保持 Microsoft 登录状态，不用再问你。",
+  "lets_the_apps_stay_signed_e2005c": {
+    "message": "让应用保持 Microsoft 登录状态，不用再问你。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "because_google_wants_a_paid_81f226": {
     "message": "因为 Google 要求为此付费做安全审计，而我们没买。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "gmail_s_scope_is_one_3434dc": {
-    "message": "Gmail 的 <0/> 作用域属于 Google 所说的受限作用域。使用它的应用要想让任何人都能登录，Google 要求先通过验证，并每年做一次安全评估（CASA），费用由应用开发者承担。Rivet 不打算付这笔钱，所以 Rivet 自己的 Google 应用 <1>Quick Sign-In</1> 会显示 Google 的未验证应用警告，而且总共只能让 100 个人登录。名额用完就没了。",
+  "gmail_s_scope_is_one_8f2632": {
+    "message": "Gmail 的 <0/> 作用域属于 Google 所说的受限作用域。使用它的应用要想让任何人都能登录，Google 要求先通过验证，并每年做一次安全评估（CASA），费用由应用开发者承担。Rivetsoft 不打算付这笔钱，所以 Rivetsoft 自己的 Google 应用 <1>Quick Sign-In</1> 会显示 Google 的未验证应用警告，而且总共只能让 100 个人登录。名额用完就没了。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "your_own_app_is_just_19c4a8": {
     "message": "你自己的应用和我们的一样私密：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_runs_on_your_computer_b727fa": {
-    "message": "Rivet 运行在你的电脑上。登录过程从你的浏览器到 Google 或 Microsoft，再回到你电脑上的 Rivet，走的是回环地址并使用 PKCE。",
+  "rivetsoft_s_apps_run_on_7cc57f": {
+    "message": "Rivetsoft 的应用运行在你的电脑上。登录过程从你的浏览器到 Google 或 Microsoft，再回到你电脑上的应用，走的是回环地址并使用 PKCE。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "tokens_passwords_and_client_secrets_31b372": {
@@ -899,8 +899,8 @@
     "message": "应用 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_rivet_app_by_what_d1dedb": {
-    "message": "按用途列出所有 Rivet 应用，附带各自的文档和页面链接。",
+  "rivetsoft_s_apps_by_what_4acd3a": {
+    "message": "按用途列出所有 Rivetsoft 应用，附带各自的文档和页面链接。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "each_app_runs_on_its_c1939c": {
@@ -1103,12 +1103,12 @@
     "message": "在偏好设置的 AI Tools 中可以逐个开关这些工具，并设置改动是否要等你点头；删除或替换东西的工具总是会先问。<0/> 把同样的工具和其他应用的工具一起提供。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_calendar_is_an_alpha_000fdf": {
-    "message": "Rivet Calendar 还是 Alpha 版：它的发布都是预发布版。当前的下载在 <0>Calendar 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivet 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
+  "rivet_calendar_is_an_alpha_cec0f9": {
+    "message": "Rivet Calendar 还是 Alpha 版：它的发布都是预发布版。当前的下载在 <0>Calendar 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivetsoft 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_build_of_your_own_a01c8a": {
-    "message": "自己构建的版本没有 Rivet 的 Google 和 Microsoft 客户端 ID（它们不在仓库里），所以第一次添加这类账户时会让你填自己的（<0/>）。下载版自带这些 ID。",
+  "a_build_of_your_own_6e9ced": {
+    "message": "自己构建的版本没有 Rivetsoft 的 Google 和 Microsoft 客户端 ID（它们不在仓库里），所以第一次添加这类账户时会让你填自己的（<0/>）。下载版自带这些 ID。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_calendar_b9e6f3": {
@@ -1179,8 +1179,8 @@
     "message": "libmpv1",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_arch_package_brings_8e7255": {
-    "message": "（Rivet 的 Arch 软件包会自带）",
+  "rivetsoft_s_arch_package_brings_567a3a": {
+    "message": "（Rivetsoft 的 Arch 软件包会自带）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_fedora_the_package_doesn_720286": {
@@ -1455,8 +1455,8 @@
     "message": "流媒体和网址、重启后保留的队列、均衡器，以及章节菜单。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_current_downloads_are_on_bc5080": {
-    "message": "当前的下载在 <0>Cinema 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivet 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
+  "the_current_downloads_are_on_da781b": {
+    "message": "当前的下载在 <0>Cinema 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivetsoft 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_cinema_50ce6c": {
@@ -1539,8 +1539,8 @@
     "message": "绑定 <0/>。它会取色、复制、把颜色存进历史记录并显示一条通知。Softcore 的写法：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_color_is_an_alpha_f855c0": {
-    "message": "Rivet Color 还是 Alpha 版：它的发布都是预发布版。当前的下载在 <0>Color 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivet 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
+  "rivet_color_is_an_alpha_cbc440": {
+    "message": "Rivet Color 还是 Alpha 版：它的发布都是预发布版。当前的下载在 <0>Color 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivetsoft 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_color_4b9e8e": {
@@ -1551,8 +1551,8 @@
     "message": "配色原理 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_color_files_rivet_reads_7d23e7": {
-    "message": "Rivet 读取哪些配色文件、多久检查一次，以及强调色和预设的名称。",
+  "the_color_files_rivetsoft_s_370cd4": {
+    "message": "Rivetsoft 的应用读取哪些配色文件、多久检查一次，以及强调色和预设的名称。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_files_6d720f": {
@@ -1583,8 +1583,8 @@
     "message": "应用跟随一个配色文件。Matugen 能写它，其他任何工具也能。Rivet Shell 还能把预设写进它自己的文件。文件一变，窗口就换装，不用重启。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "both_rivet_files_are_css_19c499": {
-    "message": "两个 Rivet 文件都是 CSS，放在你的配置目录里（通常是 <0/>）：",
+  "both_of_rivetsoft_s_files_0ad5e0": {
+    "message": "两个 Rivetsoft 文件都是 CSS，放在你的配置目录里（通常是 <0/>）：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "is_written_by_rivet_shell_5081be": {
@@ -1599,8 +1599,8 @@
     "message": "在这两个之后，应用会按以下顺序读取 GTK 文件：<0/>、<1/>、<2/>、<3/>。其中的 <4/> 会被跟进读取。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_apps_also_read_the_b629c0": {
-    "message": "应用还会读取 <0/> 里列出的模板和输出，所以 matugen 为其他程序生成的颜色也会被采用。这些文件和 GTK 文件之间，较新的那个生效；Rivet 自己的两个文件永远排在最前。",
+  "the_apps_also_read_the_94052e": {
+    "message": "应用还会读取 <0/> 里列出的模板和输出，所以 matugen 为其他程序生成的颜色也会被采用。这些文件和 GTK 文件之间，较新的那个生效；Rivetsoft 自己的两个文件永远排在最前。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_lines_look_like_this_414b79": {
@@ -1631,12 +1631,12 @@
     "message": "装了 qt6ct 后，Rivet Shell 会用上面的颜色生成一个配色方案，写到你配置目录下的 <0/>（和 <1/>），颜色变了就重新写。已打开的 Qt 应用大约 3 秒后换装。开关在 Rivet Shell 设置的 App Colors, Apps built with Qt 里，默认开启。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "qt6ct_s_own_settings_when_a9757a": {
-    "message": "<0>qt6ct 自己的设置。</0>如果 <1/> 还不存在，Rivet 会写一个选中它配色方案的文件。如果已经存在，Rivet 就不去碰它，直到你按下“Use These Colors”，这会在 <4/> 下设置 <2/> 和 <3/>，其他行都保留。之后你在 qt6ct 里选的方案优先。",
+  "qt6ct_s_own_settings_when_0188ad": {
+    "message": "<0>qt6ct 自己的设置。</0>如果 <1/> 还不存在，Rivetsoft 的应用会写一个选中它们配色方案的文件。如果已经存在，它们就不去碰它，直到你按下“Use These Colors”，这会在 <4/> 下设置 <2/> 和 <3/>，其他行都保留。之后你在 qt6ct 里选的方案优先。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_session_qt_loads_qt6ct_366bd7": {
-    "message": "<0>会话。</0>只有 <1/> 指定了 qt6ct，Qt 才会加载它。在使用 Rivet 配色方案期间，Softcore 会为它启动的程序把它设为 <2/>（qt6ct 也认这个名字），Rivet Shell 对从启动器和 Dock 打开的应用以及由 D-Bus 或 systemd 启动的应用也这么做。如果你的会话已经设置了 <3/>，就保留你的。在 KDE Plasma 下什么都不设，因为 Plasma 自己会给 Qt 应用上色。",
+  "the_session_qt_loads_qt6ct_5263e3": {
+    "message": "<0>会话。</0>只有 <1/> 指定了 qt6ct，Qt 才会加载它。在使用 Rivetsoft 配色方案期间，Softcore 会为它启动的程序把它设为 <2/>（qt6ct 也认这个名字），Rivet Shell 对从启动器和 Dock 打开的应用以及由 D-Bus 或 systemd 启动的应用也这么做。如果你的会话已经设置了 <3/>，就保留你的。在 KDE Plasma 下什么都不设，因为 Plasma 自己会给 Qt 应用上色。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "restarts_apps_that_were_open_ce0db3": {
@@ -1655,8 +1655,8 @@
     "message": "在 Rivet Shell 的 Settings, Appearance, Colors 中选择 An Accent。共有九种强调色：Blue、Green、Teal、Purple、Pink、Yellow、Orange、Red、Gray。深浅色可选 Follow System、Light 或 Dark。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "style_on_the_same_page_4baecb": {
-    "message": "同一页上的 Style 是另一回事：Modern、Retro、Glass 或 Aged Beige，作用于 Shell 和每个 Rivet 应用。<0>Rivet Shell</0> 里有更多选项。",
+  "style_on_the_same_page_7389e5": {
+    "message": "同一页上的 Style 是另一回事：Modern、Retro、Glass 或 Aged Beige，作用于 Shell 和每个 Rivetsoft 应用。<0>Rivet Shell</0> 里有更多选项。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_preset_list_is_the_f5aafd": {
@@ -1679,8 +1679,8 @@
     "message": "参与贡献 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "set_up_a_computer_find_f8a36c": {
-    "message": "配好电脑，摸清代码结构，然后给 Rivet 提交改动。",
+  "set_up_a_computer_find_59e60c": {
+    "message": "配好电脑，摸清代码结构，然后给 Rivetsoft 提交改动。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_s_welcome_48b38c": {
@@ -1727,8 +1727,8 @@
     "message": "本网站",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_is_four_repositories_on_2aa7f2": {
-    "message": "Rivet 由 GitHub 上的四个仓库组成：",
+  "rivetsoft_is_four_repositories_on_9a4265": {
+    "message": "Rivetsoft 由 GitHub 上的四个仓库组成：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivetsoft_apps_softcore_rivet_shell_1b805f": {
@@ -1747,8 +1747,8 @@
     "message": "<0>rivetsoft/rivet-mixtape</0>：Rivet Mixtape，可启动的 ISO，也能安装桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "read_the_rivet_ethos_first_f4e892": {
-    "message": "先读一读 <0>Rivet 的理念</0>。它很短，下面大部分规则的来由都在里面。",
+  "read_the_rivetsoft_ethos_first_316506": {
+    "message": "先读一读 <0>Rivetsoft 的理念</0>。它很短，下面大部分规则的来由都在里面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_make_an_app_of_3751d5": {
@@ -1767,8 +1767,8 @@
     "message": "给应用、Shell 或共享 crate 的<0>修复和新功能</0>。大改动请先开个 issue，我们先把方向商量好。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "new_apps_building_a_rivet_e82057": {
-    "message": "<0>新应用。</0>大纲见<1>构建 Rivet 应用</1>。",
+  "new_apps_building_a_rivetsoft_8d9f6c": {
+    "message": "<0>新应用。</0>大纲见<1>构建 Rivetsoft 应用</1>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "shell_plugins_a_plugin_is_47f957": {
@@ -1779,8 +1779,8 @@
     "message": "本站的<0>文档修正</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "translations_besides_english_most_of_9fba1f": {
-    "message": "<0>翻译。</0>除了英文，大多数应用还支持西班牙语、德语、法语、巴西葡萄牙语、日语和简体中文。这些翻译是机器起草的，欢迎会这门语言的人来修正。每个应用的文字都在它的 <1/> 文件夹里，修正或新增翻译的规则见<2>Rivet in other languages</2>。",
+  "translations_besides_english_most_of_c8fee0": {
+    "message": "<0>翻译。</0>除了英文，大多数应用还支持西班牙语、德语、法语、巴西葡萄牙语、日语和简体中文。这些翻译是机器起草的，欢迎会这门语言的人来修正。每个应用的文字都在它的 <1/> 文件夹里，修正或新增翻译的规则见<2>Rivetsoft in other languages</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bugs_go_in_the_issues_1eb09b": {
@@ -1827,8 +1827,8 @@
     "message": "rivet-look",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_shared_look_the_theme_818557": {
-    "message": "共用的外观：主题、实时跟随的桌面配色、字体、图标主题、Rivet 自己的图标、快捷面板、应用内窗口、代码配色",
+  "the_shared_look_the_theme_19ecca": {
+    "message": "共用的外观：主题、实时跟随的桌面配色、字体、图标主题、Rivetsoft 自己的图标、快捷面板、应用内窗口、代码配色",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_kit_db3c01": {
@@ -1979,8 +1979,8 @@
     "message": "看得见的改动，请在拉取请求里附上截图。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_is_clean_room_work_7916ca": {
-    "message": "Rivet 是净室开发。不要从其他项目粘贴代码，哪怕是宽松许可的也不行。读他们的文档，然后写我们自己的。依赖以 crate 形式按各自的许可引入，Rivet 保持 MIT 或 Apache-2.0：",
+  "rivetsoft_is_clean_room_work_1b862b": {
+    "message": "Rivetsoft 是净室开发。不要从其他项目粘贴代码，哪怕是宽松许可的也不行。读他们的文档，然后写我们自己的。依赖以 crate 形式按各自的许可引入，Rivetsoft 保持 MIT 或 Apache-2.0：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "no_dependency_under_the_gpl_f90bc9": {
@@ -2023,16 +2023,16 @@
     "message": "下一页 <0/> <1>构建应用</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "building_a_rivet_app_rivetsoft_78a86c": {
-    "message": "构建 Rivet 应用 | Rivetsoft",
+  "building_a_rivetsoft_app_rivetsoft_37c790": {
+    "message": "构建 Rivetsoft 应用 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "building_a_rivet_app_07f244": {
-    "message": "构建 Rivet 应用",
+  "building_a_rivetsoft_app_deb8cc": {
+    "message": "构建 Rivetsoft 应用 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_outline_for_adding_a_b4f169": {
-    "message": "往 Rivet 工作空间里添加新应用的大纲，从第一个文件夹到第一次发布。",
+  "an_outline_for_adding_a_ea8016": {
+    "message": "往 Rivetsoft 工作空间里添加新应用的大纲，从第一个文件夹到第一次发布。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "1_the_folder_4ad4f2": {
@@ -2123,8 +2123,8 @@
     "message": "需要的东西某个应用里已经有了，但还没有 crate？先在单独的提交里把它提取到 crate 中，并在该 crate 的 README 里说明。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_compiles_against_the_crates_c81a2a": {
-    "message": "这段代码针对 <0/> 上的 crate 可以编译，并通过 clippy。它会打开一个 Rivet 外观的窗口，跟随桌面配色，维护一个设置文件，还能用 <1/> 把自己绘制成 PNG。",
+  "this_compiles_against_the_crates_6412db": {
+    "message": "这段代码针对 <0/> 上的 crate 可以编译，并通过 clippy。它会打开一个 Rivetsoft 外观的窗口，跟随桌面配色，维护一个设置文件，还能用 <1/> 把自己绘制成 PNG。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_real_app_splits_this_349d32": {
@@ -2223,16 +2223,16 @@
     "message": "上一页 <0/> <1>参与贡献</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_ethos_rivetsoft_161bb9": {
-    "message": "Rivet 的理念 | Rivetsoft",
+  "the_rivetsoft_ethos_rivetsoft_edf3cf": {
+    "message": "Rivetsoft 的理念 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_ethos_5afbc9": {
-    "message": "Rivet 的理念",
+  "the_rivetsoft_ethos_7d8b9c": {
+    "message": "Rivetsoft 的理念 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_rivet_is_built_on_ce478e": {
-    "message": "Rivet 建立在什么之上，以及每个部分为什么是现在这个样子。",
+  "what_rivetsoft_is_built_on_31179d": {
+    "message": "Rivetsoft 建立在什么之上，以及每个部分为什么是现在这个样子。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivetsoft_is_built_for_fun_09b3bc": {
@@ -2247,8 +2247,8 @@
     "message": "<0>Rust 和 egui，没有 GTK 或 Qt。</0>每个应用都用同一个工具包绘制，所以菜单、偏好设置和快捷面板（<1/>）处处相同。共享 crate 里的一个修复，会同时惠及所有应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "standard_ways_over_private_ones_149df4": {
-    "message": "<0>标准做法优先于私有做法。</0>通知、托盘、媒体键、文件选择器、书签和默认应用都走 freedesktop 接口和桌面自己的文件。Rivet 应用能和其他桌面的应用配合，其他桌面的应用也能和 Rivet 配合。",
+  "standard_ways_over_private_ones_791702": {
+    "message": "<0>标准做法优先于私有做法。</0>通知、托盘、媒体键、文件选择器、书签和默认应用都走 freedesktop 接口和桌面自己的文件。Rivetsoft 应用能和其他桌面的应用配合，其他桌面的应用也能和 Rivetsoft 配合。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_frame_never_waits_reading_e350a1": {
@@ -2259,8 +2259,8 @@
     "message": "<0>省内存，反应快。</0>每个应用都用同样的方式设置内存，并把释放的内存还给系统。号称更快或更小的改动，都要前后各测一次，并把数字记下来。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "general_not_for_one_machine_959fdb": {
-    "message": "<0>通用，而不是只为一台机器。</0>不写死路径、合成器或硬件。Rivet 检查有什么，没有的就略过，屏幕上不报错。",
+  "general_not_for_one_machine_232cc8": {
+    "message": "<0>通用，而不是只为一台机器。</0>不写死路径、合成器或硬件。应用检查有什么，没有的就略过，屏幕上不报错。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "zero_telemetry_the_apps_collect_2aaab7": {
@@ -2271,8 +2271,8 @@
     "message": "<0>朴素、平和的措辞。</0>标签说明一样东西是干什么的。错误信息说明发生了什么、接下来该怎么办。应用里没有感叹号；感叹号全留给了首页。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "our_own_code_rivet_is_141056": {
-    "message": "<0>我们自己的代码。</0>Rivet 是原创作品，不是分支，也没有复制别人的源码。库按各自的许可引入，Rivet 保持 MIT 或 Apache-2.0：构建时不打包、不链接任何 GPL 或 LGPL 的东西。应用需要这类库时，在运行时使用系统里的副本，或者把它作为独立程序运行。",
+  "our_own_code_rivetsoft_is_5b9515": {
+    "message": "<0>我们自己的代码。</0>Rivetsoft 是原创作品，不是分支，也没有复制别人的源码。库按各自的许可引入，Rivetsoft 保持 MIT 或 Apache-2.0：构建时不打包、不链接任何 GPL 或 LGPL 的东西。应用需要这类库时，在运行时使用系统里的副本，或者把它作为独立程序运行。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "real_screenshots_or_none_every_370ff8": {
@@ -2287,8 +2287,8 @@
     "message": "<0>机器人干活，人类掌舵。</0>正如首页所说，我们让机器人替我们干活。AI 代理写了大部分代码，由一个人决定做什么、检查结果、决定发布什么。满怀潦草的爱，自豪地 vibe coding 而成。吉祥物 Rivet 没看过代码。他只是颗铆钉。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "ready_to_help_contributing_has_ae4da1": {
-    "message": "想帮忙？步骤见<0>参与贡献</0>，<1>构建 Rivet 应用</1>会带你走一遍新应用的流程。",
+  "ready_to_help_contributing_has_ea885b": {
+    "message": "想帮忙？步骤见<0>参与贡献</0>，<1>构建 Rivetsoft 应用</1>会带你走一遍新应用的流程。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_releasing_your_app_745610": {
@@ -2299,8 +2299,8 @@
     "message": "下一页 <0/> <1>隐私</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_cursors_installs_rivet_s_6ab5c6": {
-    "message": "rivet-cursors 把 Rivet 的 Modern、Retro、Glass 和 Beige 指针安装成任何桌面都能用的光标主题。",
+  "rivet_cursors_installs_rivetsoft_s_7dcd33": {
+    "message": "rivet-cursors 把 Rivetsoft 的 Modern、Retro、Glass 和 Beige 指针安装成任何桌面都能用的光标主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "use_it_377f41": {
@@ -2311,8 +2311,8 @@
     "message": "配合 {0}",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "installs_rivet_s_modern_retro_2637f9": {
-    "message": "把 Rivet 的 Modern、Retro、Glass 和 Beige 指针，以及插件添加的指针，安装成你的桌面和应用都能用的光标主题：GNOME、KDE Plasma、niri、Hyprland 和 Sway 等等，还有自己加载光标的应用，比如 GTK 3 和 X11 程序。",
+  "installs_rivetsoft_s_modern_retro_c50d32": {
+    "message": "把 Rivetsoft 的 Modern、Retro、Glass 和 Beige 指针，以及插件添加的指针，安装成你的桌面和应用都能用的光标主题：GNOME、KDE Plasma、niri、Hyprland 和 Sway 等等，还有自己加载光标的应用，比如 GTK 3 和 X11 程序。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_cursors_list_in_rivet_a0f127": {
@@ -2367,12 +2367,12 @@
     "message": "每个主题都在一个文件夹里同时包含 Xcursor 主题和 hyprcursor 主题。安装好的主题无法跟随桌面的强调色，所以 Retro 的阴影和忙碌圆环是橙色的，除非 <0/> 指定了别的颜色。<1/> 会不生成 hyprcursor 主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_draws_the_same_cursors_5b23e3": {
-    "message": "Softcore 自己就会按桌面的风格和强调色绘制同样的光标，并为它启动的应用安装Rivet 的四个主题。只有在其他桌面上才需要 <0/>。<1>Softcore 的设置</1>里讲了 <2/>。",
+  "softcore_draws_the_same_cursors_0aa5d0": {
+    "message": "Softcore 自己就会按桌面的风格和强调色绘制同样的光标，并为它启动的应用安装Rivetsoft 的四个主题。只有在其他桌面上才需要 <0/>。<1>Softcore 的设置</1>里讲了 <2/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_cursors_is_an_alpha_86c42f": {
-    "message": "Rivet Cursors 还是 Alpha 版：发布的都是预发布版。Rivet Manager 把它列在 Utilities 下，<0/> 也能安装它；在 Arch 上，从 <2>Rivet 的软件仓库</2>安装 <1/>。当前的下载在 <3>Cursors 页面</3>上。从仓库构建：",
+  "rivet_cursors_is_an_alpha_ac1d68": {
+    "message": "Rivet Cursors 还是 Alpha 版：发布的都是预发布版。Rivet Manager 把它列在 Utilities 下，<0/> 也能安装它；在 Arch 上，从 <2>Rivetsoft 的软件仓库</2>安装 <1/>。当前的下载在 <3>Cursors 页面</3>上。从仓库构建：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "removing_the_program_leaves_installed_d796a5": {
@@ -2383,8 +2383,8 @@
     "message": "入门 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_the_rivet_command_make_ebf3ff": {
-    "message": "安装 rivet 命令，用 rivet new 新建一个 Rivet 应用，然后运行、检查并绘制它的截图。",
+  "install_the_rivet_command_make_9eb7a9": {
+    "message": "安装 rivet 命令，用 rivet new 新建一个 Rivetsoft 应用，然后运行、检查并绘制它的截图。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_the_rivet_command_c43cdb": {
@@ -2399,16 +2399,16 @@
     "message": "下一步",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_rivet_app_is_a_47164e": {
-    "message": "Rivet 应用是基于 Rivet 共享 crate 构建的 Rust 程序。窗口、外观、工具栏、侧边栏、偏好设置、菜单和设置文件都来自这些 crate，所以新应用从第一次构建起就和其他应用长得一样、用起来一样。剩下要写的，只有应用自己的数据和页面。",
+  "a_rivetsoft_app_is_a_682973": {
+    "message": "Rivetsoft 应用是基于 Rivetsoft 共享 crate 构建的 Rust 程序。窗口、外观、工具栏、侧边栏、偏好设置、菜单和设置文件都来自这些 crate，所以新应用从第一次构建起就和其他应用长得一样、用起来一样。剩下要写的，只有应用自己的数据和页面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_command_does_the_rest_cac416": {
     "message": "<0/> 命令包办剩下的事：新建应用、运行、对照共享 crate 检查、绘制截图以及发布。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "is_early_apps_are_made_19911c": {
-    "message": "还处于早期阶段。目前应用都在 Rivet 的仓库里创建，有些命令还是通过旧脚本运行。<0>发布你的应用</0>说明了自己的应用接下来会有什么。",
+  "is_early_apps_are_made_a686f5": {
+    "message": "还处于早期阶段。目前应用都在 Rivetsoft 的仓库里创建，有些命令还是通过旧脚本运行。<0>发布你的应用</0>说明了自己的应用接下来会有什么。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "you_need_rust_git_and_2fbab4": {
@@ -2459,8 +2459,8 @@
     "message": "然后填好应用的数据和页面，每次改动后重新运行 <0/> 和 <1/>。检查通过不等于审查过了：去看看那张图。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "anatomy_the_parts_of_a_b5218c": {
-    "message": "<0>结构剖析</0>：Rivet 应用窗口的各个部分，以及绘制每个部分的 API。",
+  "anatomy_the_parts_of_a_0a9f3f": {
+    "message": "<0>结构剖析</0>：Rivetsoft 应用窗口的各个部分，以及绘制每个部分的 API。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "components_each_shared_part_in_2774f3": {
@@ -2495,16 +2495,16 @@
     "message": "下一页 <0/> <1>结构剖析</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "anatomy_of_a_rivet_app_726561": {
-    "message": "Rivet 应用窗口结构剖析 | Rivetsoft",
+  "anatomy_of_a_rivetsoft_app_63882c": {
+    "message": "Rivetsoft 应用窗口结构剖析 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "anatomy_of_a_rivet_app_60699b": {
-    "message": "Rivet 应用窗口结构剖析",
+  "anatomy_of_a_rivetsoft_app_ffcafd": {
+    "message": "Rivetsoft 应用窗口结构剖析 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_parts_every_rivet_app_0d10ab": {
-    "message": "每个 Rivet 应用窗口共有的部分，带编号，并注明绘制每个部分的 crate 和函数。",
+  "the_parts_the_windows_of_fb20b9": {
+    "message": "每个 Rivetsoft 应用窗口共有的部分，带编号，并注明绘制每个部分的 crate 和函数。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "toolbar_symbols_the_retro_box_cca4d8": {
@@ -2515,12 +2515,12 @@
     "message": "列表和小控件",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_rivet_app_is_built_345d90": {
-    "message": "每个 Rivet 应用都由同样的部件构成。下面的图片由 crate 自己绘制（<0/>，来自 <1/>），所以展示的就是这些部件今天的样子，每个部件都有编号，并注明绘制它的调用。<2>组件</2>会单独展示每个部件的浅色和深色样子。",
+  "every_rivetsoft_app_is_built_48a292": {
+    "message": "Rivetsoft 的每个应用都由同样的部件构成。下面的图片由 crate 自己绘制（<0/>，来自 <1/>），所以展示的是部件现在的样子，每个部件都标了编号和绘制它的调用。<2>组件</2>单独展示每个部件，分浅色和深色。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_rivet_app_window_each_2acad5": {
-    "message": "一个 Rivet 应用窗口，每个共享部件都标了编号和绘制它的调用",
+  "a_rivetsoft_app_window_each_67fbd9": {
+    "message": "一个 Rivetsoft 应用窗口，每个共享部件都标了编号和绘制它的调用",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "preferences_on_its_keyboard_and_e61453": {
@@ -2747,8 +2747,8 @@
     "message": "<0>工具栏：</0><1/> 是顶部的那一栏，高度永远是 <2/>（50）。上面的按钮是 <5/>（34×32）尺寸的 <3/> 和 <4/>，最右边是三道杠的 <6/>。任何在内容上方有一排按钮的应用都用它，媒体类应用也不例外。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "symbols_is_rivet_s_one_cced24": {
-    "message": "<0>符号：</0><1/> 是 Rivet 唯一一套手绘符号（播放、暂停、下一个、上一个、关闭、查找、缩放、旋转、打开、保存、后退、前进、录制、更多以及 <2/> 里的其余符号），线宽统一来自主题（<3/>，Retro 下更粗）。把 <4/> 直接传给 <5/>，或者用 <6/> 或 <7/> 画一个。凡是应用本来要自己画符号、或退而用 emoji 或 Unicode 箭头的地方，都用它；图标主题里的图标仍用于文件、文件夹和应用。",
+  "symbols_is_rivetsoft_s_one_419756": {
+    "message": "<0>符号：</0><1/> 是 Rivetsoft 唯一一套手绘符号（播放、暂停、下一个、上一个、关闭、查找、缩放、旋转、打开、保存、后退、前进、录制、更多以及 <2/> 里的其余符号），线宽统一来自主题（<3/>，Retro 下更粗）。把 <4/> 直接传给 <5/>，或者用 <6/> 或 <7/> 画一个。凡是应用本来要自己画符号、或退而用 emoji 或 Unicode 箭头的地方，都用它；图标主题里的图标仍用于文件、文件夹和应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_retro_box_gives_a_2313e2": {
@@ -2859,8 +2859,8 @@
     "message": "组件 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "each_shared_part_of_a_935e35": {
-    "message": "Rivet 应用的每个共享部件的浅色和深色样子、绘制它的调用，以及什么时候用它。",
+  "each_shared_part_of_a_a318cc": {
+    "message": "Rivetsoft 应用的每个共享部件的浅色和深色样子、绘制它的调用，以及什么时候用它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "menus_e7c380": {
@@ -2943,8 +2943,8 @@
     "message": "所有符号",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_part_a_rivet_app_f856f7": {
-    "message": "Rivet 应用共享的每个部件，按共享 crate 绘制的样子，浅色和深色都有。每一节都写了绘制它的调用、什么时候用，以及能找出自己另画一套的应用的 <0/> 规则。你需要的部件在这里，就用它的调用；没有的话，把它加进 crate，而不是只加进某一个应用（<1>AGENTS.md</1>）。",
+  "every_part_a_rivetsoft_app_4bf6cf": {
+    "message": "Rivetsoft 应用共享的每个部件，按共享 crate 绘制的样子，浅色和深色都有。每一节都写了绘制它的调用、什么时候用，以及能找出自己另画一套的应用的 <0/> 规则。你需要的部件在这里，就用它的调用；没有的话，把它加进 crate，而不是只加进某一个应用（<1>AGENTS.md</1>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_pictures_are_drawn_by_d9274e": {
@@ -3191,6 +3191,10 @@
     "message": "<0>何时用：</0>每个对话框或页面只有一个主按钮；危险按钮只用于删除东西的操作。<1/> 在少数几个视图中选一个。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "glow_primary_and_danger_buttons_a59023": {
+    "message": "<0>光晕：</0>主按钮和危险按钮在指针下发光，颜色为强调色和红色（<1/>）。<2/> 给保持朴素外观的按钮加上自己的光晕：<3/> 用于 Remove 或 Forget，<4/>（绿色）用于 Allow 之类的肯定操作。普通按钮不发光。桌面在其外观文件中用 <5/> 关闭它，每个应用的 Appearance 页面和 Rivet Shell 的 Settings都可以切换。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "check_text_on_a_fill_0a7cd4": {
     "message": "<0>检查：</0><1/>、<2/>、<3/>、<4/>（填充色上的文字用 <5/>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3227,8 +3231,12 @@
     "message": "<0>何时用：</0>放在侧边栏最后，单独隔开（<1/>），不带标题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_has_five_sets_of_8f30de": {
-    "message": "Rivet 有五套图标，各司其职。<0>图标</0>按名称列出了每一个，以及绘制它的调用，浅色、深色、Modern 和 Retro 都有。",
+  "rivetsoft_has_five_sets_of_2e5a8a": {
+    "message": "Rivetsoft 有五套图标，各司其职。<0>图标</0>按名称列出了每一个，以及绘制它的调用，浅色、深色、Modern 和 Retro 都有。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "which_icons_an_app_draws_ef1403": {
+    "message": "应用用哪套图标绘制文件只是一个选项，<0/>：Rivet 的图标集（默认，即空的 <1/>）、桌面的主题（<2/>）或按名称指定的已安装主题。没有这个设置的应用使用 <3/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "set_448ab7": {
@@ -3255,20 +3263,20 @@
     "message": "rivet_look::builtin_icons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "files_folders_drives_and_places_13ae99": {
-    "message": "文件、文件夹、驱动器和位置，用 Rivet 自己的彩色图标，按调色板上色；以及工具栏、侧边栏和偏好设置用的符号图标，按 freedesktop 名称",
+  "files_folders_drives_and_places_4ea372": {
+    "message": "文件、文件夹、驱动器和位置使用 Rivet 自己的彩色图标，按调色板上色：每个应用的默认选择；另有按 freedesktop 名称提供的符号图标，用于工具栏、侧边栏和偏好设置",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "with_the_built_in_set_cff7c5": {
-    "message": "开启内置图标集（<0/>）时，符号图标用 <1/>",
+  "and_each_frame_then_for_897737": {
+    "message": "并在每一帧 <0/>，然后 <1/>；符号图标用 <2/>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_desktop_s_icon_theme_986b9f": {
     "message": "桌面的图标主题",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "apps_and_files_in_the_91cc41": {
-    "message": "应用和文件使用用户选的主题（Papirus、Adwaita 等），通过以下方式查找：",
+  "app_icons_names_rivet_s_eb1af5": {
+    "message": "应用图标、Rivet 图标集里没有图标的名称，以及用户选择主题时的文件（<0/> 或 <1/>），通过以下方式查找",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_look_mdi_7ce9e7": {
@@ -3335,8 +3343,8 @@
     "message": "Crate 库 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_each_of_rivet_s_21a4cf": {
-    "message": "Rivet 每个共享 Rust crate 的用途，从窗口外观到日历。",
+  "what_each_of_rivetsoft_s_c320bc": {
+    "message": "Rivetsoft 每个共享 Rust crate 的用途，从窗口外观到日历。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "crates_that_draw_72bebb": {
@@ -3347,16 +3355,16 @@
     "message": "没有界面的 crate",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_apps_share_their_4952fc": {
-    "message": "Rivet 的应用通过 <0>apps 仓库</0>里的 crate 共享代码。大多数应用从四个开始：<1/> 管窗口和外观，<2/> 管截图和检查，<3/> 管桌面的文件夹和文件，<4/> 管菜单。<5/> 会替你加上。",
+  "rivetsoft_s_apps_share_their_918166": {
+    "message": "Rivetsoft 的应用通过 <0>apps 仓库</0>里的 crate 共享代码。大多数应用从四个开始：<1/> 管窗口和外观，<2/> 管截图和检查，<3/> 管桌面的文件夹和文件，<4/> 管菜单。<5/> 会替你加上。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_it_s_for_41db52": {
     "message": "用途",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_shared_look_live_desktop_2c23e8": {
-    "message": "共用的外观：实时桌面配色、字体、图标主题、Rivet 自己的图标、代码配色、egui 主题、应用内窗口。",
+  "the_shared_look_live_desktop_4eb550": {
+    "message": "共用的外观：实时桌面配色、字体、图标主题、Rivetsoft 自己的图标、代码配色、egui 主题、应用内窗口。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checks_and_screenshots_the_software_2324a5": {
@@ -3387,6 +3395,22 @@
     "message": "应用的菜单只写一次：绘制成窗口内的菜单栏，或记录成树并通过 <0/> 提供出去。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_ext_protocol_7a130d": {
+    "message": "rivet-ext-protocol",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_plugin_api_as_data_8660e1": {
+    "message": "以数据形式表示的插件 API，底下只有 <0/>：版本、能力、事件、文档、以字符为单位一起完成的编辑。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_plugin_cdc627": {
+    "message": "rivet-plugin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "writing_a_plugin_in_rust_626bb0": {
+    "message": "用 Rust 编写插件：API 中程序的一侧，以及带 plugin.conf 的示例，<0/> 在 <1/> 的宿主下运行它们。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "these_hold_the_work_behind_06acfc": {
     "message": "这些 crate 负责窗口背后的活：文件、账户、同步等等。应用用上面那些 crate 把它们画出来。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3395,8 +3419,8 @@
     "message": "内存卫生：分配器设置、归还已释放的内存、按字节数限定大小的缓存、每个进程只读一次文件内容，以及进程用了多少内存。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "desktop_plumbing_xdg_folders_bookmarks_28cdce": {
-    "message": "桌面基础设施：XDG 文件夹、书签、驱动器、文件类型、默认应用、启动程序、回收站、密钥环中的机密。",
+  "desktop_plumbing_xdg_folders_bookmarks_7ed5a0": {
+    "message": "桌面的底层管道：XDG 文件夹、书签、驱动器、文件类型、默认应用、启动、回收站、钥匙环里的机密，以及应用之前打开的内容。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_capture_9ea975": {
@@ -3443,6 +3467,14 @@
     "message": "在线账户：Google 和 Microsoft 的浏览器登录，一个应用登录、其他应用复用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_html_de86b5": {
+    "message": "rivet-html",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "html_made_into_formatted_text_6cf0bb": {
+    "message": "把 HTML 变成格式化文本：块、带链接的片段、表格、暂不加载的图片，并去掉跟踪器。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "installing_updating_and_removing_the_aec10e": {
     "message": "从 GitHub 发布页安装、更新和移除应用：目录、通道、发布列表、对照校验和验证的下载。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3475,12 +3507,68 @@
     "message": "给 AI 助手用的应用工具：应用把每个工具声明一次，<0/> 就是它的 <1/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_spell_35326b": {
+    "message": "rivet-spell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "spell_checking_the_system_s_712349": {
+    "message": "拼写检查：系统自带的 Hunspell 词典，在 <0/>、<1/> 以及系统的 <2/> 和 <3/> 文件夹中查找。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_i18n_876c5e": {
+    "message": "rivet-i18n",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_words_in_the_person_56de46": {
+    "message": "用户语言中的文字：每个 crate 和每个应用的 Fluent 消息放在 <0/>，用 <1/> 嵌入，用 <2/> 显示。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_cursor_6684cb": {
+    "message": "rivet-cursor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_pointer_s_pictures_rivetsoft_95cb7b": {
+    "message": "指针的图片：Rivetsoft 自己的光标主题，每种风格一套，以 SVG 按任意尺寸和显示缩放绘制，还有插件提供的主题。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_icons_c8f53e": {
+    "message": "rivet-icons",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_s_dynamic_icon_theme_359c79": {
+    "message": "Rivet 的动态图标主题：已安装应用自己的图片放在相配的底块上，文件夹、位置、回收站和文件类型在这里绘制。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_meter_a46bd9": {
+    "message": "rivet-meter",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_busy_the_computer_is_eb907b": {
+    "message": "电脑有多忙：处理器和每个核心及其频率、负载、内存和交换空间、每个磁盘和网络接口的流量、文件系统的空间。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_usage_7e2cb4": {
     "message": "rivet-usage",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ai_plan_usage_how_much_aed5da": {
     "message": "AI 套餐用量：Claude、Codex、Grok、OpenRouter 和 DeepSeek 每项限额用了多少、何时重置，以及 Hermes Agent 最近一周的用量。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_search_3f4125": {
+    "message": "rivet-search",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "finding_files_by_their_names_8e098e": {
+    "message": "按名称和内容查找文件：一个以辅助进程运行的索引器，使用最低的 CPU 和磁盘优先级。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_ext_5945d9": {
+    "message": "rivet-ext",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "plugins_for_the_apps_read_8b1289": {
+    "message": "应用的插件：把 <0/> 读作清单，列出插件为每个应用添加的内容，也是安装插件的来源列表。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "need_something_an_app_already_68408c": {
@@ -3499,16 +3587,16 @@
     "message": "图标 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_icon_in_rivet_s_b2ca9a": {
-    "message": "Rivet crate 里的所有图标，按名称排列，附带绘制它的调用，浅色、深色、Modern 和 Retro 都有。",
+  "every_icon_in_rivetsoft_s_a9b107": {
+    "message": "Rivetsoft crate 里的所有图标，按名称排列，附带绘制它的调用，浅色、深色、Modern 和 Retro 都有。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_icon_rivet_draws_by_c9e39b": {
-    "message": "Rivet 绘制的每个图标，按名称排列，附带绘制它的调用。每套各司其职：",
+  "every_icon_rivetsoft_draws_by_7c723d": {
+    "message": "Rivetsoft 绘制的每个图标，按名称排列，附带绘制它的调用。每套各司其职：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_icons_386_99492a": {
-    "message": "<0>Rivet 图标</0>（386）",
+  "rivet_icons_391_e6935d": {
+    "message": "<0>Rivet 图标</0>（391）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_icon_family_every_set_631875": {
@@ -3523,12 +3611,12 @@
     "message": "控件：工具栏按钮、播放控制、关闭、查找、缩放。有对应 Rivet 图标的符号用它来画；其余的是绘制的形状，Retro 下粗五分之一",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "symbolic_icons_100_040380": {
-    "message": "<0>符号图标</0>（100）",
+  "symbolic_icons_106_5c7bbf": {
+    "message": "<0>符号图标</0>（106）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_s_own_icons_for_dd928c": {
-    "message": "Rivet 自己的图标，用于应用的工具栏、侧边栏和偏好设置，按 freedesktop 图标名，跟随文字颜色着色",
+    "message": "Rivet 自己的图标，用于应用的工具栏、侧边栏和偏好设置，按 freedesktop 图标名称提供，随文字颜色着色",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "color_icons_30_fc76fe": {
@@ -3575,8 +3663,8 @@
     "message": "{n} 个图标中的 {shown} 个",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "582_icons_27145a": {
-    "message": "582 个图标",
+  "593_icons_0810b4": {
+    "message": "593 个图标",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_cf6acc": {
@@ -3731,12 +3819,12 @@
     "message": "发布你的应用 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "how_a_rivet_app_is_481452": {
-    "message": "Rivet 应用如何发布：今天在 Rivet 的仓库里，等 crate 打上标签后也可以从你自己的仓库发布。",
+  "how_a_rivetsoft_app_is_42a099": {
+    "message": "Rivetsoft 应用如何发布：今天在 Rivetsoft 的仓库里，等 crate 打上标签后也可以从你自己的仓库发布。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "in_rivet_s_repository_7b7c25": {
-    "message": "在 Rivet 的仓库里",
+  "in_rivetsoft_s_repository_2427b1": {
+    "message": "在 Rivetsoft 的仓库里",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "from_a_repository_of_your_20c9cc": {
@@ -3759,24 +3847,24 @@
     "message": "等 crate 打上标签后推出",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_crates_don_t_856786": {
-    "message": "Rivet 的 crate 还没有版本标签，所以下面的依赖目前还解析不了。在那之前，请在 Rivet 仓库的检出目录里构建你的应用。",
+  "rivetsoft_s_crates_don_t_96ab30": {
+    "message": "Rivetsoft 的 crate 还没有版本标签，所以下面的依赖目前还解析不了。在那之前，请在 Rivetsoft 仓库的检出目录里构建你的应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "an_outside_developer_s_app_39c574": {
     "message": "外部开发者的应用是放在自己仓库里的一个项目：一个带 <0/>、没有 <1/> 的 Cargo.toml。在那里，命令不需要应用名，一次发布最终就是他们自己的 GitHub Release，带一个 tarball 和一个 AppImage：没有发布目标。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_app_depends_on_rivet_459b04": {
-    "message": "应用直接从这个单体仓库依赖 Rivet 的 crate，作为<0>固定到各 crate 自己标签的 git 依赖</0>，所以不需要把任何东西拆出去：",
+  "the_app_depends_on_rivetsoft_1989b7": {
+    "message": "应用直接从这个单体仓库依赖 Rivetsoft 的 crate，作为<0>固定到各 crate 自己标签的 git 依赖</0>，所以不需要把任何东西拆出去：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "cargo_finds_each_crate_by_577d53": {
     "message": "Cargo 会在仓库里按名称找到每个 crate。crates.io 以后再说；这里用不着。<0/> 的样式来自 Cargo 拉取的 rivet-look 检出中的 <1/> 文件。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_works_outside_the_repository_bc2075": {
-    "message": "目前在仓库之外能用的有：<0/>、<1/>（元数据）、<2/>、<3/> 和 <4/>。其余的会提示暂时需要 Rivet 的工作空间，等它们的脚本改写成 Rust、crate 也打上标签后就不用了。",
+  "what_works_outside_the_repository_e76408": {
+    "message": "目前在仓库之外可用的：<0/>、<1/>（元数据）、<2/>、<3/>、<4/> 和 <5/>。其余命令会提示暂时需要 Rivetsoft 的工作区，直到它们的脚本改用 Rust、crate 有了标签为止。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_the_rivet_command_a9045e": {
@@ -3791,8 +3879,8 @@
     "message": "rivet 命令 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_makes_a_c4cc8b": {
-    "message": "rivet 命令可以新建 Rivet 应用，运行、检查、绘制截图、打包和发布。",
+  "the_rivet_command_makes_a_8717b2": {
+    "message": "rivet 命令可以新建 Rivetsoft 应用，运行、检查、绘制截图、打包和发布。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_it_94940a": {
@@ -3827,8 +3915,8 @@
     "message": "接下来的计划",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "apps_rivet_cli_is_the_df1923": {
-    "message": "（apps/rivet-cli）是 Rivet 应用的命令：它能新建应用、运行、对照共享 crate 检查、绘制截图、打包和发布。它作用于一个 <0>Rivet 应用项目</0>，也就是带 <1/> 表的 Cargo 包，也作用于由这类项目组成、顶层有 <3/> 的<2>工作空间</2>。本仓库就是这个工作空间，这也是主要情况：Rivet 是一个大型单体仓库。只放一个应用的仓库（外部开发者的）才是特殊情况。",
+  "apps_rivet_cli_is_the_25ca8f": {
+    "message": "（apps/rivet-cli）是 Rivetsoft 应用的命令：新建应用、运行、对照共享 crate 检查、绘制图片、打包并发布。它作用于一个 <0>Rivet 应用项目</0>，即带有 <1/> 表的 Cargo 包，也作用于由这些项目组成、顶层有 <3/> 的<2>工作区</2>。本仓库就是这个工作区，这也是主要情况：Rivetsoft Apps 是一个大型单体仓库。只包含一个自己应用的仓库，比如外部开发者的，属于特殊情况。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "was_the_entry_point_before_50bc0a": {
@@ -3923,12 +4011,44 @@
     "message": "这台电脑有什么、缺什么：工具（Rust、git、squashfs-tools、Zig、gh）和每个应用的系统库（PDFium、mpv、合成器的库），附带适用于这个发行版的安装命令。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_catalog_check_publish_dir_135ef4": {
+    "message": "rivet catalog [--check | --publish DIR]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_catalog_of_apps_rivet_4f6758": {
+    "message": "Rivet Manager 和 rivetctl 获取的应用目录（<0>catalog.md</0>），由每个应用的元数据和 <1/> 生成：写出内置副本 <2/>、检查它（<3/>），或写出带时间和提交标记的发布目录，并把应用图标写入 <4/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_manifest_app_sh_c25735": {
     "message": "rivet manifest [APP] [--sh]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_knows_about_the_60962a": {
     "message": "rivet 对各应用的了解；<0/> 把某个应用的信息输出为发布脚本用的变量。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_plugin_pack_dir_download_b12a6e": {
+    "message": "rivet plugin pack [DIR] [--download URL] [--min-version VERSION]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_s_folder_or_c6df71": {
+    "message": "把插件的文件夹（<0/>，或当前这个）打包为当前文件夹中的 <1/>，其中包含文件夹 <2/>，旁边的 <3/> 中放它的 SHA-256（docs/extensions.md，Packages）：id 是文件夹的名称，若 <5/> 中有 <4/>，必须与之相同；版本是 <6/>。需要 <7/>（Rivet Shell 的）、<8/>（应用的），或者一个模板、格式化器或光标主题。和 shell 一样，拒绝指向文件夹之外的链接以及任何不是文件、文件夹或链接的东西，并排除 <9/>。打印归档的 SHA-256，以及要放在 rivetsoft/plugins 中条目的 <10/> 顶部的发布版本（apps/rivet-shell/PLUGINS.md）。不需要工作区。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_copy_sync_app_e5f7dd": {
+    "message": "rivet copy sync [APP…]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "write_every_summary_readme_lead_1fc0a5": {
+    "message": "根据应用的文案块写出每段摘要、README 开头和商店条目，以及网站的导出（<0>copy.md</0>）。<1/> 和 <2/> 会读取它们。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_check_copy_app_2cd188": {
+    "message": "rivet check-copy [APP…]",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fail_when_one_of_those_d52393": {
+    "message": "当其中任何一项偏离其文案块，或文字违反 <0/> 的 <1/> 中的规则时失败。<2/> 也会运行它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_command_05f54a": {
@@ -4147,8 +4267,8 @@
     "message": "命令一个一个地从 <0/> 迁到 Rust，先从 <1/>、<2/>、<3/> 和 <4/> 开始，然后是发布和打包脚本。到时候 <5/> 反过来转发给 <6/>，等它空了就删掉。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_crates_get_version_347313": {
-    "message": "Rivet 的 crate 会打上版本标签（<0/>、<1/>、<2/>、<3/>），这样在本仓库之外运行 <4/> 就能生成一个按标签依赖它们的项目，<5/>、<6/> 和 <7/> 也能在那里工作，最后产出一个普通的 GitHub Release。",
+  "rivetsoft_s_crates_get_version_0694ff": {
+    "message": "Rivetsoft 的 crate 会打上版本标签（<0/>、<1/>、<2/>、<3/>），这样在本仓库之外运行 <4/> 就能生成一个按标签依赖它们的项目，<5/>、<6/> 和 <7/> 也能在那里工作，最后产出一个普通的 GitHub Release。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "and_templates_1745a1": {
@@ -4351,8 +4471,8 @@
     "message": "完整写入一个文件",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "to_build_it_from_source_01b804": {
-    "message": "如果想从源码构建，在 <0>Rivet 应用仓库</0>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <1/>，并加到应用启动器里：",
+  "to_build_it_from_source_aed62c": {
+    "message": "如果想从源码构建，在 <0>Rivetsoft 应用仓库</0>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <1/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivetfetch_shows_this_computer_at_227d78": {
@@ -4379,8 +4499,8 @@
     "message": "吉祥物按他的像素画绘制，每个字符格两个像素。需要支持颜色的终端；纯文本输出时他不会出现。所有模块同时运行，所以大约只要 30 毫秒。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "by_default_os_host_kernel_454df6": {
-    "message": "默认显示：系统、主机、内核、运行时间、软件包、shell、窗口管理器、CPU、GPU 和内存。<0/> 会列出其余的：屏幕、主题、图标、字体、光标、终端、交换空间、磁盘、电池、区域设置、已安装的 Rivet 应用，以及终端的 16 种颜色。",
+  "by_default_os_host_kernel_cd8bea": {
+    "message": "默认显示：系统、主机、内核、运行时间、软件包、shell、窗口管理器、CPU、GPU 和内存。<0/> 会列出其余的：屏幕、主题、图标、字体、光标、终端、交换空间、磁盘、电池、区域设置、已安装的 Rivetsoft 应用，以及终端的 16 种颜色。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "works_as_well_as_as_562fea": {
@@ -4551,8 +4671,8 @@
     "message": "偏好设置，Appearance",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "f1_opens_the_keyboard_page_5b092d": {
-    "message": "F1 打开 Keyboard 页面，列出所有快捷键，并且每个都能改；所有 Rivet 应用共用的按键见<0>键盘快捷键</0>。精选几个：",
+  "f1_opens_the_keyboard_page_0b3728": {
+    "message": "F1 打开 Keyboard 页面，列出所有快捷键，并且每个都能改；所有 Rivetsoft 应用共用的按键见<0>键盘快捷键</0>。精选几个：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ctrl_l_77d617": {
@@ -4795,8 +4915,8 @@
     "message": "在沙盒里，主目录、其他磁盘、回收站以及 <0/> 里的主题文件都是真实的。宿主机的 <1/> 和 <2/> 在 Host system files（<3/>）下。沙盒无法启动电脑上的程序，所以 Open With、Run、Open in Terminal 和 Connect to Server 会被隐藏。打开文件仍然可以通过桌面门户完成。文件选择器不可用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_is_in_rivet_f63ee4": {
-    "message": "Rivet Files 在 Rivet 的 pacman 软件仓库里叫 <0/>。<1>安装指南</1>会添加仓库并安装它。",
+  "rivet_files_is_in_rivetsoft_b09de7": {
+    "message": "Rivet Files 在 Rivetsoft 的 pacman 软件仓库里叫 <0/>。<1>安装指南</1>会添加仓库并安装它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "builds_a_release_and_adds_5b6316": {
@@ -4991,8 +5111,8 @@
     "message": "连接存在 <0/> 里：纯文本，只有你自己能读。你可以手动编辑。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "these_are_also_in_the_775929": {
-    "message": "这些也都在菜单里。Help, Keyboard Shortcuts（F1）列出所有快捷键，并且每个都能改；所有 Rivet 应用共用的按键见<0>键盘快捷键</0>。",
+  "these_are_also_in_the_4a3588": {
+    "message": "这些也都在菜单里。Help, Keyboard Shortcuts（F1）列出所有快捷键，并且每个都能改；所有 Rivetsoft 应用共用的按键见<0>键盘快捷键</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "tab_fe06eb": {
@@ -5147,8 +5267,8 @@
     "message": "程序是针对 glibc 2.31 链接的 x86_64 便携版构建。窗口需要<0>和 Rivet Files 相同的库</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_needs_rust_1_88_dc34a1": {
-    "message": "需要 Rust 1.88 或更新版本。在 <0>Rivet 应用仓库</0>的检出目录顶层运行下面的命令，它会构建 release 版本，把程序放进 <1/>，并加到应用启动器里：",
+  "it_needs_rust_1_88_052dcd": {
+    "message": "需要 Rust 1.88 或更新版本。在 <0>Rivetsoft 应用仓库</0>的检出目录顶层运行下面的命令，它会构建 release 版本，把程序放进 <1/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_try_a_build_without_2bb714": {
@@ -5159,16 +5279,16 @@
     "message": "从 <0/> 文件夹运行的构建版本不会添加启动器条目。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "pause_and_resume_more_than_69aa91": {
-    "message": "暂停和继续、同时进行多个传输、文件夹同步、断线后重连，以及窗格里的 Rivet 图标和紧凑视图。清单在 <0>docs/rivet-ftp-parity.md</0>。",
+  "pause_and_resume_more_than_773b03": {
+    "message": "暂停和继续、同时进行多个传输、文件夹同步、断线后重连，以及窗格里的 Rivetsoft 图标和紧凑视图。清单在 <0>docs/rivet-ftp-parity.md</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_rivetsoft_670716": {
     "message": "安装 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_the_rivet_apps_with_82b995": {
-    "message": "用 Rivet Manager、AppImage、便携版或 Arch 上的 pacman 安装 Rivet 应用。",
+  "install_rivetsoft_s_apps_with_e41918": {
+    "message": "用 Rivet Manager、AppImage、便携版或 Arch 上的 pacman 安装 Rivetsoft 应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "alternative_methods_2f7238": {
@@ -5195,8 +5315,8 @@
     "message": "更新",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "there_are_three_ways_to_5e9dfe": {
-    "message": "安装 Rivet 应用有三种方式，除了 Softcore 和 Rivet Greeter，每个应用三种都支持：",
+  "there_are_three_ways_to_576f2c": {
+    "message": "安装 Rivetsoft 应用有三种方式，除了 Softcore 和 Rivet Greeter，每个应用三种都支持：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_installs_and_updates_34b573": {
@@ -5211,16 +5331,16 @@
     "message": "<0>便携版</0>是一个带有 <1/> 的压缩包，它会把应用安装到你的用户目录。和 Rivet Manager 安装的是同一个文件。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_arch_pacman_can_also_361444": {
-    "message": "在 Arch 上，也可以用 pacman 从 Rivet 签名的软件仓库安装：见<0>开始使用</0>下的 Arch 标签页。",
+  "on_arch_pacman_can_also_71b227": {
+    "message": "在 Arch 上，也可以用 pacman 从 Rivetsoft 签名的软件仓库安装：见<0>开始使用</0>下的 Arch 标签页。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_and_rivet_greeter_install_b1e848": {
-    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore；Rivet Greeter 从压缩包安装，在 Arch 上也可以用 <2/> 软件包安装。",
+  "softcore_and_rivet_greeter_install_eb517f": {
+    "message": "Softcore 和 Rivet Greeter 由登录界面启动，所以从压缩包为这台电脑上的所有人安装：见 <0>Softcore</0> 和 <1>Rivet Greeter</1>。Rivet Manager 也能安装 Softcore，并把 Rivetsoft 加到登录界面；Rivet Greeter 从压缩包安装，在 Arch 上也可以用 <2/> 软件包安装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "to_set_up_a_whole_540ffd": {
-    "message": "想让整台电脑都用上 Rivet 桌面，<0>Rivet Mixtape</0> 会安装带全套 Rivet 的 CachyOS，由 pacman 保持更新。",
+  "to_set_up_a_whole_1e04a6": {
+    "message": "想让整台电脑都用上 Rivetsoft 桌面，<0>Rivet Mixtape</0> 会安装带全套 Rivet 的 CachyOS，由 pacman 保持更新。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_apps_are_rivet_shell_5babb8": {
@@ -5239,8 +5359,8 @@
     "message": "从发布页面的 <1>{1} {0}</1> 下载 <0/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "in_rivet_manager_install_the_39cced": {
-    "message": "在 Rivet Manager 里安装应用。它们会装到 <0/>，并出现在你的启动器里。它不会要密码，只有把 Softcore 加到登录界面时例外。",
+  "in_rivet_manager_install_the_baabeb": {
+    "message": "在 Rivet Manager 里安装应用。它们会装到 <0/>，并出现在你的启动器里。它不会要密码，只有在安装 Softcore 时把 Rivetsoft 加到登录界面例外。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "trust_the_signing_key_a3ecd8": {
@@ -5255,8 +5375,8 @@
     "message": "安装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_packages_are_they_update_0799c9": {
-    "message": "软件包有 <0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>、<16/>。它们随系统的其他部分一起更新。一个应用用 pacman 或 Rivet Manager 装其中一种就好，别两样都用：Rivet Manager 装在 <17/> 里的那份会优先运行。<18/> 也在里面，附带用来做应用的<19><20/> 命令</19>。删除应用以及自己构建软件包，见 <21>Arch Linux 上的 Rivet</21>。",
+  "the_packages_are_they_update_9e6825": {
+    "message": "软件包有 <0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>、<16/>。它们随系统的其他部分一起更新。一个应用用 pacman 或 Rivet Manager 装其中一种就好，别两样都用：Rivet Manager 装在 <17/> 里的那份会优先运行。<18/> 也在里面，附带用来做应用的<19><20/> 命令</19>。删除应用以及自己构建软件包，见 <21>Arch Linux 上的 Rivetsoft</21>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -5347,8 +5467,8 @@
     "message": "它会安装 <0/> 命令。<1/> 会把它设为默认文件管理器。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "most_rivet_apps_also_have_7d3534": {
-    "message": "大多数 Rivet 应用也有适用于 x86_64 上 FreeBSD 15 的早期版本，已在 FreeBSD 15.2 和 GhostBSD 26.3 上测试；有些功能还缺失或比较粗糙。Rivet Manager 和 rivetctl 也有 FreeBSD 版，会替你安装和更新其他应用。",
+  "most_of_rivetsoft_s_apps_b94e93": {
+    "message": "大多数 Rivetsoft 应用也有适用于 x86_64 上 FreeBSD 15 的早期版本，已在 FreeBSD 15.2 和 GhostBSD 26.3 上测试；有些功能还缺失或比较粗糙。Rivet Manager 和 rivetctl 也有 FreeBSD 版，会替你安装和更新其他应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_downloads_with_curl_72ae68": {
@@ -5379,8 +5499,8 @@
     "message": "它需要的软件包见 <0>Softcore 的页面</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_checks_for_new_9f57a2": {
-    "message": "Rivet Manager 通过托盘图标检查新版本，并更新它装的应用。从 Rivet 的 Arch 软件仓库装的应用会随系统其他部分一起通过 <0/> 更新。AppImage 的话，下载新版，用它替换旧的运行即可。便携版的话，同样运行新版本的 <1/>；它会替换旧版本。",
+  "rivet_manager_checks_for_new_813bdb": {
+    "message": "Rivet Manager 通过托盘图标检查新版本，并更新它装的应用。从 Rivetsoft 的 Arch 软件仓库装的应用会随系统其他部分一起通过 <0/> 更新。AppImage 的话，下载新版，用它替换旧的运行即可。便携版的话，同样运行新版本的 <1/>；它会替换旧版本。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "every_app_builds_from_a_b9dd65": {
@@ -5475,8 +5595,8 @@
     "message": "Rivet Shell 还是 Alpha 版。它可以运行在 Softcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire 和 COSMIC 上。GNOME 不支持这个协议。先退出 Waybar、Noctalia 或其他任何状态栏，否则两个都会留在屏幕上。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_it_with_rivet_manager_df06bd": {
-    "message": "用 Rivet Manager 或 <0/> 安装，或者从<1>发布页面</1>安装。如果想自己构建，在 <2>Rivet 应用仓库</2>的检出目录顶层运行：",
+  "install_it_with_rivet_manager_91af11": {
+    "message": "用 Rivet Manager 或 <0/> 安装，或者从<1>发布页面</1>安装。如果想自己构建，在 <2>Rivetsoft 应用仓库</2>的检出目录顶层运行：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "run_it_in_that_wayland_e7eb76": {
@@ -5559,6 +5679,10 @@
     "message": "一个用你上次选的壁纸和配色的登录界面，以 Rivet Shell 的锁屏为脸面，以及如何配合 greetd 设置它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "from_rivet_shell_s_settings_c08c13": {
+    "message": "从 Rivet Shell 的设置里操作",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "your_wallpaper_without_rivet_shell_67e53b": {
     "message": "没有 Rivet Shell 也能用上你的壁纸",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5595,8 +5719,8 @@
     "message": "<0>没有 Rivet Shell 也能用。</0>你的壁纸和外观一变，Rivet Shell 就会给登录界面留一份。在其他任何桌面上，<1/> 也能做同样的事。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "signs_in_through_greetd_which_fffec6": {
-    "message": "<0>通过 greetd 登录</0>，它会启动你选的桌面，没选就启动上次用的，再没有就启动第一个已安装的 Wayland 会话。",
+  "signs_in_through_greetd_which_9ecdad": {
+    "message": "<0>通过 greetd 登录</0>，它会启动你选的桌面，没选就启动上次用的，再没有就启动 Rivetsoft 桌面，然后是 Softcore，最后是第一个已安装的 Wayland 会话。如果你在安装 Rivetsoft 之前登录的是 Softcore，它会提示一次 Rivetsoft。之后再选 Softcore，就会一直保持。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_wrong_password_the_field_e9f712": {
@@ -5623,8 +5747,20 @@
     "message": "用 Sway 的话，把 <0/> 写进一个文件，然后用 <1/>。接着换一下壁纸（或运行 <2/>），让你的壁纸出现在那里，再重启 greetd。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "takes_your_desktop_s_colors_6e3e99": {
-    "message": "像每个 Rivet 应用一样读取你桌面的配色（<0/>、matugen 的颜色、GTK 主题的颜色），加上你给它的图片。换壁纸时再运行一次，或者放进你壁纸程序的钩子里。不带 <1/> 时，它只更新配色，保留之前留下的图片。",
+  "with_rivet_greeter_installed_rivet_94763e": {
+    "message": "装了 Rivet Greeter 之后，Rivet Shell 的设置里会有一个“登录界面”页面。在那里可以设置 Rivet Greeter、让 greetd 显示它、让它跟随你的壁纸和颜色、选择它默认给你的桌面、设置自动登录，以及决定列出哪些人。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_to_greetd_s_settings_1fca6d": {
+    "message": "对 greetd 设置的改动会以 root 身份通过 <0/> 完成，所以会要你的密码。你也可以自己运行同样的命令：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_desktop_given_to_is_365d60": {
+    "message": "传给 <0/> 的桌面，是 <2/> 里某个会话文件的 <1/> 行，按原样填写。写入之前，新文件会按 greetd 的读取方式检查，原来的文件会保留为 <3/>（如果 greetd 读的是另一个文件，则为 <4/>）。这些操作都不会改变电脑启动哪个登录管理器。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "takes_your_desktop_s_colors_db6f70": {
+    "message": "像每个 Rivetsoft 应用一样读取你桌面的配色（<0/>、matugen 的颜色、GTK 主题的颜色），加上你给它的图片。换壁纸时再运行一次，或者放进你壁纸程序的钩子里。不带 <1/> 时，它只更新配色，保留之前留下的图片。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_was_its_own_d0d5be": {
@@ -5647,8 +5783,8 @@
     "message": "<0>提示账户已锁定。</0>密码错太多次后，系统会把账户锁一段时间，登录界面会显示要锁多久。等它过去，或者以别人的身份登录并运行 <1/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "dusk_or_a_plain_screen_86096a": {
-    "message": "<0>显示 Dusk 或一块素屏，而不是你的壁纸。</0>登录画面还没拿到你的壁纸。在拿到之前，如果装了 Rivet 的壁纸（rivet-wallpapers 软件包）就显示 Dusk，否则显示一块素屏。在 Rivet Shell 里换壁纸，或者运行 <1/>。如果 <2/> 不存在，先运行 <3/>。",
+  "dusk_or_a_plain_screen_3d0784": {
+    "message": "<0>显示 Dusk 或一块素屏，而不是你的壁纸。</0>登录画面还没拿到你的壁纸。在拿到之前，如果装了 Rivetsoft 的壁纸（rivet-wallpapers 软件包）就显示 Dusk，否则显示一块素屏。在 Rivet Shell 里换壁纸，或者运行 <1/>。如果 <2/> 不存在，先运行 <3/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_doesn_t_remember_the_f96846": {
@@ -5683,8 +5819,8 @@
     "message": "选项",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "draws_an_icon_theme_from_b69145": {
-    "message": "用你已安装的应用绘制一套图标主题：它们的图标放在统一的底板上，文件夹、回收站和文件类型也画得配套，用你桌面的颜色。它被写成一套普通的图标主题 Rivet Dynamic，放在 <0/>，所以 GTK、Qt 和 Rivet 应用会像读其他主题一样读它。它不画的图标，比如工具栏和菜单图标，来自它继承的主题。",
+  "draws_an_icon_theme_from_685b23": {
+    "message": "用你已安装的应用绘制一套图标主题：它们的图标放在统一的底板上，文件夹、回收站和文件类型也画得配套，用你桌面的颜色。它被写成一套普通的图标主题 Rivet Dynamic，放在 <0/>，所以 GTK、Qt 和 Rivetsoft 应用会像读其他主题一样读它。它不画的图标，比如工具栏和菜单图标，来自它继承的主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_in_rivet_terminal_abe073": {
@@ -5775,8 +5911,8 @@
     "message": "键盘快捷键 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_keys_every_rivet_app_d8a258": {
-    "message": "所有 Rivet 应用共用的按键、少数不同之处，以及如何修改任何一个。",
+  "the_keys_rivetsoft_s_apps_b962e1": {
+    "message": "所有 Rivetsoft 应用共用的按键、少数不同之处，以及如何修改任何一个。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "change_a_key_ab99ef": {
@@ -5791,12 +5927,12 @@
     "message": "应用之间的不同之处",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_apps_read_their_46c42f": {
-    "message": "Rivet 应用从同一份列表读取按键，所以 Ctrl+P、F9 或 Alt+Left 在 Files 里和在 Notes 里作用一样。菜单、Quick Actions 和 Keyboard 页面显示的按键都一致。",
+  "rivetsoft_s_apps_read_their_266e73": {
+    "message": "Rivetsoft 应用从同一份列表读取按键，所以 Ctrl+P、F9 或 Alt+Left 在 Files 里和在 Notes 里作用一样。菜单、Quick Actions 和 Keyboard 页面显示的按键都一致。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "press_f1_or_ctrl_in_a84a20": {
-    "message": "在 Rivet 应用里按 F1（或 Ctrl+?）打开偏好设置中的 Keyboard 页面。点一行的 Change，按下你想要的键，或按 Esc 保持原样。如果这些键已经有别的用途，页面会指出来，点 Replace 就会把它们挪过来。右键单击一行可以给它加第二个快捷键，或去掉它的快捷键。Reset 恢复一行，Reset All 全部恢复。",
+  "press_f1_or_ctrl_in_271993": {
+    "message": "在 Rivetsoft 应用里按 F1（或 Ctrl+?）打开偏好设置中的 Keyboard 页面。点一行的 Change，按下你想要的键，或按 Esc 保持原样。如果这些键已经有别的用途，页面会指出来，点 Replace 就会把它们挪过来。右键单击一行可以给它加第二个快捷键，或去掉它的快捷键。Reset 恢复一行，Reset All 全部恢复。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_your_desktop_or_softcore_89aa93": {
@@ -6183,20 +6319,20 @@
     "message": "打开图片、打开文件夹",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "holds_lines_and_as_in_f8dfbb": {
-    "message": "保存 <0/> 行：和其他 Rivet 应用一样的 <1/>、<2/>、<3/> 和 <4/>，以及 <5/>（面板已打开）、<6/>（底部的一排图片）和 <7/>。",
+  "holds_lines_and_as_in_207a0e": {
+    "message": "保存 <0/> 行：和其他 Rivetsoft 应用一样的 <1/>、<2/>、<3/> 和 <4/>，以及 <5/>（面板已打开）、<6/>（底部的一排图片）和 <7/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_current_downloads_are_on_a52d36": {
-    "message": "当前的下载在 <0>Long Shot 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivet 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
+  "the_current_downloads_are_on_b3386b": {
+    "message": "当前的下载在 <0>Long Shot 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivetsoft 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_long_04a61f": {
     "message": "更多内容见 <0>Long Shot README</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "how_rivet_manager_installs_and_d03f44": {
-    "message": "Rivet Manager 如何安装和更新 Rivet 应用、提供哪些版本、检查什么，以及出问题时该怎么办。",
+  "how_rivet_manager_installs_and_f9e281": {
+    "message": "Rivet Manager 如何安装和更新 Rivetsoft 应用、提供哪些版本、检查什么，以及出问题时该怎么办。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "apps_installed_another_way_b40cc4": {
@@ -6235,20 +6371,20 @@
     "message": "东西都放在哪儿",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_and_updates_eb7058": {
-    "message": "Rivet Manager 安装和更新 Rivet 应用，有新东西时告诉你。它是可选的：每个应用仍然可以从各自的发布页手动安装。当前的下载在 <0>Rivet Manager 页面</0>，通常从<1>安装页面</1>的 AppImage 开始。",
+  "rivet_manager_installs_and_updates_704f2f": {
+    "message": "Rivet Manager 安装和更新 Rivetsoft 应用，有新东西时告诉你。它是可选的：每个应用仍然可以从各自的发布页手动安装。当前的下载在 <0>Rivet Manager 页面</0>，通常从<1>安装页面</1>的 AppImage 开始。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_was_called_rivet_welcome_6eba56": {
     "message": "它以前叫 Rivet Welcome。Rivet Welcome 会自己更新成 Rivet Manager，并保留设置、你固定的版本和托盘图标，<0/> 也仍然能启动它。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_rivet_app_has_a_a76ec8": {
-    "message": "每个 Rivet 应用都有一张卡片：装了什么版本、出了什么版本，以及 Install、Update、Open 或 Remove。卡片分为 Desktop、Installed、Get more apps 和 Coming soon 几组，下面是 Utilities（Rivet Icons、Rivet Cursors 和 Rivet Fetch）。Desktop 组把 Rivet Shell 和 Softcore 放在最上面。卡片上的标记按发布显示 Stable 或 Alpha。",
+  "rivetsoft_s_apps_each_have_7bbd53": {
+    "message": "每个 Rivetsoft 应用都有一张卡片：装了什么版本、出了什么版本，以及 Install、Update、Open 或 Remove。卡片分为 Desktop、Installed、Get more apps 和 Coming soon 几组，下面是 Utilities（Rivet Icons、Rivet Cursors 和 Rivet Fetch）。Desktop 组把 Rivet Shell 和 Softcore 放在最上面。卡片上的标记按发布显示 Stable 或 Alpha。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_puts_the_program_in_8015c7": {
-    "message": "<0>Install</0> 把程序放进 <1/>，把应用放进你的启动器。它不会要密码，只有把 Softcore 加到登录界面时例外。",
+  "install_puts_the_program_in_c73696": {
+    "message": "<0>Install</0> 把程序放进 <1/>，把应用放进你的启动器。它不会要密码，只有安装 Softcore 时把 Rivetsoft 加到登录界面例外。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "update_all_installs_every_update_9a5252": {
@@ -6271,20 +6407,20 @@
     "message": "比你这份 Rivet Manager 更晚发布的应用也会显示出来，所以不用等 Rivet Manager 认识它的名字。托盘、<0>rivetctl</0> 或终端安装、更新或移除的东西，过一会儿就会出现在窗口里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_installed_by_flatpak_dddfa7": {
-    "message": "通过 Flatpak、Rivet 的 pacman 软件仓库、发行版软件包或 <0/> 里的构建安装的应用，会显示版本和来源，但这里永远不会更新或移除它们。怎么装的就怎么更新。",
+  "an_app_installed_by_flatpak_dc6298": {
+    "message": "通过 Flatpak、Rivetsoft 的 pacman 软件仓库、发行版软件包或 <0/> 里的构建安装的应用，会显示版本和来源，但这里永远不会更新或移除它们。怎么装的就怎么更新。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "doctor_lists_what_the_installed_c69aa4": {
     "message": "<0>Doctor</0> 列出已安装应用需要、但这台电脑上没有的系统组件，比如某个库或工具，并附上安装命令。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_has_pages_for_updates_4ff7ca": {
-    "message": "<0>Settings</0> 有 Updates、Appearance、Where apps go、Online Accounts、AI Tools（AI 助手可以对 Rivet 应用做什么）、Keyboard 和 About 几个页面。Ctrl+, 打开它，F1 打开其中的 Keyboard 页面，任何按键都能在那里改。",
+  "settings_has_pages_for_updates_f428d8": {
+    "message": "<0>Settings</0> 有 Updates、Appearance、Where apps go、Online Accounts、AI Tools（AI 助手可以对 Rivetsoft 应用做什么）、Keyboard 和 About 几个页面。Ctrl+, 打开它，F1 打开其中的 Keyboard 页面，任何按键都能在那里改。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "online_accounts_in_settings_lists_21c65d": {
-    "message": "Settings 里的 <0>Online Accounts</0> 列出所有 Rivet 应用共用的 Google、Microsoft 和其他账户，带 Add Account、Reconnect 和 Remove。见<1>连接你的账户</1>。",
+  "online_accounts_in_settings_lists_a1b4fa": {
+    "message": "Settings 里的 <0>Online Accounts</0> 列出所有 Rivetsoft 应用共用的 Google、Microsoft 和其他账户，带 Add Account、Reconnect 和 Remove。见<1>连接你的账户</1>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "plugins_lists_the_plugins_for_a9f3f5": {
@@ -6351,8 +6487,8 @@
     "message": "它在 Rivet Shell 的面板上能用，在任何支持 StatusNotifierItem 的托盘里也能用，比如 KDE 和 waybar 的托盘。在 Settings 里你可以关掉它、关掉通知，以及选择多久检查一次：每 3、6 或 12 小时、每天，或者只在登录时。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_rivet_mixtape_rivet_manager_b8d9d6": {
-    "message": "在 Rivet Mixtape 上，Rivet Manager 也是系统的更新工具。它的 System 视图列出会改什么、要下载多少，一次 Update Now 就覆盖 CachyOS、Arch 和 Rivet 的软件包以及你的 Flatpak 应用。如果随后要重启，它会事先说明，之后列出还没合并的设置文件。托盘会在系统更新就绪时显示，通知里有一个 Update 按钮。",
+  "on_rivet_mixtape_rivet_manager_7303c3": {
+    "message": "在 Rivet Mixtape 上，Rivet Manager 也是系统的更新工具。它的 System 视图列出会改什么、要下载多少，一次 Update Now 就覆盖 CachyOS、Arch 和 Rivetsoft 的软件包以及你的 Flatpak 应用。如果随后要重启，它会事先说明，之后列出还没合并的设置文件。托盘会在系统更新就绪时显示，通知里有一个 Update 按钮。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_other_systems_this_is_5ecdc4": {
@@ -6439,8 +6575,8 @@
     "message": "上一页 <0/> <1>连接账户</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_whole_rivet_desktop_on_234f4d": {
-    "message": "整个 Rivet 桌面装在一张盘里，基于 CachyOS。从 U 盘或虚拟机 Live 试用，喜欢的话再安装。",
+  "the_whole_rivetsoft_desktop_on_d11db5": {
+    "message": "整个 Rivetsoft 桌面装在一张盘里，基于 CachyOS。从 U 盘或虚拟机 Live 试用，喜欢的话再安装。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_s_on_it_638e95": {
@@ -6459,8 +6595,8 @@
     "message": "Rivet Mixtape，由 Rivetsoft 出品",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_mixtape_is_the_whole_836de3": {
-    "message": "Rivet Mixtape 把整个 Rivet 桌面装在一张盘里：一个基于 CachyOS 的 ISO，可以从 U 盘或在虚拟机里启动。它先以 Live 方式运行，所以你什么都不用装就能把所有东西试个遍。喜欢的话，打开 Dock 里的 <0>Install Rivet Mixtape</0> 把它装到电脑上。",
+  "rivet_mixtape_is_the_whole_5ba346": {
+    "message": "Rivet Mixtape 把整个 Rivetsoft 桌面装在一张盘里：一个基于 CachyOS 的 ISO，可以从 U 盘或在虚拟机里启动。它先以 Live 方式运行，所以你什么都不用装就能把所有东西试个遍。喜欢的话，打开 Dock 里的 <0>Install Rivet Mixtape</0> 把它装到电脑上。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_mixtape_s_live_session_a15645": {
@@ -6475,28 +6611,32 @@
     "message": "登录界面 <0>Rivet Greeter</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_lockbox_the_keyring_that_9e9ef0": {
+    "message": "<0>Rivet Lockbox</0>，保存应用所存密码的密钥环。目前是早期 alpha。Live 会话登录时不用密码，所以当应用第一次需要时，Rivet Lockbox 会向你要一个密码。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_files_rivet_edit_rivet_2a2fea": {
     "message": "<0>Rivet Files、Rivet Edit、Rivet Terminal、Rivet Notes、Rivet FTP、Rivet Snip、Rivet Vice、Rivet Calendar、Rivet Color、Rivet Long Shot、Rivet Reader、Rivet Cinema 和 Rivet Fetch</0>，外加 rivetctl 和 <1/> 命令。它们也是打开你文件的默认应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_own_look_the_e90ba3": {
-    "message": "Rivet 自己的外观：Dusk 壁纸、从它生成的配色，以及 Retro 风格。换一张壁纸，配色也跟着换。",
+  "rivetsoft_s_own_look_the_75e393": {
+    "message": "Rivetsoft 自己的外观：Dusk 壁纸、从它生成的配色，以及 Retro 风格。换一张壁纸，配色也跟着换。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "cachyos_underneath_its_kernel_pipewire_9b3b81": {
     "message": "底层是 CachyOS：它的内核、PipeWire 和 NetworkManager。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "firefox_the_browser_for_the_dcd06a": {
-    "message": "<0>Firefox</0>，用来打开你在 Rivet 应用里点的链接，放在 Dock 最后。",
+  "firefox_the_browser_for_the_c8ccff": {
+    "message": "<0>Firefox</0>，用来打开你在 Rivetsoft 应用里点的链接，放在 Dock 最后。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_everyday_stuff_we_didn_bbaf36": {
     "message": "那些不是我们写的日常必备：fish 作为 shell，每开一个新终端 Rivet Fetch 都会跟你打招呼；GParted 管磁盘和 U 盘；蓝牙、打印；NetworkManager 的连接编辑器，用于 VPN 和难搞的 Wi-Fi；以及 emoji 和中日韩文字的字体。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "once_it_s_installed_rivet_a883af": {
-    "message": "安装之后，Rivet Manager 就是系统的更新工具：点一次 Update Now，CachyOS、Arch 和 Rivet 的软件包以及 Flatpak 应用都会更新。每个 Rivet 软件包都来自 <0>Rivet 的软件仓库</0>，每次 Rivet Mixtape 发布都会在说明里列出它们的版本。",
+  "once_it_s_installed_rivet_7805de": {
+    "message": "安装之后，Rivet Manager 就是系统的更新工具：点一次 Update Now，CachyOS、Arch 和 Rivetsoft 的软件包以及 Flatpak 应用都会更新。每个 Rivetsoft 软件包都来自 <0>Rivetsoft 的软件仓库</0>，每次 Rivet Mixtape 发布都会在说明里列出它们的版本。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "softcore_and_rivet_shell_are_fe1af5": {
@@ -6515,8 +6655,8 @@
     "message": "<0>安装</0>：安装程序会问什么、装好后你会得到什么。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "keeping_it_up_to_date_9ab875": {
-    "message": "<0>保持更新</0>：一条命令搞定 CachyOS 和 Rivet。",
+  "keeping_it_up_to_date_c11a8e": {
+    "message": "<0>保持更新</0>：一条命令搞定 CachyOS 和 Rivetsoft 的应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_mixtape_was_created_by_7ab295": {
@@ -6535,24 +6675,24 @@
     "message": "安装 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_rivet_mixtape_from_its_99cd8a": {
-    "message": "从 Live 会话安装 Rivet Mixtape。你会得到带 Rivet 桌面的 CachyOS、Rivet 的软件仓库，以及作为登录界面的 Rivet Greeter。",
+  "install_rivet_mixtape_from_its_24e4ee": {
+    "message": "从 Live 会话安装 Rivet Mixtape。你会得到带 Rivetsoft 桌面的 CachyOS、Rivetsoft 的软件仓库，以及作为登录界面的 Rivet Greeter。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_installer_727fa6": {
     "message": "安装程序",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "liked_it_live_open_install_aad91e": {
-    "message": "Live 用着喜欢？打开 <0>Install Rivet Mixtape</0>（Dock 第一个，启动器里也有）把它装到电脑上。它是 CachyOS 自己的安装程序 Calamares，为 Rivet 桌面做了配置。",
+  "liked_it_live_open_install_3532ee": {
+    "message": "Live 用着喜欢？打开 <0>Install Rivet Mixtape</0>（Dock 第一个，启动器里也有）把它装到电脑上。它是 CachyOS 自己的安装程序 Calamares，为 Rivetsoft 桌面做了配置。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_needs_an_internet_connection_481143": {
     "message": "需要联网",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_installer_downloads_a_fresh_b6ba20": {
-    "message": "安装程序会从 CachyOS 的软件仓库下载全新的 CachyOS，再从 Rivet 的仓库下载 Rivet 桌面，所以请先连上网络。只靠 ISO 离线安装还没做。",
+  "the_installer_downloads_a_fresh_77c1b9": {
+    "message": "安装程序会从 CachyOS 的软件仓库下载全新的 CachyOS，再从 Rivetsoft 的仓库下载 Rivetsoft 桌面，所以请先连上网络。只靠 ISO 离线安装还没做。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_installer_s_first_page_64a70d": {
@@ -6563,8 +6703,8 @@
     "message": "以 <0>Live</0> 方式启动 Rivet Mixtape，连上网，然后打开 <1>Install Rivet Mixtape</1>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "go_through_the_pages_on_0f66f4": {
-    "message": "依次走完左边的页面：语言、所在地区、键盘、引导程序、磁盘、软件包和你的账户。这些都是 CachyOS 自己的页面，只是去掉了选择桌面的那一页，因为桌面就是 Rivet。",
+  "go_through_the_pages_on_ee1da2": {
+    "message": "依次走完左边的页面：语言、所在地区、键盘、引导程序、磁盘、软件包和你的账户。这些都是 CachyOS 自己的页面，只是去掉了选择桌面的那一页，因为桌面就是 Rivetsoft。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_the_bootloader_page_pick_ae6d6a": {
@@ -6575,8 +6715,8 @@
     "message": "<0>Partitions</0> 页面决定怎么处理磁盘。抹掉磁盘会删除上面的所有东西，所以看清楚选的是哪块盘。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "check_the_summary_and_click_7b2214": {
-    "message": "检查 <0>Summary</0>，点 <1>Install</1>。它会先下载 CachyOS，再在上面装 Rivet 桌面，网速慢的话要等一会儿。",
+  "check_the_summary_and_click_e5feb2": {
+    "message": "检查 <0>Summary</0>，点 <1>Install</1>。它会先下载 CachyOS，再在上面装 Rivetsoft 桌面，网速慢的话要等一会儿。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "when_it_says_all_done_09e053": {
@@ -6587,32 +6727,36 @@
     "message": "安装程序最后一页：All done，带一个立即重启的复选框",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_last_page_says_cachyos_0e53ed": {
-    "message": "最后一页说装好的是 CachyOS，这没错：你得到的就是 CachyOS，上面装着 Rivet 桌面。",
+  "the_last_page_says_cachyos_a607c3": {
+    "message": "最后一页说装好的是 CachyOS，这没错：你得到的就是 CachyOS，上面装着 Rivetsoft 桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_plain_cachyos_system_with_650082": {
-    "message": "一个普通的 CachyOS 系统，桌面是 Rivet 桌面：",
+  "a_plain_cachyos_system_with_fbad78": {
+    "message": "一个普通的 CachyOS 系统，桌面是 Rivetsoft 桌面：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "cachyos_as_cachyos_installs_it_36fe3b": {
     "message": "<0>CachyOS，和 CachyOS 自己装出来的一样。</0>它的软件仓库、镜像和密钥、内核，还有名字：系统自称 CachyOS，而不是 Rivet Mixtape。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_desktop_the_package_cfae54": {
-    "message": "<0>Rivet 桌面。</0><1/> 软件包会带来 Softcore、Rivet Shell、Rivet Greeter 以及 Live 会话里的所有应用，还有 <2/>，也就是 Rivet 软件包的签名密钥。Rivet 的 <3/> 软件仓库会加到 pacman 里，所以 Rivet 应用会和其他东西一起更新（<4>保持更新</4>）。",
+  "the_rivetsoft_desktop_the_package_34113f": {
+    "message": "<0>Rivetsoft 桌面。</0><1/> 软件包会带来 Softcore、Rivet Shell、Rivet Greeter、Rivet Lockbox 以及 Live 会话里的应用，还有 <2/>，也就是 Rivetsoft 软件包的签名密钥。Rivetsoft 的 <3/> 软件仓库会加到 pacman 里，所以 Rivetsoft 应用会和其他东西一起更新（<4>保持更新</4>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_as_the_login_08d710": {
     "message": "<0>Rivet Greeter 作为登录界面</0>，通过 greetd 让你登录到 Softcore 和 Rivet Shell。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_lockbox_as_the_keyring_aa6718": {
+    "message": "<0>以 Rivet Lockbox 作为密钥环</0>，目前是早期 alpha。用你的登录密码即可解锁。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_live_session_s_look_ec4413": {
     "message": "<0>你的账户沿用 Live 会话的外观：</0>Dusk 壁纸、它的配色和 Retro 风格。Rivet Greeter 从第一次启动起就是同样的样子。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "firefox_and_the_rest_of_1d5ae5": {
-    "message": "<0>Firefox 以及 Live 会话里其余的基础软件，</0>用 fish 作为 shell，Noto 更完整的中日韩字体、NetworkManager 的 OpenVPN 支持，以及用来装更多软件的 CachyOS 软件包安装器。在 <1>Packages</1> 页面上取消勾选 Firefox 或 shell 配置并不会把它们去掉：安装 Rivet 桌面的那一步无论如何都会装上它们。",
+  "firefox_and_the_rest_of_30b421": {
+    "message": "<0>Firefox 以及 Live 会话里其余的基础软件，</0>用 fish 作为 shell，Noto 更完整的中日韩字体、NetworkManager 的 OpenVPN 支持，以及用来装更多软件的 CachyOS 软件包安装器。在 <1>Packages</1> 页面上取消勾选 Firefox 或 shell 配置并不会把它们去掉：安装 Rivetsoft 桌面的那一步无论如何都会装上它们。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_on_the_installed_c374f2": {
@@ -6663,8 +6807,8 @@
     "message": "Rivet Mixtape 以 Live 方式运行：从 ISO 启动，什么都不装，重启一下一切复原。它会直接进入 Softcore 和 Rivet Shell，以 <0/> 身份登录，这个用户无需密码就能使用 <1/>。注销后，登录界面是 Rivet Greeter。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "download_the_file_from_the_ab6e53": {
-    "message": "从<1>最新发布</1>下载 <0/> 文件，大约 1.6 GB。里面的 Rivet 软件包有变动时，一天之内就会出新的 ISO，发布说明会列出每个软件包的版本。",
+  "download_the_file_from_the_f5b1f8": {
+    "message": "从<1>最新发布</1>下载 <0/> 文件，大约 1.6 GB。里面的 Rivetsoft 软件包有变动时，一天之内就会出新的 ISO，发布说明会列出每个软件包的版本。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "github_shows_each_file_s_ad7da4": {
@@ -6771,20 +6915,20 @@
     "message": "保持更新 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "one_pacman_command_updates_cachyos_5ba6c9": {
-    "message": "在已安装的 Rivet Mixtape 上，一条 pacman 命令就能更新 CachyOS 和 Rivet 桌面。",
+  "one_pacman_command_updates_cachyos_99b5d7": {
+    "message": "在已安装的 Rivet Mixtape 上，一条 pacman 命令就能更新 CachyOS 和 Rivetsoft 桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_live_iso_d42ddc": {
     "message": "Live ISO",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_an_installed_rivet_mixtape_49f294": {
-    "message": "在已安装的 Rivet Mixtape 上，Rivet 应用和其他东西一样都是软件包。一条命令就能同时更新 CachyOS 和 Rivet 桌面：",
+  "on_an_installed_rivet_mixtape_4389e0": {
+    "message": "在已安装的 Rivet Mixtape 上，Rivetsoft 应用和其他东西一样都是软件包。一条命令就能同时更新 CachyOS 和 Rivetsoft 桌面：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_asks_for_your_password_c19c3b": {
-    "message": "它会问你密码，然后把所有软件包更新到最新，包括 Rivet 的 <0/> 软件仓库里的那些。",
+  "it_asks_for_your_password_377659": {
+    "message": "它会问你密码，然后把所有软件包更新到最新，包括 Rivetsoft 的 <0/> 软件仓库里的那些。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_terminal_after_sudo_pacman_85b3b2": {
@@ -6795,8 +6939,8 @@
     "message": "Rivet Manager 不用终端也能做同样的事：它的 System 视图会显示哪些内容会变、要下载多少，Update Now 会运行那一条 <0/>，然后更新 Flatpak 应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_running_live_session_doesn_5102e7": {
-    "message": "正在运行的 Live 会话不会自己更新，重启后也会复原。想在 Live 环境里试最新的 Rivet 应用，就重新下载 ISO：里面的 Rivet 软件包有变动时，一天之内就会在<0>最新发布</0>里出新的 ISO。",
+  "a_running_live_session_doesn_3a246e": {
+    "message": "正在运行的 Live 会话不会自己更新，重启后也会复原。想在 Live 环境里试最新的 Rivetsoft 应用，就重新下载 ISO：里面的 Rivetsoft 软件包有变动时，一天之内就会在<0>最新发布</0>里出新的 ISO。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_install_it_6c9c89": {
@@ -6857,6 +7001,10 @@
   },
   "the_todos_page_6d903f": {
     "message": "Todos 页面",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "journal_blocks_018998": {
+    "message": "日志块",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "quick_open_and_quick_actions_7e6c7b": {
@@ -7121,6 +7269,66 @@
   },
   "the_todos_page_as_a_d45960": {
     "message": "看板形式的 Todos 页面",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_list_that_works_like_0ae9e6": {
+    "message": "夹在段落之间、像大纲工具一样使用的列表。它的条目可以用大纲工具的按键折叠、移动、缩进和聚焦，每一条都能有自己的链接（<0/>）。文件仍是任何应用都能读的普通 Markdown 列表，折叠状态不会存进去。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turn_them_on_in_preferences_78fe89": {
+    "message": "在偏好设置的模块里开启。之后用 <0/>、Shift+Ctrl+J、格式里的日志块，或输入 <1/> 就能开始一个。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_daily_note_with_prose_5569d7": {
+    "message": "一篇有正文和日志块、带子弹笔记标记的每日笔记",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bullets_can_carry_bullet_journal_515ece": {
+    "message": "条目可以带子弹笔记的标记，写成复选框，让文件仍是普通 Markdown：<0/> 已迁移，<1/> 已安排，<2/> 已取消，<3/> 事件。要更改，右键点击条目并选择标记符号。已迁移、已安排和已取消的待办会离开待办页面。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_next_bullet_on_an_933747": {
+    "message": "下一条。在空条目上，先退出一级，再退出这个块。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tab_shift_tab_bd6521": {
+    "message": "Tab、Shift+Tab",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "indent_outdent_with_what_s_e5edd1": {
+    "message": "连同下面的内容一起缩进、取消缩进。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alt_up_alt_down_b32f00": {
+    "message": "Alt+↑、Alt+↓",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "move_a_bullet_and_what_c80be2": {
+    "message": "连同下面的内容一起移动条目。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ctrl_up_ctrl_down_34551f": {
+    "message": "Ctrl+↑、Ctrl+↓",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fold_unfold_0a6447": {
+    "message": "折叠、展开。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alt_right_0938c5": {
+    "message": "Alt+→",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zoom_into_a_bullet_or_3d8573": {
+    "message": "聚焦到一个条目，或 Ctrl+点击它的圆点。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alt_left_esc_e02eaa": {
+    "message": "Alt+←、Esc",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "zoom_out_a_level_ctrl_e55243": {
+    "message": "退出一级。Ctrl+Esc 一直退到最外层。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ctrl_p_finds_a_note_80f91e": {
@@ -7555,8 +7763,8 @@
     "message": "隐私 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_apps_have_zero_0ce1d6": {
-    "message": "Rivet 的应用零遥测。这里列出了它们通过网络发送的所有东西、什么时候发，以及怎么关掉。",
+  "rivetsoft_s_apps_have_zero_988d01": {
+    "message": "Rivetsoft 的应用零遥测。这里列出了它们通过网络发送的所有东西、什么时候发，以及怎么关掉。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_goes_online_2acac9": {
@@ -7571,8 +7779,8 @@
     "message": "本网站",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_apps_have_zero_970e03": {
-    "message": "Rivet 的应用零遥测。不会收集任何关于你或你如何使用应用的信息，也不会发到任何地方：没有使用次数统计，没有 ID，也没有崩溃报告。根本没有 Rivet 服务器可以让它们往那儿发。",
+  "rivetsoft_s_apps_have_zero_40ce02": {
+    "message": "Rivetsoft 的应用零遥测。不会收集任何关于你或你如何使用应用的信息，也不会发到任何地方：没有使用次数统计，没有 ID，也没有崩溃报告。根本没有 Rivetsoft 服务器可以让它们往那儿发。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "they_do_go_online_for_a0fd1e": {
@@ -7603,8 +7811,8 @@
     "message": "<0>默认开启。</0>打开 Rivet Manager 时检查一次。它的托盘图标（除非你关掉，否则一直开着）会在登录时和每 6 小时检查一次",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "github_s_list_of_rivet_d645f0": {
-    "message": "GitHub 上的 Rivet 发布列表",
+  "github_s_list_of_rivetsoft_af3cd8": {
+    "message": "GitHub 上的 Rivetsoft 发布列表",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_request_naming_the_program_94e69a": {
@@ -7663,8 +7871,8 @@
     "message": "<0>默认开启。</0>当音乐播放器表示它的封面在网上时，Shell 会把它下载一次存进缓存",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_address_the_player_gave_ca92ca": {
-    "message": "播放器给出的地址，比如 Spotify 的图片服务器。绝不是 Rivet 的服务器",
+  "the_address_the_player_gave_bafe77": {
+    "message": "播放器给出的地址，比如 Spotify 的图片服务器。绝不是 Rivetsoft 的服务器",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plain_request_for_that_f326eb": {
@@ -7723,8 +7931,8 @@
     "message": "当你打开 Settings → Plugins，或安装、更新插件时",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_s_plugin_list_on_7c6981": {
-    "message": "GitHub 上的 Rivet 插件列表，然后是各插件作者指定的发布文件和下载地址",
+  "rivetsoft_s_plugin_list_on_092cb1": {
+    "message": "GitHub 上的 Rivetsoft 插件列表，然后是各插件作者指定的发布文件和下载地址",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_request_naming_rivet_shell_c21343": {
@@ -7979,8 +8187,8 @@
     "message": "EPUB 电子书（下一步就做）、填写表单、给 PDF 加批注或高亮、打印漫画和图片，以及跨页选择文字。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_current_downloads_are_on_c7b88f": {
-    "message": "当前的下载在 <0>Reader 页面</0>，Rivet Manager 和 rivetctl 也能安装它。它的 AppImage 和压缩包自带所用的 PDF 引擎 PDFium，所以不用另外安装任何东西。如果想从源码构建，在 <1>Rivet 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
+  "the_current_downloads_are_on_4d4fc0": {
+    "message": "当前的下载在 <0>Reader 页面</0>，Rivet Manager 和 rivetctl 也能安装它。它的 AppImage 和压缩包自带所用的 PDF 引擎 PDFium，所以不用另外安装任何东西。如果想从源码构建，在 <1>Rivetsoft 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_fetches_pdfium_too_into_992beb": {
@@ -7991,8 +8199,8 @@
     "message": "更多内容见 <0>Reader README</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetctl_installs_updates_removes_and_d8176e": {
-    "message": "rivetctl 在终端里安装、更新、移除和构建 Rivet 应用，还能让 AI 助手通过 MCP 做同样的事。",
+  "rivetctl_installs_updates_removes_and_4e13b2": {
+    "message": "rivetctl 在终端里安装、更新、移除和构建 Rivetsoft 应用，还能让 AI 助手通过 MCP 做同样的事。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_full_screen_list_15aaa8": {
@@ -8007,16 +8215,16 @@
     "message": "给 AI 助手用",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "is_rivet_manager_for_the_944530": {
-    "message": "是终端版的 Rivet Manager。它在全屏列表里或一条条命令地安装、更新、移除和构建 Rivet 应用，<0/> 还能让 AI 助手做同样的事。",
+  "is_rivet_manager_for_the_5477a1": {
+    "message": "是终端版的 Rivet Manager。它在全屏列表里或一条条命令地安装、更新、移除和构建 Rivetsoft 应用，<0/> 还能让 AI 助手做同样的事。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetctl_x27_s_list_of_1b8c5c": {
-    "message": "Rivet Terminal 中 rivetctl 的 Rivet 应用列表，有两个更新",
+  "rivetctl_x27_s_list_of_60d67c": {
+    "message": "Rivet Terminal 中 rivetctl 的 Rivetsoft 应用列表，有两个更新",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_runs_on_the_same_a15c2b": {
-    "message": "它和 Rivet Manager 用的是同一个引擎：同样的发布、通道、固定版本和 <0/> 里的安装，以及同一把锁，所以两者永远不会打架，也永远不会同时处理同一个应用。它安装的所有东西都只给你一个人用，不需要密码，只有把 Softcore 加到登录界面时例外。",
+  "it_runs_on_the_same_58bb65": {
+    "message": "它和 Rivet Manager 用的是同一个引擎：同样的发布、通道、固定版本和 <0/> 里的安装，以及同一把锁，所以两者永远不会打架，也永远不会同时处理同一个应用。它安装的所有东西都只给你一个人用，不需要密码，只有把 Rivetsoft 加到登录界面时例外。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_installs_it_find_6859c1": {
@@ -8187,12 +8395,12 @@
     "message": "它通过 layer-shell 协议和合成器通信。支持的有 Softcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire 和 COSMIC。GNOME 不在其中。在 Softcore 下，它设置里的 <0/> 会启动 Shell，默认按键也已经能打开启动器等等。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_an_alpha_7814fe": {
-    "message": "Rivet Shell 还是 Alpha 版：它的发布都是预发布版。用 Rivet Manager 或 <0/> 安装，从<1>发布页面</1>下载 AppImage 或压缩包，或者在 Arch 上从 <3>Rivet 的软件仓库</3>安装 <2/>。让它随合成器启动的那一行见<4>配合 Shell 还是单独使用</4>。想不装任何东西就在 Softcore 上试试，<5>启动 Rivet Mixtape</5> 这个 Live ISO。",
+  "rivet_shell_is_an_alpha_dfa867": {
+    "message": "Rivet Shell 还是 Alpha 版：它的发布都是预发布版。用 Rivet Manager 或 <0/> 安装，从<1>发布页面</1>下载 AppImage 或压缩包，或者在 Arch 上从 <3>Rivetsoft 的软件仓库</3>安装 <2/>。让它随合成器启动的那一行见<4>配合 Shell 还是单独使用</4>。想不装任何东西就在 Softcore 上试试，<5>启动 Rivet Mixtape</5> 这个 Live ISO。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "to_build_it_from_source_141b6d": {
-    "message": "如果想从源码构建，在 <0>Rivet 应用仓库</0>的检出目录顶层运行下面的命令。它会构建 release 版本，连同自带的插件放进 <1/>，并把 Rivet Shell Settings 加到应用启动器里：",
+  "to_build_it_from_source_a536de": {
+    "message": "如果想从源码构建，在 <0>Rivetsoft 应用仓库</0>的检出目录顶层运行下面的命令。它会构建 release 版本，连同自带的插件放进 <1/>，并把 Rivet Shell Settings 加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_build_run_from_the_8b9c63": {
@@ -8419,8 +8627,8 @@
     "message": "索引在后台以最低优先级建立，电脑用电池或正忙的时候会等待，大小保持在 256 MB 以内。设置的 Launcher 页面里的 Files 卡片上有开关、要添加或排除的文件夹，以及 Rebuild Index。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_accessibility_page_has_high_b1b1f0": {
-    "message": "设置的 Accessibility 页面有 High contrast、Rivet 应用的文字大小（最大两倍）和 Reduce motion。正在运行的应用会立即变化。打开高对比度后，背景是纯黑或纯白，强调色会被加深或提亮，直到在背景上清晰可读，每种风格都是如此。",
+  "settings_accessibility_page_has_high_a86162": {
+    "message": "设置的 Accessibility 页面有 High contrast、Rivetsoft 应用的文字大小（最大两倍）和 Reduce motion。正在运行的应用会立即变化。打开高对比度后，背景是纯黑或纯白，强调色会被加深或提亮，直到在背景上清晰可读，每种风格都是如此。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "settings_x27_accessibility_page_with_3572ac": {
@@ -8479,12 +8687,12 @@
     "message": "在设置的 Wallpaper 里选图片，Shell 会把它显示在每块屏幕上，并从中生成桌面的颜色。壁纸项目在 Panels 页面添加，它显示你壁纸文件夹里的图片，有上一张、随机和下一张。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "dynamic_icons_on_the_appearance_06f39d": {
-    "message": "Appearance 页面上的动态图标会把你应用的图标放到统一的底板上，文件夹、回收站和文件类型也画得配套，全部用你的颜色。它们会成为 GTK、Qt 和 Rivet 应用的图标主题，壁纸、强调色或风格一变就重新绘制。选择底板的形状、质感和颜色，应用怎么画、文件夹长什么样；你没选之前，每一项都跟随风格。在其他桌面上，<0>Rivet Icons</0> 会画出同一套主题。",
+  "dynamic_icons_on_the_appearance_5b386e": {
+    "message": "Appearance 页面上的动态图标会把你应用的图标放到统一的底板上，文件夹、回收站和文件类型也画得配套，全部用你的颜色。它们会成为 GTK、Qt 和 Rivetsoft 应用的图标主题，壁纸、强调色或风格一变就重新绘制。选择底板的形状、质感和颜色，应用怎么画、文件夹长什么样；你没选之前，每一项都跟随风格。在其他桌面上，<0>Rivet Icons</0> 会画出同一套主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_appearance_style_picks_modern_81f909": {
-    "message": "Settings 的 Appearance 里，Style 为 Shell 和 Rivet 应用选择 Modern、Retro、Glass 或 Aged Beige。Retro 画墨线轮廓和硬阴影，就像本站这样，并有 Calm 和 Loud 两档。Glass 让桌面透过窗口显示出来，带模糊效果。Aged Beige 向 90 年代末的桌面致敬：暖米色的窗口、按下会凹进去的斜面按钮、凹陷的输入框，以及从深蓝渐变到青绿的标题栏，还有炭灰色的深色版。每种风格也会改变面板和程序坞的形状，而不只是颜色。这个选择保存在 <0/> 里（<1/>、<2/> 或 <3/>，Loud 则是 <4/>），正在运行的应用会立刻跟上。每个应用也可以在自己的 Preferences 里保留自己的风格。同一页 Light and motion 下设为 Spring 的弹出框有 Soft、Medium 和 Bouncy 三种，默认是 Medium。颜色见<5>桌面颜色</5>。",
+  "settings_appearance_style_picks_modern_56bbc5": {
+    "message": "Settings 的 Appearance 里，Style 为 Shell 和 Rivetsoft 应用选择 Modern、Retro、Glass 或 Aged Beige。Retro 画墨线轮廓和硬阴影，就像本站这样，并有 Calm 和 Loud 两档。Glass 让桌面透过窗口显示出来，带模糊效果。Aged Beige 向 90 年代末的桌面致敬：暖米色的窗口、按下会凹进去的斜面按钮、凹陷的输入框，以及从深蓝渐变到青绿的标题栏，还有炭灰色的深色版。每种风格也会改变面板和程序坞的形状，而不只是颜色。这个选择保存在 <0/> 里（<1/>、<2/> 或 <3/>，Loud 则是 <4/>），正在运行的应用会立刻跟上。每个应用也可以在自己的 Preferences 里保留自己的风格。同一页 Light and motion 下设为 Spring 的弹出框有 Soft、Medium 和 Bouncy 三种，默认是 Medium。颜色见<5>桌面颜色</5>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "path_519e39": {
@@ -8535,8 +8743,8 @@
     "message": "插件可以给面板加一个项目，给启动器加条目。Disk Space 和 Start Menu 随 Shell 一起提供，Notes、FTP、Edit、Calendar、Color 和 1Password 的插件从 Get Plugins 安装。每个插件都在 Settings 的 Plugins 页面里开启。其他人也可以分享自己的插件。如何安装插件、编写插件，以及在 Shell 的事件上运行你自己的命令，见<0>插件和钩子</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_shell_sits_still_when_a71850": {
-    "message": "你不动，Shell 也不动：屏幕上没有变化时，它不占 CPU 也不占 GPU。它用 Rivet 自己的软件渲染器（<0/>）绘制到共享内存里，只在有东西动了的时候才重画：每分钟的时钟、一个状态变化、一次悬停。",
+  "the_shell_sits_still_when_87139e": {
+    "message": "你不动，Shell 也不动：屏幕上没有变化时，它不占 CPU 也不占 GPU。它用 Rivetsoft 自己的软件渲染器（<0/>）绘制到共享内存里，只在有东西动了的时候才重画：每分钟的时钟、一个状态变化、一次悬停。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "panels_the_launcher_widgets_the_6a353e": {
@@ -8667,6 +8875,10 @@
     "message": "日历事件",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_the_overview_545ef3": {
+    "message": "在概览中",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "settings_of_its_own_6fcdc1": {
     "message": "插件自己的设置",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8677,6 +8889,22 @@
   },
   "what_a_plugin_is_told_fce5a8": {
     "message": "插件会收到什么",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "api_2_popups_menu_slots_538c80": {
+    "message": "API 2：弹出窗口、菜单位置和调用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_popup_7c1709": {
+    "message": "自己的弹出窗口",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "entries_in_the_shell_s_8cd568": {
+    "message": "shell 菜单中的条目",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "calls_0a19b7": {
+    "message": "调用",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_one_cb4296": {
@@ -8715,8 +8943,8 @@
     "message": "（程序旁边的，前提是那里不是你自己的插件文件夹，以及 <0/> 中的每一个）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_one_that_comes_with_0a1aa4": {
-    "message": "随 Shell 一起提供的：Disk Space",
+  "the_ones_that_come_with_14d4c0": {
+    "message": "shell 自带的：Disk Space 和 Start Menu",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "local_share_rivet_shell_included_13c378": {
@@ -8887,8 +9115,40 @@
     "message": "在 <1/> 里列出 <0/> 的插件，每当面板日历打开或切换到另一个月时，都会收到日历显示的是哪些日子：<2/>（<3/> 是最后一天的后一天）。它用 <4/> 回答，也就是它在这些日子里的事件：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_event_over_several_days_b14984": {
-    "message": "跨多天的事件每天来一次。全天事件的 <0/> 为空（跨过午夜的事件，第一天之后的那些天也是）。日历会在每个有事件的日子下面加小圆点，每种颜色一个，并在月历下方列出所选那天的事件；点击一个会告诉插件 <1/> 及其 <2/>。每份列表都会替换上一份。<3/> 让只提供事件的插件不出现在面板上。Rivet Calendar 的插件就是这样（<4/>）。",
+  "an_event_with_an_online_03502b": {
+    "message": "带在线会议的日程可以添加 <0/>，即会议的 <1/> 链接，以及 <2/>，即会议名称（<3/>）：这一行就会有一个打开链接的Join 按钮。跨越多天的日程每天出现一次。全天日程的 <4/> 为空（跨过午夜的日程在第一天之后的日子也是）。日历在每个有日程的日子下方按颜色各加一个点，并在月份下方列出所选日期的日程；点击其中一个会把 <5/> 连同它的 <6/> 告诉插件。每个列表都会替换之前的列表。<7/> 让只提供日程的插件不出现在面板上。Rivet Calendar 的插件就是这样（<8/>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_overview_the_clock_opens_bf30a7": {
+    "message": "概览（当Settings 的 Desktop中这样指定时，由时钟打开）有一个卡片仪表盘，任何已开启的插件都可以成为其中一张：Customize，然后添加。<0/> 和插件的回应中都不需要额外说明。卡片由项目已经提供的内容生成：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "card_4d4ce7": {
+    "message": "卡片",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_3f6605": {
+    "message": "来源",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "title_768e0c": {
+    "message": "标题",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_plugin_s_and_bd8460": {
+    "message": "、插件的 <0/> 以及",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_52d0b3": {
+    "message": "行",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_first_4_rows_of_832bc6": {
+    "message": "<0/> 中前 4 个带有以下内容的行：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "clicking_the_title_tells_the_69d9b2": {
+    "message": "点击标题会把 <0/> 连同 <1/> <2/> 告诉插件。点击一行会把 <3/> 连同该行的 <4/> 告诉插件；有自己 <5/> 的行则会打开项目的菜单。属于 <6/> 的插件没有卡片。插件不需要在面板上。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_asks_for_settings_4962f0": {
@@ -9071,6 +9331,310 @@
     "message": "在环境变量里（poll 插件、钩子），每一项都以 <0/> 加大写名称的形式出现：<1/>。每个插件还会得到 <2/>（它的 id）和 <3/>（它的文件夹）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "a_plugin_written_for_this_9a554d": {
+    "message": "为这个 shell 编写的插件会在它的 <0/> 中声明：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_shell_s_own_aa2c83": {
+    "message": "是 shell 自己的插件 API，独立于应用的 <0/>（同时面向两者的插件分别声明）。没有 <1/> 的插件是 API 1，按上文的方式与之通信。要求比 shell 更新的 API 的插件不会运行，Settings 的 Plugins 页会提示它需要更新的 Rivet Shell；<2/> 或 <3/> 不是数字的插件也一样。API 2 插件的 <4/> 事件带有 <5/>，即 shell 自己的。以下内容都针对流式插件；轮询式插件对调用的回应会被丢弃。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_shared_with_the_apps_32f87f": {
+    "message": "也与应用共用：各自只读其中自己的名称，跳过对方的。shell 的有 <0/>、<1/>、<2/>、<3/>、<4/>、<5/> 和 <6/>，Settings 的 Plugins 页会在开启插件前把它们显示在插件下方。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_plugin_prints_is_a71052": {
+    "message": "插件输出的内容按行读取，每行最多 1 MB（轮询式插件的整个回应也是）：超出的行会被跳过。在弹出窗口或菜单条目中，文字在 500 个字符处截断。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_in_what_it_says_409155": {
+    "message": "输出中带有 <0/> 时，点击插件的项目会在面板边缘打开一个弹出窗口，而不是它的 <1/>。内容由插件说明；shell 用每种风格绘制它，补上只有 shell 知道的信息（应用及其图标、你的名字和照片、这台电脑允许的电源操作），并自己处理搜索、键盘和读屏名称。<2/> 会再次移除它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "title_3c6de1": {
+    "message": "title",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_name_for_the_screen_2dddc1": {
+    "message": "给读屏软件的名称",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_points_280_to_900_71a6a5": {
+    "message": "以点为单位：宽 280 到 900（省略时为 560），高 200 到 1000（620）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "back_61bb8d": {
+    "message": "back",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_node_s_esc_with_bc7285": {
+    "message": "节点的 <0/>：未输入任何内容时按 Esc，会把该节点的 <1/> 告诉插件，而不是关闭",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "banner_37f93a": {
+    "message": "banner",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "words_down_the_left_side_97912d": {
+    "message": "沿左侧竖排的文字，只在 Aged Beige 中绘制",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "body_02083f": {
+    "message": "body",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_nodes_top_to_bottom_a81bf9": {
+    "message": "从上到下的节点：最多 400 个，最多嵌套两层",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "node_260f7a": {
+    "message": "节点",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "search_3559d7": {
+    "message": "search",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hint_734c3c": {
+    "message": "hint",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_search_field_the_keyboard_92b512": {
+    "message": "弹出窗口一打开，键盘输入就进入的搜索框。只要输入了内容，shell 就用匹配结果代替正文：先是按名称或类别匹配的应用，然后是弹出窗口自己的",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "section_20182f": {
+    "message": "section",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_heading_with_a_button_e044af": {
+    "message": "一个标题，末尾带一个按钮；<0/> 会在按钮标签前加一个箭头",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_802508": {
+    "message": "apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_by_desktop_id_without_d5a27e": {
+    "message": "按桌面 id 指定的应用（没有 <0/> 时：启动器显示的所有应用）。<1/> 为 <2/> 或 <3/>，<4/> 为 <5/>、<6/> 或 <7/>。有 <8/> 时，可以拖动调整顺序。<9/> 为应用的右键菜单添加条目，每个条目 <10/> 显示，或只对在 <13/> 中（<11/>）或不在其中（<12/>）的应用显示。一个都没有时显示 <14/>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_6c30d2": {
+    "message": "rows",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rows_in_the_form_of_08e623": {
+    "message": "形式与项目的以下内容相同的行：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choice_630af5": {
+    "message": "choice",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "up_to_six_buttons_side_f78f36": {
+    "message": "最多六个并排的按钮，其中一个被选中",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_line_of_text_715fa3": {
+    "message": "一行文字",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nodes_that_scroll_filling_the_d72acb": {
+    "message": "可滚动的节点，填满剩余空间",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "strip_1a942e": {
+    "message": "strip",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "items_7316c8": {
+    "message": "items",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_row_along_the_bottom_9808ca": {
+    "message": "底部的一排，用于 <0/> 以及",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "user_12dea9": {
+    "message": "user",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_picture_and_name_901f9b": {
+    "message": "你的照片和名字",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "power_b573f2": {
+    "message": "power",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "actions_326b42": {
+    "message": "actions",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "buttons_for_the_ones_this_4fa3f1": {
+    "message": "<0/>、<1/>、<2/>、<3/>、<4/> 中这台电脑提供的操作的按钮。和电源菜单一样，结束会话前都要求再点一次，并由 shell 执行：从不询问插件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_node_of_a_kind_62a27f": {
+    "message": "shell 不认识的节点类型会被略过，因此较新的插件仍能显示。你在弹出窗口中的操作会以 <0/> 事件告诉插件，带上节点的 <1/> 和一个 <2/>：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "action_34eb4c": {
+    "message": "action",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "app_7d1043": {
+    "message": "app",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_was_opened_the_9b1b8e": {
+    "message": "打开了一个应用（shell 已经启动它）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_row_s_none_for_ec2ed3": {
+    "message": "：一行的 <0/>（区段的按钮没有）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_button_or_row_was_3ce71b": {
+    "message": "选中了一个按钮或一行",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choose_9477fd": {
+    "message": "choose",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "value_f32b67": {
+    "message": "value",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "another_option_of_a_551d36": {
+    "message": "以下内容的另一个选项：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "move_379d6c": {
+    "message": "move",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_new_place_from_0_a8ce99": {
+    "message": "、<0/>（新的位置，从 0 开始）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_was_dragged_in_9f6164": {
+    "message": "在 <0/> 节点中拖动了一个应用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_entry_s_1033e0": {
+    "message": "（条目的 <0/>），",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_of_the_node_s_9d829f": {
+    "message": "节点的某个 <0/> 条目",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "esc_with_set_d6d8d6": {
+    "message": "设置了 <0/> 时的 Esc",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_typed_in_the_f3b0f4": {
+    "message": "搜索中输入的内容留在 shell 里：插件只会得知选了什么，永远不会得知按键。插件想让弹出窗口变化时，就回应一个新的 <0/>。弹出窗口打开时，插件会收到 <1/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "puts_entries_in_the_shell_a9c324": {
+    "message": "把条目放进 shell 自己的菜单。选择其中一个会把 <0/> 告诉插件，在应用的菜单中还带有 <1/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_s_right_click_7b7550": {
+    "message": "启动器、程序坞和其他插件弹出窗口中应用的右键菜单。<0/> 和 <1/>（桌面 id 列表）选择它针对哪些应用显示",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_plugin_s_entries_come_873348": {
+    "message": "插件的条目排在 shell 自己的条目之后，后面显示插件名称 <0/>，所以不会被当成 shell 的条目；只有 shell 自带的插件不显示名称。标签（和 <1/>）在 60 个字符处截断。| <2/> | 面板 App Menu 项目中的 Rivet 菜单；<3/> 相同的条目组成子菜单 | | <4/> | 电源菜单，List 样式 |",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_list_replaces_the_one_a68222": {
+    "message": "每个列表都会替换之前的列表；<0/> 会全部移除。最多 40 个。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_stream_plugin_asks_the_643875": {
+    "message": "流式插件用单独的一行向 shell 请求：<0/>。答复从它的输入到达，带着与 <2/> 相同的 <1/>：<3/>。每个调用都会得到答复，无法完成时为 <4/>：shell 没有的调用为 <5/>，其 <7/> 不允许的调用为 <6/>。一个插件最多有 32 个调用在等待答复；超出的调用会答复 <8/>，而当它还有同样多未读的 <9/> 答复时，就直接丢弃。记得读取你的输入。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "call_291a0a": {
+    "message": "调用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "permission_178571": {
+    "message": "权限",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "answer_a16a4e": {
+    "message": "答复",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_app_s_and_left_9c4f6f": {
+    "message": "：每个应用的 <0/>、<1/>、<2/>、<3/> 和 <4/>（不在启动器中显示）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_desktop_id_or_a_f5323a": {
+    "message": "（桌面 id），或 <0/>（文档或文件夹，在对应应用中打开；绝不能是程序、脚本或 <1/> 文件）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pins_740fda": {
+    "message": "pins",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_dock_s_pinned_apps_f47768": {
+    "message": "：程序坞中固定的应用，按顺序",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pinned_to_the_dock_or_49e5b9": {
+    "message": "固定到程序坞，或从中取消",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "recent_7a7d1b": {
+    "message": "recent",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_the_desktop_s_history_dee575": {
+    "message": "（<0/>、<1/>、<2/>）来自桌面的历史记录以及从 shell 启动的 <3/>，最新的在前",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_picture_s_path_or_e72702": {
+    "message": "、<0/>、<1/>（图片的路径，或为空）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_and_suspend_happen_at_c4e38b": {
+    "message": "锁定和挂起会立即执行。注销、重启和关机总是打开电源菜单询问用户（<0/>）：插件从不自己结束会话。电源菜单不提供时为 <1/>，附带检查",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_or_closes_the_plugin_14555f": {
+    "message": "打开或关闭插件的弹出窗口",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "key_a62f22": {
+    "message": "key",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keys_5944ae": {
+    "message": "keys",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_empty_201660": {
+    "message": "：<0/>，或为空",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_softcore_tapping_super_on_17f975": {
+    "message": "在 Softcore 上，单独轻按 Super 会打开插件的弹出窗口（为空：不再打开）。在其他环境为 <0/>，文件夹名称不只由小写字母、数字、<2/> 和 <3/> 组成的插件为 <1/>。别人设置的 Super 绑定，Softcore 会保留",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_from_a_02a690": {
+    "message": "在终端或快捷键中做同样的事（省略时为 <0/>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_menu_that_comes_d4d313": {
+    "message": "shell 自带的 Start Menu 是一个 API 2 插件：它的程序是 <0/>，它的 <1/> 在 <2/> 中。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "in_settings_plugins_get_plugins_b27544": {
     "message": "在 Settings, Plugins 中，Get Plugins 会列出你能安装的所有插件：官方的（随 Shell 提供的 Disk Space，以及列表里 Rivetsoft 的那些）和其他人分享的，可以在两者之间切换。应用的插件要等对应应用装好后才会提供；你已经装了的插件，在对应应用回来之前会注明它需要哪个应用（Needs Rivet Notes）。Install 会把分享的插件放进你的插件文件夹，在你开启之前它一直是关着的。已安装的插件有 Remove，列表里有新版本时还有 Update。在终端里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -9087,8 +9651,8 @@
     "message": "0.6 及之前，Shell 自带 1Password 以及 Calendar、Color、Edit、FTP 和 Notes 这些应用的插件。从 0.7 开始，它们都在列表里，位于 <0>rivetsoft/plugins</0>。如果升级时其中某个是开着的，Shell 会保留旧版 Shell 留下的副本，所以离线时也照样能用，等能连上列表时再换成列表里的发布。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_list_is_in_rivetsoft_4015d2": {
-    "message": "列表是 <1>rivetsoft/plugins</1> 里的 <0/>，Rivet 应用的插件都提交到那里。插件通过拉取请求加入列表，每次更新也是。Rivetsoft 会在合并之前审核并批准每个条目和每次更新。Get Plugins 没有评分。",
+  "the_list_is_in_rivetsoft_49eca3": {
+    "message": "列表是 <1>rivetsoft/plugins</1> 里的 <0/>，Rivetsoft 应用的插件都提交到那里。插件通过拉取请求加入列表，每次更新也是。Rivetsoft 会在合并之前审核并批准每个条目和每次更新。Get Plugins 没有评分。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "1_an_archive_publish_a_311bba": {
@@ -9355,16 +9919,16 @@
     "message": "，以 <0/> 行的形式：和其他应用一样的 <1/>、<2/>、<3/> 和 <4/>，以及 <5/> 和 <6/>。上次用的颜色和粗细也保存在这里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_snip_is_an_alpha_6dfff7": {
-    "message": "Rivet Snip 还是 Alpha 版：它的发布都是预发布版。当前的下载在 <0>Snip 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivet 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
+  "rivet_snip_is_an_alpha_9bc989": {
+    "message": "Rivet Snip 还是 Alpha 版：它的发布都是预发布版。当前的下载在 <0>Snip 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivetsoft 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_snip_d0aba5": {
     "message": "更多内容见 <0>Snip README</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_scrolling_tiling_wayland_compositor_cbae88": {
-    "message": "为 Rivet 桌面打造的滚动平铺式 Wayland 合成器。安装、运行，以及上手的几个按键。",
+  "a_scrolling_tiling_wayland_compositor_d8ff4f": {
+    "message": "为 Rivetsoft 桌面打造的滚动平铺式 Wayland 合成器。安装、运行，以及上手的几个按键。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "run_b1b392": {
@@ -9387,8 +9951,8 @@
     "message": "检查",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_is_a_scrolling_tiling_88bd33": {
-    "message": "Softcore 是一个滚动平铺式 Wayland 合成器，用 Rust 基于 <0>smithay</0> 编写，也是 Rivet 桌面所运行的合成器。它放在 <1>Rivet 应用的仓库</1>里，和 Rivet Shell 及各个应用在一起。窗口按列排在一条从屏幕两边延伸出去的长条上。每块显示器都有自己的一叠工作区，最后总有一个空的。",
+  "softcore_is_a_scrolling_tiling_cfc52c": {
+    "message": "Softcore 是一个滚动平铺式 Wayland 合成器，用 Rust 基于 <0>smithay</0> 编写，也是 Rivetsoft 桌面所运行的合成器。它放在 <1>Rivetsoft 应用的仓库</1>里，和 Rivet Shell 及各个应用在一起。窗口按列排在一条从屏幕两边延伸出去的长条上。每块显示器都有自己的一叠工作区，最后总有一个空的。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "softcore_with_three_columns_of_27194c": {
@@ -9407,8 +9971,8 @@
     "message": "自带面板也行：Rivet Shell 不是必需的，<0>其他 Wayland 工具</0>列出了在 Softcore 上检查过的面板、启动器、锁屏和其他工具，以及它们的表现。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_softcore_and_ac4379": {
-    "message": "<0>Rivet Manager</0> 会安装 Softcore 并把它加到登录界面，只问一次你的密码。也可以直接下载：每个发布都有一个 x86_64 的便携版。它的 <1/> 会问你的密码，为这台电脑上的所有人安装 Softcore，并把它加进登录界面的会话列表。注销后在那里选 Softcore 就行。目前的发布都是预发布版。",
+  "rivet_manager_installs_softcore_as_5fae35": {
+    "message": "<0>Rivet Manager</0> 会把 Softcore 作为 Rivetsoft 桌面的一部分安装，并把 Rivetsoft 加到登录界面，只问一次你的密码。如果想单独使用 Softcore，请直接下载：每个发布都有一个 x86_64 的便携版。它的 <1/> 会问你的密码，为这台电脑上的所有人安装 Softcore，并把它加进登录界面的会话列表。注销后在那里选 Softcore 就行。目前的发布都是预发布版。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "takes_it_all_away_again_7278ba": {
@@ -9435,8 +9999,8 @@
     "message": "从 <0>rivetsoft/apps</0> 构建它，它在里面的 <1/>。需要 Rust 1.88 或更新、clang（libclang，用于 PipeWire 绑定），以及常见的合成器库和它们的头文件：libseat、libinput、libudev、libgbm、libdrm、libxkbcommon、EGL、Wayland、PipeWire 和 libdisplay-info。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "builds_it_too_installs_it_a2df31": {
-    "message": "也会构建它，替你安装到 <0/>，并加到登录界面。Softcore 使用同一个检出目录里的共享 Rivet crate（<1/>、<2/>、<3/>）。",
+  "builds_it_too_installs_it_cc65af": {
+    "message": "也会构建它，替你安装到 <0/>，并把 Rivetsoft 加到登录界面。Softcore 使用同一个检出目录里的共享 Rivetsoft crate（<1/>、<2/>、<3/>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "with_no_gpu_in_a_24198d": {
@@ -9447,8 +10011,8 @@
     "message": "和 <0/> 可以手动选择后端。<1/> 还会运行 Softcore 的 portal 服务（屏幕共享、截图、深色或浅色，以及<2>更多</2>），当 Softcore 拥有自己的显示器时它总是开着的。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_prints_and_in_its_93c540": {
-    "message": "Softcore 会在最开始几行打印 <0/> 和 <1/>，并为它启动的所有程序设置这两个变量。它会把自己加到所启动程序的 <2/> 里，所以无论 Softcore 是从哪里启动的，都能找到 <3/>。在 X11 程序可以打开时，它还会把 <4/> 和 <5/> 设为 <6/>、<7/>、<8/>（也会打印在最开始几行），并且在 Rivet Shell 维护<10>给 Qt 应用的配色方案</10>时设置 <9/>。",
+  "softcore_prints_and_in_its_506b17": {
+    "message": "Softcore 会在最开始几行打印 <0/> 和 <1/>，并为它启动的所有程序设置这两个变量。它会把自己加到所启动程序的 <2/> 里，所以无论 Softcore 是从哪里启动的，都能找到 <3/>。在 X11 程序可以打开时，它还会把 <4/> 和 <5/> 设为 <6/>、<7/>、<8/>（也会打印在最开始几行），并且在 Rivet Shell 维护<10>给 Qt 应用的配色方案</10>时设置 <9/>。在 Rivetsoft 会话中，<11/> 是 <12/>，<13/> 是 <14/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_a_window_mod_is_8cdf15": {
@@ -9459,8 +10023,8 @@
     "message": "想在正在运行的 Softcore 里试一个新构建，就从那里的终端启动它，然后在它的窗口上按 <0/>。这样里面那个会收到所有按键，包括外面那个的快捷键，它的边框也会变成相反的颜色。再按同样的键就把按键还回去。在里面那个的设置（<2/>）里加上 <1/>，它就会响应它在自己显示器上才会有的按键。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "puts_these_files_in_place_cbca17": {
-    "message": "会通过 <0/> 把这些文件放到位。有了它们，Softcore 就成了登录管理器可以启动的会话，应用也能用上它的屏幕共享。",
+  "puts_these_files_in_place_cab5ef": {
+    "message": "会通过 <0/> 把这些文件放到位。有了它们，登录管理器就能单独启动 Softcore，应用也能用上它的屏幕共享。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_program_b21468": {
@@ -9497,6 +10061,10 @@
   },
   "the_portal_s_files_0be302": {
     "message": "portal 的文件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_and_rivetctl_list_cb87c8": {
+    "message": "Rivet Manager 和 rivetctl 列出的则是 Rivetsoft。它们的条目 <0/> 会启动 <1/>，运行的是同一个 Softcore。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "without_writes_the_session_target_2ed878": {
@@ -9599,8 +10167,8 @@
     "message": "Softcore 的外观和各个应用来自同一个地方：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_border_of_the_focused_dd1d87": {
-    "message": "获得焦点的窗口边框是 Rivet 的强调色，实时跟随。在 Rivet Shell 里换一张壁纸或换一套调色板，边框和面板会立刻跟着变色。",
+  "the_border_of_the_focused_93c16a": {
+    "message": "获得焦点的窗口边框是 Rivetsoft 的强调色，实时跟随。在 Rivet Shell 里换一张壁纸或换一套调色板，边框和面板会立刻跟着变色。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_other_borders_the_color_af54e5": {
@@ -9619,8 +10187,8 @@
     "message": "测试覆盖了布局的规则和滑动、设置文件的读与写，以及快捷键绑定。<0/> 和 <1/> 需要 Softcore 最开始几行里的 <2/>，<3/> 需要 <4/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "mit_or_apache_2_0_a45a8b": {
-    "message": "MIT 或 Apache 2.0，任你选择，和 Rivet 应用一样。",
+  "mit_or_apache_2_0_ac620d": {
+    "message": "MIT 或 Apache 2.0，任你选择，和 Rivetsoft 应用一样。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_clipboard_history_f76fdb": {
@@ -10327,8 +10895,8 @@
     "message": "<0>规则</0>里的 <1/> 或 <2/> 决定它匹配到的窗口怎么处理。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_bars_are_drawn_in_74a20e": {
-    "message": "标题栏以 Rivet 外观绘制，边框将标题栏和窗口一起围住，因此会像边框一样跟随桌面颜色和壁纸变化。每种风格都有自己的标题栏（Retro 的斜面方块、Modern 的圆形、Glass 的半透明胶囊、Aged Beige 在由深蓝渐变到青绿的标题栏上的方形按钮），在 Rivet Shell 的 Appearance 页面的 Title bars 下，可以更改按钮样式、位置和种类、标题位置、高度以及其他窗口标题栏的样子，对 Softcore 和 Rivet 应用同样生效。每个部分都可以单独设置颜色：",
+  "the_bars_are_drawn_in_9d190c": {
+    "message": "标题栏以 Rivetsoft 外观绘制，边框将标题栏和窗口一起围住，因此会像边框一样跟随桌面颜色和壁纸变化。每种风格都有自己的标题栏（Retro 的斜面方块、Modern 的圆形、Glass 的半透明胶囊、Aged Beige 在由深蓝渐变到青绿的标题栏上的方形按钮），在 Rivet Shell 的 Appearance 页面的 Title bars 下，可以更改按钮样式、位置和种类、标题位置、高度以及其他窗口标题栏的样子，对 Softcore 和 Rivetsoft 应用同样生效。每个部分都可以单独设置颜色：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "setting_fb449f": {
@@ -10339,48 +10907,48 @@
     "message": "title_bar_height",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "how_tall_a_bar_is_9d5b98": {
-    "message": "标题栏的高度，16 到 64 像素。留空（默认）：与 Rivet 外观的标题栏一样高。",
+  "how_tall_a_bar_is_2d07f5": {
+    "message": "标题栏的高度，16 到 64 像素。留空（默认）：与 Rivetsoft 外观的标题栏一样高。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "title_bar_active_b92972": {
     "message": "title_bar_active",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_focused_window_s_bar_a597fc": {
-    "message": "获得焦点的窗口的标题栏。留空：取自 Rivet 主题。",
+  "the_focused_window_s_bar_d3b6fb": {
+    "message": "获得焦点的窗口的标题栏。留空：取自 Rivetsoft 主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "title_bar_inactive_a502f2": {
     "message": "title_bar_inactive",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_other_windows_bars_empty_c6035b": {
-    "message": "其他窗口的标题栏。留空：取自 Rivet 主题。",
+  "the_other_windows_bars_empty_2e0f43": {
+    "message": "其他窗口的标题栏。留空：取自 Rivetsoft 主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "title_bar_text_e0f4a4": {
     "message": "title_bar_text",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_name_and_the_buttons_cecea5": {
-    "message": "名称和按钮。留空：取自 Rivet 主题。",
+  "the_name_and_the_buttons_e39da0": {
+    "message": "名称和按钮。留空：取自 Rivetsoft 主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "title_bar_buttons_29db9e": {
     "message": "title_bar_buttons",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "or_the_side_of_the_da6af5": {
-    "message": "或 <0/>：按钮所在的标题栏一侧。<1/>（默认）：由 Rivet 外观决定位置。",
+  "or_the_side_of_the_389a10": {
+    "message": "或 <0/>：按钮所在的标题栏一侧。<1/>（默认）：由 Rivetsoft 外观决定位置。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "programs_are_asked_to_leave_e4efc9": {
     "message": "和以前一样，Softcore 会请程序不要画自己的标题栏，这样一个窗口只有一条标题栏，而不是两条。对那些照画不误的程序（很多 GTK 程序都这样），可以用规则给它们设 <0/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_writes_its_title_1036f4": {
-    "message": "Rivet Shell 会把 Title bars 中的选择写入桌面的外观文件 <0/>，Softcore 和 Rivet 应用都会读取它。省略的行跟随风格：",
+  "rivet_shell_writes_its_title_7d31a1": {
+    "message": "Rivet Shell 会把 Title bars 中的选择写入桌面的外观文件 <0/>，Softcore 和 Rivetsoft 应用都会读取它。省略的行跟随风格：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "line_ea9676": {
@@ -10659,8 +11227,8 @@
     "message": "共享屏幕",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_apps_that_aren_t_521eeb": {
-    "message": "非 Rivet 应用能得到什么",
+  "what_apps_that_aren_t_24360f": {
+    "message": "非 Rivetsoft 应用能得到什么",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "which_backend_answers_what_33fdb1": {
@@ -10723,8 +11291,8 @@
     "message": "直接截取屏幕的程序（<0/>，以及在 shell 里截图）也可以通过 ext-image-copy-capture 正常工作。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_apps_to_reach_the_395c01": {
-    "message": "要让应用能用上 portal，需要安装 <0/>、<1/> 和 <2/>：xdg-desktop-portal 会等待图形会话，而那个 target 正是用来启动图形会话的。安装位置见 <3>Softcore</3>。在它自己的显示器上，Softcore 会自己运行 <4/>；在窗口中运行时，由 <5/> 来运行。",
+  "for_apps_to_reach_the_c44c4f": {
+    "message": "要让应用能用上 portal，需要安装 <0/>、<1/> 和 <2/>：xdg-desktop-portal 会等待图形会话，而那个 target 正是用来启动图形会话的。安装位置见 <3>Softcore</3>。Rivet Shell 和 Rivet Files 自带各自的 portal 文件。在它自己的显示器上，Softcore 会自己运行 <4/>；在窗口中运行时，由 <5/> 来运行。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "frames_are_copied_through_memory_daacde": {
@@ -10735,8 +11303,8 @@
     "message": "会回答 xdg-desktop-portal 的好几类问题，所以 GTK、libadwaita、Qt、Firefox、Chromium 和 Electron 应用不需要单独设置就能融入。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "dark_or_light_the_accent_a07ed3": {
-    "message": "<0>深色或浅色、强调色和对比度。</0>它们的来源和 Rivet 应用一样：Softcore 的 <1/> 设置（设为 <2/> 时取桌面的 GTK 设置），以及跟随时的桌面配色，否则用 <3/> 设置。正在运行的应用会跟着一起变。",
+  "dark_or_light_the_accent_58c624": {
+    "message": "<0>深色或浅色、强调色和对比度。</0>它们的来源和 Rivetsoft 应用一样：Softcore 的 <1/> 设置（设为 <2/> 时取桌面的 GTK 设置），以及跟随时的桌面配色，否则用 <3/> 设置。正在运行的应用会跟着一起变。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "screenshots_an_app_that_lets_bc6e86": {
@@ -10791,12 +11359,8 @@
     "message": "用它自己的选择器，画在所有东西之上。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_then_gtk_f91f3d": {
-    "message": "Softcore，其次是 GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "dark_or_light_the_accent_ff2a80": {
-    "message": "深色或浅色、强调色和对比度由 Rivet 决定；GTK 排在后面，负责字体和 GNOME 自己的设置项。",
+  "apps_go_dark_or_light_f5ba33": {
+    "message": "应用会切换深色或浅色，并采用桌面的强调色、字体、光标和时钟格式。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "inhibit_28b9e1": {
@@ -10831,52 +11395,44 @@
     "message": "FileChooser",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_then_gtk_e03e1c": {
-    "message": "Rivet Files，其次是 GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "files_is_the_open_and_b87e8a": {
-    "message": "装了 Files 时，由它来当打开和保存窗口。",
+  "rivet_files_is_the_open_0720f5": {
+    "message": "Rivet Files 就是打开和保存窗口。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "appchooser_66c1bd": {
     "message": "AppChooser",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "gtk_86aa80": {
-    "message": "GTK",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_has_no_open_with_523410": {
-    "message": "Rivet 还没有自己的“打开方式”窗口。",
+  "rivet_shell_s_list_of_7bdf63": {
+    "message": "Rivet Shell 列出能打开该文件的应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "notification_c18f8f": {
     "message": "Notification",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_passes_notifications_on_to_90686e": {
-    "message": "它把通知转交给桌面的通知服务，也就是 Rivet Shell 的。",
+  "shown_as_rivet_shell_s_6a4699": {
+    "message": "以 Rivet Shell 自己的通知显示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "access_account_email_print_dynamiclauncher_dd2c12": {
     "message": "Access、Account、Email、Print、DynamicLauncher",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "dialogs_rivet_has_no_window_73134f": {
-    "message": "Rivet 还没有自己窗口的那些对话框。Access 就是其他 portal 会问的“允许这个应用……吗？”。",
+  "rivet_shell_s_own_windows_e8270f": {
+    "message": "Rivet Shell 自己的窗口。Access 是“允许这个应用……吗？”这个询问，其他 portal 通过它来提问。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "secret_f4e7a8": {
     "message": "Secret",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "gnome_keyring_else_oo7_a6507d": {
-    "message": "GNOME Keyring，没有的话用 oo7",
+  "rivet_lockbox_else_gnome_keyring_e30cee": {
+    "message": "Rivet Lockbox，没有的话用 GNOME Keyring，再没有用 oo7",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_keyring_the_system_has_0e16b6": {
-    "message": "系统自带的密钥环；Rivet 应用也把它们的机密存在同一个密钥环里。",
+  "rivet_lockbox_is_rivetsoft_s_2bb2f7": {
+    "message": "Rivet Lockbox 是 Rivetsoft 自己的密钥环，目前处于早期 alpha。没有安装它时，由 GNOME Keyring 或 oo7 应答。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "background_64dd60": {
@@ -10971,8 +11527,8 @@
     "message": "分数缩放、viewporter、单像素缓冲区、linux-dmabuf",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_bar_or_dock_that_56f1eb": {
-    "message": "不是 Rivet 的面板或 Dock 也可以通过 ext-workspace-v1 列出和切换工作区。每块显示器是一个组，其中的工作区按它们在那一叠里的位置命名（1、2……），最后那个空的也算。客户端可以请求显示某个工作区。新建、删除和移动工作区不对外提供，因为 Softcore 会自己创建和丢弃它们。",
+  "a_bar_or_dock_that_36344b": {
+    "message": "不是 Rivetsoft 的面板或 Dock 也可以通过 ext-workspace-v1 列出和切换工作区。每块显示器是一个组，其中的工作区按它们在那一叠里的位置命名（1、2……），最后那个空的也算。客户端可以请求显示某个工作区。新建、删除和移动工作区不对外提供，因为 Softcore 会自己创建和丢弃它们。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "previous_rules_70f0a0": {
@@ -11179,8 +11735,8 @@
     "message": "X11 程序",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "one_file_you_edit_it_7d9d01": {
-    "message": "只有一个文件，<0/>。你可以自己编辑，设置窗口也可以编辑它。它由 <1/> 行组成，和所有 Rivet 应用一样。",
+  "one_file_you_edit_it_6310ac": {
+    "message": "只有一个文件，<0/>。你可以自己编辑，设置窗口也可以编辑它。它由 <1/> 行组成，和所有 Rivetsoft 应用一样。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "reads_another_file_in_its_ac5898": {
@@ -11199,8 +11755,8 @@
     "message": "<0>一次改动只动一行。</0>写入时会把新值放在旧值原来的位置。注释、空行、顺序，以及它不认识的键都原封不动。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "order_doesn_t_matter_between_e04251": {
-    "message": "不同的键之间<0>顺序无所谓</0>。值留空表示“跟随”：边缘跟随 <1/>，颜色和圆角半径跟随 Rivet。",
+  "order_doesn_t_matter_between_211236": {
+    "message": "不同的键之间<0>顺序无所谓</0>。值留空表示“跟随”：边缘跟随 <1/>，颜色和圆角半径跟随 Rivetsoft 的外观。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "softcore_reads_the_file_again_0a01a4": {
@@ -11295,8 +11851,8 @@
     "message": "边框可以是单色，也可以是渐变。再给它一个渐变到的颜色，以及渐变的方向。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "is_for_the_focused_window_88f248": {
-    "message": "用于获得焦点的窗口，<0/> 用于其他窗口。<1/> 的单位是度：0 朝上，90 朝右，180 朝下。除非设置里指定了颜色，各自的第一个颜色仍取自 Rivet，所以渐变可以从当天的强调色开始。",
+  "is_for_the_focused_window_8703a8": {
+    "message": "用于获得焦点的窗口，<0/> 用于其他窗口。<1/> 的单位是度：0 朝上，90 朝右，180 朝下。除非设置里指定了颜色，各自的第一个颜色仍取自 Rivetsoft，所以渐变可以从当天的强调色开始。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "when_the_desktop_s_style_99a45a": {
@@ -11331,8 +11887,8 @@
     "message": "、<0/> 和 <1/> 把淡入淡出换成 <2/>（窗口碎成光点飘散）、<3/> 或 <4/>。<5/> 让你拖动的浮动窗口在指针后面弯曲，停下时像果冻一样回弹，<6/> 弯得更厉害。每一项在设置前都是关闭的（窗口保持快速淡入淡出），并且在 <7/> 关闭或桌面要求减少动效时都不会动。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_draws_rivet_s_own_9e0b70": {
-    "message": "Softcore 会按桌面的风格绘制 Rivet 自己的光标，Modern、Retro、Glass 或 Aged Beige（Rivet Beige），用在允许它绘制指针的应用里：GTK 4、Qt 6、Firefox、Chromium 和 Rivet 应用。光标按每个显示器的缩放绘制，所以始终清晰。<0/> 可以换一个：<1/>、<2/>、<3/>、<4/>、插件的主题、Xcursor 主题的名称，或用 <5/> 表示桌面的 Xcursor 主题。",
+  "softcore_draws_rivetsoft_s_own_2b300d": {
+    "message": "Softcore 会按桌面的风格绘制 Rivetsoft 自己的光标，Modern、Retro、Glass 或 Aged Beige（Rivet Beige），用在允许它绘制指针的应用里：GTK 4、Qt 6、Firefox、Chromium 和 Rivetsoft 应用。光标按每个显示器的缩放绘制，所以始终清晰。<0/> 可以换一个：<1/>、<2/>、<3/>、<4/>、插件的主题、Xcursor 主题的名称，或用 <5/> 表示桌面的 Xcursor 主题。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_window_changing_size_on_585216": {
@@ -12287,8 +12843,8 @@
     "message": "颜色和图片",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_terminal_has_tabs_and_c4b10d": {
-    "message": "Rivet Terminal 有标签页和分屏窗格，用的是你桌面的配色。它自己的按键都用 Ctrl+Shift，所以普通的 Ctrl+字母会直接传给你的程序（Ctrl+C 停止程序，Ctrl+D 退出 shell）。终端仿真用的是 <0>alacritty_terminal</0>；负责绘制的组件是 Rivet 自己写的。",
+  "rivet_terminal_has_tabs_and_3fbc07": {
+    "message": "Rivet Terminal 有标签页和分屏窗格，用的是你桌面的配色。它自己的按键都用 Ctrl+Shift，所以普通的 Ctrl+字母会直接传给你的程序（Ctrl+C 停止程序，Ctrl+D 退出 shell）。终端仿真用的是 <0>alacritty_terminal</0>；负责绘制的组件是 Rivetsoft 自己写的。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "and_work_as_well_as_bf6de8": {
@@ -12311,8 +12867,8 @@
     "message": "拖动来选择，双击选一个词，三击选一行，按住 Alt 选一个矩形块。右键菜单里有复制、粘贴等功能。Ctrl+点击打开链接。把文件拖到窗格上会输入它们的路径，带引号。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_follows_your_desktop_s_ce764a": {
-    "message": "它和其他 Rivet 应用一样，跟随你桌面的配色和强调色，浅色或深色。你也可以在 Preferences, Terminal 里从 40 套共享配色主题（One Dark、Dracula、Catppuccin、Gruvbox、Tokyo Night……）中任选一套；命令列表（Ctrl+Shift+P）里的 Color Theme 会在你逐个浏览时实时预览。",
+  "it_follows_your_desktop_s_c74bd8": {
+    "message": "它和其他 Rivetsoft 应用一样，跟随你桌面的配色和强调色，浅色或深色。你也可以在 Preferences, Terminal 里从 40 套共享配色主题（One Dark、Dracula、Catppuccin、Gruvbox、Tokyo Night……）中任选一套；命令列表（Ctrl+Shift+P）里的 Color Theme 会在你逐个浏览时实时预览。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "programs_that_use_kitty_s_5dd660": {
@@ -12547,8 +13103,8 @@
     "message": "往压缩过的 tar 里添加、从压缩包里删除、直接打开里面的文件、带密码的压缩包，以及分卷压缩包。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_vice_is_an_alpha_3580c0": {
-    "message": "Rivet Vice 还是 Alpha 版：它的发布都是预发布版。当前的下载在 <0>Vice 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivet 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
+  "rivet_vice_is_an_alpha_a78a7b": {
+    "message": "Rivet Vice 还是 Alpha 版：它的发布都是预发布版。当前的下载在 <0>Vice 页面</0>，Rivet Manager 和 rivetctl 可以安装和更新它。如果想从源码构建，在 <1>Rivetsoft 应用仓库</1>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <2/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_vice_3e59e9": {

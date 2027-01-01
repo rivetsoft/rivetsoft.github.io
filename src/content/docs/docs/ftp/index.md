@@ -141,7 +141,7 @@ note=Staging, not production
 
 ## Keys
 
-These are also in the menus. Help, Keyboard Shortcuts (F1) lists them all and lets you change any of them; the keys every Rivet app shares are in [Keyboard shortcuts](/docs/keys/).
+These are also in the menus. Help, Keyboard Shortcuts (F1) lists them all and lets you change any of them; the keys Rivetsoft's apps share are in [Keyboard shortcuts](/docs/keys/).
 
 | Keys | What |
 | --- | --- |
@@ -186,7 +186,7 @@ The program is a portable x86_64 build, linked against glibc 2.31. The window ne
 
 ### From source
 
-It needs Rust 1.88 or newer. From the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps), this builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+It needs Rust 1.88 or newer. From the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps), this builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install ftp
@@ -205,4 +205,4 @@ A build run from the `target` folder doesn't add a launcher entry.
 
 ### What is next
 
-Pause and resume, more than one transfer at a time, folder sync, reconnecting after a drop, and Rivet's icon and compact views inside the panes. The checklist is [docs/rivet-ftp-parity.md](https://github.com/rivetsoft/apps/blob/main/docs/rivet-ftp-parity.md).
+Pause and resume, more than one transfer at a time, folder sync, reconnecting after a drop, and Rivetsoft's icon and compact views inside the panes. The checklist is [docs/rivet-ftp-parity.md](https://github.com/rivetsoft/apps/blob/main/docs/rivet-ftp-parity.md).

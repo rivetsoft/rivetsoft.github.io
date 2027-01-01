@@ -91,7 +91,7 @@ export const masters = {
   })),
   web: [
     { name: "Avatar, 400 px", files: ["brand/masters/web/avatar-400.svg", "brand/masters/web/avatar-400.png"] },
-    { name: "Banner, 1500 × 500", files: ["brand/masters/web/mastodon-header-1500x500.svg", "brand/masters/web/mastodon-header-1500x500.png"] },
+    { name: "Banner, 1500 × 500", files: ["brand/masters/web/banner-1500x500.svg", "brand/masters/web/banner-1500x500.png"] },
     { name: "Tab icon", files: ["brand/masters/web/favicon.ico"] },
     { name: "Home screen icon, 180 px", files: ["brand/masters/web/apple-touch-icon.png"] },
   ],
@@ -177,7 +177,6 @@ export const rivetMixtapeFiles = [
 
 /** Where to find Rivetsoft. */
 export const links = [
-  { name: "Mastodon", url: "https://mastodon.social/@rivetsoft", label: "@rivetsoft@mastodon.social" },
   { name: "Bluesky", url: "https://bsky.app/profile/rivetsoft.org", label: "@rivetsoft.org" },
   { name: "GitHub", url: "https://github.com/rivetsoft", label: "github.com/rivetsoft" },
   { name: "YouTube", url: "https://www.youtube.com/@rivetsoft", label: "youtube.com/@rivetsoft" },

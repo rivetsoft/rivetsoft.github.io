@@ -26,7 +26,7 @@ const groups = appCategories
   }))
   .filter((group) => group.rows.length > 0);
 const count = groups.reduce((sum, group) => sum + group.rows.length, 0);
-const description = "Every Rivet app for Linux, by group: files and documents, development, graphics and media, and organizing. Each one runs on its own.";
+const description = "Rivetsoft's apps for Linux, by group: files and documents, development, graphics and media, and organizing. Each one runs on its own.";
 ---
 
 <Hub title="Apps" description={description} hub="apps" page="apps/" jsonLd={[breadcrumb([{ name: "Rivetsoft", url: siteRoot }, { name: "Apps", url: new URL("apps/", siteRoot).href }])]}>

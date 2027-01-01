@@ -10,7 +10,7 @@ keywords:
   - Barlow Condensed wordmark
   - Linux app icons
   - Modern and Retro icons
-cover: ../../assets/blog/brand-mastodon-header.png
+cover: ../../assets/blog/brand-banner.png
 coverAlt: The Rivetsoft logo, a pink rivet breaking out of a thin ring, beside the lowercase wordmark rivetsoft on a pale pink banner with halftone dots
 ---
 
@@ -57,7 +57,6 @@ Rivet the robot already has a rivet's silhouette, and it was tempting to make hi
 
 - The header and footer of this site, and its tab icon.
 - The Rivet menu in Rivet Shell's panel.
-- [Rivetsoft on Mastodon](https://mastodon.social/@rivetsoft), as the avatar and the header.
 - The [Assets page](/assets/), with the logo in each style, the colors and the app icons to download.
 
 If you write about Rivet or put it in a list, grab the files from the [Assets page](/assets/) rather than this post.

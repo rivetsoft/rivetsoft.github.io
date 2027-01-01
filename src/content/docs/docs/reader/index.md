@@ -73,7 +73,7 @@ EPUB books (planned next), filling in forms, adding notes or highlights to a PDF
 
 ## Get it
 
-The current downloads are on the [Reader page](/reader/), and Rivet Manager and rivetctl install it too. Its AppImage and archive carry PDFium, the PDF engine it uses, so there's nothing else to install. To build it from source, run this from the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+The current downloads are on the [Reader page](/reader/), and Rivet Manager and rivetctl install it too. Its AppImage and archive carry PDFium, the PDF engine it uses, so there's nothing else to install. To build it from source, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install reader

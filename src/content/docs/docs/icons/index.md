@@ -3,7 +3,7 @@ title: Rivet Icons
 description: rivet-icons draws an icon theme from your installed apps on matching tiles, in your desktop's colors.
 ---
 
-`rivet-icons` draws an icon theme from your installed apps: their icons on matching tiles, with folders, the trash and file types drawn to match, in your desktop's colors. It's written as an ordinary icon theme, Rivet Dynamic, in `~/.local/share/icons`, so GTK, Qt and Rivet apps read it like any other. Icons it doesn't draw, such as toolbar and menu icons, come from the themes it inherits.
+`rivet-icons` draws an icon theme from your installed apps: their icons on matching tiles, with folders, the trash and file types drawn to match, in your desktop's colors. It's written as an ordinary icon theme, Rivet Dynamic, in `~/.local/share/icons`, so GTK, Qt and Rivetsoft's apps read it like any other. Icons it doesn't draw, such as toolbar and menu icons, come from the themes it inherits.
 
 ![rivet-icons in Rivet Terminal, with its commands and options](../../../../assets/screenshots/rivet-icons-terminal-wide.png)
 

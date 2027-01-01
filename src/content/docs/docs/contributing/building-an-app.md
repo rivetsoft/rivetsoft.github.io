@@ -1,6 +1,6 @@
 ---
-title: Building a Rivet app
-description: An outline for adding a new app to the Rivet workspace, from the first folder to its first release.
+title: Building a Rivetsoft app
+description: An outline for adding a new app to the Rivetsoft workspace, from the first folder to its first release.
 ---
 
 This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and rivetctl were added, step by step. Each step names the files to touch. Read [Contributing](/docs/contributing/) first, and open an issue to talk about the app before you write much of it.
@@ -71,7 +71,7 @@ Need something an app already has but no crate does? Lift it into a crate first,
 
 ## 3. A minimal main.rs
 
-This compiles against the crates on `main` and passes clippy. It opens a window in the Rivet look, follows the desktop's colors, keeps a settings file, and draws itself into a PNG with `--screenshot`.
+This compiles against the crates on `main` and passes clippy. It opens a window in Rivetsoft's look, follows the desktop's colors, keeps a settings file, and draws itself into a PNG with `--screenshot`.
 
 ```rust
 //! Rivet Hello: the smallest Rivet app. It opens a window in the Rivet look, follows the

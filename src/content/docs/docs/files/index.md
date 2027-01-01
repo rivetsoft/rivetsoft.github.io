@@ -72,7 +72,7 @@ The full list of codes is in the [Files README](https://github.com/rivetsoft/app
 
 ## Keys
 
-F1 opens the Keyboard page, which lists every shortcut and lets you change any of them; the keys every Rivet app shares are in [Keyboard shortcuts](/docs/keys/). A short set:
+F1 opens the Keyboard page, which lists every shortcut and lets you change any of them; the keys Rivetsoft's apps share are in [Keyboard shortcuts](/docs/keys/). A short set:
 
 | Keys | What |
 | --- | --- |
@@ -165,7 +165,7 @@ Inside the sandbox, home, other disks, Trash, and the theme files in `~/.config`
 
 ### Arch Linux
 
-Rivet Files is `rivet-files` in Rivet's pacman repository. The [install guide](/docs/getting-started/install/#get-started) adds the repository and installs it.
+Rivet Files is `rivet-files` in Rivetsoft's pacman repository. The [install guide](/docs/getting-started/install/#get-started) adds the repository and installs it.
 
 ### From source
 

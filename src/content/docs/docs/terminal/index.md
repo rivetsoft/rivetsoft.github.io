@@ -3,7 +3,7 @@ title: Rivet Terminal
 description: A terminal with tabs and split panes.
 ---
 
-Rivet Terminal has tabs and split panes, in your desktop's colors. Its own keys use Ctrl+Shift, so plain Ctrl+letters reach your programs (Ctrl+C stops one, Ctrl+D ends the shell). The emulation is [alacritty_terminal](https://github.com/alacritty/alacritty); the widget that draws it is Rivet's own.
+Rivet Terminal has tabs and split panes, in your desktop's colors. Its own keys use Ctrl+Shift, so plain Ctrl+letters reach your programs (Ctrl+C stops one, Ctrl+D ends the shell). The emulation is [alacritty_terminal](https://github.com/alacritty/alacritty); the widget that draws it is Rivetsoft's own.
 
 ![Rivet Terminal with three panes](../../../../assets/screenshots/rivet-terminal-wide.png)
 
@@ -32,7 +32,7 @@ Drag to select, double-click for a word, triple-click for a line, and hold Alt f
 
 ## Colors and pictures
 
-It follows your desktop's colors and accent, light or dark, as the other Rivet apps do. Or pick any of the 40 shared color themes (One Dark, Dracula, Catppuccin, Gruvbox, Tokyo Night…) in Preferences, Terminal; Color Theme in the command list (Ctrl+Shift+P) shows each as you move through.
+It follows your desktop's colors and accent, light or dark, as Rivetsoft's other apps do. Or pick any of the 40 shared color themes (One Dark, Dracula, Catppuccin, Gruvbox, Tokyo Night…) in Preferences, Terminal; Color Theme in the command list (Ctrl+Shift+P) shows each as you move through.
 
 Programs that use kitty's graphics protocol show real pictures: `kitten icat`, chafa and timg (`-f kitty`, `-pk`), yazi's previews, and apps built on ratatui-image. Sixel and iTerm2 pictures aren't supported yet.
 
@@ -92,7 +92,7 @@ The program is a portable x86_64 build, linked against glibc 2.31. The window ne
 
 ### From source
 
-It needs Rust 1.88 or newer. From the top of a checkout of [Rivet's apps repository](https://github.com/rivetsoft/apps), this builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+It needs Rust 1.88 or newer. From the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps), this builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install terminal

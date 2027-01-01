@@ -37,7 +37,6 @@ export const organization = {
   logo: `${siteRoot}rivet-mark.svg`,
   sameAs: [
     "https://github.com/rivetsoft",
-    "https://mastodon.social/@rivetsoft",
     "https://bsky.app/profile/rivetsoft.org",
     "https://www.youtube.com/@rivetsoft",
     "https://x.com/rivetsoft",

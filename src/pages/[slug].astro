@@ -67,7 +67,7 @@ const Body = app.template ? bodies[app.template] : null;
 const desktopPage = desktopPages.find((page) => page.path === `${app.slug}/`);
 ---
 
-<Base title={app.name} description={app.summary} current={app.slug} jsonLd={jsonLd}>
+<Base title={app.pageTitle ?? app.name} description={app.summary} current={app.slug} jsonLd={jsonLd}>
   {app.category && <HubNav name="Apps" icon="rivet-apps.svg" tone="apps" pages={appsPages} current={groupPaths[app.category]} />}
   {desktopPage && <HubNav name="Desktop" icon="rivet-shell.svg" tone="desktop" pages={desktopPages} current={desktopPage.path} />}
   {Body ? <Body /> : <GenericBody slug={app.slug} />}

@@ -1,13 +1,13 @@
 ---
 title: Releasing your app
-description: How a Rivet app is released, in Rivet's repository today and from a repository of your own once the crates are tagged.
+description: How a Rivetsoft app is released, in Rivetsoft's repository today and from a repository of your own once the crates are tagged.
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 
 A release is a GitHub release with the portable build (an archive with the program and `install.sh`) and an AppImage, each with a `.sha256`.
 
-## In Rivet's repository
+## In Rivetsoft's repository
 
 Start with a dry run. It changes nothing and lists the version, the last tag, the downloads, each step with its command, and the notes.
 
@@ -20,7 +20,7 @@ The steps are `rivet release bump`, `ship` and `live`. `ship` pushes the tag and
 ## From a repository of your own
 
 <Aside type="caution" title="Coming once the crates are tagged">
-Rivet's crates don't have version tags yet, so the dependencies below don't resolve today. Until they do, build your app inside a checkout of Rivet's repository.
+Rivetsoft's crates don't have version tags yet, so the dependencies below don't resolve today. Until they do, build your app inside a checkout of Rivetsoft's repository.
 </Aside>
 
-@include docs/cli.md#outside-rivets-repository
+@include docs/cli.md#outside-rivetsofts-repository

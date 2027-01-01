@@ -1,15 +1,15 @@
 ---
 title: Releasing your app
-description: How a Rivet app is released, in Rivet's repository today and from a repository of your own once the crates are tagged.
+description: How a Rivetsoft app is released, in Rivetsoft's repository today and from a repository of your own once the crates are tagged.
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 
-{/* Made by npm run developers:sync from rivetsoft/apps docs/cli.md#outside-rivets-repository. Change it there, or in scripts/developers/releasing.mdx. */}
+{/* Made by npm run developers:sync from rivetsoft/apps docs/cli.md#outside-rivetsofts-repository. Change it there, or in scripts/developers/releasing.mdx. */}
 
 A release is a GitHub release with the portable build (an archive with the program and `install.sh`) and an AppImage, each with a `.sha256`.
 
-## In Rivet's repository
+## In Rivetsoft's repository
 
 Start with a dry run. It changes nothing and lists the version, the last tag, the downloads, each step with its command, and the notes.
 
@@ -22,14 +22,14 @@ The steps are `rivet release bump`, `ship` and `live`. `ship` pushes the tag and
 ## From a repository of your own
 
 <Aside type="caution" title="Coming once the crates are tagged">
-Rivet's crates don't have version tags yet, so the dependencies below don't resolve today. Until they do, build your app inside a checkout of Rivet's repository.
+Rivetsoft's crates don't have version tags yet, so the dependencies below don't resolve today. Until they do, build your app inside a checkout of Rivetsoft's repository.
 </Aside>
 
 An outside developer's app is one project in a repository of its own: a Cargo.toml with
 `[package.metadata.rivet]` and no `rivet.toml`. Commands take no app name there, and a release ends
 at their own GitHub release with a tarball and an AppImage: there are no targets.
 
-The app depends on Rivet's crates straight from this monorepo, as **git dependencies pinned to
+The app depends on Rivetsoft's crates straight from this monorepo, as **git dependencies pinned to
 each crate's own tag**, so nothing is split out of it:
 
 ```toml
@@ -45,5 +45,5 @@ it. Styles for `styles = "all"` come from the `styles` file in the rivet-look ch
 fetched.
 
 What works outside the repository today: `rivet dev`, `rivet check` (the metadata), `rivet
-doctor`, `rivet manifest` and `rivet release --dry-run`. The rest say they need Rivet's workspace
-for now, until their scripts are in Rust and the crates have tags.
+doctor`, `rivet manifest`, `rivet release --dry-run` and `rivet plugin pack`. The rest say they
+need Rivetsoft's workspace for now, until their scripts are in Rust and the crates have tags.

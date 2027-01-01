@@ -3,7 +3,7 @@ title: Settings
 description: Softcore's settings file, the settings command, displays, borders, motion, shadows and blur.
 ---
 
-One file, `~/.config/softcore/settings`. You edit it, and a settings window can edit it too. It is `key=value` lines, like every Rivet app's.
+One file, `~/.config/softcore/settings`. You edit it, and a settings window can edit it too. It is `key=value` lines, like the settings of Rivetsoft's apps.
 
 ```
 # Look
@@ -30,7 +30,7 @@ env.MOZ_ENABLE_WAYLAND=1
 - **Every plain setting is one key with one typed value.** They are listed with type, range, default, label and group in one table (`SETTINGS` in `crates/softcore-settings`). The reader checks values against it. `softcore settings describe` prints it as JSON.
 - **Things there are many of have a name in their key**: `bind.KEYS`, `output.NAME`, `env.NAME`, `rule.NAME`, `layer.NAME`, `workspace.NAME`, `scratchpad.NAME`, `chord.KEYS`. Each is one line. `spawn` is a plain list, in order.
 - **A change touches one line.** The writer puts the new value where the old one stood. Comments, blank lines, the order, and keys it doesn't know are left alone.
-- **Order doesn't matter** between different keys. An empty value means "follow": the edges follow `gaps`, colors and the radius follow Rivet.
+- **Order doesn't matter** between different keys. An empty value means "follow": the edges follow `gaps`, colors and the radius follow Rivetsoft's look.
 - **Softcore reads the file again the moment it changes**, whoever changed it.
 
 Lines that can't be read are listed in a panel on screen, and the rest still applies. Keys Softcore doesn't know are skipped, so a newer file still loads. `include=FILE` reads another file in place.
@@ -103,7 +103,7 @@ border_active_to=#00c8ff
 border_angle=135
 ```
 
-`border_active_to` is for the focused window and `border_inactive_to` for the others. `border_angle` is in degrees: 0 upwards, 90 to the right, 180 downwards. The first color of each is still Rivet's unless the settings name one, so a gradient can start from the accent of the day.
+`border_active_to` is for the focused window and `border_inactive_to` for the others. `border_angle` is in degrees: 0 upwards, 90 to the right, 180 downwards. The first color of each is still Rivetsoft's unless the settings name one, so a gradient can start from the accent of the day.
 
 When the desktop's style is Retro (`style=retro` in `~/.config/rivet/look`, which Rivet Shell's Settings writes), windows are drawn the way the Retro apps draw theirs: an ink outline around the border, a hard shadow down and to the right in place of the soft one, and Retro's corners unless `radius` names another. `retro_outline=false` leaves the outline off and keeps the rest.
 
@@ -125,7 +125,7 @@ Windows, columns, workspaces and the overview go a little past their place and s
 
 ## Cursors
 
-Softcore draws Rivet's own cursors in the desktop's style, Modern, Retro, Glass or Aged Beige (Rivet Beige), in apps that let it draw the pointer: GTK 4, Qt 6, Firefox, Chromium and the Rivet apps. They're drawn for each display's scale, so they stay sharp. `cursor_theme` picks another: `rivet-modern`, `rivet-retro`, `rivet-glass`, `rivet-beige`, a plugin's theme, an Xcursor theme's name, or `system` for the desktop's Xcursor theme.
+Softcore draws Rivetsoft's own cursors in the desktop's style, Modern, Retro, Glass or Aged Beige (Rivet Beige), in apps that let it draw the pointer: GTK 4, Qt 6, Firefox, Chromium and Rivetsoft's apps. They're drawn for each display's scale, so they stay sharp. `cursor_theme` picks another: `rivet-modern`, `rivet-retro`, `rivet-glass`, `rivet-beige`, a plugin's theme, an Xcursor theme's name, or `system` for the desktop's Xcursor theme.
 
 A window changing size on its way is never stretched. It is drawn as it is and cut off at where it has got to. A program that is killed outright vanishes without fading.
 

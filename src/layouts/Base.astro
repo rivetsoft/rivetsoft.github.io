@@ -6,7 +6,7 @@ import SiteFooter from "../components/SiteFooter.astro";
 import ReadingControls from "../components/ReadingControls.astro";
 import applyReading from "../a11y/apply.js?raw";
 import { url } from "../paths";
-import { blueskyUrl, mastodonUrl, words } from "../data/apps";
+import { blueskyUrl } from "../data/apps";
 
 interface Props {
   title: string;
@@ -19,8 +19,8 @@ interface Props {
 }
 
 const { title, description, current = "", jsonLd = [], ogType = "website", image, article } = Astro.props;
-// The home page's title is its headline (src/data/copy.json).
-const documentTitle = current === "home" ? `Rivetsoft: ${words.home.headline.replace(/[.!…]$/, "").replace(/^./, (c) => c.toLowerCase())}` : `${title} | Rivetsoft`;
+// The home page's title says what Rivetsoft is, then plays on its headline.
+const documentTitle = current === "home" ? "Rivetsoft: Linux apps and a desktop. Use one, or use them all" : `${title} | Rivetsoft`;
 ---
 
 <!doctype html>
@@ -35,15 +35,8 @@ const documentTitle = current === "home" ? `Rivetsoft: ${words.home.headline.rep
     <link rel="icon" href={url("rivet-mark.svg")} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={url("apple-touch-icon.png")} />
     <link rel="alternate" type="application/rss+xml" title="Rivetsoft blog" href={url("rss.xml")} />
-    <link rel="me" href={mastodonUrl} />
     <link rel="me" href={blueskyUrl} />
-    <script
-      is:inline
-      defer
-      src="https://analytics.rivetsoft.org/script.js"
-      data-website-id="6e7cbc54-64b7-4cc5-9304-d5c2dc7a08a0"
-      data-domains="rivetsoft.org"
-      data-do-not-track="true"></script>
+    <script is:inline defer src={url("visits.js")}></script>
     <script is:inline set:html={applyReading}></script>
     <script is:inline>
       (function () {
