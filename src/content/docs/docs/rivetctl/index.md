@@ -9,6 +9,8 @@ description: rivetctl installs, updates, removes and builds Rivetsoft's apps fro
 
 It runs on the same engine as Rivet Manager: the same releases, channels, kept versions and installs in `~/.local/bin`, and the same lock, so the two never disagree and never work on one app at the same time. Everything it installs is for you alone, with no password, except to add Rivetsoft to the login screen.
 
+rivetctl also installs Rivet Shell and Softcore on their own, which Rivet Manager doesn't. For the whole desktop, [install Rivetsoft](/docs/desktop/install/).
+
 ## Get it
 
 Rivet Manager installs it: find rivetctl under Get more apps. Once you have it, `rivetctl install rivetctl` keeps it up to date, even while it's running. Or take the AppImage or the archive from the [rivetctl page](/rivetctl/); the archive's `install.sh` puts `rivetctl` in `~/.local/bin`.

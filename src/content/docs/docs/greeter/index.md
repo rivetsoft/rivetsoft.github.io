@@ -22,6 +22,8 @@ Rivet Greeter has stable releases. Not there yet: a keyboard layout switch, sign
 
 ## Setting it up
 
+The [Rivetsoft desktop](/docs/desktop/install/) brings Rivet Greeter, with settings for greetd ready to copy. The steps below are for installing it on its own.
+
 You need greetd, and a compositor to show the login screen in: cage, Sway or Softcore. Rivet Greeter is installed for everyone, so there's no AppImage. Download `rivet-greeter-VERSION-x86_64-linux.tar.gz` from the [Greeter page](/greeter/), then:
 
 ```sh

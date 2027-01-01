@@ -1,6 +1,6 @@
 ---
-title: Install
-description: Install Rivetsoft's apps with Rivet Manager, an AppImage, the portable build, or pacman on Arch.
+title: Install apps
+description: Get Rivetsoft's apps on the desktop you already have, with Rivet Manager, an AppImage, the portable build, or pacman on Arch.
 ---
 
 import { Aside, Code, Steps, TabItem, Tabs } from '@astrojs/starlight/components';
@@ -11,19 +11,19 @@ import { releaseFor, releasesLink } from '../../../../data/releases';
 export const manager = releaseFor('manager');
 export const arch = archSteps(['rivet-files']);
 
-There are three ways to install a Rivetsoft app, and every app but Softcore and Rivet Greeter has all three:
+These are for getting apps onto the desktop you already have. For the whole desktop, [install Rivetsoft](/docs/desktop/install/).
 
-- **Rivet Manager** installs and updates the apps for you. This is the usual way.
+There are three ways to install a Rivetsoft app:
+
+- **Rivet Manager** installs and updates the apps for you. This is the easiest way.
 - **An AppImage** is one file you run. Nothing is installed.
 - **The portable build** is an archive with `install.sh`, which installs the app for your user. It is the same file Rivet Manager installs.
 
-On Arch, pacman can also install them from Rivetsoft's signed repository: the Arch tab under [Get started](#get-started).
+On Arch, pacman can also install them from Rivetsoft's signed repository: the Arch tab under [Get started](#get-started). Fedora, Debian, Ubuntu and openSUSE have packages for each app too: add the repository as on [Install Rivetsoft](/docs/desktop/install/#add-the-repository-and-install), then install the apps you want by name, such as `rivet-files`.
 
-Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see [Softcore](/docs/softcore/) and [Rivet Greeter](/docs/greeter/). Rivet Manager installs Softcore too, and adds Rivetsoft to the login screen; Rivet Greeter comes from its archive, or on Arch from the `rivet-greeter` package.
+Rivet Shell, Softcore and Rivet Greeter are pieces of the desktop. [On other desktops](/docs/elsewhere/) says how to get them on their own.
 
-To set up a whole computer with the Rivetsoft desktop, [Rivet Mixtape](/docs/mixtape/) installs CachyOS with all of it, kept up to date by pacman.
-
-The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, with its downloads, checksums, notes and GitHub's archive of the source code at its tag, is on the [releases page](/releases/).
+The apps are {releaseApps.filter((app) => !['shell', 'softcore', 'greeter'].includes(app.slug)).map((app) => app.name).join(', ')}. Every release, with its downloads, checksums, notes and GitHub's archive of the source code at its tag, is on the [releases page](/releases/).
 
 {manager?.prerelease && (
   <Aside type="caution" title="Pre-release">
@@ -43,7 +43,7 @@ The apps are {releaseApps.map((app) => app.name).join(', ')}. Every release, wit
 
        <InstallDownloads kind="appimage" slug="manager" />
 
-    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password, except to add Rivetsoft to the login screen when you install Softcore.
+    2. In Rivet Manager, install the apps. They land in `~/.local/bin` and in your launcher. It does not ask for a password.
 
     </Steps>
   </TabItem>
@@ -139,7 +139,7 @@ Rivet Shell's lock screen needs `sudo pkg install unix-selfauth-helper`, Rivet R
 
 ### Softcore
 
-Softcore's FreeBSD build is an alpha too, not yet tried on a real display. Its `install.sh` installs it for everyone and adds it to the login screen; Rivet Manager installs it for you alone, without the login screen.
+Softcore's FreeBSD build is an alpha too, not yet tried on a real display. Its `install.sh` installs it for everyone and adds it to the login screen; rivetctl installs it for you alone, without the login screen.
 
 <InstallDownloads kind="freebsd" slug="softcore" />
 

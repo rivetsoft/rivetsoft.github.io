@@ -180,7 +180,7 @@ The current downloads are on the [FTP page](/ftp/). More is in the [FTP README](
 
 ## Installing
 
-The [install guide](/docs/getting-started/install/) has the usual ways. Unpacking the archive and running `install.sh` puts `rivet-ftp` in `~/.local/bin` and adds Rivet FTP to the app launcher.
+The [install guide](/docs/apps/install/) has the usual ways. Unpacking the archive and running `install.sh` puts `rivet-ftp` in `~/.local/bin` and adds Rivet FTP to the app launcher.
 
 The program is a portable x86_64 build, linked against glibc 2.31. The window needs [the same libraries as Rivet Files](/docs/files/#installing).
 

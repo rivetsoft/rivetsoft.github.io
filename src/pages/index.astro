@@ -61,8 +61,8 @@ const floaters = slots.map((slot, i) => ({
   icon: strip[i % strip.length].icon,
   blur: slot.size >= 70 ? 9 : slot.size >= 56 ? 4 : 0,
 }));
-const install = url("docs/getting-started/install/#get-started");
-const installFreeBSD = url("docs/getting-started/install/#freebsd");
+const install = url("docs/apps/install/#get-started");
+const installFreeBSD = url("docs/apps/install/#freebsd");
 const calloutSizes = shotSizes.pair;
 const callouts = [
   {
@@ -112,7 +112,7 @@ const callouts = [
   },
 ];
 const docs = [
-  { label: "Install", href: "docs/getting-started/install/" },
+  { label: "Install", href: "docs/apps/install/" },
   { label: "How colors work", href: "docs/colors/" },
   { label: "Keyboard shortcuts", href: "docs/keys/" },
   { label: "The apps", href: "docs/apps/" },
@@ -362,7 +362,7 @@ const developers = [
         <h2 id="cta-title">{words.cta.headline}</h2>
         {words.cta.note && <p class="cta-note">{words.cta.note}</p>}
         <div class="cta-actions">
-          <a class="btn btn-primary" href={url("docs/getting-started/install/#get-started")}>Getting Started →</a>
+          <a class="btn btn-primary" href={url("docs/apps/install/#get-started")}>Getting Started →</a>
           <a class="btn btn-secondary" href={repoUrl}>GitHub</a>
         </div>
       </div>

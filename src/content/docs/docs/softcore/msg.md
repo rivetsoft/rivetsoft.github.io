@@ -78,27 +78,7 @@ softcore msg inhibit-idle                      # keeps the screen awake until Ct
 
 ### Which backend answers what
 
-Every interface is named in `softcore-portals.conf`, so none falls to whatever backend happens to be installed.
-
-| Interface | Answered by | Why |
-| --- | --- | --- |
-| ScreenCast | Softcore | Only the compositor sees the screen; its own picker. |
-| Screenshot (and PickColor) | Softcore | Its own chooser, drawn over everything. |
-| Settings | Softcore | Apps go dark or light and take the desktop's accent, font, cursor and clock. |
-| Inhibit | Softcore | Idle is Softcore's to hold off; suspending is logind's. |
-| GlobalShortcuts | Softcore | Keys are Softcore's before any window's. |
-| Wallpaper | Softcore, through Rivet Shell | The wallpaper is Rivet Shell's. |
-| FileChooser | Rivet Files | Rivet Files is the Open and Save window. |
-| AppChooser | Rivet Shell | Rivet Shell's list of the apps that can open the file. |
-| Notification | Rivet Shell | Shown as Rivet Shell's own notifications. |
-| Access, Account, Email, Print, DynamicLauncher | Rivet Shell | Rivet Shell's own windows. Access is the "Allow this app to…?" question the other portals ask through. |
-| Secret | Rivet Lockbox, else GNOME Keyring, else oo7 | Rivet Lockbox is Rivetsoft's own keyring, in early alpha. GNOME Keyring or oo7 answers where it isn't installed. |
-| Background | none | Running apps in the background without a window isn't tracked yet; sandboxed apps asking are told no. |
-| Lockdown | none | No locked-down settings; everything is allowed. |
-| RemoteDesktop, Clipboard, InputCapture | none | Remote control and sharing input aren't built. |
-| Usb | none | Not built. |
-
-To change one, copy `softcore-portals.conf` to `~/.config/xdg-desktop-portal/` and edit the line; xdg-desktop-portal reads yours first.
+[Portals](/docs/desktop/portals/) lists every interface, the program that answers it, and how to change one.
 
 ## What clients get
 

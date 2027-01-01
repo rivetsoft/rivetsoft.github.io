@@ -17,7 +17,9 @@ Bring your own bar: Rivet Shell is optional, and [other Wayland tools](/docs/sof
 
 ## Install
 
-[Rivet Manager](/docs/manager/) installs Softcore as part of the Rivetsoft desktop and adds Rivetsoft to the login screen, asking for your password once. To run Softcore on its own, download it instead: each release has a portable build for x86_64. Its `install.sh` asks for your password, installs Softcore for everyone on the computer, and adds it to the login screen's list of sessions. Log out and choose Softcore there. Releases are pre-releases for now.
+Softcore comes with the [Rivetsoft desktop](/docs/desktop/install/). To run it on its own, on Arch install `softcore-session`, or download it: each release has a portable build for x86_64. Its `install.sh` asks for your password, installs Softcore for everyone on the computer, and adds it to the login screen's list of sessions. Log out and choose Softcore there. Releases are pre-releases for now.
+
+[rivetctl](/docs/rivetctl/) can install Softcore too. Installed that way, the login screen lists it as Rivetsoft.
 
 <InstallDownloads kind="archive" slug="softcore" />
 
@@ -25,7 +27,7 @@ Bring your own bar: Rivet Shell is optional, and [other Wayland tools](/docs/sof
 
 ### On FreeBSD
 
-Softcore runs on FreeBSD 15 (x86_64) as an alpha, not yet tried on a real display. Each release has a FreeBSD build, whose `install.sh` installs it for everyone, as on Linux. Rivet Manager and rivetctl install it there too, for you alone, but don't put it on the login screen: that takes `install.sh` or `sudo softcore install --system`.
+Softcore runs on FreeBSD 15 (x86_64) as an alpha, not yet tried on a real display. Each release has a FreeBSD build, whose `install.sh` installs it for everyone, as on Linux. rivetctl installs it there too, for you alone, but doesn't put it on the login screen: that takes `install.sh` or `sudo softcore install --system`.
 
 <InstallDownloads kind="freebsd" slug="softcore" />
 
@@ -83,11 +85,11 @@ To try a new build inside a running Softcore, start it from a terminal there and
 | --- | --- |
 | The program | `/usr/local/bin/softcore` |
 | The entry login managers list | `/usr/share/wayland-sessions/softcore.desktop` |
-| What that entry starts: your own Softcore from `~/.local/bin` (Rivet Manager's), else this one | `/usr/local/bin/softcore-session` |
+| What that entry starts: your own Softcore from `~/.local/bin` (rivetctl's), else this one | `/usr/local/bin/softcore-session` |
 | What makes the session one to systemd | `/usr/lib/systemd/user/softcore-session.target` |
 | The portal's files | `/usr/share/xdg-desktop-portal/portals/softcore.portal`, `/usr/share/xdg-desktop-portal/softcore-portals.conf` |
 
-Rivet Manager and rivetctl list Rivetsoft instead. Their entry, `/usr/share/wayland-sessions/rivetsoft.desktop`, starts `/usr/local/bin/rivetsoft-session`, which runs the same Softcore.
+rivetctl lists Rivetsoft instead. Its entry, `/usr/share/wayland-sessions/rivetsoft.desktop`, starts `/usr/local/bin/rivetsoft-session`, which runs the same Softcore.
 
 `softcore install` without `--system` writes the session target and the portal's files under your home instead (`~/.config`, `~/.local/share`). That's enough for the file picker and screen sharing when you start Softcore from a TTY yourself, but a login manager won't list it. `softcore uninstall`, with `--system` or without, takes away what the matching install wrote, and `DESTDIR=/some/root softcore install --system` writes the same files under that folder, for a package.
 

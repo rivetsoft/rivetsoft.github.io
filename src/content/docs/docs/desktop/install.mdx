@@ -1,0 +1,125 @@
+---
+title: Install Rivetsoft
+description: Install the Rivetsoft desktop from packages for Arch, Fedora, Debian, Ubuntu or openSUSE, or from Rivet Mixtape.
+---
+
+import { Aside, Code, Steps, TabItem, Tabs } from '@astrojs/starlight/components';
+import { archSteps } from '../../../../data/apps';
+
+export const arch = archSteps(['rivet-desktop']);
+
+The Rivetsoft desktop comes from your distribution's package manager: Softcore, Rivet Shell, Rivet Greeter, Rivet Lockbox, Rivetsoft's released apps and wallpapers, all in one install and updated with the rest of your system. Only want the apps? [Install apps](/docs/apps/install/) is the shorter road.
+
+<Aside type="caution" title="Still early">
+Softcore, Rivet Shell and Rivet Lockbox are early. Touchscreens, pens and multi-finger gestures aren't checked yet, and [What isn't built yet](/docs/softcore/status/) has the rest of Softcore's list.
+</Aside>
+
+## Add the repository and install
+
+<Tabs syncKey="desktop">
+  <TabItem label="Arch">
+    The packages are in Rivetsoft's signed pacman repository, `[rivet]`.
+
+    <Steps>
+
+    1. Trust the signing key.
+
+       <Code code={arch[0].code} lang="sh" />
+
+    2. Add to the end of `/etc/pacman.conf`.
+
+       <Code code={arch[1].code} lang="ini" />
+
+    3. Install.
+
+       <Code code={arch[2].code} lang="sh" />
+
+    </Steps>
+
+    If Rivetsoft is already on your login screen from an earlier install of Softcore, remove that Softcore first, or pacman stops on the login screen's file. More is in [Rivetsoft on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
+  </TabItem>
+  <TabItem label="Fedora">
+    For Fedora's current release and Rawhide, on x86_64 and aarch64, from Fedora's COPR build service.
+
+    ```sh
+    sudo dnf copr enable ulinaaron/rivetsoft
+    sudo dnf install rivetsoft-desktop
+    ```
+
+    More is in [Rivetsoft on Fedora](https://github.com/rivetsoft/apps/blob/main/docs/fedora.md).
+  </TabItem>
+  <TabItem label="Debian and Ubuntu">
+    For Debian 13, Ubuntu 24.04 and Ubuntu 26.04, on x86_64 and aarch64, from the openSUSE Build Service. The commands are for Debian 13. On Ubuntu, use `xUbuntu_24.04` or `xUbuntu_26.04` in place of `Debian_13`.
+
+    ```sh
+    repo=https://download.opensuse.org/repositories/home:/ulinaaron:/rivetsoft/Debian_13
+    sudo install -dm755 /etc/apt/keyrings
+    curl -fsSL "$repo/Release.key" | sudo gpg --dearmor -o /etc/apt/keyrings/rivetsoft.gpg
+    echo "deb [signed-by=/etc/apt/keyrings/rivetsoft.gpg] $repo/ /" | sudo tee /etc/apt/sources.list.d/rivetsoft.list
+    sudo apt update
+    sudo apt install rivetsoft-desktop
+    ```
+
+    Debian and Ubuntu don't package xwayland-satellite, which Softcore runs X11 programs with, so programs that only speak X11 don't open in Softcore until it's installed another way. More is in [Rivetsoft on Debian, Ubuntu and openSUSE](https://github.com/rivetsoft/apps/blob/main/docs/obs.md).
+  </TabItem>
+  <TabItem label="openSUSE">
+    For openSUSE Tumbleweed, on x86_64 and aarch64, from the openSUSE Build Service.
+
+    ```sh
+    sudo zypper addrepo https://download.opensuse.org/repositories/home:ulinaaron:rivetsoft/openSUSE_Tumbleweed/home:ulinaaron:rivetsoft.repo
+    sudo zypper refresh
+    sudo zypper install rivetsoft-desktop
+    ```
+
+    More is in [Rivetsoft on Debian, Ubuntu and openSUSE](https://github.com/rivetsoft/apps/blob/main/docs/obs.md).
+  </TabItem>
+  <TabItem label="Rivet Mixtape">
+    [Rivet Mixtape](/docs/mixtape/) is a live ISO with the desktop already on it, based on CachyOS. [Try it live](/docs/mixtape/live/) from a USB stick or a virtual machine, then [install it](/docs/mixtape/install/). It needs an x86_64 processor with AVX2.
+  </TabItem>
+</Tabs>
+
+## Sign in
+
+Your login screen now lists Rivetsoft. Log out, pick it and sign in. [Signing in](/docs/desktop/session/) says what starts.
+
+You can keep the login screen you have, or use [Rivet Greeter](/docs/greeter/). To switch to Rivet Greeter, give greetd Rivetsoft's settings. This replaces `/etc/greetd/config.toml`, and `--force` puts greetd in place of your current login screen, from the next restart.
+
+<Tabs syncKey="desktop">
+  <TabItem label="Arch">
+    ```sh
+    sudo cp /usr/share/rivet-desktop/greetd.toml /etc/greetd/config.toml
+    sudo systemctl enable --force greetd.service
+    ```
+  </TabItem>
+  <TabItem label="Fedora">
+    ```sh
+    sudo cp /usr/share/rivetsoft-desktop/greetd.toml /etc/greetd/config.toml
+    sudo systemctl enable --force greetd.service
+    ```
+  </TabItem>
+  <TabItem label="Debian and Ubuntu">
+    ```sh
+    sudo cp /usr/share/rivetsoft-desktop/greetd.toml /etc/greetd/config.toml
+    sudo systemctl enable --force greetd.service
+    ```
+  </TabItem>
+  <TabItem label="openSUSE">
+    ```sh
+    sudo cp /usr/share/rivetsoft-desktop/greetd.toml /etc/greetd/config.toml
+    sudo systemctl enable --force greetd.service
+    ```
+  </TabItem>
+  <TabItem label="Rivet Mixtape">
+    An installed Rivet Mixtape already signs you in through Rivet Greeter.
+  </TabItem>
+</Tabs>
+
+To have your login password unlock the keyring, see [Rivet Lockbox](/docs/lockbox/#unlock-it-when-you-log-in).
+
+## Updating
+
+The desktop updates with the rest of your system, through pacman, dnf, apt or zypper.
+
+## Removing it
+
+If you made greetd your login screen, turn your old one back on first, for example `sudo systemctl enable --force gdm.service`. Then remove the desktop's package: `sudo pacman -Rns rivet-desktop` on Arch, or `rivetsoft-desktop` with your package manager elsewhere.

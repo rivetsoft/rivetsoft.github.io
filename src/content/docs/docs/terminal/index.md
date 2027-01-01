@@ -86,7 +86,7 @@ With a [Burrow Bubble](/docs/burrow-bubble/) server paired and settings sync on,
 
 ## Installing
 
-The [install guide](/docs/getting-started/install/) has the usual ways. Unpacking the archive and running `install.sh` puts `rivet-terminal` in `~/.local/bin` and adds Rivet Terminal to the app launcher. The current downloads are on the [Terminal page](/terminal/).
+The [install guide](/docs/apps/install/) has the usual ways. Unpacking the archive and running `install.sh` puts `rivet-terminal` in `~/.local/bin` and adds Rivet Terminal to the app launcher. The current downloads are on the [Terminal page](/terminal/).
 
 The program is a portable x86_64 build, linked against glibc 2.31. The window needs [the same libraries as Rivet Files](/docs/files/#installing).
 

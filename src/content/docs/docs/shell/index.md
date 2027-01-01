@@ -13,7 +13,7 @@ It talks to the compositor with the layer-shell protocol. That covers Softcore, 
 
 ## Get it
 
-Rivet Shell is an alpha: its releases are pre-releases. Install it with Rivet Manager or `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivetsoft's repository](/docs/getting-started/install/). [Shell or standalone](/docs/getting-started/on-your-own/) has the line that starts it with your compositor. To try it on Softcore without installing anything, [start Rivet Mixtape](/docs/mixtape/live/), the live ISO.
+Rivet Shell is an alpha: its releases are pre-releases. The [Rivetsoft desktop](/docs/desktop/install/) brings it. On another desktop, install it with `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivetsoft's repository](/docs/apps/install/). [On other desktops](/docs/elsewhere/#rivet-shell) has the line that starts it with your compositor. To try it on Softcore without installing anything, [start Rivet Mixtape](/docs/mixtape/live/), the live ISO.
 
 To build it from source, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts it in `~/.local/bin` with the plugins that come with it, and adds Rivet Shell Settings to the app launcher:
 
@@ -25,7 +25,7 @@ A build run from the `target` folder doesn't add a launcher entry or a service.
 
 ### On FreeBSD
 
-Rivet Shell runs on FreeBSD 15 too, as an alpha. Download the file ending in -x86_64-freebsd.tar.gz from its release, or follow [the FreeBSD steps](/docs/getting-started/install/#freebsd). It needs a compositor with layer-shell (Sway and niri both have FreeBSD packages) and a few packages of its own:
+Rivet Shell runs on FreeBSD 15 too, as an alpha. Download the file ending in -x86_64-freebsd.tar.gz from its release, or follow [the FreeBSD steps](/docs/apps/install/#freebsd). It needs a compositor with layer-shell (Sway and niri both have FreeBSD packages) and a few packages of its own:
 
 ```sh
 sudo pkg install wayland libxkbcommon unix-selfauth-helper

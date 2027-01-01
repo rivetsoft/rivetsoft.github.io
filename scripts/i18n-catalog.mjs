@@ -17,7 +17,7 @@ export function translatedPages(dist) {
   const walk = (at) => {
     for (const entry of readdirSync(join(dist, languages[0], at), { withFileTypes: true })) {
       if (entry.isDirectory()) walk(`${at}${entry.name}/`);
-      else if (entry.name === "index.html") found.push(at);
+      else if (entry.name === "index.html" && !readFileSync(join(dist, languages[0], at, entry.name), "utf8").startsWith("<!doctype html><title>Redirecting to:")) found.push(at);
     }
   };
   walk("");

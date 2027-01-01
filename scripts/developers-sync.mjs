@@ -18,7 +18,8 @@
 //   RIVET_APPS=../apps npm run developers:sync           a local checkout
 //
 // A template in scripts/synced/ makes a page outside Developers: scripts/synced/shell/plugins.mdx
-// writes src/content/docs/docs/shell/plugins.mdx.
+// writes src/content/docs/docs/shell/plugins.mdx, and
+// desktop/portals.mdx the Portals page.
 //
 // Commit what it writes. The build reads only the committed pages.
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -45,6 +46,7 @@ const sitePages = {
   "docs/ecosystem.md#anatomy-of-a-rivetsoft-app-window": "/docs/developers/anatomy/",
   "AGENTS.md": "/docs/developers/crates/",
   "apps/rivet-shell/PLUGINS.md": "/docs/shell/plugins/",
+  "docs/portal.md": "/docs/desktop/portals/",
 };
 
 // Repo docs a page shows only part of: their headings aren't on it, so a link to one goes to GitHub.

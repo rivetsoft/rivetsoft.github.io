@@ -7,8 +7,8 @@
     "message": "Rivetsoftとは",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_small_linux_desktop_shell_abc1ab": {
-    "message": "小さなLinuxデスクトップシェルと、単体でも動くアプリ。",
+  "a_linux_desktop_you_sign_94e9d1": {
+    "message": "サインインして使うLinuxデスクトップと、今お使いのデスクトップで動くアプリ。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "search_bce064": {
@@ -27,16 +27,32 @@
     "message": "メイン",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "getting_started_76e7a3": {
-    "message": "はじめに",
+  "rivetsoft_desktop_a3a4c0": {
+    "message": "Rivetsoftデスクトップ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "shell_or_standalone_446aeb": {
-    "message": "シェルと一緒か、単体か",
+  "install_rivetsoft_375b28": {
+    "message": "Rivetsoftのインストール",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "connect_accounts_1ba363": {
-    "message": "アカウントを接続",
+  "keeping_it_up_to_date_23b4a5": {
+    "message": "最新の状態に保つ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "signing_in_3819f5": {
+    "message": "サインイン",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_c7f73b": {
+    "message": "設定",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_854d7d": {
+    "message": "Rivet Lockbox",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portals_a0c882": {
+    "message": "ポータル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "plugins_and_hooks_de2606": {
@@ -45,10 +61,6 @@
   },
   "clipboard_history_295763": {
     "message": "クリップボード履歴",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "settings_c7f73b": {
-    "message": "設定",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_and_chords_7c1c5b": {
@@ -71,8 +83,20 @@
     "message": "ほかのWaylandツール",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "keeping_it_up_to_date_23b4a5": {
-    "message": "最新の状態に保つ",
+  "rivetsoft_s_pieces_elsewhere_d4a5b4": {
+    "message": "ほかの環境で使うRivetsoftの部品",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_apps_0dea17": {
+    "message": "アプリのインストール",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_other_desktops_3b19cd": {
+    "message": "ほかのデスクトップで",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "connect_accounts_1ba363": {
+    "message": "アカウントを接続",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_plugins_stay_safe_f4fedd": {
@@ -89,6 +113,10 @@
   },
   "troubleshooting_285ec8": {
     "message": "トラブルシューティング",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "getting_started_76e7a3": {
+    "message": "はじめに",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "anatomy_41570b": {
@@ -127,16 +155,24 @@
     "message": "このページの内容",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "get_started_90e40d": {
-    "message": "はじめる",
+  "two_ways_in_6cf4f8": {
+    "message": "2つの入り方",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_whole_desktop_56f16a": {
+    "message": "デスクトップ全体",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "just_the_apps_929e28": {
+    "message": "アプリだけ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "pieces_cfb369": {
     "message": "構成要素",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_makes_a_linux_desktop_5cb65a": {
-    "message": "Rivetsoftは、Linuxのデスクトップシェル、コンポジター、そしてファイル、ノート、コード、ターミナル、スクリーンショット、動画などのアプリを作っています。どれも単体で動きます。趣味で作り、リベットで留めています。",
+  "rivetsoft_is_a_linux_desktop_6f6ec3": {
+    "message": "RivetsoftはLinuxのデスクトップ環境です。コンポジター、シェル、ログイン画面、キーリング、アプリが、ひとつのものとして動くように作られています。中心となる部品は、ほかのデスクトップでも単体で動きます。楽しみで作り、リベットで留めてあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shell_and_the_apps_b2d9d0": {
@@ -151,44 +187,48 @@
     "message": "「{0}」のセクション",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "download_the_rivet_manager_appimage_3d8dfa": {
-    "message": "Rivet ManagerのAppImageをダウンロードし、実行可能にして起動します。あとはRivet Managerがアプリをインストールします。手順は<0>インストールページ</0>にあります。Archでは、代わりにpacmanで<1>Rivetsoftのリポジトリ</1>からアプリをインストールすることもできます。",
+  "for_the_full_experience_install_3c9c1b": {
+    "message": "すべてを体験するには、Arch、Fedora、Debian、Ubuntu、openSUSEのディストリビューションパッケージから<0>Rivetsoftをインストール</0>し、ログイン画面でRivetsoftを選びます。先に試すなら、USBメモリか仮想マシンから<1>Rivet Mixtapeを起動</1>してください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "to_try_the_whole_desktop_bca0b8": {
-    "message": "何もインストールせずにデスクトップ全体を試すなら、USBメモリか仮想マシンから<0>Rivet Mixtapeを起動</0>してください。Rivetsoftデスクトップ入りのCachyOSとしてインストールもできます。",
+  "rivet_manager_is_the_easiest_c44a63": {
+    "message": "いちばん簡単なのは<0>Rivet Manager</0>です。AppImageをダウンロードして実行し、今お使いのデスクトップに欲しいアプリを入れます。手順は<1>アプリのインストール</1>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_the_wayland_68c690": {
-    "message": "<0>Rivet Shell</0>はWaylandデスクトップです：パネル、ドック、ランチャー、ウィジェット、壁紙。",
+  "softcore_is_the_compositor_windows_9bb725": {
+    "message": "<0>Softcore</0>はコンポジターです。ウィンドウは、スクロールできる帯の上に列で並びます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_is_the_compositor_windows_9e91cb": {
-    "message": "<0>Softcore</0>はコンポジタです：ウィンドウはスクロールする帯の上に列で並びます。Rivet ShellはSoftcoreのほか、niri、Hyprland、Swayでも動きます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_installs_and_updates_678244": {
-    "message": "<0>Rivet Manager</0>はシェルとアプリをGitHubのリリースからインストール・更新し、<1>rivetctl</1>はそれをターミナルで行います。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_files_ftp_notes_edit_9b425f": {
-    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10>、<11>Cinema</11>がアプリで、<12>Rivet Fetch</12>（<13/>）はターミナル用のシステム概要です。<14>Rivet Icons</14>と<15>Rivet Cursors</15>は、Rivetsoftのアイコンとポインターをほかのデスクトップに持ち込みます。",
+  "rivet_shell_is_the_panel_0b35a0": {
+    "message": "<0>Rivet Shell</0>は、パネル、ドック、ランチャー、ウィジェット、壁紙です。Softcoreのほか、niri、Hyprland、Swayでも動きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
     "message": "<0>Rivet Greeter</0>はgreetd用のログイン画面で、最後に選んだ壁紙と色で表示されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_lockbox_is_the_keyring_c02b5f": {
+    "message": "<0>Rivet Lockbox</0>は、アプリが保存するパスワードを預かるキーリングです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_files_ftp_notes_edit_5491ac": {
+    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10>、<11>Cinema</11>はアプリで、<12>Rivet Fetch</12>（<13/>）はターミナル向けのシステム情報表示です。<14>Rivet Icons</14>と<15>Rivet Cursors</15>は、Rivetsoftのアイコンとポインターをほかのデスクトップに持ち込みます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_installs_and_updates_0c1c16": {
+    "message": "<0>Rivet Manager</0>はアプリのインストールと更新を行い、<1>rivetctl</1>はターミナルで同じことをします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_mixtape_is_the_whole_ec5b8e": {
     "message": "<0><1>Rivet Mixtape</1></0>は、CachyOSベースでデスクトップ全体を1枚のディスクに収めたものです。ライブで試してからインストールできます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_app_has_its_own_9678f4": {
-    "message": "<0>どのアプリ</0>にも専用のページがあります。これから出るものも。",
+  "rivetsoft_s_apps_have_pages_b4099c": {
+    "message": "Rivetsoftのアプリには、これから登場するものも含めて<0>専用のページ</0>があります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_install_154e4e": {
-    "message": "次へ<0/><1>インストール</1>",
+  "next_install_rivetsoft_2b16fa": {
+    "message": "次へ <0/> <1>Rivetsoftのインストール</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "connect_your_accounts_rivetsoft_fe5c91": {
@@ -887,12 +927,12 @@
     "message": "Microsoft：<0>Microsoft Entraでのアプリ登録</0>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_keyboard_shortcuts_2dfda2": {
-    "message": "前へ<0/><1>キーボードショートカット</1>",
+  "previous_on_other_desktops_3fd333": {
+    "message": "前へ <0/> <1>ほかのデスクトップで</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_ba1950": {
-    "message": "次へ<0/><1>{0}</1>",
+  "next_overview_13ab28": {
+    "message": "次へ<0/><1>概要</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "apps_rivetsoft_cfd086": {
@@ -903,8 +943,8 @@
     "message": "すべてのRivetsoftアプリを用途別に。ドキュメントとページへのリンクつき。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "each_app_runs_on_its_c1939c": {
-    "message": "どのアプリも、<0>Rivet Shell</0>や<1>Softcore</1>の有無にかかわらず単体で動きます。<2>Rivet Manager</2>なら全部をインストールして最新に保てますし、それぞれのリリースから<3>1つずつインストール</3>することもできます。「近日公開」や「ソースからビルド」と表示されたアプリはまだリリースされていません。ドキュメントはありますが、最初のリリースまでダウンロードはありません。",
+  "each_app_runs_on_its_2c4281": {
+    "message": "どのアプリも、<0>Rivet Shell</0>や<1>Softcore</1>があってもなくても単体で動きます。インストールして最新に保つには<2>Rivet Manager</2>がいちばん簡単で、各アプリのリリースから<3>1つずつインストール</3>することもできます。「近日公開」や「ソースからビルド」と表示されたアプリはまだリリースされていません。ドキュメントはありますが、最初のリリースまでダウンロードはありません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "docs_for_ad079e": {
@@ -915,8 +955,272 @@
     "message": "アプリのページ<0>（{0}）</0>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_keeping_it_up_to_9446d8": {
-    "message": "前へ<0/><1>最新の状態に保つ</1>",
+  "previous_connect_accounts_b9431a": {
+    "message": "前へ<0/><1>アカウントを接続</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_ba1950": {
+    "message": "次へ<0/><1>{0}</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_apps_rivetsoft_dfaa3e": {
+    "message": "アプリのインストール | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "get_rivetsoft_s_apps_on_17d445": {
+    "message": "Rivet Manager、AppImage、ポータブルビルド、Archではpacmanで、今お使いのデスクトップにRivetsoftのアプリを入れます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "get_started_90e40d": {
+    "message": "はじめる",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alternative_methods_2f7238": {
+    "message": "ほかの方法",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "appimage_for_one_app_d6e996": {
+    "message": "1つのアプリのAppImage",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portable_build_3b898e": {
+    "message": "ポータブル版",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "freebsd_b845fd": {
+    "message": "FreeBSD",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_app_by_hand_3e11cc": {
+    "message": "アプリを1つ手動で",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "updating_ec6952": {
+    "message": "更新",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_source_d600de": {
+    "message": "ソースから",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "these_are_for_getting_apps_be2108": {
+    "message": "こちらは、今お使いのデスクトップにアプリを入れる方法です。デスクトップ全体が欲しい場合は<0>Rivetsoftをインストール</0>してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "there_are_three_ways_to_495e06": {
+    "message": "Rivetsoftのアプリをインストールする方法は3つあります：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_installs_and_updates_223f5d": {
+    "message": "<0>Rivet Manager</0>がアプリのインストールと更新を行います。いちばん簡単な方法です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_appimage_is_one_file_dbb971": {
+    "message": "<0>AppImage</0>は実行するだけのファイル1つです。何もインストールしません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_portable_build_is_an_720818": {
+    "message": "<0>ポータブル版</0>は<1/>入りのアーカイブで、アプリをユーザー単位でインストールします。Rivet Managerがインストールするのと同じファイルです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_arch_pacman_can_also_ff0fde": {
+    "message": "Archでは、pacmanでRivetsoftの署名付きリポジトリからもインストールできます。<0>はじめる</0>のArchタブを見てください。Fedora、Debian、Ubuntu、openSUSEにもアプリごとのパッケージがあります。<1>Rivetsoftのインストール</1>の方法でリポジトリを追加し、<2/>のように欲しいアプリを名前で指定して入れます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_softcore_and_rivet_854c12": {
+    "message": "Rivet Shell、Softcore、Rivet Greeterはデスクトップの部品です。単体で入れる方法は<0>ほかのデスクトップで</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_apps_are_rivet_manager_b409cf": {
+    "message": "アプリはRivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema, rivetctlです。各リリースは、ダウンロード、チェックサム、リリースノート、タグ時点のソースコードのGitHubアーカイブとともに<0>リリースページ</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_its_steps_are_4689fd": {
+    "message": "FreeBSDをお使いですか？手順は<0>FreeBSD</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_the_rivet_manager_appimage_1736b3": {
+    "message": "Rivet ManagerのAppImageをダウンロードし、実行可能にして起動します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_from_on_the_releases_b7e7ac": {
+    "message": "リリースのページの<1>{1} {0}</1>から<0/>をダウンロードします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "terminal_window_a07f4b": {
+    "message": "ターミナルウィンドウ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "copy_to_clipboard_d8f482": {
+    "message": "クリップボードにコピー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "copied_b7c3ca": {
+    "message": "コピーしました！",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_manager_install_the_679494": {
+    "message": "Rivet Managerでアプリをインストールします。<0/>とランチャーに入ります。パスワードは尋ねません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "trust_the_signing_key_a3ecd8": {
+    "message": "署名鍵を信頼します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_to_the_end_of_51f59f": {
+    "message": "<0/>の末尾に追加します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_842f67": {
+    "message": "インストールします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_are_they_update_9e6825": {
+    "message": "パッケージは<0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>、<16/>です。システムのほかの部分と一緒に更新されます。1つのアプリにはpacmanかRivet Managerのどちらかを使い、両方は使わないでください：<17/>にあるRivet Managerのコピーが先に実行されます。<18/>もあり、アプリを作るための<19><20/>コマンド</19>が入っています。アプリの削除や、パッケージを自分でビルドする方法は<21>Arch LinuxでのRivetsoft</21>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_rivet_manager_does_after_23b3e2": {
+    "message": "その後のRivet Managerの動きは<0>ドキュメントのページ</0>に、ターミナルのコマンドは<1>Rivet ManagerのREADME</1>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_app_also_has_its_3d585c": {
+    "message": "各アプリにはAppImageとポータブル版の入った独自のリリースもあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "libraries_for_the_portable_build_850ada": {
+    "message": "ポータブル版に必要なライブラリ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_appimage_already_includes_the_435fd3": {
+    "message": "AppImageにはキーボードのライブラリがすでに入っています。ポータブル版では最小構成のシステムだと必要になりますが、ふつうのデスクトップならたいてい入っています。ビルドはglibc 2.31（Rivet Shellは2.33）に対してリンクしているので、Ubuntu 22.04とDebian 12なら大丈夫です。<0/>はパスワードを尋ねません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "debian_and_ubuntu_8d3b50": {
+    "message": "DebianとUbuntu",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shell_bdc1fd": {
+    "message": "Shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "manager_babe30": {
+    "message": "Manager",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "files_6ce6c5": {
+    "message": "ファイル",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftp_acb282": {
+    "message": "FTP",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "notes_704400": {
+    "message": "ノート",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "edit_530164": {
+    "message": "Edit",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "terminal_a1f52c": {
+    "message": "ターミナル",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "color_1d0c83": {
+    "message": "Color",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "snip_cb55bc": {
+    "message": "Snip",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "vice_125020": {
+    "message": "Vice",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fetch_d48aaf": {
+    "message": "Fetch",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cursors_f4d2f9": {
+    "message": "カーソル",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "long_shot_7f00be": {
+    "message": "Long Shot",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reader_ac5bbe": {
+    "message": "Reader",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cinema_f4ea57": {
+    "message": "Cinema",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_from_on_the_releases_9e4c6d": {
+    "message": "リリースのページの<1>{1} {0}</1>から<0/>をダウンロードします。プレリリースです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "run_the_appimage_with_to_d47eaf": {
+    "message": "AppImageを<0/>つきで実行すると、メニューに追加されます。Rivet Filesなら、PreferencesのSystem、App launcher、Addからもできます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_installs_the_command_it_41cda8": {
+    "message": "<0/>コマンドをインストールし、Rivet Shell Settingsをランチャーに追加します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_installs_the_command_61c4a1": {
+    "message": "<0/>コマンドをインストールします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_installs_the_command_makes_f0cae3": {
+    "message": "<0/>コマンドをインストールします。<1/>でデフォルトのファイルマネージャーにします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "most_of_rivetsoft_s_apps_b94e93": {
+    "message": "ほとんどのRivetsoftアプリには、x86_64のFreeBSD 15向けの初期ビルドもあります。FreeBSD 15.2とGhostBSD 26.3でテスト済みですが、足りない部分や粗い部分もあります。Rivet ManagerとrivetctlにもFreeBSD版があり、ほかのアプリのインストールと更新をしてくれます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_downloads_with_curl_72ae68": {
+    "message": "Rivet Managerはcurlでダウンロードするので、先にcurlをインストールします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_rivet_manager_s_freebsd_8c51f0": {
+    "message": "Rivet ManagerのFreeBSD版をダウンロードして展開し、<0/>を実行します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_install_the_apps_from_c4e155": {
+    "message": "あとはRivet Managerからアプリをインストールします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "FreeBSD版がまだないもの：Rivet Greeter。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_lock_screen_9a697f": {
+    "message": "Rivet Shellのロック画面には<0/>、Rivet Readerには<1/>、Rivet Cinemaには<2/>が必要です。Rivet Shellがほかに必要なものは<3>そのページ</3>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_freebsd_build_is_aac05c": {
+    "message": "SoftcoreのFreeBSDビルドもアルファ版で、実機のディスプレイではまだ試していません。付属の<0/>は全ユーザー向けにインストールしてログイン画面に追加します。rivetctlは自分だけにインストールし、ログイン画面には追加しません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_it_needs_are_fa2dce": {
+    "message": "必要なパッケージは<0>Softcoreのページ</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_checks_for_new_813bdb": {
+    "message": "Rivet Managerはトレイアイコンから新しいバージョンを確認し、自分がインストールしたアプリを更新します。RivetsoftのArchリポジトリのアプリは、<0/>でシステムのほかの部分と一緒に更新されます。AppImageは新しいものをダウンロードし、古いものの代わりに実行します。ポータブル版は新しいリリースの<1/>を同じように実行すれば、古いバージョンと置き換わります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_app_builds_from_a_b9dd65": {
+    "message": "どのアプリも<0>rivetsoft/apps</0>のチェックアウトからビルドできます。チェックアウトの最上位で<1/>（<2/>、<3/>、<4/>など）を実行すると、ビルドしてプログラムを<5/>に置き、アプリランチャーに追加します。詳しくは<6>README</6>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_65ddd3": {
+    "message": "前へ<0/><1>{0}</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_calendar_in_plain_ics_379392": {
@@ -937,10 +1241,6 @@
   },
   "accounts_and_subscriptions_b2e076": {
     "message": "アカウントと購読",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "files_6ce6c5": {
-    "message": "ファイル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_e5651c": {
@@ -1055,18 +1355,6 @@
     "message": "今日、<0/>と<1/>または<2/>と<3/>で前後へ、<4/> <5/> <6/> <7/>で表示の切り替え、<8/>か<9/>で新しい予定、<10/>で検索、<11/>で編集中の予定を保存、<12/>で開いている予定を削除、<13/>で同期、<14/>でウィンドウを閉じ、<15/>でエディターを閉じます。<16/>に全部の一覧があり、そこでどれでも変更できます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "terminal_window_a07f4b": {
-    "message": "ターミナルウィンドウ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "copy_to_clipboard_d8f482": {
-    "message": "クリップボードにコピー",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "copied_b7c3ca": {
-    "message": "コピーしました！",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "is_a_tool_server_for_e3ffe6": {
     "message": "はAIアシスタント向けのツールサーバーです（MCP、標準入出力経由）。カレンダーのフォルダーを読むので、Calendarを閉じていても動きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1113,10 +1401,6 @@
   },
   "more_is_in_the_calendar_b9e6f3": {
     "message": "詳しくは<0>CalendarのREADME</0>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_65ddd3": {
-    "message": "前へ<0/><1>{0}</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_video_and_music_player_08e12d": {
@@ -1667,8 +1951,8 @@
     "message": "Rivet、One Dark、One Light、Dracula、Monokai、Monokai Pro、Solarized Dark、Solarized Light、Nord、Gruvbox Dark、Gruvbox Light、Catppuccin Latte、Catppuccin Frappé、Catppuccin Macchiato、Catppuccin Mocha、Tokyo Night、Tokyo Night Day、GitHub Light、GitHub Dark、GitHub Dark Dimmed、Rosé Pine、Rosé Pine Moon、Rosé Pine Dawn、Everforest、Everforest Light、Ayu Dark、Ayu Mirage、Ayu Light、Material、Palenight、Kanagawa、Night Owl、Light Owl、VS Code Dark Modern、VS Code Light Modern、JetBrains Darcula、Xcode Light、Xcode Dark、High Contrast Dark、High Contrast Light。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_shell_or_standalone_23a8b6": {
-    "message": "前へ<0/><1>シェルと一緒か、単体か</1>",
+  "previous_what_isn_t_built_e7616a": {
+    "message": "前へ<0/><1>まだできていないこと</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_keyboard_shortcuts_ac7039": {
@@ -2373,6 +2657,650 @@
   },
   "removing_the_program_leaves_installed_d796a5": {
     "message": "プログラムを削除しても、インストールしたテーマは残ります。テーマも取り除くなら、先に<0/>を実行してください。詳しくは<1>CursorsのREADME</1>と<2>docs/cursors.md</2>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_rivetsoft_rivetsoft_9e0ea3": {
+    "message": "Rivetsoftのインストール | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_the_rivetsoft_desktop_from_fe1cbf": {
+    "message": "Arch、Fedora、Debian、Ubuntu、openSUSE向けのパッケージ、またはRivet MixtapeからRivetsoftデスクトップをインストールします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_the_repository_and_install_9fdbe5": {
+    "message": "リポジトリを追加してインストール",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sign_in_ada2e9": {
+    "message": "サインインする",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "removing_it_0e5493": {
+    "message": "削除する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_desktop_comes_from_9de0e1": {
+    "message": "Rivetsoftデスクトップは、ディストリビューションのパッケージマネージャーから入れます。Softcore、Rivet Shell、Rivet Greeter、Rivet Lockbox、リリース済みのアプリと壁紙がまとめて入り、システムの他の部分と一緒に更新されます。アプリだけが欲しいなら、<0>アプリのインストール</0>が近道です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "still_early_e43771": {
+    "message": "まだ初期段階",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_rivet_shell_and_rivet_a18ff0": {
+    "message": "Softcore、Rivet Shell、Rivet Lockboxは初期段階です。タッチスクリーン、ペン、複数指のジェスチャーはまだ確認していません。Softcoreの残りの一覧は<0>まだできていないこと</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_are_in_rivetsoft_546be4": {
+    "message": "パッケージはRivetsoftの署名付きpacmanリポジトリ<0/>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_rivetsoft_is_already_on_e9c435": {
+    "message": "以前インストールしたSoftcoreによりログイン画面にRivetsoftがすでにある場合は、先にそのSoftcoreを削除してください。そうしないとpacmanがログイン画面のファイルで停止します。詳しくは<0>Arch LinuxでのRivetsoft</0>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_fedora_s_current_release_d3df29": {
+    "message": "Fedoraの現行リリースとRawhide向け（x86_64とaarch64）で、FedoraのビルドサービスCOPRから入れます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "more_is_in_rivetsoft_on_d8f1e7": {
+    "message": "詳しくは<0>FedoraでのRivetsoft</0>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_debian_13_ubuntu_24_b3be93": {
+    "message": "Debian 13、Ubuntu 24.04、Ubuntu 26.04向け（x86_64とaarch64）で、openSUSE Build Serviceから入れます。コマンドはDebian 13用です。Ubuntuでは<2/>の代わりに<0/>または<1/>を使ってください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "debian_and_ubuntu_don_t_ae3652": {
+    "message": "DebianとUbuntuは、SoftcoreがX11プログラムを動かすのに使うxwayland-satelliteをパッケージ化していません。そのためX11専用のプログラムは、別の方法でインストールするまでSoftcoreで開けません。詳しくは<0>Debian、Ubuntu、openSUSEでのRivetsoft</0>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_opensuse_tumbleweed_on_x86_c04527": {
+    "message": "openSUSE Tumbleweed向け（x86_64とaarch64）で、openSUSE Build Serviceから入れます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "more_is_in_rivetsoft_on_11fd8d": {
+    "message": "詳しくは<0>Debian、Ubuntu、openSUSEでのRivetsoft</0>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_mixtape_is_a_live_9b1c73": {
+    "message": "<0>Rivet Mixtape</0>は、デスクトップが入ったCachyOSベースのライブISOです。USBメモリか仮想マシンで<1>ライブで試して</1>から<2>インストール</2>できます。AVX2対応のx86_64プロセッサーが必要です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_login_screen_now_lists_8ce759": {
+    "message": "ログイン画面にRivetsoftが表示されるようになりました。ログアウトして選び、サインインしてください。何が起動するかは<0>サインイン</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "you_can_keep_the_login_a69dfe": {
+    "message": "今のログイン画面をそのまま使うことも、<0>Rivet Greeter</0>を使うこともできます。Rivet Greeterに切り替えるには、greetdにRivetsoftの設定を渡します。これは<1/>を置き換えます。<2/>により、次の再起動からgreetdが現在のログイン画面に代わります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_installed_rivet_mixtape_already_5fd38b": {
+    "message": "インストール済みのRivet Mixtapeは、すでにRivet Greeterからサインインします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_have_your_login_password_1d1d9d": {
+    "message": "ログインパスワードでキーリングのロックを解除するには、<0>Rivet Lockbox</0>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_desktop_updates_with_the_d5540d": {
+    "message": "デスクトップは、pacman、dnf、apt、zypperでシステムの他の部分と一緒に更新されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_made_greetd_your_61df3b": {
+    "message": "greetdをログイン画面にした場合は、先に元のログイン画面を有効に戻します（例：<0/>）。そのあとデスクトップのパッケージを削除します。Archでは<1/>、その他ではパッケージマネージャーで<2/>を削除します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_what_rivetsoft_is_40bbf0": {
+    "message": "前へ<0/><1>Rivetsoftとは</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portals_rivetsoft_77ca04": {
+    "message": "ポータル | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_apps_ask_the_rivetsoft_a25984": {
+    "message": "アプリがRivetsoftデスクトップにファイルを開く、画面を共有する、印刷するなどを依頼する仕組みと、どの部分が応えるか。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "who_answers_what_de04ea": {
+    "message": "何に何が応えるか",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_is_left_out_on_441e71": {
+    "message": "意図的に省いているもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_apps_get_7ea7ec": {
+    "message": "アプリが受け取るもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_ask_the_desktop_for_3d8665": {
+    "message": "アプリは<0>xdg-desktop-portal</0>を通してデスクトップに依頼します。ファイルを開く、画面を共有する、印刷する、通知を出すなどです。Rivetsoftデスクトップでは、Rivetsoft自身のプログラムが応えるので、ほかのデスクトップのポータルは必要ありません。唯一の例外はキーリングで、Rivet Lockboxがインストールされていない場合はGNOME Keyringかoo7が代わりに応えます。特定のインターフェースを別の先に回すには、<1/>を<2/>にコピーして該当の行を変えます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "three_programs_are_backends_each_37816f": {
+    "message": "3つのプログラムがバックエンドで、それぞれに<0/>ファイルがあります：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "backend_conf_name_21fa51": {
+    "message": "バックエンド（conf内の名前）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "program_9d6800": {
+    "message": "プログラム",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bus_name_974b08": {
+    "message": "バス名",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "started_by_190065": {
+    "message": "起動元",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_597298": {
+    "message": "softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_portal_a10897": {
+    "message": "softcore portal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "org_freedesktop_impl_portal_desktop_4c0198": {
+    "message": "org.freedesktop.impl.portal.desktop.softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_for_its_session_47d709": {
+    "message": "Softcore（そのセッション用）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_9b5ab4": {
+    "message": "rivet",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_files_portal_a3595f": {
+    "message": "rivet-files --portal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "org_freedesktop_impl_portal_desktop_fc9691": {
+    "message": "org.freedesktop.impl.portal.desktop.rivet",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_session_bus_on_the_390818": {
+    "message": "セッションバス（最初の「開く」「保存」時）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_0ceb49": {
+    "message": "rivet-shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_portal_2e939f": {
+    "message": "rivet-shell portal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "org_freedesktop_impl_portal_desktop_46cab9": {
+    "message": "org.freedesktop.impl.portal.desktop.rivetshell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_session_bus_on_the_4c708d": {
+    "message": "セッションバス（最初の問い合わせ時）。10分間使われないと終了",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "interface_7b4db7": {
+    "message": "インターフェース",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "backend_e758ca": {
+    "message": "バックエンド",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_the_person_sees_6b3996": {
+    "message": "画面に出るもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "screencast_3ea5c8": {
+    "message": "ScreenCast",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_own_picker_a_844fae": {
+    "message": "Softcore独自の選択画面。画面とウィンドウごとにライブ映像付きのカードが並びます。アプリ、ウィンドウ、依頼元のいずれかがなくなると配信は終わります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "screenshot_pickcolor_9de143": {
+    "message": "Screenshot, PickColor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_own_chooser_an_9bd2b4": {
+    "message": "Softcore独自の選択画面（範囲、ウィンドウ、画面）、またはAccessが一度確認したあとのフォーカス中の画面。色はクリックで選びます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "inhibit_28b9e1": {
+    "message": "Inhibit",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_the_screen_stays_awake_b53568": {
+    "message": "何も出ません。アプリが求める間、画面は消えません。セッションを監視するアプリには、実行中でスクリーンセーバーが無効であることが伝わります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "globalshortcuts_577f0a": {
+    "message": "GlobalShortcuts",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_each_shortcut_gets_the_5c59d8": {
+    "message": "何も出ません。各ショートカットには、使われていなければアプリが提案するキー、またはSoftcoreの設定の<0/>行のキーが割り当てられます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wallpaper_466891": {
+    "message": "Wallpaper",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_through_rivet_shell_91c174": {
+    "message": "Softcore（Rivet Shell経由）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "set_picture_as_your_wallpaper_48ccaa": {
+    "message": "アプリがプレビューを提示するたびに「“picture”を壁紙に設定しますか？」と尋ね、そうでなければAccessが一度確認します。その後、画像は壁紙になり、デスクトップの色にも使われます。Rivet Shellがない場合は、できなかったことがアプリに伝わります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_apps_go_dark_or_a0a976": {
+    "message": "何も出ません。アプリはダークかライトになり、アクセントカラー、フォント、カーソル、時計の形式を使います（<0>アプリが受け取るもの</0>を参照）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "filechooser_58297d": {
+    "message": "FileChooser",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_files_open_and_save_7fd05d": {
+    "message": "Rivet Filesの「開く」「保存」ウィンドウ。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "appchooser_66c1bd": {
+    "message": "AppChooser",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "open_file_the_apps_that_1f3ec3": {
+    "message": "「“file”を開く」：開けるアプリの一覧で、前回選んだものが選択されています。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "access_2f81a2": {
+    "message": "Access",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "allow_with_the_app_s_386ccb": {
+    "message": "アプリ自身の文言、アイコン、追加の選択肢を添えた「許可しますか？」。選択画面なしのスクリーンショットと壁紙はこれを通して尋ねます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "account_85dfa3": {
+    "message": "Account",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_your_name_and_picture_209bce": {
+    "message": "名前、ログイン名、画像を添えた「Appに名前と画像を共有しますか？」。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dynamiclauncher_ab9861": {
+    "message": "DynamicLauncher",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_name_to_your_apps_265e5b": {
+    "message": "アイコンと編集できる名前を添えた「“Name”をアプリに追加しますか？」。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_print_window_printer_copies_a03e51": {
+    "message": "印刷ウィンドウ：プリンター、部数、ページ、用紙、向き、カラー、両面。ジョブは<0/>でCUPSに送られます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "notification_c18f8f": {
+    "message": "Notification",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_notification_as_rivet_shell_2348b6": {
+    "message": "Rivet Shellのカードとして表示される通知。ボタンも使えます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "email_84add5": {
+    "message": "Email",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_new_message_in_your_d43f0f": {
+    "message": "既定のメールアプリで新しいメッセージを開きます（<0/>リンク）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "secret_f4e7a8": {
+    "message": "Secret",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_else_gnome_keyring_e30cee": {
+    "message": "Rivet Lockbox、なければGNOME Keyring、なければoo7",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_the_app_s_key_8b6002": {
+    "message": "何も出ません。アプリの鍵はキーリングに保管されます。GNOME Keyringやoo7が応えるのは、Lockboxがインストールされていない場合だけです（<0>キーリング</0>）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_questions_are_1985d0": {
+    "message": "Rivet Shellの問い合わせは、それぞれ専用のウィンドウ（<0/>）で、Softcoreがフローティング表示できる固定サイズです。デスクトップのスタイルと色で描かれ、閉じると「いいえ」になります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "these_are_in_the_conf_8adfaa": {
+    "message": "次のものはconfで<0/>になっているため、依頼したアプリはほかのデスクトップのバックエンドに回されず、断られます：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "why_21e2ca": {
+    "message": "理由",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "background_64dd60": {
+    "message": "Background",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_running_with_no_window_d532c8": {
+    "message": "ウィンドウなしで動くアプリはまだ追跡していないため、表示する一覧も与える許可もありません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lockdown_8ba043": {
+    "message": "Lockdown",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_is_locked_down_everything_b6555d": {
+    "message": "何も制限していません。すべて許可されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "remotedesktop_inputcapture_3d0f34": {
+    "message": "RemoteDesktop, InputCapture",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "remote_control_and_sharing_input_de4a3f": {
+    "message": "リモート操作と入力の共有はまだない。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "clipboard_5efe0c": {
+    "message": "クリップボード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_only_goes_with_remotedesktop_3c301b": {
+    "message": "RemoteDesktopと組み合わせて使うものです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "usb_68bcb2": {
+    "message": "Usb",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "no_device_chooser_yet_19845b": {
+    "message": "デバイス選択画面はまだありません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_4_and_libadwaita_read_304cf0": {
+    "message": "<0>GTK 4とlibadwaita</0>は、ダーク/ライト、アクセント（最も近いGNOMEの名前付きアクセント）、フォント、カーソル、時計、タイトルバーのボタンをSettingsから読み、サンドボックス内か<1/>のときはFileChooser、AppChooser、Print、Notificationの各ポータルを使います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_3_reads_its_own_051475": {
+    "message": "<0>GTK 3</0>は独自の設定ファイルを読み、サンドボックス内では同じポータルを使います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "qt_6_apps_with_the_4afd35": {
+    "message": "プラットフォームテーマ<1/>（<2/>）を使う<0>Qt 6</0>アプリはFileChooserとSettingsのポータルを使います。KDEアプリはサンドボックス内ではPrint、Email、Notificationもこれを通して使います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "firefox_and_thunderbird_read_settings_d76891": {
+    "message": "<0>FirefoxとThunderbird</0>はダーク/ライトとフォントをSettingsから読み、FileChooser（<1/>、Flatpakでは既定で有効）、通話中の画面共有にScreenCast、サンドボックス内ではNotificationを使います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "chromium_and_electron_use_screencast_f5554b": {
+    "message": "<0>ChromiumとElectron</0>は、画面共有にScreenCast、ダーク/ライトにSettings、ポータルが提供する場合はFileChooser、サンドボックス内ではNotificationを使います。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "flatpak_apps_reach_the_desktop_fc287c": {
+    "message": "<0>Flatpakアプリ</0>はポータルを通してのみデスクトップに届くため、上の各行がすべて当てはまります。ブラウザーが作るランチャー（DynamicLauncher）は、確認のあとに追加されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_rivet_lockbox_fb8113": {
+    "message": "前へ <0/> <1>Rivet Lockbox</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "signing_in_rivetsoft_d75181": {
+    "message": "サインイン | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_the_rivetsoft_entry_on_87476c": {
+    "message": "ログイン画面のRivetsoftが何を起動し、どのアプリがファイルを開き、サインイン時に何が動くか。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_starts_d0590f": {
+    "message": "起動するもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "which_apps_open_what_e0a346": {
+    "message": "何をどのアプリで開くか",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "startup_apps_ac7902": {
+    "message": "自動起動アプリ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "coming_from_softcore_06e14f": {
+    "message": "Softcoreから移る場合",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_login_screen_lists_rivetsoft_8340bd": {
+    "message": "ログイン画面にはRivetsoftが表示されます。デスクトップ全体で1つの項目です。下で動くコンポジターがSoftcoreで、独自の項目ができるのは<0>Softcoreを単体でインストール</0>した場合だけです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_entry_runs_that_7dcb83": {
+    "message": "Rivetsoftの項目<0/>は<1/>を実行します。これがSoftcoreを起動し、SoftcoreがRivet Shellとセッションのサービスを起動します。<2/>にSoftcoreがある場合は、パッケージで入れたものより優先されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "variable_19de69": {
+    "message": "変数",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "value_in_the_rivetsoft_desktop_ab7447": {
+    "message": "Rivetsoftデスクトップでの値",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_current_desktop_7ff6fa": {
+    "message": "XDG_CURRENT_DESKTOP",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_softcore_e65d37": {
+    "message": "Rivetsoft:softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_session_desktop_e11cbf": {
+    "message": "XDG_SESSION_DESKTOP",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_4f7515": {
+    "message": "rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_names_are_there_so_eb35a7": {
+    "message": "2つの名前があるのは、Rivetsoftデスクトップ向けのものとSoftcore向けのものの両方が認識できるようにするためです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_the_rivetsoft_desktop_these_4d0e85": {
+    "message": "Rivetsoftデスクトップの既定は次のとおりです：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_in_f6833d": {
+    "message": "開くアプリ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "folders_19adc4": {
+    "message": "フォルダー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "text_and_code_ebd4a1": {
+    "message": "テキストとコード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "markdown_23e67f": {
+    "message": "Markdown",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pdfs_and_comics_df0ec1": {
+    "message": "PDFとコミック",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pictures_935edb": {
+    "message": "画像",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "archives_a50710": {
+    "message": "アーカイブ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "calendars_944450": {
+    "message": "カレンダー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_own_choices_come_first_c900d8": {
+    "message": "自分で選んだ設定が優先されます。Rivet Shellの<0>設定</0>の既定のアプリページで変更できます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_runs_the_apps_set_cdacaf": {
+    "message": "Softcoreは、サインイン時に起動する設定のアプリ（<1/>と<2/>の<0/>ファイル）を実行します。設定の自動起動アプリページに一覧があります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_signed_in_to_eba8d4": {
+    "message": "Rivetsoftの項目ができる前にSoftcoreにサインインしていた場合、Rivet GreeterはRivetsoftを一度だけ提案します。そのあとSoftcoreを選べば、選択はそのまま残ります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_keeping_it_up_to_9446d8": {
+    "message": "前へ<0/><1>最新の状態に保つ</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_rivetsoft_97f20b": {
+    "message": "設定 | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_is_59b134": {
+    "message": "Rivet Shellの設定はRivetsoftデスクトップを設定する場所で、対応する部品がインストールされているとページが表示されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_pages_bfd62a": {
+    "message": "ページ一覧",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pages_that_come_and_go_71f2b3": {
+    "message": "表示されたりされなかったりするページ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_is_0cebdd": {
+    "message": "デスクトップの設定はRivet Shellの設定で行います。ランチャーから開くか、次を実行します：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_passwords_page_with_c54cb4": {
+    "message": "設定のパスワードページ。横にほかのページが並んでいます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "group_171a06": {
+    "message": "グループ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "profile_online_accounts_passwords_4e53bd": {
+    "message": "プロフィール、オンラインアカウント、パスワード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "look_b8db51": {
+    "message": "見た目",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wallpaper_appearance_app_colors_26509d": {
+    "message": "壁紙、外観、アプリの色",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "panels_dock_desktop_widgets_launcher_a46e80": {
+    "message": "パネル、ドック、デスクトップ、ウィジェット、ランチャー、通知、クリップボード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "input_b568d4": {
+    "message": "入力",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keyboard_mouse_touchpad_pen_touch_c17f34": {
+    "message": "キーボード、マウス、タッチパッド、ペンとタッチ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "connections_8f3509": {
+    "message": "接続",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "network_bluetooth_vpn_89ae00": {
+    "message": "ネットワーク、Bluetooth、VPN",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "displays_sound_printers_accessibility_date_2f2396": {
+    "message": "ディスプレイ、サウンド、プリンター、アクセシビリティ、日付と時刻、地域と言語、既定のアプリ、プライバシー、自動起動アプリ、アイドルとロック、ログイン画面、アップデート",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "import_export_plugins_softcore_4d4684": {
+    "message": "インポート/エクスポート、プラグイン、Softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "some_pages_show_only_when_93299b": {
+    "message": "設定する対象がある場合にだけ表示されるページがあります：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "page_fb0627": {
+    "message": "ページ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shows_when_ff436e": {
+    "message": "表示される条件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "passwords_02c830": {
+    "message": "パスワード",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_is_installed_661ec0": {
+    "message": "<0>Rivet Lockbox</0>がインストールされている",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "login_screen_48f88e": {
+    "message": "ログイン画面",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_greeter_is_installed_e48330": {
+    "message": "<0>Rivet Greeter</0>がインストールされている",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "updates_c76d18": {
+    "message": "アップデート",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_is_installed_7e3299": {
+    "message": "<0>Rivet Manager</0>がインストールされている",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_is_running_83538c": {
+    "message": "Softcoreが動作している",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mouse_touchpad_pen_touch_9aca55": {
+    "message": "マウス、タッチパッド、ペンとタッチ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_is_running_and_has_0b4a42": {
+    "message": "Softcoreが動作していて、そのデバイスに設定項目がある",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "network_bluetooth_sound_vpn_1548dd": {
+    "message": "ネットワーク、Bluetooth、サウンド、VPN",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_system_has_the_tools_0a4e94": {
+    "message": "システムに必要なツールがある（Bluetoothはアダプターも必要）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_keep_their_own_preferences_b238ca": {
+    "message": "アプリの環境設定は各アプリにあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_rivet_lockbox_aaa854": {
+    "message": "次へ <0/> <1>Rivet Lockbox</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "getting_started_rivetsoft_b92425": {
@@ -3703,14 +4631,6 @@
     "message": "連絡先",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "notes_704400": {
-    "message": "ノート",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "terminal_a1f52c": {
-    "message": "ターミナル",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "editing_3b9ba1": {
     "message": "編集",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4471,6 +5391,138 @@
     "message": "ソースからビルドするなら、<0>Rivetsoftのappsリポジトリ</0>のチェックアウトの最上位でこれを実行します。リリースビルドを作り、プログラムを<1/>に置いて、アプリランチャーに追加します：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_other_desktops_rivetsoft_ffb399": {
+    "message": "ほかのデスクトップで | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_s_apps_rivet_shell_cbb3a1": {
+    "message": "今お使いのデスクトップで使う、Rivetsoftのアプリ、Rivet Shell、Softcore、Rivet Greeter。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_the_easy_way_ce871b": {
+    "message": "アプリを手軽に",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "run_an_app_on_its_5d77ca": {
+    "message": "アプリを単体で動かす",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_on_its_own_20b2ee": {
+    "message": "Softcoreを単体で",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_greeter_in_front_of_8fd6c2": {
+    "message": "ほかのデスクトップの前にRivet Greeter",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_beside_another_keyring_4e4d19": {
+    "message": "ほかのキーリングと並ぶRivet Lockbox",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "you_don_t_have_to_c0a575": {
+    "message": "デスクトップ全体を使う必要はありません。Rivetsoftの中心となる部品は、ほかのデスクトップでも単体で動きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_is_the_easiest_85649d": {
+    "message": "アプリを入れるいちばん簡単な方法は<0>Rivet Manager</0>です。AppImageをダウンロードして実行し、欲しいものを入れます。手順とほかの方法は<1>アプリのインストール</1>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_the_app_with_rivet_8e212a": {
+    "message": "Rivet Managerか<0>アプリのインストール</0>からアプリを入れます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "open_it_from_your_launcher_b44fd2": {
+    "message": "ランチャーから開くか、実行します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_that_folder_the_page_d72856": {
+    "message": "はそのフォルダーを開きます。ページは<0>Files</0>です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_that_folder_of_notes_2dcd34": {
+    "message": "はそのノートのフォルダーを開きます。ページは<0>Notes</0>です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_that_folder_extra_arguments_1d63ba": {
+    "message": "はそのフォルダーを開きます。追加の引数はファイルです。ページは<0>Edit</0>です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "starts_in_that_directory_the_9dc616": {
+    "message": "はそのディレクトリで開始します。ページは<0>Terminal</0>です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_page_is_ftp_2f8a36": {
+    "message": "ページは<0>FTP</0>です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "built_from_source_with_they_65c529": {
+    "message": "<0/>でソースからビルドしても、コマンドは同じです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_alpha_and_one_bar_a0425f": {
+    "message": "アルファ版で、バーは1つだけ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_is_an_alpha_13bf3c": {
+    "message": "Rivet Shellはアルファ版です。Softcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire、COSMICで動きます。GNOMEは必要なlayer-shellに対応していません。先にWaybar、Noctaliaなどのほかのバーを終了しないと、両方が画面に残ります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_it_with_or_from_f498a2": {
+    "message": "<0/>か<1>リリースページ</1>からインストールします。ビルドする場合は、<2>Rivetsoft Appsリポジトリ</2>のチェックアウトの最上位で次を実行します：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "run_it_in_that_wayland_e7eb76": {
+    "message": "そのWaylandセッションで実行します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "start_it_with_the_session_a2c094": {
+    "message": "コンポジタの設定で、セッションと一緒に起動するようにし、ランチャーにキーを割り当てます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_9573c7": {
+    "message": "Hyprland",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_default_keys_already_5a3d3f": {
+    "message": "Softcoreのデフォルトのキーでは、すでに<0/>でランチャーが開きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_0_57_ignores_in_d8bd2d": {
+    "message": "Hyprland 0.57は<0/>を無視します。<1/>に：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "before_0_57_in_d46fd4": {
+    "message": "0.57より前は、<0/>に：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_dock_starts_with_files_95ff02": {
+    "message": "ドックには最初、Files、Terminal、Edit、Notes、Firefoxがピン留めされています。設定は<0/>で開きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "starts_it_with_the_graphical_16e323": {
+    "message": "は、グラフィカルセッションと一緒に起動し、止まったら再起動します。これを使うときは、コンポジタの設定からシェルの行を外してください。<0/>で取り除けます。<1/>やuwsmに向いています。インストール済みのものが必要です：<2/>フォルダーから実行したビルドではサービスは追加されません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rest_of_the_commands_7228b4": {
+    "message": "残りのコマンドは<0>Shellのページ</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_runs_without_rivet_shell_5dd545": {
+    "message": "Softcoreは、Rivet Shellやデスクトップの他の部分がなくても動き、好きな<0>バーやランチャーなどのWaylandツール</0>と組み合わせられます。Archでは<1/>で、ログイン画面にSoftcoreとして追加されます。その他ではアーカイブの<2/>を使います。<3/>でもインストールできますが、その場合ログイン画面にはRivetsoftとして表示されます。手順は<4>Softcoreのページ</4>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_greeter_can_sign_you_e44158": {
+    "message": "Rivet Greeterは、greetdが起動するどのWaylandデスクトップにもサインインできます。Rivet Shellがない場合は、<0/>が壁紙と色をGreeter用に残します。<1>Rivet Greeter</1>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_never_takes_over_20896c": {
+    "message": "Rivet Lockboxは、パスワードをインポートするまで、あなたのパスワードを保持するキーリングに取って代わることはありません。<0>ほかのキーリングからの移行</0>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_connect_accounts_83fa61": {
+    "message": "次へ<0/><1>アカウントを接続</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivetfetch_shows_this_computer_at_227d78": {
     "message": "rivetfetchはこのコンピューターの概要を、マスコットのRivetと並べてターミナルにさっと表示します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4557,10 +5609,6 @@
   },
   "what_install_sh_does_324b22": {
     "message": "install.shがすること",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "from_source_d600de": {
-    "message": "ソースから",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_the_file_d9fe47": {
@@ -5271,398 +6319,6 @@
     "message": "一時停止と再開、複数の同時転送、フォルダーの同期、切断後の再接続、ペイン内のRivetsoftのアイコン表示とコンパクト表示。チェックリストは<0>docs/rivet-ftp-parity.md</0>です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_rivetsoft_670716": {
-    "message": "インストール | Rivetsoft",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_rivetsoft_s_apps_with_e41918": {
-    "message": "Rivet Manager、AppImage、ポータブル版、またはArchならpacmanでRivetsoftアプリをインストール。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "alternative_methods_2f7238": {
-    "message": "ほかの方法",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "appimage_for_one_app_d6e996": {
-    "message": "1つのアプリのAppImage",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "portable_build_3b898e": {
-    "message": "ポータブル版",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "freebsd_b845fd": {
-    "message": "FreeBSD",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "one_app_by_hand_3e11cc": {
-    "message": "アプリを1つ手動で",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "updating_ec6952": {
-    "message": "更新",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "there_are_three_ways_to_576f2c": {
-    "message": "Rivetsoftアプリのインストール方法は3つあり、SoftcoreとRivet Greeter以外のすべてのアプリで3つとも使えます：",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_installs_and_updates_34b573": {
-    "message": "<0>Rivet Manager</0>がアプリのインストールと更新をしてくれます。ふつうはこれです。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "an_appimage_is_one_file_dbb971": {
-    "message": "<0>AppImage</0>は実行するだけのファイル1つです。何もインストールしません。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_portable_build_is_an_720818": {
-    "message": "<0>ポータブル版</0>は<1/>入りのアーカイブで、アプリをユーザー単位でインストールします。Rivet Managerがインストールするのと同じファイルです。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "on_arch_pacman_can_also_71b227": {
-    "message": "Archでは、Rivetsoftの署名つきリポジトリからpacmanでインストールすることもできます：<0>はじめる</0>のArchタブを見てください。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_and_rivet_greeter_install_eb517f": {
-    "message": "SoftcoreとRivet Greeterはログイン画面から起動されるので、アーカイブからコンピューターの全ユーザー向けにインストールします：<0>Softcore</0>と<1>Rivet Greeter</1>を参照してください。Rivet ManagerはSoftcoreもインストールでき、ログイン画面にRivetsoftを追加します。Rivet Greeterはアーカイブから、またはArchでは<2/>パッケージからです。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "to_set_up_a_whole_1e04a6": {
-    "message": "コンピューター全体をRivetsoftデスクトップにするなら、<0>Rivet Mixtape</0>がすべて入りのCachyOSをインストールし、pacmanで最新に保ちます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_apps_are_rivet_shell_5babb8": {
-    "message": "アプリは、Rivet Shell、Softcore、Rivet Manager、Rivet Files、Rivet FTP、Rivet Notes、Rivet Edit、Rivet Terminal、Rivet Color、Rivet Snip、Rivet Vice、Rivet Calendar、Rivet Fetch、Rivet Icons、Rivet Cursors、Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter、rivetctlです。すべてのリリースは、ダウンロード、チェックサム、ノート、そのタグ時点のソースコードのGitHubアーカイブとともに<0>リリースのページ</0>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "on_freebsd_its_steps_are_4689fd": {
-    "message": "FreeBSDをお使いですか？手順は<0>FreeBSD</0>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "download_the_rivet_manager_appimage_1736b3": {
-    "message": "Rivet ManagerのAppImageをダウンロードし、実行可能にして起動します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "download_from_on_the_releases_b7e7ac": {
-    "message": "リリースのページの<1>{1} {0}</1>から<0/>をダウンロードします。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "in_rivet_manager_install_the_baabeb": {
-    "message": "Rivet Managerでアプリをインストールします。<0/>とランチャーに入ります。パスワードは尋ねません。Softcoreのインストール時にログイン画面へRivetsoftを追加するときだけは別です。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "trust_the_signing_key_a3ecd8": {
-    "message": "署名鍵を信頼します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "add_to_the_end_of_51f59f": {
-    "message": "<0/>の末尾に追加します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_842f67": {
-    "message": "インストールします。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_packages_are_they_update_9e6825": {
-    "message": "パッケージは<0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>、<16/>です。システムのほかの部分と一緒に更新されます。1つのアプリにはpacmanかRivet Managerのどちらかを使い、両方は使わないでください：<17/>にあるRivet Managerのコピーが先に実行されます。<18/>もあり、アプリを作るための<19><20/>コマンド</19>が入っています。アプリの削除や、パッケージを自分でビルドする方法は<21>Arch LinuxでのRivetsoft</21>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_rivet_manager_does_after_23b3e2": {
-    "message": "その後のRivet Managerの動きは<0>ドキュメントのページ</0>に、ターミナルのコマンドは<1>Rivet ManagerのREADME</1>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "each_app_also_has_its_3d585c": {
-    "message": "各アプリにはAppImageとポータブル版の入った独自のリリースもあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "libraries_for_the_portable_build_850ada": {
-    "message": "ポータブル版に必要なライブラリ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_appimage_already_includes_the_435fd3": {
-    "message": "AppImageにはキーボードのライブラリがすでに入っています。ポータブル版では最小構成のシステムだと必要になりますが、ふつうのデスクトップならたいてい入っています。ビルドはglibc 2.31（Rivet Shellは2.33）に対してリンクしているので、Ubuntu 22.04とDebian 12なら大丈夫です。<0/>はパスワードを尋ねません。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "debian_and_ubuntu_8d3b50": {
-    "message": "DebianとUbuntu",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "shell_bdc1fd": {
-    "message": "Shell",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "manager_babe30": {
-    "message": "Manager",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "ftp_acb282": {
-    "message": "FTP",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "edit_530164": {
-    "message": "Edit",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "color_1d0c83": {
-    "message": "Color",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "snip_cb55bc": {
-    "message": "Snip",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "vice_125020": {
-    "message": "Vice",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "fetch_d48aaf": {
-    "message": "Fetch",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "cursors_f4d2f9": {
-    "message": "カーソル",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "long_shot_7f00be": {
-    "message": "Long Shot",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "reader_ac5bbe": {
-    "message": "Reader",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "cinema_f4ea57": {
-    "message": "Cinema",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "download_from_on_the_releases_9e4c6d": {
-    "message": "リリースのページの<1>{1} {0}</1>から<0/>をダウンロードします。プレリリースです。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "run_the_appimage_with_to_d47eaf": {
-    "message": "AppImageを<0/>つきで実行すると、メニューに追加されます。Rivet Filesなら、PreferencesのSystem、App launcher、Addからもできます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "it_installs_the_command_it_41cda8": {
-    "message": "<0/>コマンドをインストールし、Rivet Shell Settingsをランチャーに追加します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "it_installs_the_command_61c4a1": {
-    "message": "<0/>コマンドをインストールします。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "it_installs_the_command_makes_f0cae3": {
-    "message": "<0/>コマンドをインストールします。<1/>でデフォルトのファイルマネージャーにします。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "most_of_rivetsoft_s_apps_b94e93": {
-    "message": "ほとんどのRivetsoftアプリには、x86_64のFreeBSD 15向けの初期ビルドもあります。FreeBSD 15.2とGhostBSD 26.3でテスト済みですが、足りない部分や粗い部分もあります。Rivet ManagerとrivetctlにもFreeBSD版があり、ほかのアプリのインストールと更新をしてくれます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_downloads_with_curl_72ae68": {
-    "message": "Rivet Managerはcurlでダウンロードするので、先にcurlをインストールします。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "download_rivet_manager_s_freebsd_8c51f0": {
-    "message": "Rivet ManagerのFreeBSD版をダウンロードして展開し、<0/>を実行します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "then_install_the_apps_from_c4e155": {
-    "message": "あとはRivet Managerからアプリをインストールします。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "not_published_for_freebsd_yet_2c0782": {
-    "message": "FreeBSD版がまだないもの：Rivet Greeter。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_s_lock_screen_9a697f": {
-    "message": "Rivet Shellのロック画面には<0/>、Rivet Readerには<1/>、Rivet Cinemaには<2/>が必要です。Rivet Shellがほかに必要なものは<3>そのページ</3>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_s_freebsd_build_is_7527a6": {
-    "message": "SoftcoreのFreeBSD版もアルファ版で、実際の画面ではまだ試していません。その<0/>は全員向けにインストールし、ログイン画面に追加します。Rivet Managerはあなただけにインストールし、ログイン画面には追加しません。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_packages_it_needs_are_fa2dce": {
-    "message": "必要なパッケージは<0>Softcoreのページ</0>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_checks_for_new_813bdb": {
-    "message": "Rivet Managerはトレイアイコンから新しいバージョンを確認し、自分がインストールしたアプリを更新します。RivetsoftのArchリポジトリのアプリは、<0/>でシステムのほかの部分と一緒に更新されます。AppImageは新しいものをダウンロードし、古いものの代わりに実行します。ポータブル版は新しいリリースの<1/>を同じように実行すれば、古いバージョンと置き換わります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "every_app_builds_from_a_b9dd65": {
-    "message": "どのアプリも<0>rivetsoft/apps</0>のチェックアウトからビルドできます。チェックアウトの最上位で<1/>（<2/>、<3/>、<4/>など）を実行すると、ビルドしてプログラムを<5/>に置き、アプリランチャーに追加します。詳しくは<6>README</6>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_what_rivetsoft_is_40bbf0": {
-    "message": "前へ<0/><1>Rivetsoftとは</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "next_shell_or_standalone_7b5127": {
-    "message": "次へ<0/><1>シェルと一緒か、単体か</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "shell_or_standalone_rivetsoft_8a6a41": {
-    "message": "シェルと一緒か、単体か | Rivetsoft",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_is_a_wayland_7859e1": {
-    "message": "Rivet ShellはWayland用のパネルとドックです。どのアプリも単体で動きます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "use_rivet_shell_ff06bd": {
-    "message": "Rivet Shellを使う",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "run_an_app_on_its_5d77ca": {
-    "message": "アプリを単体で動かす",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_draws_a_panel_e5b2b8": {
-    "message": "Rivet ShellはWaylandコンポジタ上にパネル、ドック、ランチャー、ウィジェット、壁紙を描きます。各アプリはそれぞれ独立したプログラムです。今のデスクトップから起動すれば、シェルがなくても動きます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "an_app_on_its_own_15de7a": {
-    "message": "単体のアプリ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_you_get_8ac7aa": {
-    "message": "得られるもの",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "panel_dock_launcher_widgets_wallpaper_ce8a34": {
-    "message": "パネル、ドック、ランチャー、ウィジェット、壁紙",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "that_app_s_window_41b7f2": {
-    "message": "そのアプリのウィンドウ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "where_it_runs_1d197d": {
-    "message": "動く場所",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "wayland_on_a_compositor_with_3593aa": {
-    "message": "Wayland。layer-shellプロトコルに対応したコンポジタ上",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_desktop_you_already_use_7f695c": {
-    "message": "今使っているデスクトップ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "how_you_start_it_9c5fe2": {
-    "message": "起動方法",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "from_the_session_5db09f": {
-    "message": "、セッションから",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_app_s_command_or_0f88d5": {
-    "message": "アプリのコマンド、またはランチャー",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "a_download_311b69": {
-    "message": "ダウンロード",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "a_pre_release_rivet_manager_6e98c6": {
-    "message": "プレリリース：Rivet Manager、AppImage、またはアーカイブ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "its_own_release_30521e": {
-    "message": "アプリごとのリリース",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "an_alpha_and_one_bar_a0425f": {
-    "message": "アルファ版で、バーは1つだけ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_is_an_alpha_747760": {
-    "message": "Rivet Shellはアルファ版です。Softcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire、COSMICで動きます。GNOMEはこのプロトコルに対応していません。先にWaybar、Noctaliaなどのバーを終了してください。でないと両方が画面に残ります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_it_with_rivet_manager_91af11": {
-    "message": "Rivet Managerか<0/>で、または<1>リリースのページ</1>からインストールします。ビルドするなら、<2>Rivetsoftのappsリポジトリ</2>のチェックアウトの最上位でこれを実行します：",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "run_it_in_that_wayland_e7eb76": {
-    "message": "そのWaylandセッションで実行します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "start_it_with_the_session_a2c094": {
-    "message": "コンポジタの設定で、セッションと一緒に起動するようにし、ランチャーにキーを割り当てます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "hyprland_9573c7": {
-    "message": "Hyprland",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_s_default_keys_already_5a3d3f": {
-    "message": "Softcoreのデフォルトのキーでは、すでに<0/>でランチャーが開きます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "hyprland_0_57_ignores_in_d8bd2d": {
-    "message": "Hyprland 0.57は<0/>を無視します。<1/>に：",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "before_0_57_in_d46fd4": {
-    "message": "0.57より前は、<0/>に：",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_dock_starts_with_files_95ff02": {
-    "message": "ドックには最初、Files、Terminal、Edit、Notes、Firefoxがピン留めされています。設定は<0/>で開きます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "starts_it_with_the_graphical_16e323": {
-    "message": "は、グラフィカルセッションと一緒に起動し、止まったら再起動します。これを使うときは、コンポジタの設定からシェルの行を外してください。<0/>で取り除けます。<1/>やuwsmに向いています。インストール済みのものが必要です：<2/>フォルダーから実行したビルドではサービスは追加されません。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_rest_of_the_commands_7228b4": {
-    "message": "残りのコマンドは<0>Shellのページ</0>にあります。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_the_app_from_the_66bf7e": {
-    "message": "<0>インストールページ</0>からアプリをインストールします。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "open_it_from_your_launcher_b44fd2": {
-    "message": "ランチャーから開くか、実行します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "opens_that_folder_the_page_d72856": {
-    "message": "はそのフォルダーを開きます。ページは<0>Files</0>です。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "opens_that_folder_of_notes_2dcd34": {
-    "message": "はそのノートのフォルダーを開きます。ページは<0>Notes</0>です。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "opens_that_folder_extra_arguments_1d63ba": {
-    "message": "はそのフォルダーを開きます。追加の引数はファイルです。ページは<0>Edit</0>です。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "starts_in_that_directory_the_9dc616": {
-    "message": "はそのディレクトリで開始します。ページは<0>Terminal</0>です。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_page_is_ftp_2f8a36": {
-    "message": "ページは<0>FTP</0>です。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "built_from_source_with_they_65c529": {
-    "message": "<0/>でソースからビルドしても、コマンドは同じです。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_install_2f26ac": {
-    "message": "前へ<0/><1>インストール</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "next_how_colors_work_297050": {
-    "message": "次へ<0/><1>色の仕組み</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "a_login_screen_in_the_ce332d": {
     "message": "最後に選んだ壁紙と色で表示され、Rivet Shellのロック画面を顔にしたログイン画面と、greetdでのセットアップ方法。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5717,6 +6373,10 @@
   },
   "the_retro_style_the_clock_e64f81": {
     "message": "Retroスタイル：同じ壁紙の上で、時計が傾いたステッカーに",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_desktop_brings_rivet_fc1363": {
+    "message": "<0>Rivetsoftデスクトップ</0>にはRivet Greeterと、そのままコピーできるgreetdの設定が含まれます。以下は単体でインストールする手順です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "you_need_greetd_and_a_a3e8f0": {
@@ -5791,12 +6451,12 @@
     "message": "詳しくは<0>GreeterのREADME</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_what_isn_t_built_e7616a": {
-    "message": "前へ<0/><1>まだできていないこと</1>",
+  "previous_signing_in_0a3972": {
+    "message": "前へ <0/> <1>サインイン</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_overview_13ab28": {
-    "message": "次へ<0/><1>概要</1>",
+  "next_settings_9d1438": {
+    "message": "次へ<0/><1>設定</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_draws_an_icon_6321ec": {
@@ -6115,8 +6775,88 @@
     "message": "前へ<0/><1>色の仕組み</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_connect_accounts_83fa61": {
-    "message": "次へ<0/><1>アカウントを接続</1>",
+  "rivet_lockbox_rivetsoft_1683bd": {
+    "message": "Rivet Lockbox | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_s_keyring_which_keeps_d9222c": {
+    "message": "Rivetsoftのキーリング。アプリが保存するパスワードを暗号化してディスクに保管し、ログイン時にロックが解除されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "unlock_it_when_you_log_6561d6": {
+    "message": "ログイン時にロックを解除する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "moving_over_from_another_keyring_148d96": {
+    "message": "ほかのキーリングからの移行",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_passwords_page_43f42f": {
+    "message": "パスワードページ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "locking_d1d607": {
+    "message": "ロック",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_is_rivetsoft_s_f7e3b0": {
+    "message": "Rivet LockboxはRivetsoftのキーリングです。アプリはfreedesktopのSecret Serviceを通して、GNOME KeyringやKWalletと同じようにパスワード、トークン、鍵を保管するので、ブラウザー、エディター、同期クライアント、<0/>はそのまま使えます。各コレクションは、そのパスワードから作る鍵でディスク上に暗号化されます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_is_an_early_23bc0d": {
+    "message": "Rivet Lockboxは初期のアルファ版です。一定時間使わないとロックする機能はまだなく、ほかのデスクトップでは独自のパスワード入力ウィンドウもまだありません。問い合わせはRivet Shellが表示します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_asking_for_the_987542": {
+    "message": "Rivet FTPが保存済みパスワードを使おうとして、Rivet Shellがキーリングのパスワードを尋ねているところ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_desktop_brings_it_5209db": {
+    "message": "<0>Rivetsoftデスクトップ</0>に含まれます。Archでは<1/>で単体インストールできます。その他では、リリースのダウンロードにある<2/>で全ユーザー向けにインストールします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lockbox_can_unlock_with_your_ca224b": {
+    "message": "Lockboxはログインパスワードでロックを解除できます。Rivet MixtapeとDebian・Ubuntuのパッケージでは設定済みです（<0/>で無効化・再有効化できます）。その他では、ログイン画面のPAMファイルに自分で行を追加します。Archのgreetdなら<1/>です：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fedora_keeps_greetd_s_file_619d12": {
+    "message": "Fedoraはgreetdのファイルを<0/>に置くので、先に<1/>へコピーし、コピーに行を追加します：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_opensuse_offers_to_add_cecb31": {
+    "message": "openSUSEでは<0/>が追加を提案します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_changed_login_password_4f0cab": {
+    "message": "ログインパスワードの変更をキーリングにも反映するには、<0/>に<1/>の行が必要です。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "only_one_keyring_can_answer_4b0c97": {
+    "message": "アプリに応えられるキーリングは一度に1つだけです。GNOME KeyringやKWalletがすでにパスワードを持ち、Lockboxが何も持っていない場合、インポートするまでLockboxは相手に応答を任せます：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_use_import_on_settings_41ca62": {
+    "message": "設定のパスワードページのインポートも使えます。元のキーリングは自分のパスワードを尋ねます。KWalletはSecret Serviceオプションが有効な場合のみインポートできます。元のキーリングを停止するかは任されています。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_has_f3bc78": {
+    "message": "Rivet Shellの<0>設定</0>にはパスワードページがあります。アプリが保存した内容の検索、パスワードのコピー（30秒後にクリップボードから消えます）、削除、キーリングのパスワード変更、ロックのタイミングの選択ができます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lockbox_locks_when_the_screen_fa5f1e": {
+    "message": "Lockboxは、画面がロックされるときとコンピューターがサスペンドする前にロックします（それぞれ無効にできます）。ロックされたコレクションの鍵はメモリに残りません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_collections_are_files_in_947707": {
+    "message": "コレクションは<0/>内のファイルです。設計と何から守るかは<1>キーリングの解説</1>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_settings_0e6b97": {
+    "message": "前へ<0/><1>設定</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_portals_758ac1": {
+    "message": "次へ <0/> <1>ポータル</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_picture_viewer_that_steps_75c5c5": {
@@ -6165,10 +6905,6 @@
   },
   "copy_open_with_set_as_356768": {
     "message": "<0>コピー</0>、<1>Open With</1>、<2>Set as Wallpaper</2>（Rivet Shellの実行中）、<3>Move to Trash</3>。元に戻すこともできます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "pictures_935edb": {
-    "message": "画像",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_0c81ab": {
@@ -6367,12 +7103,16 @@
     "message": "以前はRivet Welcomeという名前でした。Rivet Welcomeは自分でRivet Managerに更新され、設定、固定したバージョン、トレイを引き継ぎます。<0/>でも起動します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_s_apps_each_have_7bbd53": {
-    "message": "Rivetsoftアプリごとにカードがあります：インストール済みのもの、出ているもの、そしてInstall、Update、Open、Remove。カードはDesktop、Installed、Get more apps、Coming soonにまとめられ、その下にUtilities（Rivet Icons、Rivet Cursors、Rivet Fetch）があります。DesktopではRivet ShellとSoftcoreが上に並びます。バッジにはリリースに応じてStableかAlphaと出ます。",
+  "rivetsoft_s_apps_each_have_03cd28": {
+    "message": "Rivetsoftの各アプリにはカードがあり、インストール状況、最新版、インストール、更新、開く、削除が表示されます。カードは「インストール済み」「ほかのアプリを入手」「近日公開」に分かれ、その下にユーティリティ（Rivet Icons、Rivet Cursors、Rivet Fetch）があります。各カードのバッジは、リリースに応じて安定版かアルファ版を示します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_puts_the_program_in_c73696": {
-    "message": "<0>Install</0>はプログラムを<1/>に置き、アプリをランチャーに追加します。パスワードは尋ねません。Softcoreのインストールでログイン画面にRivetsoftを追加するときだけは別です。",
+  "rivet_shell_and_softcore_are_13bbe9": {
+    "message": "Rivet ShellとSoftcoreはデスクトップの部品なので、Rivet Managerにはありません。<0>Rivetsoftデスクトップ</0>に含まれ、<1>rivetctl</1>で単体インストールできます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_puts_the_program_in_21a561": {
+    "message": "<0>Install</0>はプログラムを<1/>に置き、アプリをランチャーに追加します。パスワードは尋ねません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "update_all_installs_every_update_9a5252": {
@@ -6559,8 +7299,12 @@
     "message": "別のリポジトリでテストするための設定は<0>Rivet ManagerのREADME</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_connect_accounts_b9431a": {
-    "message": "前へ<0/><1>アカウントを接続</1>",
+  "previous_keyboard_shortcuts_2dfda2": {
+    "message": "前へ<0/><1>キーボードショートカット</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_install_apps_e0c134": {
+    "message": "次へ <0/> <1>アプリのインストール</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_whole_rivetsoft_desktop_on_d11db5": {
@@ -6655,6 +7399,10 @@
     "message": "ベースシステムとカーネルは<0>CachyOS</0>のもので、インストーラーはCachyOSがビルドした<1>Calamares</1>です。Rivet MixtapeはCachyOSをベースにしていますが、CachyOSのリリースではなく、CachyOSチームが作ったり推奨したりしているものでもありません。ISOは<2>archiso</2>でビルドし、<3>Limine</3>で起動します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "previous_install_rivetsoft_97c0f6": {
+    "message": "前へ <0/> <1>Rivetsoftのインストール</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "next_try_it_live_4434b2": {
     "message": "次へ<0/><1>ライブで試す</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -6669,6 +7417,10 @@
   },
   "the_installer_727fa6": {
     "message": "インストーラー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_you_get_8ac7aa": {
+    "message": "得られるもの",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "liked_it_live_open_install_3532ee": {
@@ -6731,8 +7483,8 @@
     "message": "<0>Rivetsoftデスクトップ。</0><1/>パッケージがSoftcore、Rivet Shell、Rivet Greeter、Rivet Lockbox、ライブセッションにあったアプリを入れ、<2/>はRivetsoftのパッケージの署名に使う鍵です。Rivetsoftの<3/>リポジトリがpacmanに追加されるので、Rivetsoftアプリはほかのものと一緒に更新されます（<4>最新の状態に保つ</4>）。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_greeter_as_the_login_08d710": {
-    "message": "<0>ログイン画面はRivet Greeter</0>。greetdを通じて、SoftcoreとRivet Shellにサインインします。",
+  "rivet_greeter_as_the_login_b5539a": {
+    "message": "<0>ログイン画面はRivet Greeter</0>。greetd経由でRivetsoftにサインインします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_lockbox_as_the_keyring_aa6718": {
@@ -6933,6 +7685,10 @@
   },
   "previous_install_it_6c9c89": {
     "message": "前へ<0/><1>インストールする</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_signing_in_df028e": {
+    "message": "次へ <0/> <1>サインイン</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_vaults_properties_links_editing_02eb69": {
@@ -8215,6 +8971,10 @@
     "message": "Rivet Managerと同じエンジンで動きます：同じリリース、チャンネル、固定したバージョン、<0/>へのインストール、そして同じロック。そのため両者の食い違いはなく、同じアプリを同時に扱うこともありません。インストールするものはすべてあなただけのもので、パスワードは不要です。ログイン画面にRivetsoftを追加するときだけは別です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivetctl_also_installs_rivet_shell_ad0c81": {
+    "message": "rivetctlはRivet ShellとSoftcoreも単体でインストールできます（Rivet Managerはできません）。デスクトップ全体は<0>Rivetsoftをインストール</0>してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_manager_installs_it_find_6859c1": {
     "message": "Rivet Managerでインストールできます：Get more appsでrivetctlを探してください。入れた後は<0/>が実行中でも最新に保ちます。または<1>rivetctlのページ</1>からAppImageかアーカイブを入手してください。アーカイブの<2/>が<3/>を<4/>に置きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8323,6 +9083,14 @@
     "message": "<0>リリースが表示されない</0>：rivetctlがGitHubにつながらず、前回確認したときのリリースを表示しています。<1/>でほかの設定を確認できます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "previous_install_apps_cb3355": {
+    "message": "前へ <0/> <1>アプリのインストール</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_on_other_desktops_cf547f": {
+    "message": "次へ <0/> <1>ほかのデスクトップで</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_wayland_desktop_shell_with_d81706": {
     "message": "パネル、ドック、ランチャー、壁紙のあるWaylandデスクトップシェル。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8383,8 +9151,8 @@
     "message": "コンポジタとはlayer-shellプロトコルでやりとりします。対応するのはSoftcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire、COSMICです。GNOMEは含まれません。Softcoreでは、設定の<0/>でシェルを起動し、デフォルトのキーでランチャーなどがすでに開けます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_an_alpha_dfa867": {
-    "message": "Rivet Shellはアルファ版で、リリースはプレリリースです。Rivet Managerか<0/>でインストールするか、<1>リリースのページ</1>からAppImageかアーカイブをダウンロードするか、Archなら<3>Rivetsoftのリポジトリ</3>から<2/>をインストールします。コンポジタと一緒に起動する行は<4>シェルと一緒か、単体か</4>にあります。何もインストールせずにSoftcoreで試すなら、ライブISOの<5>Rivet Mixtapeを起動</5>してください。",
+  "rivet_shell_is_an_alpha_cc0464": {
+    "message": "Rivet Shellはアルファ版で、リリースはプレリリースです。<0>Rivetsoftデスクトップ</0>に含まれます。ほかのデスクトップでは<1/>でインストールするか、<2>リリースページ</2>からAppImageかアーカイブをダウンロードするか、Archでは<4>Rivetsoftのリポジトリ</4>から<3/>を入れます。コンポジターと一緒に起動する行は<5>ほかのデスクトップで</5>にあります。何もインストールせずにSoftcoreで試すには、ライブISOの<6>Rivet Mixtapeを起動</6>してください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_build_it_from_source_a536de": {
@@ -8457,10 +9225,6 @@
   },
   "opens_or_closes_a_plugin_ee4c98": {
     "message": "プラグインのポップアップを開閉します。追加できるのは<0/>、<1/>、",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_597298": {
-    "message": "softcore",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_softcore_item_s_popup_614598": {
@@ -8737,6 +9501,10 @@
   },
   "panels_the_launcher_widgets_the_6a353e": {
     "message": "パネル、ランチャー、ウィジェット、HUD、ほかのアプリ用の色には、まだ専用のページがありません。全体の一覧は<0>ShellのREADME</0>とその<1>変更履歴</1>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_portals_64bf70": {
+    "message": "前へ <0/> <1>ポータル</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_plugins_and_hooks_5a050f": {
@@ -9959,16 +10727,20 @@
     "message": "好きなバーをどうぞ: Rivet Shellは必須ではありません。<0>ほかのWaylandツール</0>に、Softcoreで確かめたバー、ランチャー、ロック画面などのツールと、その結果があります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_softcore_as_5fae35": {
-    "message": "<0>Rivet Manager</0>はSoftcoreをRivetsoftデスクトップの一部としてインストールし、パスワードを一度だけ聞いてRivetsoftをログイン画面に追加します。Softcoreを単体で使うなら、ダウンロードしてください：各リリースにはx86_64用のポータブルビルドがあります。その<1/>はパスワードを聞き、Softcoreをコンピューターの全員向けにインストールして、ログイン画面のセッション一覧に追加します。ログアウトして、そこでSoftcoreを選んでください。今のところリリースはプレリリースです。",
+  "softcore_comes_with_the_rivetsoft_cca079": {
+    "message": "Softcoreは<0>Rivetsoftデスクトップ</0>に含まれます。単体で使うには、Archでは<1/>を入れるか、ダウンロードしてください。各リリースにはx86_64用のポータブルビルドがあります。その<2/>はパスワードを聞き、Softcoreをコンピューターの全員向けにインストールして、ログイン画面のセッション一覧に追加します。ログアウトして、そこでSoftcoreを選んでください。今のところリリースはプレリリースです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetctl_can_install_softcore_too_aa4a90": {
+    "message": "<0>rivetctl</0>でもSoftcoreをインストールできます。その場合、ログイン画面にはRivetsoftとして表示されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "takes_it_all_away_again_7278ba": {
     "message": "で、すべて元に戻します。ポータブルビルドには、glibc 2.39以降（Ubuntu 24.04、Fedora 40、Debian 13以降）と、Waylandデスクトップにふつうあるライブラリが必要です：libseat、libinput、libgbm、EGL、libxkbcommon、PipeWire。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_runs_on_freebsd_15_a7907e": {
-    "message": "SoftcoreはFreeBSD 15（x86_64）でアルファ版として動き、実際の画面ではまだ試していません。各リリースにFreeBSD版があり、その<0/>はLinuxと同じく全員向けにインストールします。Rivet Managerとrivetctlもあなただけにインストールしますが、ログイン画面には追加しません。それには<1/>か<2/>が必要です。",
+  "softcore_runs_on_freebsd_15_9f1856": {
+    "message": "SoftcoreはFreeBSD 15（x86_64）でもアルファ版として動きますが、実機のディスプレイではまだ試していません。各リリースにはFreeBSDビルドがあり、その<0/>はLinuxと同じく全ユーザー向けにインストールします。rivetctlでも自分だけにインストールできますが、ログイン画面には追加しません。追加するには<1/>か<2/>が必要です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_libraries_the_gpu_drivers_136b70": {
@@ -10031,8 +10803,8 @@
     "message": "/usr/share/wayland-sessions/softcore.desktop",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_that_entry_starts_your_98504d": {
-    "message": "その項目が起動するもの：<0/>にある自分のSoftcore（Rivet Managerのもの）、なければこれ",
+  "what_that_entry_starts_your_2c76d2": {
+    "message": "この項目が起動するもの：<0/>にある自分のSoftcore（rivetctlが入れたもの）、なければこれ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "usr_local_bin_softcore_session_e18cb3": {
@@ -10051,8 +10823,8 @@
     "message": "ポータルのファイル",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_and_rivetctl_list_cb87c8": {
-    "message": "Rivet Managerとrivetctlは、代わりにRivetsoftを一覧に追加します。そのエントリー<0/>は<1/>を起動し、同じSoftcoreを実行します。",
+  "rivetctl_lists_rivetsoft_instead_its_8f8582": {
+    "message": "rivetctlは代わりにRivetsoftを一覧に追加します。その項目<0/>は<1/>を起動し、同じSoftcoreを実行します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "without_writes_the_session_target_2ed878": {
@@ -10181,10 +10953,6 @@
   },
   "previous_clipboard_history_f76fdb": {
     "message": "前へ<0/><1>クリップボード履歴</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "next_settings_9d1438": {
-    "message": "次へ<0/><1>設定</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_and_chords_rivetsoft_968db6": {
@@ -10713,10 +11481,6 @@
   },
   "input_methods_fcitx5_ibus_can_1a3305": {
     "message": "<0>入力メソッド</0>（fcitx5、ibus）は、打ったものを受け取ってテキストを返せます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_settings_0e6b97": {
-    "message": "前へ<0/><1>設定</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_windows_and_workspaces_a3d63c": {
@@ -11315,152 +12079,8 @@
     "message": "<0>壁紙の設定</0>：アプリを許可した後、Rivet Shellを通して。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_interface_is_named_in_4f3a25": {
-    "message": "どのインターフェースも<0/>で名指ししているので、たまたまインストールされているバックエンドに回ることはありません。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "interface_7b4db7": {
-    "message": "インターフェース",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "answered_by_c518fc": {
-    "message": "答えるもの",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "why_21e2ca": {
-    "message": "理由",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "screencast_3ea5c8": {
-    "message": "ScreenCast",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "only_the_compositor_sees_the_de1a98": {
-    "message": "画面を見られるのはコンポジタだけ。独自の選択画面。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "screenshot_and_pickcolor_81eabd": {
-    "message": "Screenshot（とPickColor）",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "its_own_chooser_drawn_over_d53f8a": {
-    "message": "すべての上に描く独自の選択画面。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "apps_go_dark_or_light_f5ba33": {
-    "message": "アプリはダークかライトになり、デスクトップのアクセントカラー、フォント、カーソル、時計の形式を使います。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "inhibit_28b9e1": {
-    "message": "Inhibit",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "idle_is_softcore_s_to_225908": {
-    "message": "アイドルを止めるのはSoftcore、サスペンドはlogindの担当。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "globalshortcuts_577f0a": {
-    "message": "GlobalShortcuts",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "keys_are_softcore_s_before_4c8010": {
-    "message": "キーはどのウィンドウより先にSoftcoreのもの。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "wallpaper_466891": {
-    "message": "Wallpaper",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_through_rivet_shell_91c174": {
-    "message": "Softcore（Rivet Shell経由）",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_wallpaper_is_rivet_shell_9adf18": {
-    "message": "壁紙はRivet Shellのもの。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "filechooser_58297d": {
-    "message": "FileChooser",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_files_is_the_open_0720f5": {
-    "message": "Rivet Filesが「開く」と「保存」のウィンドウです。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "appchooser_66c1bd": {
-    "message": "AppChooser",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_s_list_of_7bdf63": {
-    "message": "ファイルを開けるアプリを並べた、Rivet Shellの一覧です。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "notification_c18f8f": {
-    "message": "Notification",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "shown_as_rivet_shell_s_6a4699": {
-    "message": "Rivet Shell自身の通知として表示されます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "access_account_email_print_dynamiclauncher_dd2c12": {
-    "message": "Access, Account, Email, Print, DynamicLauncher",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_s_own_windows_e8270f": {
-    "message": "Rivet Shell自身のウィンドウです。Accessは「このアプリに…を許可しますか？」という確認で、ほかのポータルはこれを通して尋ねます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "secret_f4e7a8": {
-    "message": "Secret",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_lockbox_else_gnome_keyring_e30cee": {
-    "message": "Rivet Lockbox、なければGNOME Keyring、なければoo7",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_lockbox_is_rivetsoft_s_2bb2f7": {
-    "message": "Rivet LockboxはRivetsoft独自のキーリングで、初期のアルファ版です。インストールされていない環境では、GNOME Keyringかoo7が応答します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "background_64dd60": {
-    "message": "Background",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "none_71f8e7": {
-    "message": "none",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "running_apps_in_the_background_9cd81c": {
-    "message": "ウィンドウなしでバックグラウンド実行するアプリはまだ追跡していない。尋ねてきたサンドボックスのアプリにはnoと答える。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "lockdown_8ba043": {
-    "message": "Lockdown",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "no_locked_down_settings_everything_e85917": {
-    "message": "ロックされた設定はなく、すべて許可。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "remotedesktop_clipboard_inputcapture_8b6450": {
-    "message": "RemoteDesktop, Clipboard, InputCapture",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "remote_control_and_sharing_input_de4a3f": {
-    "message": "リモート操作と入力の共有はまだない。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "usb_68bcb2": {
-    "message": "Usb",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "not_built_587212": {
-    "message": "まだない。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "to_change_one_copy_to_0b0a7a": {
-    "message": "変えるには、<0/>を<1/>にコピーして行を編集します。xdg-desktop-portalは自分のものを先に読みます。",
+  "portals_lists_every_interface_the_278710": {
+    "message": "<0>ポータル</0>には、各インターフェース、応えるプログラム、変更方法が載っています。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "area_2745de": {
@@ -11483,10 +12103,6 @@
     "message": "layer-shell、session lock、ext-workspace、idle notifyとidle inhibit、サーフェスの背後のぼかし（ext-background-effect）",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "clipboard_5efe0c": {
-    "message": "クリップボード",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "the_clipboard_primary_selection_data_dd7a7a": {
     "message": "クリップボード、プライマリセレクション、data-control、ドラッグ＆ドロップ",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -11497,10 +12113,6 @@
   },
   "ext_image_copy_capture_of_347320": {
     "message": "ディスプレイとウィンドウのext-image-copy-capture",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "input_b568d4": {
-    "message": "入力",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "virtual_keyboards_and_pointers_pointer_41adeb": {
@@ -11683,10 +12295,6 @@
     "message": "次へ<0/><1>Softcoreとのやりとり</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_rivetsoft_97f20b": {
-    "message": "設定 | Rivetsoft",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "softcore_s_settings_file_the_8bd6b6": {
     "message": "Softcoreの設定ファイル、設定コマンド、ディスプレイ、枠線、動き、影とぼかし。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -11765,14 +12373,6 @@
   },
   "says_what_each_one_is_d85064": {
     "message": "で、それぞれが何かを表示します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "group_171a06": {
-    "message": "グループ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "look_b8db51": {
-    "message": "見た目",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "pointer_bc5de0": {
@@ -12037,6 +12637,10 @@
   },
   "previous_other_wayland_tools_e0e535": {
     "message": "前へ <0/> <1>ほかのWaylandツール</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_how_colors_work_297050": {
+    "message": "次へ<0/><1>色の仕組み</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "other_wayland_tools_rivetsoft_ef35a7": {
