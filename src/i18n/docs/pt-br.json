@@ -95,6 +95,10 @@
     "message": "Em outros desktops",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_shell_on_other_compositors_40bf26": {
+    "message": "Rivet Shell em outros compositores",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "connect_accounts_1ba363": {
     "message": "Conectar contas",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -927,8 +931,8 @@
     "message": "Microsoft: <0>registrando um app no Microsoft Entra</0>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_on_other_desktops_3fd333": {
-    "message": "Anterior <0/> <1>Em outros desktops</1>",
+  "previous_rivet_shell_on_other_a9a360": {
+    "message": "Anterior <0/> <1>Rivet Shell em outros compositores</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_overview_13ab28": {
@@ -5463,8 +5467,8 @@
     "message": "Uma alfa, e uma barra só",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_an_alpha_13bf3c": {
-    "message": "O Rivet Shell é um alfa. Roda no Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire e COSMIC. O GNOME não tem suporte a layer-shell, de que ele precisa. Feche antes o Waybar, o Noctalia ou qualquer outra barra, ou as duas ficam na tela.",
+  "rivet_shell_is_an_alpha_de657c": {
+    "message": "O Rivet Shell é um alfa. Roda no Softcore, niri, Hyprland, Sway, mango, river-classic, labwc e Wayfire. O COSMIC também deve funcionar, mas ainda não foi verificado. O GNOME não tem suporte a layer-shell, de que ele precisa. Feche antes o Waybar, o Noctalia ou qualquer outra barra, ou as duas ficam na tela.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_it_with_or_from_f498a2": {
@@ -5517,6 +5521,358 @@
   },
   "rivet_lockbox_never_takes_over_20896c": {
     "message": "O Rivet Lockbox nunca assume o lugar de um chaveiro que guarda suas senhas, até você importá-las. Veja <0>Vindo de outro chaveiro</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_rivet_shell_on_other_a880ad": {
+    "message": "Próximo <0/> <1>Rivet Shell em outros compositores</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_on_other_compositors_2ebdf2": {
+    "message": "Rivet Shell em outros compositores | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_rivet_shell_on_another_573565": {
+    "message": "Instale o Rivet Shell em outro compositor, com o que desligar, teclas para atalhos e portais.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_been_checked_e60158": {
+    "message": "O que foi verificado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_all_compositors_c4c986": {
+    "message": "Instalação (todos os compositores)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_to_turn_off_all_a2ff29": {
+    "message": "O que desligar (todos os compositores)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "commands_to_bind_c66306": {
+    "message": "Comandos para atalhos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portals_screen_sharing_and_file_3c4376": {
+    "message": "Portais (compartilhamento de tela e seletores de arquivos)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mango_934aae": {
+    "message": "mango",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "labwc_d8e041": {
+    "message": "labwc",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_08fbe5": {
+    "message": "river",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_classic_af3e1e": {
+    "message": "river-classic",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_0_4_and_later_c16e33": {
+    "message": "river 0.4 e posteriores",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wayfire_acc5c0": {
+    "message": "Wayfire",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cosmic_1e0b33": {
+    "message": "COSMIC",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_rivet_shell_in_d04817": {
+    "message": "Verificado com o Rivet Shell {0}, numa execução de teste de cada compositor, em janeiro de 2027.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_compositor_ran_headless_niri_fb7c24": {
+    "message": "Cada compositor rodou sem tela (niri e Hyprland aninhados em um compositor sem tela), com uma pasta pessoal vazia, o próprio bus de sessão e sem bus de sistema.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_was_started_by_606db5": {
+    "message": "O shell foi iniciado pela linha mostrada, e os atalhos foram pressionados com um teclado virtual.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "verified_by_picture_start_launcher_0d589f": {
+    "message": "Verificado por imagem: início, lançador, configurações rápidas, notificações, calendário, menu de energia, visão geral, HUD, área de transferência (tanto por <0/> quanto por tecla, exceto o calendário: só <1/>), bloqueio e capturas com <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_checked_yet_a_real_8224c3": {
+    "message": "Ainda não verificado: um login real por um gerenciador de login, desbloqueio com senha, suspensão, sair, reiniciar, desligar, volume, brilho, mídia, Wi-Fi e Bluetooth, um compartilhamento de tela ou diálogo de arquivos reais e a instalação dos pacotes das distribuições.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetctl_installs_shell_into_with_94b0b9": {
+    "message": "<0>rivetctl</0> (instala o Shell {0} em <1/>, com os arquivos de portal em <2/>). Baixe o AppImage do rivetctl pela <3>página de releases</3> e depois:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_isn_t_on_your_f92214": {
+    "message": "Se <0/> não estiver no <1/> da sua sessão, use o caminho completo (<2/>) nas linhas abaixo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "arch_and_cachyos_9a0797": {
+    "message": "Arch e CachyOS:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "debian_13_ubuntu_and_opensuse_312269": {
+    "message": "<0>Debian 13, Ubuntu e openSUSE Tumbleweed:</0> adicione o repositório como em <1>docs/obs.md</1> e depois <2/> ou <3/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "optional_colors_from_your_wallpaper_9b043e": {
+    "message": "Opcional: <0/> (cores do papel de parede), <1/>, <2/> e <3/> (capturas de tela).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_does_09c057": {
+    "message": "O shell faz",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "so_stop_7e1e72": {
+    "message": "Então pare",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_don_t_584d2d": {
+    "message": "Se não",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "panel_and_dock_a29c7e": {
+    "message": "Painel e dock",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "waybar_swaybar_noctalia_wf_panel_5a6cb6": {
+    "message": "Waybar, swaybar, Noctalia, wf-panel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_draw_4bb30d": {
+    "message": "Os dois desenham",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mako_dunst_swaync_0ca255": {
+    "message": "mako, dunst, swaync",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_leaves_notifications_to_864889": {
+    "message": "O shell deixa as notificações com eles",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "swaybg_hyprpaper_wf_background_c621a4": {
+    "message": "swaybg, hyprpaper, wf-background",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_try_to_draw_the_7c158f": {
+    "message": "Os dois tentam desenhar o papel de parede",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dim_after_4_minutes_lock_5346a7": {
+    "message": "Escurecer após 4 minutos, bloquear após 5, desligar telas após 10",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hypridle_swayidle_910520": {
+    "message": "hypridle, swayidle",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_act_settings_warns_about_032ad2": {
+    "message": "Os dois agem. As Configurações avisam. Ou desligue o controle de ociosidade do shell nas Configurações",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_screen_6e2b66": {
+    "message": "Tela de bloqueio",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_to_stop_but_remove_7dc9f7": {
+    "message": "nada a parar, mas remova atalhos que abrem swaylock ou hyprlock",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "password_prompts_polkit_11b353": {
+    "message": "Pedidos de senha (polkit)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_0feca7": {
+    "message": "nada",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_stays_out_if_c78800": {
+    "message": "O shell fica de fora se outro agente estiver rodando",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_full_list_is_on_d8df63": {
+    "message": ". A lista completa está na <0>página do Rivet Shell</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "volume_and_brightness_keys_if_67f5e1": {
+    "message": "Teclas de volume e brilho, se quiser passá-las pelo shell (ainda não verificado): <0/>, <1/>, <2/>, <3/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "there_is_no_bind_or_ca53dd": {
+    "message": "<0>Não</0> existe <1/>. Associe <2/>, ou <4/> do <3>Rivet Snip</3>. (O <5/> foi verificado nos sete.)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_keys_below_are_a_191fba": {
+    "message": "As teclas abaixo são uma sugestão: Super+Espaço lançador, Super+A configurações rápidas, Super+N notificações, Super+Tab visão geral, Super+Esc energia, Super+V área de transferência, Super+Alt+L bloqueio, Super+H HUD.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_installs_a_portal_6889f2": {
+    "message": "O Rivet Shell instala um backend de portal, mas as configurações de portal do seu compositor não o citam, então nada muda até você configurar. Padrões como vêm no Arch:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "default_file_picker_screen_sharing_d01533": {
+    "message": "Seletor de arquivos / compartilhamento de tela padrão",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sway_mango_793656": {
+    "message": "Sway, mango",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_desktop_portal_gtk_wlr_d0c6af": {
+    "message": "xdg-desktop-portal, -gtk, -wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_wlr_2e0f58": {
+    "message": "gtk / wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_gnome_b50dad": {
+    "message": "-gtk, -gnome",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gnome_gnome_618d0d": {
+    "message": "gnome / gnome",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_hyprland_6976c1": {
+    "message": "-gtk, -hyprland",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_hyprland_873f0a": {
+    "message": "gtk / hyprland",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "labwc_wayfire_6ff111": {
+    "message": "labwc, Wayfire",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_wlr_a3860d": {
+    "message": "-gtk, -wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shipped_file_says_so_a70624": {
+    "message": "o arquivo incluído diz <0/>, então um backend do GNOME ou KDE pode ser usado se estiver instalado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "no_shipped_file_set_and_a52ac8": {
+    "message": "não vem arquivo: defina <0/> e adicione um",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "optional_rivet_files_as_the_b73eff": {
+    "message": "Opcional: o Rivet Files como seletor de arquivos e a janela “Abrir com” do Rivet Shell. Copie o arquivo do seu compositor de <0/> para <1/> (mesmo nome; o seu substitui o arquivo inteiro) e adicione:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_river_the_whole_file_0a6d17": {
+    "message": "Para o river, o arquivo inteiro, <0/>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "needs_rivet_files_its_package_65a0b4": {
+    "message": "precisa do Rivet Files: o pacote dele faz o registro; depois de instalar com o rivetctl, ative nas Preferências do Rivet Files, na página do seletor de arquivos. Verificado: <0/> escolhe esses backends no Sway e no river. Ainda não verificado: abrir um diálogo ou compartilhar a tela por eles.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_niri_26_04_31a24b": {
+    "message": "Verificado com o niri 26.04.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_niri_s_default_config_bc5ae5": {
+    "message": ". Na configuração padrão do niri, <0>troque</0> <1/> pela primeira linha e <2>substitua</2> os atalhos próprios Mod+H, Mod+V, Mod+Escape e Super+Alt+L: o niri rejeita uma tecla associada duas vezes. Adicione os atalhos dentro do <3/> existente.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sets_up_the_environment_for_c16f7f": {
+    "message": "prepara o ambiente para os portais. Com ele, <0/> pode substituir a linha de início (ainda não verificado). Funciona: espaços de trabalho, título da janela, pontos do dock. Limites: sem zoom. O Night Light ainda não foi verificado no niri. Mudar os padrões tira do niri o focus-column-left em Mod+H (as setas continuam fazendo), alternar flutuante (Mod+V) e inibir atalhos (Mod+Escape): reassocie os que você usa.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_hyprland_f84acc": {
+    "message": "Verificado com o Hyprland {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_0_57_reads_not_b1d550": {
+    "message": ". <0>O Hyprland 0.57 lê <1/>, não <2/>.</0> Só com <3/>, ele grava um <4/> padrão novo, e o shell não inicia. No arquivo padrão, remova o atalho de flutuar <5/> ou reassocie-o.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_portals_and_systemd_services_6d43c7": {
+    "message": "Para os portais e serviços do systemd, inicie o Hyprland pelo uwsm ou adicione <0/> antes da linha do shell. Hyprland mais antigo, com <1/> (ainda não verificado): <2/> e <3/>. Funciona: espaços de trabalho, título da janela, pontos do dock. Limites: o zoom ainda não funciona no Hyprland.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_sway_1_12_bd8fdd": {
+    "message": "Verificado com o Sway 1.12.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_the_default_config_delete_465fa0": {
+    "message": ". Na configuração padrão, apague o bloco <0/>. Estes atalhos substituem os do Sway em Super+Espaço (foco lado a lado/flutuante), Super+A (focar o pai), Super+V (dividir) e Super+H (foco à esquerda): reassocie os que você usa.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keep_the_line_on_arch_b34cbe": {
+    "message": "Mantenha a linha <0/>: no Arch ela passa o ambiente da sessão ao systemd e ao D-Bus, de que os portais precisam. Funciona: espaços de trabalho, título da janela, pontos do dock. Limites: sem zoom.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_mango_6c5191": {
+    "message": "Verificado com o mango {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_line_is_with_51261d": {
+    "message": ". A linha de início é <0/> com sublinhado; <1/> é rejeitada como palavra desconhecida. Remova os atalhos padrão <2/> (visão geral) e <3/> (trocar layout).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "works_mango_s_tags_as_17a7b4": {
+    "message": "Funciona: as tags do mango como botões de espaço de trabalho, título da janela, pontos do dock. Limites: sem zoom.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_labwc_576222": {
+    "message": "Verificado com o labwc {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "yours_replaces_the_system_one_e67b6b": {
+    "message": "(o seu substitui o do sistema, então deixe de fora as linhas de waybar, mako, swaybg e swayidle):",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "inside_keep_super_a_replaces_16ec80": {
+    "message": ", dentro de <0/> (mantenha <1/>; Super+A substitui maximizar):",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "works_window_title_dock_dots_09e0b4": {
+    "message": "Funciona: título da janela, pontos do dock. Limites: sem botões de espaço de trabalho; o shell não desliga as telas quando ocioso; sem zoom; Sair encerra a sessão pelo loginctl.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_river_classic_b22314": {
+    "message": "Verificado com o river-classic {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "executable_add_to_your_existing_ee0f8b": {
+    "message": "(executável). Adicione ao seu arquivo atual; estes substituem Super+Espaço (flutuar), Super+H (proporção principal) e Super+Alt+L (mover à direita) do exemplo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_for_portals_limits_as_587210": {
+    "message": "(<0/> é para os portais.) Limites: como no labwc.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tested_with_no_window_manager_718736": {
+    "message": "O {0} foi testado sem gerenciador de janelas: o shell inicia e <0/> dá certo, mas a tela fica preta. É preciso um gerenciador de janelas do river com suporte a layer-shell, e nenhum foi verificado ainda.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_wayfire_d0f458": {
+    "message": "Verificado com o Wayfire {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "edits_to_the_sample_config_0c4b1b": {
+    "message": ", alterações na configuração de exemplo:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keep_and_in_with_a_4c0c2e": {
+    "message": "Mantenha <0/>, <1/>, <2/>, <3/> e <4/> em <5/>. Com uma lista de plugins reduzida (sem <6/>), Bloquear não fazia nada. Funciona: título da janela, pontos do dock. Limites: como no labwc.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cosmic_has_layer_shell_so_c7b511": {
+    "message": "O COSMIC tem layer-shell, então o Rivet Shell deve rodar nele, mas isso ainda não foi verificado.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_on_other_desktops_3fd333": {
+    "message": "Anterior <0/> <1>Em outros desktops</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_connect_accounts_83fa61": {
@@ -9151,8 +9507,8 @@
     "message": "Ele conversa com o compositor pelo protocolo layer-shell. Isso inclui Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire e COSMIC. O GNOME não. No Softcore, <0/> nas configurações dele inicia o shell, e as teclas padrão já abrem o lançador e o resto.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_an_alpha_cc0464": {
-    "message": "O Rivet Shell é um alfa: suas releases são pré-lançamentos. O <0>desktop Rivetsoft</0> o traz. Em outro desktop, instale com <1/>, baixe o AppImage ou o arquivo pela <2>página de releases</2>, ou no Arch instale <3/> do <4>repositório da Rivetsoft</4>. <5>Em outros desktops</5> tem a linha que o inicia com seu compositor. Para experimentar no Softcore sem instalar nada, <6>inicie o Rivet Mixtape</6>, a ISO ao vivo.",
+  "rivet_shell_is_an_alpha_d6bc25": {
+    "message": "O Rivet Shell é um alfa: suas releases são pré-lançamentos. O <0>desktop Rivetsoft</0> o traz. Em outro desktop, instale com <1/>, baixe o AppImage ou o arquivo pela <2>página de releases</2>, ou no Arch instale <3/> do <4>repositório da Rivetsoft</4>. <5>Em outros desktops</5> tem a linha que o inicia com seu compositor, e <6>Rivet Shell em outros compositores</6> tem o resto da configuração. Para experimentar no Softcore sem instalar nada, <7>inicie o Rivet Mixtape</7>, a ISO ao vivo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_build_it_from_source_a536de": {

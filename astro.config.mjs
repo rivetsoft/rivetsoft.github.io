@@ -177,6 +177,7 @@ export default defineConfig({
             { label: "Install apps", link: "/docs/apps/install/" },
             { label: "rivetctl", link: "/docs/rivetctl/" },
             { label: "On other desktops", link: "/docs/elsewhere/" },
+            { label: "Rivet Shell on other compositors", link: "/docs/elsewhere/compositors/" },
             { label: "Connect accounts", link: "/docs/accounts/" },
           ],
         },

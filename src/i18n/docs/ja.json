@@ -95,6 +95,10 @@
     "message": "ほかのデスクトップで",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_shell_on_other_compositors_40bf26": {
+    "message": "ほかのコンポジターでのRivet Shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "connect_accounts_1ba363": {
     "message": "アカウントを接続",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -927,8 +931,8 @@
     "message": "Microsoft：<0>Microsoft Entraでのアプリ登録</0>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_on_other_desktops_3fd333": {
-    "message": "前へ <0/> <1>ほかのデスクトップで</1>",
+  "previous_rivet_shell_on_other_a9a360": {
+    "message": "前へ <0/> <1>ほかのコンポジターでのRivet Shell</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_overview_13ab28": {
@@ -5463,8 +5467,8 @@
     "message": "アルファ版で、バーは1つだけ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_an_alpha_13bf3c": {
-    "message": "Rivet Shellはアルファ版です。Softcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire、COSMICで動きます。GNOMEは必要なlayer-shellに対応していません。先にWaybar、Noctaliaなどのほかのバーを終了しないと、両方が画面に残ります。",
+  "rivet_shell_is_an_alpha_de657c": {
+    "message": "Rivet Shellはアルファ版です。Softcore、niri、Hyprland、Sway、mango、river-classic、labwc、Wayfireで動きます。COSMICでも動くはずですが、まだ確認していません。GNOMEは必要なlayer-shellに対応していません。先にWaybar、Noctaliaなどのほかのバーを終了しないと、両方が画面に残ります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_it_with_or_from_f498a2": {
@@ -5517,6 +5521,358 @@
   },
   "rivet_lockbox_never_takes_over_20896c": {
     "message": "Rivet Lockboxは、パスワードをインポートするまで、あなたのパスワードを保持するキーリングに取って代わることはありません。<0>ほかのキーリングからの移行</0>を参照してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_rivet_shell_on_other_a880ad": {
+    "message": "次へ <0/> <1>ほかのコンポジターでのRivet Shell</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_on_other_compositors_2ebdf2": {
+    "message": "ほかのコンポジターでのRivet Shell | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_rivet_shell_on_another_573565": {
+    "message": "ほかのコンポジターにRivet Shellをインストールする方法：無効にするもの、キー割り当て、ポータル。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_been_checked_e60158": {
+    "message": "確認済みの内容",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_all_compositors_c4c986": {
+    "message": "インストール（全コンポジター共通）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_to_turn_off_all_a2ff29": {
+    "message": "無効にするもの（全コンポジター共通）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "commands_to_bind_c66306": {
+    "message": "キーに割り当てるコマンド",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portals_screen_sharing_and_file_3c4376": {
+    "message": "ポータル（画面共有とファイル選択）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mango_934aae": {
+    "message": "mango",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "labwc_d8e041": {
+    "message": "labwc",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_08fbe5": {
+    "message": "river",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_classic_af3e1e": {
+    "message": "river-classic",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_0_4_and_later_c16e33": {
+    "message": "river 0.4以降",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wayfire_acc5c0": {
+    "message": "Wayfire",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cosmic_1e0b33": {
+    "message": "COSMIC",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_rivet_shell_in_d04817": {
+    "message": "2027年1月に、各コンポジターのテスト実行でRivet Shell {0}を確認しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_compositor_ran_headless_niri_fb7c24": {
+    "message": "各コンポジターはヘッドレスで実行し（niriとHyprlandはヘッドレスのコンポジター内にネスト）、空のホームフォルダーと専用のセッションバスを使い、システムバスはありません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_was_started_by_606db5": {
+    "message": "シェルは示した起動行で起動し、キー割り当ては仮想キーボードで押しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "verified_by_picture_start_launcher_0d589f": {
+    "message": "画像で確認：起動、ランチャー、クイック設定、通知、カレンダー、電源メニュー、概要表示、HUD、クリップボード（<0/>とキーの両方。カレンダーのみ<1/>）、ロック、<2/>のスクリーンショット。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_checked_yet_a_real_8224c3": {
+    "message": "未確認：ディスプレイマネージャーからの実際のログイン、パスワードでのロック解除、サスペンド、ログアウト、再起動、シャットダウン、音量、明るさ、メディア、Wi-FiとBluetooth、実際の画面共有やファイルダイアログ、ディストリビューションパッケージのインストール。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetctl_installs_shell_into_with_94b0b9": {
+    "message": "<0>rivetctl</0>（Shell {0}を<1/>に、ポータルファイルを<2/>にインストールします）。<3>リリースページ</3>からrivetctlのAppImageをダウンロードして、次を実行します：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_isn_t_on_your_f92214": {
+    "message": "<0/>がセッションの<1/>にない場合は、以下の行でフルパス（<2/>）を使ってください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "arch_and_cachyos_9a0797": {
+    "message": "ArchとCachyOS：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "debian_13_ubuntu_and_opensuse_312269": {
+    "message": "<0>Debian 13、Ubuntu、openSUSE Tumbleweed：</0><1>docs/obs.md</1>の手順でリポジトリを追加し、<2/>または<3/>を実行します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "optional_colors_from_your_wallpaper_9b043e": {
+    "message": "任意：<0/>（壁紙から色を作成）、<1/>、<2/>と<3/>（スクリーンショット）。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_does_09c057": {
+    "message": "シェルが行うこと",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "so_stop_7e1e72": {
+    "message": "停止するもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_don_t_584d2d": {
+    "message": "停止しない場合",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "panel_and_dock_a29c7e": {
+    "message": "パネルとドック",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "waybar_swaybar_noctalia_wf_panel_5a6cb6": {
+    "message": "Waybar, swaybar, Noctalia, wf-panel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_draw_4bb30d": {
+    "message": "両方が描画されます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mako_dunst_swaync_0ca255": {
+    "message": "mako, dunst, swaync",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_leaves_notifications_to_864889": {
+    "message": "通知はそれらに任されます",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "swaybg_hyprpaper_wf_background_c621a4": {
+    "message": "swaybg, hyprpaper, wf-background",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_try_to_draw_the_7c158f": {
+    "message": "両方が壁紙を描こうとします",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dim_after_4_minutes_lock_5346a7": {
+    "message": "4分後に減光、5分後にロック、10分後に画面オフ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hypridle_swayidle_910520": {
+    "message": "hypridle, swayidle",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_act_settings_warns_about_032ad2": {
+    "message": "両方が動作します。設定に警告が出ます。または設定でシェルのアイドル処理を無効にします",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_screen_6e2b66": {
+    "message": "ロック画面",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_to_stop_but_remove_7dc9f7": {
+    "message": "停止するものはありませんが、swaylockやhyprlockを起動するキーは削除してください",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "password_prompts_polkit_11b353": {
+    "message": "パスワードの確認（polkit）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_0feca7": {
+    "message": "なし",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_stays_out_if_c78800": {
+    "message": "別のエージェントが動いていれば、シェルは関与しません",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_full_list_is_on_d8df63": {
+    "message": "。一覧は<0>Rivet Shellのページ</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "volume_and_brightness_keys_if_67f5e1": {
+    "message": "音量と明るさのキーをシェル経由にする場合（未確認）：<0/>、<1/>、<2/>、<3/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "there_is_no_bind_or_ca53dd": {
+    "message": "<1/>は<0>ありません</0>。<2/>か、<3>Rivet Snip</3>の<4/>を割り当ててください。（<5/>は7つすべてで確認しました。）",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_keys_below_are_a_191fba": {
+    "message": "以下のキーは一例です：Super+Space ランチャー、Super+A クイック設定、Super+N 通知、Super+Tab 概要表示、Super+Esc 電源、Super+V クリップボード、Super+Alt+L ロック、Super+H HUD。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_installs_a_portal_6889f2": {
+    "message": "Rivet Shellはポータルのバックエンドをインストールしますが、コンポジターのポータル設定には書かれていないため、設定するまで何も変わりません。Archの出荷時の既定値：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "default_file_picker_screen_sharing_d01533": {
+    "message": "既定のファイル選択／画面共有",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sway_mango_793656": {
+    "message": "Sway, mango",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_desktop_portal_gtk_wlr_d0c6af": {
+    "message": "xdg-desktop-portal, -gtk, -wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_wlr_2e0f58": {
+    "message": "gtk / wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_gnome_b50dad": {
+    "message": "-gtk, -gnome",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gnome_gnome_618d0d": {
+    "message": "gnome / gnome",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_hyprland_6976c1": {
+    "message": "-gtk, -hyprland",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_hyprland_873f0a": {
+    "message": "gtk / hyprland",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "labwc_wayfire_6ff111": {
+    "message": "labwc, Wayfire",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_wlr_a3860d": {
+    "message": "-gtk, -wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shipped_file_says_so_a70624": {
+    "message": "付属ファイルは<0/>となっているため、GNOMEやKDEのバックエンドがあれば選ばれることがあります",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "no_shipped_file_set_and_a52ac8": {
+    "message": "付属ファイルなし：<0/>を設定して追加します",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "optional_rivet_files_as_the_b73eff": {
+    "message": "任意：ファイル選択にRivet Filesを、また Rivet Shellの「このアプリで開く」ウィンドウを使えます。コンポジターのファイルを<0/>から<1/>にコピーし（同じ名前。自分のファイルが全体を置き換えます）、次を追加します：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_river_the_whole_file_0a6d17": {
+    "message": "river用のファイル全体、<0/>：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "needs_rivet_files_its_package_65a0b4": {
+    "message": "にはRivet Filesが必要です。パッケージが登録します。rivetctlで入れた場合は、Rivet Filesの環境設定のファイル選択ページで有効にしてください。確認済み：Swayとriverで<0/>がこれらのバックエンドを選びます。未確認：それを通したダイアログ表示や画面共有。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_niri_26_04_31a24b": {
+    "message": "niri 26.04で確認しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_niri_s_default_config_bc5ae5": {
+    "message": "。niriの既定の設定では、<1/>を1行目に<0>置き換え</0>、元のMod+H、Mod+V、Mod+Escape、Super+Alt+Lの割り当てを<2>差し替えて</2>ください。niriは同じキーの二重割り当てを拒否します。割り当ては既存の<3/>の中に追加します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sets_up_the_environment_for_c16f7f": {
+    "message": "はポータル用の環境を整えます。これを使う場合、<0/>で起動行を置き換えられます（未確認）。動作するもの：ワークスペース、ウィンドウタイトル、ドックの点。制限：ズームなし。Night Lightはniriでは未確認です。既定から変えると、niriのMod+Hのfocus-column-left（矢印キーでは引き続き可能）、フローティング切り替え（Mod+V）、ショートカット抑止（Mod+Escape）がなくなります。使うものは割り当て直してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_hyprland_f84acc": {
+    "message": "Hyprland {0}で確認しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_0_57_reads_not_b1d550": {
+    "message": "。<0>Hyprland 0.57が読むのは<2/>ではなく<1/>です。</0><3/>しかない場合は、新しい既定の<4/>が書き出され、シェルは起動しません。既定のファイルでは、フローティングの割り当て<5/>を削除するか割り当て直してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_portals_and_systemd_services_6d43c7": {
+    "message": "ポータルとsystemdサービスのためには、uwsm経由でHyprlandを起動するか、シェルの行の前に<0/>を追加します。古いHyprlandで<1/>を使う場合（未確認）：<2/>と<3/>。動作するもの：ワークスペース、ウィンドウタイトル、ドックの点。制限：Hyprlandではまだズームが動きません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_sway_1_12_bd8fdd": {
+    "message": "Sway 1.12で確認しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_the_default_config_delete_465fa0": {
+    "message": "。既定の設定では<0/>ブロックを削除します。これらの割り当ては、Sway自体のSuper+Space（タイル/フローティングのフォーカス）、Super+A（親にフォーカス）、Super+V（分割）、Super+H（左にフォーカス）を置き換えます。使うものは割り当て直してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keep_the_line_on_arch_b34cbe": {
+    "message": "<0/>の行は残してください。Archではセッションの環境をsystemdとD-Busに渡し、ポータルに必要です。動作するもの：ワークスペース、ウィンドウタイトル、ドックの点。制限：ズームなし。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_mango_6c5191": {
+    "message": "mango {0}で確認しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_line_is_with_51261d": {
+    "message": "。起動行はアンダースコアを使う<0/>です。<1/>は不明なキーワードとして拒否されます。既定の<2/>（概要表示）と<3/>（レイアウト切り替え）の割り当ては削除してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "works_mango_s_tags_as_17a7b4": {
+    "message": "動作するもの：ワークスペースボタンとしてのmangoのタグ、ウィンドウタイトル、ドックの点。制限：ズームなし。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_labwc_576222": {
+    "message": "labwc {0}で確認しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "yours_replaces_the_system_one_e67b6b": {
+    "message": "（自分のファイルがシステムのものを置き換えるため、waybar、mako、swaybg、swayidleの行は入れないでください）：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "inside_keep_super_a_replaces_16ec80": {
+    "message": "の<0/>の中（<1/>は残します。Super+Aは最大化を置き換えます）：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "works_window_title_dock_dots_09e0b4": {
+    "message": "動作するもの：ウィンドウタイトル、ドックの点。制限：ワークスペースボタンなし。アイドル時にシェルは画面を消しません。ズームなし。ログアウトはloginctlでログインセッションを終了します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_river_classic_b22314": {
+    "message": "river-classic {0}で確認しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "executable_add_to_your_existing_ee0f8b": {
+    "message": "（実行可能）。既存のファイルに追加します。サンプルのSuper+Space（フローティング）、Super+H（メイン比率）、Super+Alt+L（右へ移動）を置き換えます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_for_portals_limits_as_587210": {
+    "message": "（<0/>はポータル用です。）制限：labwcと同じ。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tested_with_no_window_manager_718736": {
+    "message": "{0}をウィンドウマネージャーなしで試しました。シェルは起動し<0/>も成功しますが、画面は黒いままです。layer-shellに対応するriver用ウィンドウマネージャーが必要ですが、まだどれも確認していません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_wayfire_d0f458": {
+    "message": "Wayfire {0}で確認しました。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "edits_to_the_sample_config_0c4b1b": {
+    "message": "（サンプル設定への変更）：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keep_and_in_with_a_4c0c2e": {
+    "message": "<5/>には<0/>、<1/>、<2/>、<3/>、<4/>を残してください。プラグイン一覧を削った場合（<6/>なし）、ロックは何もしませんでした。動作するもの：ウィンドウタイトル、ドックの点。制限：labwcと同じ。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cosmic_has_layer_shell_so_c7b511": {
+    "message": "COSMICにはlayer-shellがあるのでRivet Shellは動くはずですが、まだ確認していません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_on_other_desktops_3fd333": {
+    "message": "前へ <0/> <1>ほかのデスクトップで</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_connect_accounts_83fa61": {
@@ -9151,8 +9507,8 @@
     "message": "コンポジタとはlayer-shellプロトコルでやりとりします。対応するのはSoftcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire、COSMICです。GNOMEは含まれません。Softcoreでは、設定の<0/>でシェルを起動し、デフォルトのキーでランチャーなどがすでに開けます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_an_alpha_cc0464": {
-    "message": "Rivet Shellはアルファ版で、リリースはプレリリースです。<0>Rivetsoftデスクトップ</0>に含まれます。ほかのデスクトップでは<1/>でインストールするか、<2>リリースページ</2>からAppImageかアーカイブをダウンロードするか、Archでは<4>Rivetsoftのリポジトリ</4>から<3/>を入れます。コンポジターと一緒に起動する行は<5>ほかのデスクトップで</5>にあります。何もインストールせずにSoftcoreで試すには、ライブISOの<6>Rivet Mixtapeを起動</6>してください。",
+  "rivet_shell_is_an_alpha_d6bc25": {
+    "message": "Rivet Shellはアルファ版で、リリースはプレリリースです。<0>Rivetsoftデスクトップ</0>に含まれます。ほかのデスクトップでは<1/>でインストールするか、<2>リリースページ</2>からAppImageかアーカイブをダウンロードするか、Archでは<4>Rivetsoftのリポジトリ</4>から<3/>を入れます。コンポジターと一緒に起動する行は<5>ほかのデスクトップで</5>に、残りの設定は<6>ほかのコンポジターでのRivet Shell</6>にあります。何もインストールせずにSoftcoreで試すには、ライブISOの<7>Rivet Mixtapeを起動</7>してください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_build_it_from_source_a536de": {
