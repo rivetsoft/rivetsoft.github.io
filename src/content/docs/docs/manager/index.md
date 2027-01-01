@@ -13,7 +13,7 @@ It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Ma
 
 Rivetsoft's apps each have a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Each card's badge says Stable or Alpha, from the release.
 
-Rivet Shell and Softcore are pieces of the desktop, so they aren't in Rivet Manager. They come with the [Rivetsoft desktop](/docs/desktop/install/), and [rivetctl](/docs/rivetctl/) installs them on their own.
+Rivet Shell and Softcore are pieces of the desktop, so Rivet Manager doesn't offer new installs of them. They come with the [Rivetsoft desktop](/docs/desktop/install/), and [rivetctl](/docs/rivetctl/) installs them on their own. A Softcore or Rivet Shell that Rivet Manager installed before stays under Desktop, where it keeps updating and can be removed.
 
 - **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password.
 - **Update All** installs every update in turn.
