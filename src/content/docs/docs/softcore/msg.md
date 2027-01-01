@@ -54,7 +54,7 @@ gst-launch-1.0 pipewiresrc path=NODE stream-properties="props,media.type=Video" 
 
 Programs that capture the screen directly (`grim`, and screenshots from a shell) work too, through ext-image-copy-capture.
 
-For apps to reach the portal, `softcore.portal`, `softcore-portals.conf` and `softcore-session.target` need installing: xdg-desktop-portal waits for the graphical session, which that target brings up. [Softcore](/docs/softcore/#as-a-session) says where. On displays of its own, Softcore runs `softcore portal` itself. In a window, `--portal` does.
+For apps to reach the portal, `softcore.portal`, `softcore-portals.conf` and `softcore-session.target` need installing: xdg-desktop-portal waits for the graphical session, which that target brings up. [Softcore](/docs/softcore/#as-a-session) says where. Rivet Shell and Rivet Files bring their own portal files. On displays of its own, Softcore runs `softcore portal` itself. In a window, `--portal` does.
 
 Frames are copied through memory. That works everywhere, and costs more than it should on a 4K display.
 
@@ -84,15 +84,15 @@ Every interface is named in `softcore-portals.conf`, so none falls to whatever b
 | --- | --- | --- |
 | ScreenCast | Softcore | Only the compositor sees the screen; its own picker. |
 | Screenshot (and PickColor) | Softcore | Its own chooser, drawn over everything. |
-| Settings | Softcore, then GTK | Dark or light, the accent and the contrast are Rivet's; GTK's come after for fonts and GNOME's own keys. |
+| Settings | Softcore | Apps go dark or light and take the desktop's accent, font, cursor and clock. |
 | Inhibit | Softcore | Idle is Softcore's to hold off; suspending is logind's. |
 | GlobalShortcuts | Softcore | Keys are Softcore's before any window's. |
 | Wallpaper | Softcore, through Rivet Shell | The wallpaper is Rivet Shell's. |
-| FileChooser | Rivet Files, then GTK | Files is the Open and Save window when installed. |
-| AppChooser | GTK | Rivetsoft has no "Open with" window of its own yet. |
-| Notification | GTK | It passes notifications on to the desktop's notification service, which is Rivet Shell's. |
-| Access, Account, Email, Print, DynamicLauncher | GTK | Dialogs Rivetsoft has no window of its own for. Access is the "Allow this app to…?" question the other portals ask. |
-| Secret | GNOME Keyring, else oo7 | The keyring the system has; Rivetsoft's apps keep their secrets in the same one. |
+| FileChooser | Rivet Files | Rivet Files is the Open and Save window. |
+| AppChooser | Rivet Shell | Rivet Shell's list of the apps that can open the file. |
+| Notification | Rivet Shell | Shown as Rivet Shell's own notifications. |
+| Access, Account, Email, Print, DynamicLauncher | Rivet Shell | Rivet Shell's own windows. Access is the "Allow this app to…?" question the other portals ask through. |
+| Secret | Rivet Lockbox, else GNOME Keyring, else oo7 | Rivet Lockbox is Rivetsoft's own keyring, in early alpha. GNOME Keyring or oo7 answers where it isn't installed. |
 | Background | none | Running apps in the background without a window isn't tracked yet; sandboxed apps asking are told no. |
 | Lockdown | none | No locked-down settings; everything is allowed. |
 | RemoteDesktop, Clipboard, InputCapture | none | Remote control and sharing input aren't built. |

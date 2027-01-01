@@ -5335,8 +5335,8 @@
     "message": "On Arch, pacman can also install them from Rivetsoft’s signed repository: the Arch tab under <0>Get started</0>.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "softcore_and_rivet_greeter_install_b1e848": {
-    "message": "Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see <0>Softcore</0> and <1>Rivet Greeter</1>. Rivet Manager installs Softcore too; Rivet Greeter comes from its archive, or on Arch from the <2/> package.",
+  "softcore_and_rivet_greeter_install_eb517f": {
+    "message": "Softcore and Rivet Greeter install for everyone on the computer from their archive, since the login screen starts them: see <0>Softcore</0> and <1>Rivet Greeter</1>. Rivet Manager installs Softcore too, and adds Rivetsoft to the login screen; Rivet Greeter comes from its archive, or on Arch from the <2/> package.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "to_set_up_a_whole_1e04a6": {
@@ -5359,8 +5359,8 @@
     "message": "Download <0/> from <1>{1} {0}</1> on the releases page.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
-  "in_rivet_manager_install_the_39cced": {
-    "message": "In Rivet Manager, install the apps. They land in <0/> and in your launcher. It does not ask for a password, except for Softcore’s place on the login screen.",
+  "in_rivet_manager_install_the_baabeb": {
+    "message": "In Rivet Manager, install the apps. They land in <0/> and in your launcher. It does not ask for a password, except to add Rivetsoft to the login screen when you install Softcore.",
     "description": "Shown on /docs/getting-started/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "trust_the_signing_key_a3ecd8": {
@@ -5679,6 +5679,10 @@
     "message": "A login screen in the wallpaper and colors you chose last, with Rivet Shell's lock screen as its face, and how to set it up with greetd.",
     "description": "Shown on /docs/greeter/."
   },
+  "from_rivet_shell_s_settings_c08c13": {
+    "message": "From Rivet Shell’s Settings",
+    "description": "Shown on /docs/greeter/."
+  },
   "your_wallpaper_without_rivet_shell_67e53b": {
     "message": "Your wallpaper without Rivet Shell",
     "description": "Shown on /docs/greeter/."
@@ -5715,8 +5719,8 @@
     "message": "<0>Works without Rivet Shell.</0> Rivet Shell leaves your wallpaper and look for the greeter whenever they change. On any other desktop, <1/> does the same.",
     "description": "Shown on /docs/greeter/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "signs_in_through_greetd_which_fffec6": {
-    "message": "<0>Signs in through greetd</0>, which starts the desktop you picked, else the one you used last, else the first Wayland session installed.",
+  "signs_in_through_greetd_which_9ecdad": {
+    "message": "<0>Signs in through greetd</0>, which starts the desktop you picked, else the one you used last, else the Rivetsoft desktop, else Softcore, else the first Wayland session installed. If you signed in to Softcore before Rivetsoft was installed, it offers Rivetsoft once. Pick Softcore after that and it stays picked.",
     "description": "Shown on /docs/greeter/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_wrong_password_the_field_e9f712": {
@@ -5741,6 +5745,18 @@
   },
   "with_sway_put_in_a_0a9194": {
     "message": "With Sway, put <0/> in a file and use <1/>. Then change your wallpaper (or run <2/>) so yours is there, and restart greetd.",
+    "description": "Shown on /docs/greeter/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "with_rivet_greeter_installed_rivet_94763e": {
+    "message": "With Rivet Greeter installed, Rivet Shell’s Settings has a Login Screen page. There you can set Rivet Greeter up, have greetd show it, keep it in your wallpaper and colors, choose the desktop it offers you, sign in automatically and choose who it lists.",
+    "description": "Shown on /docs/greeter/."
+  },
+  "changes_to_greetd_s_settings_1fca6d": {
+    "message": "Changes to greetd’s settings go through <0/> as root, so you’re asked for your password. You can run the same commands yourself:",
+    "description": "Shown on /docs/greeter/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_desktop_given_to_is_365d60": {
+    "message": "The desktop given to <0/> is the <1/> line of a session file in <2/>, as written there. Before writing, the new file is checked the way greetd reads it, and the previous one is kept as <3/> (<4/> where greetd reads that file). None of this changes which login manager the computer starts.",
     "description": "Shown on /docs/greeter/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "takes_your_desktop_s_colors_db6f70": {
@@ -6367,8 +6383,8 @@
     "message": "Rivetsoft’s apps each have a card: what’s installed, what’s out, and Install, Update, Open or Remove. The cards are grouped into Desktop, Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Desktop keeps Rivet Shell and Softcore together at the top. Its badge says Stable or Alpha, from the release.",
     "description": "Shown on /docs/manager/."
   },
-  "install_puts_the_program_in_8015c7": {
-    "message": "<0>Install</0> puts the program in <1/> and the app in your launcher. It doesn’t ask for a password, except when it adds Softcore to the login screen.",
+  "install_puts_the_program_in_c73696": {
+    "message": "<0>Install</0> puts the program in <1/> and the app in your launcher. It doesn’t ask for a password, except when installing Softcore adds Rivetsoft to the login screen.",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "update_all_installs_every_update_9a5252": {
@@ -6595,6 +6611,10 @@
     "message": "<0>Rivet Greeter</0>, the login screen.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "rivet_lockbox_the_keyring_that_9e9ef0": {
+    "message": "<0>Rivet Lockbox</0>, the keyring that keeps the passwords apps save. It’s an early alpha. The live session signs you in without a password, so Rivet Lockbox asks you for a password the first time an app needs it.",
+    "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "rivet_files_rivet_edit_rivet_2a2fea": {
     "message": "<0>Rivet Files, Rivet Edit, Rivet Terminal, Rivet Notes, Rivet FTP, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Color, Rivet Long Shot, Rivet Reader, Rivet Cinema and Rivet Fetch</0>, with rivetctl and the <1/> command. They’re the apps that open your files, too.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
@@ -6719,12 +6739,16 @@
     "message": "<0>CachyOS, as CachyOS installs it.</0> Its repositories, mirrors and keys, its kernel, and its name: the system calls itself CachyOS, not Rivet Mixtape.",
     "description": "Shown on /docs/mixtape/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_rivetsoft_desktop_the_package_7e2836": {
-    "message": "<0>The Rivetsoft desktop.</0> The <1/> package, which brings Softcore, Rivet Shell, Rivet Greeter and every app that was on the live session, and <2/>, the key Rivetsoft’s packages are signed with. Rivetsoft’s <3/> repository is added to pacman, so Rivetsoft’s apps update with everything else (<4>Keeping it up to date</4>).",
+  "the_rivetsoft_desktop_the_package_34113f": {
+    "message": "<0>The Rivetsoft desktop.</0> The <1/> package, which brings Softcore, Rivet Shell, Rivet Greeter, Rivet Lockbox and the apps that were on the live session, and <2/>, the key Rivetsoft’s packages are signed with. Rivetsoft’s <3/> repository is added to pacman, so Rivetsoft’s apps update with everything else (<4>Keeping it up to date</4>).",
     "description": "Shown on /docs/mixtape/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_greeter_as_the_login_08d710": {
     "message": "<0>Rivet Greeter as the login screen</0>, through greetd, signing you in to Softcore and Rivet Shell.",
+    "description": "Shown on /docs/mixtape/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_lockbox_as_the_keyring_aa6718": {
+    "message": "<0>Rivet Lockbox as the keyring</0>, an early alpha. Your login password unlocks it.",
     "description": "Shown on /docs/mixtape/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_live_session_s_look_ec4413": {
@@ -8199,8 +8223,8 @@
     "message": "rivetctl&#x27;s list of Rivetsoft&#x27;s apps in Rivet Terminal, with two updates",
     "description": "Shown on /docs/rivetctl/."
   },
-  "it_runs_on_the_same_a15c2b": {
-    "message": "It runs on the same engine as Rivet Manager: the same releases, channels, kept versions and installs in <0/>, and the same lock, so the two never disagree and never work on one app at the same time. Everything it installs is for you alone, with no password, except Softcore’s place on the login screen.",
+  "it_runs_on_the_same_58bb65": {
+    "message": "It runs on the same engine as Rivet Manager: the same releases, channels, kept versions and installs in <0/>, and the same lock, so the two never disagree and never work on one app at the same time. Everything it installs is for you alone, with no password, except to add Rivetsoft to the login screen.",
     "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_manager_installs_it_find_6859c1": {
@@ -9947,8 +9971,8 @@
     "message": "Bring your own bar: Rivet Shell is optional, and <0>other Wayland tools</0> lists the bars, launchers, lockers and other tools checked on Softcore, and how they did.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_manager_installs_softcore_and_ac4379": {
-    "message": "<0>Rivet Manager</0> installs Softcore and adds it to the login screen, asking for your password once. Or download it: each release has a portable build for x86_64. Its <1/> asks for your password, installs Softcore for everyone on the computer, and adds it to the login screen’s list of sessions. Log out and choose Softcore there. Releases are pre-releases for now.",
+  "rivet_manager_installs_softcore_as_5fae35": {
+    "message": "<0>Rivet Manager</0> installs Softcore as part of the Rivetsoft desktop and adds Rivetsoft to the login screen, asking for your password once. To run Softcore on its own, download it instead: each release has a portable build for x86_64. Its <1/> asks for your password, installs Softcore for everyone on the computer, and adds it to the login screen’s list of sessions. Log out and choose Softcore there. Releases are pre-releases for now.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "takes_it_all_away_again_7278ba": {
@@ -9975,8 +9999,8 @@
     "message": "Build it from <0>rivetsoft/apps</0>, where it is <1/>. It needs Rust 1.88 or newer, clang (libclang, for the PipeWire bindings) and the usual compositor libraries with their headers: libseat, libinput, libudev, libgbm, libdrm, libxkbcommon, EGL, Wayland, PipeWire and libdisplay-info.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "builds_it_too_installs_it_f14b1c": {
-    "message": "builds it too, installs it for you in <0/>, and adds it to the login screen. Softcore uses Rivetsoft’s shared crates (<1/>, <2/>, <3/>) from the same checkout.",
+  "builds_it_too_installs_it_cc65af": {
+    "message": "builds it too, installs it for you in <0/>, and adds Rivetsoft to the login screen. Softcore uses Rivetsoft’s shared crates (<1/>, <2/>, <3/>) from the same checkout.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "with_no_gpu_in_a_24198d": {
@@ -9987,8 +10011,8 @@
     "message": "and <0/> choose the backend by hand. <1/> also runs Softcore’s portal service (screen sharing, screenshots, dark or light, and <2>more</2>), which is always on when Softcore has displays of its own.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "softcore_prints_and_in_its_93c540": {
-    "message": "Softcore prints <0/> and <1/> in its first lines, and sets both for everything it starts. It puts itself on the <2/> of what it starts, so <3/> is found wherever Softcore was started from. It also sets <4/> and <5/> to <6/>, <7/>, <8/> when X11 programs can open (printed in its first lines too), and <9/> while Rivet Shell keeps a <10>color scheme for Qt apps</10>.",
+  "softcore_prints_and_in_its_506b17": {
+    "message": "Softcore prints <0/> and <1/> in its first lines, and sets both for everything it starts. It puts itself on the <2/> of what it starts, so <3/> is found wherever Softcore was started from. It also sets <4/> and <5/> to <6/>, <7/>, <8/> when X11 programs can open (printed in its first lines too), and <9/> while Rivet Shell keeps a <10>color scheme for Qt apps</10>. In the Rivetsoft session, <11/> is <12/> and <13/> is <14/>.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "in_a_window_mod_is_8cdf15": {
@@ -9999,8 +10023,8 @@
     "message": "To try a new build inside a running Softcore, start it from a terminal there and press <0/> on its window. The inner one then gets every key, the outer one’s bindings included, and its border turns the opposite color. The same keys give them back. <1/> in the inner one’s settings (<2/>) makes it answer to the keys it will have on displays of its own.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "puts_these_files_in_place_cbca17": {
-    "message": "puts these files in place, through <0/>. They make Softcore a session a login manager can start, and let apps reach its screen sharing.",
+  "puts_these_files_in_place_cab5ef": {
+    "message": "puts these files in place, through <0/>. They let a login manager start Softcore on its own, and let apps reach its screen sharing.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_program_b21468": {
@@ -10038,6 +10062,10 @@
   "the_portal_s_files_0be302": {
     "message": "The portal’s files",
     "description": "Shown on /docs/softcore/."
+  },
+  "rivet_manager_and_rivetctl_list_cb87c8": {
+    "message": "Rivet Manager and rivetctl list Rivetsoft instead. Their entry, <0/>, starts <1/>, which runs the same Softcore.",
+    "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "without_writes_the_session_target_2ed878": {
     "message": "without <0/> writes the session target and the portal’s files under your home instead (<1/>, <2/>). That’s enough for the file picker and screen sharing when you start Softcore from a TTY yourself, but a login manager won’t list it. <3/>, with <4/> or without, takes away what the matching install wrote, and <5/> writes the same files under that folder, for a package.",
@@ -11263,8 +11291,8 @@
     "message": "Programs that capture the screen directly (<0/>, and screenshots from a shell) work too, through ext-image-copy-capture.",
     "description": "Shown on /docs/softcore/msg/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "for_apps_to_reach_the_395c01": {
-    "message": "For apps to reach the portal, <0/>, <1/> and <2/> need installing: xdg-desktop-portal waits for the graphical session, which that target brings up. <3>Softcore</3> says where. On displays of its own, Softcore runs <4/> itself. In a window, <5/> does.",
+  "for_apps_to_reach_the_c44c4f": {
+    "message": "For apps to reach the portal, <0/>, <1/> and <2/> need installing: xdg-desktop-portal waits for the graphical session, which that target brings up. <3>Softcore</3> says where. Rivet Shell and Rivet Files bring their own portal files. On displays of its own, Softcore runs <4/> itself. In a window, <5/> does.",
     "description": "Shown on /docs/softcore/msg/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "frames_are_copied_through_memory_daacde": {
@@ -11331,12 +11359,8 @@
     "message": "Its own chooser, drawn over everything.",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "softcore_then_gtk_f91f3d": {
-    "message": "Softcore, then GTK",
-    "description": "Shown on /docs/softcore/msg/."
-  },
-  "dark_or_light_the_accent_ff2a80": {
-    "message": "Dark or light, the accent and the contrast are Rivet’s; GTK’s come after for fonts and GNOME’s own keys.",
+  "apps_go_dark_or_light_f5ba33": {
+    "message": "Apps go dark or light and take the desktop’s accent, font, cursor and clock.",
     "description": "Shown on /docs/softcore/msg/."
   },
   "inhibit_28b9e1": {
@@ -11371,52 +11395,44 @@
     "message": "FileChooser",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "rivet_files_then_gtk_e03e1c": {
-    "message": "Rivet Files, then GTK",
-    "description": "Shown on /docs/softcore/msg/."
-  },
-  "files_is_the_open_and_b87e8a": {
-    "message": "Files is the Open and Save window when installed.",
+  "rivet_files_is_the_open_0720f5": {
+    "message": "Rivet Files is the Open and Save window.",
     "description": "Shown on /docs/softcore/msg/."
   },
   "appchooser_66c1bd": {
     "message": "AppChooser",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "gtk_86aa80": {
-    "message": "GTK",
-    "description": "Shown on /docs/softcore/msg/."
-  },
-  "rivetsoft_has_no_open_with_6d69f3": {
-    "message": "Rivetsoft has no “Open with” window of its own yet.",
+  "rivet_shell_s_list_of_7bdf63": {
+    "message": "Rivet Shell’s list of the apps that can open the file.",
     "description": "Shown on /docs/softcore/msg/."
   },
   "notification_c18f8f": {
     "message": "Notification",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "it_passes_notifications_on_to_90686e": {
-    "message": "It passes notifications on to the desktop’s notification service, which is Rivet Shell’s.",
+  "shown_as_rivet_shell_s_6a4699": {
+    "message": "Shown as Rivet Shell’s own notifications.",
     "description": "Shown on /docs/softcore/msg/."
   },
   "access_account_email_print_dynamiclauncher_dd2c12": {
     "message": "Access, Account, Email, Print, DynamicLauncher",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "dialogs_rivetsoft_has_no_window_aede5d": {
-    "message": "Dialogs Rivetsoft has no window of its own for. Access is the “Allow this app to…?” question the other portals ask.",
+  "rivet_shell_s_own_windows_e8270f": {
+    "message": "Rivet Shell’s own windows. Access is the “Allow this app to…?” question the other portals ask through.",
     "description": "Shown on /docs/softcore/msg/."
   },
   "secret_f4e7a8": {
     "message": "Secret",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "gnome_keyring_else_oo7_a6507d": {
-    "message": "GNOME Keyring, else oo7",
+  "rivet_lockbox_else_gnome_keyring_e30cee": {
+    "message": "Rivet Lockbox, else GNOME Keyring, else oo7",
     "description": "Shown on /docs/softcore/msg/."
   },
-  "the_keyring_the_system_has_de287d": {
-    "message": "The keyring the system has; Rivetsoft’s apps keep their secrets in the same one.",
+  "rivet_lockbox_is_rivetsoft_s_2bb2f7": {
+    "message": "Rivet Lockbox is Rivetsoft’s own keyring, in early alpha. GNOME Keyring or oo7 answers where it isn’t installed.",
     "description": "Shown on /docs/softcore/msg/."
   },
   "background_64dd60": {

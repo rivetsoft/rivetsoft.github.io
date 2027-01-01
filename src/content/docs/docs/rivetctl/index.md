@@ -7,7 +7,7 @@ description: rivetctl installs, updates, removes and builds Rivetsoft's apps fro
 
 ![rivetctl's list of Rivetsoft's apps in Rivet Terminal, with two updates](../../../../assets/screenshots/rivetctl-wide.png)
 
-It runs on the same engine as Rivet Manager: the same releases, channels, kept versions and installs in `~/.local/bin`, and the same lock, so the two never disagree and never work on one app at the same time. Everything it installs is for you alone, with no password, except Softcore's place on the login screen.
+It runs on the same engine as Rivet Manager: the same releases, channels, kept versions and installs in `~/.local/bin`, and the same lock, so the two never disagree and never work on one app at the same time. Everything it installs is for you alone, with no password, except to add Rivetsoft to the login screen.
 
 ## Get it
 
