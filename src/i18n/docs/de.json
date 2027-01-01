@@ -1967,8 +1967,8 @@
     "message": "Committe nur die Dateien deiner Änderung.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "ci_builds_tests_and_lints_819dda": {
-    "message": "Die CI baut, testet und lintet den ganzen Workspace mit <0/>, committe also <1/> bei jeder Änderung an Abhängigkeiten. Ein neues Crate gehört auch in die Flatpak-Liste von Rivet Files: führe <2/> aus und committe die Änderungen.",
+  "ci_builds_tests_and_lints_517e0e": {
+    "message": "Die CI baut, testet und lintet den ganzen Workspace mit <0/>, committe also <1/> bei jeder Änderung an Abhängigkeiten.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ci_also_builds_every_app_86688d": {
@@ -2193,10 +2193,6 @@
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>Die oberste README</0>: ein Eintrag unter Not released yet mit ihrem Screenshot.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "flatpak_crate_list_if_the_097ed2": {
-    "message": "<0>Flatpak-Crate-Liste</0>: Hat die App neue Crates in <1/> gebracht, führe <2/> aus und committe das Ergebnis. Die CI prüft es.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "docs_a_line_in_for_db09c6": {
@@ -4243,16 +4239,16 @@
     "message": "nein: ebenso",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_linux_and_are_built_f93bc4": {
-    "message": "Unter Linux werden <0/> und <1/> hier gebaut; <2/> baut das Dockerfile eines Servers mit podman oder docker; <3/> führt <4/> aus (braucht makepkg); <5/> entsteht mit einem Release, aus einem Tag (<6/>); <7/> gehört Rivet Files und wird von der CI gebaut. Ein Release-Ziel gilt auch für eine Plattform (<8/>, Linux, wenn nichts gesagt ist) und erreicht nur Apps, die dort veröffentlicht sind.",
+  "on_linux_and_are_built_667afc": {
+    "message": "Unter Linux werden <0/> und <1/> hier gebaut; <2/> baut das Dockerfile eines Servers mit podman oder docker; <3/> führt <4/> aus (braucht makepkg); <5/> entsteht mit einem Release, aus einem Tag (<6/>). Ein Release-Ziel gilt auch für eine Plattform (<7/>, Linux, wenn nichts gesagt ist) und erreicht nur Apps, die dort veröffentlicht sind.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_workspace_cfd2d8": {
     "message": "Der Workspace:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_targets_are_this_repository_0d57ca": {
-    "message": "Die Ziele sind die <0>internen Release-Ziele</0> dieses Repositorys: was nach dem GitHub-Release einer App passiert, und nur hier. Unsere sind der Neubau der Website, Katalog und Kanäle von Rivet Manager, das Arch-Repository samt Signatur, AUR-Rezept und Flatpak von Rivet Files und die nächtlichen Edge-Builds. Sie laufen wie immer (<1/> und die GitHub-Workflows, die ein veröffentlichtes Release startet); <2/> benennt sie, damit <3/> und <4/> sagen können, was passieren wird. Eine zurückgehaltene App bekommt keines, und eine zurückgehaltene im Edge-Kanal nur die Edge-Builds.",
+  "the_targets_are_this_repository_5d5f28": {
+    "message": "Die Ziele sind die <0>internen Release-Ziele</0> dieses Repositorys: was nach dem GitHub-Release einer App passiert, und nur hier. Unsere sind der Neubau der Website, Katalog und Kanäle von Rivet Manager, das Arch-Repository samt Signatur, das AUR-Rezept von Rivet Files und die nächtlichen Edge-Builds. Sie laufen wie immer (<1/> und die GitHub-Workflows, die ein veröffentlichtes Release startet); <2/> benennt sie, damit <3/> und <4/> sagen können, was passieren wird. Eine zurückgehaltene App bekommt keines, und eine zurückgehaltene im Edge-Kanal nur die Edge-Builds.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "these_are_later_pull_requests_214260": {
@@ -4631,8 +4627,8 @@
     "message": "Rivet Files kann über xdg-desktop-portal das Fenster sein, das andere Apps zum Öffnen und Speichern zeigen. Schalte es unter Einstellungen, System, File picker ein oder im Terminal:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_picker_you_had_stays_958e44": {
-    "message": "Der bisherige Dialog bleibt als Ausweichlösung. Im Flatpak ist das nicht verfügbar.",
+  "the_picker_you_had_stays_4eaa64": {
+    "message": "Der bisherige Dialog bleibt als Ausweichlösung.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_custom_action_is_one_d4dd4e": {
@@ -4903,16 +4899,8 @@
     "message": "Vor {0} hieß das Programm <0/>, und seine Einstellungen lagen in <1/>. Rivet Files kopiert sie beim ersten Start nach <2/>. Über die alte Version ausgeführt, hinterlässt <3/> <4/> als Verknüpfung auf <5/>, und Rivet Manager und rivetctl entfernen sie, wenn sie Rivet Files aktualisieren.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_bundle_is_attached_to_b19a31": {
-    "message": "Ein <0/>-Bundle wird an ein GitHub-Release angehängt, sobald die CI es gebaut hat. Auf Flathub ist es noch nicht. Manifest und Schritte stehen in <1>packaging/README.md</1>. Die App-ID ist <2/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "bundles_up_to_used_to_0f9e79": {
-    "message": "Bundles bis {0} nutzten <0/>. Um zur neuen ID zu wechseln, installiere das neue Bundle und entferne die alte App. Deine Einstellungen, Lesezeichen und der Papierkorb bleiben, wo sie sind, weil Rivet sie in deinem Home-Ordner hält und nicht im eigenen Ordner des Flatpaks.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "inside_the_sandbox_home_other_db4f98": {
-    "message": "In der Sandbox sind Home, andere Laufwerke, Papierkorb und die Designdateien in <0/> die echten. <1/> und <2/> des Hosts liegen unter Host system files (<3/>). Open With, Run, Open in Terminal und Connect to Server sind ausgeblendet, weil die Sandbox die Programme des Computers nicht starten kann. Eine Datei zu öffnen geht weiterhin über das Desktop-Portal. Der Dateidialog ist nicht verfügbar.",
+  "rivet_files_is_in_rivetsoft_c9f7c0": {
+    "message": "Rivet Files ist <0/> in Rivetsofts <1>Fedora-Paketen</1>, gebaut auf Fedora COPR.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivetsoft_b09de7": {

@@ -1967,8 +1967,8 @@
     "message": "只提交你这次改动涉及的文件。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "ci_builds_tests_and_lints_819dda": {
-    "message": "CI 用 <0/> 对整个工作空间进行构建、测试和 lint，所以任何依赖变动都要一并提交 <1/>。新增的 crate 还要加进 Rivet Files 的 Flatpak 列表：运行 <2/> 并提交它改动的内容。",
+  "ci_builds_tests_and_lints_517e0e": {
+    "message": "CI 用 <0/> 对整个工作空间进行构建、测试和 lint，所以任何依赖变动都要一并提交 <1/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ci_also_builds_every_app_86688d": {
@@ -2193,10 +2193,6 @@
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>顶层 README</0>：在 Not released yet 下加一个条目，附上截图。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "flatpak_crate_list_if_the_097ed2": {
-    "message": "<0>Flatpak crate 列表</0>：如果这个应用往 <1/> 里带进了新的 crate，运行 <2/> 并提交结果。CI 会检查。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "docs_a_line_in_for_db09c6": {
@@ -4243,16 +4239,16 @@
     "message": "否：同上",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_linux_and_are_built_f93bc4": {
-    "message": "在 Linux 上，<0/> 和 <1/> 在本机构建；<2/> 用 podman 或 docker 构建服务器的 Dockerfile；<3/> 运行 <4/>（需要 makepkg）；<5/> 随发布从标签生成（<6/>）；<7/> 属于 Rivet Files，由 CI 构建。发布目标也只针对一个平台（<8/>，没写就是 Linux），只作用于在该平台发布的应用。",
+  "on_linux_and_are_built_667afc": {
+    "message": "在 Linux 上，<0/> 和 <1/> 在本机构建；<2/> 用 podman 或 docker 构建服务器的 Dockerfile；<3/> 运行 <4/>（需要 makepkg）；<5/> 随发布从标签生成（<6/>）。发布目标也只针对一个平台（<7/>，没写就是 Linux），只作用于在该平台发布的应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_workspace_cfd2d8": {
     "message": "工作空间：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_targets_are_this_repository_0d57ca": {
-    "message": "这些目标是本仓库的<0>内部发布目标</0>：应用的 GitHub Release 之后要做的事，而且只在这里做。我们的目标包括重建网站、Rivet Manager 的目录和通道、Arch 软件仓库及其签名、Rivet Files 的 AUR 配方和 Flatpak，以及每晚的 Edge 构建。它们照旧运行（<1/>，以及正式发布后触发的 GitHub 工作流）；<2/> 给它们起了名字，这样 <3/> 和 <4/> 就能说明会发生什么。暂不发布的应用一个目标都没有，暂不发布但在 Edge 通道上的应用只有 Edge 构建。",
+  "the_targets_are_this_repository_5d5f28": {
+    "message": "这些目标是本仓库的<0>内部发布目标</0>：应用的 GitHub Release 之后要做的事，而且只在这里做。我们的目标包括重建网站、Rivet Manager 的目录和通道、Arch 软件仓库及其签名、Rivet Files 的 AUR 配方，以及每晚的 Edge 构建。它们照旧运行（<1/>，以及正式发布后触发的 GitHub 工作流）；<2/> 给它们起了名字，这样 <3/> 和 <4/> 就能说明会发生什么。暂不发布的应用一个目标都没有，暂不发布但在 Edge 通道上的应用只有 Edge 构建。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "these_are_later_pull_requests_214260": {
@@ -4631,8 +4627,8 @@
     "message": "Rivet Files 可以通过 xdg-desktop-portal 成为其他应用打开和保存时显示的窗口。在偏好设置的 System, File picker 里开启，或者在终端里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_picker_you_had_stays_958e44": {
-    "message": "你原来的选择器会留作后备。Flatpak 版里没有这个功能。",
+  "the_picker_you_had_stays_4eaa64": {
+    "message": "你原来的选择器会留作后备。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_custom_action_is_one_d4dd4e": {
@@ -4903,16 +4899,8 @@
     "message": "在 {0} 之前，程序叫 <0/>，设置存在 <1/> 里。Rivet Files 第一次启动时会把它们复制到 <2/>。在旧版本上运行 <3/> 会把 <4/> 留作指向 <5/> 的链接，Rivet Manager 和 rivetctl 更新 Rivet Files 时会把它删掉。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_bundle_is_attached_to_b19a31": {
-    "message": "CI 构建好之后，<0/> 包会附在 GitHub Release 上。目前还没上 Flathub。清单和步骤在 <1>packaging/README.md</1> 里。应用 ID 是 <2/>。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "bundles_up_to_used_to_0f9e79": {
-    "message": "{0} 及之前的包用的是 <0/>。要换到新 ID，安装新包并移除旧应用即可。你的设置、书签和回收站都原地不动，因为 Rivet 把它们放在你的主目录里，而不是 Flatpak 自己的文件夹里。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "inside_the_sandbox_home_other_db4f98": {
-    "message": "在沙盒里，主目录、其他磁盘、回收站以及 <0/> 里的主题文件都是真实的。宿主机的 <1/> 和 <2/> 在 Host system files（<3/>）下。沙盒无法启动电脑上的程序，所以 Open With、Run、Open in Terminal 和 Connect to Server 会被隐藏。打开文件仍然可以通过桌面门户完成。文件选择器不可用。",
+  "rivet_files_is_in_rivetsoft_c9f7c0": {
+    "message": "在 Rivetsoft 基于 Fedora COPR 构建的 <1>Fedora 软件包</1>里，Rivet Files 是 <0/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivetsoft_b09de7": {

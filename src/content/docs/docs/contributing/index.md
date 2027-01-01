@@ -106,7 +106,7 @@ Plain, calm and direct. Labels in sentence case, buttons and menu items in Title
 
 - One subject line, `App Name: what changed`, in plain words: `Rivet Shell: notifications get their own panel`. Add a short body when the reason isn't obvious.
 - Commit only the files of your change.
-- CI builds, tests and lints the whole workspace with `--locked`, so commit `Cargo.lock` with any dependency change. A new crate also goes in Rivet Files' Flatpak list: run `rivet flatpak-sources` and commit what it changes.
+- CI builds, tests and lints the whole workspace with `--locked`, so commit `Cargo.lock` with any dependency change.
 - CI also builds every app's release program and AppImage, as a release would. Open the pull request against `main` and keep it green.
 - For a change you can see, put a screenshot in the pull request.
 

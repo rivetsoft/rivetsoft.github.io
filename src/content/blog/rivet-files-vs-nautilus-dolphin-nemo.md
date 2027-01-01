@@ -43,6 +43,8 @@ Where it's younger than the others: its words are English only for now.
 
 *Update, December 26, 2026: Rivet Files now comes in Spanish, German, French, Brazilian Portuguese, Japanese and Simplified Chinese too, in machine-drafted translations.*
 
+*Update, January 1, 2027: Rivet Files no longer makes a Flatpak. It now has Fedora packages, beside the AppImage and Rivetsoft's pacman repository.*
+
 and it has had far fewer years of use. The [Rivet Files docs](/docs/files/) cover the rest.
 
 ## GNOME Files (Nautilus)

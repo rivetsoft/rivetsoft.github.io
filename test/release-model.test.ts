@@ -149,7 +149,7 @@ describe("assets", () => {
     assert.equal(assetByKind(files, "archive"), undefined);
   });
 
-  it("pairs sha256 files and keeps AppImage, tar.gz, and Flatpak", () => {
+  it("pairs sha256 files and keeps AppImage and tar.gz, and leaves out old Flatpak bundles", () => {
     const [files] = selectReleases(
       [
         release({
@@ -170,11 +170,10 @@ describe("assets", () => {
     );
     assert.deepEqual(
       files.assets.map((asset) => asset.label),
-      ["AppImage", "Portable build (tar.gz)", "Flatpak", "txt"],
+      ["AppImage", "Portable build (tar.gz)", "txt"],
     );
     const appImage = assetByKind(files, "appimage");
     assert.equal(appImage?.checksumUrl, "https://example.test/app.sha256");
-    assert.equal(assetByKind(files, "flatpak")?.checksumUrl, undefined);
     assert.equal(files.assets.some((asset) => asset.name.endsWith(".sha256")), false);
     assert.equal(files.dateLabel, "November 15, 2026");
   });
