@@ -5595,8 +5595,8 @@
     "message": "外壳用所示的启动行启动，快捷键用虚拟键盘按下。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "verified_by_picture_start_launcher_0d589f": {
-    "message": "已通过截图验证：启动、启动器、快捷设置、通知、日历、电源菜单、总览、HUD、剪贴板（<0/> 和按键两种方式，日历除外：仅 <1/>）、锁屏以及 <2/> 截图。",
+  "checked_with_a_screenshot_of_9d46cb": {
+    "message": "已验证，每项都有截图：启动、启动器、快捷设置、通知、日历、电源菜单、总览、HUD、剪贴板、锁屏以及 <0/> 截图。每项都分别用 <1/> 命令和按键打开过，只有日历仅通过 <2/> 验证。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "not_checked_yet_a_real_8224c3": {
@@ -5795,8 +5795,8 @@
     "message": "。<0>Hyprland 0.57 读取的是 <1/>，不是 <2/>。</0>如果只有 <3/>，它会写出一个新的默认 <4/>，外壳不会启动。在默认文件中，删除浮动绑定 <5/> 或改绑到别处。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_portals_and_systemd_services_6d43c7": {
-    "message": "要使用 portal 和 systemd 服务，请通过 uwsm 启动 Hyprland，或在外壳那一行之前加上 <0/>。使用 <1/> 的旧版 Hyprland（尚未验证）：<2/> 和 <3/>。可用：工作区、窗口标题、程序坞圆点。限制：缩放在 Hyprland 上还不能用。",
+  "for_portals_and_systemd_services_40b397": {
+    "message": "要使用 portal 和 systemd 服务，请通过 uwsm 启动 Hyprland，或在外壳那一行之前加上 <0/>。使用 <1/> 的旧版 Hyprland（尚未验证）：<2/> 和 <3/>。可用：工作区、窗口标题、程序坞圆点。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checked_with_sway_1_12_bd8fdd": {
@@ -9503,8 +9503,8 @@
     "message": "启动器还能找到你的文件，也能算算术。小组件包括时钟、CPU、内存和电池。如果 mako 或 dunst 已经在运行，通知功能会自动让开。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_talks_to_the_compositor_462758": {
-    "message": "它通过 layer-shell 协议和合成器通信。支持的有 Softcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire 和 COSMIC。GNOME 不在其中。在 Softcore 下，它设置里的 <0/> 会启动 Shell，默认按键也已经能打开启动器等等。",
+  "it_talks_to_the_compositor_febce6": {
+    "message": "它通过 layer-shell 协议和合成器通信。适用于 Softcore、niri、Hyprland、Sway、mango、river-classic、labwc 和 Wayfire。COSMIC 应该也可以，但尚未验证。GNOME 不支持 layer-shell。在 Softcore 下，它设置里的 <0/> 会启动 Shell，默认按键也已经能打开启动器等等。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_is_an_alpha_d6bc25": {

@@ -5595,8 +5595,8 @@
     "message": "Die Shell wurde mit der gezeigten Startzeile gestartet, und die Tastenkürzel wurden mit einer virtuellen Tastatur gedrückt.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "verified_by_picture_start_launcher_0d589f": {
-    "message": "Per Bild geprüft: Start, Starter, Schnelleinstellungen, Benachrichtigungen, Kalender, Ein/Aus-Menü, Übersicht, HUD, Zwischenablage (sowohl <0/> als auch Taste, außer Kalender: nur <1/>), Sperre und Bildschirmfotos mit <2/>.",
+  "checked_with_a_screenshot_of_9d46cb": {
+    "message": "Geprüft, mit je einem Bildschirmfoto: Start, Starter, Schnelleinstellungen, Benachrichtigungen, Kalender, Ein/Aus-Menü, Übersicht, HUD, Zwischenablage, Sperrbildschirm und Bildschirmfotos mit <0/>. Jedes wurde über seinen <1/>-Befehl und über seine Taste geöffnet, außer dem Kalender, der nur über <2/> geprüft wurde.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "not_checked_yet_a_real_8224c3": {
@@ -5795,8 +5795,8 @@
     "message": ". <0>Hyprland 0.57 liest <1/>, nicht <2/>.</0> Gibt es nur <3/>, schreibt es eine neue Standard-<4/>, und die Shell startet nicht. Entferne in der Standarddatei die Belegung <5/> für Schweben oder belege sie neu.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_portals_and_systemd_services_6d43c7": {
-    "message": "Für Portale und systemd-Dienste starte Hyprland über uwsm oder füge <0/> vor der Zeile der Shell ein. Älteres Hyprland mit <1/> (noch nicht geprüft): <2/> und <3/>. Funktioniert: Arbeitsflächen, Fenstertitel, Dock-Punkte. Grenzen: Der Zoom geht auf Hyprland noch nicht.",
+  "for_portals_and_systemd_services_40b397": {
+    "message": "Für Portale und systemd-Dienste starte Hyprland über uwsm oder füge <0/> vor der Zeile der Shell ein. Älteres Hyprland mit <1/> (noch nicht geprüft): <2/> und <3/>. Funktioniert: Arbeitsflächen, Fenstertitel, Dock-Punkte.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checked_with_sway_1_12_bd8fdd": {
@@ -9503,8 +9503,8 @@
     "message": "Der Starter findet auch deine Dateien und rechnet Aufgaben aus. Zu den Widgets gehören Uhr, CPU, Speicher und Akku. Benachrichtigungen halten sich heraus, wenn mako oder dunst schon läuft.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_talks_to_the_compositor_462758": {
-    "message": "Sie spricht über das layer-shell-Protokoll mit dem Compositor. Dazu gehören Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire und COSMIC. GNOME nicht. Unter Softcore startet <0/> in dessen Einstellungen die Shell, und seine Standardtasten öffnen schon den Starter und den Rest.",
+  "it_talks_to_the_compositor_febce6": {
+    "message": "Sie spricht über das layer-shell-Protokoll mit dem Compositor. Dazu gehören Softcore, niri, Hyprland, Sway, mango, river-classic, labwc und Wayfire. COSMIC sollte auch funktionieren, ist aber noch nicht geprüft. GNOME unterstützt layer-shell nicht. Unter Softcore startet <0/> in dessen Einstellungen die Shell, und seine Standardtasten öffnen schon den Starter und den Rest.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_is_an_alpha_d6bc25": {

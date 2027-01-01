@@ -5595,8 +5595,8 @@
     "message": "The shell was started by the start line shown, and the key binds were pressed with a virtual keyboard.",
     "description": "Shown on /docs/elsewhere/compositors/."
   },
-  "verified_by_picture_start_launcher_0d589f": {
-    "message": "Verified by picture: start, launcher, quick settings, notifications, calendar, power menu, overview, HUD, clipboard (both <0/> and key, except calendar: <1/> only), lock, and <2/> screenshots.",
+  "checked_with_a_screenshot_of_9d46cb": {
+    "message": "Checked, with a screenshot of each: start, the launcher, quick settings, notifications, the calendar, the power menu, the overview, the HUD, the clipboard, the lock screen and <0/> screenshots. Each opened both from its <1/> command and from its key, except the calendar, which was checked through <2/> only.",
     "description": "Shown on /docs/elsewhere/compositors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "not_checked_yet_a_real_8224c3": {
@@ -5795,8 +5795,8 @@
     "message": ". <0>Hyprland 0.57 reads <1/>, not <2/>.</0> With only <3/>, it writes a fresh default <4/>, and the shell doesn’t start. In the default file, remove the <5/> float bind, or rebind it.",
     "description": "Shown on /docs/elsewhere/compositors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "for_portals_and_systemd_services_6d43c7": {
-    "message": "For portals and systemd services, start Hyprland through uwsm or add <0/> before the shell’s line. Older Hyprland, with <1/> (not checked yet): <2/> and <3/>. Works: workspaces, window title, dock dots. Limits: zoom doesn’t work on Hyprland yet.",
+  "for_portals_and_systemd_services_40b397": {
+    "message": "For portals and systemd services, start Hyprland through uwsm or add <0/> before the shell’s line. Older Hyprland, with <1/> (not checked yet): <2/> and <3/>. Works: workspaces, window title, dock dots.",
     "description": "Shown on /docs/elsewhere/compositors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "checked_with_sway_1_12_bd8fdd": {
@@ -9503,8 +9503,8 @@
     "message": "The launcher also finds your files and works out sums. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.",
     "description": "Shown on /docs/shell/."
   },
-  "it_talks_to_the_compositor_462758": {
-    "message": "It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire, and COSMIC. GNOME is not one of them. Under Softcore, <0/> in its settings starts the shell, and its default keys already open the launcher and the rest.",
+  "it_talks_to_the_compositor_febce6": {
+    "message": "It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river-classic, labwc and Wayfire. COSMIC should work too, but hasn’t been checked yet. GNOME doesn’t support layer-shell. Under Softcore, <0/> in its settings starts the shell, and its default keys already open the launcher and the rest.",
     "description": "Shown on /docs/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_shell_is_an_alpha_d6bc25": {

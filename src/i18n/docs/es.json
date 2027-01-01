@@ -5595,8 +5595,8 @@
     "message": "El shell se arrancó con la línea de inicio mostrada, y los atajos se pulsaron con un teclado virtual.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "verified_by_picture_start_launcher_0d589f": {
-    "message": "Verificado por captura: arranque, lanzador, ajustes rápidos, notificaciones, calendario, menú de apagado, vista general, HUD, portapapeles (con <0/> y con tecla, salvo el calendario: solo <1/>), bloqueo y capturas con <2/>.",
+  "checked_with_a_screenshot_of_9d46cb": {
+    "message": "Comprobado, con una captura de cada uno: el arranque, el lanzador, los ajustes rápidos, las notificaciones, el calendario, el menú de apagado, la vista general, el HUD, el portapapeles, la pantalla de bloqueo y las capturas con <0/>. Cada uno se abrió con su comando <1/> y con su atajo, salvo el calendario, que solo se comprobó con <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "not_checked_yet_a_real_8224c3": {
@@ -5795,8 +5795,8 @@
     "message": ". <0>Hyprland 0.57 lee <1/>, no <2/>.</0> Si solo existe <3/>, escribe un <4/> nuevo por defecto y el shell no arranca. En el archivo predeterminado, quita el atajo flotante <5/> o reasígnalo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_portals_and_systemd_services_6d43c7": {
-    "message": "Para los portales y los servicios de systemd, arranca Hyprland con uwsm o añade <0/> antes de la línea del shell. Hyprland anterior, con <1/> (aún sin comprobar): <2/> y <3/>. Funciona: espacios de trabajo, título de ventana, puntos del dock. Límites: el zoom aún no funciona en Hyprland.",
+  "for_portals_and_systemd_services_40b397": {
+    "message": "Para los portales y los servicios de systemd, arranca Hyprland con uwsm o añade <0/> antes de la línea del shell. Hyprland anterior, con <1/> (aún sin comprobar): <2/> y <3/>. Funciona: espacios de trabajo, título de ventana, puntos del dock.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checked_with_sway_1_12_bd8fdd": {
@@ -9503,8 +9503,8 @@
     "message": "El lanzador también encuentra tus archivos y resuelve cuentas. Los widgets incluyen reloj, CPU, memoria y batería. Las notificaciones se apartan si mako o dunst ya están en marcha.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_talks_to_the_compositor_462758": {
-    "message": "Habla con el compositor mediante el protocolo layer-shell. Eso incluye Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire y COSMIC. GNOME no está. En Softcore, <0/> en sus ajustes arranca el shell, y sus teclas predeterminadas ya abren el lanzador y lo demás.",
+  "it_talks_to_the_compositor_febce6": {
+    "message": "Habla con el compositor mediante el protocolo layer-shell. Abarca Softcore, niri, Hyprland, Sway, mango, river-classic, labwc y Wayfire. COSMIC también debería funcionar, pero aún no se ha comprobado. GNOME no admite layer-shell. En Softcore, <0/> en sus ajustes arranca el shell, y sus teclas predeterminadas ya abren el lanzador y lo demás.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_is_an_alpha_d6bc25": {

@@ -9,7 +9,7 @@ Checked with Rivet Shell 0.15.0, in a test run of each compositor, in January 20
 
 - Each compositor ran headless (niri and Hyprland nested inside a headless compositor), with an empty home folder and its own session bus, and no system bus.
 - The shell was started by the start line shown, and the key binds were pressed with a virtual keyboard.
-- Verified by picture: start, launcher, quick settings, notifications, calendar, power menu, overview, HUD, clipboard (both `msg` and key, except calendar: `msg` only), lock, and `grim` screenshots.
+- Checked, with a screenshot of each: start, the launcher, quick settings, notifications, the calendar, the power menu, the overview, the HUD, the clipboard, the lock screen and `grim` screenshots. Each opened both from its `msg` command and from its key, except the calendar, which was checked through `msg` only.
 - Not checked yet: a real login from a display manager, unlocking with a password, suspend, log out, restart, shut down, volume, brightness, media, Wi-Fi and Bluetooth, an actual screen share or file dialog, and installing the distro packages.
 
 ## Install (all compositors)
@@ -146,7 +146,6 @@ hl.bind("SUPER + H", hl.dsp.exec_cmd("rivet-shell msg hud"))
 For portals and systemd services, start Hyprland through uwsm or add `hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP HYPRLAND_INSTANCE_SIGNATURE")` before the shell's line.
 Older Hyprland, with `hyprland.conf` (not checked yet): `exec-once = rivet-shell` and `bind = SUPER, SPACE, exec, rivet-shell msg launcher`.
 Works: workspaces, window title, dock dots.
-Limits: zoom doesn't work on Hyprland yet.
 
 ## Sway
 

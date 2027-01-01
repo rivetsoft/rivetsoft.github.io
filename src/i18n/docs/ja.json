@@ -5595,8 +5595,8 @@
     "message": "シェルは示した起動行で起動し、キー割り当ては仮想キーボードで押しました。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "verified_by_picture_start_launcher_0d589f": {
-    "message": "画像で確認：起動、ランチャー、クイック設定、通知、カレンダー、電源メニュー、概要表示、HUD、クリップボード（<0/>とキーの両方。カレンダーのみ<1/>）、ロック、<2/>のスクリーンショット。",
+  "checked_with_a_screenshot_of_9d46cb": {
+    "message": "それぞれスクリーンショットを撮って確認しました：起動、ランチャー、クイック設定、通知、カレンダー、電源メニュー、概要表示、HUD、クリップボード、ロック画面、<0/>のスクリーンショット。いずれも<1/>コマンドとキーの両方で開きました。カレンダーだけは<2/>でのみ確認しています。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "not_checked_yet_a_real_8224c3": {
@@ -5795,8 +5795,8 @@
     "message": "。<0>Hyprland 0.57が読むのは<2/>ではなく<1/>です。</0><3/>しかない場合は、新しい既定の<4/>が書き出され、シェルは起動しません。既定のファイルでは、フローティングの割り当て<5/>を削除するか割り当て直してください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_portals_and_systemd_services_6d43c7": {
-    "message": "ポータルとsystemdサービスのためには、uwsm経由でHyprlandを起動するか、シェルの行の前に<0/>を追加します。古いHyprlandで<1/>を使う場合（未確認）：<2/>と<3/>。動作するもの：ワークスペース、ウィンドウタイトル、ドックの点。制限：Hyprlandではまだズームが動きません。",
+  "for_portals_and_systemd_services_40b397": {
+    "message": "ポータルとsystemdサービスのためには、uwsm経由でHyprlandを起動するか、シェルの行の前に<0/>を追加します。古いHyprlandで<1/>を使う場合（未確認）：<2/>と<3/>。動作するもの：ワークスペース、ウィンドウタイトル、ドックの点。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checked_with_sway_1_12_bd8fdd": {
@@ -9503,8 +9503,8 @@
     "message": "ランチャーではファイルも探せて、計算もできます。ウィジェットには時計、CPU、メモリ、バッテリーなどがあります。makoやdunstがすでに動いていれば、通知は出しゃばりません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_talks_to_the_compositor_462758": {
-    "message": "コンポジタとはlayer-shellプロトコルでやりとりします。対応するのはSoftcore、niri、Hyprland、Sway、mango、river、labwc、Wayfire、COSMICです。GNOMEは含まれません。Softcoreでは、設定の<0/>でシェルを起動し、デフォルトのキーでランチャーなどがすでに開けます。",
+  "it_talks_to_the_compositor_febce6": {
+    "message": "コンポジタとはlayer-shellプロトコルでやりとりします。対応するのはSoftcore、niri、Hyprland、Sway、mango、river-classic、labwc、Wayfireです。COSMICでも動くはずですが、まだ確認していません。GNOMEはlayer-shellに対応していません。Softcoreでは、設定の<0/>でシェルを起動し、デフォルトのキーでランチャーなどがすでに開けます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_is_an_alpha_d6bc25": {

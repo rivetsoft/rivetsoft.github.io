@@ -9,7 +9,7 @@ Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), q
 
 The launcher also finds your files and works out sums. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.
 
-It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire, and COSMIC. GNOME is not one of them. Under Softcore, `spawn=rivet-shell` in its settings starts the shell, and its default keys already open the launcher and the rest.
+It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river-classic, labwc and Wayfire. COSMIC should work too, but hasn't been checked yet. GNOME doesn't support layer-shell. Under Softcore, `spawn=rivet-shell` in its settings starts the shell, and its default keys already open the launcher and the rest.
 
 ## Get it
 
