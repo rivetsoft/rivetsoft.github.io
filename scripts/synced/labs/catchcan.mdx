@@ -14,16 +14,21 @@ We're building Catchcan in the open. It isn't finished, its API will change with
 ## What it writes
 
 Build services such as COPR, the openSUSE Build Service, the AUR and Launchpad want recipes that
-build offline from your tag, with the distribution's own Rust and package names. cargo-dist,
-cargo-packager, cargo-deb, cargo-generate-rpm and nfpm do a different job: they make good binary
-packages on the machine they run on. Catchcan writes:
+build offline from your tag, with the distribution's own Rust and package names. Catchcan writes:
 
 - an RPM spec that builds on Fedora and openSUSE, with what differs behind `%if`
 - a Debian source package (`.dsc`, `.debian.tar.gz`) for Debian and Ubuntu, written without dpkg
 - an Arch PKGBUILD and `.SRCINFO`, from source or from your release archive
 - the two tarballs they all share: your workspace at the tag and every crate it needs, vendored
 
-It also makes the downloads, each from one build per system: the portable archive with an
+Tools such as [cargo-dist](https://axodotdev.github.io/cargo-dist/book/installers/index.html),
+[cargo-packager](https://docs.crabnebula.dev/packager/),
+[cargo-deb](https://github.com/kornelski/cargo-deb),
+[cargo-generate-rpm](https://github.com/cat-in-136/cargo-generate-rpm) and
+[nfpm](https://nfpm.goreleaser.com/) do a different job: they turn a program that's already compiled
+into downloads and packages.
+
+Catchcan also makes the downloads, each from one build per system: the portable archive with an
 `install.sh`, the AppImage, the macOS `.app` (zipped) and the Windows zip.
 
 ## Getting started
@@ -51,7 +56,9 @@ If you misspell a key, Catchcan stops with an error.
 ## Limits
 
 @include? catchcan:README.md#limits
-- To sign macOS and Windows downloads today, use cargo-packager or cargo-dist.
+- To sign macOS and Windows downloads today, use
+  [cargo-packager](https://docs.rs/cargo-packager/latest/cargo_packager/config/index.html), which has
+  settings for both.
 - The vendored tarball holds the whole workspace's crates, because Cargo needs all of them to build
   any one package offline.
 
