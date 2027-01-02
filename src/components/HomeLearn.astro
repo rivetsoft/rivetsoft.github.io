@@ -19,7 +19,7 @@ const docs = [
 <section class="band home-learn reveal" aria-label="Docs and Rivetsoft Labs">
   <div class="learn-docs">
     <div>
-      <p class="learn-who">For using it</p>
+      <p class="learn-who">For using Rivetsoft</p>
       <h2><Throwback name="floppy" />Docs</h2>
       <p>How to install, how colors and keys work, and a page for each app that's out.</p>
     </div>
@@ -40,12 +40,12 @@ const docs = [
 
     <div class="labs-app">
       <div>
-        <h3>Build a Rivet app</h3>
+        <h3>Build a Rivetsoft app</h3>
         <p>
-          One command makes you an app with a window, a toolbar, a sidebar, menus, Preferences and a settings file. It looks like ours from the
-          first run. You write the part that does something.
+          One command makes you an app with a window, a toolbar, a sidebar, menus, Preferences and a settings file. It looks like Rivetsoft's own apps
+          from the first run, and you write what it does.
         </p>
-        <p class="labs-note">Early: you make it inside Rivetsoft's own repository for now.</p>
+        <p class="labs-note">This is early, so for now you make your app inside Rivetsoft's own repository.</p>
         <a class="callout-more" href={url("docs/labs/build/")}>Build your first one →</a>
       </div>
       <pre class="labs-term"><code><i># make it</i>
@@ -58,7 +58,7 @@ rivet check stopwatch</code></pre>
 
     <div class="labs-kit">
       <h3>Use our spare parts.</h3>
-      <p>Five Rust libraries from our own apps. Each one does a single job, and your project doesn't need the rest of Rivetsoft to use it. They're all works in progress.</p>
+      <p>These five Rust libraries came out of building our own apps. Each one does a single job, and your project doesn't need the rest of Rivetsoft to use it. They're all works in progress.</p>
       <ul>
         {labsLibraries.map((library) => (
           <li>
