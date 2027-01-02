@@ -136,6 +136,25 @@ html[data-a11y-spacing] body :is(h1, h2, h3, h4) {
   }
 }
 
+/* The docs' header has room for two rows of links and no more, so with larger text search is its icon
+   alone, and with the largest Download is left out, as on a phone. */
+@media (min-width: 1100px) {
+  html[data-a11y-text] .docs-bar .docs-search {
+    flex: none;
+  }
+  html[data-a11y-text] .docs-bar .docs-search button[data-open-modal] {
+    width: auto;
+    max-width: none;
+    padding-inline: 0.75rem;
+  }
+  html[data-a11y-text] .docs-bar .docs-search button[data-open-modal] > :is(span, kbd) {
+    display: none !important;
+  }
+  html[data-a11y-text="3"] .docs-bar .get-nav {
+    display: none !important;
+  }
+}
+
 /* The docs' header on a phone is one row of a fixed height, so with larger text it keeps the logo
    and Menu at their usual size and leaves Download out. */
 @media (max-width: 1099px) {
