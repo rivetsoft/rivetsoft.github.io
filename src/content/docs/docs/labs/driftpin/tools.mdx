@@ -31,10 +31,10 @@ let tool = Tool::changes(
 In order, it takes:
 
 1. **The name.** Use lowercase letters, digits and underscores. Assistants see it with your app's id in
-   front, such as `pantry_add_item`. Keep the whole name to 64 characters.
+   front, such as `pantry_add_item`. The whole name can have at most 64 characters.
 2. **The title.** A few words for the person. The question they're asked is made from it, so start with a verb.
-3. **The description.** This tells the assistant what the tool does. Its first sentence also suits a settings window, and `.about()` gives
-   you just that.
+3. **The description.** This tells the assistant what the tool does. `.about()` gives you just its first
+   sentence, which you can show in your settings window.
 4. **The arguments**, as a JSON schema.
 
 Pick the function that fits what the tool does:

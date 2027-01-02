@@ -35,7 +35,7 @@ fn menus(&mut self, m: &mut Menus) {
 | `m.check(label, keys, on)` | A row with a checkbox |
 | `m.radio(label, keys, on)` | One of a set of choices |
 | `m.menu(label, rows)` | A menu, or a submenu inside one |
-| `m.note(text)` | A line that can't be chosen |
+| `m.note(text)` | Text that can't be chosen |
 | `m.separator()` | A line between rows |
 
 The rows you can choose return `true` when they're chosen. `keys` only shows the shortcut, so your app still has to

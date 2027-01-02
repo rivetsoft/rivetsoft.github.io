@@ -52,8 +52,7 @@ Your window keeps drawing while the picker is open. If the person cancels, you g
 - `.in_folder(Some(&path))` starts in that folder.
 - Only one picker can be open at a time. `ask` returns `false` if one is open already, and `busy()` tells you too.
 
-The picker comes from the desktop portal. Without one, Countersink tries `kdialog` and `zenity`. If there's none of
-these, you get an error.
+The picker comes from the desktop portal. Without one, Countersink tries `kdialog` and `zenity`. If none of them is available, you get an error.
 
 If a file picker is all you need, use [rfd](https://crates.io/crates/rfd).
 

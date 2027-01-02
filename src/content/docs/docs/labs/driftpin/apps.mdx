@@ -18,6 +18,7 @@ claude mcp add apps -- pantry mcp --all
 ```
 
 Any of your apps can do it, so there's no extra program to install. `app.serve()` handles `--all` for you.
+`--all` also covers other people's apps that use Driftpin, unless you make [a family of your own](#a-family-of-your-own).
 
 Each app still runs its own tools, follows its own switches and asks its own questions.
 
@@ -35,7 +36,7 @@ tools.
 
 | Installed as | The command written down |
 | --- | --- |
-| A package, or an image that ships it | Its place on the PATH, such as `/usr/bin/pantry` |
+| A package, or a system image that includes it | Its place on the PATH, such as `/usr/bin/pantry` |
 | A link in `~/.local/bin` | The link, which stays when an update swaps what it points at |
 | An AppImage | The AppImage file, when the program really is inside it |
 | A build in a cargo `target` folder | Nothing. A build you're working on isn't offered to assistants. |
