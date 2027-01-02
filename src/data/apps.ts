@@ -254,7 +254,7 @@ utilities/rivet-dev install manager`,
     homeShots: [
       { file: "screenshots/rivet-tui-wide.png", alt: "Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with two updates" },
       { file: "screenshots/rivet-tui-progress-wide.png", alt: "Rivet Manager TUI updating Rivet Notes and Rivet Terminal, with the download's progress" },
-      { file: "screenshots/rivet-tui-build-wide.png", alt: "Rivet Manager TUI building Rivet Notes from source, 107 of 336 crates" },
+      { file: "screenshots/rivet-tui-build-wide.png", alt: "Rivet Manager TUI building Rivet Notes from source, 75 of 362 crates" },
     ],
     cardShot: "rivet-tui-wide.png",
     cardAlt: "Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with two updates",
