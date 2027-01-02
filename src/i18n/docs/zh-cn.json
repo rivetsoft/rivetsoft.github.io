@@ -5023,12 +5023,16 @@
     "message": "新建应用。名字是一个单词；<0/> 是大家看到的一行说明。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_makes_a_window_with_b96a72": {
-    "message": "这会生成 <0/>：一个带工具栏、侧边栏、菜单、偏好设置和设置文件的窗口，处于暂不发布状态。",
+  "this_makes_a_window_with_f1487c": {
+    "message": "这会生成 <0/>：一个带工具栏、侧边栏、菜单、偏好设置和设置文件的窗口。打开时显示一个示例待办列表，你把它换成自己的数据和页面。应用处于暂不发布状态。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "run_it_8c144e": {
     "message": "运行它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_first_build_takes_several_b7de1f": {
+    "message": "第一次构建需要几分钟，因为要构建应用用到的每个 crate。之后会快得多。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "check_it_against_the_shared_5f582e": {
@@ -6543,176 +6547,344 @@
     "message": "构建 Rivetsoft 应用 | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_outline_for_adding_a_ea8016": {
-    "message": "往 Rivetsoft 工作空间里添加新应用的大纲，从第一个文件夹到第一次发布。",
+  "what_rivet_build_new_makes_bbac06": {
+    "message": "逐个文件说明 rivet-build new 生成了什么、你要改什么，以及应用如何走到第一次发布。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "1_the_folder_4ad4f2": {
-    "message": "1. 文件夹",
+  "1_make_it_3e2605": {
+    "message": "1. 生成应用",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "2_the_shared_crates_e375c4": {
-    "message": "2. 共用的 crate",
+  "2_cargo_toml_2627fe": {
+    "message": "2. Cargo.toml",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "3_a_minimal_main_rs_279cfe": {
-    "message": "3. 最简 main.rs",
+  "3_main_rs_e8a876": {
+    "message": "3. main.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "4_settings_978f64": {
-    "message": "4. 设置",
+  "4_the_window_df1c8e": {
+    "message": "4. 窗口",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "5_data_b36289": {
-    "message": "5. data/",
+  "5_settings_2a73cc": {
+    "message": "5. 设置",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "6_screenshots_a0f756": {
-    "message": "6. 截图",
+  "6_tools_for_ai_assistants_653cbb": {
+    "message": "6. 供 AI 助手使用的工具",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "7_accessibility_af6726": {
-    "message": "7. 无障碍",
+  "7_icons_and_the_launcher_bae19b": {
+    "message": "7. 图标和启动器条目",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "8_readme_and_changelog_2805bc": {
-    "message": "8. README 和 CHANGELOG",
+  "8_screenshots_13b280": {
+    "message": "8. 截图",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "9_register_it_held_back_0383f9": {
-    "message": "9. 登记，但暂不发布",
+  "9_accessibility_4a85ba": {
+    "message": "9. 无障碍",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "10_a_shell_plugin_if_fda862": {
-    "message": "10. 合适的话，做个 Shell 插件",
+  "10_tests_and_the_check_b7237e": {
+    "message": "10. 测试和检查",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "11_from_held_to_released_5640fc": {
-    "message": "11. 从暂不发布到正式发布",
+  "11_readme_and_changelog_340e3c": {
+    "message": "11. README 和 CHANGELOG",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_is_how_rivet_long_5ea7a5": {
-    "message": "Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter 和 Rivet Manager TUI 就是这样一步步加进来的。每一步都写明了要改哪些文件。先读<0>参与代码开发</0>，在写太多代码之前先开个 issue 聊聊这个应用。",
+  "12_where_the_app_is_6068e9": {
+    "message": "12. 应用登记在哪里",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "makes_most_of_this_for_1f59ca": {
-    "message": "会替你做好大部分工作：文件夹、一个能构建的 <0/>、设置文件、<1/>、截图钩子、README 和更新日志，以及应用在各个列表中的位置（暂不发布）。从<2>入门</2>开始；本页说明每个部分是做什么的，以及还剩哪些要手动完成。",
+  "13_a_shell_plugin_if_e93e5b": {
+    "message": "13. 合适的话，做个 Shell 插件",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_example_app_here_is_b8e31f": {
-    "message": "这里的示例应用叫 Rivet Hello：<0/>，包名和程序名都是 <1/>。",
+  "14_from_held_to_released_28c47c": {
+    "message": "14. 从暂不发布到正式发布",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_workspace_takes_in_every_68a3aa": {
-    "message": "工作空间会收录 <0/> 下的每个文件夹，所以顶层的 <1/> 不用加任何东西，只需在列出应用的注释里加一行。应用自己的 <2/>：",
+  "makes_an_app_that_already_7b1233": {
+    "message": "会生成一个已经能运行的应用：带示例待办列表的窗口、菜单、偏好设置、设置文件、一个供 AI 助手使用的工具，还有测试。你把列表换成自己的数据和页面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "says_what_the_app_is_a70a5d": {
-    "message": "说明这个应用是什么，供 <0>Rivet Build</0> 和发布脚本使用。<1/> 里的每个文件夹都需要它，CI 会检查它是否与 <2/> 一致。<3/> 会替你写好。",
+  "this_page_says_what_each_37de41": {
+    "message": "本页说明每个文件的用途、你要改什么，以及应用如何走到第一次发布。先从<0>入门</0>开始，安装 Rivet Build。也读一读<1>参与代码开发</1>，在写太多代码之前先开个 issue 聊聊这个应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "use_the_same_eframe_version_5c9d68": {
-    "message": "使用和其他应用相同的 eframe 版本和 feature。默认 feature 是关闭的，所以必须写明 <0/>，屏幕阅读器才能工作。其他每个依赖都要加注释说明用途。",
+  "builds_the_app_and_opens_ba5a82": {
+    "message": "会构建应用并打开它的窗口。第一次构建需要几分钟，因为要构建应用用到的每个 crate。之后会快得多。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "makes_the_app_look_like_bd9ca1": {
-    "message": "让应用看起来和其他应用一样。每一帧先调用 <0/>：它会加载桌面字体，按深浅色选择和强调色应用主题，并在应用运行时跟随桌面配色。它还提供快捷面板（<1/>，用于 <2/>）、偏好设置和关于等应用内窗口（<3/>）、标签页、小型自绘控件（<4/>）、图标和代码配色。应用从不自己挑颜色或圆角半径。",
+  "makes_these_files_in_2fba40": {
+    "message": "会在 <0/> 里生成这些文件：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "draws_the_window_in_memory_c8de0b": {
-    "message": "在内存中为 <0/>（<1/> 和 <2/>）绘制窗口，并包含无障碍检查。",
+  "what_it_holds_00ba09": {
+    "message": "包含内容",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "through_call_first_in_use_8adbaf": {
-    "message": "，通过 <0/>：在 <2/> 中最先调用 <1/>。凡是缓存图片或其他大块数据的地方，都用 <3/>。",
+  "what_you_do_with_it_676010": {
+    "message": "你要做什么",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_the_user_s_folders_f2fa64": {
-    "message": "用于用户文件夹（<0/>）、文件类型、默认应用和启动程序（<1/>）、回收站、文件选择器（<2/>）以及崩溃报告（<3/>）。",
+  "cargo_toml_1b290e": {
+    "message": "Cargo.toml",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "need_something_an_app_already_f32b10": {
-    "message": "需要的东西某个应用里已经有了，但还没有 crate？先在单独的提交里把它提取到 crate 中，并在该 crate 的 README 里说明。",
+  "the_crates_it_uses_and_f7c2ff": {
+    "message": "它用到的 crate，以及 Rivet Build 需要知道的信息",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_compiles_against_the_crates_6412db": {
-    "message": "这段代码针对 <0/> 上的 crate 可以编译，并通过 clippy。它会打开一个 Rivetsoft 外观的窗口，跟随桌面配色，维护一个设置文件，还能用 <1/> 把自己绘制成 PNG。",
+  "add_what_you_need_a49ea5": {
+    "message": "加上你需要的",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_real_app_splits_this_349d32": {
-    "message": "真正的应用会像其他应用一样拆分：<0/> 放选项，<1/> 放窗口，<2/> 放设置文件。再加上 <3/>、<4/>（Rivet Long Shot 的写得很好，可以参考）和崩溃报告器（<5/>，截图运行时设置 <6/>）。",
+  "src_main_rs_4b569f": {
+    "message": "src/main.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "anything_that_takes_time_such_c5b1e8": {
-    "message": "任何耗时的事，比如读文件夹、解码图片或运行程序，都放到线程里。通过通道把结果传回来，再调用 <0/>；帧永远不等待。",
+  "how_the_program_starts_ce0ddb": {
+    "message": "程序如何启动",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_live_in_as_lines_e72c53": {
-    "message": "设置保存在 <0/>（<1/>）里，是一行行可以手动编辑的 <2/>。遇到不认识的键就跳过，这样新版本写的文件也能加载；截图运行期间绝不保存。写一个测试，确认设置值经过 <3/> 和 <4/> 后保持不变。",
+  "add_commands_if_it_has_824b71": {
+    "message": "如果有命令，就加上",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_and_a_one_line_90bbac": {
-    "message": "：<0/>、一个 <1/> 和一行 <2/>、<3/>（或 <4/>）、<5/>、<6/>、正确的 <7/>，以及对应它能打开的内容的 <8/>。",
+  "src_app_rs_a841ae": {
+    "message": "src/app.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_icon_in_the_house_72e817": {
-    "message": "：按统一风格画的图标。一个 128×128 的 <0/>，形状用 <1/> 描边，线宽 4，圆角连接，同样的形状向右下各偏移 5 作为硬阴影，使用网站的配色：蓝色 <2/>、黄色 <3/>、粉色 <4/> 和浅蓝色 <5/>。把 <6/> 打开放在旁边对照。",
+  "the_window_toolbar_sidebar_page_19cec6": {
+    "message": "窗口：工具栏、侧边栏、页面、菜单和示例数据",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "runs_the_app_through_with_f01212": {
-    "message": "通过 <0/> 运行应用，使用示例数据，从不保存设置。添加用来布置各个场景的环境变量，命名为 <1/>，只在截图运行时读取，并加注释说明每个变量的作用。<2/>、<3/> 和 <4/> 在所有通过 <5/> 运行的应用中都有效；上面的 <6/> 则改为以固定尺寸调用 <7/>。",
+  "put_in_your_own_data_1cafe6": {
+    "message": "放进你自己的数据和页面",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "make_the_sample_data_with_ce1350": {
-    "message": "用 <0/> 里的脚本生成示例数据（Rivet Cinema 的脚本会自己生成示例媒体），把应用加进 <1/> 或单独的脚本，并把 README 图片保存为 <2/>。和其他应用的图片保持一致：同样的尺寸和主题、整洁的示例数据、不含任何个人信息。",
+  "src_keys_rs_1e6dde": {
+    "message": "src/keys.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_action_and_its_key_ae9c2e": {
+    "message": "每个操作及其按键",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_actions_a6b479": {
+    "message": "加上你的操作",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_prefs_rs_d8e715": {
+    "message": "src/prefs.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_settings_18dc55": {
+    "message": "加上你的设置",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_settings_rs_289315": {
+    "message": "src/settings.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_settings_it_keeps_ee7a59": {
+    "message": "它保存的设置",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_a_field_for_each_10f8d0": {
+    "message": "每项设置加一个字段",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_mcp_rs_c09387": {
+    "message": "src/mcp.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_tools_for_ai_assistants_609d46": {
+    "message": "供 AI 助手使用的工具",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_tools_470fbb": {
+    "message": "加上你的工具",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tests_smoke_rs_8a810b": {
+    "message": "tests/smoke.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tests_that_start_the_program_2d0601": {
+    "message": "启动程序并绘制窗口的测试",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_own_3e76e8": {
+    "message": "加上你自己的",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "data_75f03e": {
+    "message": "data/",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_launcher_entry_and_two_98da45": {
+    "message": "启动器条目和两个占位图标",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "draw_the_icons_6bd45d": {
+    "message": "画好图标",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_first_version_of_each_21615d": {
+    "message": "各自的初稿",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "write_the_readme_d2fc1d": {
+    "message": "写好 README",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_also_lists_the_app_457647": {
+    "message": "它还会把应用登记到列出所有应用的文件里，标为暂不发布。要全部撤回，运行 <0/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_asks_for_rust_1_e1fa1b": {
+    "message": "它要求 Rust 1.95 或更高版本。依赖如下：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "use_the_same_eframe_version_6d68e6": {
+    "message": "使用和其他应用相同的 eframe 版本和 feature。默认 feature 是关闭的，所以必须写明 <0/>，屏幕阅读器才能工作。添加依赖时，加一条注释说明它的用途。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_rivet_build_and_the_2c97b2": {
+    "message": "<0>Rivet Build</0> 和发布脚本需要知道的应用信息也在同一个文件里：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "holds_the_app_s_public_76c65b": {
+    "message": "存放应用的公开文案，各处的介绍都由它生成。修改之后，运行 <0/>。<1/> 表示标题还是草稿。标题定稿后把它删掉。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_what_every_app_does_f986cd": {
+    "message": "会处理每个应用都一样的部分，所以 <0/> 只有一个调用：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "this_gives_the_app_and_485b23": {
+    "message": "这样应用就有了 <0/>、<1/>、<2/>、<3/>、<4/> 和崩溃报告。其余内容见 <5>The app layer</5>，比如打开文件和添加你自己的命令。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "starts_with_a_sample_to_47e0d2": {
+    "message": "一开始是一个示例待办列表：Inbox、Starred、Recent 和 Done。把 <0/>、<1/> 以及读取它们的代码换成你自己的数据，并在 <2/> 里绘制你的页面。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "take_the_parts_of_the_de7c0e": {
+    "message": "窗口的各个部分都取自 crate。<0>组件</0>展示每个部分以及绘制它的调用，<1>Crate 库</1>说明每个 crate 的用途。应用从不自己挑颜色或圆角半径，如果有，<2/> 会找出来。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_need_something_that_547b5f": {
+    "message": "如果你需要的东西别的应用有、但没有 crate 提供，先在单独的提交里把它移到 crate 中，并写进该 crate 的 README。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "anything_that_takes_time_such_5d7a1b": {
+    "message": "任何耗时的事，比如读文件夹、解码图片或运行程序，都放到线程里。通过通道把结果传回来，再调用 <0/>。绘制时绝不要等它，否则窗口会卡住。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "give_each_action_a_line_dc55b8": {
+    "message": "每个操作在 <0/> 里写一行。菜单、Quick Actions 和偏好设置里的键盘页面都从那里读取。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_are_kept_in_as_6c85f7": {
+    "message": "设置保存在 <0/> 里，是一行行可以手动编辑的 <1/>。每一项都是 <2/> 里的一个字段，带有它的键和默认值：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "loading_and_saving_are_written_069d37": {
+    "message": "加载和保存都已经写好。这个版本不认识的行会原样保留，截图运行时从不保存。在 <0/> 里把这项设置显示到偏好设置中。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "serves_the_app_s_tools_f3b412": {
+    "message": "通过 <0/> 把应用的工具提供给 AI 助手。新应用有一个，<1/>。把你的工具加到 <3/> 的 <2/> 里，并说明每个工具是读取、更改还是销毁内容。它们会显示在偏好设置的 AI Tools 下。<4>工具的规则</4>在仓库里。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_a_the_right_and_46e63f": {
+    "message": "：加上 <0/>、正确的 <1/>，以及对应它能打开的内容的 <2/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_icon_in_the_e12c8e": {
+    "message": "是 Retro 风格的图标：一个 128×128 的 <0/>，形状用 <1/> 描边，线宽 4，圆角连接，同样的形状向右下各偏移 5 作为硬阴影，使用网站的配色：蓝色 <2/>、黄色 <3/>、粉色 <4/> 和浅蓝色 <5/>。把你的图标和 <6/> 对照一下。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_same_icon_in_bb2ed9": {
+    "message": "是同一图标的 Modern 风格版本，软件包里用的就是它。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "this_draws_the_window_with_ba89f4": {
+    "message": "这会用示例数据绘制窗口，而且从不保存设置。<0/> 顶部的注释列出了布置场景的变量，比如 <1/>。一开始看不到的内容，就为它加一个变量。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "save_the_readme_s_picture_1c1fed": {
+    "message": "把 README 的图片保存为 <0/>。README 已经链接到它，所以在你保存之前那里会缺图。也把应用加进 <1/>。和其他应用的图片保持一致：同样的尺寸和主题、整洁的示例数据、不含任何个人信息。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "every_app_has_to_work_9054f1": {
     "message": "每个应用都必须能配合屏幕阅读器使用，也必须能只靠键盘操作。egui 自带的控件会自己报出名字。手绘的东西要通过 <0/> 提供角色、名称和状态，并且能用 Tab 键到达。规则见 <1>Accessibility</1>。新的共享控件放进 <2/>，屏幕阅读器读不出名字的控件都会让它失败。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "readme_md_the_icon_and_56c890": {
-    "message": "<0>README.md</0>：图标和名称、一句话说明它做什么、状态（<1>Just started</1>：尚未发布；从源码构建）、截图、用简短要点列出功能、如何构建和运行、文件存在哪里，以及它由哪些库构建、各自的许可。",
+  "the_tests_in_start_the_26c441": {
+    "message": "<0/> 里的测试会在一次性的主文件夹中启动程序并绘制窗口。<1/> 会运行应用在推送前应通过的所有检查。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "changelog_md_and_nothing_else_0129f6": {
-    "message": "<0>CHANGELOG.md</0>：暂时只有 <1/>，别的都没有。新内容写进 <2/>：第一个片段 <3/>，要点写给使用它的人看，开头是“Rivet Hello, a new app”。发布时会把这些片段写进更新日志。",
+  "readme_md_what_it_does_c0762e": {
+    "message": "<0>README.md</0>：用简短要点列出功能、如何构建和运行、文件存在哪里，以及它由哪些库构建、各自的许可。<1/> 会写好开头，包括应用的状态。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_new_app_stays_held_918eab": {
-    "message": "新应用在准备好之前一直处于暂不发布状态：像其他应用一样构建和检查，但从不发布。",
+  "changelog_md_writes_an_unreleased_3feaad": {
+    "message": "<0>CHANGELOG.md</0>：<1/> 会写好 Unreleased 一节，里面是第一个版本的那一行。之后就别动这个文件。新内容写进 <2/>，每个改动一个小文件，要点写给使用应用的人看。发布时会把它们写进更新日志。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "add_it_to_and_give_e23a75": {
-    "message": "：把它加进 <0/>，并在 <1/> 里给它一行，带上 <2/>。遍历所有应用的发布命令会跳过暂不发布的应用。",
+  "a_new_app_stays_held_e013b5": {
+    "message": "新应用在准备好之前一直处于暂不发布状态：像其他应用一样构建和检查，但不发布。<0/> 会替你把它加到这些地方：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "cargo_toml_with_under_matching_090590": {
-    "message": "<0>Cargo.toml</0>：<1/>，在 <3/> 下写 <2/>，和那一行保持一致。所有键见 <4>Rivet Build</4>。",
+  "with_4c6f0d": {
+    "message": ", 带有",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "ci_add_it_to_the_d9430a": {
-    "message": "<0>CI</0>：把它加进 <2/> 里的 <1/> 列表，以及 <3/> 描述里的列表。之后 CI 会在每个拉取请求上构建它的 release 程序和 AppImage。",
+  "and_the_catalog_that_rivet_e4ab3c": {
+    "message": "和 <0/>，Rivet Manager 读取的目录",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_123a5e": {
-    "message": "<0>Rivet Manager</0>：把它加进 <3/> 里 <2/> 下的 <1/>，然后运行 <4/>，它会根据每个应用的元数据写出 <5/>；再在 Rivet Manager 的更新日志里加一行。有个测试会检查那里暂不发布的应用是否正好是带 <6/> 的那些。",
+  "the_apps_with_tools_for_308b15": {
+    "message": "，带有 AI 助手工具的应用",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "agents_md_a_row_in_5d774c": {
-    "message": "<0>AGENTS.md</0>：在应用表格里加一行，在它用到的每个 crate 的“used by”表格里也各加一行。",
+  "every_app_s_public_words_b6e7e0": {
+    "message": "，所有应用的公开文案",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_the_comment_at_the_bf778d": {
+    "message": "，以及工作区顶部注释所在的",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "these_are_left_for_you_9c757d": {
+    "message": "这些留给你来做：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ci_add_it_to_in_5efb03": {
+    "message": "<0>CI</0>：把它加进 <2/> 里的 <1/>，以及 <3/> 描述里的列表。之后，拉取请求改动它时，CI 就会构建它的下载文件。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>顶层 README</0>：在 Not released yet 下加一个条目，附上截图。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "docs_a_line_in_for_db09c6": {
-    "message": "<0>docs/</0>：往 crate 里加了什么，就在 <1/> 里写一行；给用户文档的备注写进 <2/>。",
+  "agents_md_the_app_s_ea2e50": {
+    "message": "<0>AGENTS.md</0>：在“Used by”表格里，为它用到的每个 crate 写上应用的名字。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_3f033d": {
-    "message": "应用可以通过一个插件在 Rivet Shell 的面板上放一个项目，或在启动器里加条目，插件的程序就是应用本身：<0/>，用 JSON 行通信。官方插件在 <2>rivetsoft/plugins</2> 的 <1/> 里。Rivet Calendar 和 Rivet Color 是很好的例子。先读<3>编写 Rivet Shell 插件</3>；要加新能力，就为所有插件扩展插件 API，而不是给某一个应用开特例。没有 Shell 时应用也必须能正常工作。",
+  "if_you_added_something_to_8ce28c": {
+    "message": "如果往 crate 里加了东西，也在 <0/> 里写一行。给用户文档的备注写进 <1/>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_can_put_an_8dec54": {
+    "message": "应用可以通过一个插件在 Rivet Shell 的面板上放一个项目，或在启动器里加条目，插件的程序就是应用本身：<0/>，用 JSON 行通信。官方插件在 <2>rivetsoft/plugins</2> 的 <1/> 里。Rivet Calendar 和 Rivet Color 是很好的例子。先读<3>编写 Rivet Shell 插件</3>。如果你的插件需要插件 API 做不到的功能，就以所有插件都能用的方式添加，而不只是给你自己的用。没有 Rivet Shell 时应用也必须能正常工作。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -6723,8 +6895,8 @@
     "message": "<0>即将推出。</0>在本网站的 <1/> 里加上它，带上 <2/> 和截图，这样它会显示 Coming soon 标记，但没有下载。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_f19040": {
-    "message": "<0>正式发布。</0>在 <1/> 的一个拉取请求里，从 <3/> 中删掉 <2/>，从应用的 Cargo.toml 中删掉 <4/>，再运行 <5/>，并在 Rivet Manager 的更新日志里加一行。然后用 <6/>、<7/> 和 <8/> 发布（见<9>发布</9>）。在网站上，删掉 <10/>，并在 <11/> 下添加它的文档。",
+  "released_in_one_pull_request_6c5fd9": {
+    "message": "<0>正式发布。</0>在 <1/> 的一个拉取请求里，从 <3/> 中删掉 <2/>，从应用的 Cargo.toml 中删掉 <4/>，再运行 <5/>。然后用 <6/>、<7/> 和 <8/> 发布（见<9>发布</9>）。在网站上，删掉 <10/>，并在 <11/> 下添加它的文档。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_anatomy_1d1284": {
@@ -6793,10 +6965,6 @@
   },
   "is_one_cargo_workspace_each_64dc7c": {
     "message": "是一个 Cargo 工作空间。<0/> 里的每个文件夹是一个程序，<1/> 里的每个文件夹是程序共用的库。没有哪个应用依赖另一个应用；它们只依赖 crate。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_it_holds_00ba09": {
-    "message": "包含内容",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shared_look_the_theme_19ecca": {

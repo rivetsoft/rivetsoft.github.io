@@ -1049,7 +1049,7 @@
   },
   "terminal_window_a07f4b": {
     "message": "Terminal window",
-    "description": "Shown on 39 pages."
+    "description": "Shown on 40 pages."
   },
   "copy_to_clipboard_d8f482": {
     "message": "Copy to clipboard",
@@ -1341,7 +1341,7 @@
   },
   "file_2c3caf": {
     "message": "File",
-    "description": "Shown on 5 pages."
+    "description": "Shown on 6 pages."
   },
   "local_share_rivet_calendar_name_a9451a": {
     "message": "~/.local/share/rivet-calendar/NAME/",
@@ -1697,7 +1697,7 @@
   },
   "preferences_9dfd34": {
     "message": "Preferences",
-    "description": "Shown on 6 pages."
+    "description": "Shown on 7 pages."
   },
   "ctrl_shift_p_f2f9dd": {
     "message": "Ctrl+Shift+P",
@@ -5023,12 +5023,16 @@
     "message": "Make the app. The name is one word; <0/> is the one-line description people see.",
     "description": "Shown on /docs/labs/build/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "this_makes_a_window_with_b96a72": {
-    "message": "This makes <0/>: a window with a toolbar, a sidebar, menus, Preferences and a settings file, held back from release.",
+  "this_makes_a_window_with_f1487c": {
+    "message": "This makes <0/>: a window with a toolbar, a sidebar, menus, Preferences and a settings file. It opens with a sample to-do list, which you replace with your own data and page. The app is held back from release.",
     "description": "Shown on /docs/labs/build/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "run_it_8c144e": {
     "message": "Run it.",
+    "description": "Shown on /docs/labs/build/."
+  },
+  "the_first_build_takes_several_b7de1f": {
+    "message": "The first build takes several minutes, because it builds every crate the app uses. Later ones are much quicker.",
     "description": "Shown on /docs/labs/build/."
   },
   "check_it_against_the_shared_5f582e": {
@@ -6543,176 +6547,344 @@
     "message": "Building a Rivetsoft app",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "an_outline_for_adding_a_ea8016": {
-    "message": "An outline for adding a new app to the Rivetsoft workspace, from the first folder to its first release.",
+  "what_rivet_build_new_makes_bbac06": {
+    "message": "What rivet-build new makes, file by file, what you change, and how the app gets to its first release.",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "1_the_folder_4ad4f2": {
-    "message": "1. The folder",
+  "1_make_it_3e2605": {
+    "message": "1. Make it",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "2_the_shared_crates_e375c4": {
-    "message": "2. The shared crates",
+  "2_cargo_toml_2627fe": {
+    "message": "2. Cargo.toml",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "3_a_minimal_main_rs_279cfe": {
-    "message": "3. A minimal main.rs",
+  "3_main_rs_e8a876": {
+    "message": "3. main.rs",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "4_settings_978f64": {
-    "message": "4. Settings",
+  "4_the_window_df1c8e": {
+    "message": "4. The window",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "5_data_b36289": {
-    "message": "5. data/",
+  "5_settings_2a73cc": {
+    "message": "5. Settings",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "6_screenshots_a0f756": {
-    "message": "6. Screenshots",
+  "6_tools_for_ai_assistants_653cbb": {
+    "message": "6. Tools for AI assistants",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "7_accessibility_af6726": {
-    "message": "7. Accessibility",
+  "7_icons_and_the_launcher_bae19b": {
+    "message": "7. Icons and the launcher entry",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "8_readme_and_changelog_2805bc": {
-    "message": "8. README and CHANGELOG",
+  "8_screenshots_13b280": {
+    "message": "8. Screenshots",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "9_register_it_held_back_0383f9": {
-    "message": "9. Register it, held back",
+  "9_accessibility_4a85ba": {
+    "message": "9. Accessibility",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "10_a_shell_plugin_if_fda862": {
-    "message": "10. A Shell plugin, if it fits",
+  "10_tests_and_the_check_b7237e": {
+    "message": "10. Tests and the check",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "11_from_held_to_released_5640fc": {
-    "message": "11. From held to released",
+  "11_readme_and_changelog_340e3c": {
+    "message": "11. README and CHANGELOG",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "this_is_how_rivet_long_5ea7a5": {
-    "message": "This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and Rivet Manager TUI were added, step by step. Each step names the files to touch. Read <0>Working on the code</0> first, and open an issue to talk about the app before you write much of it.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "makes_most_of_this_for_1f59ca": {
-    "message": "makes most of this for you: the folder, a <0/> that builds, the settings file, <1/>, the screenshot hooks, the README and changelog, and the app’s place in the lists, held back. Start with <2>Getting started</2>; this page says what each piece is for, and what’s left to do by hand.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "the_example_app_here_is_b8e31f": {
-    "message": "The example app here is called Rivet Hello: <0/>, package and program <1/>.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "the_workspace_takes_in_every_68a3aa": {
-    "message": "The workspace takes in every folder under <0/>, so there’s nothing to add to the top <1/> but a line in its comment that lists the apps. The app’s own <2/>:",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "says_what_the_app_is_a70a5d": {
-    "message": "says what the app is, for <0>Rivet Build</0> and the release scripts. Every folder in <1/> needs it, and CI checks that it matches <2/>. <3/> writes it for you.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "use_the_same_eframe_version_5c9d68": {
-    "message": "Use the same eframe version and features as the other apps. Default features are off, so <0/> has to be named for screen readers to work. Every other dependency gets a comment saying what it is for.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "makes_the_app_look_like_bd9ca1": {
-    "message": "makes the app look like the others. Call <0/> first in every frame: it loads the desktop’s font, applies the theme from a light or dark choice and an accent, and follows the desktop’s colors while the app runs. It also has the quick panel (<1/>, for <2/>), windows inside the app for Preferences and About (<3/>), tabs, small drawn controls (<4/>), icons, and code colors. An app never picks a color or a corner radius of its own.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "draws_the_window_in_memory_c8de0b": {
-    "message": "draws the window in memory for <0/> (<1/> and <2/>), and has the accessibility checks.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "through_call_first_in_use_8adbaf": {
-    "message": ", through <0/>: call <1/> first in <2/>. Use <3/> for anything that caches pictures or other big things.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "for_the_user_s_folders_f2fa64": {
-    "message": "for the user’s folders (<0/>), file types, default apps and launching (<1/>), the trash, the file picker (<2/>), and crash reports (<3/>).",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "need_something_an_app_already_f32b10": {
-    "message": "Need something an app already has but no crate does? Lift it into a crate first, in its own commit, and say so in the crate’s README.",
+  "12_where_the_app_is_6068e9": {
+    "message": "12. Where the app is listed",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "this_compiles_against_the_crates_6412db": {
-    "message": "This compiles against the crates on <0/> and passes clippy. It opens a window in Rivetsoft’s look, follows the desktop’s colors, keeps a settings file, and draws itself into a PNG with <1/>.",
+  "13_a_shell_plugin_if_e93e5b": {
+    "message": "13. A Shell plugin, if it fits",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "14_from_held_to_released_28c47c": {
+    "message": "14. From held to released",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "makes_an_app_that_already_7b1233": {
+    "message": "makes an app that already runs: a window with a sample to-do list, menus, Preferences, a settings file, a tool for AI assistants and tests. You replace the list with your own data and page.",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "this_page_says_what_each_37de41": {
+    "message": "This page says what each file is for, what you change, and how the app gets to its first release. Start with <0>Getting started</0> to install Rivet Build. Read <1>Working on the code</1> too, and open an issue to talk about the app before you write much of it.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_real_app_splits_this_349d32": {
-    "message": "A real app splits this up the way the others do: <0/> for the options, <1/> for the window, <2/> for the settings file. Add <3/>, <4/> (Rivet Long Shot’s is a good model) and the crash reporter (<5/>, with <6/> set in screenshot runs).",
+  "builds_the_app_and_opens_ba5a82": {
+    "message": "builds the app and opens its window. The first build takes several minutes, because it builds every crate the app uses. Later ones are much quicker.",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "makes_these_files_in_2fba40": {
+    "message": "makes these files in <0/>:",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "anything_that_takes_time_such_c5b1e8": {
-    "message": "Anything that takes time, such as reading a folder, decoding a picture or running a program, goes on a thread. Send the result back over a channel and call <0/>; the frame never waits.",
+  "what_it_holds_00ba09": {
+    "message": "What it holds",
+    "description": "Shown on /docs/labs/build/step-by-step/, /docs/labs/contributing/."
+  },
+  "what_you_do_with_it_676010": {
+    "message": "What you do with it",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "cargo_toml_1b290e": {
+    "message": "Cargo.toml",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "the_crates_it_uses_and_f7c2ff": {
+    "message": "The crates it uses, and what Rivet Build knows about it",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "add_what_you_need_a49ea5": {
+    "message": "Add what you need",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "src_main_rs_4b569f": {
+    "message": "src/main.rs",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "how_the_program_starts_ce0ddb": {
+    "message": "How the program starts",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "add_commands_if_it_has_824b71": {
+    "message": "Add commands, if it has any",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "src_app_rs_a841ae": {
+    "message": "src/app.rs",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "the_window_toolbar_sidebar_page_19cec6": {
+    "message": "The window: toolbar, sidebar, page, menus and sample data",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "put_in_your_own_data_1cafe6": {
+    "message": "Put in your own data and page",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "src_keys_rs_1e6dde": {
+    "message": "src/keys.rs",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "every_action_and_its_key_ae9c2e": {
+    "message": "Every action and its key",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "add_your_actions_a6b479": {
+    "message": "Add your actions",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "src_prefs_rs_d8e715": {
+    "message": "src/prefs.rs",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "add_your_settings_18dc55": {
+    "message": "Add your settings",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "src_settings_rs_289315": {
+    "message": "src/settings.rs",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "the_settings_it_keeps_ee7a59": {
+    "message": "The settings it keeps",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "add_a_field_for_each_10f8d0": {
+    "message": "Add a field for each one",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "src_mcp_rs_c09387": {
+    "message": "src/mcp.rs",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "its_tools_for_ai_assistants_609d46": {
+    "message": "Its tools for AI assistants",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "add_your_tools_470fbb": {
+    "message": "Add your tools",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "tests_smoke_rs_8a810b": {
+    "message": "tests/smoke.rs",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "tests_that_start_the_program_2d0601": {
+    "message": "Tests that start the program and draw its window",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "add_your_own_3e76e8": {
+    "message": "Add your own",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "data_75f03e": {
+    "message": "data/",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "the_launcher_entry_and_two_98da45": {
+    "message": "The launcher entry and two placeholder icons",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "draw_the_icons_6bd45d": {
+    "message": "Draw the icons",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "a_first_version_of_each_21615d": {
+    "message": "A first version of each",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "write_the_readme_d2fc1d": {
+    "message": "Write the README",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "it_also_lists_the_app_457647": {
+    "message": "It also lists the app in the files that name every app, held back from release. To take all of it out again, run <0/>.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "settings_live_in_as_lines_e72c53": {
-    "message": "Settings live in <0/> (<1/>), as <2/> lines a person can edit by hand. Skip keys you don’t know, so a file from a newer version still loads, and never save during a screenshot run. Write a test that a settings value goes through <3/> and <4/> unchanged.",
+  "it_asks_for_rust_1_e1fa1b": {
+    "message": "It asks for Rust 1.95 or later. These are the dependencies:",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "use_the_same_eframe_version_6d68e6": {
+    "message": "Use the same eframe version and features as the other apps. Default features are off, so <0/> has to be named for screen readers to work. When you add a dependency, give it a comment that says what it’s for.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_and_a_one_line_90bbac": {
-    "message": ": <0/>, a <1/> and a one-line <2/>, <3/> (or <4/>), <5/>, <6/>, the right <7/>, and <8/> for what it opens.",
+  "what_rivet_build_and_the_2c97b2": {
+    "message": "What <0>Rivet Build</0> and the release scripts know about the app is in the same file:",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_icon_in_the_house_72e817": {
-    "message": ": the icon in the house style. A 128 by 128 <0/>, shapes outlined in <1/> at a stroke of 4 with round joins, a hard shadow of the same shapes moved 5 down and right, and the site’s colors: blue <2/>, yellow <3/>, pink <4/> and light blue <5/>. Open <6/> beside yours.",
+  "holds_the_app_s_public_76c65b": {
+    "message": "holds the app’s public words, and every listing is made from them. After you change them, run <0/>. <1/> marks the headline as a draft. Remove it when the headline is final.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "runs_the_app_through_with_f01212": {
-    "message": "runs the app through <0/>, with sample data, and never saves settings. Add environment variables that set up each scene, named <1/> and read only in screenshot runs, with a comment saying what each does. <2/>, <3/> and <4/> work in every app that runs through <5/>; the <6/> above calls <7/> with a fixed size instead.",
+  "does_what_every_app_does_f986cd": {
+    "message": "does what every app does the same way, so <0/> is one call:",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "make_the_sample_data_with_ce1350": {
-    "message": "Make the sample data with a script in <0/> (Rivet Cinema’s makes its own sample media), add the app to <1/> or a script of its own, and save the README picture as <2/>. Match the other apps’ pictures: the same size and theme, tidy sample data, nothing personal.",
+  "this_gives_the_app_and_485b23": {
+    "message": "This gives the app <0/>, <1/>, <2/>, <3/>, <4/> and crash reports. <5>The app layer</5> has the rest, such as opening files and adding commands of your own.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "starts_with_a_sample_to_47e0d2": {
+    "message": "starts with a sample to-do list: Inbox, Starred, Recent and Done. Replace <0/>, <1/> and the code that reads them with your own data, and draw your page in <2/>.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "take_the_parts_of_the_de7c0e": {
+    "message": "Take the parts of the window from the crates. <0>Components</0> shows each one with the call that draws it, and <1>The crates</1> says what each crate is for. An app never picks a color or a corner radius of its own, and <2/> finds the places where it does.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "if_you_need_something_that_547b5f": {
+    "message": "If you need something that another app has but no crate does, move it into a crate first, in its own commit, and add it to the crate’s README.",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "anything_that_takes_time_such_5d7a1b": {
+    "message": "Anything that takes time, such as reading a folder, decoding a picture or running a program, goes on a thread. Send the result back over a channel and call <0/>. Never wait for it while drawing, or the window freezes.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "give_each_action_a_line_dc55b8": {
+    "message": "Give each action a line in <0/>. The menus, Quick Actions and the Keyboard page in Preferences all read it from there.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "settings_are_kept_in_as_6c85f7": {
+    "message": "Settings are kept in <0/>, as <1/> lines a person can edit by hand. Each one is a field in <2/> with its key and default:",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "loading_and_saving_are_written_069d37": {
+    "message": "Loading and saving are written for you. A line that this version doesn’t know is kept as it was, and screenshot runs never save. Show the setting in Preferences, in <0/>.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "serves_the_app_s_tools_f3b412": {
+    "message": "serves the app’s tools to AI assistants, through <0/>. A new app has one, <1/>. Add yours to <2/> in <3/>, and say whether each one reads, changes or destroys something. They show up in Preferences, under AI Tools. <4>The rules for tools</4> are in the repository.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "add_a_the_right_and_46e63f": {
+    "message": ": add a <0/>, the right <1/>, and <2/> for what it opens.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "is_the_icon_in_the_e12c8e": {
+    "message": "is the icon in the Retro style: a 128 by 128 <0/>, shapes outlined in <1/> at a stroke of 4 with round joins, a hard shadow of the same shapes moved 5 down and right, and the site’s colors: blue <2/>, yellow <3/>, pink <4/> and light blue <5/>. Compare yours with <6/>.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "is_the_same_icon_in_bb2ed9": {
+    "message": "is the same icon in the Modern style, the one packages ship.",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "this_draws_the_window_with_ba89f4": {
+    "message": "This draws the window with its sample data, and never saves settings. The comment at the top of <0/> lists the variables that set up a scene, such as <1/>. Add one for anything you can’t see at the start.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "save_the_readme_s_picture_1c1fed": {
+    "message": "Save the README’s picture as <0/>. The README already links to it, so the picture is missing there until you do. Add the app to <1/> as well. Match the other apps’ pictures: the same size and theme, tidy sample data, nothing personal.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "every_app_has_to_work_9054f1": {
     "message": "Every app has to work with a screen reader and the keyboard alone. egui’s own widgets name themselves. Anything drawn by hand gets a role, a name and its state through <0/>, and can be reached with Tab. <1>Accessibility</1> has the rules. A new shared control goes in <2/>, which fails on any control a screen reader can’t name.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "readme_md_the_icon_and_56c890": {
-    "message": "<0>README.md</0>: the icon and name, one line on what it does, its status (<1>Just started</1>: not released yet; build it from source), the screenshot, what it does in short bullets, how to build and run it, where its files are kept, and what it’s built from with each library’s license.",
+  "the_tests_in_start_the_26c441": {
+    "message": "The tests in <0/> start the program in a throwaway home and draw its window. <1/> runs all the checks your app should pass before you push.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "changelog_md_and_nothing_else_0129f6": {
-    "message": "<0>CHANGELOG.md</0>: <1/> and nothing else yet. What’s new goes in <2/>: a first fragment, <3/>, with bullets written for the person using it, starting with “Rivet Hello, a new app”. A release writes the fragments into the changelog.",
+  "readme_md_what_it_does_c0762e": {
+    "message": "<0>README.md</0>: what it does, in short bullets, how to build and run it, where its files are kept, and what it’s built from with each library’s license. <1/> writes the start of it, with the app’s status.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_new_app_stays_held_918eab": {
-    "message": "A new app stays held until it’s ready: built and checked like the others, but never released.",
+  "changelog_md_writes_an_unreleased_3feaad": {
+    "message": "<0>CHANGELOG.md</0>: <1/> writes an Unreleased section with the first version’s line. After that, leave the file alone. What’s new goes in <2/>, one small file for each change, with bullets written for the person using the app. A release writes them into the changelog.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "a_new_app_stays_held_e013b5": {
+    "message": "A new app stays held until it’s ready: built and checked like the others, but not released. <0/> adds it to these for you:",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "with_4c6f0d": {
+    "message": ", with",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "add_it_to_and_give_e23a75": {
-    "message": ": add it to <0/> and give it a line in <1/> with <2/>. Release commands that go through every app pass over a held one.",
+  "and_the_catalog_that_rivet_e4ab3c": {
+    "message": "and <0/>, the catalog that Rivet Manager reads",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "cargo_toml_with_under_matching_090590": {
-    "message": "<0>Cargo.toml</0>: <1/>, with <2/> under <3/>, matching that line. <4>Rivet Build</4> has every key.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  "the_apps_with_tools_for_308b15": {
+    "message": ", the apps with tools for AI assistants",
+    "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "ci_add_it_to_the_d9430a": {
-    "message": "<0>CI</0>: add it to the <1/> list in <2/>, and to the list in <3/>’s description. CI then builds its release program and AppImage on every pull request.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  "every_app_s_public_words_b6e7e0": {
+    "message": ", every app’s public words",
+    "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "rivet_manager_add_it_to_123a5e": {
-    "message": "<0>Rivet Manager</0>: add it to <1/> under <2/> in <3/> and run <4/>, which writes <5/> from each app’s metadata, and add a line in Rivet Manager’s changelog. A test checks that the apps held there are the ones with <6/>.",
-    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  "and_the_comment_at_the_bf778d": {
+    "message": ", and the comment at the top of the workspace’s",
+    "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "agents_md_a_row_in_5d774c": {
-    "message": "<0>AGENTS.md</0>: a row in the table of apps, and in the “used by” table for each crate it uses.",
+  "these_are_left_for_you_9c757d": {
+    "message": "These are left for you:",
+    "description": "Shown on /docs/labs/build/step-by-step/."
+  },
+  "ci_add_it_to_in_5efb03": {
+    "message": "<0>CI</0>: add it to <1/> in <2/>, and to the list in <3/>’s description. CI then builds its downloads when a pull request changes it.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>The top README</0>: an entry under Not released yet, with its screenshot.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "docs_a_line_in_for_db09c6": {
-    "message": "<0>docs/</0>: a line in <1/> for anything added to a crate, and notes for the user docs in <2/>.",
+  "agents_md_the_app_s_ea2e50": {
+    "message": "<0>AGENTS.md</0>: the app’s name in the “Used by” table, for each crate it uses.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "an_app_can_put_an_3f033d": {
-    "message": "An app can put an item on Rivet Shell’s panel or entries in its launcher through a plugin whose program is the app itself: <0/>, speaking JSON lines. Official plugins live in <1/> in <2>rivetsoft/plugins</2>. Rivet Calendar and Rivet Color are good examples. Read <3>Writing a Rivet Shell plugin</3> first, and add a new ability to the plugin API for every plugin rather than special-casing one app. The app must still work with no shell.",
+  "if_you_added_something_to_8ce28c": {
+    "message": "If you added something to a crate, add a line to <0/> too. Notes for the user docs go in <1/>.",
+    "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "an_app_can_put_an_8dec54": {
+    "message": "An app can put an item on Rivet Shell’s panel or entries in its launcher through a plugin whose program is the app itself: <0/>, speaking JSON lines. Official plugins live in <1/> in <2>rivetsoft/plugins</2>. Rivet Calendar and Rivet Color are good examples. Read <3>Writing a Rivet Shell plugin</3> first. If your plugin needs something the plugin API can’t do, add it in a way every plugin can use, not only yours. The app must still work without Rivet Shell.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -6723,8 +6895,8 @@
     "message": "<0>Coming soon.</0> Add it to <1/> on this website with <2/> and its screenshot, so it shows with a Coming soon badge and no downloads.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "released_in_one_pull_request_f19040": {
-    "message": "<0>Released.</0> In one pull request in <1/>, remove <2/> from <3/> and <4/> from the app’s Cargo.toml, and run <5/>, with a line in Rivet Manager’s changelog. Then <6/>, <7/> and <8/> make the release (see <9>Releasing</9>). On the website, remove <10/> and add its docs under <11/>.",
+  "released_in_one_pull_request_6c5fd9": {
+    "message": "<0>Released.</0> In one pull request in <1/>, remove <2/> from <3/> and <4/> from the app’s Cargo.toml, and run <5/>. Then <6/>, <7/> and <8/> make the release (see <9>Releasing</9>). On the website, remove <10/> and add its docs under <11/>.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "next_anatomy_1d1284": {
@@ -6794,10 +6966,6 @@
   "is_one_cargo_workspace_each_64dc7c": {
     "message": "is one Cargo workspace. Each folder in <0/> is a program, and each folder in <1/> is a library the programs share. No app depends on another app; they only depend on crates.",
     "description": "Shown on /docs/labs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "what_it_holds_00ba09": {
-    "message": "What it holds",
-    "description": "Shown on /docs/labs/contributing/."
   },
   "the_shared_look_the_theme_19ecca": {
     "message": "The shared look: the theme, the desktop’s colors followed live, fonts, icon themes, Rivetsoft’s own icons, the quick panel, windows inside an app, code colors",
