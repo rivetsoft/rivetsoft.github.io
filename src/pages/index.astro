@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import { apps, repoUrl, words } from "../data/apps";
-import { catalog, managerDownload, managerFreeBSD, releasesLink } from "../data/releases";
+import { catalog, managerDownload, managerFreeBSD } from "../data/releases";
 import { mixtape } from "../data/mixtape";
 import { screenshot, shotSizes } from "../data/shots";
 import Screenshot from "../components/Screenshot.astro";
@@ -150,14 +150,6 @@ const developers = [
         />
       ))}
     </div>
-    {
-      managerDownload && (
-        <a class="statement-pill" href={releasesLink("manager")}>
-          <img src={url("rivet-manager.svg")} width="20" height="20" alt="" />
-          Rivet Manager {managerDownload.release.version} · Released
-        </a>
-      )
-    }
     <h1>Linux apps and a desktop <span>In perfect harmony</span></h1>
     <p class="statement-lede">
       One design and one feel across Rivetsoft's apps, down to the colors. Use them by themselves or together as an immersive desktop
