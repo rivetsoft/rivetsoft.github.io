@@ -1,0 +1,131 @@
+---
+title: Buckingbar in CI
+description: How to run cargo buckingbar check in GitHub Actions, make it fail the build, set it up in buckingbar.toml, and add the lint pack.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Buckingbar isn't finished, and its API will change without notice.
+</Aside>
+
+## Run the check in GitHub Actions
+
+```yaml
+name: Buckingbar
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo install --git https://github.com/rivetsoft/buckingbar cargo-buckingbar
+      - run: cargo buckingbar check --format markdown >> "$GITHUB_STEP_SUMMARY"
+      - run: cargo buckingbar check
+```
+
+The first check puts a table of what each package touches on the run's summary page. The second prints
+the findings in the log.
+
+There's an action that does the same. Buckingbar has no releases yet, so have it build from source:
+
+```yaml
+      - uses: rivetsoft/buckingbar@main
+        with:
+          install: source
+```
+
+Its `args` go to `check`, such as `args: --deny`.
+
+## Make it fail the build
+
+At first the check only reports. Once your packages are declared and the findings are gone, change one
+line in `buckingbar.toml`:
+
+```toml
+phase = "deny"
+```
+
+After that, any finding fails the check. Exceptions to the lint pack are listed but never fail it. To try
+it once without changing the file, run `cargo buckingbar check --deny`.
+
+## Options
+
+| Option | What it does |
+| --- | --- |
+| `--deny` | Fails on any finding, whatever `phase` says |
+| `--format FORMAT` | `table` (the default), `markdown` or `json` |
+| `-p`, `--package NAME` | Checks only this package. Repeat it for more. |
+| `--manifest-path PATH` | The Cargo.toml to check |
+| `--features LIST`, `--all-features`, `--no-default-features` | Which features are on, as for Cargo |
+| `--offline` | Keeps Cargo off the network |
+
+It exits with 0 when it passes, 1 when findings fail it, and 2 when it can't run.
+
+The other commands are `cargo buckingbar init`, which writes the two config files and leaves any that are
+already there, and `cargo buckingbar pack`, which prints the lint pack.
+
+## buckingbar.toml
+
+It goes at the top of your workspace.
+
+```toml
+version = 1
+phase = "warn"
+
+[crates]
+my-http-wrapper = ["net"]
+
+[ban]
+crates = ["gtk*", "qt*"]
+```
+
+| Key | What it does | Default |
+| --- | --- | --- |
+| `version` | The file's format, which is 1 | |
+| `phase` | `"warn"` only reports, and `"deny"` fails on any finding | `"warn"` |
+| `table` | Where declarations are, under `[package.metadata]` | `"buckingbar"` |
+| `[crates]` | What a dependency reaches: `net`, `listen`, `bus`, `secrets` or `exec`. It wins over the built-in table. | |
+| `[ban] crates` | Crates no package may depend on. `*` stands for anything. | None |
+
+## The lint pack
+
+The lint pack has Clippy report standard library calls that go around a door. `cargo buckingbar init`
+writes its `clippy.toml` and prints a block for your workspace's Cargo.toml. Add that block, and put this
+in each package:
+
+```toml
+[lints]
+workspace = true
+```
+
+| Clippy reports | Use this |
+| --- | --- |
+| `std::process::Command::new` | `program!` or `run::person_line` |
+| `std::process::Command::env_clear` | `Program::env_clear().pass_env(…)` |
+| `std::fs::write`, `File::create`, `std::fs::rename` | `fs::write_atomic`, `fs::write_private` or `fs::create_new` |
+| `std::env::set_var`, `std::env::remove_var` | `env::set_before_threads` |
+| `std::env::temp_dir` | `fs::private_temp`, or `testing::TempDir` in tests |
+| `TcpStream::connect`, `TcpListener::bind` | `net::connect`, `net::listen` or `net::Curl` |
+| `UdpSocket::bind` | There's no door for UDP. Declare `net` and make an exception. |
+
+These are warnings. To have them fail your build, run `cargo clippy -- -D warnings` in CI.
+
+The block also warns about `unwrap`, `expect`, `dbg!`, `todo!`, printing to standard output, and `unsafe` blocks
+without a `// SAFETY:` comment.
+
+### Make an exception
+
+When you do need the plain call, say why:
+
+```rust
+#[expect(clippy::disallowed_methods, reason = "the door can't bind UDP")]
+let socket = std::net::UdpSocket::bind("127.0.0.1:0")?;
+```
+
+`cargo buckingbar check` lists every exception.

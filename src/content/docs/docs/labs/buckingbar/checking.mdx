@@ -1,0 +1,118 @@
+---
+title: What Buckingbar checks
+description: The eight words a crate uses to declare what it touches, what cargo buckingbar check compares them with, and what it can't see.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Buckingbar isn't finished, and its API will change without notice.
+</Aside>
+
+Each crate says what it touches in its Cargo.toml. Buckingbar then compares that with the crate's code
+and its dependencies. It's a seatbelt, not a sandbox: it catches mistakes in code written in good faith.
+
+## Declare what a crate touches
+
+```toml
+[package.metadata.buckingbar]
+exec = ["git"]
+secrets = true
+write = "own"
+```
+
+| Word | Values | When you leave it out |
+| --- | --- | --- |
+| `exec` | The programs it runs, by name. Add `"any"` for programs chosen at run time. | It runs none |
+| `net` | `true` or `false` | `false` |
+| `listen` | `false`, `"loopback"` for this computer only, or `"any"` | `false` |
+| `bus` | `false`, `"session"`, `"system"` or `"both"`, for D-Bus | `false` |
+| `secrets` | `true` or `false`, for keys, tokens and passwords | `false` |
+| `read` | `"own"`, `"home"` or `"anywhere"` | `"own"` |
+| `write` | `false`, `"own"`, `"home"` or `"anywhere"` | `false` |
+| `unsafe` | `true` or `false` | `false` |
+
+`"own"` means the crate's own files, and `"home"` means files in the person's home folder.
+
+Running a program chosen at run time needs a reason:
+
+```toml
+exec = ["any", "git"]
+reasons = { exec-any = "opens the editor named in the settings" }
+```
+
+`"any"` doesn't cover the programs you name in the code, so list those too.
+
+An unknown word is a finding, so a typo doesn't pass quietly.
+
+## Three places it catches a mistake
+
+| Where | What it catches |
+| --- | --- |
+| The build | A program you run with `program!` that isn't under `exec`, and a network or listening [door](/docs/labs/buckingbar/doors/) the crate didn't declare |
+| Clippy, with the [lint pack](/docs/labs/buckingbar/ci/#the-lint-pack) | Calls that go around the doors, such as `std::process::Command::new` |
+| `cargo buckingbar check` | Dependencies that reach further than the crate says, and what's left in the source |
+
+[The keyring demo](https://github.com/rivetsoft/buckingbar/blob/main/examples/keyring-demo) shows all
+three. It's a small app that stores passwords and declares no network. We add a call to `curl` in three
+ways, and each one is caught:
+
+1. With `program!("curl")`, the build stops:
+
+   ```text
+   error: keyring-demo doesn't declare `exec = ["curl"]` in Cargo.toml
+   ```
+
+2. With `std::process::Command`, Clippy reports it and names the door to use.
+3. In a helper crate that declares `net = true`, the check reports it:
+
+   ```text
+   deny  keyring-demo says no network, but keyring-helper (a dependency) declares net.
+         fix: add `net = true` to [package.metadata.buckingbar] in examples/keyring-demo/Cargo.toml, or drop the dependency
+   ```
+
+## What the check reports
+
+| Finding | What it means |
+| --- | --- |
+| `undeclared` | The package has no declaration |
+| `invalid-declaration` | The declaration can't be read |
+| `dependency-reaches-more` | A dependency uses something the package didn't declare |
+| `missing-reason` | `"any"` is under `exec` with no reason |
+| `undeclared-exec` | The source uses `std::process::Command`, and `exec` is empty |
+| `undeclared-net` | The source opens a socket, and `net` isn't declared |
+| `undeclared-listen` | The source listens for connections, and `listen` isn't declared |
+| `undeclared-unsafe` | The source has `unsafe` code, and `unsafe` isn't declared |
+| `missing-forbid` | The package declares no `unsafe` but doesn't say `#![forbid(unsafe_code)]` |
+| `unguarded-ffi` | An `extern "C" fn` doesn't start with `ffi::guard` |
+| `banned-crate` | The package depends on a crate you banned |
+
+It also lists every exception to the lint pack, counts `unsafe` and calls to `Secret::expose`, and sums
+up each package in a line such as:
+
+```text
+touches: secrets · own files · programs you choose
+```
+
+## How it knows about dependencies
+
+The check follows every normal dependency. For each crate, it uses the first of these it finds:
+
+1. What you wrote under `[crates]` in `buckingbar.toml`.
+2. Its own table of well-known crates. It says, for example, that `reqwest` uses the network and `zbus`
+   uses D-Bus.
+3. The crate's own declaration, if it has one.
+
+If there's none, it looks at that crate's dependencies and says nothing about the crate itself.
+Dependencies used only for tests or builds aren't counted.
+
+## What it doesn't see
+
+- It doesn't compare `read`, `write`, `secrets` and `bus` with your own source. For those it only compares
+  your dependencies with what you declared.
+- Once a crate lists any program under `exec`, the check no longer reports its `std::process::Command` calls.
+  The lint pack still does.
+- The source scan looks for known calls by name, so one written another way gets past it.
+- Code inside `#[cfg(test)]` modules isn't scanned.
+
+The [overview's limits](/docs/labs/buckingbar/#limits) cover what Buckingbar as a whole doesn't do.
