@@ -3,7 +3,7 @@ title: Building a Rivetsoft app
 description: What rivet-build new makes, file by file, what you change, and how the app gets to its first release.
 ---
 
-`rivet-build new` makes an app that already runs: a window with a sample to-do list, menus, Preferences, a settings file, a tool for AI assistants and tests. You replace the list with your own part.
+`rivet-build new` makes an app that already runs: a window with a sample to-do list, menus, Preferences, a settings file, a tool for AI assistants and tests. You replace the list with your own data and page.
 
 This page says what each file is for, what you change, and how the app gets to its first release. Start with [Getting started](/docs/labs/build/) to install Rivet Build. Read [Working on the code](/docs/labs/contributing/) too, and open an issue to talk about the app before you write much of it.
 
@@ -56,7 +56,7 @@ rivet-menu = { path = "../../crates/rivet-menu" }
 eframe = { version = "0.37.0", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "wayland", "x11"] }
 ```
 
-Use the same eframe version and features as the other apps. Default features are off, so `accesskit` has to be named for screen readers to work. Every other dependency gets a comment saying what it is for.
+Use the same eframe version and features as the other apps. Default features are off, so `accesskit` has to be named for screen readers to work. When you add a dependency, give it a comment that says what it's for.
 
 What [Rivet Build](/docs/labs/rivet-build/) and the release scripts know about the app is in the same file:
 
@@ -86,7 +86,7 @@ dist = "rivet-stopwatch"
 held = true
 ```
 
-`[package.metadata.rivet.copy]` holds the app's public words, and every listing is made from them. After you change them, run `rivet-build copy sync`. `pending = true` marks the headline as a draft.
+`[package.metadata.rivet.copy]` holds the app's public words, and every listing is made from them. After you change them, run `rivet-build copy sync`. `pending = true` marks the headline as a draft. Remove it when the headline is final.
 
 ## 3. main.rs
 
@@ -111,9 +111,9 @@ This gives the app `--help`, `--version`, `--install-desktop-entry`, `--screensh
 
 Take the parts of the window from the crates. [Components](/docs/labs/build/components/) shows each one with the call that draws it, and [The crates](/docs/labs/build/crates/) says what each crate is for. An app never picks a color or a corner radius of its own, and `rivet-build check` finds the places where it does.
 
-Need something an app already has but no crate does? Lift it into a crate first, in its own commit, and say so in the crate's README.
+If you need something that another app has but no crate does, move it into a crate first, in its own commit, and add it to the crate's README.
 
-Anything that takes time, such as reading a folder, decoding a picture or running a program, goes on a thread. Send the result back over a channel and call `ctx.request_repaint()`; the frame never waits.
+Anything that takes time, such as reading a folder, decoding a picture or running a program, goes on a thread. Send the result back over a channel and call `ctx.request_repaint()`. Never wait for it while drawing, or the window freezes.
 
 Give each action a line in `src/keys.rs`. The menus, Quick Actions and the Keyboard page in Preferences all read it from there.
 
@@ -135,7 +135,7 @@ Loading and saving are written for you. A line that this version doesn't know is
 ## 7. Icons and the launcher entry
 
 - **`data/rivet-stopwatch.desktop`**: add a `GenericName`, the right `Categories`, and `MimeType` for what it opens.
-- **`data/rivet-stopwatch.svg`** is the icon in the Retro style: a 128 by 128 `viewBox`, shapes outlined in `#24121b` at a stroke of 4 with round joins, a hard shadow of the same shapes moved 5 down and right, and the site's colors: blue `#0084b8`, yellow `#fff270`, pink `#d53f8c` and light blue `#40a3ca`. Open `apps/rivet-longshot/data/rivet-longshot.svg` beside yours.
+- **`data/rivet-stopwatch.svg`** is the icon in the Retro style: a 128 by 128 `viewBox`, shapes outlined in `#24121b` at a stroke of 4 with round joins, a hard shadow of the same shapes moved 5 down and right, and the site's colors: blue `#0084b8`, yellow `#fff270`, pink `#d53f8c` and light blue `#40a3ca`. Compare yours with `apps/rivet-longshot/data/rivet-longshot.svg`.
 - **`data/rivet-stopwatch-modern.svg`** is the same icon in the Modern style, the one packages ship.
 
 ## 8. Screenshots
@@ -147,7 +147,7 @@ rivet-build shot stopwatch /tmp/preferences.png RIVET_STOPWATCH_PREFS=general
 
 This draws the window with its sample data, and never saves settings. The comment at the top of `src/app.rs` lists the variables that set up a scene, such as `RIVET_STOPWATCH_THEME=light`. Add one for anything you can't see at the start.
 
-Save the README's picture as `docs/screenshots/rivet-stopwatch-wide.png`. The README already shows it, so it's a broken picture until you do. Add the app to `utilities/lib/app-screenshots.sh` as well. Match the other apps' pictures: the same size and theme, tidy sample data, nothing personal.
+Save the README's picture as `docs/screenshots/rivet-stopwatch-wide.png`. The README already links to it, so the picture is missing there until you do. Add the app to `utilities/lib/app-screenshots.sh` as well. Match the other apps' pictures: the same size and theme, tidy sample data, nothing personal.
 
 ## 9. Accessibility
 
@@ -160,7 +160,7 @@ cargo test -p rivet-stopwatch
 rivet-build check stopwatch
 ```
 
-The tests in `tests/smoke.rs` start the program in a throwaway home and draw its window. `check` runs everything to run before you push.
+The tests in `tests/smoke.rs` start the program in a throwaway home and draw its window. `check` runs all the checks your app should pass before you push.
 
 ## 11. README and CHANGELOG
 
@@ -169,7 +169,7 @@ The tests in `tests/smoke.rs` start the program in a throwaway home and draw its
 
 ## 12. Where the app is listed
 
-A new app stays held until it's ready: built and checked like the others, but never released. `new` adds it to these, and you don't edit them by hand:
+A new app stays held until it's ready: built and checked like the others, but not released. `new` adds it to these for you:
 
 - `utilities/lib/apps.sh`, with `HOLD=1`
 - `rivet.toml` and `crates/rivet-install/catalog.json`, the catalog that Rivet Manager reads
@@ -187,10 +187,10 @@ If you added something to a crate, add a line to `docs/shared-crates.md` too. No
 
 ## 13. A Shell plugin, if it fits
 
-An app can put an item on Rivet Shell's panel or entries in its launcher through a plugin whose program is the app itself: `rivet-stopwatch shell-plugin`, speaking JSON lines. Official plugins live in `shell/plugins/NAME/plugin.conf` in [rivetsoft/plugins](https://github.com/rivetsoft/plugins). Rivet Calendar and Rivet Color are good examples. Read [Writing a Rivet Shell plugin](/docs/labs/plugins/shell/) first, and add a new ability to the plugin API for every plugin rather than special-casing one app. The app must still work with no shell.
+An app can put an item on Rivet Shell's panel or entries in its launcher through a plugin whose program is the app itself: `rivet-stopwatch shell-plugin`, speaking JSON lines. Official plugins live in `shell/plugins/NAME/plugin.conf` in [rivetsoft/plugins](https://github.com/rivetsoft/plugins). Rivet Calendar and Rivet Color are good examples. Read [Writing a Rivet Shell plugin](/docs/labs/plugins/shell/) first. If your plugin needs something the plugin API can't do, add it in a way every plugin can use, not only yours. The app must still work without Rivet Shell.
 
 ## 14. From held to released
 
 1. **Held.** Merged with `HOLD=1`. People build it from source.
 2. **Coming soon.** Add it to `src/data/apps.ts` on this website with `comingSoon: true` and its screenshot, so it shows with a Coming soon badge and no downloads.
-3. **Released.** In one pull request in `rivetsoft/apps`, remove `HOLD=1` from `apps.sh` and `held = true` from the app's Cargo.toml, and run `rivet-build catalog`. Then `rivet-build release bump stopwatch`, `ship stopwatch` and `live stopwatch` make the release (see [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md)). On the website, remove `comingSoon` and add its docs under `src/content/docs/docs/stopwatch/`.
+3. **Released.** In one pull request in `rivetsoft/apps`, remove `HOLD=1` from `apps.sh` and `held = true` from the app's Cargo.toml, and run `rivet-build catalog`. Then `rivet-build release bump stopwatch`, `rivet-build release ship stopwatch` and `rivet-build release live stopwatch` make the release (see [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md)). On the website, remove `comingSoon` and add its docs under `src/content/docs/docs/stopwatch/`.
