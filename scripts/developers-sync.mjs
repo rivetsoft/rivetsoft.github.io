@@ -182,7 +182,7 @@ function linkTarget(target, from, page) {
   if (target.startsWith("/")) return `${url}/blob/main${target}`;
   if (repo !== "apps") {
     const [path, hash = ""] = target.split("#");
-    if (!path && page.anchors.has(hash)) return target;
+    if (!path && (page.anchors.has(hash) || page.headings.has(hash))) return target;
     return `${url}/blob/main/${path ? posix.join(posix.dirname(source), path) : source}${hash ? "#" + hash : ""}`;
   }
   const [path, hash = ""] = target.split("#");
@@ -444,7 +444,7 @@ async function build(templateName) {
   const template = readFileSync(join(templates, templateName), "utf8");
   const name = templateName.replace(/\.mdx$/, "");
   const dir = posix.join("src/content/docs/docs", posix.dirname(templateName));
-  const page = { url: `/docs/${name.replace(/(^|\/)index$/, "$1").replace(/([^/])$/, "$1/")}`, dir, up: `${posix.relative(dir, "src")}/`, imports: new Map(), usesThemeShot: false, anchors: new Set(), extraImports: [] };
+  const page = { url: `/docs/${name.replace(/(^|\/)index$/, "$1").replace(/([^/])$/, "$1/")}`, dir, up: `${posix.relative(dir, "src")}/`, imports: new Map(), usesThemeShot: false, anchors: new Set(), headings: new Set(headings(template).map((h) => h.slug)), extraImports: [] };
   const sources = [];
   const lines = [];
   for (const line of template.split("\n")) {

@@ -17,16 +17,56 @@ Debian, Ubuntu and Arch build from. It also makes the sums, signatures and relea
 describe your app in one table in Cargo.toml, and Catchcan writes the GitHub workflow that does
 the rest when you push a tag.
 
-## Install it and make a first release
+## What it writes
+
+Build services such as COPR, the openSUSE Build Service, the AUR and Launchpad want recipes that
+build offline from your tag, with the distribution's own Rust and package names. cargo-dist,
+cargo-packager, cargo-deb, cargo-generate-rpm and nfpm do a different job: they make good binary
+packages on the machine they run on. Catchcan writes:
+
+- an RPM spec that builds on Fedora and openSUSE, with what differs behind `%if`
+- a Debian source package (`.dsc`, `.debian.tar.gz`) for Debian and Ubuntu, written without dpkg
+- an Arch PKGBUILD and `.SRCINFO`, from source or from your release archive
+- the two tarballs they all share: your workspace at the tag and every crate it needs, vendored
+
+It also makes the downloads, each from one build per system: the portable archive with an
+`install.sh`, the AppImage, the macOS `.app` (zipped) and the Windows zip.
+
+## Getting started
+
+Install it, then run `init` in your app's folder. `init --gui` is for an app with a window.
 
 ```sh
 cargo install --locked --git https://github.com/rivetsoft/catchcan cargo-catchcan
-cargo catchcan init --gui          # or without --gui for a command-line tool
-cargo catchcan check
-cargo catchcan build               # dist/: archive and AppImage for this machine
-cargo catchcan sources             # dist/: tarballs, spec, Debian source package, PKGBUILD
+cargo catchcan init
+```
+
+`init` adds the table below to Cargo.toml and lists what is still missing. A crate fresh from
+`cargo new` needs these under `[package]`, with your own words in them:
+
+```toml
+description = "Says hello"
+license = "MIT"
+repository = "https://github.com/you/hello"
+authors = ["Your Name <you@example.org>"]
+```
+
+It also needs a `LICENSE` file beside Cargo.toml. Then make the downloads and packages on your
+own machine:
+
+```sh
+cargo generate-lockfile            # only if there's no Cargo.lock yet
+cargo catchcan check               # what each tag ships, or what is still missing
+cargo catchcan build               # dist/: the downloads for this machine
 cargo catchcan workflow --out .github/workflows/release.yml
-git tag v0.1.0 && git push --tags
+git add -A && git commit -m "Ship with Catchcan"
+cargo catchcan sources             # dist/: source tarballs and the distros' recipes, from the commit
+```
+
+When that works, push a tag, and GitHub does the same for every platform:
+
+```sh
+git tag v0.1.0 && git push origin HEAD v0.1.0
 ```
 
 ## The config
@@ -50,6 +90,20 @@ Version, license, description, repository and programs come from Cargo. Every ke
 [config.rs](https://github.com/rivetsoft/catchcan/blob/main/crates/catchcan/src/config.rs), `cargo catchcan deps` lists the dependency words,
 and [examples/hello-catch](https://github.com/rivetsoft/catchcan/blob/main/examples/hello-catch) is a whole app shipped this way.
 
+If you misspell a key, Catchcan stops with an error.
+
+## The workflow it writes
+
+- **One run per commit.** Tag several apps of a workspace at one commit and they ship in one run:
+  shared crates compile once per system. A second run finds everything released and stops; nothing
+  is dropped.
+- **Build once, repackage.** Each system's job compiles once and makes every format from it.
+- **Costly runners only when needed.** No macOS or Windows job exists unless an app ships there.
+- **Drafts by default.** COPR and OBS get the release when it's published: at once with
+  `publish = "auto"`, or when you publish the draft.
+- **Secrets stay in their job**, behind the `release` environment.
+- **A failure opens an issue**, so nobody has to watch the run. Every step can run again.
+
 ## Limits
 
 - macOS and Windows downloads aren't signed or notarized yet, so Gatekeeper and SmartScreen
@@ -58,6 +112,9 @@ and [examples/hello-catch](https://github.com/rivetsoft/catchcan/blob/main/examp
 - No Flatpak, Snap, MSI, NSIS or dmg yet.
 - It's for Rust projects only, and the workflow it writes is for GitHub Actions only. The commands
   themselves run anywhere.
+- To sign macOS and Windows downloads today, use cargo-packager or cargo-dist.
+- The vendored tarball holds the whole workspace's crates, because Cargo needs all of them to build
+  any one package offline.
 
 ## License
 

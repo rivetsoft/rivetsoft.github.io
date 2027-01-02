@@ -5,7 +5,7 @@ description: Let AI assistants use a Rust desktop app over MCP, with the person 
 
 import { Aside } from '@astrojs/starlight/components';
 
-{/* Made by npm run developers:sync from rivetsoft/driftpin README.md, README.md#what-you-get, README.md#when-the-assistant-has-to-ask, README.md#the-switches, README.md#where-each-app-is, README.md#the-example, README.md#limits. Change it there, or in scripts/synced/labs/driftpin.mdx. */}
+{/* Made by npm run developers:sync from rivetsoft/driftpin README.md, README.md#getting-started, README.md#what-you-get, README.md#when-the-assistant-has-to-ask, README.md#the-switches, README.md#where-each-app-is, README.md#the-example, README.md#limits. Change it there, or in scripts/synced/labs/driftpin.mdx. */}
 
 <Aside type="caution" title="Work in progress">
 We're building Driftpin in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but please don't depend on it yet.
@@ -20,13 +20,18 @@ The app carries its own tool server. `yourapp mcp` is the same program the perso
 so there's no second thing to install, nothing left running, and the tools are always the ones
 that match the app's version.
 
-## Install it
+## Getting started
+
+Start a crate called `pantry`. The tools' arguments and answers are JSON, so it needs `serde_json`
+too:
 
 ```sh
+cargo new pantry && cd pantry
+cargo add serde_json
 cargo add --git https://github.com/rivetsoft/driftpin driftpin
 ```
 
-## A first example
+Put this in `src/main.rs`:
 
 ```rust
 use driftpin::{App, Tool, answer, refused};
@@ -52,9 +57,21 @@ fn main() {
 }
 ```
 
+Install it. This puts `pantry` in `~/.cargo/bin`, which has to be on your PATH for an assistant to
+find it:
+
+```sh
+cargo install --path .
+```
+
+Then add it to your assistant. For Claude Code:
+
 ```sh
 claude mcp add pantry -- pantry mcp
 ```
+
+Ask your assistant what's on the shopping list. This small version always gives the same answers and
+saves nothing. [The full example](#the-example) keeps a real list.
 
 ## What you get
 
@@ -130,7 +147,7 @@ When an app starts (`App::announce`, and every `mcp` run), it writes
 An entry whose command is gone (an AppImage that was deleted, an app that was removed) is not
 offered, and the next app to start removes it.
 
-## The example app
+## The example
 
 [`examples/pantry`](https://github.com/rivetsoft/driftpin/blob/main/examples/pantry) is a shopping list in a text file with three tools.
 

@@ -5,7 +5,7 @@ description: Screenshot tests for egui apps, drawn in memory with no display and
 
 import { Aside } from '@astrojs/starlight/components';
 
-{/* Made by npm run developers:sync from rivetsoft/snapset README.md, README.md#whats-in-it, README.md#the-example, README.md#environment, README.md#next-to-egui_kittest. Change it there, or in scripts/synced/labs/snapset.mdx. */}
+{/* Made by npm run developers:sync from rivetsoft/snapset README.md, README.md#getting-started, README.md#whats-in-it, README.md#the-example, README.md#environment, README.md#next-to-egui_kittest. Change it there, or in scripts/synced/labs/snapset.mdx. */}
 
 <Aside type="caution" title="Work in progress">
 We're building Snapset in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but please don't depend on it yet.
@@ -15,13 +15,18 @@ Snapset tests how your [egui](https://github.com/emilk/egui) app looks, without 
 GPU. It draws the app in memory, on the CPU, and compares the picture with a reference PNG. The
 pictures are byte for byte the same on x86_64 and arm64.
 
-## Install it
+## Getting started
+
+Start a new crate, or skip the first line if you already have one. The test uses egui too, and its
+version has to match the one Snapset uses, which is 0.37. Newer versions of egui won't work yet:
 
 ```sh
+cargo new hello && cd hello
+cargo add --dev egui@0.37
 cargo add --dev --git https://github.com/rivetsoft/snapset snapset
 ```
 
-## A first test
+Put this in `tests/settings.rs`:
 
 ```rust
 use snapset::Scene;
@@ -35,6 +40,12 @@ fn settings_page() {
     scene.settle();
     snapset::check!("settings", scene.picture());
 }
+```
+
+Then run it:
+
+```sh
+cargo test
 ```
 
 The first run writes `tests/snapshots/settings.png`. Later runs compare against it. When a
@@ -66,7 +77,7 @@ Run `SNAPSET_UPDATE=1 cargo test` to make the new pictures the references, then 
   with another version of them fails as "drawn with other fonts", not as a wall of red. The
   `color-emoji` feature turns on epaint's color glyphs for emoji fonts.
 
-## The example app
+## The example
 
 [`examples/tally`](https://github.com/rivetsoft/snapset/blob/main/examples/tally) is a small eframe app that counts things and keeps them in
 `$XDG_CONFIG_HOME/tally/tally.conf`. Its [tests](https://github.com/rivetsoft/snapset/blob/main/examples/tally/tests/screens.rs) draw it empty, with
