@@ -85,9 +85,10 @@ ways, and each one is caught:
 | `undeclared-unsafe` | The source has `unsafe` code, and `unsafe` isn't declared |
 | `missing-forbid` | The package declares no `unsafe` but doesn't say `#![forbid(unsafe_code)]` |
 | `unguarded-ffi` | An `extern "C" fn` doesn't start with `ffi::guard` |
+| `dynamic-shell` | The source runs a shell by name through `program!(dynamic: …)` |
 | `banned-crate` | The package depends on a crate you banned, directly or through another one |
 
-It also lists the exceptions to the lint pack that are written on one line, counts `unsafe` and calls to `Secret::expose`, and sums
+It also lists the [exceptions to the lint pack](/docs/labs/buckingbar/ci/#make-an-exception), counts `unsafe` and calls to `Secret::expose`, and sums
 up each package in a line such as:
 
 ```text
@@ -103,7 +104,12 @@ The check follows normal dependencies until it reaches a crate it has words for,
    uses D-Bus.
 3. The crate's own declaration, if it has one.
 
+The check uses those words for everything that crate depends on. For example, `zbus` opens sockets to reach D-Bus, but
+that doesn't count as using the network. A crate in your workspace that declares too little gets its own finding, so
+check the whole workspace, not one package with `-p`.
+
 If it finds none of these, it still checks that crate's own dependencies, but it reports nothing about the crate itself.
+
 Dependencies used only for tests or builds aren't counted. The `[ban]` list is the exception: it covers build dependencies too.
 
 ## What it doesn't see
@@ -114,7 +120,7 @@ Dependencies used only for tests or builds aren't counted. The `[ban]` list is t
   The lint pack still does.
 - The source scan looks for known calls by name, so one written another way gets past it.
 - Code inside `#[cfg(test)]` modules isn't scanned.
-- A program the crate runs can do anything. `exec = ["curl"]` with no `net` passes, and the summary still says "No network."
+- A program the crate runs can do anything. `exec = ["curl"]` with no `net` passes. The summary then says "It declares no network, but the check can't see what the programs it runs do."
 - Only the source folders of the library and binaries are scanned, not `build.rs`, `tests/` or `examples/`.
 
 The [overview's limits](/docs/labs/buckingbar/#limits) cover what Buckingbar as a whole doesn't do.
