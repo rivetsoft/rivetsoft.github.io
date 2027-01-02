@@ -3,7 +3,7 @@ import { fixedPaths } from "./config";
 import { heldDocs } from "./held";
 
 /** Docs pages kept only in English, as paths: the libraries' change with their repositories while they're being built. */
-export const englishDocs = ["buckingbar", "buckingbar/checking", "buckingbar/doors", "buckingbar/ci", "buckingbar/testing", "catchcan", "catchcan/downloads", "catchcan/packages", "catchcan/workflow", "catchcan/signing", "snapset", "snapset/tests", "snapset/references", "snapset/renderer", "countersink", "driftpin"].map((name) => `docs/labs/${name}/`);
+export const englishDocs = ["buckingbar", "buckingbar/checking", "buckingbar/doors", "buckingbar/ci", "buckingbar/testing", "catchcan", "catchcan/downloads", "catchcan/packages", "catchcan/workflow", "catchcan/signing", "snapset", "snapset/tests", "snapset/references", "snapset/renderer", "countersink", "driftpin", "driftpin/tools", "driftpin/switches", "driftpin/apps"].map((name) => `docs/labs/${name}/`);
 
 const files = Object.keys(import.meta.glob("../content/docs/docs/**/*.{md,mdx}"));
 

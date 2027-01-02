@@ -1,0 +1,115 @@
+---
+title: Several apps, and Driftpin's client
+description: How one setup covers all your apps with mcp --all, where Driftpin writes down each app, and how to call an app's tools from your own program.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Driftpin isn't finished, and its API will change without notice.
+</Aside>
+
+## One setup for all your apps
+
+If you make several apps, a person can set up one of them with `--all` and get the tools of each:
+
+```sh
+claude mcp add apps -- pantry mcp --all
+```
+
+Any of your apps can do it, so there's no extra program to install. `app.serve()` handles `--all` for you.
+
+Each app still runs its own tools, follows its own switches and asks its own questions.
+
+- **An app has to run once first.** Call `app.announce()` when your app starts, so it writes down where it
+  is. `app.serve()` does this too.
+- **Each list and each call starts the app's program.** An app has 10 seconds to list its tools and 120
+  seconds to answer a call. This won't suit hundreds of calls a second.
+- **The tools are named for their app**, such as `pantry_add_item`, and each description starts with the
+  app's name.
+
+## Where each app is written down
+
+Each app has a small file, `~/.local/share/driftpin/apps/ID.json`, with its command, its version and its
+tools.
+
+| Installed as | The command written down |
+| --- | --- |
+| A package, or an image that ships it | Its place on the PATH, such as `/usr/bin/pantry` |
+| A link in `~/.local/bin` | The link, which stays when an update swaps what it points at |
+| An AppImage | The AppImage file, when the program really is inside it |
+| A build in a cargo `target` folder | Nothing. A build you're working on isn't offered to assistants. |
+
+If an app's command is gone, its tools aren't offered, and the next app to start removes its file.
+
+## A family of your own
+
+By default every app that uses Driftpin shares one folder, so `--all` covers all of them, whoever made
+them. To keep your apps to themselves, make a `Family`:
+
+```rust
+use driftpin::{Family, Switches, server::AppIn};
+
+struct Kitchen;
+
+impl Family for Kitchen {
+    const NAME: &'static str = "kitchen";        // ~/.local/share/kitchen/apps
+    const TITLE: &'static str = "Kitchen apps";  // what the apps are called together
+}
+
+let app = AppIn::<Kitchen>::new(/* the same as App::new */);
+```
+
+You can also add:
+
+| What | What it's for | Default |
+| --- | --- | --- |
+| `fn switches(program)` | Reads the person's settings from somewhere else | `~/.config/PROGRAM/settings` |
+| `fn known()` | Lists your apps, so `--all` also finds ones on the PATH that haven't run yet | None |
+| `const ALSO_ASKED` | Another environment variable that means the person has already said yes | None |
+
+## Call an app's tools from your own program
+
+With `client`, your program can list an app's tools and call them:
+
+```rust
+use std::time::Duration;
+use driftpin::client::{self, Client, Local, Target};
+use serde_json::json;
+
+let pantry = Target { id: "pantry", program: "pantry", name: "Pantry" };
+let me = Client { name: "kitchen-helper", version: "1.0.0" };
+let limit = Duration::from_secs(10);
+
+let tools = client::list(&Local, &pantry, me, limit);
+let reply = client::call(&Local, &pantry, "list_items", json!({}), false, me, limit);
+```
+
+- `list` gives the tools, or `None` if the app didn't answer in time or has no tools to serve.
+- `call` takes the tool's own name, without the app's id. `Ok` is the tool's answer, which can still be a refusal, so look at `isError`.
+  `Err` is an error from the app's tool server, such as an unknown tool.
+- `Local` runs the app on this computer and stops it at the time limit, along with whatever it started.
+
+### When the app has to ask
+
+`client` can't ask the person for you. A call that needs their OK comes back refused, with the question in
+`_meta`. Show it, and call again with `true` if they agree:
+
+```rust
+use driftpin::hub::ASK;
+
+if let Ok(refusal) = &reply
+    && let Some(question) = refusal["_meta"][ASK].as_str()
+    && the_person_agrees(question)
+{
+    let reply = client::call(&Local, &pantry, "add_item", item, true, me, limit);
+}
+```
+
+Only pass `true` when the person has said yes. The app trusts you and doesn't ask again.
+
+### An app somewhere else
+
+To reach an app in a container or on another machine, pass a function in place of `Local`. It gets the
+command, what to send to its standard input, extra environment variables and the time limit, and returns
+what the program printed as a `client::Ran`.

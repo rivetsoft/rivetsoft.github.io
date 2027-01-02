@@ -83,7 +83,16 @@ const labsDocs = {
           ],
         },
         { label: "Countersink", link: "/docs/labs/countersink/" },
-        { label: "Driftpin", link: "/docs/labs/driftpin/" },
+        {
+          label: "Driftpin",
+          collapsed: true,
+          items: [
+            { label: "Overview", link: "/docs/labs/driftpin/" },
+            { label: "Tools, and when they ask", link: "/docs/labs/driftpin/tools/" },
+            { label: "Switches and settings", link: "/docs/labs/driftpin/switches/" },
+            { label: "Several apps, and the client", link: "/docs/labs/driftpin/apps/" },
+          ],
+        },
       ],
     },
     { label: "Work on Rivetsoft", items: [{ label: "Working on the code", link: "/docs/labs/contributing/" }] },

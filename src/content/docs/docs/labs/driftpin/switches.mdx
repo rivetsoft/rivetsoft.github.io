@@ -1,0 +1,124 @@
+---
+title: Driftpin's switches and settings
+description: The three settings people have over an app's AI tools, how to show them in your settings window, and the setup lines an assistant needs.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Driftpin isn't finished, and its API will change without notice.
+</Aside>
+
+People decide what an assistant can do in your app. They can turn off all of its AI tools, turn off
+single tools, or turn off the question before a change or a private read.
+
+## The three settings
+
+```ini
+ai_tools=true
+ai_tools_ask=true
+ai_tools_off=pantry_clear_list,pantry_add_item
+```
+
+| Setting | What it does | Default |
+| --- | --- | --- |
+| `ai_tools` | Lets assistants use the app at all | On |
+| `ai_tools_ask` | Asks before a change or a private read | On |
+| `ai_tools_off` | The tools that are turned off, by full name, with commas between | None |
+
+`false` and `0` mean off, and anything else means on.
+
+They're in `~/.config/PROGRAM/settings`, where `PROGRAM` is the program name you gave `App::new`. Driftpin
+leaves every other line of the file as it was.
+
+The app reads them on every call, so a change counts right away. A tool that's turned off isn't listed. If
+an assistant still has an older list and calls it, the call is refused.
+
+Turning off the question never covers a tool that destroys something. [That always asks](/docs/labs/driftpin/tools/#when-the-person-is-asked).
+
+## Show them in your app
+
+```rust
+use driftpin::{Switches, full_name};
+
+let mut switches = Switches::load("pantry");
+for tool in &app.tools {
+    let name = full_name(app.id, tool.name);
+    let on = switches.allows(&name);
+    // draw a switch with tool.title and tool.about()
+}
+
+// When the person turns one off:
+switches.set("pantry_clear_list", false);
+switches.save("pantry")?;
+```
+
+`switches.on` is the switch for all the tools, and `switches.ask` is the question.
+
+When a call is refused because of a setting, the assistant is told to send the person to your app's
+Preferences, under AI Tools, and it calls the question "Ask first". Use the same names in your app, so
+people find them.
+
+## Keep them with your own settings
+
+If your app saves its whole settings file at once, it has to keep these three keys. Implement `Keys` for
+your settings type:
+
+```rust
+use std::collections::BTreeMap;
+
+struct Settings(BTreeMap<String, String>);
+
+impl driftpin::Keys for Settings {
+    fn get(&self, key: &str) -> Option<&str> {
+        self.0.get(key).map(String::as_str)
+    }
+    fn set(&mut self, key: &str, value: &str) {
+        self.0.insert(key.into(), value.into());
+    }
+    fn remove(&mut self, key: &str) {
+        self.0.remove(key);
+    }
+}
+```
+
+Then `Switches::from_file(&settings)` reads them and `switches.store(&mut settings)` puts them back.
+
+The tool server still reads `~/.config/PROGRAM/settings`. If your file is somewhere else, or isn't made of
+`key=value` lines, say how to read it with a [`Family`](/docs/labs/driftpin/apps/#a-family-of-your-own).
+
+## Give people the setup lines
+
+An assistant's settings need the command that starts your app, which depends on how it was installed.
+`setup` writes the lines with the right one:
+
+```rust
+use driftpin::{registry::Here, setup};
+
+let (command, _) = Here::now().command("pantry");
+let command = command.to_string_lossy();
+
+println!("{}", setup::json("pantry", &command, false));
+println!("{}", setup::shell("claude", "pantry", &command, false));
+```
+
+The first is an `mcpServers` entry to paste into a settings file:
+
+```json
+{
+  "mcpServers": {
+    "pantry": {
+      "command": "/usr/bin/pantry",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
+The second is a command to run:
+
+```sh
+claude mcp add pantry -- /usr/bin/pantry mcp
+```
+
+Pass `true` in place of `false` for a setup that covers [all your apps](/docs/labs/driftpin/apps/).
