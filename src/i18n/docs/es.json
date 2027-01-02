@@ -4867,6 +4867,14 @@
     "message": "Firmas",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "every_config_key_b166e9": {
+    "message": "Todas las claves de configuración",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_command_125083": {
+    "message": "Todos los comandos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "writing_a_test_5eb326": {
     "message": "Escribir una prueba",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5051,12 +5059,16 @@
     "message": "Crea la app. El nombre es una sola palabra; <0/> es la descripción de una línea que ve la gente.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_makes_a_window_with_b96a72": {
-    "message": "Esto crea <0/>: una ventana con barra de herramientas, barra lateral, menús, Preferencias y un archivo de ajustes, retenida sin publicar.",
+  "this_makes_a_window_with_f1487c": {
+    "message": "Esto crea <0/>: una ventana con barra de herramientas, barra lateral, menús, Preferencias y un archivo de ajustes. Se abre con una lista de tareas de ejemplo, que sustituyes por tus propios datos y tu página. La app queda retenida sin publicar.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "run_it_8c144e": {
     "message": "Ejecútala.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_first_build_takes_several_b7de1f": {
+    "message": "La primera compilación tarda varios minutos, porque compila todos los crates que usa la app. Las siguientes son mucho más rápidas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "check_it_against_the_shared_5f582e": {
@@ -6571,176 +6583,344 @@
     "message": "Crear una app de Rivetsoft | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_outline_for_adding_a_ea8016": {
-    "message": "Un esquema para añadir una app nueva al workspace de Rivetsoft, desde la primera carpeta hasta su primera versión.",
+  "what_rivet_build_new_makes_bbac06": {
+    "message": "Qué crea rivet-build new, archivo por archivo, qué cambias tú y cómo llega la app a su primera publicación.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "1_the_folder_4ad4f2": {
-    "message": "1. La carpeta",
+  "1_make_it_3e2605": {
+    "message": "1. Créala",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "2_the_shared_crates_e375c4": {
-    "message": "2. Los crates compartidos",
+  "2_cargo_toml_2627fe": {
+    "message": "2. Cargo.toml",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "3_a_minimal_main_rs_279cfe": {
-    "message": "3. Un main.rs mínimo",
+  "3_main_rs_e8a876": {
+    "message": "3. main.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "4_settings_978f64": {
-    "message": "4. Ajustes",
+  "4_the_window_df1c8e": {
+    "message": "4. La ventana",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "5_data_b36289": {
-    "message": "5. data/",
+  "5_settings_2a73cc": {
+    "message": "5. Ajustes",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "6_screenshots_a0f756": {
-    "message": "6. Capturas de pantalla",
+  "6_tools_for_ai_assistants_653cbb": {
+    "message": "6. Herramientas para asistentes de IA",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "7_accessibility_af6726": {
-    "message": "7. Accesibilidad",
+  "7_icons_and_the_launcher_bae19b": {
+    "message": "7. Los iconos y la entrada del lanzador",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "8_readme_and_changelog_2805bc": {
-    "message": "8. README y CHANGELOG",
+  "8_screenshots_13b280": {
+    "message": "8. Capturas de pantalla",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "9_register_it_held_back_0383f9": {
-    "message": "9. Regístrala, retenida",
+  "9_accessibility_4a85ba": {
+    "message": "9. Accesibilidad",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "10_a_shell_plugin_if_fda862": {
-    "message": "10. Un plugin del shell, si encaja",
+  "10_tests_and_the_check_b7237e": {
+    "message": "10. Las pruebas y la comprobación",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "11_from_held_to_released_5640fc": {
-    "message": "11. De retenida a publicada",
+  "11_readme_and_changelog_340e3c": {
+    "message": "11. README y CHANGELOG",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_is_how_rivet_long_5ea7a5": {
-    "message": "Así se añadieron Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter y Rivet Manager TUI, paso a paso. Cada paso nombra los archivos que hay que tocar. Lee primero <0>Trabajar en el código</0> y abre un issue para hablar de la app antes de escribir gran parte.",
+  "12_where_the_app_is_6068e9": {
+    "message": "12. Dónde aparece la app",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "makes_most_of_this_for_1f59ca": {
-    "message": "crea casi todo esto por ti: la carpeta, un <0/> que compila, el archivo de ajustes, <1/>, los ganchos de captura, el README y el registro de cambios, y el sitio de la app en las listas, retenida. Empieza por <2>Primeros pasos</2>; esta página dice para qué sirve cada pieza y qué queda por hacer a mano.",
+  "13_a_shell_plugin_if_e93e5b": {
+    "message": "13. Un plugin del shell, si encaja",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_example_app_here_is_b8e31f": {
-    "message": "La app de ejemplo se llama Rivet Hello: <0/>, paquete y programa <1/>.",
+  "14_from_held_to_released_28c47c": {
+    "message": "14. De retenida a publicada",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_workspace_takes_in_every_68a3aa": {
-    "message": "El workspace incluye todas las carpetas de <0/>, así que no hay que añadir nada al <1/> de arriba salvo una línea en su comentario que enumera las apps. El <2/> propio de la app:",
+  "makes_an_app_that_already_7b1233": {
+    "message": "crea una app que ya funciona: una ventana con una lista de tareas de ejemplo, menús, Preferencias, un archivo de ajustes, una herramienta para asistentes de IA y pruebas. Tú sustituyes la lista por tus propios datos y tu página.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "says_what_the_app_is_a70a5d": {
-    "message": "dice qué es la app, para <0>Rivet Build</0> y los scripts de publicación. Toda carpeta de <1/> lo necesita, y la CI comprueba que coincida con <2/>. <3/> lo escribe por ti.",
+  "this_page_says_what_each_37de41": {
+    "message": "Esta página dice para qué sirve cada archivo, qué cambias tú y cómo llega la app a su primera publicación. Empieza por <0>Primeros pasos</0> para instalar Rivet Build. Lee también <1>Trabajar en el código</1> y abre un issue para hablar de la app antes de escribir gran parte.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "use_the_same_eframe_version_5c9d68": {
-    "message": "Usa la misma versión y las mismas características de eframe que las demás apps. Las características por defecto están desactivadas, así que hay que nombrar <0/> para que funcionen los lectores de pantalla. Cada otra dependencia lleva un comentario que dice para qué sirve.",
+  "builds_the_app_and_opens_ba5a82": {
+    "message": "compila la app y abre su ventana. La primera compilación tarda varios minutos, porque compila todos los crates que usa la app. Las siguientes son mucho más rápidas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "makes_the_app_look_like_bd9ca1": {
-    "message": "hace que la app se parezca a las demás. Llama a <0/> primero en cada fotograma: carga la fuente del escritorio, aplica el tema según la elección claro u oscuro y un acento, y sigue los colores del escritorio mientras la app funciona. También tiene el panel rápido (<1/>, para <2/>), ventanas dentro de la app para Preferencias y Acerca de (<3/>), pestañas, pequeños controles dibujados (<4/>), iconos y colores de código. Una app nunca elige un color ni un radio de esquina propios.",
+  "makes_these_files_in_2fba40": {
+    "message": "crea estos archivos en <0/>:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "draws_the_window_in_memory_c8de0b": {
-    "message": "dibuja la ventana en memoria para <0/> (<1/> y <2/>), y tiene las comprobaciones de accesibilidad.",
+  "what_it_holds_00ba09": {
+    "message": "Qué contiene",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "through_call_first_in_use_8adbaf": {
-    "message": ", mediante <0/>: llama a <1/> primero en <2/>. Usa <3/> para todo lo que guarde en caché imágenes u otras cosas grandes.",
+  "what_you_do_with_it_676010": {
+    "message": "Qué haces con él",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_the_user_s_folders_f2fa64": {
-    "message": "para las carpetas del usuario (<0/>), tipos de archivo, apps predeterminadas y lanzamiento (<1/>), la papelera, el selector de archivos (<2/>) e informes de fallos (<3/>).",
+  "cargo_toml_1b290e": {
+    "message": "Cargo.toml",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "need_something_an_app_already_f32b10": {
-    "message": "¿Necesitas algo que una app ya tiene pero ningún crate? Pásalo primero a un crate, en su propio commit, y dilo en el README del crate.",
+  "the_crates_it_uses_and_f7c2ff": {
+    "message": "Los crates que usa y lo que Rivet Build sabe de ella",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_compiles_against_the_crates_6412db": {
-    "message": "Esto compila contra los crates de <0/> y pasa clippy. Abre una ventana con el aspecto de Rivetsoft, sigue los colores del escritorio, guarda un archivo de ajustes y se dibuja en un PNG con <1/>.",
+  "add_what_you_need_a49ea5": {
+    "message": "Añade lo que necesites",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_real_app_splits_this_349d32": {
-    "message": "Una app real lo divide como las demás: <0/> para las opciones, <1/> para la ventana, <2/> para el archivo de ajustes. Añade <3/>, <4/> (el de Rivet Long Shot es un buen modelo) y el informador de fallos (<5/>, con <6/> activado en las capturas).",
+  "src_main_rs_4b569f": {
+    "message": "src/main.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "anything_that_takes_time_such_c5b1e8": {
-    "message": "Todo lo que tarde, como leer una carpeta, decodificar una imagen o ejecutar un programa, va en un hilo. Devuelve el resultado por un canal y llama a <0/>; el fotograma nunca espera.",
+  "how_the_program_starts_ce0ddb": {
+    "message": "Cómo arranca el programa",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_live_in_as_lines_e72c53": {
-    "message": "Los ajustes viven en <0/> (<1/>), como líneas <2/> que una persona puede editar a mano. Omite las claves que no conozcas, para que un archivo de una versión más nueva se siga cargando, y nunca guardes durante una captura. Escribe una prueba de que un valor de ajuste pasa por <3/> y <4/> sin cambios.",
+  "add_commands_if_it_has_824b71": {
+    "message": "Añade comandos, si los tiene",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_and_a_one_line_90bbac": {
-    "message": ": <0/>, un <1/> y un <2/> de una línea, <3/> (o <4/>), <5/>, <6/>, el <7/> correcto y <8/> para lo que abre.",
+  "src_app_rs_a841ae": {
+    "message": "src/app.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_icon_in_the_house_72e817": {
-    "message": ": el icono en el estilo de la casa. Un <0/> de 128 por 128, formas perfiladas en <1/> con trazo de 4 y uniones redondeadas, una sombra dura de las mismas formas desplazada 5 abajo y a la derecha, y los colores del sitio: azul <2/>, amarillo <3/>, rosa <4/> y azul claro <5/>. Abre <6/> junto al tuyo.",
+  "the_window_toolbar_sidebar_page_19cec6": {
+    "message": "La ventana: barra de herramientas, barra lateral, página, menús y datos de ejemplo",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "runs_the_app_through_with_f01212": {
-    "message": "ejecuta la app mediante <0/>, con datos de ejemplo, y nunca guarda ajustes. Añade variables de entorno que preparen cada escena, llamadas <1/> y leídas solo en las capturas, con un comentario que diga qué hace cada una. <2/>, <3/> y <4/> funcionan en toda app que se ejecute mediante <5/>; el <6/> de arriba llama a <7/> con un tamaño fijo.",
+  "put_in_your_own_data_1cafe6": {
+    "message": "Pon tus propios datos y tu página",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "make_the_sample_data_with_ce1350": {
-    "message": "Genera los datos de ejemplo con un script en <0/> (el de Rivet Cinema crea sus propios medios de ejemplo), añade la app a <1/> o a un script propio y guarda la imagen del README como <2/>. Iguala las imágenes de las demás apps: mismo tamaño y tema, datos de ejemplo ordenados, nada personal.",
+  "src_keys_rs_1e6dde": {
+    "message": "src/keys.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_action_and_its_key_ae9c2e": {
+    "message": "Cada acción y su tecla",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_actions_a6b479": {
+    "message": "Añade tus acciones",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_prefs_rs_d8e715": {
+    "message": "src/prefs.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_settings_18dc55": {
+    "message": "Añade tus ajustes",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_settings_rs_289315": {
+    "message": "src/settings.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_settings_it_keeps_ee7a59": {
+    "message": "Los ajustes que guarda",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_a_field_for_each_10f8d0": {
+    "message": "Añade un campo para cada uno",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_mcp_rs_c09387": {
+    "message": "src/mcp.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_tools_for_ai_assistants_609d46": {
+    "message": "Sus herramientas para asistentes de IA",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_tools_470fbb": {
+    "message": "Añade tus herramientas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tests_smoke_rs_8a810b": {
+    "message": "tests/smoke.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tests_that_start_the_program_2d0601": {
+    "message": "Pruebas que arrancan el programa y dibujan su ventana",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_own_3e76e8": {
+    "message": "Añade las tuyas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "data_75f03e": {
+    "message": "data/",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_launcher_entry_and_two_98da45": {
+    "message": "La entrada del lanzador y dos iconos provisionales",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "draw_the_icons_6bd45d": {
+    "message": "Dibuja los iconos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_first_version_of_each_21615d": {
+    "message": "Una primera versión de cada uno",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "write_the_readme_d2fc1d": {
+    "message": "Escribe el README",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_also_lists_the_app_457647": {
+    "message": "También añade la app a los archivos que nombran todas las apps, retenida sin publicar. Para quitarlo todo, ejecuta <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_asks_for_rust_1_e1fa1b": {
+    "message": "Pide Rust 1.95 o posterior. Estas son las dependencias:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "use_the_same_eframe_version_6d68e6": {
+    "message": "Usa la misma versión y las mismas características de eframe que las demás apps. Las características por defecto están desactivadas, así que hay que nombrar <0/> para que funcionen los lectores de pantalla. Cuando añadas una dependencia, ponle un comentario que diga para qué sirve.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_rivet_build_and_the_2c97b2": {
+    "message": "Lo que <0>Rivet Build</0> y los scripts de publicación saben de la app está en el mismo archivo:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "holds_the_app_s_public_76c65b": {
+    "message": "contiene los textos públicos de la app, y todas las fichas se hacen a partir de ellos. Después de cambiarlos, ejecuta <0/>. <1/> marca el titular como borrador. Quítalo cuando el titular sea definitivo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_what_every_app_does_f986cd": {
+    "message": "hace lo que todas las apps hacen igual, así que <0/> es una sola llamada:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "this_gives_the_app_and_485b23": {
+    "message": "Esto le da a la app <0/>, <1/>, <2/>, <3/>, <4/> e informes de fallos. <5>The app layer</5> tiene el resto, como abrir archivos y añadir tus propios comandos.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "starts_with_a_sample_to_47e0d2": {
+    "message": "empieza con una lista de tareas de ejemplo: Inbox, Starred, Recent y Done. Sustituye <0/>, <1/> y el código que los lee por tus propios datos, y dibuja tu página en <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "take_the_parts_of_the_de7c0e": {
+    "message": "Toma las partes de la ventana de los crates. <0>Componentes</0> muestra cada una con la llamada que la dibuja, y <1>Los crates</1> dice para qué sirve cada crate. Una app nunca elige un color ni un radio de esquina propios, y <2/> encuentra los sitios donde lo hace.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_need_something_that_547b5f": {
+    "message": "Si necesitas algo que otra app tiene pero ningún crate, pásalo primero a un crate, en su propio commit, y añádelo al README del crate.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "anything_that_takes_time_such_5d7a1b": {
+    "message": "Todo lo que tarde, como leer una carpeta, decodificar una imagen o ejecutar un programa, va en un hilo. Devuelve el resultado por un canal y llama a <0/>. Nunca lo esperes mientras dibujas, o la ventana se congela.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "give_each_action_a_line_dc55b8": {
+    "message": "Dale a cada acción una línea en <0/>. Los menús, Quick Actions y la página Teclado de Preferencias la leen de ahí.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_are_kept_in_as_6c85f7": {
+    "message": "Los ajustes se guardan en <0/>, como líneas <1/> que una persona puede editar a mano. Cada uno es un campo de <2/> con su clave y su valor por defecto:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "loading_and_saving_are_written_069d37": {
+    "message": "La carga y el guardado ya están escritos. Una línea que esta versión no conoce se conserva como estaba, y las capturas nunca guardan. Muestra el ajuste en Preferencias, en <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "serves_the_app_s_tools_f3b412": {
+    "message": "ofrece las herramientas de la app a los asistentes de IA, mediante <0/>. Una app nueva tiene una, <1/>. Añade las tuyas a <2/> en <3/>, y di si cada una lee, cambia o destruye algo. Aparecen en Preferencias, en AI Tools. <4>Las reglas de las herramientas</4> están en el repositorio.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_a_the_right_and_46e63f": {
+    "message": ": añade un <0/>, las <1/> correctas y <2/> para lo que abre.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_icon_in_the_e12c8e": {
+    "message": "es el icono en el estilo Retro: un <0/> de 128 por 128, formas perfiladas en <1/> con trazo de 4 y uniones redondeadas, una sombra dura de las mismas formas desplazada 5 abajo y a la derecha, y los colores del sitio: azul <2/>, amarillo <3/>, rosa <4/> y azul claro <5/>. Compara el tuyo con <6/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_same_icon_in_bb2ed9": {
+    "message": "es el mismo icono en el estilo Modern, el que llevan los paquetes.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "this_draws_the_window_with_ba89f4": {
+    "message": "Esto dibuja la ventana con sus datos de ejemplo y nunca guarda ajustes. El comentario al principio de <0/> enumera las variables que preparan una escena, como <1/>. Añade una para todo lo que no se vea al abrir.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "save_the_readme_s_picture_1c1fed": {
+    "message": "Guarda la imagen del README como <0/>. El README ya la enlaza, así que falta ahí hasta que lo hagas. Añade también la app a <1/>. Iguala las imágenes de las demás apps: mismo tamaño y tema, datos de ejemplo ordenados, nada personal.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "every_app_has_to_work_9054f1": {
     "message": "Toda app tiene que funcionar con un lector de pantalla y solo con el teclado. Los widgets propios de egui se nombran solos. Todo lo dibujado a mano recibe un rol, un nombre y su estado mediante <0/>, y se puede alcanzar con Tab. <1>Accessibility</1> tiene las reglas. Un control compartido nuevo va en <2/>, que falla con cualquier control que un lector de pantalla no pueda nombrar.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "readme_md_the_icon_and_56c890": {
-    "message": "<0>README.md</0>: el icono y el nombre, una línea sobre lo que hace, su estado (<1>Just started</1>: aún sin publicar; compílala desde el código), la captura, lo que hace en puntos breves, cómo compilarla y ejecutarla, dónde guarda sus archivos y con qué está hecha, con la licencia de cada biblioteca.",
+  "the_tests_in_start_the_26c441": {
+    "message": "Las pruebas de <0/> arrancan el programa en una carpeta personal desechable y dibujan su ventana. <1/> ejecuta todas las comprobaciones que tu app debería superar antes de hacer push.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "changelog_md_and_nothing_else_0129f6": {
-    "message": "<0>CHANGELOG.md</0>: <1/> y nada más todavía. Las novedades van en <2/>: un primer fragmento, <3/>, con puntos escritos para quien la usa, empezando por «Rivet Hello, a new app». Una versión escribe los fragmentos en el registro de cambios.",
+  "readme_md_what_it_does_c0762e": {
+    "message": "<0>README.md</0>: lo que hace, en puntos breves, cómo compilarla y ejecutarla, dónde guarda sus archivos y con qué está hecha, con la licencia de cada biblioteca. <1/> escribe el principio, con el estado de la app.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_new_app_stays_held_918eab": {
-    "message": "Una app nueva queda retenida hasta que esté lista: se compila y se comprueba como las demás, pero nunca se publica.",
+  "changelog_md_writes_an_unreleased_3feaad": {
+    "message": "<0>CHANGELOG.md</0>: <1/> escribe una sección Unreleased con la línea de la primera versión. Después, no toques el archivo. Las novedades van en <2/>, un archivo pequeño por cambio, con puntos escritos para quien usa la app. Al publicar, pasan al registro de cambios.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "add_it_to_and_give_e23a75": {
-    "message": ": añádela a <0/> y dale una línea en <1/> con <2/>. Las órdenes de publicación que recorren todas las apps saltan las retenidas.",
+  "a_new_app_stays_held_e013b5": {
+    "message": "Una app nueva queda retenida hasta que esté lista: se compila y se comprueba como las demás, pero no se publica. <0/> la añade por ti a estos sitios:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "cargo_toml_with_under_matching_090590": {
-    "message": "<0>Cargo.toml</0>: <1/>, con <2/> bajo <3/>, igual que esa línea. <4>Rivet Build</4> tiene todas las claves.",
+  "with_4c6f0d": {
+    "message": ", con",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "ci_add_it_to_the_d9430a": {
-    "message": "<0>CI</0>: añádela a la lista <1/> de <2/>, y a la lista de la descripción de <3/>. Entonces la CI compila su programa de publicación y su AppImage en cada pull request.",
+  "and_the_catalog_that_rivet_e4ab3c": {
+    "message": "y <0/>, el catálogo que lee Rivet Manager",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_123a5e": {
-    "message": "<0>Rivet Manager</0>: añádela a <1/> bajo <2/> en <3/> y ejecuta <4/>, que escribe <5/> a partir de los metadatos de cada app, y añade una línea en el registro de cambios de Rivet Manager. Una prueba comprueba que las apps retenidas ahí sean las que tienen <6/>.",
+  "the_apps_with_tools_for_308b15": {
+    "message": ", las apps con herramientas para asistentes de IA",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "agents_md_a_row_in_5d774c": {
-    "message": "<0>AGENTS.md</0>: una fila en la tabla de apps y en la tabla «used by» de cada crate que use.",
+  "every_app_s_public_words_b6e7e0": {
+    "message": ", los textos públicos de todas las apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_the_comment_at_the_bf778d": {
+    "message": ", y el comentario al principio del workspace, en",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "these_are_left_for_you_9c757d": {
+    "message": "Esto te queda a ti:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ci_add_it_to_in_5efb03": {
+    "message": "<0>CI</0>: añádela a <1/> en <2/>, y a la lista de la descripción de <3/>. Entonces la CI compila sus descargas cuando un pull request la cambia.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>El README principal</0>: una entrada en Not released yet, con su captura.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "docs_a_line_in_for_db09c6": {
-    "message": "<0>docs/</0>: una línea en <1/> para todo lo añadido a un crate, y notas para la documentación de usuario en <2/>.",
+  "agents_md_the_app_s_ea2e50": {
+    "message": "<0>AGENTS.md</0>: el nombre de la app en la tabla «Used by», para cada crate que use.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_3f033d": {
-    "message": "Una app puede poner un elemento en el panel de Rivet Shell o entradas en su lanzador mediante un plugin cuyo programa es la propia app: <0/>, que habla en líneas JSON. Los plugins oficiales viven en <1/>, en <2>rivetsoft/plugins</2>. Rivet Calendar y Rivet Color son buenos ejemplos. Lee primero <3>Escribir un plugin de Rivet Shell</3> y añade cada capacidad nueva a la API de plugins para todos los plugins, en vez de hacer un caso especial para una app. La app tiene que seguir funcionando sin shell.",
+  "if_you_added_something_to_8ce28c": {
+    "message": "Si añadiste algo a un crate, añade también una línea a <0/>. Las notas para la documentación de usuario van en <1/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_can_put_an_8dec54": {
+    "message": "Una app puede poner un elemento en el panel de Rivet Shell o entradas en su lanzador mediante un plugin cuyo programa es la propia app: <0/>, que habla en líneas JSON. Los plugins oficiales viven en <1/>, en <2>rivetsoft/plugins</2>. Rivet Calendar y Rivet Color son buenos ejemplos. Lee primero <3>Escribir un plugin de Rivet Shell</3>. Si tu plugin necesita algo que la API de plugins no puede hacer, añádelo de forma que todos los plugins puedan usarlo, no solo el tuyo. La app tiene que seguir funcionando sin Rivet Shell.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -6751,8 +6931,8 @@
     "message": "<0>Próximamente.</0> Añádela a <1/> en este sitio web con <2/> y su captura, para que aparezca con la etiqueta Coming soon y sin descargas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_f19040": {
-    "message": "<0>Publicada.</0> En un pull request en <1/>, quita <2/> de <3/> y <4/> del Cargo.toml de la app, y ejecuta <5/>, con una línea en el registro de cambios de Rivet Manager. Después <6/>, <7/> y <8/> hacen la publicación (consulta <9>Publicar</9>). En el sitio web, quita <10/> y añade su documentación en <11/>.",
+  "released_in_one_pull_request_6c5fd9": {
+    "message": "<0>Publicada.</0> En un pull request en <1/>, quita <2/> de <3/> y <4/> del Cargo.toml de la app, y ejecuta <5/>. Después <6/>, <7/> y <8/> hacen la publicación (consulta <9>Publicar</9>). En el sitio web, quita <10/> y añade su documentación en <11/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_anatomy_1d1284": {
@@ -6821,10 +7001,6 @@
   },
   "is_one_cargo_workspace_each_64dc7c": {
     "message": "es un único workspace de Cargo. Cada carpeta de <0/> es un programa y cada carpeta de <1/> es una biblioteca que los programas comparten. Ninguna app depende de otra; solo dependen de crates.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_it_holds_00ba09": {
-    "message": "Qué contiene",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shared_look_the_theme_19ecca": {

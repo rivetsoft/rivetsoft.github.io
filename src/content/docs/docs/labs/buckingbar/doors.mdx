@@ -51,7 +51,7 @@ And set what you need:
 | `.inherit_output()` | With `.spawn()`, shows the output where yours goes | Hidden |
 | `.doing("check the repository")` | What to call this in an error | "run git" |
 
-Killing a program also kills what it started, as long as that stayed in its process group.
+If the time runs out or you cancel, the program is killed, along with the programs it started, unless one moved to a process group of its own.
 
 ### A program chosen at run time
 
@@ -119,7 +119,7 @@ if token.matches(given) { /* … */ }  // given is &[u8]
 ```
 
 - Printing it, with `{}` or `{:?}`, shows `Secret(…)`.
-- It can't be a program's argument. Use `.stdin_secret()` or `.env_secret()`.
+- Buckingbar won't take a `Secret` as a program's argument. Use `.stdin_secret()` or `.env_secret()`. Text read out with `expose()` can still be passed.
 - Its memory is cleared when you drop it.
 - `.expose()` gives you the value. `cargo buckingbar check` counts those calls. A copy you make of the value
   is an ordinary string again.

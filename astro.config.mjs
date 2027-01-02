@@ -70,6 +70,8 @@ const labsDocs = {
             { label: "Linux packages", link: "/docs/labs/catchcan/packages/" },
             { label: "The GitHub workflow", link: "/docs/labs/catchcan/workflow/" },
             { label: "Signing", link: "/docs/labs/catchcan/signing/" },
+            { label: "Every config key", link: "/docs/labs/catchcan/config/" },
+            { label: "Every command", link: "/docs/labs/catchcan/commands/" },
           ],
         },
         {
