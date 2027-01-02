@@ -1,0 +1,191 @@
+---
+title: Catchcan Linux packages
+description: How Catchcan writes RPM, Debian and Arch recipes, names dependencies for each distribution, and sends packages to COPR and the openSUSE Build Service.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Catchcan isn't finished, and its config will change without notice.
+</Aside>
+
+A recipe tells a distribution how to build your app as one of its own packages. Catchcan writes the
+recipes and the source they need. COPR, the openSUSE Build Service (OBS) or `makepkg` does the building.
+
+```toml
+[package.metadata.catchcan]
+targets = ["rpm", "deb", "arch"]
+```
+
+## Make the recipes
+
+```sh
+cargo catchcan sources
+```
+
+The source comes from git: from this version's tag if it exists, or else from your last commit.
+Changes you haven't committed are left out, and Catchcan warns you about them. To make them for
+another commit, check it out first and add `--ref HEAD`.
+
+For `hello-catch` 1.0.0, `dist` then holds:
+
+| File | What it is |
+| --- | --- |
+| `hello-catch_1.0.0.orig.tar.xz` | Your workspace at that commit |
+| `hello-catch_1.0.0.orig-vendor.tar.xz` | Every crate it needs |
+| `hello-catch.spec` | The RPM recipe, for Fedora and openSUSE |
+| `hello-catch_1.0.0-1.dsc` and `.debian.tar.gz` | The Debian source package, for Debian and Ubuntu |
+| `hello-catch-1.0.0.PKGBUILD` and `.SRCINFO` | The Arch recipe |
+
+With the crates in a file of their own, the build needs no network. It uses the
+distribution's own Rust, so that has to be new enough for your app. The RPM and Debian
+recipes ask for your package's `rust-version`, or 1.85 if it has none.
+
+Some Debian and Ubuntu releases keep a newer Rust under another name. Say so with `deb.rust`:
+
+```toml
+[package.metadata.catchcan.deb]
+rust = "cargo-1.97 | cargo-web (>= 1.95) | cargo (>= 1.95), rustc-1.97 | rustc-web (>= 1.95) | rustc (>= 1.95)"
+```
+
+## Name what your app needs
+
+Each distribution has its own package names. Catchcan has a word for each common need, and turns it into
+the right names:
+
+```toml
+deps = ["window", "alsa", "pkg-config"]
+```
+
+`window` covers what a winit window opens at run time, `alsa` is for sound through the alsa crate or cpal,
+and `pkg-config` is for crates that look for system libraries. `cargo catchcan deps` lists every word.
+
+When there's no word for it, give the names yourself:
+
+```toml
+deps-extra = { fedora = ["gnupg2"], suse = ["gpg2"], debian = ["gnupg"], arch = ["gnupg"] }
+```
+
+| Key | What it's for |
+| --- | --- |
+| `deps`, `deps-extra` | What the app needs to run. The words cover building too. |
+| `build-deps` | What only the build needs, as package names |
+| `recommends`, `recommends-extra` | Installed along with it unless the person says no |
+| `suggests`, `suggests-extra` | Good to have, never installed on their own |
+| `conflicts` | Packages it can't be installed beside |
+| `provides` | Other names it answers to |
+| `replaces` | Packages it replaces when people update |
+
+`deps`, `recommends` and `suggests` take words. The others take package names for each of `fedora`,
+`suse`, `debian` and `arch`. Arch has no recommended packages, so `recommends` and
+`suggests` both become `optdepends` there.
+
+## Add files
+
+```toml
+[[package.metadata.catchcan.files]]
+src = "data/themes"
+dest = "share/hello-catch/themes"
+
+[[package.metadata.catchcan.files]]
+text = "packaged = true"
+dest = "share/hello-catch/packaged.toml"
+only = ["fedora", "suse", "debian", "arch"]
+```
+
+`dest` is the place under `/usr`. Without `only`, the downloads get the file too. To leave a file out of
+some distributions, use `except`.
+
+A build service has no network. If your app needs a file from the web, list it under `fetch` with its
+SHA-256. Catchcan downloads it, checks it and ships it with the source:
+
+```toml
+[[package.metadata.catchcan.fetch]]
+name = "itoa"
+url = "https://static.crates.io/crates/itoa/itoa-1.0.11.crate"
+sha256 = "49f1f14873335454500d59611f1cf4a4b0f786f9ac11f4312a78e4cf2566695b"
+
+[[package.metadata.catchcan.files]]
+src = "fetched:itoa/itoa-1.0.11/LICENSE-MIT"
+dest = "share/hello-catch/fetched-license.txt"
+```
+
+## Make several packages from one build
+
+```toml
+[[package.metadata.catchcan.packages]]
+name = "hello-catch-extras"
+summary = "More greetings for Hello Catch"
+noarch = true
+needs-main = true
+
+[[package.metadata.catchcan.files]]
+text = "Howdy."
+dest = "share/hello-catch/extras.txt"
+package = "hello-catch-extras"
+```
+
+`noarch` means it holds no compiled code, so one package fits every processor. `needs-main` makes it
+require the main package.
+
+## Run a command at install
+
+These lines run as root. The archive and the AppImage never run them.
+
+```toml
+[[package.metadata.catchcan.scripts]]
+when = "after-install"
+run = "echo 'Hello Catch is installed.'"
+```
+
+`when` is one of `after-install` (installs and upgrades), `after-first-install`, `before-upgrade` and
+`before-remove`.
+
+## Send it to COPR or OBS
+
+Sending to COPR and OBS is new and hasn't been used for a real release yet, so check the first one you
+send.
+
+### COPR
+
+COPR builds packages for Fedora. Make a project on [COPR](https://copr.fedorainfracloud.org/) and
+choose its Fedora versions there, then name it:
+
+```toml
+copr = { project = "you/project" }
+```
+
+Keep `rpm` in `targets`. The workflow sends the source there once the release is public. It needs
+[a secret](/docs/labs/catchcan/workflow/#secrets).
+
+### The openSUSE Build Service
+
+OBS can build for openSUSE, Fedora, Debian and Ubuntu. Make a project on
+[OBS](https://build.opensuse.org/), choose its repositories, then name it:
+
+```toml
+targets = ["rpm", "deb"]
+obs = { project = "home:you:project" }
+```
+
+Keep both `rpm` and `deb` in `targets`, because Catchcan sends the two recipes together. It makes the
+package in your project if it isn't there yet.
+
+## Publish it on Arch
+
+Catchcan doesn't send anything to the AUR. Take the two Arch files from the release, name them
+`PKGBUILD` and `.SRCINFO`, and push them to your AUR repository. If a package has
+install scripts, the release has an `.install` file for it too, such as
+`hello-catch-1.0.0.hello-catch.install`. Name it `hello-catch.install` and push it with them.
+
+The PKGBUILD downloads the source from your release, so publish the release first.
+
+To package the finished Linux archive and not compile anything, set:
+
+```toml
+[package.metadata.catchcan.arch-package]
+mode = "binary"
+```
+
+That package is called `hello-catch-bin`. It holds the main package only, and doesn't work with an
+`install-script` of your own.
