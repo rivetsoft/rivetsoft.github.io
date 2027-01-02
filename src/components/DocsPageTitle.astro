@@ -1,7 +1,10 @@
 ---
 // Starlight's page title, and over it on a Labs docs page, which docs these are and the section.
+// Under it, the page's Markdown copy (src/docs-markdown.mjs), which is in English in every language.
 import Default from "@astrojs/starlight/components/PageTitle.astro";
+import { markdownPath } from "../docs-markdown.mjs";
 import { docsSet } from "../docs-sets";
+import { barePath } from "../i18n/config";
 import { url } from "../paths";
 
 const labs = docsSet(Astro.url.pathname) === "labs";
@@ -12,12 +15,25 @@ const section = Astro.locals.starlightRoute.sidebar.find((entry) => entry.type =
   <p class="labs-crumb"><a href={url("docs/labs/")}>Labs docs</a> <span class="labs-crumb-mark" aria-hidden="true">/</span> <span>{section.label}</span></p>
 )}
 <Default />
+<p class="markdown-copy" data-pagefind-ignore><a href={url(markdownPath(barePath(Astro.url.pathname)))} hreflang="en" type="text/markdown">Read as Markdown</a></p>
 
 <style>
   .labs-crumb {
     margin: 0 0 -0.5rem;
     font: 700 0.85rem/1.4 var(--sl-font-mono);
     color: var(--sl-color-gray-2);
+  }
+
+  .markdown-copy {
+    margin: 0.5rem 0 0;
+    font: 700 0.85rem/1.4 var(--sl-font-mono);
+  }
+
+  .markdown-copy a {
+    display: inline-block;
+    padding-block: 0.25rem;
+    color: var(--sl-color-gray-2);
+    text-underline-offset: 0.2em;
   }
 
   .labs-crumb-mark {
