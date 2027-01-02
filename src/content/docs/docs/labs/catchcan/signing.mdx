@@ -1,0 +1,69 @@
+---
+title: Signing releases with Catchcan
+description: How to sign your release's checksums with Catchcan, and how people check that a download is yours.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Catchcan isn't finished, and its config will change without notice.
+</Aside>
+
+Every download has a `.sha256` file beside it. The release also has one list of them all, such as
+`hello-catch-1.0.0-SHA256SUMS`. They show that a file arrived whole. A signature also shows that the
+sums came from you, because only you have the key.
+
+Catchcan signs the sums with Ed25519. This is separate from the code signing that macOS and Windows look for.
+
+## Make a key
+
+```sh
+cargo catchcan keygen
+```
+
+It prints two lines and saves nothing:
+
+- **The secret key.** Add it to your repository's `release` environment as `CATCHCAN_SIGNING_KEY`, and
+  keep a copy somewhere safe.
+- **The public key.** Put it where people look before they download, such as your README or website.
+
+`keygen` runs on Linux, FreeBSD and macOS.
+
+From then on, the workflow puts a `.sig` beside every `.sha256` and the list. Without a key it still makes the
+release, unsigned.
+
+## Check a download
+
+You need the download, its `.sha256` and its `.sig`. Check the signature first, then the file:
+
+```sh
+cargo catchcan verify hello.tar.gz.sha256 hello.tar.gz.sha256.sig PUBLIC_KEY
+sha256sum -c hello.tar.gz.sha256
+```
+
+People without Catchcan can use OpenSSL 3:
+
+```sh
+{ printf '\060\052\060\005\006\003\053\145\160\003\041\000'; echo 'PUBLIC_KEY' | base64 -d; } > key.der
+base64 -d hello.tar.gz.sha256.sig > sig.bin
+openssl pkeyutl -verify -pubin -keyform DER -inkey key.der -rawin -in hello.tar.gz.sha256 -sigfile sig.bin
+sha256sum -c hello.tar.gz.sha256
+```
+
+The first line puts the public key in the form OpenSSL reads.
+
+## Sign without the workflow
+
+Run this where the downloads are in `dist`, with the key in `CATCHCAN_SIGNING_KEY`:
+
+```sh
+cargo catchcan sign
+```
+
+It writes the `.sig` files into `dist`. Add `--upload` to put them on this version's GitHub release too, which needs
+the `gh` command. Catchcan only signs files that hold nothing but sums and file names.
+
+## If the key gets out
+
+Make a new one, replace the secret, and publish the new public key. Catchcan has no way to cancel an old
+key, so tell people to stop trusting it.

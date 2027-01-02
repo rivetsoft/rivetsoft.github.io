@@ -57,6 +57,9 @@ const labsDocs = {
           items: [
             { label: "Overview", link: "/docs/labs/catchcan/" },
             { label: "Downloads", link: "/docs/labs/catchcan/downloads/" },
+            { label: "Linux packages", link: "/docs/labs/catchcan/packages/" },
+            { label: "The GitHub workflow", link: "/docs/labs/catchcan/workflow/" },
+            { label: "Signing", link: "/docs/labs/catchcan/signing/" },
           ],
         },
         {
