@@ -71,6 +71,12 @@ Reader opens PDFs, comic books (cbz, and cbr and cb7 when the system has `unrar`
 
 EPUB books (planned next), filling in forms, adding notes or highlights to a PDF, printing comics and pictures, and selecting text across more than one page.
 
+## AI tools
+
+AI assistants can use Rivet Reader to read a PDF's pages as text, search it, read its outline, list the documents you opened lately, and open one for you. The command is `rivet-reader mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a document opens.
+
+`rivet-reader mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
+
 ## Get it
 
 The current downloads are on the [Reader page](/reader/), and Rivet Manager and its terminal version install it too. Its AppImage and archive carry PDFium, the PDF engine it uses, so there's nothing else to install. To build it from source, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:

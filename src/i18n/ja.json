@@ -1155,6 +1155,14 @@
     "message": "Rivet Shellでは、最後に拾った色がパネルに表示され、ランチャーで色を検索できます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "use_it_from_an_ai_13207a": {
+    "message": "AIアプリから使う",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_connect_an_ai_379de0": {
+    "message": "AIアプリをつなぐと、色の変換、コントラストの確認、パレットへの保存を任せられます。オフにしない限り、保存の前に確認します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "picking_the_panel_and_building_043911": {
     "message": "色の拾い方、パネル、ソースからのビルド",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1879,6 +1887,10 @@
     "message": "裏のタブでも転送は続きます",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "if_you_connect_an_ai_de71c2": {
+    "message": "AIアプリをつなぐと、ファイルのダウンロードとアップロードも任せられます。上書きは決してせず、アップロードの前には必ず確認します",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "info_for_a_file_on_d5ff0f": {
     "message": "サーバー上のファイルの情報。所有者、サイズ、権限のチェックボックス",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -2547,6 +2559,14 @@
     "message": "デスクトップの印刷ダイアログからPDFを印刷。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "search_a_pdf_from_an_faaeb8": {
+    "message": "AIアプリからPDFを検索",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_connect_an_ai_9e005e": {
+    "message": "AIアプリをつなぐと、PDFの文章を読んで検索できるので、同僚が送ってきた役に立たないファイルについて聞けます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "one_of_the_family_cdb222": {
     "message": "ファミリーの一員",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -2697,6 +2717,10 @@
   },
   "a_dock_of_pinned_apps_22e475": {
     "message": "ピン留めしたアプリ、続いて開いているアプリのドック",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_connect_an_ai_6d4eaf": {
+    "message": "AIアプリをつなぐと、Do Not Disturbのオンや画面のロックを任せられます。オフにしない限り、先に確認します",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_launcher_after_notes_listing_77ceb9": {
@@ -2915,8 +2939,8 @@
     "message": "全部まとめて設定。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "twenty_five_pages_from_wallpaper_42ad4d": {
-    "message": "Wallpaper、Appearance、PanelsからNetwork、Printers、Accessibility、Idle & Lockまで25ページ。Softcoreを使っているときはもう1ページ。",
+  "up_to_34_pages_from_64936e": {
+    "message": "Wallpaper、Appearance、PanelsからNetwork、Printers、Accessibility、Idle & Lockまで最大34ページ。Softcoreではさらに最大4ページ。対象になるものがコンピューターにあるときだけ表示されるページもあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_s_settings_on_aca3d3": {
@@ -3029,6 +3053,10 @@
   },
   "a_compositor_can_hand_it_08a287": {
     "message": "コンポジタが撮った画像を渡すこともできます。それ以外のデスクトップでは自分で撮ります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_connect_an_ai_cd657d": {
+    "message": "AIアプリをつなぐと、スクリーンショットや録画の開始を任せられます。オフにしない限り、先に確認します",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "softcore_a_scrolling_wayland_compositor_ea9e3b": {
@@ -3271,6 +3299,10 @@
     "message": "24ビットカラー、代替スクリーン、マウスレポート、ブラケットペースト、全角文字、検索できる大きなスクロールバック。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "if_you_connect_an_ai_039b57": {
+    "message": "AIアプリをつなぐと、ターミナルを読んだり、あなたが見ている前で新しいタブでコマンドを実行したりできます。コマンドの実行前には必ず確認し、読む前にもオフにしない限り確認します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_the_mascot_at_a_35363b": {
     "message": "ターミナルに向かうマスコットのRivet。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3387,16 +3419,16 @@
     "message": "MCP",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "add_rivet_tui_mcp_to_24f74a": {
-    "message": "rivet-tui mcpをClaude、Codexなど任意のMCPクライアントにローカルサーバーとして追加すると、アプリの一覧表示、インストール、更新、削除ができます。",
+  "if_you_use_an_ai_ee1aee": {
+    "message": "AIアプリを使っているなら、Rivetsoftアプリの一覧表示、インストール、更新、削除を任せられます。rivet-tui mcpをClaude、Codexなど任意のMCPクライアントにローカルサーバーとして追加してください。インストール済みアプリのAIツールも提供します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "asks_first_a28a2e": {
     "message": "まず確認",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "nothing_changes_until_the_assistant_07b019": {
-    "message": "アシスタントが何をするか説明したうえで、confirmをつけてもう一度呼ぶまで何も変わりません。",
+  "its_own_tools_change_nothing_4a58d5": {
+    "message": "自身のツールは、アシスタントがconfirmを指定しない限り何も変えません。AIアプリも、確認できる場合はあなたに確認します。アプリのツールは、オフにしない限り変更の前に確認します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "doctor_e2a84a": {

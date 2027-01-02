@@ -86,11 +86,18 @@ Before a build, Rivet Manager lists what it needs (git, Rust, a C compiler and t
 - **GitHub's limit on checks is used up.** Without a token, GitHub answers 60 requests an hour from one address, and the message says when you can check again. To raise the limit to 5,000, set `GITHUB_TOKEN` to any GitHub token; it needs no scopes.
 - **"Another Rivet Manager is installing or removing it right now".** Wait for the other one (the tray, the window or a terminal) to finish, then try again.
 
+## AI tools
+
+AI assistants can use Rivet Manager to see which of Rivetsoft's apps and plugins you have, install, update and remove them, turn plugins on or off, keep an app at a version, and check what your apps are missing. The command is `rivet-manager mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a change. Removing something always asks.
+
+`rivet-manager mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Settings has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
+
 ## From a terminal
 
 ```sh
 rivet-manager                # the window (and the tray, when it's on)
 rivet-manager --tray         # only the tray
+rivet-manager mcp            # AI tools, over MCP
 rivet-manager list           # every app: installed and released versions
 rivet-manager check          # look for updates (exit status 2 when there are some)
 rivet-manager install notes edit
