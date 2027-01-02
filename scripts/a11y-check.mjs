@@ -31,13 +31,23 @@ const browser = await chromium.launch({ args: ["--host-resolver-rules=MAP analyt
 const failures = new Map();
 const fail = (what, where) => failures.set(what, (failures.get(what) ?? new Set()).add(where));
 
+// The docs' code blocks that scroll get their tabindex from a script, a quarter of a second after
+// the page is laid out and then once the browser is idle, which on a slow machine is later than any
+// fixed wait. A block still without one after 15 seconds is left for axe to report.
+async function codeBlocksReady(page) {
+  const ready = () => [...document.querySelectorAll(".expressive-code pre")].every((pre) => pre.scrollWidth <= pre.clientWidth || pre.hasAttribute("tabindex"));
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
+  await page.waitForFunction(ready, undefined, { timeout: 15000 }).catch((error) => {
+    if (error.name !== "TimeoutError") throw error;
+  });
+}
+
 async function open(width, theme, path, options = {}) {
   const context = await browser.newContext({ viewport: { width, height: 850 }, colorScheme: theme, reducedMotion: "reduce", ...options });
   const page = await context.newPage();
   await page.goto(base + path, { waitUntil: "load" });
   await page.evaluate(() => document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-in")));
-  // The docs' code blocks are made reachable by keyboard once the page is idle.
-  if (path.includes("docs/")) await page.waitForTimeout(800);
+  await codeBlocksReady(page);
   return { context, page };
 }
 
@@ -160,7 +170,7 @@ for (const [width, path] of [[1280, ""], [390, ""], [1280, "docs/files/"], [390,
   expect(state.size === 24, `the largest text is ${state.size}px, not 24px`);
   expect(state.moving === 0, `${state.moving} animations still loop with motion reduced`);
   expect(state.wider <= 1, `with everything on, the page is ${state.wider}px wider than the window`);
-  if (path.includes("docs/")) await page.waitForTimeout(800);
+  await codeBlocksReady(page);
   await scan(page, `${where} everything on`);
   if (width < 960) await page.locator(path.startsWith("docs/") ? ".docs-bar .menu-toggle" : "#menu-toggle").click();
   await page.locator("[data-reading-open]:visible").click();
@@ -175,7 +185,7 @@ for (const path of ["", "docs/files/", "releases/"]) {
   const page = await context.newPage();
   await page.goto(base + path, { waitUntil: "load" });
   await page.evaluate(() => document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-in")));
-  if (path.includes("docs/")) await page.waitForTimeout(800);
+  await codeBlocksReady(page);
   await scan(page, `/${path} dark everything on`);
   await context.close();
 }
