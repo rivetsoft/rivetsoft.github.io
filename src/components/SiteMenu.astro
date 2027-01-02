@@ -2,7 +2,7 @@
 // The site's header menu, on the site and in the docs: Apps (a mega menu of every app by group,
 // with Rivet Manager to install them), Desktop (Rivet Shell, its plugins, and Softcore), Cloud (the
 // Burrow Bubble microsite, which Riveting's page belongs to: its mark and name at the left, its pages and
-// docs at the right) and Resources (three short columns: getting and learning Rivet, building for it, and
+// docs at the right), Marketplace, Labs (a link to its own site) and Resources (three short columns: getting and learning Rivet, building for it, and
 // the blog, roadmap and assets). Apps not released yet sit in a Coming soon row of their own at the bottom of Apps, with no link
 // unless they have a page elsewhere (Riveting's). Rivet Manager sits in a row of its own under the Apps
 // columns. Without JavaScript, each menu is a plain link to its hub's page. On a wide screen a menu opens
@@ -12,6 +12,7 @@ import { appCategories, apps, appBySlug, repoUrl, wordsFor } from "../data/apps"
 import { url } from "../paths";
 import { resources } from "../data/resources";
 import { mixtape } from "../data/mixtape";
+import { labsUrl } from "../data/labs";
 import { managerDownload, managerFreeBSD } from "../data/releases";
 import RivetsoftLogo from "./RivetsoftLogo.astro";
 import LanguagePicker from "./LanguagePicker.astro";
@@ -315,6 +316,9 @@ const bsd = managerFreeBSD
     <div class="menu-item">
       <a class="menu-top" href={url("plugins/")} aria-current={here("plugins")}>Marketplace</a>
     </div>
+    <div class="menu-item">
+      <a class="menu-top" href={labsUrl} translate="no">Labs</a>
+    </div>
     <div class="menu-item" data-menu>
       <a class="menu-top" href={url("resources/")} aria-current={inResources ? "true" : undefined} data-menu-link>Resources</a>
       <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-resources" data-menu-button hidden aria-current={inResources ? "true" : undefined}>
@@ -388,8 +392,8 @@ const bsd = managerFreeBSD
     var nav = document.getElementById("site-nav");
     var menuBtn = document.getElementById("menu-toggle");
     var themeBtn = document.getElementById("theme");
-    var wide = window.matchMedia("(min-width: 960px) and (hover: hover)");
-    var desk = window.matchMedia("(min-width: 960px)");
+    var wide = window.matchMedia("(min-width: 1100px) and (hover: hover)");
+    var desk = window.matchMedia("(min-width: 1100px)");
     var items = Array.prototype.slice.call(document.querySelectorAll("[data-menu]"));
     var timers = new Map();
 
@@ -654,7 +658,7 @@ const bsd = managerFreeBSD
     cursor: pointer;
   }
 
-  @media (min-width: 960px) {
+  @media (min-width: 1100px) {
     .reading-menu {
       display: none;
     }
@@ -744,7 +748,7 @@ const bsd = managerFreeBSD
   /* In the phone's sheet the menu's button stands in for the link, named and with its arrow. The
      sheet is one column that scrolls: it never wraps a second column past the screen's edge when
      an open list makes it taller than the screen. */
-  @media (max-width: 959px) {
+  @media (max-width: 1099px) {
     .menu-item.has-menu > [data-menu-link] {
       display: none;
     }
@@ -995,7 +999,7 @@ const bsd = managerFreeBSD
     margin-top: 1.1rem;
   }
 
-  @media (min-width: 960px) {
+  @media (min-width: 1100px) {
     .mega-soon-row ul {
       display: flex;
       flex-wrap: wrap;
@@ -1098,7 +1102,7 @@ const bsd = managerFreeBSD
   }
 
   /* On a phone the three links and their separators stay on one line, like the wide menu. */
-  @media (max-width: 959px) {
+  @media (max-width: 1099px) {
     .mega-foot {
       flex-wrap: nowrap;
       gap: 0.35rem;
@@ -1252,7 +1256,7 @@ const bsd = managerFreeBSD
     color: var(--pink-text);
   }
 
-  @media (min-width: 960px) {
+  @media (min-width: 1100px) {
     .menu-toggle {
       display: none;
     }
@@ -1402,9 +1406,9 @@ const bsd = managerFreeBSD
     }
   }
 
-  /* With Marketplace beside the menus, a narrow desktop screen needs the links and controls closer
+  /* With Marketplace and Labs beside the menus, a narrow desktop screen needs the links and controls closer
      together to keep Download inside the header. */
-  @media (min-width: 960px) and (max-width: 1199px) {
+  @media (min-width: 1100px) and (max-width: 1199px) {
     .site-menu,
     .site-menu .site-nav,
     .site-menu .site-nav.is-open {
