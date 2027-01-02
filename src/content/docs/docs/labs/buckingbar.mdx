@@ -13,7 +13,7 @@ We're building Buckingbar in the open. It isn't finished, its API will change wi
 
 A bucking bar is the steel block an ironworker holds behind a rivet so it sets right. Buckingbar does that job for Rust code: it sits behind the crates you write and pushes back when one reaches somewhere it didn't say it would.
 
-Buckingbar helps you keep track of what your Rust code touches. Each crate declares whether it uses the network, other programs, secrets or files, and a check in CI reports any crate that goes past what it declared. You can also have the check fail the build. The library that comes with it makes the safe way to run a program, write a file or keep a secret the quick way too. Running a program through `program!` that the crate didn't declare fails the build either way.
+Buckingbar helps you keep track of what your Rust code touches. Each crate declares whether it uses the network, other programs, secrets or files, and a check in CI compares that with the crate's dependencies and source, and reports anything it finds that goes further. You can also have the check fail the build. The library that comes with it makes the safe way to run a program, write a file or keep a secret the quick way too. Running a program through `program!` that the crate didn't declare fails the build either way.
 
 It's a seatbelt, not a sandbox. Buckingbar catches mistakes in code written in good faith. It doesn't contain code that sets out to do harm; run that in a sandbox.
 
@@ -47,8 +47,8 @@ It works on Linux, the BSDs and macOS only, and `cargo buckingbar check` only re
 
 - **It stops nothing at run time.** It checks the code you wrote and the crates you declared, while you build. A program that's running can still do anything its user can. For that, use a sandbox (Flatpak, bubblewrap, Landlock).
 - **It can't see inside your dependencies.** It trusts each dependency's own declaration, and a table that says `reqwest` uses the network and `zbus` talks to D-Bus. A dependency can do more than the table says.
-- **FFI, `unsafe`, build scripts and proc-macros are reported, not inspected.** A crate that declares `unsafe` is trusted to mean it, and the check only counts the blocks and looks for `// SAFETY:` habits.
-- **Anyone can turn it off.** An `#[expect(clippy::disallowed_methods, reason = "…")]` gets through, and so does an honest-looking declaration. The report lists every exception, so shortcuts are visible, not impossible.
+- **`unsafe` is counted, not judged, and build scripts aren't read.** A crate that declares `unsafe` is trusted to mean it. The check counts it and flags an `extern "C" fn` without `ffi::guard`, but doesn't look for `// SAFETY:` comments (the lint pack's Clippy warning does). It doesn't scan `build.rs`, or the source of proc-macros from outside your workspace.
+- **Anyone can turn it off.** An `#[expect(clippy::disallowed_methods, reason = "…")]` gets through, and so does an honest-looking declaration. The report lists an `expect` or `allow` of the pack's lints when it's written on one line. One split over lines, `#[allow(clippy::all)]` or a level set in Cargo.toml isn't listed.
 
 ## License
 

@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
       - run: cargo install --git https://github.com/rivetsoft/buckingbar cargo-buckingbar
-      - run: cargo buckingbar check --format markdown >> "$GITHUB_STEP_SUMMARY"
+      - run: cargo buckingbar check --format markdown >> "$GITHUB_STEP_SUMMARY" || true
       - run: cargo buckingbar check
 ```
 
@@ -67,8 +67,7 @@ it once without changing the file, run `cargo buckingbar check --deny`.
 
 It exits with 0 when it passes, 1 when findings fail it, and 2 when it can't run.
 
-The other commands are `cargo buckingbar init`, which writes the two config files and leaves any that are
-already there, and `cargo buckingbar pack`, which prints the lint pack.
+The other commands are `cargo buckingbar init`, which writes the two config files and leaves any that are already there (`init --dir DIR` writes them somewhere other than the current folder), and `cargo buckingbar pack`, which prints the lint pack.
 
 ## buckingbar.toml
 
@@ -128,4 +127,5 @@ When you do need the plain call, say why:
 let socket = std::net::UdpSocket::bind("127.0.0.1:0")?;
 ```
 
-`cargo buckingbar check` lists every exception.
+`cargo buckingbar check` lists an exception when the attribute is on one line. rustfmt splits a long one, so keep the
+reason short.

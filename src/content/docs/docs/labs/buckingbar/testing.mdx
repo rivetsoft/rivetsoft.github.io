@@ -81,8 +81,8 @@ fn the_report_reads_well() {
 }
 ```
 
-The path starts at the crate's folder. When they differ, the test fails and shows the first line that's
-different. To write the file, or to accept a change, run:
+The path is relative to the crate's folder. If the text and the file differ, the test fails and shows the first line
+that's different. To write the file, or to accept a change, run:
 
 ```sh
 UPDATE_GOLDEN=1 cargo test
