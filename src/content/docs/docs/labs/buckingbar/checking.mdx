@@ -101,7 +101,7 @@ The report also lists the programs, sockets and `unsafe` code it finds in each w
 script's build dependencies:
 
 ```text
-its build script runs git and has unsafe code (a/build.rs)
+its build script runs git, has unsafe code and uses cc (a/build.rs)
 ```
 
 This is shown separately from what the crate declares, and it never makes the check fail. The check reads only the script's own
