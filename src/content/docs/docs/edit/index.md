@@ -68,7 +68,7 @@ The full key table is in the [Edit README](https://github.com/rivetsoft/apps/blo
 | `edit_apply_edit` | Replaces a piece of text in a file |
 | `edit_save` | Writes a file whole |
 
-Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivetctl mcp` offers the same tools with the other apps'.
+Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivet-tui mcp` offers the same tools with the other apps'.
 
 ## Build from source
 

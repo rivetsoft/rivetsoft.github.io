@@ -64,7 +64,7 @@ The apps are {releaseApps.filter((app) => !['shell', 'softcore', 'greeter'].incl
 
     </Steps>
 
-    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. `rivet-cli` is there too, with [the `rivet` command](/docs/labs/rivet-build/) for making apps. Removing an app, and building the packages yourself, are in [Rivetsoft on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
+    The packages are {archApps.map((app, i) => <>{i > 0 && ', '}<code>{archPackageFor(app)}</code></>)}. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager's copy in `~/.local/bin` runs first. [Rivet Manager TUI](/docs/tui/) is the `rivet-tui` package. [Rivet Build](/docs/labs/rivet-build/), which is for making apps of your own, is `rivet-build`. Removing an app, and building the packages yourself, are in [Rivetsoft on Arch Linux](https://github.com/rivetsoft/apps/blob/main/docs/arch.md).
   </TabItem>
 </Tabs>
 
@@ -113,7 +113,7 @@ Run the AppImage with `--install-desktop-entry` to put it in your menus. In Rive
 
 ## FreeBSD
 
-Most of Rivetsoft's apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and rivetctl have FreeBSD builds too, and install and update the others for you.
+Most of Rivetsoft's apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and its terminal version have FreeBSD builds too, and install and update the others for you.
 
 <Steps>
 
@@ -139,7 +139,7 @@ Rivet Shell's lock screen needs `sudo pkg install unix-selfauth-helper`, Rivet R
 
 ### Softcore
 
-Softcore's FreeBSD build is an alpha too, not yet tried on a real display. Its `install.sh` installs it for everyone and adds it to the login screen; rivetctl installs it for you alone, without the login screen.
+Softcore's FreeBSD build is an alpha too, not yet tried on a real display. Its `install.sh` installs it for everyone and adds it to the login screen; Rivet Manager TUI installs it for you alone, without the login screen.
 
 <InstallDownloads kind="freebsd" slug="softcore" />
 

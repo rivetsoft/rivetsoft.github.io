@@ -3,7 +3,7 @@
 // when the site is built (src/data/roadmap.ts). Ideas start as posts in the Ideas category of the
 // repository's Discussions, where people upvote them.
 import Base from "../layouts/Base.astro";
-import { allApps, pageApps } from "../data/apps";
+import { allApps, outApps } from "../data/apps";
 import { roadmap } from "../data/roadmap";
 import { columns, count, ideasUrl, inColumn, newIdeaUrl } from "../data/roadmap-model";
 import { url } from "../paths";
@@ -11,7 +11,7 @@ import { breadcrumb, siteRoot } from "../seo";
 
 const description = "What we're building now, what's next and what's further off, and where to suggest an idea.";
 const key = (text: string) => text.toLowerCase().replace(/^rivet[\s-]+/, "").replace(/[\s_-]+/g, "");
-const onPage = new Set(pageApps.map((app) => app.slug));
+const onPage = new Set(outApps.map((app) => app.slug));
 /** An `app: X` label as the app's name, linked to its page when it has one. */
 function appTag(label: string) {
   const app = allApps.find((entry) => key(entry.slug) === key(label) || key(entry.name) === key(label));

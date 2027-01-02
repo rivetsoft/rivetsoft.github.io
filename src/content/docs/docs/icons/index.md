@@ -38,7 +38,7 @@ Rivet Shell draws the same theme itself, from the Dynamic icons card on its Appe
 
 ## Get it
 
-Rivet Icons is an alpha: its releases are pre-releases. Rivet Manager lists it under Utilities, and `rivetctl install rivet-icons` installs it too. The current downloads are on the [Icons page](/icons/). It has no window, so run `rivet-icons` in a terminal. Build from the repo with:
+Rivet Icons is an alpha: its releases are pre-releases. Rivet Manager lists it under Utilities, and `rivet-tui install rivet-icons` installs it too. The current downloads are on the [Icons page](/icons/). It has no window, so run `rivet-icons` in a terminal. Build from the repo with:
 
 ```sh
 cargo build --release -p rivet-icons

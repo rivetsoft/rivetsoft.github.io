@@ -11,9 +11,9 @@ Every icon Rivetsoft draws, by name, with the call that draws it. Each set has i
 
 | Set | For |
 | --- | --- |
-| [Rivet icons](/docs/labs/build/icons/#rivet-icons) (391) | The icon family every set is moving to: one source per icon, a thin line with an accent second tone in Modern, a stronger line with a dot screen in larger areas in Retro (crates/rivet-look/icons) |
+| [Rivet icons](/docs/labs/build/icons/#rivet-icons) (394) | The icon family every set is moving to: one source per icon, a thin line with an accent second tone in Modern, a stronger line with a dot screen in larger areas in Retro (crates/rivet-look/icons) |
 | [Glyphs](/docs/labs/build/icons/#glyphs) (66) | Controls: toolbar buttons, player controls, close, find, zoom. A glyph with a Rivet icon is drawn by it; the rest are painted shapes, a fifth heavier in Retro |
-| [Symbolic icons](/docs/labs/build/icons/#symbolic-icons) (106) | Rivet's own icons for an app's toolbar, sidebar and Preferences, by freedesktop icon name, tinted with the text |
+| [Symbolic icons](/docs/labs/build/icons/#symbolic-icons) (110) | Rivet's own icons for an app's toolbar, sidebar and Preferences, by freedesktop icon name, tinted with the text |
 | [Color icons](/docs/labs/build/icons/#color-icons) (30) | Files, folders, drives and places, colored from the palette |
 
 Three more sets aren't listed here. The desktop's icon theme (`rivet_look::icons::IconTheme`) is
@@ -26,7 +26,7 @@ a Rivet icon stands in for is drawn by it: the glyph's `family()` names it, and 
 reaches it through the built-in key in its aliases. New code draws with `icon::paint`.
 
 The pictures are drawn by the crates, so a new or redrawn icon shows up when they're made again
-(`rivet doc-pictures`). [icons.json](https://github.com/rivetsoft/apps/blob/main/docs/icons.json) is the same list for the website.
+(`rivet-build doc-pictures`). [icons.json](https://github.com/rivetsoft/apps/blob/main/docs/icons.json) is the same list for the website.
 
 Type in the filter to find an icon by its name, a freedesktop name it stands in for, or its call. The pictures follow the docs' light or dark theme; the style switch shows Modern, Retro or both.
 

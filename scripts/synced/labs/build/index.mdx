@@ -1,19 +1,19 @@
 ---
 title: Getting started
-description: Install the rivet command, make a new Rivetsoft app with rivet new, then run it, check it and draw its pictures.
+description: Install Rivet Build, make a new Rivetsoft app with rivet-build new, then run it, check it and draw its pictures.
 ---
 
 import { Aside, Steps } from '@astrojs/starlight/components';
 
 A Rivetsoft app is a Rust program built on Rivetsoft's shared crates. The window, the look, the toolbar, the sidebar, Preferences, the menus and the settings file come from the crates, so a new app looks and works like the others from its first build. What's left to write is the app's own data and page.
 
-The `rivet` command does the rest: it makes a new app, runs it, checks it against the shared crates, draws its pictures and releases it.
+Rivet Build, the `rivet-build` command, does the rest: it makes a new app, runs it, checks it against the shared crates, draws its pictures and releases it.
 
 <Aside title="Pre-release">
-`rivet` is early. Apps are made inside Rivetsoft's repository for now, and some commands still run through the older scripts. [Releasing your app](/docs/labs/build/releasing/) says what is coming for apps of your own.
+Rivet Build is early. Apps are made inside Rivetsoft's repository for now, and some commands still run through the older scripts. [Releasing your app](/docs/labs/build/releasing/) says what is coming for apps of your own.
 </Aside>
 
-## Install the rivet command
+## Install Rivet Build
 
 You need Rust, git and a checkout of [rivetsoft/apps](https://github.com/rivetsoft/apps).
 
@@ -26,23 +26,23 @@ You need Rust, git and a checkout of [rivetsoft/apps](https://github.com/rivetso
    cd apps
    ```
 
-2. Install the command. It goes in `~/.cargo/bin/rivet`.
+2. Install the command. It goes in `~/.cargo/bin/rivet-build`.
 
    ```sh
-   cargo install --locked --path apps/rivet-cli
+   cargo install --locked --path apps/rivet-build
    ```
 
-   The command is released too, as a pre-release: Rivet Manager or `rivetctl install cli` installs it, its AppImage and archive are on [GitHub](https://github.com/rivetsoft/apps/releases?q=rivet-cli), and on Arch it's the `rivet-cli` package.
+   You can install it from Rivet Manager or with `rivet-tui install build`. It's also on [GitHub](https://github.com/rivetsoft/apps/releases?q=rivet-build) as an AppImage and an archive, and on Arch it's the `rivet-build` package. Its releases are pre-releases for now.
 
-3. Check what this computer has. `rivet doctor` lists the tools and libraries that are missing, with the command that installs them.
+3. Check what this computer has. `rivet-build doctor` lists the tools and libraries that are missing, with the command that installs them.
 
    ```sh
-   rivet doctor
+   rivet-build doctor
    ```
 
 </Steps>
 
-If `rivet --version` names Rivet Files, an older Rivet Files link comes first on your `PATH`. [Rivet Build](/docs/labs/rivet-build/#installing-it) says how to remove it.
+Before 0.5.0 it was called Rivet CLI, and its command was `rivet`. If you update from one of those versions, `rivet` still works for now. The [Rivet Build page](/docs/labs/rivet-build/#installing-it) has the details.
 
 ## Make an app
 
@@ -51,7 +51,7 @@ If `rivet --version` names Rivet Files, an older Rivet Files link comes first on
 1. Make the app. The name is one word; `--line` is the one-line description people see.
 
    ```sh
-   rivet new stopwatch --line "Times things, with laps and a history."
+   rivet-build new stopwatch --line "Times things, with laps and a history."
    ```
 
    This makes `apps/rivet-stopwatch`: a window with a toolbar, a sidebar, menus, Preferences and a settings file, held back from release.
@@ -59,24 +59,24 @@ If `rivet --version` names Rivet Files, an older Rivet Files link comes first on
 2. Run it.
 
    ```sh
-   rivet dev stopwatch
+   rivet-build dev stopwatch
    ```
 
 3. Check it against the shared crates. Each finding is one line with the file, the rule and the fix.
 
    ```sh
-   rivet check stopwatch
+   rivet-build check stopwatch
    ```
 
-4. Draw it. `rivet shot` renders the window at 1280x800 with sample data, without a display.
+4. Draw it. `rivet-build shot` renders the window at 1280x800 with sample data, without a display.
 
    ```sh
-   rivet shot stopwatch /tmp/stopwatch.png
+   rivet-build shot stopwatch /tmp/stopwatch.png
    ```
 
 </Steps>
 
-Then fill in the app's data and page, and run `rivet check` and `rivet shot` again after each change. A clean check is not a review: look at the picture.
+Then fill in the app's data and page, and run `rivet-build check` and `rivet-build shot` again after each change. A clean check is not a review: look at the picture.
 
 ## Next
 
@@ -85,6 +85,6 @@ Then fill in the app's data and page, and run `rivet check` and `rivet shot` aga
 - [Icons](/docs/labs/build/icons/): every icon the crates draw, with a filter.
 - [The crates](/docs/labs/build/crates/): what each shared crate is for.
 - [Rivet Build](/docs/labs/rivet-build/): every command, and the `[package.metadata.rivet]` table.
-- [Building an app](/docs/labs/build/step-by-step/): what `rivet new` makes, file by file, and how an app goes from held to released.
+- [Building an app](/docs/labs/build/step-by-step/): what `rivet-build new` makes, file by file, and how an app goes from held to released.
 
-These commands were `utilities/rivet-dev` before. Every `rivet-dev` command is a `rivet` command too, with the same name and options.
+These commands were `utilities/rivet-dev` before. Every `rivet-dev` command is a `rivet-build` command too, with the same name and options.
