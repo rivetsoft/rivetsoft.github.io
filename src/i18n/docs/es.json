@@ -1195,10 +1195,6 @@
     "message": "Después instala las apps desde Rivet Manager.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "not_published_for_freebsd_yet_2c0782": {
-    "message": "Aún sin publicar para FreeBSD: Rivet Greeter.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "rivet_shell_s_lock_screen_9a697f": {
     "message": "La pantalla de bloqueo de Rivet Shell necesita <0/>, Rivet Reader <1/> y Rivet Cinema <2/>. Lo demás que Rivet Shell necesita ahí está en <3>su página</3>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1999,8 +1995,8 @@
     "message": "<0>rivetsoft/rivet-mixtape</0>: Rivet Mixtape, la ISO en vivo que también instala el escritorio.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "changing_the_code_working_on_6f0fe8": {
-    "message": "¿Vas a cambiar el código? <0>Trabajar en el código</0>, en la documentación de Labs, explica cómo preparar un ordenador, comprobar un cambio y enviarlo. Para hacer tu propia app, empieza por <1>Crea una app Rivet</1>.",
+  "changing_the_code_working_on_9eaafd": {
+    "message": "¿Vas a cambiar el código? <0>Trabajar en el código</0>, en la documentación de Labs, explica cómo preparar un ordenador, comprobar un cambio y enviarlo. Para hacer tu propia app, empieza por <1>Crea una app Rivetsoft</1>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bug_reports_with_the_steps_b7c5f1": {
@@ -4779,12 +4775,12 @@
     "message": "Documentación de Rivetsoft Labs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_people_who_write_code_cd7792": {
-    "message": "Para quienes escriben código. Crea una app Rivet, escribe un plugin o usa las bibliotecas de Rust de Rivetsoft en un proyecto tuyo.",
+  "for_people_who_write_code_3a88d8": {
+    "message": "Para quienes escriben código. Crea una app Rivetsoft, escribe un plugin o usa las bibliotecas de Rust de Rivetsoft en un proyecto tuyo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_d94969": {
-    "message": "El comando rivet",
+  "rivet_build_c162b8": {
+    "message": "Rivet Build",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "building_an_app_bb8ee3": {
@@ -4835,16 +4831,16 @@
     "message": "Esta documentación es para quienes escriben código. Para instalar y usar las apps y el escritorio de Rivetsoft, lee la <0>Documentación</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_that_looks_and_654e8b": {
-    "message": "Una app que se ve y funciona como las de Rivetsoft: la misma ventana, los mismos menús, Preferences y colores, con los crates que comparten las apps. Por ahora se hace dentro del repositorio de Rivetsoft, así que es una forma de crear una app entera, no algo que se añade a una que ya tienes.",
+  "this_is_how_to_build_57c43f": {
+    "message": "Así se crea una app entera que se ve y funciona como las de Rivetsoft, con la misma ventana, los mismos menús, Preferences y colores. Por ahora se hace dentro del repositorio de Rivetsoft, así que no puedes añadir estas piezas a una app que ya tengas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "getting_started_install_the_command_eb6670": {
-    "message": "<0>Primeros pasos</0>: instala el comando <1/> y haz una primera app.",
+  "getting_started_install_the_command_fe3310": {
+    "message": "<0>Primeros pasos</0>: instala el comando <1/> y haz tu primera app.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_the_tool_d5e73e": {
-    "message": "<0>El comando rivet</0>: la herramienta que crea, ejecuta, comprueba, dibuja y publica una app Rivet.",
+  "rivet_build_the_tool_that_ec49cb": {
+    "message": "<0>Rivet Build</0>: la herramienta que crea, ejecuta, comprueba, dibuja y publica tu app.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "components_icons_and_the_crates_8b72dd": {
@@ -4875,8 +4871,8 @@
     "message": "Ejecutar programas, escribir archivos y guardar secretos de forma segura, y una comprobación en CI de lo que toca cada crate",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "turning_a_release_tag_into_f4a9f2": {
-    "message": "Convertir una etiqueta de versión en descargas para cada plataforma",
+  "turning_a_release_tag_into_8dd5ec": {
+    "message": "Convertir una etiqueta de versión en descargas y paquetes para una app de Rust",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "screenshot_tests_for_egui_apps_52ad49": {
@@ -4959,8 +4955,8 @@
     "message": "Comprueba lo que tiene este equipo. <0/> enumera las herramientas y bibliotecas que faltan, con la orden que las instala.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_names_rivet_files_an_274bef": {
-    "message": "Si <0/> nombra Rivet Files, hay un enlace antiguo de Rivet Files antes en tu <1/>. <2>El comando rivet</2> explica cómo quitarlo.",
+  "if_names_rivet_files_an_6260f4": {
+    "message": "Si <0/> nombra Rivet Files, hay un enlace antiguo de Rivet Files antes en tu <1/>. <2>Rivet Build</2> explica cómo quitarlo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "make_the_app_the_name_645c99": {
@@ -5003,8 +4999,8 @@
     "message": "<0>Los crates</0>: para qué sirve cada crate compartido.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_every_command_c16101": {
-    "message": "<0>El comando rivet</0>: todas las órdenes y la tabla <1/>.",
+  "rivet_build_every_command_and_c4509f": {
+    "message": "<0>Rivet Build</0>: todas las órdenes y la tabla <1/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "building_an_app_what_makes_b81dc4": {
@@ -5019,8 +5015,8 @@
     "message": "Anterior <0/> <1>Resumen</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_the_rivet_command_d7b7a4": {
-    "message": "Siguiente <0/> <1>El comando rivet</1>",
+  "next_rivet_build_460654": {
+    "message": "Siguiente <0/> <1>Rivet Build</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "anatomy_of_a_rivetsoft_app_765e9b": {
@@ -6499,8 +6495,8 @@
     "message": "11. De retenida a publicada",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_is_how_rivet_long_29c1ac": {
-    "message": "Así se añadieron Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter y rivetctl, paso a paso. Cada paso nombra los archivos que hay que tocar. Lee primero <0>Trabajar en el código</0> y abre un issue para hablar de la app antes de escribir gran parte.",
+  "this_is_how_rivet_long_5ea7a5": {
+    "message": "Así se añadieron Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter y Rivet Manager TUI, paso a paso. Cada paso nombra los archivos que hay que tocar. Lee primero <0>Trabajar en el código</0> y abre un issue para hablar de la app antes de escribir gran parte.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "makes_most_of_this_for_1f59ca": {
@@ -6515,8 +6511,8 @@
     "message": "El workspace incluye todas las carpetas de <0/>, así que no hay que añadir nada al <1/> de arriba salvo una línea en su comentario que enumera las apps. El <2/> propio de la app:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "says_what_the_app_is_944c37": {
-    "message": "dice qué es la app, para <0>el comando rivet</0> y los scripts de publicación. Toda carpeta de <1/> lo necesita, y la CI comprueba que coincida con <2/>. <3/> lo escribe por ti.",
+  "says_what_the_app_is_a70a5d": {
+    "message": "dice qué es la app, para <0>Rivet Build</0> y los scripts de publicación. Toda carpeta de <1/> lo necesita, y la CI comprueba que coincida con <2/>. <3/> lo escribe por ti.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "use_the_same_eframe_version_5c9d68": {
@@ -6595,8 +6591,8 @@
     "message": ": añádela a <0/> y dale una línea en <1/> con <2/>. Las órdenes de publicación que recorren todas las apps saltan las retenidas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "cargo_toml_with_under_matching_48f4d2": {
-    "message": "<0>Cargo.toml</0>: <1/>, con <2/> bajo <3/>, igual que esa línea. <4>El comando rivet</4> tiene todas las claves.",
+  "cargo_toml_with_under_matching_090590": {
+    "message": "<0>Cargo.toml</0>: <1/>, con <2/> bajo <3/>, igual que esa línea. <4>Rivet Build</4> tiene todas las claves.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ci_add_it_to_the_d9430a": {
@@ -6635,8 +6631,8 @@
     "message": "<0>Publicada.</0> En un pull request en <1/>, quita <2/> de <3/> y <4/> del Cargo.toml de la app, y ejecuta <5/>, con una línea en el registro de cambios de Rivet Manager. Después <6/>, <7/> y <8/> hacen la publicación (consulta <9>Publicar</9>). En el sitio web, quita <10/> y añade su documentación en <11/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_the_rivet_command_a9045e": {
-    "message": "Anterior <0/> <1>El comando rivet</1>",
+  "previous_rivet_build_3a8b18": {
+    "message": "Anterior <0/> <1>Rivet Build</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_anatomy_1d1284": {
@@ -6963,8 +6959,8 @@
     "message": "Escribir un plugin de Rivet Shell",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_plugin_conf_what_a_22d049": {
-    "message": "El plugin.conf, lo que un plugin dice y lo que se le dice, las ventanas emergentes y las llamadas, y cómo compartirlo, para plugins del panel y el lanzador de Rivet Shell.",
+  "how_to_write_a_plugin_2a3292": {
+    "message": "Cómo escribir un plugin para el panel y el lanzador de Rivet Shell: su plugin.conf, los mensajes que envía y recibe, las ventanas emergentes y las llamadas, y cómo compartirlo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "where_plugins_live_271ca6": {
@@ -7851,12 +7847,12 @@
     "message": "Siguiente <0/> <1>Comparte un plugin</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_rivetsoft_labs_4a48bc": {
-    "message": "El comando rivet | Documentación de Rivetsoft Labs",
+  "rivet_build_rivetsoft_labs_docs_30405d": {
+    "message": "Rivet Build | Documentación de Rivetsoft Labs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_makes_a_8717b2": {
-    "message": "El comando rivet crea una app de Rivetsoft, la ejecuta, la comprueba, dibuja sus imágenes, la empaqueta y la publica.",
+  "rivet_build_makes_a_new_3e0b15": {
+    "message": "Rivet Build crea una app de Rivetsoft, la ejecuta, la comprueba, dibuja sus imágenes, la empaqueta y la publica.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_it_94940a": {
@@ -14229,6 +14225,10 @@
   },
   "more_is_in_the_vice_3e59e9": {
     "message": "Hay más en el <0>README de Vice</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "Aún sin publicar para FreeBSD: Rivet Greeter.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   }
 }

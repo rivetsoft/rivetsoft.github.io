@@ -1195,10 +1195,6 @@
     "message": "Then install the apps from Rivet Manager.",
     "description": "Shown on /docs/apps/install/."
   },
-  "not_published_for_freebsd_yet_2c0782": {
-    "message": "Not published for FreeBSD yet: Rivet Greeter.",
-    "description": "Shown on /docs/apps/install/."
-  },
   "rivet_shell_s_lock_screen_9a697f": {
     "message": "Rivet Shell’s lock screen needs <0/>, Rivet Reader <1/>, and Rivet Cinema <2/>. What else Rivet Shell needs there is on <3>its page</3>.",
     "description": "Shown on /docs/apps/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
@@ -1999,8 +1995,8 @@
     "message": "<0>rivetsoft/rivet-mixtape</0>: Rivet Mixtape, the live ISO that also installs the desktop.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "changing_the_code_working_on_6f0fe8": {
-    "message": "Changing the code? <0>Working on the code</0> in the Labs docs covers setting up a computer, checking a change and sending it. To make an app of your own, start with <1>Build a Rivet app</1>.",
+  "changing_the_code_working_on_9eaafd": {
+    "message": "Changing the code? <0>Working on the code</0> in the Labs docs covers setting up a computer, checking a change and sending it. To make an app of your own, start with <1>Build a Rivetsoft app</1>.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "bug_reports_with_the_steps_b7c5f1": {
@@ -4779,12 +4775,12 @@
     "message": "Rivetsoft Labs docs",
     "description": "Shown on /docs/labs/."
   },
-  "for_people_who_write_code_cd7792": {
-    "message": "For people who write code. Build a Rivet app, write a plugin, or use Rivetsoft's Rust libraries in a project of your own.",
+  "for_people_who_write_code_3a88d8": {
+    "message": "For people who write code. Build a Rivetsoft app, write a plugin, or use Rivetsoft's Rust libraries in a project of your own.",
     "description": "Shown on /docs/labs/."
   },
-  "the_rivet_command_d94969": {
-    "message": "The rivet command",
+  "rivet_build_c162b8": {
+    "message": "Rivet Build",
     "description": "Shown on 13 pages."
   },
   "building_an_app_bb8ee3": {
@@ -4835,16 +4831,16 @@
     "message": "These docs are for people who write code. To install and use Rivetsoft’s apps and desktop, read the <0>Docs</0>.",
     "description": "Shown on /docs/labs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "an_app_that_looks_and_654e8b": {
-    "message": "An app that looks and works like Rivetsoft’s own: the same window, menus, Preferences and colors, from crates the apps share. It’s made inside Rivetsoft’s repository for now, so this is a way to build a whole app, not something you add to one you have.",
+  "this_is_how_to_build_57c43f": {
+    "message": "This is how to build a whole app that looks and works like Rivetsoft’s own, with the same window, menus, Preferences and colors. For now you make it inside Rivetsoft’s repository, so you can’t add these parts to an app you already have.",
     "description": "Shown on /docs/labs/."
   },
-  "getting_started_install_the_command_eb6670": {
-    "message": "<0>Getting started</0>: install the <1/> command and make a first app.",
+  "getting_started_install_the_command_fe3310": {
+    "message": "<0>Getting started</0>: install the <1/> command and make your first app.",
     "description": "Shown on /docs/labs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_rivet_command_the_tool_d5e73e": {
-    "message": "<0>The rivet command</0>: the tool that makes, runs, checks, draws and releases a Rivet app.",
+  "rivet_build_the_tool_that_ec49cb": {
+    "message": "<0>Rivet Build</0>: the tool that makes, runs, checks, draws and releases your app.",
     "description": "Shown on /docs/labs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "components_icons_and_the_crates_8b72dd": {
@@ -4875,8 +4871,8 @@
     "message": "Running programs, writing files and keeping secrets safely, and a CI check of what each crate touches",
     "description": "Shown on /docs/labs/."
   },
-  "turning_a_release_tag_into_f4a9f2": {
-    "message": "Turning a release tag into downloads for every platform",
+  "turning_a_release_tag_into_8dd5ec": {
+    "message": "Turning a release tag into downloads and packages for a Rust app",
     "description": "Shown on /docs/labs/."
   },
   "screenshot_tests_for_egui_apps_52ad49": {
@@ -4959,8 +4955,8 @@
     "message": "Check what this computer has. <0/> lists the tools and libraries that are missing, with the command that installs them.",
     "description": "Shown on /docs/labs/build/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "if_names_rivet_files_an_274bef": {
-    "message": "If <0/> names Rivet Files, an older Rivet Files link comes first on your <1/>. <2>The rivet command</2> says how to remove it.",
+  "if_names_rivet_files_an_6260f4": {
+    "message": "If <0/> names Rivet Files, an older Rivet Files link comes first on your <1/>. <2>Rivet Build</2> says how to remove it.",
     "description": "Shown on /docs/labs/build/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "make_the_app_the_name_645c99": {
@@ -5003,8 +4999,8 @@
     "message": "<0>The crates</0>: what each shared crate is for.",
     "description": "Shown on /docs/labs/build/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_rivet_command_every_command_c16101": {
-    "message": "<0>The rivet command</0>: every command, and the <1/> table.",
+  "rivet_build_every_command_and_c4509f": {
+    "message": "<0>Rivet Build</0>: every command, and the <1/> table.",
     "description": "Shown on /docs/labs/build/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "building_an_app_what_makes_b81dc4": {
@@ -5019,8 +5015,8 @@
     "message": "Previous <0/> <1>Overview</1>",
     "description": "Shown on 5 pages. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "next_the_rivet_command_d7b7a4": {
-    "message": "Next <0/> <1>The rivet command</1>",
+  "next_rivet_build_460654": {
+    "message": "Next <0/> <1>Rivet Build</1>",
     "description": "Shown on /docs/labs/build/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "anatomy_of_a_rivetsoft_app_765e9b": {
@@ -6499,8 +6495,8 @@
     "message": "11. From held to released",
     "description": "Shown on /docs/labs/build/step-by-step/."
   },
-  "this_is_how_rivet_long_29c1ac": {
-    "message": "This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and rivetctl were added, step by step. Each step names the files to touch. Read <0>Working on the code</0> first, and open an issue to talk about the app before you write much of it.",
+  "this_is_how_rivet_long_5ea7a5": {
+    "message": "This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and Rivet Manager TUI were added, step by step. Each step names the files to touch. Read <0>Working on the code</0> first, and open an issue to talk about the app before you write much of it.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "makes_most_of_this_for_1f59ca": {
@@ -6515,8 +6511,8 @@
     "message": "The workspace takes in every folder under <0/>, so there’s nothing to add to the top <1/> but a line in its comment that lists the apps. The app’s own <2/>:",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "says_what_the_app_is_944c37": {
-    "message": "says what the app is, for the <0>rivet command</0> and the release scripts. Every folder in <1/> needs it, and CI checks that it matches <2/>. <3/> writes it for you.",
+  "says_what_the_app_is_a70a5d": {
+    "message": "says what the app is, for <0>Rivet Build</0> and the release scripts. Every folder in <1/> needs it, and CI checks that it matches <2/>. <3/> writes it for you.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "use_the_same_eframe_version_5c9d68": {
@@ -6595,8 +6591,8 @@
     "message": ": add it to <0/> and give it a line in <1/> with <2/>. Release commands that go through every app pass over a held one.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "cargo_toml_with_under_matching_48f4d2": {
-    "message": "<0>Cargo.toml</0>: <1/>, with <2/> under <3/>, matching that line. <4>The rivet command</4> has every key.",
+  "cargo_toml_with_under_matching_090590": {
+    "message": "<0>Cargo.toml</0>: <1/>, with <2/> under <3/>, matching that line. <4>Rivet Build</4> has every key.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "ci_add_it_to_the_d9430a": {
@@ -6635,8 +6631,8 @@
     "message": "<0>Released.</0> In one pull request in <1/>, remove <2/> from <3/> and <4/> from the app’s Cargo.toml, and run <5/>, with a line in Rivet Manager’s changelog. Then <6/>, <7/> and <8/> make the release (see <9>Releasing</9>). On the website, remove <10/> and add its docs under <11/>.",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "previous_the_rivet_command_a9045e": {
-    "message": "Previous <0/> <1>The rivet command</1>",
+  "previous_rivet_build_3a8b18": {
+    "message": "Previous <0/> <1>Rivet Build</1>",
     "description": "Shown on /docs/labs/build/step-by-step/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "next_anatomy_1d1284": {
@@ -6963,8 +6959,8 @@
     "message": "Writing a Rivet Shell plugin",
     "description": "Shown on /docs/labs/plugins/shell/."
   },
-  "the_plugin_conf_what_a_22d049": {
-    "message": "The plugin.conf, what a plugin says and is told, popups and calls, and how to share it, for plugins on Rivet Shell's panel and launcher.",
+  "how_to_write_a_plugin_2a3292": {
+    "message": "How to write a plugin for Rivet Shell's panel and launcher: its plugin.conf, the messages it sends and receives, popups and calls, and how to share it.",
     "description": "Shown on /docs/labs/plugins/shell/."
   },
   "where_plugins_live_271ca6": {
@@ -7851,12 +7847,12 @@
     "message": "Next <0/> <1>Share a plugin</1>",
     "description": "Shown on /docs/labs/plugins/shell/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_rivet_command_rivetsoft_labs_4a48bc": {
-    "message": "The rivet command | Rivetsoft Labs docs",
+  "rivet_build_rivetsoft_labs_docs_30405d": {
+    "message": "Rivet Build | Rivetsoft Labs docs",
     "description": "Shown on /docs/labs/rivet-build/."
   },
-  "the_rivet_command_makes_a_8717b2": {
-    "message": "The rivet command makes a new Rivetsoft app, runs it, checks it, draws its pictures, bundles it and releases it.",
+  "rivet_build_makes_a_new_3e0b15": {
+    "message": "Rivet Build makes a new Rivetsoft app, runs it, checks it, draws its pictures, bundles it and releases it.",
     "description": "Shown on /docs/labs/rivet-build/."
   },
   "installing_it_94940a": {
@@ -14230,5 +14226,9 @@
   "more_is_in_the_vice_3e59e9": {
     "message": "More is in the <0>Vice README</0>.",
     "description": "Shown on /docs/vice/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "Not published for FreeBSD yet: Rivet Greeter.",
+    "description": "Shown on /docs/apps/install/."
   }
 }

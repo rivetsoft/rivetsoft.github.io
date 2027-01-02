@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Writes the docs pages that come from our repositories, so they say what the repositories' own docs
-// say: Build a Rivet app and the library pages in the Labs docs, and a few of the user docs. A page
+// say: Build a Rivetsoft app and the library pages in the Labs docs, and a few of the user docs. A page
 // starts as a template in scripts/synced/, at the same path it has in src/content/docs/docs/
 // (scripts/synced/labs/build/icons.mdx writes docs/labs/build/icons.mdx): frontmatter and the
 // site's own words, with lines that pull in a repository's docs:

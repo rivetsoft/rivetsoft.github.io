@@ -1195,10 +1195,6 @@
     "message": "然后在 Rivet Manager 里安装应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "not_published_for_freebsd_yet_2c0782": {
-    "message": "尚未发布 FreeBSD 版：Rivet Greeter。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "rivet_shell_s_lock_screen_9a697f": {
     "message": "Rivet Shell 的锁屏需要 <0/>，Rivet Reader 需要 <1/>，Rivet Cinema 需要 <2/>。Rivet Shell 在那里还需要什么，见<3>它的页面</3>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1999,8 +1995,8 @@
     "message": "<0>rivetsoft/rivet-mixtape</0>：Rivet Mixtape，可启动的 ISO，也能安装桌面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "changing_the_code_working_on_6f0fe8": {
-    "message": "想改代码？Labs 文档里的<0>参与代码开发</0>讲了如何准备电脑、检查改动并提交。想做一个自己的应用，从<1>构建 Rivet 应用</1>开始。",
+  "changing_the_code_working_on_9eaafd": {
+    "message": "想改代码？Labs 文档里的<0>参与代码开发</0>讲了如何准备电脑、检查改动并提交。想做一个自己的应用，从<1>构建 Rivetsoft 应用</1>开始。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bug_reports_with_the_steps_b7c5f1": {
@@ -4779,12 +4775,12 @@
     "message": "Rivetsoft Labs 文档",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_people_who_write_code_cd7792": {
-    "message": "写给写代码的人。构建 Rivet 应用、编写插件，或在你自己的项目里使用 Rivetsoft 的 Rust 库。",
+  "for_people_who_write_code_3a88d8": {
+    "message": "写给写代码的人。构建 Rivetsoft 应用、编写插件，或在你自己的项目里使用 Rivetsoft 的 Rust 库。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_d94969": {
-    "message": "rivet 命令",
+  "rivet_build_c162b8": {
+    "message": "Rivet Build",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "building_an_app_bb8ee3": {
@@ -4835,16 +4831,16 @@
     "message": "这份文档写给写代码的人。要安装和使用 Rivetsoft 的应用和桌面，请看<0>文档</0>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_that_looks_and_654e8b": {
-    "message": "外观和用法都与 Rivetsoft 自家应用一致的应用：同样的窗口、菜单、Preferences 和颜色，都来自各应用共用的 crate。目前它要在 Rivetsoft 的仓库里开发，所以这是构建一整个应用的方法，而不是加到现有应用里的东西。",
+  "this_is_how_to_build_57c43f": {
+    "message": "这里讲如何构建一整个外观和用法都与 Rivetsoft 自家应用一致的应用，窗口、菜单、Preferences 和颜色都相同。目前它要在 Rivetsoft 的仓库里开发，所以这些部件不能加到你已有的应用里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "getting_started_install_the_command_eb6670": {
-    "message": "<0>入门</0>：安装 <1/> 命令，做出第一个应用。",
+  "getting_started_install_the_command_fe3310": {
+    "message": "<0>入门</0>：安装 <1/> 命令，做出你的第一个应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_the_tool_d5e73e": {
-    "message": "<0>rivet 命令</0>：用来创建、运行、检查、绘制和发布 Rivet 应用的工具。",
+  "rivet_build_the_tool_that_ec49cb": {
+    "message": "<0>Rivet Build</0>：用来创建、运行、检查、绘制和发布你的应用的工具。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "components_icons_and_the_crates_8b72dd": {
@@ -4875,8 +4871,8 @@
     "message": "安全地运行程序、写文件和保存机密，并在 CI 中检查每个 crate 会碰到什么",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "turning_a_release_tag_into_f4a9f2": {
-    "message": "把一个发布标签变成各个平台的下载",
+  "turning_a_release_tag_into_8dd5ec": {
+    "message": "把一个发布标签变成 Rust 应用的下载文件和软件包",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "screenshot_tests_for_egui_apps_52ad49": {
@@ -4959,8 +4955,8 @@
     "message": "检查这台电脑上有什么。<0/> 会列出缺少的工具和库，以及安装它们的命令。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_names_rivet_files_an_274bef": {
-    "message": "如果 <0/> 提到的是 Rivet Files，说明你的 <1/> 里排在前面的是一个旧的 Rivet Files 链接。怎么删掉它见 <2>rivet 命令</2>。",
+  "if_names_rivet_files_an_6260f4": {
+    "message": "如果 <0/> 提到的是 Rivet Files，说明你的 <1/> 里排在前面的是一个旧的 Rivet Files 链接。怎么删掉它见 <2>Rivet Build</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "make_the_app_the_name_645c99": {
@@ -5003,8 +4999,8 @@
     "message": "<0>Crate 库</0>：每个共享 crate 是做什么的。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_every_command_c16101": {
-    "message": "<0>rivet 命令</0>：所有命令，以及 <1/> 表。",
+  "rivet_build_every_command_and_c4509f": {
+    "message": "<0>Rivet Build</0>：所有命令，以及 <1/> 表。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "building_an_app_what_makes_b81dc4": {
@@ -5019,8 +5015,8 @@
     "message": "上一页 <0/> <1>概览</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_the_rivet_command_d7b7a4": {
-    "message": "下一页 <0/> <1>rivet 命令</1>",
+  "next_rivet_build_460654": {
+    "message": "下一页 <0/> <1>Rivet Build</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "anatomy_of_a_rivetsoft_app_765e9b": {
@@ -6499,8 +6495,8 @@
     "message": "11. 从暂不发布到正式发布",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_is_how_rivet_long_29c1ac": {
-    "message": "Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter 和 rivetctl 就是这样一步步加进来的。每一步都写明了要改哪些文件。先读<0>参与代码开发</0>，在写太多代码之前先开个 issue 聊聊这个应用。",
+  "this_is_how_rivet_long_5ea7a5": {
+    "message": "Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter 和 Rivet Manager TUI 就是这样一步步加进来的。每一步都写明了要改哪些文件。先读<0>参与代码开发</0>，在写太多代码之前先开个 issue 聊聊这个应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "makes_most_of_this_for_1f59ca": {
@@ -6515,8 +6511,8 @@
     "message": "工作空间会收录 <0/> 下的每个文件夹，所以顶层的 <1/> 不用加任何东西，只需在列出应用的注释里加一行。应用自己的 <2/>：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "says_what_the_app_is_944c37": {
-    "message": "说明这个应用是什么，供 <0>rivet 命令</0>和发布脚本使用。<1/> 里的每个文件夹都需要它，CI 会检查它是否与 <2/> 一致。<3/> 会替你写好。",
+  "says_what_the_app_is_a70a5d": {
+    "message": "说明这个应用是什么，供 <0>Rivet Build</0>和发布脚本使用。<1/> 里的每个文件夹都需要它，CI 会检查它是否与 <2/> 一致。<3/> 会替你写好。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "use_the_same_eframe_version_5c9d68": {
@@ -6595,8 +6591,8 @@
     "message": "：把它加进 <0/>，并在 <1/> 里给它一行，带上 <2/>。遍历所有应用的发布命令会跳过暂不发布的应用。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "cargo_toml_with_under_matching_48f4d2": {
-    "message": "<0>Cargo.toml</0>：<1/>，在 <3/> 下写 <2/>，和那一行保持一致。所有键见 <4>rivet 命令</4>。",
+  "cargo_toml_with_under_matching_090590": {
+    "message": "<0>Cargo.toml</0>：<1/>，在 <3/> 下写 <2/>，和那一行保持一致。所有键见 <4>Rivet Build</4>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ci_add_it_to_the_d9430a": {
@@ -6635,8 +6631,8 @@
     "message": "<0>正式发布。</0>在 <1/> 的一个拉取请求里，从 <3/> 中删掉 <2/>，从应用的 Cargo.toml 中删掉 <4/>，再运行 <5/>，并在 Rivet Manager 的更新日志里加一行。然后用 <6/>、<7/> 和 <8/> 发布（见<9>发布</9>）。在网站上，删掉 <10/>，并在 <11/> 下添加它的文档。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_the_rivet_command_a9045e": {
-    "message": "上一页 <0/> <1>rivet 命令</1>",
+  "previous_rivet_build_3a8b18": {
+    "message": "上一页 <0/> <1>Rivet Build</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_anatomy_1d1284": {
@@ -6963,8 +6959,8 @@
     "message": "编写 Rivet Shell 插件",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_plugin_conf_what_a_22d049": {
-    "message": "面向 Rivet Shell 面板和启动器的插件：plugin.conf、插件输出和接收的内容、弹出窗口和调用，以及如何分享。",
+  "how_to_write_a_plugin_2a3292": {
+    "message": "如何为 Rivet Shell 的面板和启动器编写插件：plugin.conf、它收发的消息、弹窗和调用，以及如何分享。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "where_plugins_live_271ca6": {
@@ -7851,12 +7847,12 @@
     "message": "下一页 <0/> <1>分享插件</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_rivetsoft_labs_4a48bc": {
-    "message": "rivet 命令 | Rivetsoft Labs 文档",
+  "rivet_build_rivetsoft_labs_docs_30405d": {
+    "message": "Rivet Build | Rivetsoft Labs 文档",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_makes_a_8717b2": {
-    "message": "rivet 命令可以新建 Rivetsoft 应用，运行、检查、绘制截图、打包和发布。",
+  "rivet_build_makes_a_new_3e0b15": {
+    "message": "Rivet Build 可以新建 Rivetsoft 应用，运行、检查、绘制截图、打包和发布。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_it_94940a": {
@@ -14229,6 +14225,10 @@
   },
   "more_is_in_the_vice_3e59e9": {
     "message": "更多内容见 <0>Vice README</0>。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "尚未发布 FreeBSD 版：Rivet Greeter。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   }
 }
