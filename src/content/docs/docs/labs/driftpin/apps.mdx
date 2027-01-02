@@ -24,22 +24,22 @@ Each app still runs its own tools, follows its own switches and asks its own que
 
 - **An app has to run once first.** Call `app.announce()` when your app starts, so it writes down where it
   is. `app.serve()` does this too.
-- **Each list and each call starts the app's program.** An app has 10 seconds to list its tools and 120
-  seconds to answer a call. This won't suit hundreds of calls a second.
-- **The tools are named for their app**, such as `pantry_add_item`, and each description starts with the
-  app's name.
+- **Listing the tools starts every other app's program, and a call to another app's tool starts only that app's.** The app you set up answers for its own tools itself. Each of
+  the others has 10 seconds to list its tools and 120 seconds to answer a call. This won't suit hundreds of calls a second.
+- **The tools are named for their app**, such as `pantry_add_item`. The descriptions of the other apps' tools also start
+  with the app's name. Those of the app you set up don't.
 
 ## Where each app is written down
 
-Each app has a small file, `~/.local/share/driftpin/apps/ID.json`, with its command, its version and its
-tools.
+Each app has a small file, `~/.local/share/driftpin/apps/ID.json`, with its command, its version and its tools. If `XDG_DATA_HOME` is set, that folder is used in place of `~/.local/share`.
 
 | Installed as | The command written down |
 | --- | --- |
 | A package, or a system image that includes it | Its place on the PATH, such as `/usr/bin/pantry` |
-| A link in `~/.local/bin` | The link, which stays when an update swaps what it points at |
+| A link in `~/.local/bin`, when that folder is on the PATH | The link, which stays when an update swaps what it points at |
 | An AppImage | The AppImage file, when the program really is inside it |
-| A build in a cargo `target` folder | Nothing. A build you're working on isn't offered to assistants. |
+| A debug or release build in a cargo `target` folder | Nothing. A build you're working on isn't offered to assistants. |
+| Anywhere else that isn't on the PATH | The program's own file |
 
 If an app's command is gone, its tools aren't offered, and the next app to start removes its file.
 
@@ -49,7 +49,7 @@ By default every app that uses Driftpin shares one folder, so `--all` covers all
 them. To keep your apps to themselves, make a `Family`:
 
 ```rust
-use driftpin::{Family, Switches, server::AppIn};
+use driftpin::{Family, server::AppIn};
 
 struct Kitchen;
 
@@ -86,10 +86,12 @@ let tools = client::list(&Local, &pantry, me, limit);
 let reply = client::call(&Local, &pantry, "list_items", json!({}), false, me, limit);
 ```
 
-- `list` gives the tools, or `None` if the app didn't answer in time or has no tools to serve.
-- `call` takes the tool's own name, without the app's id. `Ok` is the tool's answer, which can still be a refusal, so look at `isError`.
-  `Err` is an error from the app's tool server, such as an unknown tool.
-- `Local` runs the app on this computer and stops it at the time limit, along with whatever it started.
+- `list` gives the tools, or `None` if the app couldn't be started, didn't answer in time or has no
+  tool server. If all its tools are turned off, you get an empty list.
+- `call` takes the tool's own name, without the app's id. `Ok` is the tool's answer, which can still be a refusal, so look at `isError`. It's also `Ok` with
+  `isError` true when the app couldn't be started or took too long. `Err` is an error from the app's tool server, such as an unknown tool.
+- `Local` runs the app on this computer and stops it at the time limit, along with the programs it
+  started, unless one moved to a process group of its own.
 
 ### When the app has to ask
 
@@ -98,6 +100,9 @@ let reply = client::call(&Local, &pantry, "list_items", json!({}), false, me, li
 
 ```rust
 use driftpin::hub::ASK;
+
+let item = json!({ "item": "eggs" });
+let reply = client::call(&Local, &pantry, "add_item", item.clone(), false, me, limit);
 
 if let Ok(refusal) = &reply
     && let Some(question) = refusal["_meta"][ASK].as_str()
@@ -113,4 +118,5 @@ Only pass `true` when the person has said yes. The app trusts you and doesn't as
 
 To reach an app in a container or on another machine, pass a function in place of `Local`. It gets the
 command, what to send to its standard input, extra environment variables and the time limit, and returns
-what the program printed as a `client::Ran`.
+`Ok` with a `client::Ran`, which holds what the program printed and its exit code, or `Err` with a sentence if it couldn't be
+run. Leave the exit code as `None` if you stopped it at the time limit.

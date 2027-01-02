@@ -65,7 +65,8 @@ if !app_menu.shown() {
 ```
 
 - A click on the panel runs the same code as a click in the window.
-- If no panel shows menus, your app keeps its own menu bar.
+- `shown()` is true once the desktop's menu service accepts your menus. If there's no such service, your app keeps its own
+  menu bar.
 - `WindowRef::of` needs the `window` feature. On Wayland, KDE also needs the `wayland` feature to tell which window the menus belong to.
 - `app_menu.keys(ctx)` opens the panel's menus with F10.
 
@@ -75,7 +76,7 @@ This works on Rivet Shell's panel. KDE's is written from the protocol and [hasn'
 
 ## Add a tray icon
 
-This needs the `tray` feature, and `menu` for its menu.
+This needs the `tray` feature, which includes the icon's menu.
 
 ```rust
 use countersink::tray::{Event, Spec, Tray};
@@ -113,7 +114,7 @@ The pixels are for when the name isn't found.
 | Field | What it does |
 | --- | --- |
 | `tooltip` | The text when you point at it |
-| `attention` | Shows the attention icon, and asks the panel to point it out |
+| `attention` | Asks the panel to point the icon out, and to show the attention icon if you set one with `.attention_icon_name(name)` or `.attention_icon(pixels)` |
 | `icon` | A picture in place of the usual one |
 | `passive` | Hides it while your app has nothing to say |
 

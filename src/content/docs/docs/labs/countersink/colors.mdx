@@ -30,7 +30,8 @@ Your app now has the desktop's look, and changes when the person changes it:
 - high contrast, and no animation for people who asked for less motion
 - on KDE, the color scheme's own colors
 
-Countersink adds no look of its own. What doesn't come from the desktop is egui's.
+Countersink adds very little of its own. It works out the shades between the desktop's colors, stronger edges for high
+contrast, and the sizes of headings and small text. The rest is egui's.
 
 ## Choose what to take
 
@@ -43,9 +44,11 @@ let options = Options { fonts: false, ..Options::default() };
 let mut follow = Follow::with(ctx, Watch::start(countersink::waker(ctx)), options);
 ```
 
+Turning `fonts` or `text_size` off while the app runs doesn't bring egui's own back. That takes a restart.
+
 | Option | What it takes | Default |
 | --- | --- | --- |
-| `accent` | The accent color, for selections, links and the text cursor | On |
+| `accent` | The accent color, for selections, links and the text cursor. With KDE's color scheme, links keep the scheme's color. | On |
 | `colors` | KDE's color scheme | On |
 | `fonts` | The interface and monospace fonts | On |
 | `text_size` | The text size and scale | On |

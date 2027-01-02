@@ -28,13 +28,14 @@ ai_tools_off=pantry_clear_list,pantry_add_item
 
 `false` and `0` mean off, and anything else means on.
 
-They're in `~/.config/PROGRAM/settings`, where `PROGRAM` is the program name you gave `App::new`. Driftpin
+They're in `~/.config/PROGRAM/settings`, where `PROGRAM` is the program name you gave `App::new`. If `XDG_CONFIG_HOME` is set, that folder is used in place of
+`~/.config`. Driftpin
 leaves every other line of the file as it was.
 
 The app reads them on every call, so a change counts right away. A tool that's turned off isn't listed. If
 an assistant still has an older list and calls it, the call is refused.
 
-A tool that destroys something [always asks](/docs/labs/driftpin/tools/#when-the-person-is-asked), even when the question is turned off.
+A tool that destroys something [still asks](/docs/labs/driftpin/tools/#when-the-person-is-asked), even when the question is turned off.
 
 ## Show them in your app
 
@@ -55,8 +56,9 @@ switches.save("pantry")?;
 
 `switches.on` is the switch for all the tools, and `switches.ask` is the question.
 
-When a call is refused because of a setting, the assistant is told to send the person to your app's
-Preferences, under AI Tools, and it calls the question "Ask first". Use the same names in your app, so
+When a call is refused because of a setting, the message says the setting is in your app's Preferences, under AI Tools.
+If the assistant's program can't ask, the message for a change or a private read also says the person can turn off
+"Ask first" there. Use the same names in your app, so
 people find them.
 
 ## Keep them with your own settings

@@ -62,6 +62,9 @@ Driftpin goes by what you declare. If you mark a tool that deletes things as `To
 | Changes | Asks first | Runs |
 | Destroys | Always asks | Always asks |
 
+The exception is a program that starts your app with `DRIFTPIN_ASKED` set. Driftpin trusts that the person has already
+said yes, and asks nothing, even for a tool that destroys something.
+
 The person decides whether [Ask first](/docs/labs/driftpin/switches/) is on.
 
 The question comes from the assistant's own program, and it shows the arguments:
@@ -72,8 +75,9 @@ Let an AI assistant add to the shopping list in Pantry?
 item: "eggs"
 ```
 
-- A value longer than 300 characters is cut, and the question says how much was left out.
-- A call with more than 24 arguments is refused, because the question couldn't show them all.
+- A value longer than 300 characters is cut, and the question says how much was left out. The value is measured as JSON, so
+  the quotation marks around text count too.
+- If a call has to ask and has more than 24 arguments, it's refused, because the question couldn't show them all.
 - If the assistant's program can't ask, the call is refused. The assistant is told why and what to do instead.
 
 ## Answer a call

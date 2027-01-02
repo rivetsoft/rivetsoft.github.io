@@ -48,6 +48,8 @@ for event in notifier.events() {
 | `.category(name)` | What kind it is, such as `email.arrived` |
 | `.desktop_entry(name)` | Your desktop file's name without `.desktop`, so the desktop knows which app it's from |
 
+The desktop decides which of these it follows.
+
 Three events come back, each with the notification's `id`:
 
 | Event | What happened |
@@ -89,10 +91,11 @@ player.set(&Now {
 });
 ```
 
-The first name in `Identity::new` can have only letters, digits and underscores. `Player::start` returns an error if another copy of your app
+Use only letters, digits and underscores for the first name in `Identity::new`, and don't start it with a digit. `Player::start` returns an error if another copy of your app
 already has that name.
 
-You can call `set` every frame. The desktop hears only about what changed.
+You can call `set` every frame. The desktop hears only about what changed. Fullscreen is the exception: `set` doesn't announce it.
+Call `player.set_fullscreen(on)` when it changes, before the next `set`, and keep `fullscreen` in `Now` the same.
 
 ### What you can be asked
 

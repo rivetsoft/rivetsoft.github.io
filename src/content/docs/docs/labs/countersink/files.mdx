@@ -48,11 +48,13 @@ Your window keeps drawing while the picker is open. If the person cancels, you g
 | `Ask::save(title, name)` | Where to save, with a name suggested |
 
 - `.filter(filter)` adds a kind of file to show, and the first one is chosen at the start. `Filter::all("All Files")` shows everything.
-  Filters can also go by type, with `.mimes(&["audio/*"])`.
+  Filters can also go by type, with `.mimes(&["audio/*"])`. Only the portal's
+  picker uses types. `kdialog` and `zenity` use only the endings you give with `.exts`.
 - `.in_folder(Some(&path))` starts in that folder.
 - Only one picker can be open at a time. `ask` returns `false` if one is open already, and `busy()` tells you too.
 
-The picker comes from the desktop portal. Without one, Countersink tries `kdialog` and `zenity`. If none of them is available, you get an error.
+The picker comes from the desktop portal. Without one, Countersink tries `zenity` and then `kdialog`, or `kdialog`
+first on KDE. If none of them is available, you get an error.
 
 If a file picker is all you need, use [rfd](https://crates.io/crates/rfd).
 
@@ -77,7 +79,7 @@ Call `start` once, before your window opens. Then:
 - **When something changes**, call `session.save(&lines)`. The lines are your own, such as one for each open file.
 - **When the person closes the window or quits**, call `session.closing()`. The app then stays closed after the next login.
 
-The lines are kept in `~/.local/state/countersink/APP/open`.
+The lines are kept in `~/.local/state/countersink/APP/open`. If `XDG_STATE_HOME` is set, that folder is used in place of `~/.local/state`.
 
 ### Have the desktop start it
 
@@ -93,7 +95,8 @@ Something has to start your app at login:
   ```
 
   The app then starts at every login, and leaves at once if it wasn't open before. `remove_login_entry` takes the
-  entry away, and `login_entry_installed` tells you if it's there.
+  entry away, and `login_entry_installed` tells you if it's there. In an AppImage, `current_exe`
+  is a path that's gone once the app closes. Use the path in the `APPIMAGE` variable instead.
 
 On some desktops the app can't tell a logout from the person closing its window, so it won't come back. The
 [limits](/docs/labs/countersink/#limits) say more.
@@ -106,7 +109,7 @@ On some desktops the app can't tell a logout from the person closing its window,
 use countersink::session::WindowState;
 
 // At the start, from the lines you got back:
-let window = WindowState::find(&lines).unwrap_or_default();
+let mut window = WindowState::find(&lines).unwrap_or_default();
 let viewport = window.apply(egui::ViewportBuilder::default());
 
 // Every frame:
