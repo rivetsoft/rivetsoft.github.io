@@ -135,8 +135,8 @@ const current = docsSet(Astro.url.pathname);
     color: #24121b;
   }
 
-  /* On a phone the two sets share the width, by name alone. */
-  @media (max-width: 767px) {
+  /* Where both lines may not fit in every language, the two sets share the width, by name alone. */
+  @media (max-width: 1023px) {
     .docs-sets a {
       flex: 1;
       justify-content: center;
