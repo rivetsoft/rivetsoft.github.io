@@ -25,7 +25,7 @@ const base = `http://127.0.0.1:${server.address().port}/`;
 const axe = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
 
 const post = readdirSync(join(dist, "blog"), { withFileTypes: true }).find((entry) => entry.isDirectory() && entry.name !== "category").name;
-const pages = ["", "files/", "shell/", "apps/", "desktop/", "releases/", "blog/", `blog/${post}/`, "plugins/", "roadmap/", "resources/", "assets/", "privacy/", "burrow-bubble/", "riveting/", "404.html", "docs/", "docs/files/", "docs/apps/install/", "docs/labs/", "docs/labs/snapset/", "docs/labs/build/", "de/", "de/docs/"];
+const pages = ["", "files/", "shell/", "apps/", "desktop/", "releases/", "blog/", `blog/${post}/`, "plugins/", "roadmap/", "resources/", "assets/", "privacy/", "burrow-bubble/", "riveting/", "404.html", "docs/", "docs/files/", "docs/apps/install/", "docs/labs/", "docs/labs/snapset/", "docs/labs/build/", "de/", "de/docs/", "de/docs/softcore/"];
 
 const browser = await chromium.launch({ args: ["--host-resolver-rules=MAP analytics.rivetsoft.org ~NOTFOUND"] });
 const failures = new Map();
@@ -57,8 +57,7 @@ async function scan(page, where, include) {
     const result = await window.axe.run(include ?? document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"], resultTypes: ["violations"], rules: { "label-content-name-mismatch": { enabled: false } } });
     return result.violations.flatMap((v) => v.nodes.map((n) => `${v.id}: ${n.target.join(" ")} :: ${(n.any[0]?.message ?? n.failureSummary ?? "").split("\n")[0].slice(0, 170)}`));
   }, include);
-  // The docs' code blocks name every scrolling block the same way; that is Starlight's.
-  for (const violation of violations.filter((v) => !/^landmark-unique: .*pre\[/.test(v))) fail(violation, where);
+  for (const violation of violations) fail(violation, where);
 }
 
 for (const width of [1280, 390]) {
@@ -67,6 +66,11 @@ for (const width of [1280, 390]) {
       const { context, page } = await open(width, theme, path);
       const where = `/${path} ${width} ${theme}`;
       await scan(page, where);
+      // Several code blocks scroll here, each with a name of its own in the page's language.
+      if (path === "de/docs/softcore/") {
+        const names = await page.locator('.expressive-code pre[role="region"]').evaluateAll((blocks) => blocks.map((block) => block.ariaLabel));
+        if (names.length < 2 || new Set(names).size < names.length || !names.every((name) => /^Codeblock \d+$/.test(name))) fail(`code blocks that scroll are named ${names.join(", ")}`, where);
+      }
       await context.close();
     }
   }
