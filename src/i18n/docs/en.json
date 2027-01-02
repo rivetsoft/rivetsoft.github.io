@@ -359,12 +359,12 @@
     "message": "Most providers take an app password and you’re done in a minute. Google and Microsoft want a little more paperwork, and most of this page is that paperwork.",
     "description": "Shown on /docs/accounts/."
   },
-  "rivet_calendar_x27_s_add_6d6866": {
-    "message": "Rivet Calendar&#x27;s Add an Account window: an iCloud and a Google account already on this computer, each with Use, then buttons for Google, Microsoft, iCloud, Yahoo, Fastmail, Other Server and Burrow Bubble",
+  "rivet_calendar_s_add_an_4a3230": {
+    "message": "Rivet Calendar's Add an Account window: an iCloud and a Google account already on this computer, each with Use, then buttons for Google, Microsoft, iCloud, Yahoo, Fastmail, Other Server and Burrow Bubble",
     "description": "Shown on /docs/accounts/. Not released yet: leave Burrow Bubble out of the translation where it names a Rivet app."
   },
-  "rivet_manager_x27_s_online_162461": {
-    "message": "Rivet Manager&#x27;s Online Accounts page: a Gmail account used by Calendar, Mail and Contacts with Reconnect and Remove, an iCloud account with New Password and Remove, Add Account, and your own Google app&#x27;s client ID",
+  "rivet_manager_s_online_accounts_e537c6": {
+    "message": "Rivet Manager's Online Accounts page: a Gmail account used by Calendar, Mail and Contacts with Reconnect and Remove, an iCloud account with New Password and Remove, Add Account, and your own Google app's client ID",
     "description": "Shown on /docs/accounts/. Not released yet: leave Mail, Contacts out of the translation where it names a Rivet app."
   },
   "provider_7ceee3": {
@@ -1275,8 +1275,8 @@
     "message": "Rivet Calendar shows your days as a month, a week, a day or a list. Events are kept in plain <0/> folders that vdirsyncer and khal share.",
     "description": "Shown on /docs/calendar/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_calendar_x27_s_month_f807b4": {
-    "message": "Rivet Calendar&#x27;s month view, with four calendars",
+  "rivet_calendar_s_month_view_910671": {
+    "message": "Rivet Calendar's month view, with four calendars",
     "description": "Shown on /docs/calendar/."
   },
   "make_change_and_delete_events_a0f043": {
@@ -1299,8 +1299,8 @@
     "message": "An event you’re invited to on a Google, Microsoft or CalDAV account shows <0>Going?</0> with <1>Yes</1>, <2>Maybe</2> and <3>No</3>. Your answer is saved to the event and sent with the next sync: Google and Microsoft tell the organizer, as do CalDAV servers that handle invitations, such as Nextcloud, Fastmail and iCloud. A server that doesn’t keeps the answer without telling them. For a repeating event, choose <4>This One</4> or <5>Every One</5> (the default).",
     "description": "Shown on /docs/calendar/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "a_meeting_x27_s_details_e561e8": {
-    "message": "A meeting&#x27;s details in Rivet Calendar, with a Join Google Meet button, Going? with Yes, Maybe and No, and the guests and their answers",
+  "a_meeting_s_details_in_d70200": {
+    "message": "A meeting's details in Rivet Calendar, with a Join Google Meet button, Going? with Yes, Maybe and No, and the guests and their answers",
     "description": "Shown on /docs/calendar/."
   },
   "an_event_s_reminders_show_3504fa": {
@@ -3203,8 +3203,8 @@
     "message": "Rivet Shell’s Settings is where the desktop is set up. Open it from the launcher, or run:",
     "description": "Shown on /docs/desktop/settings/."
   },
-  "settings_x27_passwords_page_with_c54cb4": {
-    "message": "Settings&#x27; Passwords page, with the other pages listed down the side",
+  "settings_passwords_page_with_the_b2e970": {
+    "message": "Settings' Passwords page, with the other pages listed down the side",
     "description": "Shown on /docs/desktop/settings/."
   },
   "group_171a06": {
@@ -7307,8 +7307,8 @@
     "message": "Rivet Lockbox is an early alpha. Locking after a time unused isn’t built yet, and on other desktops it has no password window of its own yet: the questions are Rivet Shell’s.",
     "description": "Shown on /docs/lockbox/."
   },
-  "rivet_shell_asking_for_the_987542": {
-    "message": "Rivet Shell asking for the keyring&#x27;s password, because Rivet FTP wants to use your saved passwords",
+  "rivet_shell_asking_for_the_c849d5": {
+    "message": "Rivet Shell asking for the keyring's password, because Rivet FTP wants to use your saved passwords",
     "description": "Shown on /docs/lockbox/."
   },
   "the_rivetsoft_desktop_brings_it_5209db": {
@@ -7679,8 +7679,8 @@
     "message": "An app can follow a per-app channel, set with <0/> (<1/> puts it back on Rivet Manager’s). Its badge shows that channel.",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_manager_x27_s_settings_9671ec": {
-    "message": "Rivet Manager&#x27;s Settings on the Updates page: the tray, notifications, which versions to install and how often to look",
+  "rivet_manager_s_settings_on_d12483": {
+    "message": "Rivet Manager's Settings on the Updates page: the tray, notifications, which versions to install and how often to look",
     "description": "Shown on /docs/manager/."
   },
   "rivet_manager_changes_nothing_until_70a1cd": {
@@ -8167,8 +8167,8 @@
     "message": "It asks for your password, then brings every package up to date, the ones from Rivetsoft’s <0/> repository included.",
     "description": "Shown on /docs/mixtape/updates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_terminal_after_sudo_pacman_85b3b2": {
-    "message": "Rivet Terminal after sudo pacman -Syu on an installed Rivet Mixtape: CachyOS&#x27;s repositories and rivet are all up to date",
+  "rivet_terminal_after_sudo_pacman_b4829b": {
+    "message": "Rivet Terminal after sudo pacman -Syu on an installed Rivet Mixtape: CachyOS's repositories and rivet are all up to date",
     "description": "Shown on /docs/mixtape/updates/."
   },
   "rivet_manager_does_the_same_bc15f4": {
@@ -9731,8 +9731,8 @@
     "message": "Settings’ Accessibility page has High contrast, a text size for Rivetsoft’s apps (up to twice the size) and Reduce motion. Running apps change at once. With high contrast on, backgrounds are plain black or white and the accent is darkened or lightened until it reads against them, in every style.",
     "description": "Shown on /docs/shell/."
   },
-  "settings_x27_accessibility_page_with_3572ac": {
-    "message": "Settings&#x27; Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard",
+  "settings_accessibility_page_with_high_9343c7": {
+    "message": "Settings' Accessibility page, with High contrast, Text size, Reduce motion and the on-screen keyboard",
     "description": "Shown on /docs/shell/."
   },
   "turn_the_on_screen_keyboard_0984b3": {
@@ -9747,8 +9747,8 @@
     "message": "Settings has a page for each. Network lists wired connections and the Wi-Fi networks to join or forget.",
     "description": "Shown on /docs/shell/."
   },
-  "settings_x27_network_page_with_45eeb9": {
-    "message": "Settings&#x27; Network page, with a wired connection and Wi-Fi networks to join, forget or set up in Details",
+  "settings_network_page_with_a_bd15fb": {
+    "message": "Settings' Network page, with a wired connection and Wi-Fi networks to join, forget or set up in Details",
     "description": "Shown on /docs/shell/."
   },
   "details_on_a_wired_or_2a59a5": {
@@ -9775,8 +9775,8 @@
     "message": "Settings’ Printers page shows each printer’s state and queue. Pause or cancel jobs, set the default, print a test page, and add or remove printers. It works with CUPS.",
     "description": "Shown on /docs/shell/."
   },
-  "settings_x27_printers_page_with_2c7677": {
-    "message": "Settings&#x27; Printers page, with two printers, a queue and buttons to pause, cancel and print a test page",
+  "settings_printers_page_with_two_c6bea5": {
+    "message": "Settings' Printers page, with two printers, a queue and buttons to pause, cancel and print a test page",
     "description": "Shown on /docs/shell/."
   },
   "under_softcore_settings_has_a_0491c9": {
@@ -12775,10 +12775,6 @@
     "message": "Rivet Shell’s Displays page and its window look settings write these lines, and the look’s own (<0/>, <1/>, <2/> and so on), into <3/> next to the settings file. The settings file includes it with one line at its end: <4/>. What you write after that line still wins.",
     "description": "Shown on /docs/softcore/settings/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_shell_x27_s_displays_b56305": {
-    "message": "Rivet Shell&#x27;s Displays page, with three screens arranged and the first one&#x27;s resolution, refresh rate, scale and rotation",
-    "description": "Shown on /docs/softcore/settings/."
-  },
   "a_border_is_one_color_d05470": {
     "message": "A border is one color, or a gradient. Give it a second color to run to, and the way it runs.",
     "description": "Shown on /docs/softcore/settings/."
@@ -13971,8 +13967,8 @@
     "message": "Up to version {0} it was called rivetctl, and so was its command. From {1} on, the command is <0/>. If you have rivetctl installed, update it to get Rivet Manager TUI. The <1/> command still works for now.",
     "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
-  "rivet_manager_tui_x27_s_b94f5c": {
-    "message": "Rivet Manager TUI&#x27;s list of Rivetsoft&#x27;s apps in Rivet Terminal, with two updates",
+  "rivet_manager_tui_s_list_b691c6": {
+    "message": "Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with two updates",
     "description": "Shown on /docs/tui/."
   },
   "it_runs_on_the_same_58bb65": {

@@ -359,11 +359,11 @@
     "message": "A maioria dos provedores aceita uma senha de app e pronto, em um minuto. Google e Microsoft querem um pouco mais de papelada, e a maior parte desta página é essa papelada.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_calendar_x27_s_add_6d6866": {
+  "rivet_calendar_s_add_an_4a3230": {
     "message": "A janela Add an Account do Rivet Calendar: uma conta do iCloud e uma do Google já neste computador, cada uma com Use, depois botões para Google, Microsoft, iCloud, Yahoo, Fastmail e Other Server",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_x27_s_online_162461": {
+  "rivet_manager_s_online_accounts_e537c6": {
     "message": "A página Online Accounts do Rivet Manager: uma conta do Gmail com Reconnect e Remove, uma conta do iCloud com New Password e Remove, Add Account e o ID de cliente do seu próprio app do Google",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -1275,7 +1275,7 @@
     "message": "O Rivet Calendar mostra seus dias por mês, semana, dia ou em lista. Os eventos ficam em pastas <0/> simples que o vdirsyncer e o khal compartilham.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_calendar_x27_s_month_f807b4": {
+  "rivet_calendar_s_month_view_910671": {
     "message": "A visão mensal do Rivet Calendar, com quatro agendas",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -1299,7 +1299,7 @@
     "message": "Um evento para o qual você foi convidado numa conta Google, Microsoft ou CalDAV mostra <0>Going?</0> com <1>Yes</1>, <2>Maybe</2> e <3>No</3>. Sua resposta é salva no evento e enviada na próxima sincronização: Google e Microsoft avisam o organizador, assim como servidores CalDAV que tratam convites, como Nextcloud, Fastmail e iCloud. Um servidor que não trata guarda a resposta sem avisar ninguém. Para um evento que se repete, escolha <4>This One</4> ou <5>Every One</5> (o padrão).",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_meeting_x27_s_details_e561e8": {
+  "a_meeting_s_details_in_d70200": {
     "message": "Os detalhes de uma reunião no Rivet Calendar, com um botão Join Google Meet, Going? com Yes, Maybe e No, e os convidados com suas respostas",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -3203,7 +3203,7 @@
     "message": "É nas Configurações do Rivet Shell que o desktop é configurado. Abra pelo lançador ou rode:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_x27_passwords_page_with_c54cb4": {
+  "settings_passwords_page_with_the_b2e970": {
     "message": "A página Senhas das Configurações, com as outras páginas listadas ao lado",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -7307,7 +7307,7 @@
     "message": "O Rivet Lockbox é um alfa inicial. Bloquear após um tempo sem uso ainda não foi feito, e em outros desktops ele ainda não tem janela de senha própria: as perguntas são do Rivet Shell.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_asking_for_the_987542": {
+  "rivet_shell_asking_for_the_c849d5": {
     "message": "O Rivet Shell pedindo a senha do chaveiro, porque o Rivet FTP quer usar suas senhas salvas",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -7679,7 +7679,7 @@
     "message": "Um app pode seguir um canal próprio, definido com <0/> (<1/> o devolve ao do Rivet Manager). O selo mostra esse canal.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_x27_s_settings_9671ec": {
+  "rivet_manager_s_settings_on_d12483": {
     "message": "As configurações do Rivet Manager na página Updates: a bandeja, notificações, quais versões instalar e com que frequência procurar",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -8167,7 +8167,7 @@
     "message": "Ele pede sua senha e atualiza todos os pacotes, incluindo os do repositório <0/> da Rivetsoft.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_terminal_after_sudo_pacman_85b3b2": {
+  "rivet_terminal_after_sudo_pacman_b4829b": {
     "message": "Rivet Terminal depois de sudo pacman -Syu num Rivet Mixtape instalado: os repositórios do CachyOS e o rivet estão em dia",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -9731,7 +9731,7 @@
     "message": "A página Accessibility das Configurações tem High contrast, um tamanho de texto para os apps Rivetsoft (até o dobro) e Reduce motion. Os apps abertos mudam na hora. Com o alto contraste ligado, os fundos ficam em preto ou branco puro e a cor de destaque é escurecida ou clareada até dar leitura sobre eles, em todos os estilos.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_x27_accessibility_page_with_3572ac": {
+  "settings_accessibility_page_with_high_9343c7": {
     "message": "A página Accessibility das Configurações, com High contrast, Text size, Reduce motion e o teclado na tela",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -9747,7 +9747,7 @@
     "message": "As Configurações têm uma página para cada um. Network lista as conexões cabeadas e as redes Wi-Fi para entrar ou esquecer.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_x27_network_page_with_45eeb9": {
+  "settings_network_page_with_a_bd15fb": {
     "message": "A página Network das Configurações, com uma conexão cabeada e redes Wi-Fi para entrar, esquecer ou configurar em Details",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -9775,7 +9775,7 @@
     "message": "A página Printers das Configurações mostra o estado e a fila de cada impressora. Pause ou cancele trabalhos, defina a padrão, imprima uma página de teste e adicione ou remova impressoras. Funciona com o CUPS.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_x27_printers_page_with_2c7677": {
+  "settings_printers_page_with_two_c6bea5": {
     "message": "A página Printers das Configurações, com duas impressoras, uma fila e botões para pausar, cancelar e imprimir uma página de teste",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -12775,10 +12775,6 @@
     "message": "A página Displays do Rivet Shell e as configurações de aparência das janelas gravam essas linhas, e as da aparência (<0/>, <1/>, <2/> e assim por diante), em <3/> ao lado do arquivo de configurações. O arquivo o inclui com uma linha no fim: <4/>. O que você escrever depois ainda vence.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_x27_s_displays_b56305": {
-    "message": "A página Displays do Rivet Shell, com três telas organizadas e a resolução, a taxa de atualização, a escala e a rotação da primeira",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "a_border_is_one_color_d05470": {
     "message": "Uma borda é uma cor, ou um degradê. Dê uma segunda cor de destino e a direção.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -13971,7 +13967,7 @@
     "message": "Até a versão {0} ele se chamava rivetctl, e o comando também. A partir da {1}, o comando é <0/>. Se você tem o rivetctl instalado, atualize-o para ter o Rivet Manager TUI. O comando <1/> ainda funciona por enquanto.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_tui_x27_s_b94f5c": {
+  "rivet_manager_tui_s_list_b691c6": {
     "message": "A lista de apps Rivetsoft do Rivet Manager TUI no Rivet Terminal, com duas atualizações",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
