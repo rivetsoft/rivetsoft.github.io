@@ -169,6 +169,12 @@ These are also in the menus. Help, Keyboard Shortcuts (F1) lists them all and le
 | Ctrl+, | Preferences. |
 | Ctrl+Q | Close the window. |
 
+## AI tools
+
+AI assistants can use Rivet FTP to list your saved connections and the folders on them, download, upload, and open a connection for you. The command is `rivet-ftp mcp`, a tool server that speaks MCP over standard input and output. Downloads and uploads never write over a file. With Ask first on, which is the default, your AI app asks you before a download or before a connection opens. An upload always asks.
+
+`rivet-ftp mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
+
 ## More
 
 - A filter field above each pane's list narrows it as you type, and files dropped on the window are uploaded.

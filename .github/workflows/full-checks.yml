@@ -90,6 +90,10 @@ jobs:
         run: |
           npm run developers:sync
           git diff --exit-code -- src/content/docs/docs/labs/{buckingbar,catchcan,snapset,countersink,driftpin}.mdx
+      # Catchcan's config and commands pages are written by hand: each key and option has its row.
+      - name: Catchcan's pages match its code
+        if: ${{ !cancelled() && github.event_name != 'pull_request' }}
+        run: npm run catchcan:check
       # The new shots and the diffs, with changed pixels in red, to see what moved.
       - name: Upload visual differences
         if: failure()

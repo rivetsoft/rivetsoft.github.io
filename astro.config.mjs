@@ -70,6 +70,8 @@ const labsDocs = {
             { label: "Linux packages", link: "/docs/labs/catchcan/packages/" },
             { label: "The GitHub workflow", link: "/docs/labs/catchcan/workflow/" },
             { label: "Signing", link: "/docs/labs/catchcan/signing/" },
+            { label: "Every config key", link: "/docs/labs/catchcan/config/" },
+            { label: "Every command", link: "/docs/labs/catchcan/commands/" },
           ],
         },
         {
@@ -207,6 +209,7 @@ export default defineConfig({
       ],
       sidebar: [
         { label: "What Rivetsoft is", link: "/docs/" },
+        { label: "Connect an AI app", link: "/docs/ai-tools/" },
         {
           label: "Rivetsoft desktop",
           items: [

@@ -63,11 +63,11 @@ rivet-shell --install-service      # start it with your session; --remove-servic
 | `softcore` | The Softcore item's popup, on Softcore |
 | `app-menu` | The App Menu item's first menu, with the keyboard in it |
 | `clipboard` | The [clipboard history](/docs/shell/clipboard/); `clipboard N` copies the Nth copy again, `clipboard clear` clears the ones not pinned |
-| `volume up`, `down`, `mute`, or a number | The volume |
+| `volume up`, `down`, `mute`, or a number | The volume. `mute` switches the sound off or back on; add `on` or `off` to say which |
 | `mic mute` | Mutes or unmutes the microphone |
 | `brightness up`, `down`, or a number | The screen's brightness |
 | `media play-pause`, `next`, `previous`, `raise` | The player in Now Playing; `raise` brings its window forward |
-| `dnd`, `night-light`, `keep-awake` | Turns that on or off |
+| `dnd`, `night-light`, `keep-awake` | Turns that on or off; add `on` or `off` to say which |
 | `subpanel NAME` | Opens or closes that sub panel; add `open`, `close` or `stay` |
 | `wallpaper next`, `previous`, `random`, or a picture's path | The wallpaper, from the wallpaper folder; `wallpaper` alone opens the wallpaper item's popup |
 | `osk`, `osk show`, `osk hide` | The on-screen keyboard; `osk type TEXT` types the text |
@@ -167,9 +167,15 @@ Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the she
 | `~/.config/rivet-shell/ai.env` | Keys for the AI item's providers |
 | `~/.local/state/rivet-shell/crash.log` | What went wrong, when the shell stopped |
 
+## AI tools
+
+AI assistants can use Rivet Shell to see the volume, brightness, network, battery and what's playing, and read your notifications. They can change the volume, brightness and wallpaper, control what's playing, turn Do Not Disturb, Night Light and Keep Awake on or off, and lock the screen. The command is `rivet-shell mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a change, and before it reads notifications, which can show sign-in codes.
+
+`rivet-shell mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Settings has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
+
 ## What it needs
 
-If a tool is missing, that control simply does not show. The list includes `wpctl`, `pactl` (the Sound popup and page), `brightnessctl`, `nmcli` (the Network page too), `bluetoothctl` (the Bluetooth page too), `powerprofilesctl`, `loginctl`, and `systemctl`. The Printers page works with CUPS. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens' colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.
+If a tool is missing, that control simply does not show. The list includes `wpctl`, `pactl` (the Sound popup and page), `nmcli` (the Network page too), `bluetoothctl` (the Bluetooth page too), `powerprofilesctl`, `loginctl`, and `systemctl`. Brightness needs no extra tool; where a screen's brightness can't be changed, the slider is hidden. The Printers page works with CUPS. Music and video need only a player that speaks MPRIS. Night Light needs no tool: on a compositor that lets programs set the screens' colors (wlr-gamma-control), Softcore among them, the shell tints them itself, from the Displays page. While another night light program such as wlsunset or gammastep runs, the shell leaves the screens to it.
 
 On FreeBSD, the battery comes from ACPI, the network from the system's interfaces, the volume from the base system's `mixer` when `wpctl` isn't installed, and brightness from backlight(4). Suspend, Restart and Shut Down show for members of the `operator` group.
 

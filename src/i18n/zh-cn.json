@@ -1155,6 +1155,14 @@
     "message": "在 Rivet Shell 里，最后取的颜色会待在面板上，启动器也能找到你的颜色。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "use_it_from_an_ai_13207a": {
+    "message": "在 AI 应用里使用它",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_connect_an_ai_379de0": {
+    "message": "如果你连接了 AI 应用，它可以转换颜色、检查对比度，并把颜色存进调色板。保存前它会先问你，除非你关掉这一项。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "picking_the_panel_and_building_043911": {
     "message": "取色、面板和从源码构建",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1879,6 +1887,10 @@
     "message": "后台的标签页会继续传输",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "if_you_connect_an_ai_de71c2": {
+    "message": "如果你连接了 AI 应用，它也可以下载和上传文件。它绝不会覆盖文件，上传前也总会先问你",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "info_for_a_file_on_d5ff0f": {
     "message": "服务器上某个文件的信息，包括所有者、大小和权限复选框",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -2547,6 +2559,14 @@
     "message": "通过桌面的打印对话框打印 PDF。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "search_a_pdf_from_an_faaeb8": {
+    "message": "在 AI 应用里搜索 PDF",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_connect_an_ai_9e005e": {
+    "message": "如果你连接了 AI 应用，它可以阅读和搜索 PDF 的文字，这样你就能问它同事发来的那个没用的文件讲了什么。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "one_of_the_family_cdb222": {
     "message": "一家人",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -2697,6 +2717,10 @@
   },
   "a_dock_of_pinned_apps_22e475": {
     "message": "Dock：先是固定的应用，然后是打开的应用",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_connect_an_ai_6d4eaf": {
+    "message": "如果你连接了 AI 应用，它可以打开 Do Not Disturb 或锁定屏幕，而且会先问你，除非你关掉这一项",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_launcher_after_notes_listing_77ceb9": {
@@ -2915,8 +2939,8 @@
     "message": "什么都能设置。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "twenty_five_pages_from_wallpaper_42ad4d": {
-    "message": "二十五个页面，从 Wallpaper、Appearance 和 Panels 到 Network、Printers、Accessibility 和 Idle & Lock，运行 Softcore 时还多一页给它。",
+  "up_to_34_pages_from_64936e": {
+    "message": "最多 34 个页面，从 Wallpaper、Appearance 和 Panels 到 Network、Printers、Accessibility 和 Idle & Lock，在 Softcore 上最多再多四个。有些页面只有在你的电脑具备相应条件时才会显示。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_s_settings_on_aca3d3": {
@@ -3029,6 +3053,10 @@
   },
   "a_compositor_can_hand_it_08a287": {
     "message": "合成器可以把它截好的图交给它。在其他桌面上，它自己来截。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_connect_an_ai_cd657d": {
+    "message": "如果你连接了 AI 应用，它可以截图或开始录屏，而且会先问你，除非你关掉这一项",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "softcore_a_scrolling_wayland_compositor_ea9e3b": {
@@ -3271,6 +3299,10 @@
     "message": "24 位色、备用屏幕、鼠标报告、括号粘贴、宽字符，还有可搜索的大容量回滚缓冲。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "if_you_connect_an_ai_039b57": {
+    "message": "如果你连接了 AI 应用，它可以读取终端，并在新标签页里运行命令，你可以全程看着。运行命令前它总会先问你；读取前也会先问，除非你关掉这一项。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_the_mascot_at_a_35363b": {
     "message": "吉祥物 Rivet 坐在终端前。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3387,16 +3419,16 @@
     "message": "MCP",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "add_rivet_tui_mcp_to_24f74a": {
-    "message": "把 rivet-tui mcp 作为本地服务器加到 Claude、Codex 或任何 MCP 客户端里：它能列出应用，并安装、更新或移除它们。",
+  "if_you_use_an_ai_ee1aee": {
+    "message": "如果你在用 AI 应用，它可以替你列出、安装、更新和移除 Rivetsoft 的应用。把 rivet-tui mcp 作为本地服务器加到 Claude、Codex 或任何 MCP 客户端里。它还提供你已安装应用的 AI 工具。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "asks_first_a28a2e": {
     "message": "先问再做",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "nothing_changes_until_the_assistant_07b019": {
-    "message": "助手要先说明它打算做什么，再带上 confirm 重新调用一次，之前什么都不会改。",
+  "its_own_tools_change_nothing_4a58d5": {
+    "message": "除非助手设置了 confirm，否则它自己的工具什么都不会改；你的 AI 应用如果能提问，也会先问你。应用的工具在修改之前会先问你，除非你关掉这一项。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "doctor_e2a84a": {
