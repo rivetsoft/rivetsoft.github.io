@@ -17,7 +17,7 @@ The Plugins page (`/plugins/`) is the Marketplace: plugins for Rivet Shell and t
 The docs are two sets in one Starlight site, with a switch between them under the header (`src/docs-sets.ts`, `src/components/DocsHeader.astro`):
 
 - **Docs**, at `/docs/`: installing and using the apps and the desktop.
-- **Labs docs**, at `/docs/labs/`: for people who write code. Build a Rivetsoft app and Rivet Build, writing and sharing plugins, the libraries (Buckingbar, Catchcan, Snapset, Countersink, Driftpin), and working on Rivetsoft's own code.
+- **Labs docs**, at `/docs/labs/`: for people and AI that build stuff. Build a Rivetsoft app and Rivet Build, writing and sharing plugins, the libraries (Buckingbar, Catchcan, Snapset, Countersink, Driftpin), and working on Rivetsoft's own code.
 
 A page that only someone writing code needs goes in the Labs docs; anything a person needs to use an app stays in the Docs. Each page shows only its own set's sidebar (`src/i18n/route.ts`; the Labs docs are the last group in `astro.config.mjs`), and search starts in the set that's open. The libraries' pages are only in English (`englishDocs` in `src/i18n/pages.ts`).
 
