@@ -56,7 +56,7 @@ Turn on the Mail plugin in Rivet Shell's Settings, Plugins. The panel shows the 
 
 ## AI tools
 
-`rivet-mail mcp` is a tool server for AI assistants (MCP, over standard input and output). It reads the mail kept on this computer, so it works with Mail closed. `rivetctl mcp` offers the same tools with the other apps'.
+`rivet-mail mcp` is a tool server for AI assistants (MCP, over standard input and output). It reads the mail kept on this computer, so it works with Mail closed. `rivet-tui mcp` offers the same tools with the other apps'.
 
 | Tool | What |
 | --- | --- |

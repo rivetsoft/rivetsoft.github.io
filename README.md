@@ -8,7 +8,7 @@ Versions and downloads are read from the [GitHub Releases](https://github.com/ri
 
 `npm run releases:snapshot` replaces `releases.fallback.json` with the published releases on GitHub (it uses `GITHUB_TOKEN`, `GH_TOKEN` or `gh auth token` when there is one). `RIVET_RELEASES_API` points the build and the script at another address, for example an unreachable one to try the saved copy.
 
-Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Shell, Rivet Welcome, Rivet Snip, Rivet Vice, Rivet Calendar, and Rivet Fetch are on the site. The home page leads with the desktop (Rivet Shell and Softcore), then the apps in groups with a filter, then Welcome as the installer. Facts come from the public repository. Screenshots are copied from `docs/screenshots`. The Notes, FTP, Edit, and Terminal pictures are recompressed RGB copies of those files.
+Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Shell, Rivet Manager and Rivet Manager TUI, Rivet Snip, Rivet Vice, Rivet Calendar, and Rivet Fetch are on the site. The home page leads with the desktop (Rivet Shell and Softcore), then the apps in groups with a filter, then Rivet Manager as the installer. Facts come from the public repository. Screenshots are copied from `docs/screenshots`. The Notes, FTP, Edit, and Terminal pictures are recompressed RGB copies of those files.
 
 The Burrow Bubble microsite is `burrow-bubble/` (`src/pages/burrow-bubble/`, `src/layouts/BurrowBubble.astro`): the site's header and footer, with its own menu under the header (`src/components/HubNav.astro`, pages in `src/data/burrow-bubble.ts`). What each app gains from Burrow Bubble is `src/data/burrow-bubble-works.ts`. Its pages are in Burrow Bubble's own Sheen colors: the layout wraps them in `data-product="burrow-bubble"`, and `src/styles/burrow-bubble-theme.css` sets the site's tokens to Sheen inside it, so the header, the footer and every other page keep Rivetsoft's. Burrow Bubble was called Rivet Cloud until December 2026; the old `/cloud/` and `/docs/cloud/` addresses redirect to the new ones. Riveting's page is `src/pages/riveting.astro`, outside `src/data/apps.ts` because Riveting is held back from release. Its Rivets are drawn in code (`src/rivets/art.ts`, shown with `src/components/Rivet.astro`, colored by `src/styles/rivets.css`): one set of poses in a few art directions, and `siteRivetStyle` picks the one the site uses. The page's feature pictures are scenes drawn the same way (`src/rivets/scenes.ts`), with the Rivets inside them. Both say Coming soon until they're released. The steps for setting up Burrow Bubble are in the docs (`src/content/docs/docs/burrow-bubble/`), not on the microsite.
 
@@ -17,7 +17,7 @@ The Plugins page (`/plugins/`) is the Marketplace: plugins for Rivet Shell and t
 The docs are two sets in one Starlight site, with a switch between them under the header (`src/docs-sets.ts`, `src/components/DocsHeader.astro`):
 
 - **Docs**, at `/docs/`: installing and using the apps and the desktop.
-- **Labs docs**, at `/docs/labs/`: for people who write code. Build a Rivetsoft app and the `rivet` command, writing and sharing plugins, the libraries (Buckingbar, Catchcan, Snapset, Countersink, Driftpin), and working on Rivetsoft's own code.
+- **Labs docs**, at `/docs/labs/`: for people who write code. Build a Rivetsoft app and Rivet Build, writing and sharing plugins, the libraries (Buckingbar, Catchcan, Snapset, Countersink, Driftpin), and working on Rivetsoft's own code.
 
 A page that only someone writing code needs goes in the Labs docs; anything a person needs to use an app stays in the Docs. Each page shows only its own set's sidebar (`src/i18n/route.ts`; the Labs docs are the last group in `astro.config.mjs`), and search starts in the set that's open. The libraries' pages are only in English (`englishDocs` in `src/i18n/pages.ts`).
 
@@ -139,7 +139,7 @@ The hourly build is the backstop. Drafts are invisible to the build, so the site
 Nothing here needs changing for a release that keeps the usual shape:
 
 - The tag is `vX.Y.Z` for Rivet Files and `rivet-<app>-vX.Y.Z` for every other app, matching a `tagPrefixes` entry in `src/data/apps.ts`. The pre-release flag sets the badge: Released or Alpha.
-- The assets are `<dist>-X.Y.Z-x86_64-linux.tar.gz` (the portable build with `install.sh`, which Rivet Welcome installs) and `<Title_With_Underscores>-X.Y.Z-x86_64.AppImage`, each with a `.sha256`. "Source code" links are GitHub's archives at the tag.
+- The assets are `<dist>-X.Y.Z-x86_64-linux.tar.gz` (the portable build with `install.sh`, which Rivet Manager installs) and `<Title_With_Underscores>-X.Y.Z-x86_64.AppImage`, each with a `.sha256`. "Source code" links are GitHub's archives at the tag.
 - The body is the changelog section, then an `### Install` block. It shows as the release notes.
 
 After `rivet-dev live`, run `npm run releases:snapshot` and commit the result, so the saved copy is current. Never add a release to it by hand before it is published. A new app needs its entry in `src/data/apps.ts` (see Add an app) before its first release shows.

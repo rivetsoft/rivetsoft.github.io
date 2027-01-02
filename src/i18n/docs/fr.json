@@ -207,12 +207,12 @@
     "message": "<0>Rivet Lockbox</0> est le trousseau, qui garde les mots de passe enregistrés par les applis.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_5491ac": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> et <11>Cinema</11> sont des applis, et <12>Rivet Fetch</12> (<13/>) est un résumé du système pour le terminal. <14>Rivet Icons</14> et <15>Rivet Cursors</15> apportent les icônes et pointeurs de Rivetsoft à d’autres bureaux.",
+  "rivet_files_ftp_notes_edit_691e91": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> et <11>Cinema</11> sont des applis, et <12>Rivet Fetch</12> (<13/>) est un résumé du système pour le terminal. <14>Rivet Icons</14> et <15>Rivet Cursors</15> apportent les icônes et pointeurs de Rivetsoft à d’autres bureaux, et <16><17>Rivet Build</17></16> (<18/>) sert à créer tes propres applis.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_and_updates_0c1c16": {
-    "message": "<0>Rivet Manager</0> installe et met à jour les applis, et <1>rivetctl</1> fait de même dans le terminal.",
+  "rivet_manager_installs_and_updates_e46b96": {
+    "message": "<0>Rivet Manager</0> installe et met à jour les applis, et <1>Rivet Manager TUI</1> fait de même dans le terminal.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_mixtape_is_the_whole_ec5b8e": {
@@ -1027,8 +1027,8 @@
     "message": "Rivet Shell, Softcore et Rivet Greeter sont des pièces du bureau. <0>Sur d’autres bureaux</0> explique comment les avoir seuls.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_apps_are_rivet_manager_b409cf": {
-    "message": "Les applis sont Rivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema, rivetctl. Chaque version, avec ses téléchargements, sommes de contrôle, notes et l’archive GitHub du code source à son étiquette, est sur la <0>page des versions</0>.",
+  "the_apps_are_rivet_manager_cc9fc6": {
+    "message": "Les applis sont Rivet Manager, Rivet Manager TUI, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Build, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema. Chaque version, avec ses téléchargements, sommes de contrôle, notes et l’archive GitHub du code source à son étiquette, est sur la <0>page des versions</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_freebsd_its_steps_are_4689fd": {
@@ -1071,8 +1071,8 @@
     "message": "Installe.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_packages_are_they_update_9e6825": {
-    "message": "Les paquets sont <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>. Ils se mettent à jour avec le reste du système. Utilise pacman ou Rivet Manager pour une appli, pas les deux : la copie de Rivet Manager dans <17/> passe en premier. <18/> y est aussi, avec <19>la commande <20/></19> pour créer des applis. Supprimer une appli et compiler les paquets toi-même sont expliqués dans <21>Rivetsoft sur Arch Linux</21>.",
+  "the_packages_are_they_update_077b35": {
+    "message": "Les paquets sont <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>, <17/>. Ils se mettent à jour avec le reste du système. Utilise pacman ou Rivet Manager pour une appli, pas les deux : la copie de Rivet Manager dans <18/> passe en premier. <19>Rivet Manager TUI</19> est le paquet <20/>. <21>Rivet Build</21>, qui sert à créer tes propres applis, est <22/>. Supprimer une appli et compiler les paquets toi-même sont expliqués dans <23>Rivetsoft sur Arch Linux</23>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -1101,6 +1101,10 @@
   },
   "manager_babe30": {
     "message": "Manager",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "manager_tui_edc67f": {
+    "message": "Manager TUI",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "files_6ce6c5": {
@@ -1179,8 +1183,8 @@
     "message": "Elle installe la commande <0/>. <1/> en fait le gestionnaire de fichiers par défaut.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "most_of_rivetsoft_s_apps_b94e93": {
-    "message": "La plupart des applis Rivetsoft ont aussi une version précoce pour FreeBSD 15 sur x86_64, testée sur FreeBSD 15.2 et GhostBSD 26.3 ; certaines choses manquent ou sont brutes. Rivet Manager et rivetctl ont aussi des versions FreeBSD, et installent et mettent à jour les autres pour toi.",
+  "most_of_rivetsoft_s_apps_235fd8": {
+    "message": "La plupart des applis Rivetsoft ont aussi une version précoce pour FreeBSD 15 sur x86_64, testée sur FreeBSD 15.2 et GhostBSD 26.3 ; certaines choses manquent ou sont brutes. Rivet Manager et sa version terminal ont aussi des versions FreeBSD, et installent et mettent à jour les autres pour toi.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_downloads_with_curl_72ae68": {
@@ -1195,12 +1199,16 @@
     "message": "Installe ensuite les applis depuis Rivet Manager.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "Pas encore publié pour FreeBSD : Rivet Greeter.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_shell_s_lock_screen_9a697f": {
     "message": "L’écran de verrouillage de Rivet Shell a besoin de <0/>, Rivet Reader de <1/>, et Rivet Cinema de <2/>. Ce dont Rivet Shell a besoin d’autre là-bas est sur <3>sa page</3>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_s_freebsd_build_is_aac05c": {
-    "message": "La compilation FreeBSD de Softcore est aussi une alpha, pas encore essayée sur un vrai écran. Son <0/> l’installe pour tous et l’ajoute à l’écran de connexion ; rivetctl l’installe pour toi seul, sans l’écran de connexion.",
+  "softcore_s_freebsd_build_is_beff5c": {
+    "message": "La compilation FreeBSD de Softcore est aussi une alpha, pas encore essayée sur un vrai écran. Son <0/> l’installe pour tous et l’ajoute à l’écran de connexion ; Rivet Manager TUI l’installe pour toi seul, sans l’écran de connexion.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_packages_it_needs_are_fa2dce": {
@@ -1217,6 +1225,10 @@
   },
   "previous_65ddd3": {
     "message": "Précédent <0/> <1>{0}</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_on_other_desktops_cf547f": {
+    "message": "Suivant <0/> <1>Sur d’autres bureaux</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_calendar_in_plain_ics_379392": {
@@ -1387,8 +1399,8 @@
     "message": "Dans Préférences, AI Tools les active ou les désactive une par une, et décide si une modification attend ton accord ; un outil qui supprime ou remplace quelque chose demande toujours. <0/> propose les mêmes outils avec ceux des autres applis.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_calendar_is_an_alpha_cec0f9": {
-    "message": "Rivet Calendar est en alpha : ses versions sont des préversions. Les téléchargements actuels sont sur la <0>page de Calendar</0>, et Rivet Manager et rivetctl l’installent et le mettent à jour. Pour le compiler toi-même, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
+  "rivet_calendar_is_an_alpha_a7a5b1": {
+    "message": "Rivet Calendar est en alpha : ses versions sont des préversions. Les téléchargements actuels sont sur la <0>page de Calendar</0>, et Rivet Manager et sa version terminal l’installent et le mettent à jour. Pour le compiler toi-même, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_build_of_your_own_6e9ced": {
@@ -1467,8 +1479,8 @@
     "message": "(le paquet Arch de Rivetsoft l’apporte)",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "on_fedora_the_package_doesn_720286": {
-    "message": "Sur Fedora, le paquet <0/> n’apporte pas <1/>, installe donc aussi <2/>. Sans lui, la fenêtre s’ouvre quand même, dit quoi installer et pourquoi libmpv ne s’est pas chargée, et le Doctor de Rivet Manager et de rivetctl donne la commande pour ton système. Les images de la barre de progression viennent de <3/> quand il est installé.",
+  "on_fedora_the_package_doesn_535c92": {
+    "message": "Sur Fedora, le paquet <0/> n’apporte pas <1/>, installe donc aussi <2/>. Sans lui, la fenêtre s’ouvre quand même, dit quoi installer et pourquoi libmpv ne s’est pas chargée, et le Doctor de Rivet Manager et de sa version terminal donne la commande pour ton système. Les images de la barre de progression viennent de <3/> quand il est installé.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "open_a_file_or_a_e75482": {
@@ -1739,8 +1751,8 @@
     "message": "Les flux et adresses web, une file gardée d’une fois à l’autre, un égaliseur et un menu des chapitres.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_current_downloads_are_on_da781b": {
-    "message": "Les téléchargements actuels sont sur la <0>page de Cinema</0>, et Rivet Manager et rivetctl l’installent et le mettent à jour. Pour le compiler toi-même, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
+  "the_current_downloads_are_on_751c1d": {
+    "message": "Les téléchargements actuels sont sur la <0>page de Cinema</0>, et Rivet Manager et sa version terminal l’installent et le mettent à jour. Pour le compiler toi-même, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_cinema_50ce6c": {
@@ -1823,8 +1835,8 @@
     "message": "Associe <0/>. Il choisit, copie, garde la couleur dans l’historique et affiche une notification. Pour Softcore :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_color_is_an_alpha_cbc440": {
-    "message": "Rivet Color est en alpha : ses versions sont des préversions. Les téléchargements actuels sont sur la <0>page de Color</0>, et Rivet Manager et rivetctl l’installent et le mettent à jour. Pour le compiler toi-même, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
+  "rivet_color_is_an_alpha_4674e2": {
+    "message": "Rivet Color est en alpha : ses versions sont des préversions. Les téléchargements actuels sont sur la <0>page de Color</0>, et Rivet Manager et sa version terminal l’installent et le mettent à jour. Pour le compiler toi-même, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_color_4b9e8e": {
@@ -3159,6 +3171,10 @@
     "message": "Rivet Lockbox ne prend jamais la place d’un trousseau qui détient tes mots de passe, tant que tu ne les as pas importés. Voir <0>Passer d’un autre trousseau</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "previous_install_apps_cb3355": {
+    "message": "Précédent <0/> <1>Installer les applis</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "next_rivet_shell_on_other_a880ad": {
     "message": "Suivant <0/> <1>Rivet Shell sur d’autres compositeurs</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -3239,8 +3255,8 @@
     "message": "Pas encore vérifié : une vraie connexion depuis un gestionnaire de connexion, le déverrouillage par mot de passe, la veille, la déconnexion, le redémarrage, l’extinction, le volume, la luminosité, les médias, le Wi-Fi et le Bluetooth, un vrai partage d’écran ou une boîte de dialogue de fichiers, et l’installation des paquets des distributions.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetctl_installs_shell_into_with_94b0b9": {
-    "message": "<0>rivetctl</0> (installe Shell {0} dans <1/>, avec ses fichiers de portail dans <2/>). Télécharge l’AppImage de rivetctl depuis la <3>page des versions</3>, puis :",
+  "rivet_manager_tui_installs_shell_4b1d8c": {
+    "message": "<0>Rivet Manager TUI</0> (installe Shell {0} dans <1/>, avec ses fichiers de portail dans <2/>). Télécharge l’AppImage de Rivet Manager TUI depuis la <3>page des versions</3>, puis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "if_isn_t_on_your_f92214": {
@@ -3411,8 +3427,8 @@
     "message": "Pour river, le fichier entier, <0/> :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "needs_rivet_files_its_package_65a0b4": {
-    "message": "nécessite Rivet Files : son paquet l’enregistre ; après une installation avec rivetctl, active-le dans les Préférences de Rivet Files, page du sélecteur de fichiers. Vérifié : <0/> choisit ces backends sur Sway et river. Pas encore vérifié : ouvrir une boîte de dialogue ou partager un écran avec eux.",
+  "needs_rivet_files_its_package_946373": {
+    "message": "nécessite Rivet Files : son paquet l’enregistre ; après une installation avec Rivet Manager TUI, active-le dans les Préférences de Rivet Files, page du sélecteur de fichiers. Vérifié : <0/> choisit ces backends sur Sway et river. Pas encore vérifié : ouvrir une boîte de dialogue ou partager un écran avec eux.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "checked_with_niri_26_04_31a24b": {
@@ -3939,8 +3955,8 @@
     "message": "Il copie le programme dans <0/>, écrit <1/> et installe les icônes sous <2/>. <3/> retire le tout : le programme, le fichier desktop et les icônes. <4/> fait aussi de Rivet Files le gestionnaire de fichiers par défaut. Dans l’appli, Préférences, System, App launcher, Remove ne supprime que le fichier desktop et l’icône SVG écrits par Rivet Files.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "before_the_program_was_and_0259a2": {
-    "message": "Avant {0}, le programme s’appelait <0/> et ses réglages étaient dans <1/>. Rivet Files les copie dans <2/> à son premier démarrage. Lancé par-dessus l’ancienne version, <3/> laisse <4/> comme lien vers <5/>, et Rivet Manager et rivetctl le retirent quand ils mettent à jour Rivet Files.",
+  "before_the_program_was_and_c30cb4": {
+    "message": "Avant {0}, le programme s’appelait <0/> et ses réglages étaient dans <1/>. Rivet Files les copie dans <2/> à son premier démarrage. Lancé par-dessus l’ancienne version, <3/> laisse <4/> comme lien vers <5/>, et Rivet Manager et sa version terminal le retirent quand ils mettent à jour Rivet Files.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_in_rivetsoft_c9f7c0": {
@@ -4343,8 +4359,8 @@
     "message": "Rivet Greeter est un écran de connexion pour greetd. Il a la même horloge, la même image, le même champ de mot de passe et les mêmes boutons d’alimentation que l’écran de verrouillage de Rivet Shell, sur le fond et dans les couleurs que chacun a choisis en dernier.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_greeter_has_stable_releases_12ee67": {
-    "message": "Rivet Greeter a des versions stables. Pas encore là : un sélecteur de disposition clavier, les connexions qui demandent un second code après le mot de passe, et les comptes absents de la liste de cet ordinateur, comme les connexions réseau. Rivet Manager et rivetctl ne l’installent pas ; vois <0>La mise en place</0>.",
+  "rivet_greeter_has_stable_releases_6e13e1": {
+    "message": "Rivet Greeter a des versions stables. Pas encore là : un sélecteur de disposition clavier, les connexions qui demandent un second code après le mot de passe, et les comptes absents de la liste de cet ordinateur, comme les connexions réseau. Rivet Manager et sa version terminal ne l’installent pas ; vois <0>La mise en place</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "everyone_s_own_wallpaper_it_2afdcb": {
@@ -4779,10 +4795,6 @@
     "message": "Pour celles et ceux qui écrivent du code. Crée une appli Rivetsoft, écris une extension ou utilise les bibliothèques Rust de Rivetsoft dans ton propre projet.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_build_c162b8": {
-    "message": "Rivet Build",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "building_an_app_bb8ee3": {
     "message": "Créer une appli",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4907,12 +4919,12 @@
     "message": "Pour commencer | Doc Rivetsoft Labs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_the_rivet_command_make_9eb7a9": {
-    "message": "Installe la commande rivet, crée une appli Rivetsoft avec rivet new, puis lance-la, vérifie-la et dessine ses images.",
+  "install_rivet_build_make_a_234eee": {
+    "message": "Installe Rivet Build, crée une appli Rivetsoft avec rivet-build new, puis lance-la, vérifie-la et dessine ses images.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_the_rivet_command_c43cdb": {
-    "message": "Installer la commande rivet",
+  "install_rivet_build_be81b3": {
+    "message": "Installer Rivet Build",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "make_an_app_515c94": {
@@ -4927,12 +4939,12 @@
     "message": "Une appli Rivetsoft est un programme Rust construit sur les crates partagés de Rivetsoft. La fenêtre, l’allure, la barre d’outils, la barre latérale, les Préférences, les menus et le fichier de réglages viennent des crates : une nouvelle appli ressemble aux autres et marche comme elles dès sa première compilation. Reste à écrire ses données et sa page.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_command_does_the_rest_cac416": {
-    "message": "La commande <0/> fait le reste : elle crée une appli, la lance, la vérifie face aux crates partagés, dessine ses images et la publie.",
+  "rivet_build_the_command_does_eaf0ed": {
+    "message": "Rivet Build, la commande <0/>, fait le reste : elle crée une appli, la lance, la vérifie face aux crates partagés, dessine ses images et la publie.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "is_early_apps_are_made_a686f5": {
-    "message": "en est à ses débuts. Pour l’instant les applis se font dans le dépôt de Rivetsoft, et certaines commandes passent encore par les anciens scripts. <0>Publier ton appli</0> dit ce qui arrive pour tes propres applis.",
+  "rivet_build_is_early_apps_d338f2": {
+    "message": "Rivet Build en est à ses débuts. Pour l’instant les applis se font dans le dépôt de Rivetsoft, et certaines commandes passent encore par les anciens scripts. <0>Publier ton appli</0> dit ce qui arrive pour tes propres applis.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "you_need_rust_git_and_2fbab4": {
@@ -4947,16 +4959,16 @@
     "message": "Installe la commande. Elle va dans <0/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_command_is_released_too_93be1f": {
-    "message": "La commande est aussi publiée, en préversion : Rivet Manager ou <0/> l’installe, son AppImage et son archive sont sur <1>GitHub</1>, et sur Arch c’est le paquet <2/>.",
+  "you_can_install_it_from_2b3648": {
+    "message": "Tu peux l’installer depuis Rivet Manager ou avec <0/>. Il est aussi sur <1>GitHub</1> en AppImage et en archive, et sur Arch c’est le paquet <2/>. Ses versions sont des préversions pour l’instant.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "check_what_this_computer_has_344e7b": {
     "message": "Vérifie ce que cet ordinateur a. <0/> liste les outils et bibliothèques manquants, avec la commande qui les installe.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_names_rivet_files_an_6260f4": {
-    "message": "Si <0/> nomme Rivet Files, un ancien lien de Rivet Files passe en premier dans ton <1/>. <2>Rivet Build</2> dit comment le retirer.",
+  "before_it_was_called_rivet_117cf5": {
+    "message": "Avant {0}, il s’appelait Rivet CLI, et sa commande était <0/>. Si tu mets à jour depuis l’une de ces versions, <1/> marche encore pour l’instant. Les détails sont sur la <2>page de Rivet Build</2>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "make_the_app_the_name_645c99": {
@@ -5013,10 +5025,6 @@
   },
   "previous_overview_9d200a": {
     "message": "Précédent <0/> <1>Vue d’ensemble</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "next_rivet_build_460654": {
-    "message": "Suivant <0/> <1>Rivet Build</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "anatomy_of_a_rivetsoft_app_765e9b": {
@@ -5899,8 +5907,24 @@
     "message": "rivet-kit",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "checks_and_screenshots_the_software_2324a5": {
-    "message": "Vérifications et captures : le moteur de rendu logiciel qui dessine une fenêtre en mémoire.",
+  "checks_and_screenshots_drawing_a_d21a14": {
+    "message": "Vérifications et captures : dessine une fenêtre en mémoire pour <0/>, avec le moteur de rendu logiciel de <1/> réexporté sous le nom <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "snapset_e8c433": {
+    "message": "snapset",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_copy_of_rivetsoft_snapset_04690b": {
+    "message": "Une copie de rivetsoft/snapset, la bibliothèque autonome de Rivetsoft pour les tests par captures avec egui, au commit indiqué dans <0/> : le moteur de rendu logiciel.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_app_0cc82d": {
+    "message": "rivet-app",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_app_layer_is_fd4a32": {
+    "message": "La couche d’appli de Rivetsoft : <0/> est tout le <1/> d’une appli ; <2/> garde chaque réglage à un seul endroit, un champ avec sa clé ; <3/> écrit <4/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_media_7796f0": {
@@ -5935,12 +5959,28 @@
     "message": "Ce que partagent l’écran de verrouillage de Rivet Shell et Rivet Greeter : le visage et l’allure de l’écran, et le programme Wayland qui l’affiche.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "pam_rivet_lockbox_926459": {
+    "message": "pam-rivet-lockbox",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_s_pam_module_4e9938": {
+    "message": ", le module PAM de Rivet Lockbox.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_menu_9fcc20": {
     "message": "rivet-menu",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "an_app_s_menus_written_8671cc": {
     "message": "Les menus d’une appli écrits une fois : dessinés en barre de menus dans la fenêtre, ou enregistrés en arbre et servis par <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "driftpin_04fe43": {
+    "message": "driftpin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_copy_of_rivetsoft_driftpin_cb24ad": {
+    "message": "Une copie de rivetsoft/driftpin, la bibliothèque autonome de Rivetsoft pour donner à une appli de bureau des outils qu’un assistant IA peut utiliser.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_ext_protocol_7a130d": {
@@ -5975,7 +6015,7 @@
     "message": "rivet-xdg",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "desktop_plumbing_xdg_folders_bookmarks_7ed5a0": {
+  "desktop_plumbing_xdg_folders_bookmarks_537b55": {
     "message": "La plomberie du bureau : dossiers XDG, signets, disques, types de fichiers, applis par défaut, lancement, la corbeille, les secrets dans le trousseau, et ce qu’une appli avait d’ouvert.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
@@ -6049,6 +6089,14 @@
   },
   "installing_updating_and_removing_the_aec10e": {
     "message": "L’installation, la mise à jour et la suppression des applis depuis leurs versions GitHub : le catalogue, les canaux, la liste des versions, les téléchargements vérifiés par leurs sommes.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_store_def757": {
+    "message": "rivet-lockbox-store",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_s_collection_files_e61c3e": {
+    "message": "Les fichiers de collection de Rivet Lockbox : un fichier par collection, scellé en entier avec XChaCha20-Poly1305 sous une clé de données aléatoire, enveloppée par Argon2id à partir du mot de passe.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_merge_31fb26": {
@@ -6171,8 +6219,8 @@
     "message": "Toutes les icônes que dessine Rivetsoft, par nom, avec l’appel qui les dessine. Chaque jeu a son rôle :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_icons_391_e6935d": {
-    "message": "<0>Icônes Rivet</0> (391)",
+  "rivet_icons_394_930c37": {
+    "message": "<0>Icônes Rivet</0> (394)",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_icon_family_every_set_631875": {
@@ -6187,8 +6235,8 @@
     "message": "Contrôles : boutons de barre d’outils, commandes de lecture, fermer, chercher, zoom. Un glyphe qui a une icône Rivet est dessiné par elle ; les autres sont des formes peintes, un cinquième plus épaisses en Retro",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "symbolic_icons_106_5c7bbf": {
-    "message": "<0>Icônes symboliques</0> (106)",
+  "symbolic_icons_110_5c37d7": {
+    "message": "<0>Icônes symboliques</0> (110)",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_s_own_icons_for_dd928c": {
@@ -6239,8 +6287,8 @@
     "message": "{shown} icônes sur {n}",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "593_icons_0810b4": {
-    "message": "593 icônes",
+  "600_icons_62a6ea": {
+    "message": "600 icônes",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_cf6acc": {
@@ -6629,10 +6677,6 @@
   },
   "released_in_one_pull_request_f19040": {
     "message": "<0>Publiée.</0> Dans une pull request dans <1/>, retire <2/> de <3/> et <4/> du Cargo.toml de l’appli, et lance <5/>, avec une ligne dans le journal de Rivet Manager. Puis <6/>, <7/> et <8/> font la version (vois <9>Publier</9>). Sur le site, retire <10/> et ajoute sa doc sous <11/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_rivet_build_3a8b18": {
-    "message": "Précédent <0/> <1>Rivet Build</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_anatomy_1d1284": {
@@ -7852,7 +7896,7 @@
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_build_makes_a_new_3e0b15": {
-    "message": "Rivet Build crée une appli Rivetsoftsoft, la lance, la vérifie, dessine ses images, l’empaquette et la publie.",
+    "message": "Rivet Build crée une appli Rivetsoft, la lance, la vérifie, dessine ses images, l’empaquette et la publie.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_it_94940a": {
@@ -7871,8 +7915,12 @@
     "message": "Scènes et styles",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_rivet_check_holds_the_c38114": {
-    "message": "Ce que rivet check exige des métadonnées",
+  "the_steps_of_rivet_build_32e8f8": {
+    "message": "Les étapes de rivet-build check",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_rivet_build_check_holds_d9aa72": {
+    "message": "Ce que rivet-build check exige des métadonnées",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bundles_and_platforms_4add77": {
@@ -7887,8 +7935,8 @@
     "message": "La suite",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "apps_rivet_cli_is_the_25ca8f": {
-    "message": "(apps/rivet-cli) est la commande des applis de Rivetsoft : elle crée une nouvelle appli, la lance, la vérifie avec les crates partagés, dessine ses images, l’empaquette et la publie. Elle travaille sur un <0>projet d’appli Rivet</0>, un paquet Cargo avec une table <1/>, et sur un <2>workspace</2> de ces projets avec un <3/> à la racine. Ce dépôt est le workspace, et c’est le cas principal : Rivetsoft Apps est un grand monorepo. Un dépôt qui contient une seule appli, celle d’un développeur extérieur, est le cas particulier.",
+  "rivet_build_apps_rivet_build_69770f": {
+    "message": "(Rivet Build, apps/rivet-build) est la commande des applis de Rivetsoft : elle crée une nouvelle appli, la lance, la vérifie avec les crates partagés, dessine ses images, l’empaquette et la publie. Elle travaille sur un <0>projet d’appli Rivet</0>, un paquet Cargo avec une table <1/>, et sur un <2>workspace</2> de ces projets avec un <3/> à la racine. Ce dépôt est le workspace, et c’est le cas principal : Rivetsoft Apps est un grand monorepo. Un dépôt qui contient une seule appli, celle d’un développeur extérieur, est le cas particulier.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "was_the_entry_point_before_50bc0a": {
@@ -7899,8 +7947,8 @@
     "message": "trouve son workspace depuis le dossier où il tourne (ou <0/>) : le <1/> le plus proche au-dessus, sinon le Cargo.toml le plus proche avec <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_old_rivet_files_101746": {
-    "message": "<0>L’ancien <1/> de Rivet Files.</0> La commande de Rivet Files était <2/> avant de devenir <3/>, et un ordinateur qui avait Files peut encore avoir un <4/> qui le lance : l’ancien programme, le lien que le <5/> de Files laisse pour un Rivet Manager d’avant le changement de nom, ou un lien vers son AppImage. <6/> laisse un tel fichier en place et dit comment le retirer, et <7/> le signale quand il passe avant cette commande dans le PATH (<8/> dit <9/> pour celle-ci et <10/> pour Files). Mettre Files à jour avec Rivet Manager ou rivetctl le supprime, ou supprime-le toi-même (<11/>) quand plus rien de ce que tu utilises ne lance <12/> pour Files.",
+  "it_was_rivet_build_was_8304ef": {
+    "message": "<0>C’était <1/>.</0> Rivet Build était Rivet CLI jusqu’à {0}, et son programme <2/>. Là où il a été installé sous ce nom, <3/> reste un lien vers <4/>, pour que les scripts continuent de marcher, et annonce le nouveau nom sur la sortie d’erreur à chaque lancement de ce genre ; le lien disparaîtra dans une version ultérieure. Rivet Manager et Rivet Manager TUI trouvent un Rivet CLI installé et le mettent à jour vers Rivet Build, et chaque version en crée aussi une sous l’ancien tag <5/>, pour un installateur d’avant le changement de nom. La commande de Rivet Files était aussi <6/>, avant de devenir <7/> : un <8/> qui est Rivet Files (<9/> affiche <10/>), ou toute autre chose qui n’affiche pas <11/> et une version, n’est jamais remplacé par le lien ni supprimé avec Rivet Build.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_a_workspace_a_command_c76024": {
@@ -7911,120 +7959,120 @@
     "message": "Commande",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_new_name_line_kind_524fd1": {
-    "message": "rivet new NAME --line \"…\" [--kind gui]",
+  "rivet_build_new_name_line_d1b5e1": {
+    "message": "rivet-build new NAME --line \"…\" [--kind gui]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_new_app_in_from_05b349": {
     "message": "Une nouvelle appli dans <0/> à partir des crates partagés, avec ses métadonnées, retenue hors publication. Telle qu’elle est créée, elle passe <1/>. Seul <2/> a un modèle pour l’instant.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_dev_app_release_args_fa54b4": {
-    "message": "rivet dev [APP] [--release] [-- ARGS]",
+  "rivet_build_dev_app_release_896828": {
+    "message": "rivet-build dev [APP] [--release] [-- ARGS]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "for_the_app_s_program_da83c9": {
     "message": "pour le programme de l’appli.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_check_app_all_strict_5b4614": {
-    "message": "rivet check [APP… | all] [--strict]",
+  "rivet_build_check_app_all_fe755d": {
+    "message": "rivet-build check [APP… | all] [--fast] [--shots] [--json] [--skip STEP,…] [--base REF] [--strict]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_metadata_the_rules_below_029da1": {
-    "message": "Les métadonnées (les règles ci-dessous), puis les règles de <0/> pour ce qui convient au type d’appli.",
+  "everything_to_run_before_a_e5b83e": {
+    "message": "Tout ce qu’il faut lancer avant un push, en une seule liste de constats, chacun avec son fichier, sa ligne et sa correction (<0>Les étapes de <1/></0>). <2/> affiche la même liste en JSON ; chaque exécution l’écrit aussi dans <3/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shot_app_out_png_025695": {
-    "message": "rivet shot APP [OUT.png] [VAR=VALUE…] [-- ARGS]",
+  "rivet_build_shot_app_out_044060": {
+    "message": "rivet-build shot APP [OUT.png] [VAR=VALUE…] [-- ARGS]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "one_picture_at_1280x800_with_a5694c": {
     "message": "Une image en 1280x800 avec des données d’exemple dans un dossier personnel jetable, ou sans <0/> les images du README de l’appli à partir de ses scènes. <1/> fait celle du README principal.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_bundle_app_format_f_93655f": {
-    "message": "rivet bundle APP [--format F] [--platform P] [--dry-run]",
+  "rivet_build_bundle_app_format_c13aa2": {
+    "message": "rivet-build bundle APP [--format F] [--platform P] [--dry-run]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_bundle_on_this_computer_06b089": {
     "message": "Un paquet sur cet ordinateur : une AppImage par défaut (vois <0>Paquets</0>).",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_release_app_dry_run_5cd687": {
-    "message": "rivet release APP --dry-run",
+  "rivet_build_release_app_dry_8746df": {
+    "message": "rivet-build release APP --dry-run",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_releasing_the_app_would_ad9c88": {
     "message": "Ce que ferait la publication de l’appli depuis son état actuel : version, dernier tag, téléchargements, chaque étape avec sa commande, les cibles du workspace et les notes. Ne change rien.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_release_bump_changelog_ship_285e8a": {
-    "message": "rivet release bump|changelog|ship|live|build|all|edge APP",
+  "rivet_build_release_bump_changelog_26272e": {
+    "message": "rivet-build release bump|changelog|ship|live|build|all|edge APP",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_release_steps_as_in_1ee5e9": {
     "message": "Les étapes de publication, comme dans <0>releasing.md</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_release_targets_7fcf1a": {
-    "message": "rivet release targets",
+  "rivet_build_release_targets_d3c1aa": {
+    "message": "rivet-build release targets",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_runs_after_a_release_5f5bdb": {
     "message": "Ce qui s’exécute après une publication dans ce workspace.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_doctor_app_80b28d": {
-    "message": "rivet doctor [APP]",
+  "rivet_build_doctor_app_fe2874": {
+    "message": "rivet-build doctor [APP]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_this_computer_has_and_9b421d": {
     "message": "Ce que cet ordinateur a et ce qui lui manque : les outils (Rust, git, squashfs-tools, Zig, gh) et les bibliothèques système de chaque appli (PDFium, mpv, celles du compositeur), avec la commande d’installation pour cette distribution.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_catalog_check_publish_dir_135ef4": {
-    "message": "rivet catalog [--check | --publish DIR]",
+  "rivet_build_catalog_check_publish_7083a7": {
+    "message": "rivet-build catalog [--check | --publish DIR]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_catalog_of_apps_rivet_4f6758": {
-    "message": "Le catalogue d’applis que Rivet Manager et rivetctl récupèrent (<0>catalog.md</0>), depuis les métadonnées de chaque appli et <1/> : écrit la copie intégrée <2/>, la vérifie (<3/>) ou écrit le catalogue publié, daté et marqué du commit, avec les icônes des applis dans <4/>.",
+  "the_catalog_of_apps_rivet_863eb9": {
+    "message": "Le catalogue d’applis que Rivet Manager et rivet-tui récupèrent (<0>catalog.md</0>), depuis les métadonnées de chaque appli et <1/> : écrit la copie intégrée <2/>, la vérifie (<3/>) ou écrit le catalogue publié, daté et marqué du commit, avec les icônes des applis dans <4/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manifest_app_sh_c25735": {
-    "message": "rivet manifest [APP] [--sh]",
+  "rivet_build_manifest_app_sh_d55012": {
+    "message": "rivet-build manifest [APP] [--sh]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_rivet_knows_about_the_60962a": {
-    "message": "Ce que rivet sait des applis ; <0/> affiche ceux d’une appli comme les variables des scripts de publication.",
+  "what_rivet_build_knows_about_eae0ec": {
+    "message": "Ce que rivet-build sait des applis ; <0/> affiche ceux d’une appli comme les variables des scripts de publication.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_plugin_pack_dir_download_b12a6e": {
-    "message": "rivet plugin pack [DIR] [--download URL] [--min-version VERSION]",
+  "rivet_build_plugin_pack_dir_9898e8": {
+    "message": "rivet-build plugin pack [DIR] [--download URL] [--min-version VERSION]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_plugin_s_folder_or_c6df71": {
     "message": "Le dossier d’une extension (<0/>, ou celui-ci) sous forme de <1/> dans le dossier courant, contenant le dossier <2/>, avec son SHA-256 dans <3/> à côté (docs/extensions.md, Packages) : l’id est le nom du dossier, et <4/> dans son <5/> doit être le même quand il y figure ; la version est <6/>. Il faut <7/> (celui de Rivet Shell), <8/> (celui des applis) ou un modèle, un formateur ou un thème de curseur. Refuse les liens qui sortent du dossier et tout ce qui n’est ni un fichier, ni un dossier, ni un lien, comme le fait le shell, et laisse de côté <9/>. Affiche le SHA-256 de l’archive et la version à mettre en haut du <10/> de la fiche dans rivetsoft/plugins (apps/rivet-shell/PLUGINS.md). Aucun workspace nécessaire.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_copy_sync_app_e5f7dd": {
-    "message": "rivet copy sync [APP…]",
+  "rivet_build_copy_sync_app_1c9b4e": {
+    "message": "rivet-build copy sync [APP…]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "write_every_summary_readme_lead_1fc0a5": {
     "message": "Écrit chaque résumé, chapeau de README et fiche à partir des blocs de textes des applis, et l’export du site (<0>copy.md</0>). <1/> et <2/> les lisent.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_check_copy_app_2cd188": {
-    "message": "rivet check-copy [APP…]",
+  "rivet_build_check_copy_app_eaf6b1": {
+    "message": "rivet-build check-copy [APP…]",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "fail_when_one_of_those_d52393": {
     "message": "Échoue quand l’un d’eux s’écarte de son bloc de textes, ou quand les mots enfreignent une règle du <1/> de <0/>. <2/> le lance aussi.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_command_05f54a": {
-    "message": "rivet COMMAND",
+  "rivet_build_command_55776b": {
+    "message": "rivet-build COMMAND",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "any_other_command_and_the_2a5002": {
@@ -8083,6 +8131,10 @@
     "message": "tui",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_tui_39b04f": {
+    "message": "rivet-tui",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "changelog_and_readme_no_window_320c55": {
     "message": "journal et README ; pas de règles de fenêtre",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8099,8 +8151,8 @@
     "message": "cli",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_fetch_the_rivet_command_7e16d8": {
-    "message": "Rivet Fetch, la commande rivet",
+  "rivet_fetch_the_rivet_build_402888": {
+    "message": "Rivet Fetch, la commande rivet-build",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_same_f35b07": {
@@ -8163,8 +8215,100 @@
     "message": "sans <0/> : une fois, dans le style du bureau.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_styles_come_from_rivet_3f7020": {
-    "message": "<0>Les styles viennent de rivet-look</0>, pas de rivet ni des manifestes : rivet-look garde leurs mots dans <1/> (un par ligne, tenus à <2/> par son test), <3/> pointe vers cette liste, et <4/> passe chacun à l’appli comme <5/>. Un style ajouté à rivet-look est dessiné par toute scène avec <6/> sans changer les métadonnées d’aucune appli.",
+  "the_styles_come_from_rivet_e241fc": {
+    "message": "<0>Les styles viennent de rivet-look</0>, pas de rivet-build ni des manifestes : rivet-look garde leurs mots dans <1/> (un par ligne, tenus à <2/> par son test), <3/> pointe vers cette liste, et <4/> passe chacun à l’appli comme <5/>. Un style ajouté à rivet-look est dessiné par toute scène avec <6/> sans changer les métadonnées d’aucune appli.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_steps_of_2d1035": {
+    "message": "Les étapes de",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "step_dc416e": {
+    "message": "Étape",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "off_with_ce1ba4": {
+    "message": "Désactivé par",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "metadata_4c24b2": {
+    "message": "metadata",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "held_to_the_rules_below_17e5e8": {
+    "message": ", tenu aux règles ci-dessous",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "skip_metadata_128a09": {
+    "message": "--skip metadata",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "s_rules_drift_from_the_36687c": {
+    "message": " : ses règles (écarts avec les crates partagés) et les mots publics de <0/> ; les applis seulement signalées et les mots en attente d’un titre sont listés et ne font pas échouer",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "skip_app_a09065": {
+    "message": "--skip app",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "format_785987": {
+    "message": "format",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rustfmt_with_the_repository_s_22edf2": {
+    "message": "rustfmt, avec le <0/> du dépôt, sur les fichiers Rust modifiés depuis <1/> (<2/>), commités ou non",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "skip_format_8bcf82": {
+    "message": "--skip format",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changelog_46e2bf": {
+    "message": "changelog",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_change_to_the_app_89cb09": {
+    "message": "un changement dans le <0/> de l’appli vient avec un fragment dans son <1/> (le <2/> d’une nouvelle appli compte)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_change_nobody_would_dbacd2": {
+    "message": ", pour un changement que personne ne remarquerait",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "words_efb893": {
+    "message": "words",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_language_has_every_word_a9970f": {
+    "message": "chaque langue a tous les mots, pour une appli avec <0/> : son programme répond à <1/> quand il démarre par <2/> (docs/app-layer.md), sinon son test <3/>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "skip_words_bb3c83": {
+    "message": "--skip words",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "clippy_dd5e61": {
+    "message": "clippy",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "as_ci_runs_it_the_dfa520": {
+    "message": ", comme la CI le lance ; l’étape lente",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fast_8b5216": {
+    "message": "--fast",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shots_7d4823": {
+    "message": "shots",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_scene_drawn_again_with_52cb24": {
+    "message": "chaque scène est redessinée avec <0/> et comparée à son image dans le dépôt : échec quand plus de 0,2 % des pixels ont changé, et ce qui a été dessiné est gardé dans",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_only_with_8d735a": {
+    "message": "activé seulement par",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_holds_the_metadata_to_bafbbf": {
@@ -8203,8 +8347,8 @@
     "message": "macos",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "no_rivet_says_these_aren_942112": {
-    "message": "non : rivet dit qu’ils ne sont pas encore construits",
+  "no_rivet_build_says_these_86375b": {
+    "message": "non : rivet-build dit qu’ils ne sont pas encore construits",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "windows_ab378b": {
@@ -8535,8 +8679,8 @@
     "message": "contient des lignes <0/> : <1/>, <2/>, <3/> et <4/> comme dans les autres applis Rivetsoft, <5/> (le volet est ouvert), <6/> (la rangée d’images en bas) et <7/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_current_downloads_are_on_b3386b": {
-    "message": "Les téléchargements actuels sont sur la <0>page de Long Shot</0>, et Rivet Manager et rivetctl l’installent et le mettent à jour. Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
+  "the_current_downloads_are_on_74d0be": {
+    "message": "Les téléchargements actuels sont sur la <0>page de Long Shot</0>, et Rivet Manager et sa version terminal l’installent et le mettent à jour. Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_long_04a61f": {
@@ -8591,12 +8735,12 @@
     "message": "Il s’appelait Rivet Welcome avant. Un Rivet Welcome se met à jour en Rivet Manager et garde ses réglages, les versions que tu as figées et la zone de notification, et <0/> le démarre toujours.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_s_apps_each_have_03cd28": {
-    "message": "Chaque appli Rivetsoft a une carte : ce qui est installé, ce qui est sorti, et Installer, Mettre à jour, Ouvrir ou Retirer. Les cartes sont groupées en Installées, Obtenir d’autres applis et Bientôt, avec les Utilitaires (Rivet Icons, Rivet Cursors et Rivet Fetch) en dessous. Le badge de chaque carte indique Stable ou Alpha, selon la version.",
+  "rivetsoft_s_apps_each_have_28d06e": {
+    "message": "Chaque appli Rivetsoft a une carte : ce qui est installé, ce qui est sorti, et Installer, Mettre à jour, Ouvrir ou Retirer. Les cartes sont groupées en Installées, Obtenir d’autres applis et Bientôt, avec les Utilitaires (Rivet Icons, Rivet Cursors, Rivet Fetch et <0>Rivet Build</0>) en dessous. Le badge de chaque carte indique Stable ou Alpha, selon la version.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_and_softcore_are_3cd642": {
-    "message": "Rivet Shell et Softcore sont des pièces du bureau, Rivet Manager ne propose donc pas de les installer à neuf. Ils arrivent avec le <0>bureau Rivetsoft</0>, et <1>rivetctl</1> les installe seuls. Un Softcore ou un Rivet Shell que Rivet Manager a installé auparavant reste sous Bureau, où il continue d’être mis à jour et peut être retiré.",
+  "rivet_shell_and_softcore_are_d1b5c5": {
+    "message": "Rivet Shell et Softcore sont des pièces du bureau, Rivet Manager ne propose donc pas de les installer à neuf. Ils arrivent avec le <0>bureau Rivetsoft</0>, et <1>Rivet Manager TUI</1> les installe seuls. Un Softcore ou un Rivet Shell que Rivet Manager a installé auparavant reste sous Bureau, où il continue d’être mis à jour et peut être retiré.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_puts_the_program_in_21a561": {
@@ -8619,8 +8763,8 @@
     "message": "<0>Keep This Version</0> (dans le menu de la carte) garde une appli où elle est, et <1>Allow Updates</1> la laisse avancer de nouveau.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_released_after_your_842e06": {
-    "message": "Une appli sortie après ta copie de Rivet Manager apparaît aussi, rien n’attend donc que Rivet Manager apprenne son nom. Ce que la zone de notification, <0>rivetctl</0> ou un terminal installe, met à jour ou retire s’affiche dans la fenêtre un instant plus tard.",
+  "an_app_released_after_your_5cd02a": {
+    "message": "Une appli sortie après ta copie de Rivet Manager apparaît aussi, rien n’attend donc que Rivet Manager apprenne son nom. Ce que la zone de notification, <0>Rivet Manager TUI</0> ou un terminal installe, met à jour ou retire s’affiche dans la fenêtre un instant plus tard.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "an_app_installed_by_flatpak_dc6298": {
@@ -8791,10 +8935,6 @@
     "message": "Précédent <0/> <1>Raccourcis clavier</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_install_apps_e0c134": {
-    "message": "Suivant <0/> <1>Installer les applis</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "the_whole_rivetsoft_desktop_on_d11db5": {
     "message": "Tout le bureau Rivetsoft sur un disque, basé sur CachyOS. Essaie-le en direct depuis une clé USB ou une machine virtuelle, puis installe-le s’il te plaît.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8835,8 +8975,8 @@
     "message": "<0>Rivet Lockbox</0>, le trousseau qui garde les mots de passe enregistrés par les applis. C’est une alpha précoce. La session live te connecte sans mot de passe, Rivet Lockbox t’en demande donc un la première fois qu’une appli en a besoin.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_rivet_edit_rivet_2a2fea": {
-    "message": "<0>Rivet Files, Rivet Edit, Rivet Terminal, Rivet Notes, Rivet FTP, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Color, Rivet Long Shot, Rivet Reader, Rivet Cinema et Rivet Fetch</0>, avec rivetctl et la commande <1/>. Ce sont aussi les applis qui ouvrent tes fichiers.",
+  "rivet_files_rivet_edit_rivet_77f10f": {
+    "message": "<0>Rivet Files, Rivet Edit, Rivet Terminal, Rivet Notes, Rivet FTP, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Color, Rivet Long Shot, Rivet Reader, Rivet Cinema et Rivet Fetch</0>, avec Rivet Manager TUI et Rivet Build. Ce sont aussi les applis qui ouvrent tes fichiers.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivetsoft_s_own_look_the_75e393": {
@@ -10319,8 +10459,8 @@
     "message": "Les livres EPUB (prévus ensuite), le remplissage de formulaires, l’ajout de notes ou de surlignages à un PDF, l’impression des BD et des images, et la sélection de texte sur plus d’une page.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_current_downloads_are_on_4d4fc0": {
-    "message": "Les téléchargements actuels sont sur la <0>page de Reader</0>, et Rivet Manager et rivetctl l’installent aussi. Son AppImage et son archive contiennent PDFium, le moteur PDF qu’il utilise : rien d’autre à installer. Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
+  "the_current_downloads_are_on_c7fe19": {
+    "message": "Les téléchargements actuels sont sur la <0>page de Reader</0>, et Rivet Manager et sa version terminal l’installent aussi. Son AppImage et son archive contiennent PDFium, le moteur PDF qu’il utilise : rien d’autre à installer. Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_fetches_pdfium_too_into_992beb": {
@@ -10329,154 +10469,6 @@
   },
   "more_is_in_the_reader_e1a924": {
     "message": "Il y en a plus dans le <0>README de Reader</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_installs_updates_removes_and_4e13b2": {
-    "message": "rivetctl installe, met à jour, retire et compile les applis Rivetsoft depuis le terminal, et laisse les assistants IA faire de même via MCP.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_full_screen_list_15aaa8": {
-    "message": "La liste plein écran",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "channels_18e03e": {
-    "message": "Canaux",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "for_ai_assistants_4e8953": {
-    "message": "Pour les assistants IA",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "is_rivet_manager_for_the_5477a1": {
-    "message": "est Rivet Manager pour le terminal. Il installe, met à jour, retire et compile les applis Rivetsoft, dans une liste plein écran ou une commande à la fois, et <0/> permet à un assistant IA de faire de même.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_x27_s_list_of_60d67c": {
-    "message": "La liste des applis Rivetsoft de rivetctl dans Rivet Terminal, avec deux mises à jour",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "it_runs_on_the_same_58bb65": {
-    "message": "Il tourne sur le même moteur que Rivet Manager : mêmes versions, canaux, versions figées et installations dans <0/>, et même verrou, les deux ne se contredisent donc jamais et ne travaillent jamais en même temps sur une appli. Tout ce qu’il installe n’est que pour toi, sans mot de passe, sauf pour ajouter Rivetsoft à l’écran de connexion.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_also_installs_rivet_shell_ad0c81": {
-    "message": "rivetctl installe aussi Rivet Shell et Softcore seuls, ce que Rivet Manager ne fait pas. Pour le bureau complet, <0>installe Rivetsoft</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_installs_it_find_6859c1": {
-    "message": "Rivet Manager l’installe : trouve rivetctl sous Get more apps. Une fois que tu l’as, <0/> le garde à jour, même pendant qu’il tourne. Ou prends l’AppImage ou l’archive sur la <1>page de rivetctl</1> ; le <2/> de l’archive place <3/> dans <4/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "run_on_its_own_every_9aba64": {
-    "message": "Lance <0/> tout seul. Chaque appli est listée par catégorie, avec ce qui est installé et ce que Stable, Alpha et Edge proposent.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "pick_an_app_037962": {
-    "message": "Choisir une appli",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_it_or_install_its_64f81f": {
-    "message": "L’installer, ou installer sa mise à jour",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_every_update_c90e48": {
-    "message": "Installer toutes les mises à jour",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "choose_its_channel_0d1b91": {
-    "message": "Choisir son canal",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "keep_it_at_this_version_2ebf06": {
-    "message": "La garder à cette version, ou la laisser se mettre à jour de nouveau",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "remove_it_its_settings_and_e2c702": {
-    "message": "La retirer (ses réglages et documents restent)",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "build_it_from_source_or_e911e8": {
-    "message": "La compiler depuis les sources, ou toutes celles marquées avec Espace",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_menu_of_what_can_00e4d8": {
-    "message": "Le menu de ce qu’on peut en faire",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "look_for_new_releases_84bf65": {
-    "message": "Chercher de nouvelles versions",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "show_or_hide_the_apps_fa36cd": {
-    "message": "Afficher ou masquer les applis retenues",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "every_key_9847f3": {
-    "message": "Toutes les touches",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_updating_rivet_notes_and_6a7f1f": {
-    "message": "rivetctl mettant à jour Rivet Notes et Rivet Terminal",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "prints_json_instead_for_scripts_bfeb7f": {
-    "message": "affiche du JSON à la place, pour les scripts. <0/> inclut les applis retenues.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "stable_full_releases_and_the_4cdf16": {
-    "message": "<0>Stable</0> : les versions complètes, et l’alpha d’une appli qui n’en a pas encore de complète.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "alpha_every_release_alphas_included_e707e1": {
-    "message": "<0>Alpha</0> : toutes les versions, alphas comprises.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "edge_a_build_of_each_8f99de": {
-    "message": "<0>Edge</0> : une compilation du code le plus récent de chaque appli, faite chaque nuit. Elle peut casser.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "every_app_follows_the_channel_e5984d": {
-    "message": "Chaque appli suit le canal choisi dans les réglages de Rivet Manager, Stable s’il n’y en a pas. <0/> donne le sien à une appli, et Rivet Manager le suit aussi. <1/> la remet.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "keeps_a_copy_of_the_41fe72": {
-    "message": "garde une copie des sources dans <0/>, extrait la branche, le tag ou le commit (<1/> s’il n’y en a pas), compile et installe. Il faut git et le cargo de Rust. Dans la liste plein écran, b fait de même depuis <2/>, et Échap arrête une compilation et remet ce qui était installé. Le dernier journal de compilation de chaque appli est dans <3/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_building_rivet_notes_from_dc0c91": {
-    "message": "rivetctl compilant Rivet Notes depuis les sources",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "speaks_the_model_context_protocol_add7a5": {
-    "message": "parle le Model Context Protocol via l’entrée et la sortie standard. Ajoute-le à un assistant (Claude, Codex ou tout client MCP) comme serveur local dont la commande est <0/>. Par exemple, dans Claude Code :",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "its_tools_are_and_installing_3f664e": {
-    "message": "Ses outils sont <0/>, <1/>, <2/>, <3/>, <4/>, <5/> et <6/>. Installer, mettre à jour, figer et retirer ne changent rien tant qu’ils ne sont pas appelés avec <7/> à vrai ; sans cela, ils disent ce qu’ils feraient, pour que l’assistant te demande d’abord.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_is_installing_or_00aec6": {
-    "message": "<0>« Rivet Manager is installing or removing it right now »</0> : Rivet Manager, ou un autre rivetctl, travaille sur cette appli. Réessaie quand il a fini.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_download_doesn_t_match_ecd109": {
-    "message": "<0>« The download doesn’t match its checksum »</0> : rien n’a été installé et l’appli est comme avant. Réessaie ; si cela persiste, dis-le-nous sur GitHub.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "it_came_from_your_system_7a4ebf": {
-    "message": "<0>« It came from your system’s packages » ou « installed some other way »</0> : cette appli vient d’un paquet, de Flatpak ou d’un dossier comme <1/>, et rivetctl la laisse telle quelle. Mets-la à jour là d’où elle vient.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "no_releases_listed_rivetctl_couldn_5f2086": {
-    "message": "<0>No releases listed</0> : rivetctl n’a pas pu joindre GitHub et affiche les versions de sa dernière vérification. <1/> vérifie le reste de l’installation.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_install_apps_cb3355": {
-    "message": "Précédent <0/> <1>Installer les applis</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "next_on_other_desktops_cf547f": {
-    "message": "Suivant <0/> <1>Sur d’autres bureaux</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_wayland_desktop_shell_with_d81706": {
@@ -11199,8 +11191,8 @@
     "message": ", en lignes <0/> : <1/>, <2/>, <3/> et <4/> comme dans les autres applis, <5/> et <6/>. La dernière couleur et épaisseur y sont aussi gardées.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_snip_is_an_alpha_9bc989": {
-    "message": "Rivet Snip est une alpha : ses versions sont des préversions. Les téléchargements actuels sont sur la <0>page de Snip</0>, et Rivet Manager et rivetctl l’installent et le mettent à jour. Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
+  "rivet_snip_is_an_alpha_7c8c30": {
+    "message": "Rivet Snip est une alpha : ses versions sont des préversions. Les téléchargements actuels sont sur la <0>page de Snip</0>, et Rivet Manager et sa version terminal l’installent et le mettent à jour. Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_snip_d0aba5": {
@@ -11255,16 +11247,16 @@
     "message": "Softcore arrive avec le <0>bureau Rivetsoft</0>. Pour l’utiliser seul, installe <1/> sur Arch, ou télécharge-le : chaque version a une compilation portable pour x86_64. Son <2/> demande ton mot de passe, installe Softcore pour tous sur l’ordinateur et l’ajoute à la liste des sessions de l’écran de connexion. Déconnecte-toi et choisis Softcore là. Les versions sont des préversions pour l’instant.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetctl_can_install_softcore_too_aa4a90": {
-    "message": "<0>rivetctl</0> peut aussi installer Softcore. Installé ainsi, l’écran de connexion le propose sous le nom Rivetsoft.",
+  "rivet_manager_tui_can_install_3533cf": {
+    "message": "<0>Rivet Manager TUI</0> peut aussi installer Softcore. Installé ainsi, l’écran de connexion le propose sous le nom Rivetsoft.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "takes_it_all_away_again_7278ba": {
     "message": "retire tout. La compilation portable demande glibc 2.39 ou plus récent (Ubuntu 24.04, Fedora 40, Debian 13 et suivants) et les bibliothèques qu’un bureau Wayland a d’habitude : libseat, libinput, libgbm, EGL, libxkbcommon et PipeWire.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_runs_on_freebsd_15_9f1856": {
-    "message": "Softcore tourne sur FreeBSD 15 (x86_64) en alpha, pas encore essayé sur un vrai écran. Chaque version a une compilation FreeBSD, dont le <0/> l’installe pour tous, comme sur Linux. rivetctl l’y installe aussi, pour toi seul, mais ne le met pas sur l’écran de connexion : il faut pour cela <1/> ou <2/>.",
+  "softcore_runs_on_freebsd_15_40d158": {
+    "message": "Softcore tourne sur FreeBSD 15 (x86_64) en alpha, pas encore essayé sur un vrai écran. Chaque version a une compilation FreeBSD, dont le <0/> l’installe pour tous, comme sur Linux. Rivet Manager TUI l’y installe aussi, pour toi seul, mais ne le met pas sur l’écran de connexion : il faut pour cela <1/> ou <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_libraries_the_gpu_drivers_136b70": {
@@ -11327,8 +11319,8 @@
     "message": "/usr/share/wayland-sessions/softcore.desktop",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_that_entry_starts_your_2c76d2": {
-    "message": "Ce que lance cette entrée : ton propre Softcore de <0/> (celui de rivetctl), sinon celui-ci",
+  "what_that_entry_starts_your_475f22": {
+    "message": "Ce que lance cette entrée : ton propre Softcore de <0/> (celui de Rivet Manager TUI), sinon celui-ci",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "usr_local_bin_softcore_session_e18cb3": {
@@ -11347,8 +11339,8 @@
     "message": "Les fichiers du portail",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetctl_lists_rivetsoft_instead_its_8f8582": {
-    "message": "rivetctl liste Rivetsoft à la place. Son entrée, <0/>, lance <1/>, qui exécute le même Softcore.",
+  "rivet_manager_tui_lists_rivetsoft_2f4a32": {
+    "message": "Rivet Manager TUI liste Rivetsoft à la place. Son entrée, <0/>, lance <1/>, qui exécute le même Softcore.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "without_writes_the_session_target_2ed878": {
@@ -14127,6 +14119,154 @@
     "message": "Il y en a plus dans le <0>README de Terminal</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_manager_tui_installs_updates_6ba7cc": {
+    "message": "Rivet Manager TUI installe, met à jour, retire et compile les applis Rivetsoft depuis le terminal, et laisse les assistants IA faire de même via MCP.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_full_screen_list_15aaa8": {
+    "message": "La liste plein écran",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "channels_18e03e": {
+    "message": "Canaux",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_ai_assistants_4e8953": {
+    "message": "Pour les assistants IA",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_is_rivet_cdfa78": {
+    "message": "Rivet Manager TUI est Rivet Manager dans le terminal, et sa commande est <0/>. Il installe, met à jour, retire et compile les applis Rivetsoft, dans une liste plein écran ou une commande à la fois, et <1/> permet à un assistant IA de faire de même.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "up_to_version_it_was_45f180": {
+    "message": "Jusqu’à la version {0}, il s’appelait rivetctl, et sa commande aussi. À partir de {1}, la commande est <0/>. Si rivetctl est installé chez toi, mets-le à jour pour avoir Rivet Manager TUI. La commande <1/> marche encore pour l’instant.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_x27_s_b94f5c": {
+    "message": "La liste des applis Rivetsoft de Rivet Manager TUI dans Rivet Terminal, avec deux mises à jour",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_runs_on_the_same_58bb65": {
+    "message": "Il tourne sur le même moteur que Rivet Manager : mêmes versions, canaux, versions figées et installations dans <0/>, et même verrou, les deux ne se contredisent donc jamais et ne travaillent jamais en même temps sur une appli. Tout ce qu’il installe n’est que pour toi, sans mot de passe, sauf pour ajouter Rivetsoft à l’écran de connexion.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_also_installs_b53bfb": {
+    "message": "Rivet Manager TUI installe aussi Rivet Shell et Softcore seuls, ce que Rivet Manager ne fait pas. Pour le bureau complet, <0>installe Rivetsoft</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_install_it_find_rivet_a885f3": {
+    "message": "Pour l’installer, trouve Rivet Manager TUI dans la liste de Rivet Manager. Une fois que tu l’as, <0/> le garde à jour, même pendant qu’il tourne. Ou prends l’AppImage ou l’archive sur la <1>page de Rivet Manager TUI</1> ; le <2/> de l’archive place <3/> dans <4/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "run_on_its_own_every_9aba64": {
+    "message": "Lance <0/> tout seul. Chaque appli est listée par catégorie, avec ce qui est installé et ce que Stable, Alpha et Edge proposent.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pick_an_app_037962": {
+    "message": "Choisir une appli",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_it_or_install_its_64f81f": {
+    "message": "L’installer, ou installer sa mise à jour",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_every_update_c90e48": {
+    "message": "Installer toutes les mises à jour",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choose_its_channel_0d1b91": {
+    "message": "Choisir son canal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keep_it_at_this_version_2ebf06": {
+    "message": "La garder à cette version, ou la laisser se mettre à jour de nouveau",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "remove_it_its_settings_and_e2c702": {
+    "message": "La retirer (ses réglages et documents restent)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "build_it_from_source_or_e911e8": {
+    "message": "La compiler depuis les sources, ou toutes celles marquées avec Espace",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_menu_of_what_can_00e4d8": {
+    "message": "Le menu de ce qu’on peut en faire",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "look_for_new_releases_84bf65": {
+    "message": "Chercher de nouvelles versions",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "show_or_hide_the_apps_fa36cd": {
+    "message": "Afficher ou masquer les applis retenues",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_key_9847f3": {
+    "message": "Toutes les touches",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_updating_rivet_776495": {
+    "message": "Rivet Manager TUI mettant à jour Rivet Notes et Rivet Terminal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "prints_json_instead_for_scripts_bfeb7f": {
+    "message": "affiche du JSON à la place, pour les scripts. <0/> inclut les applis retenues.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "stable_full_releases_and_the_4cdf16": {
+    "message": "<0>Stable</0> : les versions complètes, et l’alpha d’une appli qui n’en a pas encore de complète.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alpha_every_release_alphas_included_e707e1": {
+    "message": "<0>Alpha</0> : toutes les versions, alphas comprises.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "edge_a_build_of_each_8f99de": {
+    "message": "<0>Edge</0> : une compilation du code le plus récent de chaque appli, faite chaque nuit. Elle peut casser.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_app_follows_the_channel_e5984d": {
+    "message": "Chaque appli suit le canal choisi dans les réglages de Rivet Manager, Stable s’il n’y en a pas. <0/> donne le sien à une appli, et Rivet Manager le suit aussi. <1/> la remet.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keeps_a_copy_of_the_41fe72": {
+    "message": "garde une copie des sources dans <0/>, extrait la branche, le tag ou le commit (<1/> s’il n’y en a pas), compile et installe. Il faut git et le cargo de Rust. Dans la liste plein écran, b fait de même depuis <2/>, et Échap arrête une compilation et remet ce qui était installé. Le dernier journal de compilation de chaque appli est dans <3/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_building_rivet_0f8322": {
+    "message": "Rivet Manager TUI compilant Rivet Notes depuis les sources",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "speaks_the_model_context_protocol_add7a5": {
+    "message": "parle le Model Context Protocol via l’entrée et la sortie standard. Ajoute-le à un assistant (Claude, Codex ou tout client MCP) comme serveur local dont la commande est <0/>. Par exemple, dans Claude Code :",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_tools_are_and_installing_3f664e": {
+    "message": "Ses outils sont <0/>, <1/>, <2/>, <3/>, <4/>, <5/> et <6/>. Installer, mettre à jour, figer et retirer ne changent rien tant qu’ils ne sont pas appelés avec <7/> à vrai ; sans cela, ils disent ce qu’ils feraient, pour que l’assistant te demande d’abord.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_is_installing_or_690328": {
+    "message": "<0>« Rivet Manager is installing or removing it right now »</0> : Rivet Manager, ou un autre Rivet Manager TUI, travaille sur cette appli. Réessaie quand il a fini.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_download_doesn_t_match_ecd109": {
+    "message": "<0>« The download doesn’t match its checksum »</0> : rien n’a été installé et l’appli est comme avant. Réessaie ; si cela persiste, dis-le-nous sur GitHub.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_came_from_your_system_cdc551": {
+    "message": "<0>« It came from your system’s packages » ou « installed some other way »</0> : cette appli vient d’un paquet, de Flatpak ou d’un dossier comme <1/>, et Rivet Manager TUI la laisse telle quelle. Mets-la à jour là d’où elle vient.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "no_releases_listed_rivet_manager_9a5ea4": {
+    "message": "<0>No releases listed</0> : Rivet Manager TUI n’a pas pu joindre GitHub et affiche les versions de sa dernière vérification. <1/> vérifie le reste de l’installation.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_install_apps_e0c134": {
+    "message": "Suivant <0/> <1>Installer les applis</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "an_archive_manager_look_inside_57071f": {
     "message": "Un gestionnaire d’archives. Regarde dans une archive, sors-en tout ou une partie, et crées-en de nouvelles.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -14219,16 +14359,12 @@
     "message": "Ajouter à un tar compressé, supprimer d’une archive, ouvrir un fichier directement depuis l’une d’elles, les archives à mot de passe et les archives en plusieurs parties.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_vice_is_an_alpha_a78a7b": {
-    "message": "Rivet Vice est une alpha : ses versions sont des préversions. Les téléchargements actuels sont sur la <0>page de Vice</0>, et Rivet Manager et rivetctl l’installent et le mettent à jour. Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
+  "rivet_vice_is_an_alpha_eabbdd": {
+    "message": "Rivet Vice est une alpha : ses versions sont des préversions. Les téléchargements actuels sont sur la <0>page de Vice</0>, et Rivet Manager et sa version terminal l’installent et le mettent à jour. Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <1>dépôt des applis Rivetsoft</1>. Cela compile une version release, place le programme dans <2/> et l’ajoute au lanceur d’applis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "more_is_in_the_vice_3e59e9": {
     "message": "Il y en a plus dans le <0>README de Vice</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "not_published_for_freebsd_yet_2c0782": {
-    "message": "Pas encore publié pour FreeBSD : Rivet Greeter.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   }
 }

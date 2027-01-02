@@ -1456,6 +1456,7 @@
    "call": "icon::paint(painter, rect, Icon::Keyboard, color, active)",
    "label": "Keyboard",
    "names": [
+    "rivet-keyboard-symbolic",
     "input-keyboard"
    ],
    "files": {
@@ -1463,6 +1464,57 @@
     "dark": "icons/family/keyboard-dark.png",
     "retro-light": "icons/family/keyboard-retro-light.png",
     "retro-dark": "icons/family/keyboard-retro-dark.png"
+   },
+   "group": "controls"
+  },
+  {
+   "set": "family",
+   "name": "mouse",
+   "call": "icon::paint(painter, rect, Icon::Mouse, color, active)",
+   "label": "Mouse",
+   "names": [
+    "rivet-mouse-symbolic",
+    "input-mouse"
+   ],
+   "files": {
+    "light": "icons/family/mouse-light.png",
+    "dark": "icons/family/mouse-dark.png",
+    "retro-light": "icons/family/mouse-retro-light.png",
+    "retro-dark": "icons/family/mouse-retro-dark.png"
+   },
+   "group": "controls"
+  },
+  {
+   "set": "family",
+   "name": "touchpad",
+   "call": "icon::paint(painter, rect, Icon::Touchpad, color, active)",
+   "label": "Touchpad",
+   "names": [
+    "rivet-touchpad-symbolic",
+    "input-touchpad"
+   ],
+   "files": {
+    "light": "icons/family/touchpad-light.png",
+    "dark": "icons/family/touchpad-dark.png",
+    "retro-light": "icons/family/touchpad-retro-light.png",
+    "retro-dark": "icons/family/touchpad-retro-dark.png"
+   },
+   "group": "controls"
+  },
+  {
+   "set": "family",
+   "name": "stylus",
+   "call": "icon::paint(painter, rect, Icon::Stylus, color, active)",
+   "label": "Pen",
+   "names": [
+    "rivet-stylus-symbolic",
+    "input-tablet"
+   ],
+   "files": {
+    "light": "icons/family/stylus-light.png",
+    "dark": "icons/family/stylus-dark.png",
+    "retro-light": "icons/family/stylus-retro-light.png",
+    "retro-dark": "icons/family/stylus-retro-dark.png"
    },
    "group": "controls"
   },
@@ -5324,7 +5376,9 @@
    "name": "sign-in",
    "call": "icon::paint(painter, rect, Icon::SignIn, color, active)",
    "label": "Sign In",
-   "names": [],
+   "names": [
+    "sign-in"
+   ],
    "files": {
     "light": "icons/family/sign-in-light.png",
     "dark": "icons/family/sign-in-dark.png",
@@ -5767,6 +5821,7 @@
    "call": "icon::paint(painter, rect, Icon::Key, color, active)",
    "label": "Key",
    "names": [
+    "key",
     "dialog-password"
    ],
    "files": {
@@ -5868,7 +5923,10 @@
    "name": "privacy",
    "call": "icon::paint(painter, rect, Icon::Privacy, color, active)",
    "label": "Privacy",
-   "names": [],
+   "names": [
+    "privacy",
+    "preferences-system-privacy"
+   ],
    "files": {
     "light": "icons/family/privacy-light.png",
     "dark": "icons/family/privacy-dark.png",
@@ -6021,7 +6079,8 @@
    "call": "icon::paint(painter, rect, Icon::UpdateAvailable, color, active)",
    "label": "Update Available",
    "names": [
-    "software-update-available"
+    "software-update-available",
+    "update"
    ],
    "files": {
     "light": "icons/family/update-available-light.png",
@@ -8100,6 +8159,20 @@
   },
   {
    "set": "symbolic",
+   "name": "keyboard",
+   "call": "icons.symbol(ctx, &[\"rivet-keyboard-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-keyboard-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/keyboard-light.png",
+    "dark": "icons/symbolic/keyboard-dark.png"
+   },
+   "drawnBy": "keyboard"
+  },
+  {
+   "set": "symbolic",
    "name": "launcher",
    "call": "icons.symbol(ctx, &[\"rivet-launcher-symbolic\"], 16.0)",
    "label": "",
@@ -8292,6 +8365,20 @@
     "dark": "icons/symbolic/moon-dark.png"
    },
    "drawnBy": "night-light"
+  },
+  {
+   "set": "symbolic",
+   "name": "mouse",
+   "call": "icons.symbol(ctx, &[\"rivet-mouse-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-mouse-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/mouse-light.png",
+    "dark": "icons/symbolic/mouse-dark.png"
+   },
+   "drawnBy": "mouse"
   },
   {
    "set": "symbolic",
@@ -8736,6 +8823,20 @@
   },
   {
    "set": "symbolic",
+   "name": "stylus",
+   "call": "icons.symbol(ctx, &[\"rivet-stylus-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-stylus-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/stylus-light.png",
+    "dark": "icons/symbolic/stylus-dark.png"
+   },
+   "drawnBy": "stylus"
+  },
+  {
+   "set": "symbolic",
    "name": "tag",
    "call": "icons.symbol(ctx, &[\"tag-symbolic\"], 16.0)",
    "label": "",
@@ -8793,6 +8894,20 @@
     "dark": "icons/symbolic/today-dark.png"
    },
    "drawnBy": "calendar"
+  },
+  {
+   "set": "symbolic",
+   "name": "touchpad",
+   "call": "icons.symbol(ctx, &[\"rivet-touchpad-symbolic\"], 16.0)",
+   "label": "",
+   "names": [
+    "rivet-touchpad-symbolic"
+   ],
+   "files": {
+    "light": "icons/symbolic/touchpad-light.png",
+    "dark": "icons/symbolic/touchpad-dark.png"
+   },
+   "drawnBy": "touchpad"
   },
   {
    "set": "symbolic",

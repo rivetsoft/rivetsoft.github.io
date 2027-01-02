@@ -64,7 +64,7 @@ Turn on the Bookmarks plugin in Rivet Shell's Settings, Plugins. Its panel menu 
 | `bookmarks_list_group` | One group's links |
 | `bookmarks_add_link` | Adds a link |
 
-Preferences, AI Tools turns them on or off, and whether a change waits for your OK. `rivetctl mcp` offers the same tools with the other apps'.
+Preferences, AI Tools turns them on or off, and whether a change waits for your OK. `rivet-tui mcp` offers the same tools with the other apps'.
 
 ## Keys
 
