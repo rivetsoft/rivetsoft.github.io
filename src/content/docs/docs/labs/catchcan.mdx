@@ -42,7 +42,7 @@ cargo catchcan init
 ```
 
 `init` adds the table below to Cargo.toml and lists what is still missing. A crate fresh from
-`cargo new` needs these under `[package]`, with your own words in them:
+`cargo new` needs these under `[package]`, with your own details filled in:
 
 ```toml
 description = "Says hello"
@@ -51,8 +51,8 @@ repository = "https://github.com/you/hello"
 authors = ["Your Name <you@example.org>"]
 ```
 
-It also needs a `LICENSE` file beside Cargo.toml. Then make the downloads and packages on your
-own machine:
+It also needs a `LICENSE` file beside Cargo.toml. Then make the downloads for your own
+machine, and the recipes that distributions build packages from:
 
 ```sh
 cargo generate-lockfile            # only if there's no Cargo.lock yet
@@ -63,7 +63,8 @@ git add -A && git commit -m "Ship with Catchcan"
 cargo catchcan sources             # dist/: source tarballs and the distros' recipes, from the commit
 ```
 
-When that works, push a tag, and GitHub does the same for every platform:
+When that works, push a tag, and GitHub makes the downloads and recipes for all the platforms in
+your table:
 
 ```sh
 git tag v0.1.0 && git push origin HEAD v0.1.0
