@@ -534,6 +534,9 @@ utilities/rivet-dev install color`,
   },
   {
     slug: "build",
+    homeShots: [
+      { file: "screenshots/rivet-build-wide.png", alt: "rivet-build in Rivet Terminal, making a new app called Rivet Stopwatch and checking it: clean" },
+    ],
     icon: "rivet-build.svg",
     category: "development",
     page: "docs/developers/rivet-command/",
