@@ -65,8 +65,8 @@ if !app_menu.shown() {
 ```
 
 - A click on the panel runs the same code as a click in the window.
-- `shown()` is true once the desktop's menu service accepts your menus. If there's no such service, your app keeps its own
-  menu bar.
+- `shown()` is true once the desktop's menu service has your menus. On KDE, it also has to know which window they belong to.
+  Until then, your app keeps its own menu bar.
 - `WindowRef::of` needs the `window` feature. On Wayland, KDE also needs the `wayland` feature to tell which window the menus belong to.
 - `app_menu.keys(ctx)` opens the panel's menus with F10.
 

@@ -94,8 +94,7 @@ player.set(&Now {
 Use only letters, digits and underscores for the first name in `Identity::new`, and don't start it with a digit. `Player::start` returns an error if another copy of your app
 already has that name.
 
-You can call `set` every frame. The desktop hears only about what changed. Fullscreen is the exception: `set` doesn't announce it.
-Call `player.set_fullscreen(on)` when it changes, before the next `set`, and keep `fullscreen` in `Now` the same.
+You can call `set` every frame. The desktop hears only about what changed.
 
 ### What you can be asked
 

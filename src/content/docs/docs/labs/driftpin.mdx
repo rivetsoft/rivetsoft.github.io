@@ -70,8 +70,8 @@ Then add it to your assistant. For Claude Code:
 claude mcp add pantry -- pantry mcp
 ```
 
-Ask your assistant what's on the shopping list. This small version always gives the same answers and
-saves nothing. [The full example](#the-example) keeps a real list.
+Ask your assistant what's on the shopping list. This small version always lists the same two
+things and doesn't save what you add. [The full example](#the-example) keeps a real list.
 
 ## The rest of these docs
 
@@ -101,8 +101,8 @@ It runs on Linux. It should work on the BSDs too, but that hasn't been tested ye
   can do what the person can. A program that sets `DRIFTPIN_ASKED` is trusted to have asked.
 - **Driftpin goes by what you declare.** If you mark a tool that deletes things as one that only
   reads, it won't ask.
-- **`mcp --all` isn't built for heavy traffic.** It starts an app's program for each list and each
-  call, so it won't suit hundreds of calls a second.
+- **`mcp --all` isn't built for heavy traffic.** It starts all the other apps' programs to list
+  the tools, and at most one of them for each call, so it won't suit hundreds of calls a second.
 - **It works over standard input and output only.** It doesn't support HTTP, resources, prompts or
   sampling.
 

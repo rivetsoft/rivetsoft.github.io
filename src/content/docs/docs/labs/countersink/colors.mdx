@@ -44,8 +44,6 @@ let options = Options { fonts: false, ..Options::default() };
 let mut follow = Follow::with(ctx, Watch::start(countersink::waker(ctx)), options);
 ```
 
-Turning `fonts` or `text_size` off while the app runs doesn't bring egui's own back. That takes a restart.
-
 | Option | What it takes | Default |
 | --- | --- | --- |
 | `accent` | The accent color, for selections, links and the text cursor. With KDE's color scheme, links keep the scheme's color. | On |
