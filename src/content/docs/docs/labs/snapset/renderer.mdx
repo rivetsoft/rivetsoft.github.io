@@ -13,9 +13,10 @@ Snapset isn't finished, and its API will change without notice.
 card and draws it on the CPU, in plain Rust. Use it on its own to make pictures of your UI, or to draw
 egui where there is no GPU, such as a Wayland panel that draws into shared memory.
 
-To use it in your program and not only in tests, add Snapset without `--dev`:
+To use it in your program and not only in tests, add Snapset without `--dev`, and egui 0.37 beside it:
 
 ```sh
+cargo add egui@0.37
 cargo add --git https://github.com/rivetsoft/snapset snapset
 ```
 
@@ -69,7 +70,8 @@ frame was made of, and comparing two frames gives the rectangle that may have ch
 ```rust
 use snapset::soft::{Marks, Order, draw_in};
 
-// `before` starts as Marks::default(), so the first frame is drawn whole.
+// `before` starts as Marks::default(), so the first time `area` covers everything egui painted.
+// Fill the whole buffer with the background before that first frame.
 let marks = Marks::of(&shapes, scale);
 if let Some(area) = marks.changed(&before) {
     // Put the background back inside `area` first, then:

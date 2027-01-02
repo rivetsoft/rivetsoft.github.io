@@ -76,21 +76,22 @@ failing the test, and `dir` changes the folder.
 egui's own fonts are the default. They're the same files on every computer, so there's nothing to
 set up.
 
-To draw with a font of yours, add its file:
+To draw with your own font, start with no fonts and add its file:
 
 ```rust
 use egui::FontFamily;
 use snapset::{Fonts, Scene};
 
-let fonts = Fonts::egui().add("tests/fonts/MyFont.ttf", &[FontFamily::Proportional]).unwrap();
+let fonts = Fonts::empty().add("tests/fonts/MyFont.ttf", &[FontFamily::Proportional, FontFamily::Monospace]).unwrap();
 let form = |ui: &mut egui::Ui| {
     ui.label("Hello");
 };
 let mut scene = Scene::new([260.0, 130.0], form).fonts(fonts);
 ```
 
-Fonts are tried in the order you add them. In this example egui's fonts come first, and yours fills in
-what they lack. To put yours first, start from `Fonts::empty()`.
+Fonts are tried in the order you add them, and a later one only draws what the earlier ones lack.
+`Fonts::egui()` already holds egui's fonts, so a font added to it won't change ordinary text. Use it
+to add something egui doesn't have, such as a color emoji font.
 
 Each reference remembers which font files drew it. When a picture differs and the fonts did too, the
 message says so, and you know to look at the fonts before the layout. Keep the font files in your
@@ -104,7 +105,7 @@ For color emoji, turn on the `color-emoji` feature and add an emoji font.
 | --- | --- |
 | `SNAPSET_UPDATE=1` | Makes pictures that differ the new references. |
 | `SNAPSET_OUT=DIR` | Writes the `.new.png` and `.diff.png` files in that folder, not next to the references. |
-| `SNAPSET_KEEP=1` | Keeps each [`Home`](/docs/labs/snapset/tests/#give-the-app-a-home-folder) folder after the test, and prints where it is. |
+| `SNAPSET_KEEP=1` | Keeps each [`Home`](/docs/labs/snapset/tests/#give-the-app-a-home-folder) folder after the test, and prints where it is. Add `-- --nocapture` to see that for a test that passes. |
 | `CI` | Makes a missing reference fail. GitHub Actions sets it for you. |
 
 ## Run it in GitHub Actions
