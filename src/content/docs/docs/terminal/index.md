@@ -86,9 +86,9 @@ With a [Burrow Bubble](/docs/burrow-bubble/) server paired and settings sync on,
 
 ## AI tools
 
-AI assistants can use Rivet Terminal to list the terminals you have open, read what one shows, and run a command in a new tab where you can watch it. Listing and reading need Rivet Terminal open. With Ask first on, which is the default, your AI app asks you before it reads a terminal, which can show passwords and keys. Running a command always asks. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+AI assistants can use Rivet Terminal to list the terminals you have open, read what one shows, and run a command in a new tab where you can watch it. The command is `rivet-terminal mcp`, a tool server that speaks MCP over standard input and output. Listing and reading need Rivet Terminal open. With Ask first on, which is the default, your AI app asks you before it reads a terminal, which can show passwords and keys. Running a command always asks.
 
-`rivet-terminal mcp` is the command, and `rivet-terminal mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+`rivet-terminal mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
 
 ## Installing
 

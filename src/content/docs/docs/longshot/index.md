@@ -88,9 +88,9 @@ xdg-mime default rivet-longshot.desktop image/png image/jpeg image/webp image/gi
 
 ## AI tools
 
-AI assistants can use Rivet Long Shot to list a folder's pictures, read a picture's size and camera details, turn or flip a picture and save it, and open one for you. With Ask first on, which is the default, your AI app asks you before a picture is saved or opened. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+AI assistants can use Rivet Long Shot to list a folder's pictures, read a picture's size and camera details, turn or flip a picture and save it, and open one for you. The command is `rivet-longshot mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a picture is saved or opened.
 
-`rivet-longshot mcp` is the command, and `rivet-longshot mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+`rivet-longshot mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
 
 ## Get it
 

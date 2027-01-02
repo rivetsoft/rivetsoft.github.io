@@ -167,7 +167,7 @@ The button at the far right of the toolbar, F11, or View, Peek opens a panel abo
 | `notes_write_note` | Writes a note whole, new or replacing one |
 | `notes_tick_todo` | Ticks or unticks a todo |
 
-With Ask first on, which is the default, your AI app asks you before a change. Writing a note, which can replace one, always asks. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+With Ask first on, which is the default, your AI app asks you before a change or a private read. Writing a note, which can replace one, always asks. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need.
 
 `rivet-notes mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
 

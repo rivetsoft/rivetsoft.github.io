@@ -45,9 +45,9 @@ bind.Mod+P=spawn rivet-color pick
 
 ## AI tools
 
-AI assistants can use Rivet Color to convert a color, check contrast, list shades and matching colors, read your history and palettes, save a color in a palette, and start the color picker for you. With Ask first on, which is the default, your AI app asks you before a color is saved or the picker starts. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+AI assistants can use Rivet Color to convert a color, check contrast, list shades and matching colors, read your history and palettes, save a color in a palette, and start the color picker for you. The command is `rivet-color mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a color is saved or the picker starts.
 
-`rivet-color mcp` is the command, and `rivet-color mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+`rivet-color mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
 
 ## Get it
 

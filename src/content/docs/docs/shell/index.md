@@ -169,9 +169,9 @@ Settings, Appearance, Style picks Modern, Retro, Glass or Aged Beige for the she
 
 ## AI tools
 
-AI assistants can use Rivet Shell to see the volume, brightness, network, battery and what's playing, and read your notifications. They can change the volume, brightness and wallpaper, control what's playing, turn Do Not Disturb, night light and keep awake on or off, and lock the screen. With Ask first on, which is the default, your AI app asks you before a change, and before it reads notifications, which can show sign-in codes. Settings, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+AI assistants can use Rivet Shell to see the volume, brightness, network, battery and what's playing, and read your notifications. They can change the volume, brightness and wallpaper, control what's playing, turn Do Not Disturb, Night Light and Keep Awake on or off, and lock the screen. The command is `rivet-shell mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a change, and before it reads notifications, which can show sign-in codes.
 
-`rivet-shell mcp` is the command, and `rivet-shell mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+`rivet-shell mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Settings has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
 
 ## What it needs
 

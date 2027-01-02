@@ -73,9 +73,9 @@ EPUB books (planned next), filling in forms, adding notes or highlights to a PDF
 
 ## AI tools
 
-AI assistants can use Rivet Reader to read a PDF's pages as text, search it, read its outline, list the documents you opened lately, and open one for you. With Ask first on, which is the default, your AI app asks you before a document opens. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+AI assistants can use Rivet Reader to read a PDF's pages as text, search it, read its outline, list the documents you opened lately, and open one for you. The command is `rivet-reader mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a document opens.
 
-`rivet-reader mcp` is the command, and `rivet-reader mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+`rivet-reader mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
 
 ## Get it
 
