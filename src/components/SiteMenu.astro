@@ -189,9 +189,6 @@ const bsd = managerFreeBSD
         </p>
       </div>
     </div>
-    <div class="menu-item">
-      <a class="menu-top" href={url("plugins/")} aria-current={here("plugins")}>Marketplace</a>
-    </div>
     <div class="menu-item" data-menu>
       <a class="menu-top" href={url("desktop/")} aria-current={inDesktop ? "true" : undefined} data-menu-link>Desktop</a>
       <button type="button" class="menu-top menu-arrow" aria-expanded="false" aria-controls="menu-desktop" data-menu-button hidden aria-current={inDesktop ? "true" : undefined}>
@@ -312,6 +309,9 @@ const bsd = managerFreeBSD
           <a href={url("burrow-bubble/")}>View Burrow Bubble</a>
         </p>
       </div>
+    </div>
+    <div class="menu-item">
+      <a class="menu-top" href={url("plugins/")} aria-current={here("plugins")}>Marketplace</a>
     </div>
     <div class="menu-item" data-menu>
       <a class="menu-top" href={url("resources/")} aria-current={inResources ? "true" : undefined} data-menu-link>Resources</a>
