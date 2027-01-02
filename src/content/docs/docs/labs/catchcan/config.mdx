@@ -1,0 +1,260 @@
+---
+title: Catchcan's config
+description: Every key of Catchcan's config, with what it does and what you get when you leave it out.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Catchcan isn't finished, and its config will change without notice.
+</Aside>
+
+The config is the `[package.metadata.catchcan]` table in your app's Cargo.toml:
+
+```toml
+[package.metadata.catchcan]
+name = "Hello Catch"
+targets = ["archive", "rpm", "deb"]
+
+[package.metadata.catchcan.linux]
+glibc = "2.31"
+```
+
+You can also keep it in a `catchcan.toml` beside Cargo.toml, with the same keys and no
+`[package.metadata.catchcan]` in front. If that file is there, the table in Cargo.toml isn't read.
+
+On this page, `linux.glibc` means the key `glibc` in the `linux` table. A key that Catchcan doesn't know stops it with
+an error. Paths start at the folder of your app's Cargo.toml.
+
+## What comes from Cargo
+
+Catchcan takes the version, license, homepage, authors and programs from Cargo.toml, so you don't repeat them. It won't run
+without a license.
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `summary` | What the app is, in one line | Cargo's `description` |
+| `description` | A paragraph for package managers | The summary |
+| `repository` | Where the releases are | Cargo's `repository` |
+| `maintainer` | Who the packages name, as `Name <address>` | The first of Cargo's `authors` |
+| `rust-min` | The oldest Rust the RPM and Debian recipes ask for | Cargo's `rust-version`, or 1.85 |
+| `bins` | The programs to ship. The launcher entry and the AppImage start the first one. | All of them |
+
+## The app
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `name` | The name people see | The package's name |
+| `id` | A name like `org.example.HelloCatch`, for macOS | `io.github.PACKAGE` |
+| `kind` | `"cli"` for the command line, or `"gui"` for an app with a window. A `gui` needs `desktop` and `icon`. | `"cli"` |
+| `desktop` | The launcher entry, a `.desktop` file | None |
+| `icon` | The icon as an SVG, for Linux and FreeBSD | None |
+| `icon-name` | The name the icon is installed under | The `Icon=` of your launcher entry, or the program's name |
+| `icon-png` | The icon as a [square PNG](/docs/labs/catchcan/downloads/#macos), for macOS | None |
+| `categories` | Nothing yet. Put categories in your `.desktop` file. | Nothing changes |
+| `docs` | Documents to ship | The README |
+| `licenses` | License files to ship | Each `LICENSE` file beside Cargo.toml, or at the top of the workspace |
+| `changelog` | Where the release notes come from | `CHANGELOG.md` beside Cargo.toml, or at the top of the workspace |
+
+## What to ship
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `targets` | What to make: `"archive"`, `"appimage"`, `"rpm"`, `"deb"`, `"arch"`, `"freebsd"`, `"macos"` and `"windows"` | Nothing is made |
+| `arch` | The processors for Linux | `["x86_64", "aarch64"]` |
+| `profile` | The Cargo profile for the downloads | `release` |
+
+[Downloads](/docs/labs/catchcan/downloads/) and [Linux packages](/docs/labs/catchcan/packages/) say what each target makes.
+
+## Publishing
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `tag` | What your tags look like, with `{version}` in it | `v{version}`, or `PACKAGE-v{version}` if the workspace has more than one app |
+| `publish` | `"draft"` leaves the release for you to publish. `"auto"` publishes it when its files are ready. | `"draft"` |
+| `prerelease` | Marks every release as a pre-release | Only versions such as `1.0.0-alpha.1` are |
+| `not-latest` | Keeps this app from being the repository's latest release | `false` |
+| `copr.project` | Your [COPR](/docs/labs/catchcan/packages/#copr) project, `owner/project` | Nothing is sent |
+| `obs.project` | Your [OBS](/docs/labs/catchcan/packages/#the-opensuse-build-service) project, `home:you:project` | Nothing is sent |
+| `obs.package` | The package's name on OBS | The Cargo package's name |
+| `obs.api` | The address of another build service | `https://api.opensuse.org` |
+
+## The downloads
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `archive.after-install` | A command that `install.sh` runs last, when it installs for one person | None |
+| `archive.install-script` | Your own `install.sh`, in place of Catchcan's | Catchcan's |
+| `archive.files` | What your own `install.sh` needs beside it | None |
+| `archive.files.src` | The file or folder. `target:NAME` is a file the build made. | Required |
+| `archive.files.dest` | Its name in the archive | Its own name |
+| `appimage.libs` | Libraries to carry in the AppImage, by file name | None |
+| `appimage.desktop` | A launcher entry for the AppImage, if the app has none | One is made from the name and summary |
+
+### Building for Linux
+
+These are for the Linux archive and AppImage. The distributions' recipes don't use them.
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `linux.glibc` | Links for this [older glibc](/docs/labs/catchcan/downloads/#older-linux-systems) | The build system's own |
+| `linux.glibc-max` | The newest glibc a program may need before the build stops | `linux.glibc`, or no check |
+| `linux.link-libs` | With `linux.glibc`, system libraries your program links to | None |
+| `linux.arch` | The processors the downloads are for | `arch` |
+| `linux.runner` | The GitHub runner for x86_64 | `ubuntu-22.04` |
+| `linux.packages` | More Ubuntu packages the build needs | None |
+| `linux.before` | A shell command to run before the build, from the top of the workspace | None |
+| `linux.env` | Variables for the build | None |
+
+In `before` and `env`, `{work}` is a folder that's kept between builds on the same computer.
+
+## Dependencies
+
+[Name what your app needs](/docs/labs/catchcan/packages/#name-what-your-app-needs) has examples.
+
+| Key | What it does | Takes |
+| --- | --- | --- |
+| `deps` | What the app needs to run | Words |
+| `deps-extra` | The same | Package names |
+| `build-deps` | What only the build needs | Package names |
+| `recommends` | Installed along with it unless the person says no | Words |
+| `recommends-extra` | The same | Package names |
+| `suggests` | Good to have, never installed on their own | Words |
+| `suggests-extra` | The same | Package names |
+| `conflicts` | Packages it can't be installed alongside | Package names |
+| `provides` | Other packages it can stand in for | Package names |
+| `replaces` | Packages it replaces when people update | Package names |
+
+**Words** are Catchcan's own names for common dependencies, given as a list. `cargo catchcan deps` shows them all. After a word in `recommends` or `suggests`, you can say why: `"grim: takes screenshots"`. Arch
+shows that to people.
+
+**Package names** are a list for each family: `fedora`, `suse`, `debian` and `arch`.
+
+## More files
+
+### `files`
+
+Each [file](/docs/labs/catchcan/packages/#add-files) needs `dest`, and one of `src`, `text` and `make`.
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `files.src` | A file, or a folder to copy whole | One of the three is required |
+| `files.text` | The file's contents, written here in the config | One of the three is required |
+| `files.make` | A shell command whose output is the file | One of the three is required |
+| `files.dest` | Where it goes under the prefix, such as `share/hello-catch/themes` | Required |
+| `files.home-dest` | Another place for it when `install.sh` installs for one person | The same place |
+| `files.executable` | Lets the file be run | As it is in your source |
+| `files.only` | The families that get it: `"fedora"`, `"suse"`, `"debian"`, `"arch"` or `"freebsd"` | All of them, and the archives |
+| `files.except` | The families that go without it | None |
+| `files.package` | The [package](#packages) it goes in | The main one |
+
+`src` can also be `target:NAME` for a file the build made, or `fetched:NAME/path` for a file from `fetch`. In `dest`, start with
+`{libdir}/` for the system's library folder, whose place differs between distributions.
+
+### `links`
+
+Symbolic links to make.
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `links.dest` | Where the link goes, under the prefix | Required |
+| `links.to` | What it points at | Required |
+| `links.only` | The families that get it | All of them, and the archives |
+| `links.package` | The package it goes in | The main one |
+
+### `run`
+
+Commands to run while the package is put together, for files your program writes itself:
+
+```toml
+[[package.metadata.catchcan.run]]
+command = "{target}/hello-catch themes --to {prefix}/share/icons"
+owns = ["share/icons/Hello-*"]
+```
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `run.command` | The command | Required |
+| `run.owns` | The files the command makes, under the prefix | Required |
+| `run.only` | The families it runs for | All of them, and the archives |
+| `run.package` | The package its files go in | The main one |
+
+Commands in `run` and `files.make` run from the top of the source. `{target}` is the folder with your programs and `{dir}` is your app's
+folder. In `run`, `{prefix}` is where the package is being put together.
+
+### `build-also`
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `build-also` | Other packages of the workspace to build too, so `files` can install what they make | None |
+
+### `fetch`
+
+Files from the web, shipped with the source.
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `fetch.name` | The folder it's unpacked into | Required |
+| `fetch.url` | Where it is, as a `.tar.gz` | Required |
+| `fetch.sha256` | Its SHA-256. The download stops if it doesn't match. | Required |
+| `fetch.arch` | The processor it's for | Every one |
+
+## Packages
+
+### `packages`
+
+[More packages](/docs/labs/catchcan/packages/#make-several-packages-from-one-build) from the same build. Put files, links, commands and scripts in one by giving them its name as `package`.
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `packages.name` | The package's name | Required |
+| `packages.summary` | What it is, in one line | Required |
+| `packages.summary-for` | Another summary for one family | The summary |
+| `packages.description` | A paragraph | The summary |
+| `packages.noarch` | It holds no compiled code, so one package fits every processor | `false` |
+| `packages.version` | A version of its own, for RPM and Debian | The app's |
+| `packages.needs-main` | It needs the main package | `false` |
+| `packages.deps` | What it needs, in words | Nothing |
+| `packages.deps-extra` | What it needs, as package names | Nothing |
+| `packages.docs` | Documents to ship in it | None |
+| `packages.only` | The families that have it | All of them, and the archives |
+
+### `scripts`
+
+[Shell lines](/docs/labs/catchcan/packages/#run-a-command-at-install) that run as root when a package is installed or removed.
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `scripts.when` | `"after-install"`, `"after-first-install"`, `"before-upgrade"` or `"before-remove"` | Required |
+| `scripts.run` | What to run | Required |
+| `scripts.only` | The families it runs in | All of them |
+| `scripts.package` | The package it belongs to | The main one |
+
+### One distribution's settings
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `deb.rust` | The [Rust packages](/docs/labs/catchcan/packages/#make-the-recipes) Debian and Ubuntu build with | `cargo` and `rustc`, at `rust-min` or later |
+| `deb.section` | The Debian section the package is listed in | `x11` for a `gui`, `utils` for a `cli` |
+| `arch-package.mode` | `"source"` builds the app. `"binary"` packages the finished Linux archive. | `"source"` |
+
+## Old names
+
+If your app was called something else, `old-names` lets copies under the old name find their updates:
+
+```toml
+[[package.metadata.catchcan.old-names]]
+name = "old-catch"
+tag = "old-catch-v{version}"
+program = "old-catch"
+package = "old-catch"
+```
+
+| Key | What it does | If you leave it out |
+| --- | --- | --- |
+| `old-names.name` | The name its downloads had | Required |
+| `old-names.title` | What people called it | `old-names.name` |
+| `old-names.tag` | The old tag. Each release then goes out under this tag too, with the same archives under the old name. | No second release |
+| `old-names.program` | The old command. When `install.sh` finds it, it becomes a link to the new one. | It's left alone |
+| `old-names.says` | How the old command's `--version` starts, so another program with that name is left alone | `old-names.program` |
+| `old-names.package` | The old package. The new one takes its place when people update, and keeps the old command as a link. | It isn't replaced |

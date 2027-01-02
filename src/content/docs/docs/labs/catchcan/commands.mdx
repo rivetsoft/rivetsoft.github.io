@@ -1,0 +1,150 @@
+---
+title: Catchcan's commands
+description: Every cargo catchcan command and its options, for your own computer and for the GitHub workflow.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Catchcan isn't finished, and its commands will change without notice.
+</Aside>
+
+`cargo catchcan help` lists the commands, and `cargo catchcan build --help` shows the lines about one of them.
+
+Most of these are for your own computer. The [GitHub workflow](/docs/labs/catchcan/workflow/) runs the ones under
+[For the workflow](#for-the-workflow) for you.
+
+## Shared options
+
+| Option | What it does |
+| --- | --- |
+| `--manifest-path FILE` | The Cargo.toml to read, if it isn't in this folder or one above it |
+| `-p PACKAGE`, `--package PACKAGE` | The app to work on. Without it, most commands work on every app in the workspace. `init` and `notes` need it when there's more than one. |
+
+`build`, `sources`, `release`, `sign` and `obs` take `-p` more than once. `init` and `check` know only the short
+form. `plan`, `changed`, `workflow`, `deps`, `keygen` and `verify` don't take it.
+
+## Set up
+
+### `init`
+
+Adds a config to your Cargo.toml and lists what's still missing. It also adds `/dist` to your `.gitignore`, if you have one.
+
+| Option | What it does |
+| --- | --- |
+| `--gui` | For an app with a window. It writes a launcher entry and a placeholder icon too, if they aren't there. |
+
+### `check`
+
+Reads the config and says what each tag ships, or what's still missing.
+
+### `workflow`
+
+Writes the GitHub workflow for every app in the workspace.
+
+| Option | What it does |
+| --- | --- |
+| `--out FILE` | Where to write it. Without this, it's printed. |
+| `--rev COMMIT` | Has the workflow install Catchcan at this commit. Without this, it's the commit your copy was built from. |
+| `--version VERSION` | Installs this version from crates.io. Catchcan isn't there yet. |
+| `--path DIR` | Installs Catchcan from a folder of your repository |
+
+### `deps`
+
+Lists the [dependency words](/docs/labs/catchcan/packages/#name-what-your-app-needs) and what each one means.
+
+## Make the files
+
+### `build`
+
+Makes the [downloads](/docs/labs/catchcan/downloads/) for this computer.
+
+| Option | What it does | Default |
+| --- | --- | --- |
+| `--out DIR` | Where to put them | `dist` |
+| `--target TRIPLE` | Builds for this Rust target. Repeat it for more. | This computer's |
+| `--os OS` | Stops unless this computer runs this system | |
+| `--runner RUNNER` | Builds only the apps that use this GitHub runner | All |
+| `--profile PROFILE` | The Cargo profile, for apps whose config doesn't name one | `release` |
+
+### `sources`
+
+Makes the [recipes and the source](/docs/labs/catchcan/packages/#make-the-recipes) they build from.
+
+| Option | What it does | Default |
+| --- | --- | --- |
+| `--out DIR` | Where to put them | `dist` |
+| `--ref TAG` | The tag or commit the source comes from | This version's tag, or your last commit if there's no tag yet |
+
+### `notes`
+
+Prints the release notes for the current version.
+
+## Sign and check
+
+### `keygen`
+
+Makes a [signing key](/docs/labs/catchcan/signing/) and prints both parts: the secret key, then the public key.
+
+### `sign`
+
+Signs the sums with the key in `CATCHCAN_SIGNING_KEY`. Without a key it does nothing.
+
+| Option | What it does | Default |
+| --- | --- | --- |
+| `--dist DIR` | The folder with the sums | `dist` |
+| `--upload` | Adds the signatures to the GitHub release | |
+
+### `verify`
+
+Checks a signature:
+
+```sh
+cargo catchcan verify FILE SIGNATURE PUBLIC_KEY
+```
+
+## For the workflow
+
+In a job, the plan in `CATCHCAN_PLAN` picks the apps. If you pass `-p`, that's used instead. `build`, `sources`, `release`, `sign` and `obs` also take a plan
+with `--plan JSON`.
+
+### `plan`
+
+Says which apps a run ships and which jobs that takes, as JSON. It needs one of `--at`, `--tags` and `--rehearse`.
+
+| Option | What it does |
+| --- | --- |
+| `--at COMMIT` | Ships every tag on this commit |
+| `--tags 'TAG TAG'` | Ships these tags. They have to be on the commit you have checked out. |
+| `--rehearse` | Builds every app and releases nothing |
+| `--skip-existing` | Leaves out tags that already have a release, even a draft |
+| `--published` | Plans only the COPR and OBS jobs, for releases that are already published |
+| `--github-output` | Hands the plan to the next GitHub jobs |
+
+### `changed`
+
+Lists the packages of the workspace that changed.
+
+| Option | What it does |
+| --- | --- |
+| `--since REF` | The tag or commit to compare with. It's required. |
+
+### `release`
+
+Makes the sums, the notes and each app's draft release, with the `gh` command. If an app is missing a file, its release isn't made, but the
+others still are. A release that's already public is left alone.
+
+| Option | What it does | Default |
+| --- | --- | --- |
+| `--dist DIR` | The folder with the files | `dist` |
+| `--sums DIR` | Also puts each release's sums here, in a folder named for its tag | |
+| `--github-output` | Tells the next GitHub jobs which tags got a release and which didn't | |
+
+### `obs`
+
+Sends the recipes to [OBS](/docs/labs/catchcan/packages/#the-opensuse-build-service), with the account in `OBS_USER` and `OBS_PASSWORD`.
+
+| Option | What it does | Default |
+| --- | --- | --- |
+| `--dist DIR` | The folder with the files | `dist` |
+| `--tags 'TAG TAG'` | Sends only the apps with these tags | Every app that has `obs` |
