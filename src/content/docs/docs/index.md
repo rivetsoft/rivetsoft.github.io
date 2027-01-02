@@ -26,7 +26,7 @@ For the full experience, [install Rivetsoft](/docs/desktop/install/) from your d
 - **Rivet Greeter** is the login screen for greetd, in the wallpaper and colors you chose last.
 - **Rivet Lockbox** is the keyring, which keeps the passwords apps save.
 - **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader**, **Long Shot** and **Cinema** are apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal. **Rivet Icons** and **Rivet Cursors** bring Rivetsoft's icons and pointers to other desktops.
-- **Rivet Manager** installs and updates apps, and **rivetctl** does the same in the terminal.
+- **Rivet Manager** installs and updates apps, and **Rivet Manager TUI** does the same in the terminal.
 - **[Rivet Mixtape](/docs/mixtape/)** is the whole desktop on one disc, based on CachyOS: try it live, then install it.
 
 Rivetsoft's apps have [pages of their own](/apps/), along with the ones still coming.

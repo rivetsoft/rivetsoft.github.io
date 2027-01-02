@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Copies Rivet's public words from rivetsoft/apps into src/data/copy.json: each app's headline, the
 // line under it and its short summary, the home page's, and the rules the words check holds them to.
-// They're written there by `rivet copy sync` from each app's Cargo.toml (docs/copy.md in that repo),
+// They're written there by `rivet-build copy sync` from each app's Cargo.toml (docs/copy.md in that repo),
 // so a headline is changed there, never here.
 //
 //   npm run copy:sync                          GitHub, at main

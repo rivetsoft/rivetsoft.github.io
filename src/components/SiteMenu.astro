@@ -32,7 +32,7 @@ const softcore = appBySlug("softcore");
 const greeter = appBySlug("greeter");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
 // An app with a page of its own elsewhere (Riveting's, with Burrow Bubble) leaves Apps unmarked there.
-const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "apps";
+const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "tui" || current === "apps";
 const inDesktop = ["shell", "softcore", "greeter", "desktop"].includes(current);
 const inCloud = current === "cloud" || current === "riveting";
 const bb = wordsFor("burrow-bubble");
@@ -149,6 +149,7 @@ const bsd = managerFreeBSD
           <div class="mega-welcome-go">
             <a class="mega-btn" href={url("docs/apps/install/#get-started")}>Install</a>
             <a class="mega-more" href={url("manager/")} aria-current={here("manager")}>About Rivet Manager</a>
+            <a class="mega-more" href={url("tui/")} aria-current={here("tui")}>In the terminal: Rivet Manager TUI</a>
           </div>
         </section>
         {

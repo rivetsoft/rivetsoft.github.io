@@ -54,7 +54,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "rivetctl" | "calendar" | "snip";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "tui" | "calendar" | "snip";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -127,7 +127,7 @@ export function featureRequestFor(app: { name: string }): string {
 
 /**
  * Each app's public words, from rivetsoft/apps: its headline, the line under it and its short
- * summary, written there by `rivet copy sync` and vendored here by `npm run copy:sync`. Change them
+ * summary, written there by `rivet-build copy sync` and vendored here by `npm run copy:sync`. Change them
  * in the app's Cargo.toml, never here (docs/copy.md in rivetsoft/apps).
  */
 export type Words = { name?: string; headline: string; line?: string; short?: string; promo?: string; note?: string; pending?: boolean };
@@ -231,6 +231,36 @@ utilities/rivet-dev install shell`,
     source: `cargo build --release -p rivet-manager
 ./target/release/rivet-manager
 utilities/rivet-dev install manager`,
+  },
+  {
+    slug: "tui",
+    spotlight: "welcome",
+    template: "tui",
+    name: "Rivet Manager TUI",
+    tagPrefixes: ["rivet-tui-v", "rivetctl-v"],
+    renamedFrom: { name: "rivetctl", tagPrefix: "rivetctl-v", program: "rivetctl" },
+    program: "rivet-tui",
+    archPackage: "rivetctl",
+    nav: false,
+    applicationCategory: "UtilitiesApplication",
+    icon: "rivet-tui.svg",
+    readme: "apps/rivet-tui/README.md",
+    homePoints: [
+      { icon: "pager", text: "A full-screen list of every app, or one command at a time" },
+      { icon: "bolt", text: "The same installs as Rivet Manager, so they never disagree" },
+      { icon: "tamagotchi", text: "Build an app from any branch, tag or commit" },
+    ],
+    homeShots: [
+      { file: "screenshots/rivet-tui-wide.png", alt: "Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with two updates" },
+      { file: "screenshots/rivet-tui-progress-wide.png", alt: "Rivet Manager TUI updating Rivet Notes and Rivet Terminal, with the download's progress" },
+      { file: "screenshots/rivet-tui-build-wide.png", alt: "Rivet Manager TUI building Rivet Notes from source, 107 of 336 crates" },
+    ],
+    cardShot: "rivet-tui-wide.png",
+    cardAlt: "Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with two updates",
+    cardCaption: "Rivet Manager TUI in Rivet Terminal, with two updates.",
+    source: `cargo build --release -p rivet-tui
+./target/release/rivet-tui
+./target/release/rivet-tui mcp`,
   },
   {
     slug: "files",
@@ -685,35 +715,6 @@ utilities/rivet-dev install cinema`,
       { file: "screenshots/rivet-greeter-error-wide.png", alt: "Rivet Greeter after a wrong password, with the field outlined in red" },
     ],
   },
-  {
-    slug: "rivetctl",
-    spotlight: "welcome",
-    template: "rivetctl",
-    name: "rivetctl",
-    tagPrefixes: ["rivetctl-v"],
-    program: "rivetctl",
-    archPackage: "rivetctl",
-    nav: false,
-    applicationCategory: "UtilitiesApplication",
-    icon: "rivetctl.svg",
-    readme: "apps/rivetctl/README.md",
-    homePoints: [
-      { icon: "pager", text: "A full-screen list of every app, or one command at a time" },
-      { icon: "bolt", text: "The same installs as Rivet Manager, so they never disagree" },
-      { icon: "tamagotchi", text: "Build an app from any branch, tag or commit" },
-    ],
-    homeShots: [
-      { file: "screenshots/rivetctl-wide.png", alt: "rivetctl's list of Rivetsoft's apps in Rivet Terminal, with two updates" },
-      { file: "screenshots/rivetctl-progress-wide.png", alt: "rivetctl updating Rivet Notes and Rivet Terminal, with the download's progress" },
-      { file: "screenshots/rivetctl-build-wide.png", alt: "rivetctl building Rivet Notes from source, 107 of 336 crates" },
-    ],
-    cardShot: "rivetctl-wide.png",
-    cardAlt: "rivetctl's list of Rivetsoft's apps in Rivet Terminal, with two updates",
-    cardCaption: "rivetctl in Rivet Terminal, with two updates.",
-    source: `cargo build --release -p rivetctl
-./target/release/rivetctl
-./target/release/rivetctl mcp`,
-  },
   // Coming soon, with docs but no page yet.
   {
     slug: "mail",
@@ -808,7 +809,7 @@ export function programFor(app: { slug: string; program?: string; renamedFrom?: 
 
 /** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
  *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
-const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "cursors", "snip", "vice", "shell", "reader", "longshot", "cinema", "rivetctl"];
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "tui", "calendar", "color", "fetch", "cursors", "snip", "vice", "shell", "reader", "longshot", "cinema"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
 
 /** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */

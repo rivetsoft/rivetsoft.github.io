@@ -4,6 +4,7 @@ import { allApps } from "../data/apps.ts";
 export const names: string[] = [
   ...new Set([
     ...allApps.map((app) => app.name),
+    "Rivet Build",
     "Rivet Mixtape",
     "Burrow Bubble",
     "Rivetsoft",

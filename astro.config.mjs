@@ -9,8 +9,8 @@ import { locales } from "./src/i18n/config.ts";
 import { allApps } from "./src/data/apps.ts";
 
 // The docs sidebar's Apps section: every app with a docs page, by name, held ones too. The desktop's
-// parts have the Rivetsoft desktop section, and Rivet Manager and rivetctl are with the pieces elsewhere.
-const notInApps = new Set(["shell", "softcore", "greeter", "manager", "rivetctl", "lockbox"]);
+// parts have the Rivetsoft desktop section, and Rivet Manager and its terminal version are with the pieces elsewhere.
+const notInApps = new Set(["shell", "softcore", "greeter", "manager", "tui", "lockbox"]);
 const appDocs = allApps
   .filter((app) => !notInApps.has(app.slug))
   .filter((app) => existsSync(new URL(`./src/content/docs/docs/${app.slug}/`, import.meta.url)))
@@ -25,7 +25,7 @@ const developerDocs = [
   { label: "Components", link: "/docs/developers/components/", page: "components" },
   { label: "Icons", link: "/docs/developers/icons/", page: "icons" },
   { label: "The crates", link: "/docs/developers/crates/", page: "crates" },
-  { label: "The rivet command", link: "/docs/developers/rivet-command/", page: "rivet-command" },
+  { label: "Rivet Build", link: "/docs/developers/rivet-command/", page: "rivet-command" },
   { label: "Releasing your app", link: "/docs/developers/releasing/", page: "releasing" },
 ]
   .filter((item) => existsSync(new URL(`./src/content/docs/docs/developers/${item.page}.mdx`, import.meta.url)))
@@ -74,6 +74,13 @@ export default defineConfig({
     // Rivet Mixtape was the Rivet live ISO, at /docs/getting-started/live/, until December 2026,
     // then one page at /docs/getting-started/mixtape/ until it had a section of its own.
     "/docs/getting-started/live/": "/docs/mixtape/live/",
+    // Rivet Manager TUI was rivetctl until January 2027. Each language had its pages too.
+    ...Object.fromEntries(
+      ["", ...locales.map(({ path }) => `/${path}`)].flatMap((prefix) => [
+        [`${prefix}/rivetctl/`, `${prefix}/tui/`],
+        [`${prefix}/docs/rivetctl/`, `${prefix}/docs/tui/`],
+      ]),
+    ),
     // Install and Shell or standalone were under Getting started until the docs were split into
     // the desktop and its pieces elsewhere (January 2027). Each language had them too.
     ...Object.fromEntries(
@@ -174,8 +181,8 @@ export default defineConfig({
           label: "Rivetsoft's pieces elsewhere",
           items: [
             { label: "Rivet Manager", link: "/docs/manager/" },
+            { label: "Rivet Manager TUI", link: "/docs/tui/" },
             { label: "Install apps", link: "/docs/apps/install/" },
-            { label: "rivetctl", link: "/docs/rivetctl/" },
             { label: "On other desktops", link: "/docs/elsewhere/" },
             { label: "Rivet Shell on other compositors", link: "/docs/elsewhere/compositors/" },
             { label: "Connect accounts", link: "/docs/accounts/" },

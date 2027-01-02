@@ -5,7 +5,7 @@ description: How to get your plugin listed in the Marketplace and in Get Plugins
 
 Plugins are listed by pull request on [rivetsoft/plugins](https://github.com/rivetsoft/plugins).
 Once yours is merged, it shows in the [Marketplace](/plugins/), in the apps' and Rivet Shell's
-Get Plugins, and in `rivetctl`.
+Get Plugins, and in `rivet-tui`.
 
 ## What a listing needs
 

@@ -43,6 +43,13 @@ test("the Arch repository's packages are the seventeen released apps, with no co
   assert.ok(archApps.every((app) => !app.comingSoon));
 });
 
+test("Rivet Manager TUI is listed directly after Rivet Manager", () => {
+  for (const list of [apps, releaseApps, installApps, archApps]) {
+    const slugs = list.map((app) => app.slug);
+    assert.equal(slugs[slugs.indexOf("manager") + 1], "tui");
+  }
+});
+
 test("coming soon apps are listed, but get no page, menu link, download or install line", () => {
   const soon = apps.filter((app) => app.comingSoon).map((app) => app.slug);
   assert.deepEqual(soon, ["riveting", "mail", "contacts", "bookmarks", "recap"]);

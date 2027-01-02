@@ -13,7 +13,7 @@ It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Ma
 
 Rivetsoft's apps each have a card: what's installed, what's out, and Install, Update, Open or Remove. The cards are grouped into Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Each card's badge says Stable or Alpha, from the release.
 
-Rivet Shell and Softcore are pieces of the desktop, so Rivet Manager doesn't offer new installs of them. They come with the [Rivetsoft desktop](/docs/desktop/install/), and [rivetctl](/docs/rivetctl/) installs them on their own. A Softcore or Rivet Shell that Rivet Manager installed before stays under Desktop, where it keeps updating and can be removed.
+Rivet Shell and Softcore are pieces of the desktop, so Rivet Manager doesn't offer new installs of them. They come with the [Rivetsoft desktop](/docs/desktop/install/), and [Rivet Manager TUI](/docs/tui/) installs them on their own. A Softcore or Rivet Shell that Rivet Manager installed before stays under Desktop, where it keeps updating and can be removed.
 
 - **Install** puts the program in `~/.local/bin` and the app in your launcher. It doesn't ask for a password.
 - **Update All** installs every update in turn.
@@ -21,7 +21,7 @@ Rivet Shell and Softcore are pieces of the desktop, so Rivet Manager doesn't off
 - **What's New** (in the card's menu) shows the release notes.
 - **Keep This Version** (in the card's menu) holds an app where it is, and **Allow Updates** lets it move on again.
 
-An app released after your copy of Rivet Manager shows up too, so nothing waits for Rivet Manager to learn its name. What the tray, [rivetctl](/docs/rivetctl/) or a terminal installs, updates or removes shows in the window a moment later.
+An app released after your copy of Rivet Manager shows up too, so nothing waits for Rivet Manager to learn its name. What the tray, [Rivet Manager TUI](/docs/tui/) or a terminal installs, updates or removes shows in the window a moment later.
 
 ### Apps installed another way
 
@@ -44,7 +44,7 @@ An app installed by Flatpak, Rivetsoft's pacman repository, a distribution packa
 - **Alpha:** every release, alpha versions included. They're newer and less tested.
 - **Edge:** a build of each app's newest code, made every night and shown by its commit and day. An app with no edge build gets its newest release. Going back from Edge replaces the edge builds with the channel's releases, even though their numbers are lower.
 
-An app can follow a per-app channel, set with `rivetctl channel APP CHANNEL` (`default` puts it back on Rivet Manager's). Its badge shows that channel.
+An app can follow a per-app channel, set with `rivet-tui channel APP CHANNEL` (`default` puts it back on Rivet Manager's). Its badge shows that channel.
 
 ![Rivet Manager's Settings on the Updates page: the tray, notifications, which versions to install and how often to look](../../../../assets/screenshots/manager-settings-wide.png)
 

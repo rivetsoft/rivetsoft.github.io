@@ -228,8 +228,10 @@ const description = "Releases of Rivetsoft's apps and Softcore, newest first, wi
       var list = function (name) {
         return params.getAll(name).join(",").split(",").filter(Boolean);
       };
-      // Rivet Manager was Rivet Welcome, and older links still ask for welcome.
-      var appsWanted = list("app").map(function (slug) { return slug === "welcome" ? "manager" : slug; });
+      // Rivet Manager was Rivet Welcome and Rivet Manager TUI was rivetctl, and older links still ask
+      // for those. The apps' own pages on GitHub link to rivet-tui.
+      var renamed = { welcome: "manager", rivetctl: "tui", "rivet-tui": "tui" };
+      var appsWanted = list("app").map(function (slug) { return renamed[slug] || slug; });
       var categories = list("category");
       var channel = params.get("channel") || "";
       Array.prototype.forEach.call(form.querySelectorAll('input[name="app"]'), function (input) {
@@ -278,6 +280,9 @@ const description = "Releases of Rivetsoft's apps and Softcore, newest first, wi
     apply();
     if (location.hash.indexOf("#welcome-") === 0) {
       history.replaceState(null, "", location.pathname + location.search + "#manager-" + location.hash.slice(9));
+    }
+    if (location.hash.indexOf("#rivetctl-") === 0) {
+      history.replaceState(null, "", location.pathname + location.search + "#tui-" + location.hash.slice(10));
     }
     var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (target && !target.hidden) target.scrollIntoView();

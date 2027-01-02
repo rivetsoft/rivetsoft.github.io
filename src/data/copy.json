@@ -1,5 +1,5 @@
 {
-  "about": "Rivetsoft's public words, written by rivet copy sync in rivetsoft/apps from each app's [package.metadata.rivet.copy] and rivet.toml's [copy]. Change them there, not here.",
+  "about": "Rivetsoft's public words, written by rivet-build copy sync in rivetsoft/apps from each app's [package.metadata.rivet.copy] and rivet.toml's [copy]. Change them there, not here.",
   "home": {
     "headline": "Use one app, or use them all.",
     "line": "Rivetsoft is a slew of Linux apps and a desktop that look alike, work well together and are each great on their own, all dressed in your wallpaper's colors.",
@@ -124,6 +124,12 @@
       "line": "Draws an icon theme from your installed apps on matching tiles, with folders and file types, in your desktop's colors. Works on any freedesktop desktop.",
       "short": "Your apps on matching icon tiles, in your desktop's colors"
     },
+    "lockbox": {
+      "name": "Rivet Lockbox",
+      "headline": "Keeps your secrets. Unlike your coworkers.",
+      "line": "Keeps the passwords your apps save, encrypted on disk, unlocked when you log in and locked before the computer sleeps.",
+      "short": "A keyring for passwords and keys, encrypted on disk"
+    },
     "longshot": {
       "name": "Rivet Long Shot",
       "headline": "See your ugly mug.",
@@ -140,7 +146,7 @@
     "manager": {
       "name": "Rivet Manager",
       "headline": "Easy app management… with an app!",
-      "line": "Installs and updates Rivet Shell and the apps, checks each download against its published sha256, and tells you from the tray when there's something new. No password needed.",
+      "line": "Installs and updates Rivetsoft's apps, checks each download against its published sha256, and tells you from the tray when there's something new. No password needed.",
       "short": "Install and update Rivetsoft's apps, with a tray icon for what's new",
       "promo": "Easy app management… with an app!"
     },
@@ -184,18 +190,18 @@
       "short": "A terminal with tabs and split panes, in your desktop's colors",
       "promo": "A super terminal"
     },
+    "tui": {
+      "name": "Rivet Manager TUI",
+      "headline": "Easy app management… without the app.",
+      "line": "Install, update, remove and build Rivetsoft's apps in a full-screen list, or one command at a time for scripts. An AI assistant can do the same through rivet-tui mcp, and nothing changes until it confirms.",
+      "short": "Rivet Manager in the terminal: install, update and build Rivetsoft's apps"
+    },
     "vice": {
       "name": "Rivet Vice",
       "headline": "Grab the one file you wanted. Leave the rest zipped.",
       "line": "Open an archive and walk through it folder by folder. Take out all of it or only what you picked, and make new ones: zip, tar and 7z.",
       "short": "Open archives, extract from them and make new ones",
       "promo": "Manage your archives"
-    },
-    "rivetctl": {
-      "name": "rivetctl",
-      "headline": "Easy app management… without the app.",
-      "line": "Install, update, remove and build Rivetsoft's apps in a full-screen list, or one command at a time for scripts. An AI assistant can do the same through rivetctl mcp, and nothing changes until it confirms.",
-      "short": "Install, update and build Rivetsoft's apps from the terminal"
     },
     "riveting": {
       "name": "Riveting",

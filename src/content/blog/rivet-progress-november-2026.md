@@ -84,9 +84,9 @@ These are written, on the main branch, and held back from release until they're 
 Two more are held back too:
 
 - **[Rivet Greeter](https://github.com/rivetsoft/apps/tree/main/apps/rivet-greeter)**, a login screen for greetd that looks like Rivet Shell's lock screen, over each person's own wallpaper and colors. It's the login screen moved out of Rivet Shell into a program of its own.
-- **[rivetctl](https://github.com/rivetsoft/apps/tree/main/apps/rivetctl)**, Rivet Welcome for the terminal: install, update, remove and switch channels from a full-screen list or plain commands.
+- **[rivetctl](https://github.com/rivetsoft/apps/tree/rivetctl-v0.11.0/apps/rivetctl)**, Rivet Welcome for the terminal: install, update, remove and switch channels from a full-screen list or plain commands.
 
-![rivetctl's list of the Rivet apps in Rivet Terminal](../../assets/screenshots/rivetctl-wide.png)
+![rivetctl's list of the Rivet apps in Rivet Terminal](../../assets/screenshots/rivet-tui-wide.png)
 
 ## A new coat of paint for this website
 

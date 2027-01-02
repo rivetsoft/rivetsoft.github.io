@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The words check, the site's half of `rivet check-copy` in rivetsoft/apps (docs/copy.md there).
+// The words check, the site's half of `rivet-build check-copy` in rivetsoft/apps (docs/copy.md there).
 // Every app's card line and summary, each app page's hero, the home page's description and
 // call to action, and the brand book's one-line description come from src/data/copy.json; this
 // fails when a page says them in its own words instead, and holds every lead to the same rules as
@@ -124,7 +124,7 @@ if (existsSync(dist)) {
 for (const n of notes) console.log(`  ${n} (pending, not failing)`);
 for (const f of findings) console.log(`  ${f}`);
 if (findings.length) {
-  console.error(`copy check: ${findings.length} findings. The words come from rivetsoft/apps: change them in the app's [package.metadata.rivet.copy] there, run rivet copy sync, then npm run copy:sync here.`);
+  console.error(`copy check: ${findings.length} findings. The words come from rivetsoft/apps: change them in the app's [package.metadata.rivet.copy] there, run rivet-build copy sync, then npm run copy:sync here.`);
   process.exit(1);
 }
 console.log(`copy check: ${allApps.length} apps, the home page and the brand book match src/data/copy.json.`);

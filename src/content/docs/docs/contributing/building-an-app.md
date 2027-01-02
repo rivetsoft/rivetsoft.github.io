@@ -3,9 +3,9 @@ title: Building a Rivetsoft app
 description: An outline for adding a new app to the Rivetsoft workspace, from the first folder to its first release.
 ---
 
-This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and rivetctl were added, step by step. Each step names the files to touch. Read [Contributing](/docs/contributing/) first, and open an issue to talk about the app before you write much of it.
+This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and Rivet Manager TUI were added, step by step. Each step names the files to touch. Read [Contributing](/docs/contributing/) first, and open an issue to talk about the app before you write much of it.
 
-`rivet new` makes most of this for you: the folder, a `main.rs` that builds, the settings file, `data/`, the screenshot hooks, the README and changelog, and the app's place in the lists, held back. Start with [Getting started](/docs/developers/); this page says what each piece is for, and what's left to do by hand.
+`rivet-build new` makes most of this for you: the folder, a `main.rs` that builds, the settings file, `data/`, the screenshot hooks, the README and changelog, and the app's place in the lists, held back. Start with [Getting started](/docs/developers/); this page says what each piece is for, and what's left to do by hand.
 
 The example app here is called Rivet Hello: `apps/rivet-hello`, package and program `rivet-hello`.
 
@@ -56,7 +56,7 @@ dist = "rivet-hello"
 held = true
 ```
 
-`[package.metadata.rivet]` says what the app is, for the [rivet command](/docs/developers/rivet-command/) and the release scripts. Every folder in `apps/` needs it, and CI checks that it matches `utilities/lib/apps.sh`. `rivet new` writes it for you.
+`[package.metadata.rivet]` says what the app is, for [Rivet Build](/docs/developers/rivet-command/) and the release scripts. Every folder in `apps/` needs it, and CI checks that it matches `utilities/lib/apps.sh`. `rivet-build new` writes it for you.
 
 Use the same eframe version and features as the other apps. Default features are off, so `accesskit` has to be named for screen readers to work. Every other dependency gets a comment saying what it is for.
 
@@ -266,9 +266,9 @@ Every app has to work with a screen reader and the keyboard alone. egui's own wi
 A new app stays held until it's ready: built and checked like the others, but never released.
 
 1. **`utilities/lib/apps.sh`**: add it to `ALL_APPS` and give it a line in `app_select` with `HOLD=1`. Release commands that go through every app pass over a held one.
-2. **Cargo.toml**: `[package.metadata.rivet]`, with `held = true` under `[package.metadata.rivet.release]`, matching that line. [The rivet command](/docs/developers/rivet-command/) has every key.
+2. **Cargo.toml**: `[package.metadata.rivet]`, with `held = true` under `[package.metadata.rivet.release]`, matching that line. [Rivet Build](/docs/developers/rivet-command/) has every key.
 3. **CI**: add it to the `portable-release` list in `.github/workflows/ci.yml`, and to the list in `release.yml`'s description. CI then builds its release program and AppImage on every pull request.
-4. **Rivet Manager**: add it to `order` under `[catalog]` in `rivet.toml` and run `rivet catalog`, which writes `crates/rivet-install/catalog.json` from each app's metadata, and add a line in Rivet Manager's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
+4. **Rivet Manager**: add it to `order` under `[catalog]` in `rivet.toml` and run `rivet-build catalog`, which writes `crates/rivet-install/catalog.json` from each app's metadata, and add a line in Rivet Manager's changelog. A test checks that the apps held there are the ones with `HOLD=1`.
 5. **AGENTS.md**: a row in the table of apps, and in the "used by" table for each crate it uses.
 6. **The top README**: an entry under Not released yet, with its screenshot.
 7. **docs/**: a line in `docs/shared-crates.md` for anything added to a crate, and notes for the user docs in `docs/guide-backlog.md`.
@@ -281,4 +281,4 @@ An app can put an item on Rivet Shell's panel or entries in its launcher through
 
 1. **Held.** Merged with `HOLD=1`. People build it from source.
 2. **Coming soon.** Add it to `src/data/apps.ts` on this website with `comingSoon: true` and its screenshot, so it shows with a Coming soon badge and no downloads.
-3. **Released.** In one pull request in `rivetsoft/apps`, remove `HOLD=1` from `apps.sh` and `held = true` from the app's Cargo.toml, and run `rivet catalog`, with a line in Rivet Manager's changelog. Then `rivet release bump hello`, `ship hello` and `live hello` make the release (see [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md)). On the website, remove `comingSoon` and add its docs under `src/content/docs/docs/hello/`.
+3. **Released.** In one pull request in `rivetsoft/apps`, remove `HOLD=1` from `apps.sh` and `held = true` from the app's Cargo.toml, and run `rivet-build catalog`, with a line in Rivet Manager's changelog. Then `rivet-build release bump hello`, `ship hello` and `live hello` make the release (see [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md)). On the website, remove `comingSoon` and add its docs under `src/content/docs/docs/hello/`.
