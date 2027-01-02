@@ -8,7 +8,9 @@ import { barePath } from "../i18n/config";
 import { url } from "../paths";
 
 const labs = docsSet(Astro.url.pathname) === "labs";
-const section = Astro.locals.starlightRoute.sidebar.find((entry) => entry.type === "group" && entry.entries.some((link) => link.type === "link" && link.isCurrent));
+type Entry = (typeof Astro.locals.starlightRoute.sidebar)[number];
+const isHere = (entry: Entry): boolean => (entry.type === "group" ? entry.entries.some(isHere) : entry.isCurrent);
+const section = Astro.locals.starlightRoute.sidebar.find((entry) => entry.type === "group" && isHere(entry));
 ---
 
 {labs && section && (

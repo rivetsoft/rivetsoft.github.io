@@ -52,7 +52,16 @@ const labsDocs = {
       items: [
         { label: "Buckingbar", link: "/docs/labs/buckingbar/" },
         { label: "Catchcan", link: "/docs/labs/catchcan/" },
-        { label: "Snapset", link: "/docs/labs/snapset/" },
+        {
+          label: "Snapset",
+          collapsed: true,
+          items: [
+            { label: "Overview", link: "/docs/labs/snapset/" },
+            { label: "Writing a test", link: "/docs/labs/snapset/tests/" },
+            { label: "References and CI", link: "/docs/labs/snapset/references/" },
+            { label: "The renderer on its own", link: "/docs/labs/snapset/renderer/" },
+          ],
+        },
         { label: "Countersink", link: "/docs/labs/countersink/" },
         { label: "Driftpin", link: "/docs/labs/driftpin/" },
       ],

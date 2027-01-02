@@ -15,27 +15,34 @@ We're building Snapset in the open. It isn't finished, its API will change witho
 
 @include? snapset:README.md#getting-started
 
-## What's in it
+## The rest of these docs
 
-@include? snapset:README.md#whats-in-it
-
-## The example
-
-@include? snapset:README.md#the-example
-
-## Environment variables
-
-@include? snapset:README.md#environment
+- [Writing a test](/docs/labs/snapset/tests/): size and scale, clicks and typing, animations, whole eframe apps, and a home folder for the test.
+- [References and CI](/docs/labs/snapset/references/): where the pictures are kept, how to read a failure, how to update them, fonts, and a GitHub Actions job.
+- [The renderer on its own](/docs/labs/snapset/renderer/): drawing egui into an image or a buffer without a test.
 
 ## Next to egui_kittest
 
-@include? snapset:README.md#next-to-egui_kittest
+[egui_kittest](https://docs.rs/egui_kittest/latest/egui_kittest/) is egui's own test library. It
+finds widgets by their accessibility labels, clicks them and checks their state, and Snapset can't
+do that. With its `wgpu` and `snapshot` features it also takes snapshots.
+
+The two draw differently. egui_kittest draws through wgpu, and
+[its docs](https://docs.rs/egui_kittest/latest/egui_kittest/#what-to-do-when-ci--another-computer-produces-a-different-image)
+say the picture can depend on the GPU, the system, the backend and the driver, so each pixel has a
+small color tolerance by default. Snapset draws on the CPU with no driver, so its default tolerance
+is zero.
+
+You can use both in one crate. Take the egui_kittest release that matches your egui, which is 0.37
+for Snapset. Both keep their pictures in `tests/snapshots`, so give them different names.
 
 ## Limits
 
-- It only speaks egui 0.37.
+- It only works with egui 0.37.
 - Its references are checked on x86_64 and arm64 Linux, and nowhere else yet.
 - It can't find a widget by its accessibility label. Use egui_kittest for that.
+- It draws egui's shapes, text and pictures. Anything you draw with a paint callback (your own
+  wgpu or OpenGL code) is left out of the picture.
 
 ## License
 
