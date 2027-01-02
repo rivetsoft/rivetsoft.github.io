@@ -111,6 +111,8 @@ export const repoUrl = "https://github.com/rivetsoft/apps";
 /** The feature request form in the apps repository, the footer's Request a Feature link. */
 /** Rivetsoft on Bluesky, whose handle is the site's own domain. */
 export const blueskyUrl = "https://bsky.app/profile/rivetsoft.org";
+/** The invite to Rivetsoft's Discord server, which never expires. */
+export const discordUrl = "https://discord.gg/MJ39vuUZ6u";
 export const youtubeUrl = "https://www.youtube.com/@rivetsoft";
 export const xUrl = "https://x.com/rivetsoft";
 

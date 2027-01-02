@@ -1,7 +1,7 @@
 // What the Assets page (/assets/) offers, and what scripts/brand-png.mjs draws PNG copies of. Paths
 // under public/ are served as they are; mascot art and screenshots are in src/assets. To swap the
 // logo, replace the SVGs in public/brand/ (same names) and run npm run brand:png.
-import { allApps } from "./apps.ts";
+import { allApps, discordUrl } from "./apps.ts";
 
 /** The logo files, each shown on the background it's made for. */
 export const logos = [
@@ -177,6 +177,7 @@ export const rivetMixtapeFiles = [
 
 /** Where to find Rivetsoft. */
 export const links = [
+  { name: "Discord", url: discordUrl, label: discordUrl.replace("https://", "") },
   { name: "Bluesky", url: "https://bsky.app/profile/rivetsoft.org", label: "@rivetsoft.org" },
   { name: "GitHub", url: "https://github.com/rivetsoft", label: "github.com/rivetsoft" },
   { name: "YouTube", url: "https://www.youtube.com/@rivetsoft", label: "youtube.com/@rivetsoft" },
