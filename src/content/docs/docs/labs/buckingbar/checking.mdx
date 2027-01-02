@@ -95,6 +95,18 @@ up each package in a line such as:
 touches: secrets · own files · programs you choose
 ```
 
+### Build scripts
+
+The report also lists the programs, sockets and `unsafe` code it finds in each workspace crate's build script, and names the
+script's build dependencies:
+
+```text
+its build script runs git and has unsafe code (a/build.rs)
+```
+
+This is shown separately from what the crate declares, and it never makes the check fail. The check reads only the script's own
+file. It doesn't look inside the modules and crates the script uses, and it doesn't read your dependencies' build scripts.
+
 ## How it knows about dependencies
 
 The check follows normal dependencies until it reaches a crate it has words for, and doesn't look past that one. It uses the first of these it finds:
@@ -121,6 +133,7 @@ Dependencies used only for tests or builds aren't counted. The `[ban]` list is t
 - The source scan looks for known calls by name, so one written another way gets past it.
 - Code inside `#[cfg(test)]` modules isn't scanned.
 - A program the crate runs can do anything. `exec = ["curl"]` with no `net` passes. The summary then says "It declares no network, but the check can't see what the programs it runs do."
-- Only the source folders of the library and binaries are scanned, not `build.rs`, `tests/` or `examples/`.
+- Only the source folders of the library and binaries are scanned, not `tests/` or `examples/`.
+- [Build scripts](#build-scripts) are only listed.
 
 The [overview's limits](/docs/labs/buckingbar/#limits) cover what Buckingbar as a whole doesn't do.
