@@ -20,7 +20,8 @@ const description = words.home.line!;
 
 // The apps that are out, in the order the site lists them, for the hero's strip and the Apps callout.
 const outApps = apps.filter((app) => app.category && !app.comingSoon && (app.icon ?? app.homeIcon));
-const appNames = outApps.map((app) => app.name.replace(/^Rivet /, ""));
+// The callout's sentence leaves out Rivet Build, which is for making apps.
+const appNames = outApps.filter((app) => app.slug !== "build").map((app) => app.name.replace(/^Rivet /, ""));
 const appList = appNames.length > 1 ? `${appNames.slice(0, -1).join(", ")} and ${appNames.at(-1)}` : appNames.join("");
 const strip = [
   ...outApps.map((app) => ({ name: app.name, icon: (app.icon ?? app.homeIcon)! })),
