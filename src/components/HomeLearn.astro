@@ -1,0 +1,434 @@
+---
+// The home page's last section before the sign-off: where to read more, as two audiences. The docs,
+// for people using the apps and the desktop, in a small card; then Rivetsoft Labs, for people who
+// write code, in Labs' own look: its yellow tag, its workbench and its tools (the bench you can play
+// with stays on Labs).
+import Throwback from "./Throwback.astro";
+import LabsTool from "./LabsTool.astro";
+import { labsLibraries, labsUrl } from "../data/labs";
+import { url } from "../paths";
+
+const docs = [
+  { label: "Install", href: "docs/apps/install/" },
+  { label: "How colors work", href: "docs/colors/" },
+  { label: "Keyboard shortcuts", href: "docs/keys/" },
+  { label: "The apps", href: "docs/apps/" },
+];
+---
+
+<section class="band home-learn reveal" aria-label="Docs and Rivetsoft Labs">
+  <div class="learn-docs">
+    <div>
+      <p class="learn-who">For using Rivetsoft</p>
+      <h2><Throwback name="floppy" />Docs</h2>
+      <p>How to install, how colors and keys work, and a page for each app that's out.</p>
+    </div>
+    <div class="learn-docs-go">
+      <ul>{docs.map((link) => <li><a href={url(link.href)}>{link.label}</a></li>)}</ul>
+      <a class="callout-more" href={url("docs/")}>Browse the docs →</a>
+    </div>
+  </div>
+
+  <div class="labs">
+    <header class="labs-head">
+      <div>
+        <p class="learn-who">For making things</p>
+        <h2>Rivetsoft <span class="labs-tag">Labs</span></h2>
+      </div>
+      <a class="btn" href={labsUrl}>Visit Rivetsoft Labs →</a>
+    </header>
+
+    <div class="labs-app">
+      <div>
+        <h3>Build a Rivetsoft app</h3>
+        <p>
+          One command makes you an app with a window, a toolbar, a sidebar, menus, Preferences and a settings file. It looks like Rivetsoft's own apps
+          from the first run, and you write what it does.
+        </p>
+        <p class="labs-note">This is early, so for now you make your app inside Rivetsoft's own repository.</p>
+        <a class="callout-more" href={url("docs/labs/build/")}>Build your first one →</a>
+      </div>
+      <pre class="labs-term"><code><i># make it</i>
+rivet-build new stopwatch <span>--line</span> "Times things."
+<i># run it</i>
+rivet-build dev stopwatch
+<i># check it</i>
+rivet-build check stopwatch</code></pre>
+    </div>
+
+    <div class="labs-kit">
+      <h3>Use our spare parts.</h3>
+      <p>These five Rust libraries came out of building our own apps. Each one does a single job, and your project doesn't need the rest of Rivetsoft to use it. They're all works in progress.</p>
+      <ul>
+        {labsLibraries.map((library) => (
+          <li>
+            <a href={`${labsUrl}${library.slug}/`}>
+              <span class="labs-stand"><LabsTool name={library.slug} /></span>
+              <span class="labs-words">
+                <strong>{library.name}</strong>
+                <span>{library.headline}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="labs-plugins">
+      <div>
+        <h3>Write a plugin</h3>
+        <p>Add to Rivet Shell, Rivet Notes, Rivet Edit or Rivet Files, in any language you like.</p>
+      </div>
+      <p class="labs-links">
+        <a class="callout-more" href={url("docs/labs/plugins/")}>Start a plugin →</a>
+        <a class="callout-more" href={url("docs/labs/")}>All the Labs docs →</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* The Call to action band's wave runs up over this band's bottom, so the room under the cards
+     is the wave's height on top of the room above them. */
+  .home-learn {
+    --ink: #24121b;
+    --labs-pad: clamp(1.25rem, 3.4vw, 3rem);
+    display: grid;
+    gap: 2rem;
+    padding: 4.5rem var(--frame) calc(4.5rem + clamp(3.6rem, 8vw, 6rem));
+  }
+
+  .home-learn h2,
+  .home-learn h3,
+  .home-learn p {
+    margin: 0;
+  }
+
+  .learn-who {
+    font: 700 0.85rem/1.3 "Space Mono", ui-monospace, monospace;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .learn-docs,
+  .labs {
+    min-width: 0;
+    border: 2px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--shadow-hard);
+    background: var(--bg-raised);
+  }
+
+  .learn-docs {
+    display: grid;
+    gap: 1.25rem;
+    padding: clamp(1.4rem, 2.4vw, 2rem) var(--labs-pad);
+  }
+
+  .learn-docs h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0.3rem 0 0.5rem;
+  }
+
+  .learn-docs p:not(.learn-who) {
+    color: var(--muted);
+  }
+
+  .learn-docs ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .learn-docs li {
+    margin: 0;
+  }
+
+  .learn-docs li a {
+    display: inline-block;
+    padding: 0.3rem 0.7rem;
+    border: 2px solid var(--ink);
+    background: #e9dee5;
+    color: var(--ink);
+    box-shadow: 3px 3px 0 var(--shadow-hard);
+    font: 700 0.85rem/1.7 "Space Mono", ui-monospace, monospace;
+    text-decoration: none;
+  }
+
+  .home-learn .callout-more {
+    color: var(--pink-text);
+  }
+
+  .labs-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: clamp(1.6rem, 3vw, 2.5rem) var(--labs-pad);
+    border-bottom: 2px solid var(--ink);
+    background: #8ad4f6;
+    color: var(--ink);
+  }
+
+  .labs-head .learn-who {
+    color: var(--ink);
+  }
+
+  .labs-head h2 {
+    margin-top: 0.3rem;
+    font-size: clamp(2.3rem, 5.4vw, 4rem);
+    line-height: 1.05;
+    color: var(--ink);
+  }
+
+  .labs-tag {
+    display: inline-block;
+    padding: 0.22em 0.4em 0.26em;
+    border: 3px solid var(--ink);
+    background: #fff270;
+    box-shadow: 4px 4px 0 var(--ink);
+    font: 700 0.5em/1 "Space Mono", ui-monospace, monospace;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: 0.22em;
+    transform: rotate(-4deg);
+  }
+
+  .labs h3 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    line-height: 1.15;
+  }
+
+  .labs-app {
+    display: grid;
+    gap: 1.6rem;
+    align-items: center;
+    padding: clamp(1.8rem, 3.6vw, 3rem) var(--labs-pad);
+  }
+
+  .labs-app > * {
+    min-width: 0;
+  }
+
+  .labs-app p {
+    margin: 0.8rem 0;
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+
+  .labs-app .labs-note {
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+
+  .labs-term {
+    margin: 0;
+    padding: 1.3rem 1.4rem;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    border: 2px solid var(--ink);
+    border-radius: 0;
+    background: #2a1922;
+    box-shadow: 6px 6px 0 #d53f8c;
+    color: #f0e6ec;
+    font: 0.95rem/1.75 "Space Mono", ui-monospace, monospace;
+  }
+
+  .labs-term code {
+    padding: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+  }
+
+  .labs-term span {
+    white-space: nowrap;
+  }
+
+  .labs-term i {
+    color: #fff270;
+    font-style: normal;
+  }
+
+  /* The bench, on Labs' dotted wall: one plank runs under the four tools. */
+  .labs-kit {
+    padding-top: clamp(1.8rem, 3.6vw, 3rem);
+    border-block: 2px solid var(--ink);
+    background: radial-gradient(circle at 1.5px 1.5px, color-mix(in srgb, var(--fg) 20%, transparent) 1.5px, transparent 2px) 0 0 / 22px 22px;
+  }
+
+  .labs-kit > h3,
+  .labs-kit > p {
+    padding-inline: var(--labs-pad);
+  }
+
+  .labs-kit > p {
+    max-width: 46rem;
+    box-sizing: content-box;
+    margin-top: 0.6rem;
+  }
+
+  .labs-kit ul {
+    display: grid;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .labs-kit li {
+    max-width: none;
+    margin: 0;
+  }
+
+  .labs-kit a {
+    display: flex;
+    height: 100%;
+    color: var(--fg);
+    text-decoration: none;
+  }
+
+  .labs-stand {
+    display: grid;
+    place-items: end center;
+  }
+
+  .labs-stand :global(svg) {
+    display: block;
+    width: auto;
+    max-width: 100%;
+  }
+
+  /* On the dark page the ink outlines would vanish, so each tool gets a pale edge, like a sticker. */
+  :global(:root[data-theme="dark"]) .labs-stand :global(svg) {
+    filter: drop-shadow(2px 0 0 #e9dee5) drop-shadow(-2px 0 0 #e9dee5) drop-shadow(0 -2px 0 #e9dee5);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme="light"])) .labs-stand :global(svg) {
+      filter: drop-shadow(2px 0 0 #e9dee5) drop-shadow(-2px 0 0 #e9dee5) drop-shadow(0 -2px 0 #e9dee5);
+    }
+  }
+
+  .labs-words {
+    display: grid;
+    align-content: start;
+    gap: 0.2rem;
+  }
+
+  .labs-words strong {
+    font-size: 1.3rem;
+  }
+
+  .labs-kit a:hover strong {
+    color: var(--pink-text);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .labs-kit a:focus-visible {
+    outline: 3px solid var(--pink-text);
+    outline-offset: -4px;
+  }
+
+  .labs-plugins {
+    display: grid;
+    gap: 1rem;
+    padding: clamp(1.6rem, 3vw, 2.5rem) var(--labs-pad);
+  }
+
+  .labs-plugins h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .labs-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 2rem;
+  }
+
+  /* Without the width for one bench, each tool stands on a shelf of its own, its words beside it. */
+  @media (max-width: 1099px) {
+    .labs-kit a {
+      align-items: end;
+      gap: 1rem;
+      padding: 1rem var(--labs-pad) 0;
+      border-bottom: 10px solid #b09aa2;
+      box-shadow: inset 0 -3px 0 var(--ink);
+    }
+
+    .labs-stand {
+      flex: none;
+      width: 6.5rem;
+    }
+
+    .labs-stand :global(svg) {
+      height: 4.6rem;
+    }
+
+    .labs-words {
+      flex: 1;
+      align-self: center;
+      padding-bottom: 1rem;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .learn-docs {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 3rem;
+    }
+
+    .labs-app {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: 3.5rem;
+    }
+
+    .labs-plugins {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 3rem;
+    }
+  }
+
+  @media (min-width: 1100px) {
+    .labs-kit ul {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .labs-kit a {
+      flex-direction: column;
+    }
+
+    .labs-stand :global(svg) {
+      height: 8.5rem;
+    }
+
+    .labs-stand::after {
+      content: "";
+      width: 100%;
+      height: 1.3rem;
+      box-sizing: border-box;
+      border-block: 4px solid var(--ink);
+      background:
+        radial-gradient(circle at 1px 1px, rgba(36, 18, 27, 0.35) 1px, transparent 1.7px) 0 0 / 8px 8px,
+        #b09aa2;
+    }
+
+    .labs-words {
+      flex: 1;
+      padding: 1.3rem 1.2rem 1.6rem;
+      background: var(--bg-raised);
+    }
+
+    .labs-kit li:first-child .labs-words {
+      padding-left: var(--labs-pad);
+    }
+  }
+</style>
