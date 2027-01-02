@@ -74,6 +74,13 @@ your table:
 git tag v0.1.0 && git push origin HEAD v0.1.0
 ```
 
+## The rest of these docs
+
+- [Downloads](/docs/labs/catchcan/downloads/): what's in each file for Linux, FreeBSD, macOS and Windows, and how to support older Linux systems.
+- [Linux packages](/docs/labs/catchcan/packages/): the recipes for Fedora, openSUSE, Debian, Ubuntu and Arch, dependencies, and sending to COPR and OBS.
+- [The GitHub workflow](/docs/labs/catchcan/workflow/): each job, drafts, secrets, several apps at once, and what to do when a job fails.
+- [Signing](/docs/labs/catchcan/signing/): making a key, and how people check a download.
+
 ## The config
 
 ```toml
@@ -114,8 +121,9 @@ If you misspell a key, Catchcan stops with an error.
 
 ## Limits
 
-- macOS and Windows downloads aren't signed or notarized yet, so Gatekeeper and SmartScreen
-  ask before the first run.
+- macOS and Windows downloads aren't signed or notarized yet, so macOS blocks an app the first
+  time, until you allow it in System Settings, under Privacy & Security, and SmartScreen may ask
+  before the first run on Windows.
 - The recipes follow each distro's packaging, but they aren't a distro's review.
 - No Flatpak, Snap, MSI, NSIS or dmg yet.
 - It's for Rust projects only, and the workflow it writes is for GitHub Actions only. The commands

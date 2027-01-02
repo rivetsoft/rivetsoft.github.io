@@ -1,0 +1,101 @@
+---
+title: Catchcan's GitHub workflow
+description: What each job of Catchcan's release workflow does, how releases are published, which secrets to set, and what to do when a job fails.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Catchcan isn't finished, and its config will change without notice.
+</Aside>
+
+```sh
+cargo catchcan workflow --out .github/workflows/release.yml
+```
+
+Commit the file it writes. When you change the config, run the command again, because the jobs depend
+on what your app ships.
+
+## Ship a version
+
+1. Set the new version in Cargo.toml.
+2. If you keep a `CHANGELOG.md`, add a section for the version, with a heading such as `## 1.0.0`. It
+   becomes the release notes, followed by how to install each download. Without it, the release is held
+   back. `cargo catchcan check` tells you when it's missing.
+3. Commit, tag and push:
+
+```sh
+git tag v1.0.0 && git push origin HEAD v1.0.0
+```
+
+The tag has to match the version in Cargo.toml, or the run ships nothing.
+
+To try the workflow without releasing anything, open Release in your repository's Actions tab and run it
+with the `tags` box empty. It builds every app and stops there.
+
+## What each job does
+
+| Job | What it does | When it's there |
+| --- | --- | --- |
+| `plan` | Finds the tags on the commit and decides which jobs are needed | Always |
+| `linux`, `freebsd`, `macos`, `windows` | Build the [downloads](/docs/labs/catchcan/downloads/) | An app ships there |
+| `sources` | Writes the [recipes and source](/docs/labs/catchcan/packages/) | An app has `rpm`, `deb` or `arch` |
+| `release` | Makes the sums and notes, and a draft release with every file | Always |
+| `sign` | [Signs](/docs/labs/catchcan/signing/) the sums | Always. It does nothing without a key. |
+| `publish` | Makes the release public | Always. It only runs for apps with `publish = "auto"`. |
+| `copr`, `obs` | Send the source to the build services | An app has `copr` or `obs` |
+| `tell` | Opens an issue when a job fails, or adds to the open one | Always |
+
+## Drafts and publishing
+
+A release stays a draft until you publish it on GitHub. To have the workflow do it, set:
+
+```toml
+publish = "auto"
+```
+
+`publish` is decided per app: in one run, apps set to `auto` go public and the others stay drafts until
+you publish them. COPR and OBS only get the apps that are public.
+
+A version such as `1.0.0-alpha.1` is marked as a pre-release. To mark every version as one, set
+`prerelease = true`.
+
+## Secrets
+
+In your repository's settings, make an environment called `release` and add the secrets you need to it:
+
+| Secret | What it is | Needed for |
+| --- | --- | --- |
+| `CATCHCAN_SIGNING_KEY` | The secret key from `cargo catchcan keygen` | Signing |
+| `COPR_CONFIG` | The text of your `~/.config/copr` file, which [COPR's API page](https://copr.fedorainfracloud.org/api/) gives you | COPR |
+| `OBS_USER`, `OBS_PASSWORD` | Your OBS account's name and password | OBS |
+
+Each secret goes only to the job that uses it. If you give the environment required reviewers, those
+jobs wait for a person's approval.
+
+## Several apps in one workspace
+
+Each app has its own config and its own tag, such as `hello-catch-v1.0.0`. Tag up to three at one
+commit and push the tags together, and they ship in one run:
+
+```sh
+git push origin HEAD hello-catch-v1.0.0 other-app-v2.1.0
+```
+
+GitHub [starts no run](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#push)
+when you push more than three tags at once. For more apps, push the tags three at a
+time or fewer, or push them all and run Release by hand: choose one of the tags under "Use workflow
+from", and put all of them in the `tags` box, separated by spaces.
+
+If one app fails to build, its release is held back and the others still go out. To keep an app from
+becoming the repository's latest release, set `not-latest = true`.
+
+## When a job fails
+
+Fix the cause and use GitHub's "Re-run failed jobs". Files in a draft release are replaced, and a release
+that's already public is left alone.
+
+- Don't use "Re-run all jobs". It skips every tag that already has a release, even a draft.
+- If the fix needs a change to your code, the tag still points at the old commit. Ship the fix as a new
+  version.
+- Running the COPR job again makes a second build of the same version there.
