@@ -43,7 +43,7 @@ write = "own"
 
 ## Limits
 
-It works on Linux, the BSDs and macOS only, and `cargo buckingbar check` only reports until you set `phase = "deny"`.
+It runs on Linux and macOS. It should work on the BSDs too, but that hasn't been tested yet. It doesn't support Windows. `cargo buckingbar check` only reports until you set `phase = "deny"`.
 
 - **It stops nothing at run time.** It checks the code you wrote and the crates you declared, while you build. A program that's running can still do anything its user can. For that, use a sandbox (Flatpak, bubblewrap, Landlock).
 - **It can't see inside your dependencies.** It trusts each dependency's own declaration, and a table that says `reqwest` uses the network and `zbus` talks to D-Bus. A dependency can do more than the table says.
