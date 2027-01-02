@@ -5,7 +5,7 @@ description: Screenshot tests for egui apps, drawn in memory with no display and
 
 import { Aside } from '@astrojs/starlight/components';
 
-{/* Made by npm run developers:sync from rivetsoft/snapset README.md, README.md#getting-started, README.md#whats-in-it, README.md#the-example, README.md#environment, README.md#next-to-egui_kittest. Change it there, or in scripts/synced/labs/snapset.mdx. */}
+{/* Made by npm run developers:sync from rivetsoft/snapset README.md, README.md#getting-started. Change it there, or in scripts/synced/labs/snapset.mdx. */}
 
 <Aside type="caution" title="Work in progress">
 We're building Snapset in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but please don't depend on it yet.
@@ -57,61 +57,34 @@ picture differs, the test fails and leaves two files next to the reference:
 Run `SNAPSET_UPDATE=1 cargo test` to make the new pictures the references, then commit them. In CI
 (`CI` set), a missing reference fails instead of being written.
 
-## What's in it
+## The rest of these docs
 
-- **A CPU renderer** (`snapset::soft`). It draws egui's triangles, textures and premultiplied
-  blending in plain Rust, so CI needs no wgpu and no Vulkan driver. CI checks one set of
-  references on x86_64 and arm64. Both give the same bytes, so the default tolerance is zero.
-- **A fixed clock.** Each frame moves exactly 1/60 s, so animations land on the same frame every
-  run. `scene.frames_at(&[0.0, 0.1, 0.25])` draws the moments you pick, and `snapset::filmstrip`
-  puts them side by side in one reference.
-- **Input.** `click`, `right_click`, `drag`, `hover`, `key` and `type_text` queue events a frame
-  at a time, and `settle` runs until egui stops asking for frames.
-- **Whole apps.** With the `eframe` feature, `Scene::app(size, |cc| Box::new(MyApp::new(cc)))`
-  runs an `eframe::App` as eframe would, minus the window.
-- **A home of its own.** `Home::new()` points `HOME` and the XDG folders at a throwaway folder for
-  the test, so an app reads the settings file you wrote there with `home.write(...)`, not yours.
-  Everything is put back, and the folder removed, when it's dropped.
-- **Fonts on the record.** A reference keeps a fingerprint of the font files that drew it. Draw
-  with real fonts (`Fonts::egui().add(path, &[FontFamily::Proportional])`), and a picture drawn
-  with another version of them fails as "drawn with other fonts", not as a wall of red. The
-  `color-emoji` feature turns on epaint's color glyphs for emoji fonts.
-
-## The example
-
-[`examples/tally`](https://github.com/rivetsoft/snapset/blob/main/examples/tally) is a small eframe app that counts things and keeps them in
-`$XDG_CONFIG_HOME/tally/tally.conf`. Its [tests](https://github.com/rivetsoft/snapset/blob/main/examples/tally/tests/screens.rs) draw it empty, with
-sample counters in dark and light, after a click (as three animation frames) and after typing a
-new counter.
-
-```sh
-cargo test --workspace --all-features   # check
-SNAPSET_UPDATE=1 cargo test -p tally    # redraw Tally's references
-cargo run -p tally                      # open it in a window
-```
-
-## Environment variables
-
-| Variable | What it does |
-| --- | --- |
-| `SNAPSET_UPDATE=1` | Differing pictures become the references. |
-| `SNAPSET_OUT=DIR` | Write `.new.png` and `.diff.png` files there instead of next to the references. |
-| `SNAPSET_KEEP=1` | Keep each `Home` folder after the test, and print where. |
-| `CI` | A missing reference fails instead of being written. |
+- [Writing a test](/docs/labs/snapset/tests/): size and scale, clicks and typing, animations, whole eframe apps, and a home folder for the test.
+- [References and CI](/docs/labs/snapset/references/): where the pictures are kept, how to read a failure, how to update them, fonts, and a GitHub Actions job.
+- [The renderer on its own](/docs/labs/snapset/renderer/): drawing egui into an image or a buffer without a test.
 
 ## Next to egui_kittest
 
-[egui_kittest](https://crates.io/crates/egui_kittest) is egui's own test harness, and it's great at
-finding widgets by their accessibility labels and clicking them. Its snapshots are drawn through
-wgpu, which in CI means a software Vulkan driver and thresholds for driver differences. Snapset
-draws on the CPU, with no driver, and adds the fixtures an app needs (a home folder, pinned fonts,
-animation frames). They can live in the same test suite.
+[egui_kittest](https://docs.rs/egui_kittest/latest/egui_kittest/) is egui's own test library. It
+finds widgets by their accessibility labels, clicks them and checks their state, and Snapset can't
+do that. With its `wgpu` and `snapshot` features it also takes snapshots.
+
+The two draw differently. egui_kittest draws through wgpu, and
+[its docs](https://docs.rs/egui_kittest/latest/egui_kittest/#what-to-do-when-ci--another-computer-produces-a-different-image)
+say the picture can depend on the GPU, the system, the backend and the driver, so each pixel has a
+small color tolerance by default. Snapset draws on the CPU with no driver, so its default tolerance
+is zero.
+
+You can use both in one crate. Take the egui_kittest release that matches your egui, which is 0.37
+for Snapset. Both keep their pictures in `tests/snapshots`, so give them different names.
 
 ## Limits
 
 - It only speaks egui 0.37.
 - Its references are checked on x86_64 and arm64 Linux, and nowhere else yet.
 - It can't find a widget by its accessibility label. Use egui_kittest for that.
+- It draws egui's shapes, text and pictures. Anything you draw with a paint callback (your own
+  wgpu or OpenGL code) is left out of the picture.
 
 ## License
 
