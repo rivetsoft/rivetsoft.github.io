@@ -40,6 +40,10 @@ describe("tag mapping", () => {
     assert.equal(matchSlug("rivet-shell-v0.1.0", tagApps), "shell");
     assert.equal(matchSlug("rivet-welcome-v0.1.0", tagApps), "manager");
     assert.equal(matchSlug("rivet-manager-v0.5.0", tagApps), "manager");
+    assert.equal(matchSlug("rivetctl-v0.11.0", tagApps), "tui");
+    assert.equal(matchSlug("rivet-tui-v0.12.0", tagApps), "tui");
+    assert.equal(matchSlug("rivet-cli-v0.4.0", tagApps), "build");
+    assert.equal(matchSlug("rivet-build-v0.5.0", tagApps), "build");
     assert.equal(matchSlug("rivet-color-v0.1.0", tagApps), "color");
     assert.equal(matchSlug("not-a-release", tagApps), undefined);
   });
@@ -68,6 +72,61 @@ describe("Rivet Manager, renamed from Rivet Welcome", () => {
       listReleases(raw, releaseApps).map((r) => r.tag),
       ["rivet-manager-v0.5.0", "rivet-welcome-v0.4.0"],
     );
+  });
+});
+
+describe("Rivet Manager TUI, renamed from rivetctl", () => {
+  const tui = releaseApps.find((app) => app.slug === "tui")!;
+
+  it("is a rivetctl release, installing rivetctl, until the first release under the new name", () => {
+    const [latest] = selectReleases([release({ tag_name: "rivetctl-v0.11.0" })], releaseApps);
+    assert.equal(latest.slug, "tui");
+    assert.equal(programFor(tui, latest), "rivetctl");
+  });
+
+  it("hides the rivetctl copy of each new release, and keeps the rivetctl releases before it", () => {
+    const raw = [
+      release({ tag_name: "rivetctl-v0.11.0", published_at: "2026-12-30T00:00:00Z" }),
+      release({ tag_name: "rivet-tui-v0.12.0", published_at: "2027-01-05T00:00:00Z" }),
+      release({ tag_name: "rivetctl-v0.12.0", published_at: "2027-01-05T00:00:01Z" }),
+    ];
+    const [latest] = selectReleases(raw, releaseApps);
+    assert.equal(latest.tag, "rivet-tui-v0.12.0");
+    assert.equal(programFor(tui, latest), "rivet-tui");
+    assert.deepEqual(
+      listReleases(raw, releaseApps).map((r) => r.tag),
+      ["rivet-tui-v0.12.0", "rivetctl-v0.11.0"],
+    );
+  });
+});
+
+describe("the releases of January 2, 2027, each with a bridge under its old name", () => {
+  // Published in this order, some bridges before another app's release under its new name.
+  const raw = [
+    release({ tag_name: "rivet-welcome-v0.14.0", published_at: "2027-01-02T09:48:12Z" }),
+    release({ tag_name: "rivet-manager-v0.14.0", published_at: "2027-01-02T09:48:08Z" }),
+    release({ tag_name: "rivet-cli-v0.5.0", prerelease: true, published_at: "2027-01-02T09:48:06Z" }),
+    release({ tag_name: "rivet-build-v0.5.0", prerelease: true, published_at: "2027-01-02T09:48:03Z" }),
+    release({ tag_name: "rivetctl-v0.12.0", published_at: "2027-01-02T09:48:01Z" }),
+    release({ tag_name: "rivet-tui-v0.12.0", published_at: "2027-01-02T09:47:58Z" }),
+    release({ tag_name: "rivet-cli-v0.4.0", prerelease: true, published_at: "2027-01-01T23:50:32Z" }),
+    release({ tag_name: "rivetctl-v0.11.0", published_at: "2027-01-01T23:50:30Z" }),
+    release({ tag_name: "rivet-welcome-v0.4.0", published_at: "2026-11-27T00:00:00Z" }),
+  ];
+
+  it("lists each once, with the real releases from before the renames", () => {
+    assert.deepEqual(
+      listReleases(raw, releaseApps).map((r) => r.tag),
+      ["rivet-manager-v0.14.0", "rivet-build-v0.5.0", "rivet-tui-v0.12.0", "rivet-cli-v0.4.0", "rivetctl-v0.11.0", "rivet-welcome-v0.4.0"],
+    );
+  });
+
+  it("gives each app its release under the new name, installing the new command", () => {
+    const latest = Object.fromEntries(selectReleases(raw, releaseApps).map((r) => [r.slug, r]));
+    assert.deepEqual([latest.manager.tag, latest.tui.tag, latest.build.tag], ["rivet-manager-v0.14.0", "rivet-tui-v0.12.0", "rivet-build-v0.5.0"]);
+    for (const [slug, program] of [["manager", "rivet-manager"], ["tui", "rivet-tui"], ["build", "rivet-build"]]) {
+      assert.equal(programFor(releaseApps.find((app) => app.slug === slug)!, latest[slug]), program);
+    }
   });
 });
 

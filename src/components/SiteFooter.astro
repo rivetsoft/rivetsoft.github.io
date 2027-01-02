@@ -66,7 +66,7 @@ const social = [
                       ) : app.comingSoon ? (
                         <span class="rf-soon"><a href={url(app.page!)}>{app.name}</a> <span class="badge badge-soon">Soon</span></span>
                       ) : (
-                        <a href={url(`${app.slug}/`)}>{app.name}</a>
+                        <a href={url(app.page ?? `${app.slug}/`)}>{app.name}</a>
                       )}
                     </li>
                   ))}
@@ -107,6 +107,7 @@ const social = [
         <ul>
           <li><a href={url("docs/apps/install/")}>Install</a></li>
           <li><a href={url("manager/")}>Rivet Manager</a></li>
+          <li><a href={url("tui/")}>Rivet Manager TUI</a></li>
           {welcomeSoon.map((app) => (
             <li data-en-only="true"><span class="rf-soon">{app.name} <span class="badge badge-soon">Soon</span></span></li>
           ))}

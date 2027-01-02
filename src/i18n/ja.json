@@ -135,6 +135,10 @@
     "message": "詳細、ちょっと見せて。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "make_check_screenshot_and_release_9503b5": {
+    "message": "アプリの作成、チェック、スクリーンショット、リリースまで。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "graphics_and_media_31671d": {
     "message": "グラフィックとメディア",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -189,6 +193,10 @@
   },
   "about_42a17b": {
     "message": "{0}について",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_the_terminal_rivet_manager_45491f": {
+    "message": "ターミナルで使うなら：Rivet Manager TUI",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "view_all_apps_de5347": {
@@ -403,8 +411,8 @@
     "message": "ひとつでも、全部でも。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "files_ftp_notes_edit_terminal_c0cc56": {
-    "message": "Files、FTP、Notes、Edit、Terminal、Color、Snip、Vice、Calendar、Fetch、Icons、Cursors、Long Shot、Reader、Cinema。どれも単体ですぐれもの。",
+  "files_ftp_notes_edit_terminal_b9cedb": {
+    "message": "Files、FTP、Notes、Edit、Terminal、Color、Snip、Vice、Calendar、Fetch、Build、Icons、Cursors、Long Shot、Reader、Cinema。どれも単体ですぐれもの。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "see_the_apps_53a1cc": {
@@ -601,10 +609,6 @@
   },
   "make_your_own_rivetsoft_app_baea43": {
     "message": "私たちのアプリと同じクレートで自分のRivetsoftアプリを作ったり、Rivet Shellのプラグインを作ったりできます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_rivet_command_d94969": {
-    "message": "rivetコマンド",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_crates_d6ac37": {
@@ -2139,12 +2143,12 @@
     "message": "キー、保存、ソースからのビルド",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "installs_and_updates_rivet_shell_b30367": {
-    "message": "Rivet Shellとアプリのインストールと更新を行い、ダウンロードはそれぞれ公開されたsha256と照合し、新しいものがあればトレイからお知らせします。パスワードは不要です。",
+  "installs_and_updates_rivetsoft_s_c65ad1": {
+    "message": "Rivetsoftアプリのインストールと更新を行い、ダウンロードはそれぞれ公開されたsha256と照合し、新しいものがあればトレイからお知らせします。パスワードは不要です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "installs_and_updates_rivet_shell_b5a155": {
-    "message": "Rivet Shellとアプリのインストールと更新を行い、ダウンロードはそれぞれ公開されたsha256と照合し、新しいものがあればトレイからお知らせします。パスワードは不要です。使うかどうかは自由で、どのアプリもそれぞれのリリースからインストールできます。以前はRivet Welcomeという名前でした。",
+  "installs_and_updates_rivetsoft_s_fee8c3": {
+    "message": "Rivetsoftアプリのインストールと更新を行い、ダウンロードはそれぞれ公開されたsha256と照合し、新しいものがあればトレイからお知らせします。パスワードは不要です。使うかどうかは自由で、どのアプリもそれぞれのリリースからインストールできます。以前はRivet Welcomeという名前でした。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "one_window_for_all_your_912019": {
@@ -2585,178 +2589,6 @@
   },
   "on_9b6bc1": {
     "message": "{2}<0>：{1} {0}</0>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_update_remove_and_build_30d5f4": {
-    "message": "Rivetsoftアプリのインストール、更新、削除、ビルドを全画面のリストで、スクリプト用には1コマンドずつ。AIアシスタントもrivetctl mcpから同じことができ、確認するまでは何も変わりません。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "easy_app_management_without_the_6c4bfc": {
-    "message": "アプリ管理をかんたんに…アプリなしで。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_s_list_of_rivetsoft_dfcf76": {
-    "message": "Rivet TerminalでのrivetctlのRivetsoftアプリ一覧。Rivet NotesとRivet Terminalにアップデートあり",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_updating_rivet_notes_and_52cb59": {
-    "message": "Rivet NotesとRivet Terminalを更新中のrivetctl。それぞれダウンロードの進捗つき",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "every_app_in_one_list_abf898": {
-    "message": "全アプリをひとつのリストに。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_s_installed_and_what_aaa32d": {
-    "message": "インストール済みのものと、Stable、Alpha、Edgeそれぞれで入手できるもの。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "enter_installs_or_updates_the_d92cf2": {
-    "message": "Enterで選んだアプリをインストールまたは更新、Uですべてのアップデートをインストール",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "m_opens_a_menu_of_bd7765": {
-    "message": "mでそのアプリにできることのメニュー、?でキー一覧",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "each_download_is_checked_against_ba5f94": {
-    "message": "ダウンロードはまず公開されたsha256と照合",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "no_password_programs_go_in_9e21e2": {
-    "message": "パスワード不要：プログラムは~/.local/binに、あなただけのために",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "choosing_rivet_terminal_s_channel_c9781e": {
-    "message": "rivetctlでRivet Terminalのチャンネルを選ぶ：Stable、Alpha、Edge、またはRivet Managerと同じ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "a_channel_for_each_app_4f3aa9": {
-    "message": "アプリごとにチャンネル。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "or_keep_one_at_the_4c8a44": {
-    "message": "今のバージョンに固定することも。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "stable_alpha_or_edge_a_6c70fe": {
-    "message": "Stable、Alpha、またはEdge：最新のコードを毎晩ビルドしたもの",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "p_keeps_an_app_at_f89923": {
-    "message": "pでアプリを今のバージョンに固定。解除するまで更新は待機",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_reads_the_same_f16166": {
-    "message": "Rivet Managerも同じ設定を読むので、両者の食い違いはありません",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_building_rivet_notes_from_b177ad": {
-    "message": "Rivet Notesをソースからビルド中のrivetctl：ログの上にcargoの進捗、336クレート中107",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "build_from_source_531edd": {
-    "message": "ソースからビルド。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "any_app_from_main_or_76b368": {
-    "message": "どのアプリも、mainや任意のブランチ、タグ、コミットから。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "b_builds_the_app_picked_d78e8f": {
-    "message": "bで選んだアプリをビルド、スペースで複数を選んで順にビルド",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "cargo_s_progress_and_log_3f5522": {
-    "message": "cargoの進捗とログをリアルタイムで、失敗したら最初のエラーを表示",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "esc_stops_the_build_and_ade111": {
-    "message": "Escでビルドを止め、インストール済みのものはそのまま",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "for_scripts_and_for_ai_08a060": {
-    "message": "スクリプトにも、AIアシスタントにも。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "every_action_is_a_command_94a0d3": {
-    "message": "どの操作もコマンドとして使え、rivetctl mcpがアシスタントに提供します。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "one_command_at_a_time_ac71ae": {
-    "message": "1コマンドずつ",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_install_update_remove_channel_2d5c07": {
-    "message": "rivetctl install、update、remove、channel、pin、build。--jsonでスクリプト用にJSONを出力。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "mcp_21593b": {
-    "message": "MCP",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "add_rivetctl_mcp_to_claude_326caa": {
-    "message": "rivetctl mcpをClaude、Codexなど任意のMCPクライアントにローカルサーバーとして追加すると、アプリの一覧表示、インストール、更新、削除ができます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "asks_first_a28a2e": {
-    "message": "まず確認",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "nothing_changes_until_the_assistant_07b019": {
-    "message": "アシスタントが何をするか説明したうえで、confirmをつけてもう一度呼ぶまで何も変わりません。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "doctor_e2a84a": {
-    "message": "Doctor",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_doctor_lists_what_each_967cfa": {
-    "message": "rivetctl doctorは、インストール済みの各アプリがこの環境で使えない機能と、それを入れるコマンドを一覧にします。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "commands_and_the_menu_ec46c0": {
-    "message": "コマンドとメニュー。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_same_installs_channels_and_0b4c99": {
-    "message": "同じインストール、チャンネル、バージョン固定をプロンプトから。リストでは全操作がキーひとつで。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_update_rivetctl_channel_edit_730a93": {
-    "message": "Rivet Terminalでのrivetctl update、rivetctl channel edit alpha、rivetctl list",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_update_channel_and_list_d9c4bc": {
-    "message": "rivetctl update、channel、list。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivetctl_s_menu_for_rivet_772a33": {
-    "message": "Rivet Notes用のrivetctlメニュー：インストールまたは更新、ソースからビルド、マーク、チャンネルを選択、このバージョンに固定、削除",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_menu_c9ae02": {
-    "message": "メニュー",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "everything_that_can_be_done_899a17": {
-    "message": "アプリにできることを全部、キーつきで。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_s_in_59dd1d": {
-    "message": "{0}の新機能",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "from_the_release_notes_every_d63feb": {
-    "message": "リリースノートより、{0}。<0>全バージョン</0>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "x86_64_builds_for_ubuntu_48c169": {
-    "message": "Ubuntu 22.04、Debian 12以降向けのx86_64ビルド：AppImageと、install.shでrivetctlを~/.local/binに置くアーカイブ。Rivet Managerからもインストールできます。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "commands_and_keys_ac085a": {
-    "message": "コマンドとキー",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_a_linux_desktop_af3eb9": {
@@ -3377,6 +3209,182 @@
   },
   "rivet_the_mascot_at_a_35363b": {
     "message": "ターミナルに向かうマスコットのRivet。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_update_remove_and_build_6018bf": {
+    "message": "Rivetsoftアプリのインストール、更新、削除、ビルドを全画面のリストで、スクリプト用には1コマンドずつ。AIアシスタントもrivet-tui mcpから同じことができ、確認するまでは何も変わりません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "easy_app_management_without_the_6c4bfc": {
+    "message": "アプリ管理をかんたんに…アプリなしで。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_update_remove_and_build_89e751": {
+    "message": "Rivetsoftアプリのインストール、更新、削除、ビルドを全画面のリストで、スクリプト用には1コマンドずつ。AIアシスタントもrivet-tui mcpから同じことができ、確認するまでは何も変わりません。ターミナルで使うRivet Managerです。以前はrivetctlという名前で、そのコマンドも当面は使えます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_s_list_de26b9": {
+    "message": "Rivet TerminalでのRivet Manager TUIのRivetsoftアプリ一覧。Rivet NotesとRivet Terminalにアップデートあり",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_updating_rivet_3a2f43": {
+    "message": "Rivet NotesとRivet Terminalを更新中のRivet Manager TUI。それぞれダウンロードの進捗つき",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_app_in_one_list_abf898": {
+    "message": "全アプリをひとつのリストに。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_installed_and_what_aaa32d": {
+    "message": "インストール済みのものと、Stable、Alpha、Edgeそれぞれで入手できるもの。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "enter_installs_or_updates_the_d92cf2": {
+    "message": "Enterで選んだアプリをインストールまたは更新、Uですべてのアップデートをインストール",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "m_opens_a_menu_of_bd7765": {
+    "message": "mでそのアプリにできることのメニュー、?でキー一覧",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_download_is_checked_against_ba5f94": {
+    "message": "ダウンロードはまず公開されたsha256と照合",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "no_password_programs_go_in_9e21e2": {
+    "message": "パスワード不要：プログラムは~/.local/binに、あなただけのために",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "choosing_rivet_terminal_s_channel_11a467": {
+    "message": "Rivet Manager TUIでRivet Terminalのチャンネルを選ぶ：Stable、Alpha、Edge、またはRivet Managerと同じ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_channel_for_each_app_4f3aa9": {
+    "message": "アプリごとにチャンネル。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_keep_one_at_the_4c8a44": {
+    "message": "今のバージョンに固定することも。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "stable_alpha_or_edge_a_6c70fe": {
+    "message": "Stable、Alpha、またはEdge：最新のコードを毎晩ビルドしたもの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "p_keeps_an_app_at_f89923": {
+    "message": "pでアプリを今のバージョンに固定。解除するまで更新は待機",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_reads_the_same_f16166": {
+    "message": "Rivet Managerも同じ設定を読むので、両者の食い違いはありません",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_building_rivet_6232a8": {
+    "message": "Rivet Notesをソースからビルド中のRivet Manager TUI：ログの上にcargoの進捗、362クレート中75",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "build_from_source_531edd": {
+    "message": "ソースからビルド。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "any_app_from_main_or_76b368": {
+    "message": "どのアプリも、mainや任意のブランチ、タグ、コミットから。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "b_builds_the_app_picked_d78e8f": {
+    "message": "bで選んだアプリをビルド、スペースで複数を選んで順にビルド",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cargo_s_progress_and_log_3f5522": {
+    "message": "cargoの進捗とログをリアルタイムで、失敗したら最初のエラーを表示",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "esc_stops_the_build_and_ade111": {
+    "message": "Escでビルドを止め、インストール済みのものはそのまま",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_scripts_and_for_ai_08a060": {
+    "message": "スクリプトにも、AIアシスタントにも。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_action_is_a_command_0bb245": {
+    "message": "どの操作もコマンドとして使え、rivet-tui mcpがアシスタントに提供します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_command_at_a_time_ac71ae": {
+    "message": "1コマンドずつ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_tui_install_update_remove_ec6cc3": {
+    "message": "rivet-tui install、update、remove、channel、pin、build。--jsonでスクリプト用にJSONを出力。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mcp_21593b": {
+    "message": "MCP",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_rivet_tui_mcp_to_24f74a": {
+    "message": "rivet-tui mcpをClaude、Codexなど任意のMCPクライアントにローカルサーバーとして追加すると、アプリの一覧表示、インストール、更新、削除ができます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "asks_first_a28a2e": {
+    "message": "まず確認",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_changes_until_the_assistant_07b019": {
+    "message": "アシスタントが何をするか説明したうえで、confirmをつけてもう一度呼ぶまで何も変わりません。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "doctor_e2a84a": {
+    "message": "Doctor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_tui_doctor_lists_what_a27465": {
+    "message": "rivet-tui doctorは、インストール済みの各アプリがこの環境で使えない機能と、それを入れるコマンドを一覧にします。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "commands_and_the_menu_ec46c0": {
+    "message": "コマンドとメニュー。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_same_installs_channels_and_0b4c99": {
+    "message": "同じインストール、チャンネル、バージョン固定をプロンプトから。リストでは全操作がキーひとつで。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_tui_update_rivet_tui_211f54": {
+    "message": "Rivet Terminalでのrivet-tui update、rivet-tui channel edit alpha、rivet-tui pin notes、rivet-tui remove color",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_tui_update_channel_pin_b32174": {
+    "message": "rivet-tui update、channel、pin、remove。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_s_menu_1c8d84": {
+    "message": "Rivet Notes用のRivet Manager TUIメニュー：インストールまたは更新、ソースからビルド、マーク、チャンネルを選択、このバージョンに固定、削除",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_menu_c9ae02": {
+    "message": "メニュー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "everything_that_can_be_done_899a17": {
+    "message": "アプリにできることを全部、キーつきで。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_in_59dd1d": {
+    "message": "{0}の新機能",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_the_release_notes_every_d63feb": {
+    "message": "リリースノートより、{0}。<0>全バージョン</0>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_has_x86_64_builds_723438": {
+    "message": "Ubuntu 22.04、Debian 12以降向けのx86_64ビルドがあります。AppImageか、install.shでコマンドを~/.local/binに置くアーカイブをダウンロードできます。Rivet Managerからもインストールできます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "commands_and_keys_ac085a": {
+    "message": "コマンドとキー",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "open_an_archive_and_walk_6750a2": {

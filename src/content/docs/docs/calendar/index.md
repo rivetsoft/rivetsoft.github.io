@@ -81,11 +81,11 @@ rivet-calendar reminders                    # reminders with no window (Calendar
 | `calendar_add_event` | Adds an event, repeating or not |
 | `calendar_change_event` | Changes an event |
 
-Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivetctl mcp` offers the same tools with the other apps'.
+Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivet-tui mcp` offers the same tools with the other apps'.
 
 ## Get it
 
-Rivet Calendar is an alpha: its releases are pre-releases. The current downloads are on the [Calendar page](/calendar/), and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
+Rivet Calendar is an alpha: its releases are pre-releases. The current downloads are on the [Calendar page](/calendar/), and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:
 
 ```sh
 utilities/rivet-dev install calendar

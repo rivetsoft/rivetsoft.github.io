@@ -35,12 +35,19 @@ test("held apps stay off the site, its menus and the install guide", () => {
   }
 });
 
-test("the Arch repository's packages are the seventeen released apps, with no coming soon app", () => {
+test("the Arch repository's packages are the eighteen released apps, with no coming soon app", () => {
   assert.deepEqual(archApps.map(archPackageFor).sort(), [
-    "rivet-calendar", "rivet-cinema", "rivet-color", "rivet-cursors", "rivet-edit", "rivet-fetch", "rivet-files", "rivet-ftp", "rivet-longshot",
-    "rivet-manager", "rivet-notes", "rivet-reader", "rivet-shell", "rivet-snip", "rivet-terminal", "rivet-vice", "rivetctl",
+    "rivet-build", "rivet-calendar", "rivet-cinema", "rivet-color", "rivet-cursors", "rivet-edit", "rivet-fetch", "rivet-files", "rivet-ftp", "rivet-longshot",
+    "rivet-manager", "rivet-notes", "rivet-reader", "rivet-shell", "rivet-snip", "rivet-terminal", "rivet-tui", "rivet-vice",
   ]);
   assert.ok(archApps.every((app) => !app.comingSoon));
+});
+
+test("Rivet Manager TUI is listed directly after Rivet Manager", () => {
+  for (const list of [apps, releaseApps, installApps, archApps]) {
+    const slugs = list.map((app) => app.slug);
+    assert.equal(slugs[slugs.indexOf("manager") + 1], "tui");
+  }
 });
 
 test("coming soon apps are listed, but get no page, menu link, download or install line", () => {
@@ -62,6 +69,18 @@ test("Riveting is listed with the apps, coming soon, and links to its own page w
   assert.equal(riveting.comingSoon, true);
   assert.equal(riveting.page, "riveting/");
   assert.ok(!pageApps.includes(riveting), "Riveting's page is its own, not an app page");
+});
+
+test("Rivet Build is listed after Rivet Fetch, released, and links to its page in the docs with no app page of its own", () => {
+  const build = apps.find((app) => app.slug === "build")!;
+  for (const list of [apps, releaseApps, installApps, archApps]) {
+    const slugs = list.map((app) => app.slug);
+    assert.equal(slugs[slugs.indexOf("fetch") + 1], "build");
+  }
+  assert.equal(build.page, "docs/developers/rivet-command/");
+  assert.ok(!build.comingSoon);
+  assert.ok(!pageApps.includes(build));
+  assert.ok(build.line && build.summary);
 });
 
 test("slugs are unique across every app, held ones included", () => {

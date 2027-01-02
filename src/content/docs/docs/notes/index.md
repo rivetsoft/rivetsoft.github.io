@@ -167,7 +167,7 @@ The button at the far right of the toolbar, F11, or View, Peek opens a panel abo
 | `notes_write_note` | Writes a note whole, new or replacing one |
 | `notes_tick_todo` | Ticks or unticks a todo |
 
-Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivetctl mcp` offers the same tools with the other apps'.
+Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivet-tui mcp` offers the same tools with the other apps'.
 
 ## Keys
 

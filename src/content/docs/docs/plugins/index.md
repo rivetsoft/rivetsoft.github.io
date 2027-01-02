@@ -18,7 +18,7 @@ people have shared.
   there reaches every app it adds to.
 - **In Rivet Shell:** on Settings' Plugins page, choose Get Plugins.
 - **In Rivet Manager:** its Plugins view lists what you have and what you can install.
-- **In a terminal:** `rivetctl plugin install ID` for the apps, or `rivet-shell plugin install ID`
+- **In a terminal:** `rivet-tui plugin install ID` for the apps, or `rivet-shell plugin install ID`
   for Rivet Shell.
 
 Each plugin shows what it may see and change before you install it.

@@ -47,6 +47,8 @@ export interface AppEntry {
   nav: boolean;
   /** Short header label. Defaults to the name. */
   navLabel?: string;
+  /** Its words, when rivetsoft/apps has none for it yet. Words in src/data/copy.json win over these. */
+  words?: Words;
   /** One line for the Apps menu and the cards: the app's headline, from src/data/copy.json. */
   line: string;
   /** Home index and generic page. Also the meta description. The line under the headline, from src/data/copy.json. */
@@ -54,7 +56,7 @@ export interface AppEntry {
   /** Set when this is an idea, not an app in the repository yet. */
   laterPhrase?: string;
   /** Which long page to render. Omit for the short generic page. */
-  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "rivetctl" | "calendar" | "snip";
+  template?: "files" | "ftp" | "notes" | "shell" | "softcore" | "edit" | "terminal" | "manager" | "color" | "longshot" | "reader" | "cinema" | "greeter" | "tui" | "calendar" | "snip";
   /** Home-card screenshot in src/assets/screenshots. */
   cardShot?: string;
   cardAlt?: string;
@@ -98,8 +100,8 @@ export interface AppEntry {
   comingSoon?: boolean;
   /**
    * A page of its own outside the app pages, under public paths such as riveting/ (Riveting's
-   * page belongs with Burrow Bubble). A coming soon app with one links there in the menus and lists,
-   * still with no download or install line.
+   * page belongs with Burrow Bubble, and Rivet Build's is in the Developers docs). The menus and lists
+   * link there. A coming soon app with one still has no download or install line.
    */
   page?: string;
   /** schema.org applicationCategory. */
@@ -127,7 +129,7 @@ export function featureRequestFor(app: { name: string }): string {
 
 /**
  * Each app's public words, from rivetsoft/apps: its headline, the line under it and its short
- * summary, written there by `rivet copy sync` and vendored here by `npm run copy:sync`. Change them
+ * summary, written there by `rivet-build copy sync` and vendored here by `npm run copy:sync`. Change them
  * in the app's Cargo.toml, never here (docs/copy.md in rivetsoft/apps).
  */
 export type Words = { name?: string; headline: string; line?: string; short?: string; promo?: string; note?: string; pending?: boolean };
@@ -231,6 +233,35 @@ utilities/rivet-dev install shell`,
     source: `cargo build --release -p rivet-manager
 ./target/release/rivet-manager
 utilities/rivet-dev install manager`,
+  },
+  {
+    slug: "tui",
+    spotlight: "welcome",
+    template: "tui",
+    name: "Rivet Manager TUI",
+    tagPrefixes: ["rivet-tui-v", "rivetctl-v"],
+    renamedFrom: { name: "rivetctl", tagPrefix: "rivetctl-v", program: "rivetctl" },
+    program: "rivet-tui",
+    nav: false,
+    applicationCategory: "UtilitiesApplication",
+    icon: "rivet-tui.svg",
+    readme: "apps/rivet-tui/README.md",
+    homePoints: [
+      { icon: "pager", text: "A full-screen list of every app, or one command at a time" },
+      { icon: "bolt", text: "The same installs as Rivet Manager, so they never disagree" },
+      { icon: "tamagotchi", text: "Build an app from any branch, tag or commit" },
+    ],
+    homeShots: [
+      { file: "screenshots/rivet-tui-wide.png", alt: "Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with two updates" },
+      { file: "screenshots/rivet-tui-progress-wide.png", alt: "Rivet Manager TUI updating Rivet Notes and Rivet Terminal, with the download's progress" },
+      { file: "screenshots/rivet-tui-build-wide.png", alt: "Rivet Manager TUI building Rivet Notes from source, 75 of 362 crates" },
+    ],
+    cardShot: "rivet-tui-wide.png",
+    cardAlt: "Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with two updates",
+    cardCaption: "Rivet Manager TUI in Rivet Terminal, with two updates.",
+    source: `cargo build --release -p rivet-tui
+./target/release/rivet-tui
+./target/release/rivet-tui mcp`,
   },
   {
     slug: "files",
@@ -502,6 +533,22 @@ utilities/rivet-dev install color`,
     ],
   },
   {
+    slug: "build",
+    icon: "rivet-build.svg",
+    category: "development",
+    page: "docs/developers/rivet-command/",
+    words: {
+      headline: "Make, check, screenshot and release an app.",
+      line: "Rivet Build makes a new Rivetsoft app, runs it, checks it, draws its pictures, bundles it and releases it.",
+    },
+    name: "Rivet Build",
+    tagPrefixes: ["rivet-build-v", "rivet-cli-v"],
+    renamedFrom: { name: "Rivet CLI", tagPrefix: "rivet-cli-v", program: "rivet" },
+    nav: false,
+    applicationCategory: "DeveloperApplication",
+    readme: "apps/rivet-build/README.md",
+  },
+  {
     slug: "icons",
     homeShots: [
       { file: "shell/settings-dynamic-icons.jpg", alt: "The same icons in Rivet Shell's Appearance page: apps, folders and files on matching tiles, with a choice of shape and finish" },
@@ -685,35 +732,6 @@ utilities/rivet-dev install cinema`,
       { file: "screenshots/rivet-greeter-error-wide.png", alt: "Rivet Greeter after a wrong password, with the field outlined in red" },
     ],
   },
-  {
-    slug: "rivetctl",
-    spotlight: "welcome",
-    template: "rivetctl",
-    name: "rivetctl",
-    tagPrefixes: ["rivetctl-v"],
-    program: "rivetctl",
-    archPackage: "rivetctl",
-    nav: false,
-    applicationCategory: "UtilitiesApplication",
-    icon: "rivetctl.svg",
-    readme: "apps/rivetctl/README.md",
-    homePoints: [
-      { icon: "pager", text: "A full-screen list of every app, or one command at a time" },
-      { icon: "bolt", text: "The same installs as Rivet Manager, so they never disagree" },
-      { icon: "tamagotchi", text: "Build an app from any branch, tag or commit" },
-    ],
-    homeShots: [
-      { file: "screenshots/rivetctl-wide.png", alt: "rivetctl's list of Rivetsoft's apps in Rivet Terminal, with two updates" },
-      { file: "screenshots/rivetctl-progress-wide.png", alt: "rivetctl updating Rivet Notes and Rivet Terminal, with the download's progress" },
-      { file: "screenshots/rivetctl-build-wide.png", alt: "rivetctl building Rivet Notes from source, 107 of 336 crates" },
-    ],
-    cardShot: "rivetctl-wide.png",
-    cardAlt: "rivetctl's list of Rivetsoft's apps in Rivet Terminal, with two updates",
-    cardCaption: "rivetctl in Rivet Terminal, with two updates.",
-    source: `cargo build --release -p rivetctl
-./target/release/rivetctl
-./target/release/rivetctl mcp`,
-  },
   // Coming soon, with docs but no page yet.
   {
     slug: "mail",
@@ -786,16 +804,22 @@ utilities/rivet-dev install cinema`,
 ];
 
 /** Every app, held ones included, with its words: the headline as its line, and the plain line under it as its summary. The site reads apps. */
-export const allApps: AppEntry[] = listed.map((app) => ({ ...app, line: wordsFor(app.slug).headline, summary: wordsFor(app.slug).line ?? "" }));
+export const allApps: AppEntry[] = listed.map((app) => {
+  const { headline, line } = words.apps[app.slug] ?? app.words ?? wordsFor(app.slug);
+  return { ...app, line: headline, summary: line ?? "" };
+});
 
 /** The apps the site shows: every app but the held ones. Coming soon ones are listed too. */
 export const apps: AppEntry[] = allApps.filter((app) => !app.held);
 
-/** The apps with a page of their own: every listed app but the coming soon ones. */
-export const pageApps = apps.filter((app) => !app.comingSoon);
+/** The apps that are out: every listed app but the coming soon ones. */
+export const outApps = apps.filter((app) => !app.comingSoon);
+
+/** The apps with an app page, at /{slug}/: the ones that are out, but for one whose page is elsewhere. */
+export const pageApps = outApps.filter((app) => !app.page);
 
 /** Every app released from rivetsoft/apps. */
-export const releaseApps = pageApps.filter((app) => app.tagPrefixes.length > 0);
+export const releaseApps = outApps.filter((app) => app.tagPrefixes.length > 0);
 
 /** The apps the install guide lists, in its order: every released app that installs for one person. */
 export const installApps = releaseApps.filter((app) => !app.systemInstall);
@@ -808,7 +832,7 @@ export function programFor(app: { slug: string; program?: string; renamedFrom?: 
 
 /** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
  *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
-const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "calendar", "color", "fetch", "cursors", "snip", "vice", "shell", "reader", "longshot", "cinema", "rivetctl"];
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "tui", "calendar", "color", "fetch", "build", "cursors", "snip", "vice", "shell", "reader", "longshot", "cinema"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
 
 /** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */

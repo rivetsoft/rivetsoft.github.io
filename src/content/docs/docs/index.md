@@ -25,8 +25,8 @@ For the full experience, [install Rivetsoft](/docs/desktop/install/) from your d
 - **Rivet Shell** is the panel, dock, launcher, widgets and wallpaper. It runs on Softcore, and on niri, Hyprland or Sway.
 - **Rivet Greeter** is the login screen for greetd, in the wallpaper and colors you chose last.
 - **Rivet Lockbox** is the keyring, which keeps the passwords apps save.
-- **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader**, **Long Shot** and **Cinema** are apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal. **Rivet Icons** and **Rivet Cursors** bring Rivetsoft's icons and pointers to other desktops.
-- **Rivet Manager** installs and updates apps, and **rivetctl** does the same in the terminal.
+- **Rivet Files**, **FTP**, **Notes**, **Edit**, **Terminal**, **Color**, **Snip**, **Vice**, **Calendar**, **Reader**, **Long Shot** and **Cinema** are apps, and **Rivet Fetch** (`rivetfetch`) is a system summary for the terminal. **Rivet Icons** and **Rivet Cursors** bring Rivetsoft's icons and pointers to other desktops, and **[Rivet Build](/docs/developers/rivet-command/)** (`rivet-build`) is for making apps of your own.
+- **Rivet Manager** installs and updates apps, and **Rivet Manager TUI** does the same in the terminal.
 - **[Rivet Mixtape](/docs/mixtape/)** is the whole desktop on one disc, based on CachyOS: try it live, then install it.
 
 Rivetsoft's apps have [pages of their own](/apps/), along with the ones still coming.

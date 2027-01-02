@@ -12,7 +12,7 @@ Rivetsoft is four repositories on GitHub:
 
 Read [the Rivetsoft ethos](/docs/contributing/ethos/) first. It's short, and it explains most of the rules below.
 
-To make an app of your own, start with [Developers](/docs/developers/): the `rivet` command, the parts of an app window, and the crates.
+To make an app of your own, start with [Developers](/docs/developers/): Rivet Build, the parts of an app window, and the crates.
 
 ## What's welcome
 
@@ -90,11 +90,11 @@ target/debug/rivet-notes --screenshot out.png
 
 Run `cargo build` first: `cargo check` and `cargo clippy` don't rebuild the program, so the picture would show the old code. Environment variables set the scene: which popup is open, which page, a theme, a search. Rivet Shell's start with `RIVET_SHELL_` (`RIVET_SHELL_POPUP`, `RIVET_SHELL_PAGE`, `RIVET_SHELL_THEME`), and each app has its own, such as `RIVET_LONGSHOT_DETAILS`. `RIVET_SHOT_SIZE=1440x900` and `RIVET_SHOT_SCALE=2` change the picture's size. If a feature can't be reached by an existing variable, add one beside the others.
 
-Screenshot runs use sample data and never save settings. A screenshot proves how something draws, not that it works on a live desktop, so say which one you checked. `rivet help` lists the commands that rebuild every README picture, and [`rivet shot`](/docs/developers/rivet-command/) draws one app's.
+Screenshot runs use sample data and never save settings. A screenshot proves how something draws, not that it works on a live desktop, so say which one you checked. `rivet-build help` lists the commands that rebuild every README picture, and [`rivet-build shot`](/docs/developers/rivet-command/) draws one app's.
 
 ## Changelogs
 
-For anything a person would notice, add a new file `apps/<app>/changes/<short-name>.md` with one or more bullets, written for that person: what they can now do, not what the code does. Don't edit `CHANGELOG.md`: a release writes the fragments into it, so two pull requests never touch the same file. `rivet changes APP` shows what the next release will say. Don't change version numbers or tag by hand either.
+For anything a person would notice, add a new file `apps/<app>/changes/<short-name>.md` with one or more bullets, written for that person: what they can now do, not what the code does. Don't edit `CHANGELOG.md`: a release writes the fragments into it, so two pull requests never touch the same file. `rivet-build changes APP` shows what the next release will say. Don't change version numbers or tag by hand either.
 
 Use American spelling everywhere: color, behavior, canceled. A test fails if Rivet Files' README or changelog has the British forms.
 

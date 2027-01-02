@@ -142,6 +142,10 @@
     "description": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Rivet Fetch. 'Deets' is slang for details and 'them' is deliberately casual; use your language's casual slang. Shown on 82 pages.",
     "note": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Rivet Fetch. 'Deets' is slang for details and 'them' is deliberately casual; use your language's casual slang."
   },
+  "make_check_screenshot_and_release_9503b5": {
+    "message": "Make, check, screenshot and release an app.",
+    "description": "Shown on 82 pages."
+  },
   "graphics_and_media_31671d": {
     "message": "Graphics and media",
     "description": "Shown on 82 pages."
@@ -193,8 +197,8 @@
   },
   "easy_app_management_with_an_4324a8": {
     "message": "Easy app management… with an app!",
-    "description": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Rivet Manager. A pair with rivetctl's '… without the app.'; keep them parallel. Shown on 82 pages.",
-    "note": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Rivet Manager. A pair with rivetctl's '… without the app.'; keep them parallel."
+    "description": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Rivet Manager. A pair with Rivet Manager TUI's '… without the app.'; keep them parallel. Shown on 82 pages.",
+    "note": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Rivet Manager. A pair with Rivet Manager TUI's '… without the app.'; keep them parallel."
   },
   "install_fd6c3e": {
     "message": "Install",
@@ -203,6 +207,10 @@
   "about_42a17b": {
     "message": "About {0}",
     "description": "Shown on 82 pages. Keep {0}, {1}: a date, version, heading or product name goes there."
+  },
+  "in_the_terminal_rivet_manager_45491f": {
+    "message": "In the terminal: Rivet Manager TUI",
+    "description": "Shown on 82 pages."
   },
   "view_all_apps_de5347": {
     "message": "View all Apps",
@@ -422,8 +430,8 @@
     "description": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Plain promise: each app works on its own or together. Shown on /.",
     "note": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Plain promise: each app works on its own or together."
   },
-  "files_ftp_notes_edit_terminal_c0cc56": {
-    "message": "Files, FTP, Notes, Edit, Terminal, Color, Snip, Vice, Calendar, Fetch, Icons, Cursors, Long Shot, Reader and Cinema, each great on its own.",
+  "files_ftp_notes_edit_terminal_b9cedb": {
+    "message": "Files, FTP, Notes, Edit, Terminal, Color, Snip, Vice, Calendar, Fetch, Build, Icons, Cursors, Long Shot, Reader and Cinema, each great on its own.",
     "description": "Shown on /."
   },
   "see_the_apps_53a1cc": {
@@ -621,10 +629,6 @@
   "make_your_own_rivetsoft_app_baea43": {
     "message": "Make your own Rivetsoft app with the crates ours are built on, or a plugin for Rivet Shell.",
     "description": "Shown on /."
-  },
-  "the_rivet_command_d94969": {
-    "message": "The rivet command",
-    "description": "Shown on 61 pages."
   },
   "the_crates_d6ac37": {
     "message": "The crates",
@@ -2162,12 +2166,12 @@
     "message": "Keys, saving and building from source",
     "description": "Shown on /longshot/."
   },
-  "installs_and_updates_rivet_shell_b30367": {
-    "message": "Installs and updates Rivet Shell and the apps, checks each download against its published sha256, and tells you from the tray when there's something new. No password needed.",
+  "installs_and_updates_rivetsoft_s_c65ad1": {
+    "message": "Installs and updates Rivetsoft's apps, checks each download against its published sha256, and tells you from the tray when there's something new. No password needed.",
     "description": "Shown on /manager/."
   },
-  "installs_and_updates_rivet_shell_b5a155": {
-    "message": "Installs and updates Rivet Shell and the apps, checks each download against its published sha256, and tells you from the tray when there's something new. No password needed. It's optional: every app can still be installed from its own release. It used to be called Rivet Welcome.",
+  "installs_and_updates_rivetsoft_s_fee8c3": {
+    "message": "Installs and updates Rivetsoft's apps, checks each download against its published sha256, and tells you from the tray when there's something new. No password needed. It's optional: every app can still be installed from its own release. It used to be called Rivet Welcome.",
     "description": "Shown on /manager/."
   },
   "one_window_for_all_your_912019": {
@@ -2609,179 +2613,6 @@
   "on_9b6bc1": {
     "message": "On {2}<0>: {1} {0}</0>",
     "description": "Shown on /releases/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
-  },
-  "install_update_remove_and_build_30d5f4": {
-    "message": "Install, update, remove and build Rivetsoft's apps in a full-screen list, or one command at a time for scripts. An AI assistant can do the same through rivetctl mcp, and nothing changes until it confirms.",
-    "description": "Shown on /rivetctl/."
-  },
-  "easy_app_management_without_the_6c4bfc": {
-    "message": "Easy app management… without the app.",
-    "description": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. rivetctl, the command-line twin of Rivet Manager's '… with an app!'; keep them parallel. Shown on /rivetctl/.",
-    "note": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. rivetctl, the command-line twin of Rivet Manager's '… with an app!'; keep them parallel."
-  },
-  "rivetctl_s_list_of_rivetsoft_dfcf76": {
-    "message": "rivetctl's list of Rivetsoft's apps in Rivet Terminal, with updates for Rivet Notes and Rivet Terminal",
-    "description": "Shown on /rivetctl/."
-  },
-  "rivetctl_updating_rivet_notes_and_52cb59": {
-    "message": "rivetctl updating Rivet Notes and Rivet Terminal, each with its download's progress",
-    "description": "Shown on /rivetctl/."
-  },
-  "every_app_in_one_list_abf898": {
-    "message": "Every app in one list.",
-    "description": "Shown on /rivetctl/."
-  },
-  "what_s_installed_and_what_aaa32d": {
-    "message": "What's installed, and what Stable, Alpha and Edge each offer.",
-    "description": "Shown on /rivetctl/."
-  },
-  "enter_installs_or_updates_the_d92cf2": {
-    "message": "Enter installs or updates the app picked, U installs every update",
-    "description": "Shown on /rivetctl/."
-  },
-  "m_opens_a_menu_of_bd7765": {
-    "message": "m opens a menu of what can be done with it, ? lists the keys",
-    "description": "Shown on /rivetctl/."
-  },
-  "each_download_is_checked_against_ba5f94": {
-    "message": "Each download is checked against its published sha256 first",
-    "description": "Shown on /rivetctl/."
-  },
-  "no_password_programs_go_in_9e21e2": {
-    "message": "No password: programs go in ~/.local/bin, for you alone",
-    "description": "Shown on /rivetctl/."
-  },
-  "choosing_rivet_terminal_s_channel_c9781e": {
-    "message": "Choosing Rivet Terminal's channel in rivetctl: Stable, Alpha, Edge or Rivet Manager's",
-    "description": "Shown on /rivetctl/."
-  },
-  "a_channel_for_each_app_4f3aa9": {
-    "message": "A channel for each app.",
-    "description": "Shown on /rivetctl/."
-  },
-  "or_keep_one_at_the_4c8a44": {
-    "message": "Or keep one at the version it has.",
-    "description": "Shown on /rivetctl/."
-  },
-  "stable_alpha_or_edge_a_6c70fe": {
-    "message": "Stable, Alpha, or Edge: a build of the newest code every night",
-    "description": "Shown on /rivetctl/."
-  },
-  "p_keeps_an_app_at_f89923": {
-    "message": "p keeps an app at its version; its update waits until you let it go",
-    "description": "Shown on /rivetctl/."
-  },
-  "rivet_manager_reads_the_same_f16166": {
-    "message": "Rivet Manager reads the same settings, so the two never disagree",
-    "description": "Shown on /rivetctl/."
-  },
-  "rivetctl_building_rivet_notes_from_b177ad": {
-    "message": "rivetctl building Rivet Notes from source: cargo's progress, 107 of 336 crates, over its log",
-    "description": "Shown on /rivetctl/."
-  },
-  "build_from_source_531edd": {
-    "message": "Build from source.",
-    "description": "Shown on /rivetctl/."
-  },
-  "any_app_from_main_or_76b368": {
-    "message": "Any app, from main or any branch, tag or commit.",
-    "description": "Shown on /rivetctl/."
-  },
-  "b_builds_the_app_picked_d78e8f": {
-    "message": "b builds the app picked; Space marks several to build in a row",
-    "description": "Shown on /rivetctl/."
-  },
-  "cargo_s_progress_and_log_3f5522": {
-    "message": "cargo's progress and log as it goes, and its first error if it fails",
-    "description": "Shown on /rivetctl/."
-  },
-  "esc_stops_the_build_and_ade111": {
-    "message": "Esc stops the build and leaves what was installed as it was",
-    "description": "Shown on /rivetctl/."
-  },
-  "for_scripts_and_for_ai_08a060": {
-    "message": "For scripts, and for AI assistants.",
-    "description": "Shown on /rivetctl/."
-  },
-  "every_action_is_a_command_94a0d3": {
-    "message": "Every action is a command too, and rivetctl mcp serves them to an assistant.",
-    "description": "Shown on /rivetctl/."
-  },
-  "one_command_at_a_time_ac71ae": {
-    "message": "One command at a time",
-    "description": "Shown on /rivetctl/."
-  },
-  "rivetctl_install_update_remove_channel_2d5c07": {
-    "message": "rivetctl install, update, remove, channel, pin and build. --json prints JSON for scripts.",
-    "description": "Shown on /rivetctl/."
-  },
-  "mcp_21593b": {
-    "message": "MCP",
-    "description": "Shown on /rivetctl/."
-  },
-  "add_rivetctl_mcp_to_claude_326caa": {
-    "message": "Add rivetctl mcp to Claude, Codex or any MCP client as a local server: it lists the apps and installs, updates or removes them.",
-    "description": "Shown on /rivetctl/."
-  },
-  "asks_first_a28a2e": {
-    "message": "Asks first",
-    "description": "Shown on /rivetctl/."
-  },
-  "nothing_changes_until_the_assistant_07b019": {
-    "message": "Nothing changes until the assistant calls again with confirm set, after saying what it would do.",
-    "description": "Shown on /rivetctl/."
-  },
-  "doctor_e2a84a": {
-    "message": "Doctor",
-    "description": "Shown on /rivetctl/."
-  },
-  "rivetctl_doctor_lists_what_each_967cfa": {
-    "message": "rivetctl doctor lists what each installed app does without here, and the command that installs it.",
-    "description": "Shown on /rivetctl/."
-  },
-  "commands_and_the_menu_ec46c0": {
-    "message": "Commands, and the menu.",
-    "description": "Shown on /rivetctl/."
-  },
-  "the_same_installs_channels_and_0b4c99": {
-    "message": "The same installs, channels and kept versions from a prompt, and every action a key away in the list.",
-    "description": "Shown on /rivetctl/."
-  },
-  "rivetctl_update_rivetctl_channel_edit_730a93": {
-    "message": "rivetctl update, rivetctl channel edit alpha and rivetctl list in Rivet Terminal",
-    "description": "Shown on /rivetctl/."
-  },
-  "rivetctl_update_channel_and_list_d9c4bc": {
-    "message": "rivetctl update, channel and list.",
-    "description": "Shown on /rivetctl/."
-  },
-  "rivetctl_s_menu_for_rivet_772a33": {
-    "message": "rivetctl's menu for Rivet Notes: Install or Update, Build from Source, Mark, Choose Channel, Keep at This Version, Remove",
-    "description": "Shown on /rivetctl/."
-  },
-  "the_menu_c9ae02": {
-    "message": "The menu",
-    "description": "Shown on /rivetctl/."
-  },
-  "everything_that_can_be_done_899a17": {
-    "message": "Everything that can be done with an app, with its key.",
-    "description": "Shown on /rivetctl/."
-  },
-  "what_s_in_59dd1d": {
-    "message": "What's in {0}",
-    "description": "Shown on /rivetctl/. Keep {0}, {1}: a date, version, heading or product name goes there."
-  },
-  "from_the_release_notes_every_d63feb": {
-    "message": "From the release notes, {0}. <0>Every version</0>",
-    "description": "Shown on /rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
-  },
-  "x86_64_builds_for_ubuntu_48c169": {
-    "message": "x86_64 builds for Ubuntu 22.04, Debian 12 and newer: an AppImage, and an archive whose install.sh puts rivetctl in ~/.local/bin. Rivet Manager installs it too.",
-    "description": "Shown on /rivetctl/."
-  },
-  "commands_and_keys_ac085a": {
-    "message": "Commands and keys",
-    "description": "Shown on /rivetctl/."
   },
   "rivet_shell_a_linux_desktop_af3eb9": {
     "message": "Rivet Shell, a Linux desktop shell | Rivetsoft",
@@ -3402,6 +3233,183 @@
   "rivet_the_mascot_at_a_35363b": {
     "message": "Rivet, the mascot, at a terminal.",
     "description": "Shown on /terminal/."
+  },
+  "install_update_remove_and_build_6018bf": {
+    "message": "Install, update, remove and build Rivetsoft's apps in a full-screen list, or one command at a time for scripts. An AI assistant can do the same through rivet-tui mcp, and nothing changes until it confirms.",
+    "description": "Shown on /tui/."
+  },
+  "easy_app_management_without_the_6c4bfc": {
+    "message": "Easy app management… without the app.",
+    "description": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Rivet Manager TUI, the terminal twin of Rivet Manager's '… with an app!'; keep them parallel. Shown on /tui/.",
+    "note": "Playful line. Translate the joke, not the words: if the pun doesn't work in your language, write a line just as light that says the same true thing. Never claim more than the English does. Product names stay in English. Rivet Manager TUI, the terminal twin of Rivet Manager's '… with an app!'; keep them parallel."
+  },
+  "install_update_remove_and_build_89e751": {
+    "message": "Install, update, remove and build Rivetsoft's apps in a full-screen list, or one command at a time for scripts. An AI assistant can do the same through rivet-tui mcp, and nothing changes until it confirms. It's Rivet Manager in the terminal. It used to be called rivetctl, and that command still works for now.",
+    "description": "Shown on /tui/."
+  },
+  "rivet_manager_tui_s_list_de26b9": {
+    "message": "Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with updates for Rivet Notes and Rivet Terminal",
+    "description": "Shown on /tui/."
+  },
+  "rivet_manager_tui_updating_rivet_3a2f43": {
+    "message": "Rivet Manager TUI updating Rivet Notes and Rivet Terminal, each with its download's progress",
+    "description": "Shown on /tui/."
+  },
+  "every_app_in_one_list_abf898": {
+    "message": "Every app in one list.",
+    "description": "Shown on /tui/."
+  },
+  "what_s_installed_and_what_aaa32d": {
+    "message": "What's installed, and what Stable, Alpha and Edge each offer.",
+    "description": "Shown on /tui/."
+  },
+  "enter_installs_or_updates_the_d92cf2": {
+    "message": "Enter installs or updates the app picked, U installs every update",
+    "description": "Shown on /tui/."
+  },
+  "m_opens_a_menu_of_bd7765": {
+    "message": "m opens a menu of what can be done with it, ? lists the keys",
+    "description": "Shown on /tui/."
+  },
+  "each_download_is_checked_against_ba5f94": {
+    "message": "Each download is checked against its published sha256 first",
+    "description": "Shown on /tui/."
+  },
+  "no_password_programs_go_in_9e21e2": {
+    "message": "No password: programs go in ~/.local/bin, for you alone",
+    "description": "Shown on /tui/."
+  },
+  "choosing_rivet_terminal_s_channel_11a467": {
+    "message": "Choosing Rivet Terminal's channel in Rivet Manager TUI: Stable, Alpha, Edge or Rivet Manager's",
+    "description": "Shown on /tui/."
+  },
+  "a_channel_for_each_app_4f3aa9": {
+    "message": "A channel for each app.",
+    "description": "Shown on /tui/."
+  },
+  "or_keep_one_at_the_4c8a44": {
+    "message": "Or keep one at the version it has.",
+    "description": "Shown on /tui/."
+  },
+  "stable_alpha_or_edge_a_6c70fe": {
+    "message": "Stable, Alpha, or Edge: a build of the newest code every night",
+    "description": "Shown on /tui/."
+  },
+  "p_keeps_an_app_at_f89923": {
+    "message": "p keeps an app at its version; its update waits until you let it go",
+    "description": "Shown on /tui/."
+  },
+  "rivet_manager_reads_the_same_f16166": {
+    "message": "Rivet Manager reads the same settings, so the two never disagree",
+    "description": "Shown on /tui/."
+  },
+  "rivet_manager_tui_building_rivet_6232a8": {
+    "message": "Rivet Manager TUI building Rivet Notes from source: cargo's progress, 75 of 362 crates, over its log",
+    "description": "Shown on /tui/."
+  },
+  "build_from_source_531edd": {
+    "message": "Build from source.",
+    "description": "Shown on /tui/."
+  },
+  "any_app_from_main_or_76b368": {
+    "message": "Any app, from main or any branch, tag or commit.",
+    "description": "Shown on /tui/."
+  },
+  "b_builds_the_app_picked_d78e8f": {
+    "message": "b builds the app picked; Space marks several to build in a row",
+    "description": "Shown on /tui/."
+  },
+  "cargo_s_progress_and_log_3f5522": {
+    "message": "cargo's progress and log as it goes, and its first error if it fails",
+    "description": "Shown on /tui/."
+  },
+  "esc_stops_the_build_and_ade111": {
+    "message": "Esc stops the build and leaves what was installed as it was",
+    "description": "Shown on /tui/."
+  },
+  "for_scripts_and_for_ai_08a060": {
+    "message": "For scripts, and for AI assistants.",
+    "description": "Shown on /tui/."
+  },
+  "every_action_is_a_command_0bb245": {
+    "message": "Every action is a command too, and rivet-tui mcp serves them to an assistant.",
+    "description": "Shown on /tui/."
+  },
+  "one_command_at_a_time_ac71ae": {
+    "message": "One command at a time",
+    "description": "Shown on /tui/."
+  },
+  "rivet_tui_install_update_remove_ec6cc3": {
+    "message": "rivet-tui install, update, remove, channel, pin and build. --json prints JSON for scripts.",
+    "description": "Shown on /tui/."
+  },
+  "mcp_21593b": {
+    "message": "MCP",
+    "description": "Shown on /tui/."
+  },
+  "add_rivet_tui_mcp_to_24f74a": {
+    "message": "Add rivet-tui mcp to Claude, Codex or any MCP client as a local server: it lists the apps and installs, updates or removes them.",
+    "description": "Shown on /tui/."
+  },
+  "asks_first_a28a2e": {
+    "message": "Asks first",
+    "description": "Shown on /tui/."
+  },
+  "nothing_changes_until_the_assistant_07b019": {
+    "message": "Nothing changes until the assistant calls again with confirm set, after saying what it would do.",
+    "description": "Shown on /tui/."
+  },
+  "doctor_e2a84a": {
+    "message": "Doctor",
+    "description": "Shown on /tui/."
+  },
+  "rivet_tui_doctor_lists_what_a27465": {
+    "message": "rivet-tui doctor lists what each installed app does without here, and the command that installs it.",
+    "description": "Shown on /tui/."
+  },
+  "commands_and_the_menu_ec46c0": {
+    "message": "Commands, and the menu.",
+    "description": "Shown on /tui/."
+  },
+  "the_same_installs_channels_and_0b4c99": {
+    "message": "The same installs, channels and kept versions from a prompt, and every action a key away in the list.",
+    "description": "Shown on /tui/."
+  },
+  "rivet_tui_update_rivet_tui_211f54": {
+    "message": "rivet-tui update, rivet-tui channel edit alpha, rivet-tui pin notes and rivet-tui remove color in Rivet Terminal",
+    "description": "Shown on /tui/."
+  },
+  "rivet_tui_update_channel_pin_b32174": {
+    "message": "rivet-tui update, channel, pin and remove.",
+    "description": "Shown on /tui/."
+  },
+  "rivet_manager_tui_s_menu_1c8d84": {
+    "message": "Rivet Manager TUI's menu for Rivet Notes: Install or Update, Build from Source, Mark, Choose Channel, Keep at This Version, Remove",
+    "description": "Shown on /tui/."
+  },
+  "the_menu_c9ae02": {
+    "message": "The menu",
+    "description": "Shown on /tui/."
+  },
+  "everything_that_can_be_done_899a17": {
+    "message": "Everything that can be done with an app, with its key.",
+    "description": "Shown on /tui/."
+  },
+  "what_s_in_59dd1d": {
+    "message": "What's in {0}",
+    "description": "Shown on /tui/. Keep {0}, {1}: a date, version, heading or product name goes there."
+  },
+  "from_the_release_notes_every_d63feb": {
+    "message": "From the release notes, {0}. <0>Every version</0>",
+    "description": "Shown on /tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
+  },
+  "it_has_x86_64_builds_723438": {
+    "message": "It has x86_64 builds for Ubuntu 22.04, Debian 12 and newer. You can download an AppImage, or an archive whose install.sh puts the command in ~/.local/bin. Rivet Manager installs it too.",
+    "description": "Shown on /tui/."
+  },
+  "commands_and_keys_ac085a": {
+    "message": "Commands and keys",
+    "description": "Shown on /tui/."
   },
   "open_an_archive_and_walk_6750a2": {
     "message": "Open an archive and walk through it folder by folder. Take out all of it or only what you picked, and make new ones: zip, tar and 7z.",

@@ -215,12 +215,12 @@
     "message": "<0>Rivet Lockbox</0> is the keyring, which keeps the passwords apps save.",
     "description": "Shown on /docs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_files_ftp_notes_edit_5491ac": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> and <11>Cinema</11> are apps, and <12>Rivet Fetch</12> (<13/>) is a system summary for the terminal. <14>Rivet Icons</14> and <15>Rivet Cursors</15> bring Rivetsoft’s icons and pointers to other desktops.",
+  "rivet_files_ftp_notes_edit_691e91": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> and <11>Cinema</11> are apps, and <12>Rivet Fetch</12> (<13/>) is a system summary for the terminal. <14>Rivet Icons</14> and <15>Rivet Cursors</15> bring Rivetsoft’s icons and pointers to other desktops, and <16><17>Rivet Build</17></16> (<18/>) is for making apps of your own.",
     "description": "Shown on /docs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_manager_installs_and_updates_0c1c16": {
-    "message": "<0>Rivet Manager</0> installs and updates apps, and <1>rivetctl</1> does the same in the terminal.",
+  "rivet_manager_installs_and_updates_e46b96": {
+    "message": "<0>Rivet Manager</0> installs and updates apps, and <1>Rivet Manager TUI</1> does the same in the terminal.",
     "description": "Shown on /docs/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_mixtape_is_the_whole_ec5b8e": {
@@ -817,7 +817,7 @@
   },
   "what_97211a": {
     "message": "What",
-    "description": "Shown on 22 pages."
+    "description": "Shown on 23 pages."
   },
   "where_525f61": {
     "message": "Where",
@@ -965,7 +965,7 @@
   },
   "next_ba1950": {
     "message": "Next <0/> <1>{0}</1>",
-    "description": "Shown on 19 pages. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
+    "description": "Shown on 20 pages. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
   "install_apps_rivetsoft_dfaa3e": {
     "message": "Install apps | Rivetsoft",
@@ -1035,8 +1035,8 @@
     "message": "Rivet Shell, Softcore and Rivet Greeter are pieces of the desktop. <0>On other desktops</0> says how to get them on their own.",
     "description": "Shown on /docs/apps/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_apps_are_rivet_manager_b409cf": {
-    "message": "The apps are Rivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema, rivetctl. Every release, with its downloads, checksums, notes and GitHub’s archive of the source code at its tag, is on the <0>releases page</0>.",
+  "the_apps_are_rivet_manager_cc9fc6": {
+    "message": "The apps are Rivet Manager, Rivet Manager TUI, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Build, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema. Every release, with its downloads, checksums, notes and GitHub’s archive of the source code at its tag, is on the <0>releases page</0>.",
     "description": "Shown on /docs/apps/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "on_freebsd_its_steps_are_4689fd": {
@@ -1079,8 +1079,8 @@
     "message": "Install.",
     "description": "Shown on /docs/apps/install/, /docs/desktop/install/."
   },
-  "the_packages_are_they_update_9e6825": {
-    "message": "The packages are <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager’s copy in <17/> runs first. <18/> is there too, with <19>the <20/> command</19> for making apps. Removing an app, and building the packages yourself, are in <21>Rivetsoft on Arch Linux</21>.",
+  "the_packages_are_they_update_077b35": {
+    "message": "The packages are <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>, <17/>. They update with the rest of the system. Use pacman or Rivet Manager for an app, not both: Rivet Manager’s copy in <18/> runs first. <19>Rivet Manager TUI</19> is the <20/> package. <21>Rivet Build</21>, which is for making apps of your own, is <22/>. Removing an app, and building the packages yourself, are in <23>Rivetsoft on Arch Linux</23>.",
     "description": "Shown on /docs/apps/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -1109,6 +1109,10 @@
   },
   "manager_babe30": {
     "message": "Manager",
+    "description": "Shown on /docs/apps/install/."
+  },
+  "manager_tui_edc67f": {
+    "message": "Manager TUI",
     "description": "Shown on /docs/apps/install/."
   },
   "files_6ce6c5": {
@@ -1183,8 +1187,8 @@
     "message": "It installs the command <0/>. <1/> makes it the default file manager.",
     "description": "Shown on /docs/apps/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "most_of_rivetsoft_s_apps_b94e93": {
-    "message": "Most of Rivetsoft’s apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and rivetctl have FreeBSD builds too, and install and update the others for you.",
+  "most_of_rivetsoft_s_apps_235fd8": {
+    "message": "Most of Rivetsoft’s apps also have an early build for FreeBSD 15 on x86_64, tested on FreeBSD 15.2 and GhostBSD 26.3; some things are missing or rough. Rivet Manager and its terminal version have FreeBSD builds too, and install and update the others for you.",
     "description": "Shown on /docs/apps/install/."
   },
   "rivet_manager_downloads_with_curl_72ae68": {
@@ -1207,8 +1211,8 @@
     "message": "Rivet Shell’s lock screen needs <0/>, Rivet Reader <1/>, and Rivet Cinema <2/>. What else Rivet Shell needs there is on <3>its page</3>.",
     "description": "Shown on /docs/apps/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "softcore_s_freebsd_build_is_aac05c": {
-    "message": "Softcore’s FreeBSD build is an alpha too, not yet tried on a real display. Its <0/> installs it for everyone and adds it to the login screen; rivetctl installs it for you alone, without the login screen.",
+  "softcore_s_freebsd_build_is_beff5c": {
+    "message": "Softcore’s FreeBSD build is an alpha too, not yet tried on a real display. Its <0/> installs it for everyone and adds it to the login screen; Rivet Manager TUI installs it for you alone, without the login screen.",
     "description": "Shown on /docs/apps/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_packages_it_needs_are_fa2dce": {
@@ -1225,7 +1229,11 @@
   },
   "previous_65ddd3": {
     "message": "Previous <0/> <1>{0}</1>",
-    "description": "Shown on 19 pages. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
+    "description": "Shown on 20 pages. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
+  },
+  "next_on_other_desktops_cf547f": {
+    "message": "Next <0/> <1>On other desktops</1>",
+    "description": "Shown on /docs/apps/install/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_calendar_in_plain_ics_379392": {
     "message": "A calendar in plain .ics folders, with CalDAV, Google and Microsoft accounts.",
@@ -1395,8 +1403,8 @@
     "message": "Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. <0/> offers the same tools with the other apps’.",
     "description": "Shown on 4 pages. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_calendar_is_an_alpha_cec0f9": {
-    "message": "Rivet Calendar is an alpha: its releases are pre-releases. The current downloads are on the <0>Calendar page</0>, and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
+  "rivet_calendar_is_an_alpha_a7a5b1": {
+    "message": "Rivet Calendar is an alpha: its releases are pre-releases. The current downloads are on the <0>Calendar page</0>, and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
     "description": "Shown on /docs/calendar/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_build_of_your_own_6e9ced": {
@@ -1471,8 +1479,8 @@
     "message": "(Rivetsoft’s Arch package brings it)",
     "description": "Shown on /docs/cinema/."
   },
-  "on_fedora_the_package_doesn_720286": {
-    "message": "On Fedora, the <0/> package doesn’t bring <1/> with it, so install <2/> too. Without it the window still opens, says what to install and why libmpv didn’t load, and the Doctor in Rivet Manager and rivetctl gives the command for your system. The seek bar’s frames come from <3/> when it’s installed.",
+  "on_fedora_the_package_doesn_535c92": {
+    "message": "On Fedora, the <0/> package doesn’t bring <1/> with it, so install <2/> too. Without it the window still opens, says what to install and why libmpv didn’t load, and the Doctor in Rivet Manager and its terminal version gives the command for your system. The seek bar’s frames come from <3/> when it’s installed.",
     "description": "Shown on /docs/cinema/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "open_a_file_or_a_e75482": {
@@ -1743,8 +1751,8 @@
     "message": "Streams and web addresses, a saved queue between runs, an equalizer, and a menu of chapters.",
     "description": "Shown on /docs/cinema/."
   },
-  "the_current_downloads_are_on_da781b": {
-    "message": "The current downloads are on the <0>Cinema page</0>, and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
+  "the_current_downloads_are_on_751c1d": {
+    "message": "The current downloads are on the <0>Cinema page</0>, and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
     "description": "Shown on /docs/cinema/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "more_is_in_the_cinema_50ce6c": {
@@ -1827,8 +1835,8 @@
     "message": "Bind <0/>. It picks, copies, keeps the color in the history and shows a notification. For Softcore:",
     "description": "Shown on /docs/color/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_color_is_an_alpha_cbc440": {
-    "message": "Rivet Color is an alpha: its releases are pre-releases. The current downloads are on the <0>Color page</0>, and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
+  "rivet_color_is_an_alpha_4674e2": {
+    "message": "Rivet Color is an alpha: its releases are pre-releases. The current downloads are on the <0>Color page</0>, and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
     "description": "Shown on /docs/color/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "more_is_in_the_color_4b9e8e": {
@@ -2039,8 +2047,8 @@
     "message": "Read <0>the Rivetsoft ethos</0> first. It’s short, and it explains most of the rules below.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "to_make_an_app_of_3751d5": {
-    "message": "To make an app of your own, start with <0>Developers</0>: the <1/> command, the parts of an app window, and the crates.",
+  "to_make_an_app_of_5ec3fa": {
+    "message": "To make an app of your own, start with <0>Developers</0>: Rivet Build, the parts of an app window, and the crates.",
     "description": "Shown on /docs/contributing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "bug_reports_with_the_steps_b7c5f1": {
@@ -2367,8 +2375,8 @@
     "message": "11. From held to released",
     "description": "Shown on /docs/contributing/building-an-app/."
   },
-  "this_is_how_rivet_long_6d47ac": {
-    "message": "This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and rivetctl were added, step by step. Each step names the files to touch. Read <0>Contributing</0> first, and open an issue to talk about the app before you write much of it.",
+  "this_is_how_rivet_long_2c3535": {
+    "message": "This is how Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter and Rivet Manager TUI were added, step by step. Each step names the files to touch. Read <0>Contributing</0> first, and open an issue to talk about the app before you write much of it.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "makes_most_of_this_for_1f59ca": {
@@ -2383,8 +2391,8 @@
     "message": "The workspace takes in every folder under <0/>, so there’s nothing to add to the top <1/> but a line in its comment that lists the apps. The app’s own <2/>:",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "says_what_the_app_is_944c37": {
-    "message": "says what the app is, for the <0>rivet command</0> and the release scripts. Every folder in <1/> needs it, and CI checks that it matches <2/>. <3/> writes it for you.",
+  "says_what_the_app_is_a70a5d": {
+    "message": "says what the app is, for <0>Rivet Build</0> and the release scripts. Every folder in <1/> needs it, and CI checks that it matches <2/>. <3/> writes it for you.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "use_the_same_eframe_version_5c9d68": {
@@ -2463,8 +2471,8 @@
     "message": ": add it to <0/> and give it a line in <1/> with <2/>. Release commands that go through every app pass over a held one.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "cargo_toml_with_under_matching_48f4d2": {
-    "message": "<0>Cargo.toml</0>: <1/>, with <2/> under <3/>, matching that line. <4>The rivet command</4> has every key.",
+  "cargo_toml_with_under_matching_090590": {
+    "message": "<0>Cargo.toml</0>: <1/>, with <2/> under <3/>, matching that line. <4>Rivet Build</4> has every key.",
     "description": "Shown on /docs/contributing/building-an-app/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "ci_add_it_to_the_d9430a": {
@@ -3311,12 +3319,12 @@
     "message": "Getting started | Rivetsoft",
     "description": "Shown on /docs/developers/."
   },
-  "install_the_rivet_command_make_9eb7a9": {
-    "message": "Install the rivet command, make a new Rivetsoft app with rivet new, then run it, check it and draw its pictures.",
+  "install_rivet_build_make_a_234eee": {
+    "message": "Install Rivet Build, make a new Rivetsoft app with rivet-build new, then run it, check it and draw its pictures.",
     "description": "Shown on /docs/developers/."
   },
-  "install_the_rivet_command_c43cdb": {
-    "message": "Install the rivet command",
+  "install_rivet_build_be81b3": {
+    "message": "Install Rivet Build",
     "description": "Shown on /docs/developers/."
   },
   "make_an_app_515c94": {
@@ -3331,12 +3339,12 @@
     "message": "A Rivetsoft app is a Rust program built on Rivetsoft’s shared crates. The window, the look, the toolbar, the sidebar, Preferences, the menus and the settings file come from the crates, so a new app looks and works like the others from its first build. What’s left to write is the app’s own data and page.",
     "description": "Shown on /docs/developers/."
   },
-  "the_command_does_the_rest_cac416": {
-    "message": "The <0/> command does the rest: it makes a new app, runs it, checks it against the shared crates, draws its pictures and releases it.",
+  "rivet_build_the_command_does_eaf0ed": {
+    "message": "Rivet Build, the <0/> command, does the rest: it makes a new app, runs it, checks it against the shared crates, draws its pictures and releases it.",
     "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "is_early_apps_are_made_a686f5": {
-    "message": "is early. Apps are made inside Rivetsoft’s repository for now, and some commands still run through the older scripts. <0>Releasing your app</0> says what is coming for apps of your own.",
+  "rivet_build_is_early_apps_d338f2": {
+    "message": "Rivet Build is early. Apps are made inside Rivetsoft’s repository for now, and some commands still run through the older scripts. <0>Releasing your app</0> says what is coming for apps of your own.",
     "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "you_need_rust_git_and_2fbab4": {
@@ -3351,17 +3359,17 @@
     "message": "Install the command. It goes in <0/>.",
     "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_command_is_released_too_93be1f": {
-    "message": "The command is released too, as a pre-release: Rivet Manager or <0/> installs it, its AppImage and archive are on <1>GitHub</1>, and on Arch it’s the <2/> package.",
+  "you_can_install_it_from_2b3648": {
+    "message": "You can install it from Rivet Manager or with <0/>. It’s also on <1>GitHub</1> as an AppImage and an archive, and on Arch it’s the <2/> package. Its releases are pre-releases for now.",
     "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "check_what_this_computer_has_344e7b": {
     "message": "Check what this computer has. <0/> lists the tools and libraries that are missing, with the command that installs them.",
     "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "if_names_rivet_files_an_274bef": {
-    "message": "If <0/> names Rivet Files, an older Rivet Files link comes first on your <1/>. <2>The rivet command</2> says how to remove it.",
-    "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  "before_it_was_called_rivet_117cf5": {
+    "message": "Before {0} it was called Rivet CLI, and its command was <0/>. If you update from one of those versions, <1/> still works for now. The <2>Rivet Build page</2> has the details.",
+    "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
   "make_the_app_the_name_645c99": {
     "message": "Make the app. The name is one word; <0/> is the one-line description people see.",
@@ -3403,8 +3411,8 @@
     "message": "<0>The crates</0>: what each shared crate is for.",
     "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_rivet_command_every_command_c16101": {
-    "message": "<0>The rivet command</0>: every command, and the <1/> table.",
+  "rivet_build_every_command_and_c4509f": {
+    "message": "<0>Rivet Build</0>: every command, and the <1/> table.",
     "description": "Shown on /docs/developers/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "building_an_app_what_makes_b81dc4": {
@@ -4295,9 +4303,25 @@
     "message": "The shared look: live desktop colors, fonts, icon themes, Rivetsoft’s own icons, code colors, the egui theme, in-app windows.",
     "description": "Shown on /docs/developers/crates/."
   },
-  "checks_and_screenshots_the_software_2324a5": {
-    "message": "Checks and screenshots: the software renderer that draws a window in memory.",
+  "checks_and_screenshots_drawing_a_d21a14": {
+    "message": "Checks and screenshots: drawing a window in memory for <0/>, with the software renderer re-exported from <1/> as <2/>.",
+    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "snapset_e8c433": {
+    "message": "snapset",
     "description": "Shown on /docs/developers/crates/."
+  },
+  "a_copy_of_rivetsoft_snapset_04690b": {
+    "message": "A copy of rivetsoft/snapset, Rivetsoft’s standalone screenshot-testing library for egui, at the commit in <0/>: the software renderer.",
+    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_app_0cc82d": {
+    "message": "rivet-app",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "the_rivetsoft_app_layer_is_fd4a32": {
+    "message": "The Rivetsoft app layer: <0/> is an app’s whole <1/>; <2/> keeps each setting in one place, a field with its key; <3/> writes <4/>.",
+    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "previews_pictures_video_frames_audio_db162d": {
     "message": "Previews: pictures, video frames, audio, text, thumbnails, the light box; full-size pictures with their frames and camera details.",
@@ -4315,6 +4339,14 @@
     "message": "What Rivet Shell’s lock screen and Rivet Greeter share: the screen’s face and look, the Wayland program that shows it.",
     "description": "Shown on /docs/developers/crates/."
   },
+  "pam_rivet_lockbox_926459": {
+    "message": "pam-rivet-lockbox",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "rivet_lockbox_s_pam_module_4e9938": {
+    "message": ", Rivet Lockbox’s PAM module.",
+    "description": "Shown on /docs/developers/crates/."
+  },
   "rivet_menu_9fcc20": {
     "message": "rivet-menu",
     "description": "Shown on /docs/developers/crates/."
@@ -4322,6 +4354,14 @@
   "an_app_s_menus_written_8671cc": {
     "message": "An app’s menus written once: drawn as its in-window menu bar, or recorded as a tree and served over <0/>.",
     "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "driftpin_04fe43": {
+    "message": "driftpin",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "a_copy_of_rivetsoft_driftpin_cb24ad": {
+    "message": "A copy of rivetsoft/driftpin, Rivetsoft’s standalone library for giving a desktop app tools an AI assistant can use.",
+    "description": "Shown on /docs/developers/crates/."
   },
   "rivet_ext_protocol_7a130d": {
     "message": "rivet-ext-protocol",
@@ -4347,8 +4387,8 @@
     "message": "Memory hygiene: the allocator’s setup, handing freed memory back, caches kept to a size in bytes, file bytes read once per process, and how much memory a process uses.",
     "description": "Shown on /docs/developers/crates/."
   },
-  "desktop_plumbing_xdg_folders_bookmarks_7ed5a0": {
-    "message": "Desktop plumbing: XDG folders, bookmarks, drives, file types, default apps, launching, the trash, secrets in the keyring, and what an app had open.",
+  "desktop_plumbing_xdg_folders_bookmarks_537b55": {
+    "message": "Desktop plumbing: XDG folders, bookmarks, drives, file types, default apps, launching, the trash, secrets in the keyring, what an app had open.",
     "description": "Shown on /docs/developers/crates/."
   },
   "rivet_capture_9ea975": {
@@ -4405,6 +4445,14 @@
   },
   "installing_updating_and_removing_the_aec10e": {
     "message": "Installing, updating and removing the apps from their GitHub releases: the catalog, channels, the releases list, downloads checked against their sums.",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "rivet_lockbox_store_def757": {
+    "message": "rivet-lockbox-store",
+    "description": "Shown on /docs/developers/crates/."
+  },
+  "rivet_lockbox_s_collection_files_e61c3e": {
+    "message": "Rivet Lockbox’s collection files: one file per collection, sealed whole with XChaCha20-Poly1305 under a random data key that Argon2id from the password wraps.",
     "description": "Shown on /docs/developers/crates/."
   },
   "rivet_merge_31fb26": {
@@ -4507,10 +4555,6 @@
     "message": "Previous <0/> <1>Icons</1>",
     "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "next_the_rivet_command_d7b7a4": {
-    "message": "Next <0/> <1>The rivet command</1>",
-    "description": "Shown on /docs/developers/crates/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
   "icons_rivetsoft_8dfda9": {
     "message": "Icons | Rivetsoft",
     "description": "Shown on /docs/developers/icons/."
@@ -4523,8 +4567,8 @@
     "message": "Every icon Rivetsoft draws, by name, with the call that draws it. Each set has its own job:",
     "description": "Shown on /docs/developers/icons/."
   },
-  "rivet_icons_391_e6935d": {
-    "message": "<0>Rivet icons</0> (391)",
+  "rivet_icons_394_930c37": {
+    "message": "<0>Rivet icons</0> (394)",
     "description": "Shown on /docs/developers/icons/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_icon_family_every_set_631875": {
@@ -4539,8 +4583,8 @@
     "message": "Controls: toolbar buttons, player controls, close, find, zoom. A glyph with a Rivet icon is drawn by it; the rest are painted shapes, a fifth heavier in Retro",
     "description": "Shown on /docs/developers/icons/."
   },
-  "symbolic_icons_106_5c7bbf": {
-    "message": "<0>Symbolic icons</0> (106)",
+  "symbolic_icons_110_5c37d7": {
+    "message": "<0>Symbolic icons</0> (110)",
     "description": "Shown on /docs/developers/icons/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivet_s_own_icons_for_dd928c": {
@@ -4591,8 +4635,8 @@
     "message": "{shown} of {n} icons",
     "description": "Shown on /docs/developers/icons/."
   },
-  "593_icons_0810b4": {
-    "message": "593 icons",
+  "600_icons_62a6ea": {
+    "message": "600 icons",
     "description": "Shown on /docs/developers/icons/."
   },
   "rivet_icons_cf6acc": {
@@ -4787,20 +4831,12 @@
     "message": "What works outside the repository today: <0/>, <1/> (the metadata), <2/>, <3/>, <4/> and <5/>. The rest say they need Rivetsoft’s workspace for now, until their scripts are in Rust and the crates have tags.",
     "description": "Shown on /docs/developers/releasing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "previous_the_rivet_command_a9045e": {
-    "message": "Previous <0/> <1>The rivet command</1>",
-    "description": "Shown on /docs/developers/releasing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
   "next_ethos_a2c2e3": {
     "message": "Next <0/> <1>Ethos</1>",
     "description": "Shown on /docs/developers/releasing/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_rivet_command_rivetsoft_6187cb": {
-    "message": "The rivet command | Rivetsoft",
-    "description": "Shown on /docs/developers/rivet-command/."
-  },
-  "the_rivet_command_makes_a_8717b2": {
-    "message": "The rivet command makes a new Rivetsoft app, runs it, checks it, draws its pictures, bundles it and releases it.",
+  "rivet_build_makes_a_new_3e0b15": {
+    "message": "Rivet Build makes a new Rivetsoft app, runs it, checks it, draws its pictures, bundles it and releases it.",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "installing_it_94940a": {
@@ -4819,8 +4855,12 @@
     "message": "Scenes and styles",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "what_rivet_check_holds_the_c38114": {
-    "message": "What rivet check holds the metadata to",
+  "the_steps_of_rivet_build_32e8f8": {
+    "message": "The steps of rivet-build check",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "what_rivet_build_check_holds_d9aa72": {
+    "message": "What rivet-build check holds the metadata to",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "bundles_and_platforms_4add77": {
@@ -4835,8 +4875,8 @@
     "message": "What comes next",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "apps_rivet_cli_is_the_25ca8f": {
-    "message": "(apps/rivet-cli) is the command for Rivetsoft’s apps: it makes a new app, runs it, checks it against the shared crates, draws its pictures, bundles it and releases it. It works on a <0>Rivet app project</0>, a Cargo package with a <1/> table, and on a <2>workspace</2> of them with a <3/> at the top. This repository is the workspace, and it’s the main case: Rivetsoft Apps is one big monorepo. A repository holding one app of its own, an outside developer’s, is the special case.",
+  "rivet_build_apps_rivet_build_69770f": {
+    "message": "(Rivet Build, apps/rivet-build) is the command for Rivetsoft’s apps: it makes a new app, runs it, checks it against the shared crates, draws its pictures, bundles it and releases it. It works on a <0>Rivet app project</0>, a Cargo package with a <1/> table, and on a <2>workspace</2> of them with a <3/> at the top. This repository is the workspace, and it’s the main case: Rivetsoft Apps is one big monorepo. A repository holding one app of its own, an outside developer’s, is the special case.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "was_the_entry_point_before_50bc0a": {
@@ -4847,9 +4887,9 @@
     "message": "finds its workspace from the folder it runs in (or <0/>): the nearest <1/> above it, else the nearest Cargo.toml with <2/>.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_files_old_rivet_files_101746": {
-    "message": "<0>Rivet Files’ old <1/>.</0> Rivet Files’ command was <2/> until it became <3/>, and a computer that had Files may still have a <4/> that runs it: the old program, the link Files’ <5/> leaves for a Rivet Manager from before the rename, or a link to its AppImage. <6/> leaves such a file alone and says how to take it away, and <7/> points it out when it comes before this command on the PATH (<8/> says <9/> for this one and <10/> for Files). Updating Files with Rivet Manager or rivetctl removes it, or remove it yourself (<11/>) once nothing you use runs <12/> for Files.",
-    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  "it_was_rivet_build_was_8304ef": {
+    "message": "<0>It was <1/>.</0> Rivet Build was Rivet CLI until {0}, and its program <2/>. Where it was installed under that name, <3/> is left as a link to <4/>, so scripts keep working, and says the new name on standard error each time it’s run that way; the link goes in a later release. Rivet Manager and Rivet Manager TUI find an installed Rivet CLI and update it into Rivet Build, and each release also makes one under the old <5/> tag, for an installer from before the rename. Rivet Files’ command was <6/> too, until it became <7/>: a <8/> that is Rivet Files (<9/> says <10/>), or anything else that doesn’t say <11/> and a version, is never replaced by the link or removed with Rivet Build.",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
   "in_a_workspace_a_command_c76024": {
     "message": "In a workspace a command names the app (<0/>), or takes the app whose folder it’s run in. In a repository of one app, the name is left out.",
@@ -4859,120 +4899,120 @@
     "message": "Command",
     "description": "Shown on /docs/developers/rivet-command/, /docs/shell/."
   },
-  "rivet_new_name_line_kind_524fd1": {
-    "message": "rivet new NAME --line \"…\" [--kind gui]",
+  "rivet_build_new_name_line_d1b5e1": {
+    "message": "rivet-build new NAME --line \"…\" [--kind gui]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "a_new_app_in_from_05b349": {
     "message": "A new app in <0/> from the shared crates, with its metadata, held back from release. It passes <1/> as made. Only <2/> has a template so far.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_dev_app_release_args_fa54b4": {
-    "message": "rivet dev [APP] [--release] [-- ARGS]",
+  "rivet_build_dev_app_release_896828": {
+    "message": "rivet-build dev [APP] [--release] [-- ARGS]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "for_the_app_s_program_da83c9": {
     "message": "for the app’s program.",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "rivet_check_app_all_strict_5b4614": {
-    "message": "rivet check [APP… | all] [--strict]",
+  "rivet_build_check_app_all_fe755d": {
+    "message": "rivet-build check [APP… | all] [--fast] [--shots] [--json] [--skip STEP,…] [--base REF] [--strict]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "the_metadata_the_rules_below_029da1": {
-    "message": "The metadata (the rules below), then <0/>’s rules for what fits the app’s kind.",
+  "everything_to_run_before_a_e5b83e": {
+    "message": "Everything to run before a push, as one list of findings, each with its file, line and fix (<0>The steps of <1/></0>). <2/> prints the same list as JSON; every run also writes it to <3/>.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_shot_app_out_png_025695": {
-    "message": "rivet shot APP [OUT.png] [VAR=VALUE…] [-- ARGS]",
+  "rivet_build_shot_app_out_044060": {
+    "message": "rivet-build shot APP [OUT.png] [VAR=VALUE…] [-- ARGS]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "one_picture_at_1280x800_with_a5694c": {
     "message": "One picture at 1280x800 with sample data in a throwaway home folder, or with no <0/> the app’s README pictures from its scenes. <1/> makes the main README’s.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_bundle_app_format_f_93655f": {
-    "message": "rivet bundle APP [--format F] [--platform P] [--dry-run]",
+  "rivet_build_bundle_app_format_c13aa2": {
+    "message": "rivet-build bundle APP [--format F] [--platform P] [--dry-run]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "a_bundle_on_this_computer_06b089": {
     "message": "A bundle on this computer: an AppImage by default (see <0>Bundles</0>).",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_release_app_dry_run_5cd687": {
-    "message": "rivet release APP --dry-run",
+  "rivet_build_release_app_dry_8746df": {
+    "message": "rivet-build release APP --dry-run",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "what_releasing_the_app_would_ad9c88": {
     "message": "What releasing the app would do from where it is: its version, last tag, downloads, each step with the command for it, the workspace’s targets, and the notes. Changes nothing.",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "rivet_release_bump_changelog_ship_285e8a": {
-    "message": "rivet release bump|changelog|ship|live|build|all|edge APP",
+  "rivet_build_release_bump_changelog_26272e": {
+    "message": "rivet-build release bump|changelog|ship|live|build|all|edge APP",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "the_release_steps_as_in_1ee5e9": {
     "message": "The release steps, as in <0>releasing.md</0>.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_release_targets_7fcf1a": {
-    "message": "rivet release targets",
+  "rivet_build_release_targets_d3c1aa": {
+    "message": "rivet-build release targets",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "what_runs_after_a_release_5f5bdb": {
     "message": "What runs after a release in this workspace.",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "rivet_doctor_app_80b28d": {
-    "message": "rivet doctor [APP]",
+  "rivet_build_doctor_app_fe2874": {
+    "message": "rivet-build doctor [APP]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "what_this_computer_has_and_9b421d": {
     "message": "What this computer has and is missing: the tools (Rust, git, squashfs-tools, Zig, gh) and each app’s system libraries (PDFium, mpv, the compositor’s), with the install command for this distribution.",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "rivet_catalog_check_publish_dir_135ef4": {
-    "message": "rivet catalog [--check | --publish DIR]",
+  "rivet_build_catalog_check_publish_7083a7": {
+    "message": "rivet-build catalog [--check | --publish DIR]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "the_catalog_of_apps_rivet_4f6758": {
-    "message": "The catalog of apps Rivet Manager and rivetctl fetch (<0>catalog.md</0>), from every app’s metadata and <1/>: writes the built-in copy <2/>, checks it (<3/>), or writes the published catalog, stamped with the time and commit, and the apps’ icons into <4/>.",
+  "the_catalog_of_apps_rivet_863eb9": {
+    "message": "The catalog of apps Rivet Manager and rivet-tui fetch (<0>catalog.md</0>), from every app’s metadata and <1/>: writes the built-in copy <2/>, checks it (<3/>), or writes the published catalog, stamped with the time and commit, and the apps’ icons into <4/>.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_manifest_app_sh_c25735": {
-    "message": "rivet manifest [APP] [--sh]",
+  "rivet_build_manifest_app_sh_d55012": {
+    "message": "rivet-build manifest [APP] [--sh]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "what_rivet_knows_about_the_60962a": {
-    "message": "What rivet knows about the apps; <0/> prints one app’s as the release scripts’ variables.",
+  "what_rivet_build_knows_about_eae0ec": {
+    "message": "What rivet-build knows about the apps; <0/> prints one app’s as the release scripts’ variables.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_plugin_pack_dir_download_b12a6e": {
-    "message": "rivet plugin pack [DIR] [--download URL] [--min-version VERSION]",
+  "rivet_build_plugin_pack_dir_9898e8": {
+    "message": "rivet-build plugin pack [DIR] [--download URL] [--min-version VERSION]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "a_plugin_s_folder_or_c6df71": {
     "message": "A plugin’s folder (<0/>, or this one) as <1/> in the current folder, holding the folder <2/>, with its SHA-256 in <3/> beside it (docs/extensions.md, Packages): the id is the folder’s name, and <4/> in its <5/> must be the same when it’s there; the version is <6/>. It needs <7/> (Rivet Shell’s), <8/> (the apps’) or a template, formatter or cursor theme. Refuses links that reach outside the folder and anything that isn’t a file, a folder or a link, as the shell does, and leaves out <9/>. Prints the archive’s SHA-256 and the release to put at the top of the listing’s <10/> in rivetsoft/plugins (apps/rivet-shell/PLUGINS.md). Needs no workspace.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_copy_sync_app_e5f7dd": {
-    "message": "rivet copy sync [APP…]",
+  "rivet_build_copy_sync_app_1c9b4e": {
+    "message": "rivet-build copy sync [APP…]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "write_every_summary_readme_lead_1fc0a5": {
     "message": "Write every summary, README lead and listing from the apps’ copy blocks, and the site’s export (<0>copy.md</0>). <1/> and <2/> read them.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_check_copy_app_2cd188": {
-    "message": "rivet check-copy [APP…]",
+  "rivet_build_check_copy_app_eaf6b1": {
+    "message": "rivet-build check-copy [APP…]",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "fail_when_one_of_those_d52393": {
     "message": "Fail when one of those drifts from its copy block, or the words break a rule in <0/>’s <1/>. <2/> runs it too.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_command_05f54a": {
-    "message": "rivet COMMAND",
+  "rivet_build_command_55776b": {
+    "message": "rivet-build COMMAND",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "any_other_command_and_the_2a5002": {
@@ -5031,6 +5071,10 @@
     "message": "tui",
     "description": "Shown on /docs/developers/rivet-command/."
   },
+  "rivet_tui_39b04f": {
+    "message": "rivet-tui",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
   "changelog_and_readme_no_window_320c55": {
     "message": "changelog and README; no window rules",
     "description": "Shown on /docs/developers/rivet-command/."
@@ -5047,8 +5091,8 @@
     "message": "cli",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "rivet_fetch_the_rivet_command_7e16d8": {
-    "message": "Rivet Fetch, the rivet command",
+  "rivet_fetch_the_rivet_build_402888": {
+    "message": "Rivet Fetch, the rivet-build command",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "the_same_f35b07": {
@@ -5111,9 +5155,105 @@
     "message": "no <0/>: once, in the desktop’s style.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_styles_come_from_rivet_3f7020": {
-    "message": "<0>The styles come from rivet-look</0>, not from rivet or the manifests: rivet-look keeps their words in <1/> (one a line, held to <2/> by its test), <3/> points at that list, and <4/> passes each to the app as <5/>. A style added to rivet-look is drawn by every scene with <6/> without changing any app’s metadata.",
+  "the_styles_come_from_rivet_e241fc": {
+    "message": "<0>The styles come from rivet-look</0>, not from rivet-build or the manifests: rivet-look keeps their words in <1/> (one a line, held to <2/> by its test), <3/> points at that list, and <4/> passes each to the app as <5/>. A style added to rivet-look is drawn by every scene with <6/> without changing any app’s metadata.",
     "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_steps_of_2d1035": {
+    "message": "The steps of",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "step_dc416e": {
+    "message": "Step",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "off_with_ce1ba4": {
+    "message": "Off with",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "metadata_4c24b2": {
+    "message": "metadata",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "held_to_the_rules_below_17e5e8": {
+    "message": ", held to the rules below",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "skip_metadata_128a09": {
+    "message": "--skip metadata",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "app_7d1043": {
+    "message": "app",
+    "description": "Shown on /docs/developers/rivet-command/, /docs/shell/plugins/."
+  },
+  "s_rules_drift_from_the_36687c": {
+    "message": "’s rules (drift from the shared crates) and <0/>’s public words; report-only apps and words waiting for a headline are listed and don’t fail",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "skip_app_a09065": {
+    "message": "--skip app",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "format_785987": {
+    "message": "format",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "rustfmt_with_the_repository_s_22edf2": {
+    "message": "rustfmt, with the repository’s <0/>, on the Rust files changed since <1/> (<2/>), committed or not",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "skip_format_8bcf82": {
+    "message": "--skip format",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "changelog_46e2bf": {
+    "message": "changelog",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "a_change_to_the_app_89cb09": {
+    "message": "a change to the app’s <0/> comes with a fragment in its <1/> (a new app’s <2/> counts)",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "for_a_change_nobody_would_dbacd2": {
+    "message": ", for a change nobody would notice",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "words_efb893": {
+    "message": "words",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "every_language_has_every_word_a9970f": {
+    "message": "every language has every word, for an app with <0/>: its program answers <1/> when it starts through <2/> (docs/app-layer.md), else its <3/> test",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "skip_words_bb3c83": {
+    "message": "--skip words",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "clippy_dd5e61": {
+    "message": "clippy",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "as_ci_runs_it_the_dfa520": {
+    "message": ", as CI runs it; the slow one",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "fast_8b5216": {
+    "message": "--fast",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "shots_7d4823": {
+    "message": "shots",
+    "description": "Shown on /docs/developers/rivet-command/."
+  },
+  "each_scene_drawn_again_with_52cb24": {
+    "message": "each scene drawn again with <0/> and held to its picture in the repository: it fails when more than 0.2% of the pixels changed, and keeps what it drew in",
+    "description": "Shown on /docs/developers/rivet-command/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "on_only_with_8d735a": {
+    "message": "on only with",
+    "description": "Shown on /docs/developers/rivet-command/."
   },
   "what_holds_the_metadata_to_bafbbf": {
     "message": "What <0/> holds the metadata to",
@@ -5151,8 +5291,8 @@
     "message": "macos",
     "description": "Shown on /docs/developers/rivet-command/."
   },
-  "no_rivet_says_these_aren_942112": {
-    "message": "no: rivet says these aren’t built yet",
+  "no_rivet_build_says_these_86375b": {
+    "message": "no: rivet-build says these aren’t built yet",
     "description": "Shown on /docs/developers/rivet-command/."
   },
   "windows_ab378b": {
@@ -5523,6 +5663,10 @@
     "message": "Rivet Lockbox never takes over from a keyring that’s holding your passwords, until you import them. See <0>Moving over from another keyring</0>.",
     "description": "Shown on /docs/elsewhere/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "previous_install_apps_cb3355": {
+    "message": "Previous <0/> <1>Install apps</1>",
+    "description": "Shown on /docs/elsewhere/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "next_rivet_shell_on_other_a880ad": {
     "message": "Next <0/> <1>Rivet Shell on other compositors</1>",
     "description": "Shown on /docs/elsewhere/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
@@ -5603,8 +5747,8 @@
     "message": "Not checked yet: a real login from a display manager, unlocking with a password, suspend, log out, restart, shut down, volume, brightness, media, Wi-Fi and Bluetooth, an actual screen share or file dialog, and installing the distro packages.",
     "description": "Shown on /docs/elsewhere/compositors/."
   },
-  "rivetctl_installs_shell_into_with_94b0b9": {
-    "message": "<0>rivetctl</0> (installs Shell {0} into <1/>, with its portal files in <2/>). Download the rivetctl AppImage from the <3>releases page</3>, then:",
+  "rivet_manager_tui_installs_shell_4b1d8c": {
+    "message": "<0>Rivet Manager TUI</0> (installs Shell {0} into <1/>, with its portal files in <2/>). Download the Rivet Manager TUI AppImage from the <3>releases page</3>, then:",
     "description": "Shown on /docs/elsewhere/compositors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
   "if_isn_t_on_your_f92214": {
@@ -5771,8 +5915,8 @@
     "message": "For river, the whole file, <0/>:",
     "description": "Shown on /docs/elsewhere/compositors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "needs_rivet_files_its_package_65a0b4": {
-    "message": "needs Rivet Files: its package registers it; after a rivetctl install, turn it on in Rivet Files’ Preferences, on the File picker page. Checked: <0/> picks these backends on Sway and river. Not checked yet: opening a dialog or sharing a screen through them.",
+  "needs_rivet_files_its_package_946373": {
+    "message": "needs Rivet Files: its package registers it; after a Rivet Manager TUI install, turn it on in Rivet Files’ Preferences, on the File picker page. Checked: <0/> picks these backends on Sway and river. Not checked yet: opening a dialog or sharing a screen through them.",
     "description": "Shown on /docs/elsewhere/compositors/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "checked_with_niri_26_04_31a24b": {
@@ -6299,8 +6443,8 @@
     "message": "It copies the program to <0/>, writes <1/>, and installs icons under <2/>. <3/> takes it off again: the program, the desktop file and the icons. <4/> also makes Rivet Files the default file manager. In the app, Preferences, System, App launcher, Remove deletes only the desktop file and the SVG icon Rivet Files wrote.",
     "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "before_the_program_was_and_0259a2": {
-    "message": "Before {0} the program was <0/>, and its settings were in <1/>. Rivet Files copies them to <2/> on its first start. Run over the old version, <3/> leaves <4/> as a link to <5/>, and Rivet Manager and rivetctl take it away when they update Rivet Files.",
+  "before_the_program_was_and_c30cb4": {
+    "message": "Before {0} the program was <0/>, and its settings were in <1/>. Rivet Files copies them to <2/> on its first start. Run over the old version, <3/> leaves <4/> as a link to <5/>, and Rivet Manager and its terminal version take it away when they update Rivet Files.",
     "description": "Shown on /docs/files/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
   },
   "rivet_files_is_in_rivetsoft_c9f7c0": {
@@ -6517,7 +6661,7 @@
   },
   "enter_2b9ece": {
     "message": "Enter",
-    "description": "Shown on /docs/ftp/, /docs/notes/, /docs/rivetctl/."
+    "description": "Shown on /docs/ftp/, /docs/notes/, /docs/tui/."
   },
   "open_a_folder_or_send_031a1f": {
     "message": "Open a folder, or send a file to the other side.",
@@ -6533,7 +6677,7 @@
   },
   "up_down_1c0d3b": {
     "message": "Up, Down",
-    "description": "Shown on /docs/ftp/, /docs/rivetctl/."
+    "description": "Shown on /docs/ftp/, /docs/tui/."
   },
   "move_through_the_list_shift_e359e1": {
     "message": "Move through the list. Shift extends the selection.",
@@ -6697,14 +6841,14 @@
   },
   "when_something_goes_wrong_6561b6": {
     "message": "When something goes wrong",
-    "description": "Shown on /docs/greeter/, /docs/manager/, /docs/rivetctl/."
+    "description": "Shown on /docs/greeter/, /docs/manager/, /docs/tui/."
   },
   "rivet_greeter_is_a_login_c1f9b1": {
     "message": "Rivet Greeter is a login screen for greetd. It has the same clock, picture, password field and power buttons as Rivet Shell’s lock screen, over the wallpaper and in the colors each person chose last.",
     "description": "Shown on /docs/greeter/."
   },
-  "rivet_greeter_has_stable_releases_12ee67": {
-    "message": "Rivet Greeter has stable releases. Not there yet: a keyboard layout switch, sign-ins that ask for a second code after the password, and accounts that aren’t on this computer’s own list, such as network logins. Rivet Manager and rivetctl don’t install it; see <0>Setting it up</0>.",
+  "rivet_greeter_has_stable_releases_6e13e1": {
+    "message": "Rivet Greeter has stable releases. Not there yet: a keyboard layout switch, sign-ins that ask for a second code after the password, and accounts that aren’t on this computer’s own list, such as network logins. Rivet Manager and its terminal version don’t install it; see <0>Setting it up</0>.",
     "description": "Shown on /docs/greeter/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "everyone_s_own_wallpaper_it_2afdcb": {
@@ -7403,8 +7547,8 @@
     "message": "holds <0/> lines: <1/>, <2/>, <3/> and <4/> as in Rivetsoft’s other apps, <5/> (the panel is open), <6/> (the row of pictures along the bottom) and <7/>.",
     "description": "Shown on /docs/longshot/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "the_current_downloads_are_on_b3386b": {
-    "message": "The current downloads are on the <0>Long Shot page</0>, and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
+  "the_current_downloads_are_on_74d0be": {
+    "message": "The current downloads are on the <0>Long Shot page</0>, and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
     "description": "Shown on /docs/longshot/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "more_is_in_the_long_04a61f": {
@@ -7441,7 +7585,7 @@
   },
   "building_from_source_8cd56e": {
     "message": "Building from source",
-    "description": "Shown on /docs/manager/, /docs/rivetctl/."
+    "description": "Shown on /docs/manager/, /docs/tui/."
   },
   "from_a_terminal_3ad870": {
     "message": "From a terminal",
@@ -7459,12 +7603,12 @@
     "message": "It was called Rivet Welcome before. A Rivet Welcome updates itself into Rivet Manager and keeps its settings, the versions you kept and the tray, and <0/> still starts it.",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivetsoft_s_apps_each_have_03cd28": {
-    "message": "Rivetsoft’s apps each have a card: what’s installed, what’s out, and Install, Update, Open or Remove. The cards are grouped into Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors and Rivet Fetch) below them. Each card’s badge says Stable or Alpha, from the release.",
-    "description": "Shown on /docs/manager/."
+  "rivetsoft_s_apps_each_have_28d06e": {
+    "message": "Rivetsoft’s apps each have a card: what’s installed, what’s out, and Install, Update, Open or Remove. The cards are grouped into Installed, Get more apps and Coming soon, with Utilities (Rivet Icons, Rivet Cursors, Rivet Fetch and <0>Rivet Build</0>) below them. Each card’s badge says Stable or Alpha, from the release.",
+    "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_shell_and_softcore_are_3cd642": {
-    "message": "Rivet Shell and Softcore are pieces of the desktop, so Rivet Manager doesn’t offer new installs of them. They come with the <0>Rivetsoft desktop</0>, and <1>rivetctl</1> installs them on their own. A Softcore or Rivet Shell that Rivet Manager installed before stays under Desktop, where it keeps updating and can be removed.",
+  "rivet_shell_and_softcore_are_d1b5c5": {
+    "message": "Rivet Shell and Softcore are pieces of the desktop, so Rivet Manager doesn’t offer new installs of them. They come with the <0>Rivetsoft desktop</0>, and <1>Rivet Manager TUI</1> installs them on their own. A Softcore or Rivet Shell that Rivet Manager installed before stays under Desktop, where it keeps updating and can be removed.",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "install_puts_the_program_in_21a561": {
@@ -7487,8 +7631,8 @@
     "message": "<0>Keep This Version</0> (in the card’s menu) holds an app where it is, and <1>Allow Updates</1> lets it move on again.",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "an_app_released_after_your_842e06": {
-    "message": "An app released after your copy of Rivet Manager shows up too, so nothing waits for Rivet Manager to learn its name. What the tray, <0>rivetctl</0> or a terminal installs, updates or removes shows in the window a moment later.",
+  "an_app_released_after_your_5cd02a": {
+    "message": "An app released after your copy of Rivet Manager shows up too, so nothing waits for Rivet Manager to learn its name. What the tray, <0>Rivet Manager TUI</0> or a terminal installs, updates or removes shows in the window a moment later.",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "an_app_installed_by_flatpak_dc6298": {
@@ -7659,10 +7803,6 @@
     "message": "Previous <0/> <1>Keyboard shortcuts</1>",
     "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "next_install_apps_e0c134": {
-    "message": "Next <0/> <1>Install apps</1>",
-    "description": "Shown on /docs/manager/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
   "the_whole_rivetsoft_desktop_on_d11db5": {
     "message": "The whole Rivetsoft desktop on one disc, based on CachyOS. Try it live from a USB stick or a virtual machine, then install it if you like it.",
     "description": "Shown on /docs/mixtape/."
@@ -7703,8 +7843,8 @@
     "message": "<0>Rivet Lockbox</0>, the keyring that keeps the passwords apps save. It’s an early alpha. The live session signs you in without a password, so Rivet Lockbox asks you for a password the first time an app needs it.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_files_rivet_edit_rivet_2a2fea": {
-    "message": "<0>Rivet Files, Rivet Edit, Rivet Terminal, Rivet Notes, Rivet FTP, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Color, Rivet Long Shot, Rivet Reader, Rivet Cinema and Rivet Fetch</0>, with rivetctl and the <1/> command. They’re the apps that open your files, too.",
+  "rivet_files_rivet_edit_rivet_77f10f": {
+    "message": "<0>Rivet Files, Rivet Edit, Rivet Terminal, Rivet Notes, Rivet FTP, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Color, Rivet Long Shot, Rivet Reader, Rivet Cinema and Rivet Fetch</0>, with Rivet Manager TUI and Rivet Build. They’re the apps that open your files, too.",
     "description": "Shown on /docs/mixtape/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "rivetsoft_s_own_look_the_75e393": {
@@ -9287,8 +9427,8 @@
     "message": "EPUB books (planned next), filling in forms, adding notes or highlights to a PDF, printing comics and pictures, and selecting text across more than one page.",
     "description": "Shown on /docs/reader/."
   },
-  "the_current_downloads_are_on_4d4fc0": {
-    "message": "The current downloads are on the <0>Reader page</0>, and Rivet Manager and rivetctl install it too. Its AppImage and archive carry PDFium, the PDF engine it uses, so there’s nothing else to install. To build it from source, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
+  "the_current_downloads_are_on_c7fe19": {
+    "message": "The current downloads are on the <0>Reader page</0>, and Rivet Manager and its terminal version install it too. Its AppImage and archive carry PDFium, the PDF engine it uses, so there’s nothing else to install. To build it from source, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
     "description": "Shown on /docs/reader/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "it_fetches_pdfium_too_into_992beb": {
@@ -9298,154 +9438,6 @@
   "more_is_in_the_reader_e1a924": {
     "message": "More is in the <0>Reader README</0>.",
     "description": "Shown on /docs/reader/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "rivetctl_installs_updates_removes_and_4e13b2": {
-    "message": "rivetctl installs, updates, removes and builds Rivetsoft's apps from the terminal, and lets AI assistants do the same over MCP.",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "the_full_screen_list_15aaa8": {
-    "message": "The full-screen list",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "channels_18e03e": {
-    "message": "Channels",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "for_ai_assistants_4e8953": {
-    "message": "For AI assistants",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "is_rivet_manager_for_the_5477a1": {
-    "message": "is Rivet Manager for the terminal. It installs, updates, removes and builds Rivetsoft’s apps, in a full-screen list or one command at a time, and <0/> lets an AI assistant do the same.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "rivetctl_x27_s_list_of_60d67c": {
-    "message": "rivetctl&#x27;s list of Rivetsoft&#x27;s apps in Rivet Terminal, with two updates",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "it_runs_on_the_same_58bb65": {
-    "message": "It runs on the same engine as Rivet Manager: the same releases, channels, kept versions and installs in <0/>, and the same lock, so the two never disagree and never work on one app at the same time. Everything it installs is for you alone, with no password, except to add Rivetsoft to the login screen.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "rivetctl_also_installs_rivet_shell_ad0c81": {
-    "message": "rivetctl also installs Rivet Shell and Softcore on their own, which Rivet Manager doesn’t. For the whole desktop, <0>install Rivetsoft</0>.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "rivet_manager_installs_it_find_6859c1": {
-    "message": "Rivet Manager installs it: find rivetctl under Get more apps. Once you have it, <0/> keeps it up to date, even while it’s running. Or take the AppImage or the archive from the <1>rivetctl page</1>; the archive’s <2/> puts <3/> in <4/>.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "run_on_its_own_every_9aba64": {
-    "message": "Run <0/> on its own. Every app is listed by category, with what’s installed and what Stable, Alpha and Edge each offer.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "pick_an_app_037962": {
-    "message": "Pick an app",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "install_it_or_install_its_64f81f": {
-    "message": "Install it, or install its update",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "install_every_update_c90e48": {
-    "message": "Install every update",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "choose_its_channel_0d1b91": {
-    "message": "Choose its channel",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "keep_it_at_this_version_2ebf06": {
-    "message": "Keep it at this version, or let it update again",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "remove_it_its_settings_and_e2c702": {
-    "message": "Remove it (its settings and documents stay)",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "build_it_from_source_or_e911e8": {
-    "message": "Build it from source, or every app marked with Space",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "the_menu_of_what_can_00e4d8": {
-    "message": "The menu of what can be done with it",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "look_for_new_releases_84bf65": {
-    "message": "Look for new releases",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "show_or_hide_the_apps_fa36cd": {
-    "message": "Show or hide the apps held back from release",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "every_key_9847f3": {
-    "message": "Every key",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "rivetctl_updating_rivet_notes_and_6a7f1f": {
-    "message": "rivetctl updating Rivet Notes and Rivet Terminal",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "prints_json_instead_for_scripts_bfeb7f": {
-    "message": "prints JSON instead, for scripts. <0/> includes the apps held back from release.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "stable_full_releases_and_the_4cdf16": {
-    "message": "<0>Stable</0>: full releases, and the alpha of an app with no full release yet.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "alpha_every_release_alphas_included_e707e1": {
-    "message": "<0>Alpha</0>: every release, alphas included.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "edge_a_build_of_each_8f99de": {
-    "message": "<0>Edge</0>: a build of each app’s newest code, made every night. It can break.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "every_app_follows_the_channel_e5984d": {
-    "message": "Every app follows the channel chosen in Rivet Manager’s settings, Stable when there’s none. <0/> gives one app its own, and Rivet Manager follows that too. <1/> puts it back.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "keeps_a_copy_of_the_41fe72": {
-    "message": "keeps a copy of the source in <0/>, checks out the branch, tag or commit (<1/> when there’s none), builds it and installs it. It needs git and Rust’s cargo. In the full-screen list, b does the same from <2/>, and Esc stops a build and puts back what was installed. Each app’s last build log is in <3/>.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "rivetctl_building_rivet_notes_from_dc0c91": {
-    "message": "rivetctl building Rivet Notes from source",
-    "description": "Shown on /docs/rivetctl/."
-  },
-  "speaks_the_model_context_protocol_add7a5": {
-    "message": "speaks the Model Context Protocol over standard input and output. Add it to an assistant (Claude, Codex or any MCP client) as a local server whose command is <0/>. For example, in Claude Code:",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "its_tools_are_and_installing_3f664e": {
-    "message": "Its tools are <0/>, <1/>, <2/>, <3/>, <4/>, <5/> and <6/>. Installing, updating, keeping and removing change nothing until they’re called with <7/> set to true; without it, they say what they would do, so the assistant can ask you first.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "rivet_manager_is_installing_or_00aec6": {
-    "message": "<0>“Rivet Manager is installing or removing it right now”</0>: Rivet Manager, or another rivetctl, is working on that app. Try again when it’s done.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "the_download_doesn_t_match_ecd109": {
-    "message": "<0>“The download doesn’t match its checksum”</0>: nothing was installed and the app is as it was. Try again; if it keeps happening, tell us on GitHub.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "it_came_from_your_system_7a4ebf": {
-    "message": "<0>“It came from your system’s packages” or “installed some other way”</0>: that app is from a package, Flatpak or a folder such as <1/>, and rivetctl leaves it as it is. Update it where it came from.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "no_releases_listed_rivetctl_couldn_5f2086": {
-    "message": "<0>No releases listed</0>: rivetctl couldn’t reach GitHub, and shows the releases from its last check. <1/> checks the rest of the setup.",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "previous_install_apps_cb3355": {
-    "message": "Previous <0/> <1>Install apps</1>",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
-  },
-  "next_on_other_desktops_cf547f": {
-    "message": "Next <0/> <1>On other desktops</1>",
-    "description": "Shown on /docs/rivetctl/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "a_wayland_desktop_shell_with_d81706": {
     "message": "A Wayland desktop shell with a panel, dock, launcher, and wallpaper.",
@@ -10595,10 +10587,6 @@
     "message": "action",
     "description": "Shown on /docs/shell/plugins/."
   },
-  "app_7d1043": {
-    "message": "app",
-    "description": "Shown on /docs/shell/plugins/."
-  },
   "an_app_was_opened_the_9b1b8e": {
     "message": "An app was opened (the shell has already started it)",
     "description": "Shown on /docs/shell/plugins/."
@@ -11031,8 +11019,8 @@
     "message": ", as <0/> lines: <1/>, <2/>, <3/> and <4/> as in the other apps, <5/>, and <6/>. The last color and thickness are kept there too.",
     "description": "Shown on /docs/snip/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivet_snip_is_an_alpha_9bc989": {
-    "message": "Rivet Snip is an alpha: its releases are pre-releases. The current downloads are on the <0>Snip page</0>, and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
+  "rivet_snip_is_an_alpha_7c8c30": {
+    "message": "Rivet Snip is an alpha: its releases are pre-releases. The current downloads are on the <0>Snip page</0>, and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
     "description": "Shown on /docs/snip/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "more_is_in_the_snip_d0aba5": {
@@ -11087,16 +11075,16 @@
     "message": "Softcore comes with the <0>Rivetsoft desktop</0>. To run it on its own, on Arch install <1/>, or download it: each release has a portable build for x86_64. Its <2/> asks for your password, installs Softcore for everyone on the computer, and adds it to the login screen’s list of sessions. Log out and choose Softcore there. Releases are pre-releases for now.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "rivetctl_can_install_softcore_too_aa4a90": {
-    "message": "<0>rivetctl</0> can install Softcore too. Installed that way, the login screen lists it as Rivetsoft.",
+  "rivet_manager_tui_can_install_3533cf": {
+    "message": "<0>Rivet Manager TUI</0> can install Softcore too. Installed that way, the login screen lists it as Rivetsoft.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "takes_it_all_away_again_7278ba": {
     "message": "takes it all away again. The portable build needs glibc 2.39 or newer (Ubuntu 24.04, Fedora 40, Debian 13 and later) and the libraries a Wayland desktop usually has: libseat, libinput, libgbm, EGL, libxkbcommon and PipeWire.",
     "description": "Shown on /docs/softcore/."
   },
-  "softcore_runs_on_freebsd_15_9f1856": {
-    "message": "Softcore runs on FreeBSD 15 (x86_64) as an alpha, not yet tried on a real display. Each release has a FreeBSD build, whose <0/> installs it for everyone, as on Linux. rivetctl installs it there too, for you alone, but doesn’t put it on the login screen: that takes <1/> or <2/>.",
+  "softcore_runs_on_freebsd_15_40d158": {
+    "message": "Softcore runs on FreeBSD 15 (x86_64) as an alpha, not yet tried on a real display. Each release has a FreeBSD build, whose <0/> installs it for everyone, as on Linux. Rivet Manager TUI installs it there too, for you alone, but doesn’t put it on the login screen: that takes <1/> or <2/>.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "the_libraries_the_gpu_drivers_136b70": {
@@ -11159,8 +11147,8 @@
     "message": "/usr/share/wayland-sessions/softcore.desktop",
     "description": "Shown on /docs/softcore/."
   },
-  "what_that_entry_starts_your_2c76d2": {
-    "message": "What that entry starts: your own Softcore from <0/> (rivetctl’s), else this one",
+  "what_that_entry_starts_your_475f22": {
+    "message": "What that entry starts: your own Softcore from <0/> (Rivet Manager TUI’s), else this one",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "usr_local_bin_softcore_session_e18cb3": {
@@ -11179,8 +11167,8 @@
     "message": "The portal’s files",
     "description": "Shown on /docs/softcore/."
   },
-  "rivetctl_lists_rivetsoft_instead_its_8f8582": {
-    "message": "rivetctl lists Rivetsoft instead. Its entry, <0/>, starts <1/>, which runs the same Softcore.",
+  "rivet_manager_tui_lists_rivetsoft_2f4a32": {
+    "message": "Rivet Manager TUI lists Rivetsoft instead. Its entry, <0/>, starts <1/>, which runs the same Softcore.",
     "description": "Shown on /docs/softcore/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "without_writes_the_session_target_2ed878": {
@@ -13959,6 +13947,154 @@
     "message": "More is in the <0>Terminal README</0>.",
     "description": "Shown on /docs/terminal/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
+  "rivet_manager_tui_installs_updates_6ba7cc": {
+    "message": "Rivet Manager TUI installs, updates, removes and builds Rivetsoft's apps from the terminal, and lets AI assistants do the same over MCP.",
+    "description": "Shown on /docs/tui/."
+  },
+  "the_full_screen_list_15aaa8": {
+    "message": "The full-screen list",
+    "description": "Shown on /docs/tui/."
+  },
+  "channels_18e03e": {
+    "message": "Channels",
+    "description": "Shown on /docs/tui/."
+  },
+  "for_ai_assistants_4e8953": {
+    "message": "For AI assistants",
+    "description": "Shown on /docs/tui/."
+  },
+  "rivet_manager_tui_is_rivet_cdfa78": {
+    "message": "Rivet Manager TUI is Rivet Manager in the terminal, and its command is <0/>. It installs, updates, removes and builds Rivetsoft’s apps, in a full-screen list or one command at a time, and <1/> lets an AI assistant do the same.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "up_to_version_it_was_45f180": {
+    "message": "Up to version {0} it was called rivetctl, and so was its command. From {1} on, the command is <0/>. If you have rivetctl installed, update it to get Rivet Manager TUI. The <1/> command still works for now.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures. Keep {0}, {1}: a date, version, heading or product name goes there."
+  },
+  "rivet_manager_tui_x27_s_b94f5c": {
+    "message": "Rivet Manager TUI&#x27;s list of Rivetsoft&#x27;s apps in Rivet Terminal, with two updates",
+    "description": "Shown on /docs/tui/."
+  },
+  "it_runs_on_the_same_58bb65": {
+    "message": "It runs on the same engine as Rivet Manager: the same releases, channels, kept versions and installs in <0/>, and the same lock, so the two never disagree and never work on one app at the same time. Everything it installs is for you alone, with no password, except to add Rivetsoft to the login screen.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_manager_tui_also_installs_b53bfb": {
+    "message": "Rivet Manager TUI also installs Rivet Shell and Softcore on their own, which Rivet Manager doesn’t. For the whole desktop, <0>install Rivetsoft</0>.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "to_install_it_find_rivet_a885f3": {
+    "message": "To install it, find Rivet Manager TUI in Rivet Manager’s list. Once you have it, <0/> keeps it up to date, even while it’s running. Or take the AppImage or the archive from the <1>Rivet Manager TUI page</1>; the archive’s <2/> puts <3/> in <4/>.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "run_on_its_own_every_9aba64": {
+    "message": "Run <0/> on its own. Every app is listed by category, with what’s installed and what Stable, Alpha and Edge each offer.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "pick_an_app_037962": {
+    "message": "Pick an app",
+    "description": "Shown on /docs/tui/."
+  },
+  "install_it_or_install_its_64f81f": {
+    "message": "Install it, or install its update",
+    "description": "Shown on /docs/tui/."
+  },
+  "install_every_update_c90e48": {
+    "message": "Install every update",
+    "description": "Shown on /docs/tui/."
+  },
+  "choose_its_channel_0d1b91": {
+    "message": "Choose its channel",
+    "description": "Shown on /docs/tui/."
+  },
+  "keep_it_at_this_version_2ebf06": {
+    "message": "Keep it at this version, or let it update again",
+    "description": "Shown on /docs/tui/."
+  },
+  "remove_it_its_settings_and_e2c702": {
+    "message": "Remove it (its settings and documents stay)",
+    "description": "Shown on /docs/tui/."
+  },
+  "build_it_from_source_or_e911e8": {
+    "message": "Build it from source, or every app marked with Space",
+    "description": "Shown on /docs/tui/."
+  },
+  "the_menu_of_what_can_00e4d8": {
+    "message": "The menu of what can be done with it",
+    "description": "Shown on /docs/tui/."
+  },
+  "look_for_new_releases_84bf65": {
+    "message": "Look for new releases",
+    "description": "Shown on /docs/tui/."
+  },
+  "show_or_hide_the_apps_fa36cd": {
+    "message": "Show or hide the apps held back from release",
+    "description": "Shown on /docs/tui/."
+  },
+  "every_key_9847f3": {
+    "message": "Every key",
+    "description": "Shown on /docs/tui/."
+  },
+  "rivet_manager_tui_updating_rivet_776495": {
+    "message": "Rivet Manager TUI updating Rivet Notes and Rivet Terminal",
+    "description": "Shown on /docs/tui/."
+  },
+  "prints_json_instead_for_scripts_bfeb7f": {
+    "message": "prints JSON instead, for scripts. <0/> includes the apps held back from release.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "stable_full_releases_and_the_4cdf16": {
+    "message": "<0>Stable</0>: full releases, and the alpha of an app with no full release yet.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "alpha_every_release_alphas_included_e707e1": {
+    "message": "<0>Alpha</0>: every release, alphas included.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "edge_a_build_of_each_8f99de": {
+    "message": "<0>Edge</0>: a build of each app’s newest code, made every night. It can break.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "every_app_follows_the_channel_e5984d": {
+    "message": "Every app follows the channel chosen in Rivet Manager’s settings, Stable when there’s none. <0/> gives one app its own, and Rivet Manager follows that too. <1/> puts it back.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "keeps_a_copy_of_the_41fe72": {
+    "message": "keeps a copy of the source in <0/>, checks out the branch, tag or commit (<1/> when there’s none), builds it and installs it. It needs git and Rust’s cargo. In the full-screen list, b does the same from <2/>, and Esc stops a build and puts back what was installed. Each app’s last build log is in <3/>.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_manager_tui_building_rivet_0f8322": {
+    "message": "Rivet Manager TUI building Rivet Notes from source",
+    "description": "Shown on /docs/tui/."
+  },
+  "speaks_the_model_context_protocol_add7a5": {
+    "message": "speaks the Model Context Protocol over standard input and output. Add it to an assistant (Claude, Codex or any MCP client) as a local server whose command is <0/>. For example, in Claude Code:",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "its_tools_are_and_installing_3f664e": {
+    "message": "Its tools are <0/>, <1/>, <2/>, <3/>, <4/>, <5/> and <6/>. Installing, updating, keeping and removing change nothing until they’re called with <7/> set to true; without it, they say what they would do, so the assistant can ask you first.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "rivet_manager_is_installing_or_690328": {
+    "message": "<0>“Rivet Manager is installing or removing it right now”</0>: Rivet Manager, or another Rivet Manager TUI, is working on that app. Try again when it’s done.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "the_download_doesn_t_match_ecd109": {
+    "message": "<0>“The download doesn’t match its checksum”</0>: nothing was installed and the app is as it was. Try again; if it keeps happening, tell us on GitHub.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "it_came_from_your_system_cdc551": {
+    "message": "<0>“It came from your system’s packages” or “installed some other way”</0>: that app is from a package, Flatpak or a folder such as <1/>, and Rivet Manager TUI leaves it as it is. Update it where it came from.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "no_releases_listed_rivet_manager_9a5ea4": {
+    "message": "<0>No releases listed</0>: Rivet Manager TUI couldn’t reach GitHub, and shows the releases from its last check. <1/> checks the rest of the setup.",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
+  "next_install_apps_e0c134": {
+    "message": "Next <0/> <1>Install apps</1>",
+    "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
+  },
   "an_archive_manager_look_inside_57071f": {
     "message": "An archive manager. Look inside an archive, take out all or some of it, and make new ones.",
     "description": "Shown on /docs/vice/."
@@ -14051,8 +14187,8 @@
     "message": "Adding to a compressed tar, deleting from an archive, opening a file straight from one, archives with a password, and archives split into parts.",
     "description": "Shown on /docs/vice/."
   },
-  "rivet_vice_is_an_alpha_a78a7b": {
-    "message": "Rivet Vice is an alpha: its releases are pre-releases. The current downloads are on the <0>Vice page</0>, and Rivet Manager and rivetctl install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
+  "rivet_vice_is_an_alpha_eabbdd": {
+    "message": "Rivet Vice is an alpha: its releases are pre-releases. The current downloads are on the <0>Vice page</0>, and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the <1>Rivetsoft Apps repository</1>. It builds a release, puts the program in <2/> and adds it to the app launcher:",
     "description": "Shown on /docs/vice/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "more_is_in_the_vice_3e59e9": {

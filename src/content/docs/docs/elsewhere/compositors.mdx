@@ -3,6 +3,15 @@ title: Rivet Shell on other compositors
 description: Install Rivet Shell on another compositor, with what to turn off, keys to bind and portals.
 ---
 
+import { Code } from '@astrojs/starlight/components';
+import { appBySlug, programFor } from '../../../../data/apps';
+import { assetByKind } from '../../../../data/release-model';
+import { releaseFor } from '../../../../data/releases';
+
+export const release = releaseFor('tui');
+export const command = programFor(appBySlug('tui'), release);
+export const appImage = assetByKind(release, 'appimage').name;
+
 Checked with Rivet Shell 0.15.0, in a test run of each compositor, in January 2027.
 
 ## What's been checked
@@ -14,13 +23,9 @@ Checked with Rivet Shell 0.15.0, in a test run of each compositor, in January 20
 
 ## Install (all compositors)
 
-**rivetctl** (installs Shell 0.15.0 into `~/.local/bin`, with its portal files in `~/.local/share`). Download the rivetctl AppImage from the [releases page](/releases/?app=rivetctl), then:
+**Rivet Manager TUI** (installs Shell 0.15.0 into `~/.local/bin`, with its portal files in `~/.local/share`). Download the Rivet Manager TUI AppImage from the [releases page](/releases/?app=tui), then:
 
-```sh
-chmod +x rivetctl-*-x86_64.AppImage
-./rivetctl-*-x86_64.AppImage install rivetctl
-~/.local/bin/rivetctl install shell
-```
+<Code code={`chmod +x ${appImage}\n./${appImage} install ${command}\n~/.local/bin/${command} install shell`} lang="sh" />
 
 If `~/.local/bin` isn't on your session's `PATH`, use the full path (`~/.local/bin/rivet-shell`) in the lines below.
 
@@ -94,7 +99,7 @@ org.freedesktop.impl.portal.Screenshot=wlr
 org.freedesktop.impl.portal.Inhibit=none
 ```
 
-`rivet` needs Rivet Files: its package registers it; after a rivetctl install, turn it on in Rivet Files' Preferences, on the File picker page.
+`rivet` needs Rivet Files: its package registers it; after a Rivet Manager TUI install, turn it on in Rivet Files' Preferences, on the File picker page.
 Checked: `xdg-desktop-portal -v` picks these backends on Sway and river. Not checked yet: opening a dialog or sharing a screen through them.
 
 ## niri
