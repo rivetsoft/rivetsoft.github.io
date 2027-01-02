@@ -29,13 +29,12 @@ build offline from your tag, with the distribution's own Rust and package names.
 
 Tools such as [cargo-dist](https://axodotdev.github.io/cargo-dist/book/installers/index.html),
 [cargo-packager](https://docs.crabnebula.dev/packager/),
-[cargo-deb](https://github.com/kornelski/cargo-deb),
-[cargo-generate-rpm](https://github.com/cat-in-136/cargo-generate-rpm) and
-[nfpm](https://nfpm.goreleaser.com/) do a different job: they turn a program that's already compiled
-into downloads and packages.
+[cargo-deb](https://github.com/kornelski/cargo-deb) and
+[cargo-generate-rpm](https://github.com/cat-in-136/cargo-generate-rpm) do a different job: they make
+finished binary downloads and packages, not recipes a distribution can build from source.
 
-Catchcan also makes the downloads, each from one build per system: the portable archive with an
-`install.sh`, the AppImage, the macOS `.app` (zipped) and the Windows zip.
+Catchcan also makes the downloads: the portable archive with an `install.sh`, the AppImage, the macOS
+`.app` (zipped) and the Windows zip.
 
 ## Getting started
 
@@ -100,15 +99,18 @@ If you misspell a key, Catchcan stops with an error.
 
 ## The workflow it writes
 
-- **One run per commit.** Tag several apps of a workspace at one commit and they ship in one run:
-  shared crates compile once per system. A second run finds everything released and stops; nothing
-  is dropped.
-- **Build once, repackage.** Each system's job compiles once and makes every format from it.
+- **One run per commit.** Tag up to three apps of a workspace at one commit, push the tags together,
+  and they ship in one run. Crates they use the same way compile once per platform. If a second run
+  starts for the same commit, it finds everything already released and stops, so no app is left out.
+- **Build once, repackage.** Each platform's job builds an app once and makes all of that platform's
+  downloads from it. COPR, OBS and makepkg build the distribution packages from source.
 - **Costly runners only when needed.** No macOS or Windows job exists unless an app ships there.
-- **Drafts by default.** COPR and OBS get the release when it's published: at once with
-  `publish = "auto"`, or when you publish the draft.
+- **Drafts by default.** The release stays a draft until you publish it. With `publish = "auto"`,
+  it's published as soon as all its files are ready. COPR and OBS get it once it's published.
 - **Secrets stay in their job**, behind the `release` environment.
-- **A failure opens an issue**, so nobody has to watch the run. Every step can run again.
+- **A failure opens an issue**, so nobody has to watch the run. If a job fails, fix the
+  cause and use GitHub's "Re-run failed jobs". Files in a draft release are replaced, and a release
+  that is already public is left alone.
 
 ## Limits
 
