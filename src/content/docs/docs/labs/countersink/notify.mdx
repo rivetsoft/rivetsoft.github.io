@@ -1,0 +1,123 @@
+---
+title: Notifications and media keys with Countersink
+description: How to send notifications and hear back from them, and how to answer the media keys and the panel's player controls.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Countersink isn't finished, and its API will change without notice.
+</Aside>
+
+## Send a notification
+
+This needs the `notify` feature.
+
+```rust
+use countersink::notify::{Event, Note, Notifier};
+
+// Once:
+let notifier = Notifier::start("Jukebox", countersink::waker(ctx));
+
+// When something happens:
+let note = Note::new("Now playing").body("Blue in Green").action("skip", "Skip");
+let id = notifier.send(&note)?;
+
+// Every frame:
+for event in notifier.events() {
+    match event {
+        Event::Action { key, .. } if key == "skip" => self.next(),
+        _ => {}
+    }
+}
+```
+
+`send` returns an error if the desktop shows no notifications, so your app can carry on without them.
+
+| Call | What it does |
+| --- | --- |
+| `.body(text)` | The text under the title |
+| `.icon(name)` | An icon from the icon theme, or a picture's path |
+| `.action(key, label)` | A button. The key `default` is a click on the notification itself. |
+| `.reply(label)` | A field to type an answer in, where the desktop has one, as KDE does |
+| `.urgency(urgency)` | `Low`, `Normal` (the default) or `Critical`, which stays until it's closed |
+| `.timeout_ms(ms)` | How long it shows. 0 keeps it until it's closed. Without this, the desktop decides. |
+| `.replaces(id)` | Takes the place of an earlier one |
+| `.transient()` | Keeps it out of the list of past notifications |
+| `.resident()` | Keeps it up after a button is clicked |
+| `.category(name)` | What kind it is, such as `email.arrived` |
+| `.desktop_entry(name)` | Your desktop file's name without `.desktop`, so the desktop knows which app it's from |
+
+The desktop decides which of these it follows.
+
+Three events come back, each with the notification's `id`:
+
+| Event | What happened |
+| --- | --- |
+| `Action { id, key }` | A button was clicked, or the notification itself |
+| `Reply { id, text }` | The person typed an answer |
+| `Closed { id, why }` | It closed: `Expired`, `Dismissed`, `ByApp` or `Other` |
+
+`notifier.close(id)` takes one down. `notifier.capabilities()` lists what the desktop's notifications can do, such as
+`actions` or `inline-reply`.
+
+## Answer the media keys
+
+With the `media` feature, the media keys, the panel's player controls and `playerctl` can control your app. This
+is called MPRIS.
+
+```rust
+use countersink::media::{Command, Identity, Now, Player, Status};
+
+// Once:
+let identity = Identity::new("jukebox", "Jukebox").desktop_entry("org.example.Jukebox");
+let player = Player::start(identity, countersink::waker(ctx))?;
+
+// Every frame:
+for command in player.commands() {
+    match command {
+        Command::PlayPause => self.toggle(),
+        Command::Next => self.next(),
+        _ => {}
+    }
+}
+player.set(&Now {
+    status: Status::Playing,
+    title: "Blue in Green".into(),
+    length: 337.0,
+    position: self.position,
+    can_next: true,
+    ..Now::default()
+});
+```
+
+Use only letters, digits and underscores for the first name in `Identity::new`, and don't start it with a digit. `Player::start` returns an error if another copy of your app
+already has that name.
+
+You can call `set` every frame. The desktop hears only about what changed.
+
+### What you can be asked
+
+| Command | What to do |
+| --- | --- |
+| `Play`, `Pause`, `PlayPause`, `Stop` | Start or stop |
+| `Next`, `Previous` | Change track |
+| `Seek(seconds)` | Move forward, or back when it's below zero |
+| `SetPosition(seconds)` | Go to this point |
+| `Volume(level)` | Set the volume, from 0 to 1 |
+| `Rate(speed)` | Play faster or slower |
+| `Repeat(mode)`, `Shuffle(on)` | Change how the list plays |
+| `Open(address)` | Play this file or address |
+| `Fullscreen(on)` | Go to or leave fullscreen |
+| `Raise`, `Quit` | Show the window, or quit |
+
+To be asked to open files, list their types with `.opens(&["file"], &["audio/flac"])` on your `Identity`. For
+fullscreen, add `.fullscreen()`.
+
+### Good to know
+
+- **Use `Paused` for a track that's ready to play.** Some desktops skip a player that's `Stopped`, so the play key
+  wouldn't start it.
+- `length` and `position` are in seconds. Use 0 for a length you don't know, such as a stream's. The desktop then can't seek.
+- `can_next` and `can_previous` are `false` until you set them.
+- Change `index` with the track, so the desktop can tell two tracks apart.

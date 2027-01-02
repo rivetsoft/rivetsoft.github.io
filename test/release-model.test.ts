@@ -292,14 +292,14 @@ describe("follow links", () => {
 describe("saved releases", () => {
   it("keeps each app's downloads at its tag, in the release contract's names", () => {
     const raw = JSON.parse(readFileSync(new URL("../src/data/releases.fallback.json", import.meta.url), "utf8")) as RawRelease[];
-    const selected = selectReleases(raw, tagApps);
+    const selected = selectReleases(raw, releaseApps);
     assert.ok(selected.some((item) => item.slug === "files"));
     for (const item of selected) {
       const app = releaseApps.find((entry) => entry.slug === item.slug)!;
       // A renamed app's releases under its old tag keep the old names.
       const old = app.renamedFrom && item.tag.startsWith(app.renamedFrom.tagPrefix) ? app.renamedFrom : undefined;
       const name = old?.name ?? app.name;
-      const program = old?.program ?? `rivet-${item.slug}`;
+      const program = old?.program ?? (item.slug === "softcore" ? "softcore" : `rivet-${item.slug}`);
       const download = `https://github.com/rivetsoft/apps/releases/download/${item.tag}/`;
       const appImage = assetByKind(item, "appimage");
       if (appImage) {
@@ -312,7 +312,10 @@ describe("saved releases", () => {
       assert.equal(archive.url, download + archive.name);
       assert.equal(archive.checksumUrl, `${download}${archive.name}.sha256`);
     }
-    assert.equal(selected.find((item) => item.slug === "softcore"), undefined);
+    // Softcore is released from rivetsoft/apps too, as an archive only.
+    const softcore = selected.find((item) => item.slug === "softcore");
+    assert.ok(softcore);
+    assert.equal(assetByKind(softcore, "appimage"), undefined);
   });
 });
 

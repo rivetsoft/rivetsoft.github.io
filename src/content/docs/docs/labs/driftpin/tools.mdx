@@ -1,0 +1,136 @@
+---
+title: Driftpin's tools, and when they ask
+description: How to declare a tool with Driftpin, what each kind of tool does, when the person is asked first, and how to answer and test a call.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Driftpin isn't finished, and its API will change without notice.
+</Aside>
+
+A tool is one thing an assistant can do in your app. You declare it once, and Driftpin works out what
+the assistant is told about it and whether the person is asked first.
+
+## Declare a tool
+
+```rust
+let item = json!({
+    "type": "object",
+    "properties": { "item": { "type": "string", "description": "What to buy, such as oat milk." } },
+    "required": ["item"]
+});
+let tool = Tool::changes(
+    "add_item",
+    "Add to the shopping list",
+    "Add one thing to the shopping list.",
+    item,
+);
+```
+
+In order, it takes:
+
+1. **The name.** Use lowercase letters, digits and underscores. Assistants see it with your app's id in
+   front, such as `pantry_add_item`. The whole name can have at most 64 characters.
+2. **The title.** A few words for the person. The question they're asked is made from it, so start with a verb.
+3. **The description.** This tells the assistant what the tool does. `.about()` gives you just its first
+   sentence, which you can show in your settings window.
+4. **The arguments**, as a JSON schema.
+
+Pick the function that fits what the tool does:
+
+| Function | Use it for |
+| --- | --- |
+| `Tool::reads` | Something that only reads |
+| `Tool::reads_private` | Something that only reads, but could show a password or a key, such as a terminal or the clipboard |
+| `Tool::changes` | A change that can be undone, such as a new note |
+| `Tool::destroys` | Anything that can't be taken back, such as replacing a file's text or sending a message |
+
+You can add two more facts:
+
+- `.idempotent()` says that calling it twice with the same arguments does no more than calling it once.
+- `.open_world()` says that it reaches past your app's own files, such as the network or another app.
+
+Driftpin goes by what you declare. If you mark a tool that deletes things as `Tool::reads`, it won't ask.
+
+## When the person is asked
+
+| The tool | Ask first on (the default) | Ask first off |
+| --- | --- | --- |
+| Reads | Runs | Runs |
+| Reads something private | Asks first | Runs |
+| Changes | Asks first | Runs |
+| Destroys | Always asks | Always asks |
+
+The exception is a program that starts your app with `DRIFTPIN_ASKED` set. Driftpin trusts that the person has already
+said yes, and asks nothing, even for a tool that destroys something.
+
+The person decides whether [Ask first](/docs/labs/driftpin/switches/) is on.
+
+The question comes from the assistant's own program, and it shows the arguments:
+
+```text
+Let an AI assistant add to the shopping list in Pantry?
+
+item: "eggs"
+```
+
+- A value longer than 300 characters is cut, and the question says how much was left out. The value is measured as JSON, so
+  the quotation marks around text count too.
+- If a call has to ask and has more than 24 arguments, it's refused, because the question couldn't show them all.
+- If the assistant's program can't ask, the call is refused. The assistant is told why and what to do instead.
+
+## Answer a call
+
+```rust
+let app: App = App::new(
+    "pantry",                              // the id, in front of each tool's name
+    "pantry",                              // the program, and its settings folder
+    "Pantry",                              // the name people see
+    env!("CARGO_PKG_VERSION"),
+    "Tools for Pantry, a shopping list.",  // told to the assistant
+    tools,
+    |tool, args| match tool {
+        "add_item" => match args["item"].as_str() {
+            Some(item) => answer(format!("Added {item}."), json!({ "added": true })),
+            None => refused("Give what to add as item."),
+        },
+        other => refused(format!("There's no tool called {other}.")),
+    },
+);
+```
+
+Your function gets the tool's own name, without the app's id.
+
+- `answer(text, data)` is for a call that worked. The assistant gets the text, and the same facts as data.
+- `refused(text)` is for a call that couldn't do what was asked. Write one sentence that says what happened and
+  what to do, for the assistant to pass on.
+
+Driftpin doesn't check the arguments against your schema, so check them in your function.
+
+## Serve the tools
+
+`app.serve()` answers on standard input and output until the assistant closes it. Call it when your app is
+started as `yourapp mcp`.
+
+- Standard output carries the messages, so don't print to it from a tool. Standard error is fine.
+- Calls run one at a time.
+- It speaks MCP versions 2024-11-05, 2025-03-26, 2025-06-18 and 2025-11-25.
+
+## Test a tool
+
+Call it without an assistant:
+
+```rust
+use driftpin::{Provider, Switches, server::NoAsker};
+
+#[test]
+fn adds_an_item() {
+    let app = pantry().with_switches(Switches { ask: false, ..Switches::default() });
+    let reply = app.call("pantry_add_item", &json!({ "item": "eggs" }), &mut NoAsker).unwrap();
+    assert_eq!(reply["isError"], false);
+}
+```
+
+Here `pantry()` is your own function that makes the `App`. `NoAsker` stands for a program that can't ask, so with `ask: true` you can
+test that a change is refused.

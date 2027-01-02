@@ -1,0 +1,110 @@
+---
+title: Colors, fonts and icons with Countersink
+description: How an egui app takes the desktop's colors, fonts, text size and icons with Countersink, and how to choose which ones it takes.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Countersink isn't finished, and its API will change without notice.
+</Aside>
+
+## Follow the desktop
+
+This needs the `appearance` and `theme` features, which are on by default.
+
+```rust
+use countersink::theme::Follow;
+
+// Once, when the app starts:
+let mut follow = Follow::start(&cc.egui_ctx);
+
+// Every frame:
+follow.frame(ctx);
+```
+
+Your app now has the desktop's look, and changes when the person changes it:
+
+- dark or light, and the accent color
+- the interface and monospace fonts, and the text size
+- high contrast, and no animation for people who asked for less motion
+- on KDE, the color scheme's own colors
+
+Countersink adds very little of its own. It works out the shades between the desktop's colors, stronger edges for high
+contrast, and the sizes of headings and small text. The rest is egui's.
+
+## Choose what to take
+
+Pass `Options` when you start, or call `follow.set_options` later, such as from your app's settings:
+
+```rust
+use countersink::{appearance::Watch, theme::{Follow, Options}};
+
+let options = Options { fonts: false, ..Options::default() };
+let mut follow = Follow::with(ctx, Watch::start(countersink::waker(ctx)), options);
+```
+
+| Option | What it takes | Default |
+| --- | --- | --- |
+| `accent` | The accent color, for selections, links and the text cursor. With KDE's color scheme, links keep the scheme's color. | On |
+| `colors` | KDE's color scheme | On |
+| `fonts` | The interface and monospace fonts | On |
+| `text_size` | The text size and scale | On |
+| `dark_fallback` | Uses dark when the desktop doesn't say | On |
+
+High contrast and reduced motion are always followed.
+
+## Where it comes from
+
+Countersink looks in these places, in order. Each one fills in what the ones before it didn't say.
+
+1. On KDE, its settings file, `kdeglobals`.
+2. The desktop portal's settings.
+3. GTK's `settings.ini`, for GTK 4 and then GTK 3.
+
+The portal says when something changes. The files are checked every two seconds.
+
+Fonts are found with fontconfig's `fc-match`. If the desktop's font isn't installed, egui's own font is used. egui's fonts
+also fill in any characters the desktop's font doesn't have.
+
+## Use the values yourself
+
+If your app has a look of its own, read the values and use the ones you want:
+
+```rust
+let desktop = follow.desktop();
+if desktop.reduced_motion {
+    // skip the slide
+}
+```
+
+| Field | What it is |
+| --- | --- |
+| `scheme` | Dark, light, or no preference. `.dark(fallback)` gives you `true` or `false`. |
+| `accent` | The accent color, if there is one |
+| `high_contrast`, `reduced_motion` | `true` or `false` |
+| `font`, `mono_font` | The family, and the size in points |
+| `text_scale` | How much to scale text. 1.0 is the normal size. |
+| `icon_theme` | The icon theme's name |
+| `colors` | KDE's color scheme |
+
+With only the `appearance` feature, `appearance::Watch` gives you the same values without egui. In a test,
+`Watch::fixed(desktop)` gives you values that never change.
+
+## Icons
+
+With the `icons-render` feature, you get an icon from the desktop's icon theme as an egui texture:
+
+```rust
+use countersink::icons::{self, IconTheme};
+
+let theme = IconTheme::load(desktop.icon_theme.as_deref().unwrap_or("hicolor"));
+let play = icons::texture(ctx, &theme, "media-playback-start-symbolic", 24);
+```
+
+Keep the texture rather than loading it every frame. If the theme doesn't have an icon, Countersink tries a more general name:
+`folder-music-symbolic` falls back to `folder-symbolic`. `texture` gives `None` if nothing fits.
+
+Symbolic icons take the text's color at that moment, so load them again when `follow.frame` returns `true`.
+
+With only the `icons` feature, `theme.find(name, size, scale)` gives you the file's path.
