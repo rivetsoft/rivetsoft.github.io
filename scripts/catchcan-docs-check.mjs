@@ -88,7 +88,7 @@ export function compareCommands(rust, page) {
   const wrong = [];
   if (commands.size < 10) wrong.push(`only ${commands.size} commands found in the help text: this check needs a look`);
   const all = rows(page);
-  const shared = new Set(all.filter((row) => row.heading === "Options for every command").flatMap((row) => row.names));
+  const shared = new Set(all.filter((row) => row.heading === "Shared options").flatMap((row) => row.names));
   const headings = new Set([...page.matchAll(/^### `(\w+)`$/gm)].map((m) => m[1]));
   for (const [command, options] of commands) {
     if (!headings.has(command)) wrong.push(`commands.mdx has no section for ${command}`);

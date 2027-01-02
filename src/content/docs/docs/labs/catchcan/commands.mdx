@@ -14,7 +14,7 @@ Catchcan isn't finished, and its commands will change without notice.
 Most of these are for your own computer. The [GitHub workflow](/docs/labs/catchcan/workflow/) runs the ones under
 [For the workflow](#for-the-workflow) for you.
 
-## Options for every command
+## Shared options
 
 | Option | What it does |
 | --- | --- |
@@ -63,7 +63,7 @@ Makes the [downloads](/docs/labs/catchcan/downloads/) for this computer.
 | --- | --- | --- |
 | `--out DIR` | Where to put them | `dist` |
 | `--target TRIPLE` | Builds for this Rust target. Repeat it for more. | This computer's |
-| `--os OS` | Stops if this computer's system is another one | |
+| `--os OS` | Stops unless this computer runs this system | |
 | `--runner RUNNER` | Builds only the apps that use this GitHub runner | All |
 | `--profile PROFILE` | The Cargo profile, for apps whose config doesn't name one | `release` |
 
@@ -74,7 +74,7 @@ Makes the [recipes and the source](/docs/labs/catchcan/packages/#make-the-recipe
 | Option | What it does | Default |
 | --- | --- | --- |
 | `--out DIR` | Where to put them | `dist` |
-| `--ref TAG` | The tag or commit the source comes from | This version's tag, or your last commit |
+| `--ref TAG` | The tag or commit the source comes from | This version's tag, or your last commit if there's no tag yet |
 
 ### `notes`
 
@@ -84,7 +84,7 @@ Prints the release notes for the current version.
 
 ### `keygen`
 
-Makes a [signing key](/docs/labs/catchcan/signing/) and prints it: the secret, then the public one.
+Makes a [signing key](/docs/labs/catchcan/signing/) and prints both parts: the secret key, then the public key.
 
 ### `sign`
 
@@ -105,12 +105,12 @@ cargo catchcan verify FILE SIGNATURE PUBLIC_KEY
 
 ## For the workflow
 
-In a job, the plan in `CATCHCAN_PLAN` picks the apps. `-p` comes before it. `build`, `sources`, `release`, `sign` and `obs` also take a plan
+In a job, the plan in `CATCHCAN_PLAN` picks the apps. If you pass `-p`, that's used instead. `build`, `sources`, `release`, `sign` and `obs` also take a plan
 with `--plan JSON`.
 
 ### `plan`
 
-Says which apps a run ships and which jobs that takes, as JSON. Choose one of the first three.
+Says which apps a run ships and which jobs that takes, as JSON. It needs one of `--at`, `--tags` and `--rehearse`.
 
 | Option | What it does |
 | --- | --- |
@@ -118,7 +118,7 @@ Says which apps a run ships and which jobs that takes, as JSON. Choose one of th
 | `--tags 'TAG TAG'` | Ships these tags. They have to be on the commit you have checked out. |
 | `--rehearse` | Builds every app and releases nothing |
 | `--skip-existing` | Leaves out tags that already have a release, even a draft |
-| `--published` | Leaves only COPR and OBS to do |
+| `--published` | Plans only the COPR and OBS jobs, for releases that are already published |
 | `--github-output` | Hands the plan to the next GitHub jobs |
 
 ### `changed`
@@ -131,14 +131,14 @@ Lists the packages of the workspace that changed.
 
 ### `release`
 
-Makes the sums, the notes and each app's draft release, with the `gh` command. An app with a file missing waits, and the
-others go out. A release that's already public is left alone.
+Makes the sums, the notes and each app's draft release, with the `gh` command. If an app is missing a file, its release isn't made, but the
+others still are. A release that's already public is left alone.
 
 | Option | What it does | Default |
 | --- | --- | --- |
 | `--dist DIR` | The folder with the files | `dist` |
 | `--sums DIR` | Also puts each release's sums here, in a folder named for its tag | |
-| `--github-output` | Tells the next GitHub jobs which tags shipped and which waited | |
+| `--github-output` | Tells the next GitHub jobs which tags got a release and which didn't | |
 
 ### `obs`
 

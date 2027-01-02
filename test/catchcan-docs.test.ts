@@ -53,7 +53,7 @@ describe("the check of Catchcan's pages against its code", () => {
 
   it("reads each command's options, and finds the ones a page misses", () => {
     assert.deepEqual([...helpOptions(main)].map(([name, options]) => [name, [...options]]), [["build", ["-p", "--out"]], ["deps", []]]);
-    const page = "## Options for every command\n| `-p PKG` | x |\n### `build`\n| `--quiet` | x |\n| `--old` | x |\n";
+    const page = "## Shared options\n| `-p PKG` | x |\n### `build`\n| `--quiet` | x |\n| `--old` | x |\n";
     assert.deepEqual(compareCommands(main, page).slice(1), ["commands.mdx: build has no row for --out", "commands.mdx has no section for deps", "commands.mdx has --old, which Catchcan doesn't read"]);
   });
 });
