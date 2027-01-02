@@ -54,13 +54,15 @@ Before 0.5.0 it was called Rivet CLI, and its command was `rivet`. If you update
    rivet-build new stopwatch --line "Times things, with laps and a history."
    ```
 
-   This makes `apps/rivet-stopwatch`: a window with a toolbar, a sidebar, menus, Preferences and a settings file, held back from release.
+   This makes `apps/rivet-stopwatch`: a window with a toolbar, a sidebar, menus, Preferences and a settings file. It opens with a sample to-do list, which you replace with your own data and page. The app is held back from release.
 
 2. Run it.
 
    ```sh
    rivet-build dev stopwatch
    ```
+
+   The first build takes several minutes, because it builds every crate the app uses. Later ones are much quicker.
 
 3. Check it against the shared crates. Each finding is one line with the file, the rule and the fix.
 

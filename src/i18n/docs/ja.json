@@ -5179,12 +5179,16 @@
     "message": "アプリを作ります。名前は1語で、<0/>はみんなが目にする1行の説明です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_makes_a_window_with_b96a72": {
-    "message": "これで<0/>ができます：ツールバー、サイドバー、メニュー、設定、設定ファイルのあるウィンドウで、リリースは保留の状態です。",
+  "this_makes_a_window_with_f1487c": {
+    "message": "これで<0/>ができます：ツールバー、サイドバー、メニュー、設定画面、設定ファイルのあるウィンドウです。開くとサンプルのToDoリストが表示されるので、自分のデータとページに置き換えます。アプリのリリースは保留の状態です。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "run_it_8c144e": {
     "message": "実行します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_first_build_takes_several_b7de1f": {
+    "message": "最初のビルドは、アプリが使うすべてのクレートをビルドするので数分かかります。2回目からはずっと速くなります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "check_it_against_the_shared_5f582e": {
@@ -6699,176 +6703,344 @@
     "message": "Rivetsoftアプリを作る | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_outline_for_adding_a_ea8016": {
-    "message": "Rivetsoftワークスペースに新しいアプリを加える流れの概要。最初のフォルダーから最初のリリースまで。",
+  "what_rivet_build_new_makes_bbac06": {
+    "message": "rivet-build newが作るものをファイルごとに説明し、何を変えるか、最初のリリースまでどう進むかを示します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "1_the_folder_4ad4f2": {
-    "message": "1. フォルダー",
+  "1_make_it_3e2605": {
+    "message": "1. 作る",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "2_the_shared_crates_e375c4": {
-    "message": "2. 共有クレート",
+  "2_cargo_toml_2627fe": {
+    "message": "2. Cargo.toml",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "3_a_minimal_main_rs_279cfe": {
-    "message": "3. 最小限のmain.rs",
+  "3_main_rs_e8a876": {
+    "message": "3. main.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "4_settings_978f64": {
-    "message": "4. 設定",
+  "4_the_window_df1c8e": {
+    "message": "4. ウィンドウ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "5_data_b36289": {
-    "message": "5. data/",
+  "5_settings_2a73cc": {
+    "message": "5. 設定",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "6_screenshots_a0f756": {
-    "message": "6. スクリーンショット",
+  "6_tools_for_ai_assistants_653cbb": {
+    "message": "6. AIアシスタント向けのツール",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "7_accessibility_af6726": {
-    "message": "7. アクセシビリティ",
+  "7_icons_and_the_launcher_bae19b": {
+    "message": "7. アイコンとランチャーの項目",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "8_readme_and_changelog_2805bc": {
-    "message": "8. READMEとCHANGELOG",
+  "8_screenshots_13b280": {
+    "message": "8. スクリーンショット",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "9_register_it_held_back_0383f9": {
-    "message": "9. 登録して、公開は保留",
+  "9_accessibility_4a85ba": {
+    "message": "9. アクセシビリティ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "10_a_shell_plugin_if_fda862": {
-    "message": "10. 合うならShellプラグインも",
+  "10_tests_and_the_check_b7237e": {
+    "message": "10. テストとチェック",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "11_from_held_to_released_5640fc": {
-    "message": "11. 保留から公開へ",
+  "11_readme_and_changelog_340e3c": {
+    "message": "11. READMEとCHANGELOG",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_is_how_rivet_long_5ea7a5": {
-    "message": "Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter、Rivet Manager TUIはこの手順で1つずつ追加されました。各ステップで触るファイルを示しています。まず<0>コードに取り組む</0>を読み、たくさん書く前にissueを立ててアプリについて話しましょう。",
+  "12_where_the_app_is_6068e9": {
+    "message": "12. アプリが載る場所",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "makes_most_of_this_for_1f59ca": {
-    "message": "はこのほとんどを作ってくれます：フォルダー、ビルドできる<0/>、設定ファイル、<1/>、スクリーンショット用のフック、READMEと変更履歴、そして公開保留の状態での一覧への登録。<2>はじめに</2>から始めてください。このページでは各部分の役割と、手作業で残る部分を説明します。",
+  "13_a_shell_plugin_if_e93e5b": {
+    "message": "13. 合うならShellプラグインも",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_example_app_here_is_b8e31f": {
-    "message": "ここでの例のアプリはRivet Helloです：<0/>、パッケージとプログラムは<1/>。",
+  "14_from_held_to_released_28c47c": {
+    "message": "14. 保留から公開へ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_workspace_takes_in_every_68a3aa": {
-    "message": "ワークスペースは<0/>の下のすべてのフォルダーを取り込むので、最上位の<1/>に加えるのは、アプリを列挙したコメントの1行だけです。アプリ自身の<2/>：",
+  "makes_an_app_that_already_7b1233": {
+    "message": "は、すぐに動くアプリを作ります：サンプルのToDoリストがあるウィンドウ、メニュー、設定画面、設定ファイル、AIアシスタント向けのツール、テストがそろっています。リストを自分のデータとページに置き換えます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "says_what_the_app_is_a70a5d": {
-    "message": "は、<0>Rivet Build</0>とリリース用スクリプトに向けてアプリが何かを示します。<1/>のすべてのフォルダーに必要で、CIは<2/>と一致するかをチェックします。<3/>が書いてくれます。",
+  "this_page_says_what_each_37de41": {
+    "message": "このページでは、各ファイルの役割、変えるところ、最初のリリースまでの進め方を説明します。まず<0>はじめに</0>を見てRivet Buildをインストールしてください。<1>コードに取り組む</1>も読み、たくさん書く前にissueを立ててアプリについて話しましょう。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "use_the_same_eframe_version_5c9d68": {
-    "message": "eframeはほかのアプリと同じバージョンと機能を使ってください。デフォルト機能はオフなので、スクリーンリーダーを動かすには<0/>を指定する必要があります。ほかの依存関係にはすべて、何のためかをコメントで添えます。",
+  "builds_the_app_and_opens_ba5a82": {
+    "message": "は、アプリをビルドしてウィンドウを開きます。最初のビルドは、アプリが使うすべてのクレートをビルドするので数分かかります。2回目からはずっと速くなります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "makes_the_app_look_like_bd9ca1": {
-    "message": "はアプリの見た目をほかと揃えます。毎フレーム最初に<0/>を呼んでください：デスクトップのフォントを読み込み、ライト・ダークの選択とアクセントからテーマを適用し、実行中もデスクトップの色に追従します。ほかにもクイックパネル（<1/>、<2/>用）、設定とAbout用のアプリ内ウィンドウ（<3/>）、タブ、小さな描画コントロール（<4/>）、アイコン、コードの色があります。アプリが独自に色や角の丸みを選ぶことはありません。",
+  "makes_these_files_in_2fba40": {
+    "message": "は、<0/>に次のファイルを作ります：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "draws_the_window_in_memory_c8de0b": {
-    "message": "は<0/>（<1/>と<2/>）のためにウィンドウをメモリ上に描き、アクセシビリティのチェックも備えています。",
+  "what_it_holds_00ba09": {
+    "message": "中身",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "through_call_first_in_use_8adbaf": {
-    "message": "。<0/>経由で、<2/>の最初に<1/>を呼びます。画像などの大きなものをキャッシュするなら<3/>を使ってください。",
+  "what_you_do_with_it_676010": {
+    "message": "やること",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_the_user_s_folders_f2fa64": {
-    "message": "。ユーザーのフォルダー（<0/>）、ファイルタイプ、デフォルトアプリと起動（<1/>）、ゴミ箱、ファイルピッカー（<2/>）、クラッシュレポート（<3/>）に。",
+  "cargo_toml_1b290e": {
+    "message": "Cargo.toml",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "need_something_an_app_already_f32b10": {
-    "message": "どれかのアプリにはあるけれど、クレートにはないものが必要？ まずそれを専用のコミットでクレートに移し、そのことをクレートのREADMEに書いてください。",
+  "the_crates_it_uses_and_f7c2ff": {
+    "message": "使うクレートと、Rivet Buildが知っておく情報",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_compiles_against_the_crates_6412db": {
-    "message": "これは<0/>のクレートに対してコンパイルでき、clippyも通ります。Rivetsoftの見た目でウィンドウを開き、デスクトップの色に追従し、設定ファイルを持ち、<1/>で自分をPNGに描きます。",
+  "add_what_you_need_a49ea5": {
+    "message": "必要なものを追加する",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_real_app_splits_this_349d32": {
-    "message": "実際のアプリでは、ほかと同じように分割します：オプションは<0/>、ウィンドウは<1/>、設定ファイルは<2/>。さらに<3/>、<4/>（Rivet Long Shotのものがよいお手本です）、クラッシュレポーター（<5/>、スクリーンショット実行時は<6/>を設定）を加えます。",
+  "src_main_rs_4b569f": {
+    "message": "src/main.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "anything_that_takes_time_such_c5b1e8": {
-    "message": "フォルダーの読み込み、画像のデコード、プログラムの実行など時間のかかるものはスレッドで行います。結果はチャンネルで送り返して<0/>を呼びます。フレームは決して待ちません。",
+  "how_the_program_starts_ce0ddb": {
+    "message": "プログラムの起動のしかた",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_live_in_as_lines_e72c53": {
-    "message": "設定は<0/>（<1/>）に、人が手で編集できる<2/>行として置きます。知らないキーは読み飛ばして新しいバージョンのファイルも読めるようにし、スクリーンショット実行中は決して保存しないでください。設定値が<3/>と<4/>を通っても変わらないことをテストに書きます。",
+  "add_commands_if_it_has_824b71": {
+    "message": "コマンドがあれば追加する",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_and_a_one_line_90bbac": {
-    "message": "：<0/>、<1/>と1行の<2/>、<3/>（または<4/>）、<5/>、<6/>、適切な<7/>、そして開くものに応じた<8/>。",
+  "src_app_rs_a841ae": {
+    "message": "src/app.rs",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_icon_in_the_house_72e817": {
-    "message": "：ハウススタイルのアイコン。128×128の<0/>で、形は<1/>で太さ4、角丸の線で縁取り、同じ形を右下に5ずらしたくっきりした影をつけ、サイトの色を使います：ブルー<2/>、イエロー<3/>、ピンク<4/>、ライトブルー<5/>。自分のアイコンの横に<6/>を開いて見比べてください。",
+  "the_window_toolbar_sidebar_page_19cec6": {
+    "message": "ウィンドウ：ツールバー、サイドバー、ページ、メニュー、サンプルデータ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "runs_the_app_through_with_f01212": {
-    "message": "は<0/>でアプリをサンプルデータつきで実行し、設定は保存しません。各場面を設定する環境変数を<1/>という名前で追加し、スクリーンショット実行時だけ読むようにして、それぞれ何をするかをコメントで書きます。<2/>、<3/>、<4/>は<5/>で動くすべてのアプリで使えます。上の<6/>は代わりに固定サイズで<7/>を呼びます。",
+  "put_in_your_own_data_1cafe6": {
+    "message": "自分のデータとページを入れる",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "make_the_sample_data_with_ce1350": {
-    "message": "サンプルデータは<0/>のスクリプトで作り（Rivet Cinemaのものはサンプルメディアも自分で作ります）、アプリを<1/>か専用のスクリプトに追加して、READMEの画像を<2/>として保存します。ほかのアプリの画像に合わせてください：同じサイズとテーマ、整ったサンプルデータ、個人的なものはなし。",
+  "src_keys_rs_1e6dde": {
+    "message": "src/keys.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_action_and_its_key_ae9c2e": {
+    "message": "すべての操作とそのキー",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_actions_a6b479": {
+    "message": "自分の操作を追加する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_prefs_rs_d8e715": {
+    "message": "src/prefs.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_settings_18dc55": {
+    "message": "自分の設定を追加する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_settings_rs_289315": {
+    "message": "src/settings.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_settings_it_keeps_ee7a59": {
+    "message": "保存する設定",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_a_field_for_each_10f8d0": {
+    "message": "設定ごとにフィールドを追加する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "src_mcp_rs_c09387": {
+    "message": "src/mcp.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_tools_for_ai_assistants_609d46": {
+    "message": "AIアシスタント向けのツール",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_tools_470fbb": {
+    "message": "自分のツールを追加する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tests_smoke_rs_8a810b": {
+    "message": "tests/smoke.rs",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tests_that_start_the_program_2d0601": {
+    "message": "プログラムを起動し、ウィンドウを描画するテスト",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_your_own_3e76e8": {
+    "message": "自分のテストを追加する",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "data_75f03e": {
+    "message": "data/",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_launcher_entry_and_two_98da45": {
+    "message": "ランチャーの項目と、仮のアイコン2つ",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "draw_the_icons_6bd45d": {
+    "message": "アイコンを描く",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_first_version_of_each_21615d": {
+    "message": "それぞれの最初の版",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "write_the_readme_d2fc1d": {
+    "message": "READMEを書く",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_also_lists_the_app_457647": {
+    "message": "すべてのアプリを並べたファイルにも、リリース保留としてアプリを載せます。すべて元に戻すには<0/>を実行します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_asks_for_rust_1_e1fa1b": {
+    "message": "Rust 1.95以降が必要です。依存関係は次のとおりです：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "use_the_same_eframe_version_6d68e6": {
+    "message": "eframeはほかのアプリと同じバージョンと機能を使ってください。デフォルト機能はオフなので、スクリーンリーダーを動かすには<0/>を指定する必要があります。依存関係を追加するときは、何のためかをコメントで添えてください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_rivet_build_and_the_2c97b2": {
+    "message": "<0>Rivet Build</0>とリリース用スクリプトが使うアプリの情報も、同じファイルにあります：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "holds_the_app_s_public_76c65b": {
+    "message": "にはアプリの公開用の文言が入っていて、どの紹介文もここから作られます。変更したら<0/>を実行します。<1/>は見出しが下書きであることを示します。見出しが決まったら外してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_what_every_app_does_f986cd": {
+    "message": "がどのアプリにも共通の処理を引き受けるので、<0/>は呼び出し1つで済みます：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "this_gives_the_app_and_485b23": {
+    "message": "これでアプリに<0/>、<1/>、<2/>、<3/>、<4/>とクラッシュレポートが付きます。ファイルを開く方法や独自のコマンドの追加など、残りは<5>The app layer</5>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "starts_with_a_sample_to_47e0d2": {
+    "message": "は、サンプルのToDoリスト（Inbox、Starred、Recent、Done）から始まります。<0/>、<1/>とそれらを読むコードを自分のデータに置き換え、<2/>で自分のページを描きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "take_the_parts_of_the_de7c0e": {
+    "message": "ウィンドウの部品はクレートから取ります。<0>コンポーネント</0>では各部品をそれを描く呼び出しと一緒に示し、<1>クレート</1>では各クレートの役割を説明します。アプリが独自の色や角の丸みを選ぶことはありません。もし選んでいれば<2/>が見つけます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_need_something_that_547b5f": {
+    "message": "ほかのアプリにはあってクレートにはないものが必要なら、まずそれを専用のコミットでクレートに移し、クレートのREADMEに書き加えてください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "anything_that_takes_time_such_5d7a1b": {
+    "message": "フォルダーの読み込み、画像のデコード、プログラムの実行など時間のかかるものはスレッドで行います。結果はチャンネルで送り返して<0/>を呼びます。描画中に結果を待つとウィンドウが固まるので、決して待たないでください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "give_each_action_a_line_dc55b8": {
+    "message": "操作ごとに<0/>に1行書きます。メニュー、Quick Actions、設定画面のキーボードのページは、どれもそこから読み取ります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_are_kept_in_as_6c85f7": {
+    "message": "設定は<0/>に、人が手で編集できる<1/>行として保存されます。それぞれが<2/>のフィールドで、キーとデフォルト値を持ちます：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "loading_and_saving_are_written_069d37": {
+    "message": "読み込みと保存の処理は用意されています。このバージョンが知らない行はそのまま残り、スクリーンショット実行中に保存されることはありません。設定は<0/>で設定画面に表示します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "serves_the_app_s_tools_f3b412": {
+    "message": "は、<0/>を通じてアプリのツールをAIアシスタントに提供します。新しいアプリには<1/>が1つあります。自分のツールは<3/>の<2/>に追加し、それぞれが何かを読むのか、変えるのか、壊すのかを示してください。設定画面のAI Toolsに表示されます。<4>ツールのルール</4>はリポジトリにあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_a_the_right_and_46e63f": {
+    "message": "：<0/>、適切な<1/>、そして開くものに応じた<2/>を追加します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_icon_in_the_e12c8e": {
+    "message": "はRetroスタイルのアイコンです：128×128の<0/>で、形は<1/>で太さ4、角丸の線で縁取り、同じ形を右下に5ずらしたくっきりした影をつけ、サイトの色を使います：ブルー<2/>、イエロー<3/>、ピンク<4/>、ライトブルー<5/>。<6/>と見比べてください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_the_same_icon_in_bb2ed9": {
+    "message": "はModernスタイルの同じアイコンで、パッケージに入るのはこちらです。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "this_draws_the_window_with_ba89f4": {
+    "message": "サンプルデータでウィンドウを描き、設定は決して保存しません。<1/>のように場面を用意する変数は、<0/>の先頭のコメントに並んでいます。最初の画面に出ないものには変数を追加してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "save_the_readme_s_picture_1c1fed": {
+    "message": "READMEの画像を<0/>として保存します。READMEはすでにそこへリンクしているので、保存するまで画像は表示されません。アプリを<1/>にも追加します。ほかのアプリの画像に合わせてください：同じサイズとテーマ、整ったサンプルデータ、個人的なものはなし。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "every_app_has_to_work_9054f1": {
     "message": "どのアプリもスクリーンリーダーとキーボードだけで使えなければなりません。egui自身のウィジェットは自分の名前を伝えます。手で描いたものには<0/>でロール、名前、状態をつけ、Tabで届くようにします。ルールは<1>Accessibility</1>にあります。新しい共有コントロールは<2/>に入れます。スクリーンリーダーが名前を読めないコントロールがあると失敗します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "readme_md_the_icon_and_56c890": {
-    "message": "<0>README.md</0>：アイコンと名前、何をするかの1行、ステータス（<1>Just started</1>：未リリース、ソースからビルド）、スクリーンショット、できることの短い箇条書き、ビルドと実行の方法、ファイルの保存場所、何で作られているかと各ライブラリのライセンス。",
+  "the_tests_in_start_the_26c441": {
+    "message": "<0/>のテストは、使い捨てのホームフォルダーでプログラムを起動し、ウィンドウを描きます。<1/>は、プッシュの前にアプリが通るべきチェックをすべて実行します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "changelog_md_and_nothing_else_0129f6": {
-    "message": "<0>CHANGELOG.md</0>：今のところ<1/>だけ。新しいことは<2/>に書きます：最初の断片<3/>に、使う人に向けた箇条書きを「Rivet Hello, a new app」から始めて書きます。リリース時に断片が変更履歴に書き込まれます。",
+  "readme_md_what_it_does_c0762e": {
+    "message": "<0>README.md</0>：できることの短い箇条書き、ビルドと実行の方法、ファイルの保存場所、何で作られているかと各ライブラリのライセンス。書き出しとアプリのステータスは<1/>が書きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_new_app_stays_held_918eab": {
-    "message": "新しいアプリは準備ができるまで保留にします：ほかと同じようにビルドとチェックはしますが、リリースはしません。",
+  "changelog_md_writes_an_unreleased_3feaad": {
+    "message": "<0>CHANGELOG.md</0>：<1/>がUnreleasedの節に最初のバージョンの1行を書きます。その後はこのファイルに触らないでください。新しいことは<2/>に、変更ごとに小さなファイルを1つ作り、使う人に向けた箇条書きで書きます。リリース時に変更履歴へ書き込まれます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "add_it_to_and_give_e23a75": {
-    "message": "：<0/>に追加し、<1/>に<2/>つきの行を書きます。全アプリを順に処理するリリースコマンドは、保留中のアプリを飛ばします。",
+  "a_new_app_stays_held_e013b5": {
+    "message": "新しいアプリは準備ができるまで保留にします：ほかと同じようにビルドとチェックはしますが、リリースはしません。次の場所には<0/>が追加してくれます：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "cargo_toml_with_under_matching_090590": {
-    "message": "<0>Cargo.toml</0>：<1/>、<3/>の下に<2/>を置き、その行と一致させます。すべてのキーは<4>Rivet Build</4>にあります。",
+  "with_4c6f0d": {
+    "message": "、",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "ci_add_it_to_the_d9430a": {
-    "message": "<0>CI</0>：<2/>の<1/>リストと、<3/>の説明にあるリストに追加します。以後、CIはプルリクエストのたびにリリース用プログラムとAppImageをビルドします。",
+  "and_the_catalog_that_rivet_e4ab3c": {
+    "message": "と<0/>：Rivet Managerが読むカタログ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_add_it_to_123a5e": {
-    "message": "<0>Rivet Manager</0>：<3/>の<2/>にある<1/>に追加して<4/>を実行し（各アプリのメタデータから<5/>を書き出します）、Rivet Managerの変更履歴に1行書きます。そこで保留になっているアプリが<6/>のあるアプリと一致するかをテストが確認します。",
+  "the_apps_with_tools_for_308b15": {
+    "message": "：AIアシスタント向けのツールがあるアプリ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "agents_md_a_row_in_5d774c": {
-    "message": "<0>AGENTS.md</0>：アプリの表に1行、使う各クレートの「used by」の表にも1行。",
+  "every_app_s_public_words_b6e7e0": {
+    "message": "：すべてのアプリの公開用の文言",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "and_the_comment_at_the_bf778d": {
+    "message": "と、先頭のコメントに一覧があるワークスペースの",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "these_are_left_for_you_9c757d": {
+    "message": "次は自分で行います：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ci_add_it_to_in_5efb03": {
+    "message": "<0>CI</0>：<2/>の<1/>と、<3/>の説明にあるリストに追加します。以後、プルリクエストがこのアプリを変更すると、CIがダウンロード用ファイルをビルドします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_top_readme_an_entry_bd3b28": {
     "message": "<0>最上位のREADME</0>：Not released yetの下にスクリーンショットつきの項目。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "docs_a_line_in_for_db09c6": {
-    "message": "<0>docs/</0>：クレートに追加したものは<1/>に1行、ユーザー向けドキュメントのメモは<2/>に。",
+  "agents_md_the_app_s_ea2e50": {
+    "message": "<0>AGENTS.md</0>：使う各クレートについて、「Used by」の表にアプリの名前を書きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_can_put_an_3f033d": {
-    "message": "アプリは、アプリ自身をプログラムとするプラグイン（<0/>、JSON行でやりとり）を通じて、Rivet Shellのパネルに項目を、ランチャーに項目を置けます。公式プラグインは<2>rivetsoft/plugins</2>の<1/>にあります。Rivet CalendarとRivet Colorがよいお手本です。まず<3>Rivet Shellプラグインの書き方</3>を読み、1つのアプリを特別扱いするのではなく、すべてのプラグインのためにプラグインAPIに新しい機能を加えてください。アプリはシェルなしでも動かなければなりません。",
+  "if_you_added_something_to_8ce28c": {
+    "message": "クレートに何か追加したら、<0/>にも1行書いてください。ユーザー向けドキュメントのメモは<1/>に書きます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_app_can_put_an_8dec54": {
+    "message": "アプリは、アプリ自身をプログラムとするプラグイン（<0/>、JSON行でやりとり）を通じて、Rivet Shellのパネルに項目を、ランチャーに項目を置けます。公式プラグインは<2>rivetsoft/plugins</2>の<1/>にあります。Rivet CalendarとRivet Colorがよいお手本です。まず<3>Rivet Shellプラグインの書き方</3>を読んでください。プラグインAPIでできないことが必要なら、自分のプラグインだけでなく、すべてのプラグインが使える形で追加します。アプリはRivet Shellなしでも動かなければなりません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "held_merged_with_people_build_e2fef2": {
@@ -6879,8 +7051,8 @@
     "message": "<0>近日公開。</0>このWebサイトの<1/>に<2/>とスクリーンショットつきで追加すると、Coming soonバッジつき、ダウンロードなしで表示されます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "released_in_one_pull_request_f19040": {
-    "message": "<0>リリース。</0><1/>への1つのプルリクエストで、<3/>から<2/>を、アプリのCargo.tomlから<4/>を外して<5/>を実行し、Rivet Managerの変更履歴に1行書きます。それから<6/>、<7/>、<8/>でリリースします（<9>リリースする</9>を参照）。Webサイトでは<10/>を外し、<11/>の下にドキュメントを追加します。",
+  "released_in_one_pull_request_6c5fd9": {
+    "message": "<0>リリース。</0><1/>への1つのプルリクエストで、<3/>から<2/>を、アプリのCargo.tomlから<4/>を外して<5/>を実行します。それから<6/>、<7/>、<8/>でリリースします（<9>リリースする</9>を参照）。Webサイトでは<10/>を外し、<11/>の下にドキュメントを追加します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_anatomy_1d1284": {
@@ -6949,10 +7121,6 @@
   },
   "is_one_cargo_workspace_each_64dc7c": {
     "message": "は1つのCargoワークスペースです。<0/>の各フォルダーはプログラム、<1/>の各フォルダーはプログラム間で共有するライブラリです。アプリ同士が依存することはなく、依存するのはクレートだけです。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_it_holds_00ba09": {
-    "message": "中身",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shared_look_the_theme_19ecca": {
