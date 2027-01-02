@@ -209,6 +209,7 @@ export default defineConfig({
       ],
       sidebar: [
         { label: "What Rivetsoft is", link: "/docs/" },
+        { label: "Connect an AI app", link: "/docs/ai-tools/" },
         {
           label: "Rivetsoft desktop",
           items: [
