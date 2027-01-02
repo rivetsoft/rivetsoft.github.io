@@ -49,7 +49,7 @@ const docs = [
         <a class="callout-more" href={url("docs/labs/build/")}>Build your first one →</a>
       </div>
       <pre class="labs-term"><code><i># make it</i>
-rivet-build new stopwatch --line "Times things."
+rivet-build new stopwatch <span>--line</span> "Times things."
 <i># run it</i>
 rivet-build dev stopwatch
 <i># check it</i>
@@ -245,6 +245,10 @@ rivet-build check stopwatch</code></pre>
     background: none;
     color: inherit;
     font: inherit;
+  }
+
+  .labs-term span {
+    white-space: nowrap;
   }
 
   .labs-term i {
