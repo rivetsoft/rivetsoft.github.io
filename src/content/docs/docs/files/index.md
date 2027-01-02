@@ -136,7 +136,7 @@ Preferences, AI Tools turns them on or off, one by one, and whether a change wai
 
 ## Installing
 
-The [install guide](/docs/getting-started/install/) has the usual ways. This is the rest.
+The [install guide](/docs/apps/install/) has the usual ways. This is the rest.
 
 ### What the builds need
 
@@ -161,7 +161,7 @@ sudo dnf install rivet-files
 
 ### Arch Linux
 
-Rivet Files is `rivet-files` in Rivetsoft's pacman repository. The [install guide](/docs/getting-started/install/#get-started) adds the repository and installs it.
+Rivet Files is `rivet-files` in Rivetsoft's pacman repository. The [install guide](/docs/apps/install/#get-started) adds the repository and installs it.
 
 ### From source
 

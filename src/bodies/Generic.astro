@@ -13,7 +13,7 @@ interface Props {
 const app = appBySlug(Astro.props.slug);
 if (!app.cardShot || !app.cardAlt) throw new Error(`${app.name} needs a cardShot and cardAlt for its page`);
 const links = [
-  { href: url("docs/getting-started/install/"), label: "Install guide" },
+  { href: url("docs/apps/install/"), label: "Install guide" },
   { href: url(`docs/${app.slug}/`), label: "Docs" },
   ...(app.readme ? [{ href: `${repoUrl}/blob/main/${app.readme.replace(/README\.md$/, "CHANGELOG.md")}`, label: "Changelog" }] : []),
 ];

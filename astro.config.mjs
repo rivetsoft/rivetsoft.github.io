@@ -8,9 +8,9 @@ import { locales } from "./src/i18n/config.ts";
 
 import { allApps } from "./src/data/apps.ts";
 
-// The docs sidebar's Apps section: every app with a docs page, by name, held ones too. The shell,
-// Softcore and Rivet Greeter have the Desktop section, and Rivet Manager is with Getting started.
-const notInApps = new Set(["shell", "softcore", "greeter", "manager"]);
+// The docs sidebar's Apps section: every app with a docs page, by name, held ones too. The desktop's
+// parts have the Rivetsoft desktop section, and Rivet Manager and rivetctl are with the pieces elsewhere.
+const notInApps = new Set(["shell", "softcore", "greeter", "manager", "rivetctl", "lockbox"]);
 const appDocs = allApps
   .filter((app) => !notInApps.has(app.slug))
   .filter((app) => existsSync(new URL(`./src/content/docs/docs/${app.slug}/`, import.meta.url)))
@@ -74,6 +74,14 @@ export default defineConfig({
     // Rivet Mixtape was the Rivet live ISO, at /docs/getting-started/live/, until December 2026,
     // then one page at /docs/getting-started/mixtape/ until it had a section of its own.
     "/docs/getting-started/live/": "/docs/mixtape/live/",
+    // Install and Shell or standalone were under Getting started until the docs were split into
+    // the desktop and its pieces elsewhere (January 2027). Each language had them too.
+    ...Object.fromEntries(
+      ["", ...locales.map(({ path }) => `/${path}`)].flatMap((prefix) => [
+        [`${prefix}/docs/getting-started/install/`, `${prefix}/docs/apps/install/`],
+        [`${prefix}/docs/getting-started/on-your-own/`, `${prefix}/docs/elsewhere/`],
+      ]),
+    ),
     "/docs/getting-started/mixtape/": "/docs/mixtape/",
   },
   compressHTML: true,
@@ -89,7 +97,7 @@ export default defineConfig({
     starlight({
       title: "Rivetsoft",
       description:
-        "Notes on Rivet Shell, Rivet Manager, and the apps. Each one also runs on its own.",
+        "The Rivetsoft desktop, and how to use its pieces in other desktops.",
       favicon: "/rivet-mark.svg",
       logo: {
         src: "./public/rivet-files.svg",
@@ -117,21 +125,26 @@ export default defineConfig({
         { tag: "script", attrs: { defer: true, src: "/visits.js" } },
       ],
       sidebar: [
+        { label: "What Rivetsoft is", link: "/docs/" },
         {
-          label: "Getting started",
+          label: "Rivetsoft desktop",
           items: [
-            { label: "What Rivetsoft is", link: "/docs/" },
-            { label: "Install", link: "/docs/getting-started/install/" },
-            { label: "Shell or standalone", link: "/docs/getting-started/on-your-own/" },
-            { label: "How colors work", link: "/docs/colors/" },
-            { label: "Keyboard shortcuts", link: "/docs/keys/" },
-            { label: "Connect accounts", link: "/docs/accounts/" },
-            { label: "Rivet Manager", link: "/docs/manager/" },
-          ],
-        },
-        {
-          label: "Desktop",
-          items: [
+            { label: "Install Rivetsoft", link: "/docs/desktop/install/" },
+          {
+            label: "Rivet Mixtape",
+            collapsed: true,
+            items: [
+              { label: "Overview", link: "/docs/mixtape/" },
+              { label: "Try it live", link: "/docs/mixtape/live/" },
+              { label: "Install it", link: "/docs/mixtape/install/" },
+              { label: "Keeping it up to date", link: "/docs/mixtape/updates/" },
+            ],
+          },
+            { label: "Signing in", link: "/docs/desktop/session/" },
+            { label: "Rivet Greeter", link: "/docs/greeter/" },
+            { label: "Settings", link: "/docs/desktop/settings/" },
+            { label: "Rivet Lockbox", link: "/docs/lockbox/" },
+            { label: "Portals", link: "/docs/desktop/portals/" },
             {
               label: "Rivet Shell",
               items: [
@@ -153,16 +166,19 @@ export default defineConfig({
                 { label: "What isn't built yet", link: "/docs/softcore/status/" },
               ],
             },
-            { label: "Rivet Greeter", link: "/docs/greeter/" },
+            { label: "How colors work", link: "/docs/colors/" },
+            { label: "Keyboard shortcuts", link: "/docs/keys/" },
           ],
         },
         {
-          label: "Rivet Mixtape",
+          label: "Rivetsoft's pieces elsewhere",
           items: [
-            { label: "Overview", link: "/docs/mixtape/" },
-            { label: "Try it live", link: "/docs/mixtape/live/" },
-            { label: "Install it", link: "/docs/mixtape/install/" },
-            { label: "Keeping it up to date", link: "/docs/mixtape/updates/" },
+            { label: "Rivet Manager", link: "/docs/manager/" },
+            { label: "Install apps", link: "/docs/apps/install/" },
+            { label: "rivetctl", link: "/docs/rivetctl/" },
+            { label: "On other desktops", link: "/docs/elsewhere/" },
+            { label: "Rivet Shell on other compositors", link: "/docs/elsewhere/compositors/" },
+            { label: "Connect accounts", link: "/docs/accounts/" },
           ],
         },
         { label: "Apps", items: [{ label: "Overview", link: "/docs/apps/" }, ...appDocs] },

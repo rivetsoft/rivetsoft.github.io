@@ -53,7 +53,7 @@ Rivet Mixtape isn't meant to be a full distro. It's Rivet on top of CachyOS. The
 
 The base system and the kernel are [CachyOS](https://cachyos.org/)'s, and the installer is CachyOS's build of [Calamares](https://calamares.io/). Rivet Mixtape is based on CachyOS, not a CachyOS release, and isn't made or endorsed by the CachyOS team.
 
-If you'd rather keep the system you have, the Rivet apps install on their own too, with Rivet Manager, an AppImage or pacman on Arch ([installing the apps](/docs/getting-started/install/)).
+If you'd rather keep the system you have, the Rivet apps install on their own too, with Rivet Manager, an AppImage or pacman on Arch ([installing the apps](/docs/apps/install/)).
 
 ## Before you download
 

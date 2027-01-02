@@ -1,0 +1,8 @@
+---
+title: Portals
+description: How apps ask the Rivetsoft desktop to open files, share the screen, print and more, and which part of Rivetsoft answers.
+---
+
+Apps ask the desktop for things through [xdg-desktop-portal](https://flatpak.github.io/xdg-desktop-portal/): open a file, share the screen, print, show a notification. In the Rivetsoft desktop, Rivetsoft's own programs answer, so no other desktop's portal is needed. The one exception is the keyring, which falls back to GNOME Keyring or oo7 where Rivet Lockbox isn't installed. To send one interface elsewhere, copy `softcore-portals.conf` to `~/.config/xdg-desktop-portal/` and change its line.
+
+@include docs/portal.md without=the-files,installing,checking-and-debugging since=who-answers-what

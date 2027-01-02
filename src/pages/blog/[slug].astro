@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const install = url("docs/getting-started/install/#get-started");
+const install = url("docs/apps/install/#get-started");
 const { Content } = await render(post);
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const category = blogCategory(post.data.category)!;

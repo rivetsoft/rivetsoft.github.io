@@ -7,8 +7,8 @@
     "message": "O que é a Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "a_small_linux_desktop_shell_abc1ab": {
-    "message": "Um pequeno shell de desktop para Linux e apps que também funcionam sozinhos.",
+  "a_linux_desktop_you_sign_94e9d1": {
+    "message": "Um desktop Linux em que você faz login, e apps que rodam no desktop que você já tem.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "search_bce064": {
@@ -27,16 +27,32 @@
     "message": "Principal",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "getting_started_76e7a3": {
-    "message": "Primeiros passos",
+  "rivetsoft_desktop_a3a4c0": {
+    "message": "Desktop Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "shell_or_standalone_446aeb": {
-    "message": "Com o shell ou separado",
+  "install_rivetsoft_375b28": {
+    "message": "Instalar o Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "connect_accounts_1ba363": {
-    "message": "Conectar contas",
+  "keeping_it_up_to_date_23b4a5": {
+    "message": "Mantendo atualizado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "signing_in_3819f5": {
+    "message": "Fazendo login",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_c7f73b": {
+    "message": "Configurações",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_854d7d": {
+    "message": "Rivet Lockbox",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portals_a0c882": {
+    "message": "Portais",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "plugins_and_hooks_de2606": {
@@ -45,10 +61,6 @@
   },
   "clipboard_history_295763": {
     "message": "Histórico da área de transferência",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "settings_c7f73b": {
-    "message": "Configurações",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_and_chords_7c1c5b": {
@@ -71,8 +83,24 @@
     "message": "Outras ferramentas Wayland",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "keeping_it_up_to_date_23b4a5": {
-    "message": "Mantendo atualizado",
+  "rivetsoft_s_pieces_elsewhere_d4a5b4": {
+    "message": "As peças da Rivetsoft em outros lugares",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_apps_0dea17": {
+    "message": "Instalar os apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_other_desktops_3b19cd": {
+    "message": "Em outros desktops",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_on_other_compositors_40bf26": {
+    "message": "Rivet Shell em outros compositores",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "connect_accounts_1ba363": {
+    "message": "Conectar contas",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_plugins_stay_safe_f4fedd": {
@@ -89,6 +117,10 @@
   },
   "troubleshooting_285ec8": {
     "message": "Solução de problemas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "getting_started_76e7a3": {
+    "message": "Primeiros passos",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "anatomy_41570b": {
@@ -127,16 +159,24 @@
     "message": "Nesta página",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "get_started_90e40d": {
-    "message": "Primeiros passos",
+  "two_ways_in_6cf4f8": {
+    "message": "Duas portas de entrada",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_whole_desktop_56f16a": {
+    "message": "O desktop completo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "just_the_apps_929e28": {
+    "message": "Só os apps",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "pieces_cfb369": {
     "message": "Peças",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_makes_a_linux_desktop_5cb65a": {
-    "message": "A Rivetsoft faz um shell de desktop para Linux, um compositor e apps para arquivos, notas, código, terminal, capturas, vídeo e mais. Cada um também funciona sozinho. Feito por diversão e preso com rebites.",
+  "rivetsoft_is_a_linux_desktop_6f6ec3": {
+    "message": "O Rivetsoft é um ambiente de desktop Linux: um compositor, um shell, uma tela de login, um chaveiro e apps, feitos para funcionar como um só. As peças principais também rodam sozinhas, em outros desktops. Feito por diversão, preso com rebites.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_shell_and_the_apps_b2d9d0": {
@@ -151,44 +191,48 @@
     "message": "Seção intitulada “{0}”",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "download_the_rivet_manager_appimage_3d8dfa": {
-    "message": "Baixe o AppImage do Rivet Manager, torne-o executável e rode. O Rivet Manager então instala os apps. Os passos estão na <0>página de instalação</0>. No Arch, o pacman pode instalar os apps pelo <1>repositório da Rivetsoft</1>.",
+  "for_the_full_experience_install_3c9c1b": {
+    "message": "Para a experiência completa, <0>instale o Rivetsoft</0> pelos pacotes da sua distribuição no Arch, Fedora, Debian, Ubuntu ou openSUSE, e escolha Rivetsoft na sua tela de login. Para experimentar antes, <1>inicie o Rivet Mixtape</1> por um pendrive ou uma máquina virtual.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "to_try_the_whole_desktop_bca0b8": {
-    "message": "Para experimentar o desktop inteiro antes de instalar qualquer coisa, <0>inicie o Rivet Mixtape</0> por um pen drive ou uma máquina virtual. Ele também se instala, como um CachyOS com o desktop Rivetsoft.",
+  "rivet_manager_is_the_easiest_c44a63": {
+    "message": "O <0>Rivet Manager</0> é o jeito mais fácil. Baixe o AppImage dele, rode e instale os apps que quiser no desktop que você já tem. Os passos estão em <1>Instalar os apps</1>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_the_wayland_68c690": {
-    "message": "<0>Rivet Shell</0> é o desktop Wayland: painel, dock, lançador, widgets e papel de parede.",
+  "softcore_is_the_compositor_windows_9bb725": {
+    "message": "O <0>Softcore</0> é o compositor: janelas em colunas numa faixa que você rola.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_is_the_compositor_windows_9e91cb": {
-    "message": "<0>Softcore</0> é o compositor: janelas em colunas numa faixa que você percorre rolando. O Rivet Shell roda nele, ou no niri, Hyprland ou Sway.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_installs_and_updates_678244": {
-    "message": "<0>Rivet Manager</0> instala e atualiza o shell e os apps a partir das versões no GitHub, e o <1>rivetctl</1> faz o mesmo no terminal.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_files_ftp_notes_edit_9b425f": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> e <11>Cinema</11> são os apps, e o <12>Rivet Fetch</12> (<13/>) é um resumo do sistema para o terminal. <14>Rivet Icons</14> e <15>Rivet Cursors</15> levam os ícones e ponteiros da Rivetsoft a outros desktops.",
+  "rivet_shell_is_the_panel_0b35a0": {
+    "message": "O <0>Rivet Shell</0> é o painel, o dock, o lançador, os widgets e o papel de parede. Roda no Softcore, e no niri, Hyprland ou Sway.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_greeter_is_the_login_344b58": {
     "message": "<0>Rivet Greeter</0> é a tela de login do greetd, com o papel de parede e as cores que você escolheu por último.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivet_lockbox_is_the_keyring_c02b5f": {
+    "message": "O <0>Rivet Lockbox</0> é o chaveiro, que guarda as senhas que os apps salvam.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_files_ftp_notes_edit_5491ac": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> e <11>Cinema</11> são apps, e o <12>Rivet Fetch</12> (<13/>) é um resumo do sistema para o terminal. <14>Rivet Icons</14> e <15>Rivet Cursors</15> levam os ícones e ponteiros da Rivetsoft a outros desktops.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_installs_and_updates_0c1c16": {
+    "message": "O <0>Rivet Manager</0> instala e atualiza apps, e o <1>rivetctl</1> faz o mesmo no terminal.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_mixtape_is_the_whole_ec5b8e": {
     "message": "<0><1>Rivet Mixtape</1></0> é o desktop inteiro num disco, baseado no CachyOS: experimente sem instalar e depois instale.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_app_has_its_own_9678f4": {
-    "message": "<0>Cada app</0> tem sua própria página, junto com os que ainda vêm por aí.",
+  "rivetsoft_s_apps_have_pages_b4099c": {
+    "message": "Os apps da Rivetsoft têm <0>páginas próprias</0>, junto com os que ainda estão por vir.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_install_154e4e": {
-    "message": "Próximo <0/> <1>Instalar</1>",
+  "next_install_rivetsoft_2b16fa": {
+    "message": "Próximo <0/> <1>Instalar o Rivetsoft</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "connect_your_accounts_rivetsoft_fe5c91": {
@@ -887,12 +931,12 @@
     "message": "Microsoft: <0>registrando um app no Microsoft Entra</0>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_keyboard_shortcuts_2dfda2": {
-    "message": "Anterior <0/> <1>Atalhos de teclado</1>",
+  "previous_rivet_shell_on_other_a9a360": {
+    "message": "Anterior <0/> <1>Rivet Shell em outros compositores</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_ba1950": {
-    "message": "Próximo <0/> <1>{0}</1>",
+  "next_overview_13ab28": {
+    "message": "Próximo <0/> <1>Visão geral</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "apps_rivetsoft_cfd086": {
@@ -903,8 +947,8 @@
     "message": "Todos os apps Rivetsoft pelo que fazem, com links para a documentação e a página de cada um.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "each_app_runs_on_its_c1939c": {
-    "message": "Cada app funciona sozinho, com ou sem o <0>Rivet Shell</0> e o <1>Softcore</1>. O <2>Rivet Manager</2> instala todos e os mantém atualizados, ou você pode <3>instalar um de cada vez</3> pela versão publicada de cada um. Um app marcado como em breve ou compilado do código ainda não foi lançado: tem documentação, mas nenhum download até a primeira versão.",
+  "each_app_runs_on_its_2c4281": {
+    "message": "Cada app roda sozinho, com ou sem o <0>Rivet Shell</0> e o <1>Softcore</1>. O <2>Rivet Manager</2> é o jeito mais fácil de instalá-los e mantê-los em dia, ou você pode <3>instalar um de cada vez</3> pela release de cada um. Um app marcado como Em breve ou Compilado do código ainda não foi lançado: tem documentação, mas não tem downloads até a primeira release.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "docs_for_ad079e": {
@@ -915,8 +959,272 @@
     "message": "Página do app<0> {0}</0>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_keeping_it_up_to_9446d8": {
-    "message": "Anterior <0/> <1>Mantendo atualizado</1>",
+  "previous_connect_accounts_b9431a": {
+    "message": "Anterior <0/> <1>Conectar contas</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_ba1950": {
+    "message": "Próximo <0/> <1>{0}</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_apps_rivetsoft_dfaa3e": {
+    "message": "Instalar os apps | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "get_rivetsoft_s_apps_on_17d445": {
+    "message": "Coloque os apps da Rivetsoft no desktop que você já tem, com o Rivet Manager, um AppImage, a versão portátil ou o pacman no Arch.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "get_started_90e40d": {
+    "message": "Primeiros passos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "alternative_methods_2f7238": {
+    "message": "Outros métodos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "appimage_for_one_app_d6e996": {
+    "message": "AppImage de um app só",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portable_build_3b898e": {
+    "message": "Versão portátil",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "freebsd_b845fd": {
+    "message": "FreeBSD",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_app_by_hand_3e11cc": {
+    "message": "Um app à mão",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "updating_ec6952": {
+    "message": "Atualização",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "from_source_d600de": {
+    "message": "Pelo código-fonte",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "these_are_for_getting_apps_be2108": {
+    "message": "Isto é para colocar os apps no desktop que você já tem. Para o desktop completo, <0>instale o Rivetsoft</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "there_are_three_ways_to_495e06": {
+    "message": "Há três jeitos de instalar um app da Rivetsoft:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_installs_and_updates_223f5d": {
+    "message": "O <0>Rivet Manager</0> instala e atualiza os apps para você. É o jeito mais fácil.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_appimage_is_one_file_dbb971": {
+    "message": "<0>Um AppImage</0> é um único arquivo que você executa. Nada é instalado.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_portable_build_is_an_720818": {
+    "message": "<0>A versão portátil</0> é um arquivo compactado com <1/>, que instala o app para o seu usuário. É o mesmo arquivo que o Rivet Manager instala.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_arch_pacman_can_also_ff0fde": {
+    "message": "No Arch, o pacman também pode instalá-los do repositório assinado da Rivetsoft: a aba Arch em <0>Começar</0>. Fedora, Debian, Ubuntu e openSUSE também têm pacotes para cada app: adicione o repositório como em <1>Instalar o Rivetsoft</1> e instale pelo nome os apps que quiser, como <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_softcore_and_rivet_854c12": {
+    "message": "Rivet Shell, Softcore e Rivet Greeter são peças do desktop. <0>Em outros desktops</0> diz como usá-los separados.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_apps_are_rivet_manager_b409cf": {
+    "message": "Os apps são Rivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema, rivetctl. Cada release, com downloads, somas de verificação, notas e o arquivo do GitHub com o código-fonte na tag, está na <0>página de releases</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_freebsd_its_steps_are_4689fd": {
+    "message": "Usa FreeBSD? Os passos estão em <0>FreeBSD</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_the_rivet_manager_appimage_1736b3": {
+    "message": "Baixe o AppImage do Rivet Manager, torne-o executável e rode-o.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_from_on_the_releases_b7e7ac": {
+    "message": "Baixe <0/> de <1>{1} {0}</1> na página de versões.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "terminal_window_a07f4b": {
+    "message": "Janela do terminal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "copy_to_clipboard_d8f482": {
+    "message": "Copiar para a área de transferência",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "copied_b7c3ca": {
+    "message": "Copiado!",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_rivet_manager_install_the_679494": {
+    "message": "No Rivet Manager, instale os apps. Eles vão para <0/> e para o seu lançador. Ele não pede senha.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "trust_the_signing_key_a3ecd8": {
+    "message": "Confie na chave de assinatura.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_to_the_end_of_51f59f": {
+    "message": "Adicione ao fim de <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_842f67": {
+    "message": "Instale.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_are_they_update_9e6825": {
+    "message": "Os pacotes são <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>. Eles atualizam com o resto do sistema. Use pacman ou o Rivet Manager para um app, não os dois: a cópia do Rivet Manager em <17/> roda primeiro. <18/> também está lá, com <19>o comando <20/></19> para criar apps. Remover um app, e compilar os pacotes você mesmo, estão em <21>Rivetsoft no Arch Linux</21>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_rivet_manager_does_after_23b3e2": {
+    "message": "O que o Rivet Manager faz depois disso está na <0>página de documentação</0>. Os comandos de terminal estão no <1>README do Rivet Manager</1>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_app_also_has_its_3d585c": {
+    "message": "Cada app também tem sua própria versão, com um AppImage e uma versão portátil.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "libraries_for_the_portable_build_850ada": {
+    "message": "Bibliotecas para a versão portátil",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_appimage_already_includes_the_435fd3": {
+    "message": "O AppImage já inclui as bibliotecas de teclado. A versão portátil precisa delas num sistema mínimo. Um desktop completo geralmente as tem. Os builds são ligados à glibc 2.31 (2.33 no Rivet Shell), então Ubuntu 22.04 e Debian 12 servem. <0/> não pede senha.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "debian_and_ubuntu_8d3b50": {
+    "message": "Debian e Ubuntu",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shell_bdc1fd": {
+    "message": "Shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "manager_babe30": {
+    "message": "Manager",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "files_6ce6c5": {
+    "message": "Files",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ftp_acb282": {
+    "message": "FTP",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "notes_704400": {
+    "message": "Notes",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "edit_530164": {
+    "message": "Edit",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "terminal_a1f52c": {
+    "message": "Terminal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "color_1d0c83": {
+    "message": "Color",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "snip_cb55bc": {
+    "message": "Snip",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "vice_125020": {
+    "message": "Vice",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fetch_d48aaf": {
+    "message": "Fetch",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cursors_f4d2f9": {
+    "message": "Cursores",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "long_shot_7f00be": {
+    "message": "Long Shot",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reader_ac5bbe": {
+    "message": "Reader",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cinema_f4ea57": {
+    "message": "Cinema",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_from_on_the_releases_9e4c6d": {
+    "message": "Baixe <0/> de <1>{1} {0}</1> na página de versões. É um pré-lançamento.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "run_the_appimage_with_to_d47eaf": {
+    "message": "Rode o AppImage com <0/> para colocá-lo nos seus menus. No Rivet Files também está em Preferences, System, App launcher, Add.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_installs_the_command_it_41cda8": {
+    "message": "Instala o comando <0/>. Coloca o Rivet Shell Settings no lançador.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_installs_the_command_61c4a1": {
+    "message": "Instala o comando <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_installs_the_command_makes_f0cae3": {
+    "message": "Instala o comando <0/>. <1/> o torna o gerenciador de arquivos padrão.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "most_of_rivetsoft_s_apps_b94e93": {
+    "message": "A maioria dos apps Rivetsoft também tem uma versão inicial para FreeBSD 15 em x86_64, testada no FreeBSD 15.2 e no GhostBSD 26.3; algumas coisas faltam ou estão cruas. O Rivet Manager e o rivetctl também têm versões para FreeBSD, e instalam e atualizam os outros para você.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_downloads_with_curl_72ae68": {
+    "message": "O Rivet Manager baixa com curl, então instale o curl primeiro.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "download_rivet_manager_s_freebsd_8c51f0": {
+    "message": "Baixe a versão do Rivet Manager para FreeBSD, descompacte e rode o <0/> dele.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "then_install_the_apps_from_c4e155": {
+    "message": "Depois instale os apps pelo Rivet Manager.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "Ainda não publicado para FreeBSD: Rivet Greeter.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_lock_screen_9a697f": {
+    "message": "A tela de bloqueio do Rivet Shell precisa de <0/>, o Rivet Reader de <1/>, e o Rivet Cinema de <2/>. O que mais o Rivet Shell precisa lá está na <3>página dele</3>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_freebsd_build_is_aac05c": {
+    "message": "A versão do Softcore para FreeBSD também é um alfa, ainda não testada numa tela real. O <0/> dela instala para todos e adiciona à tela de login; o rivetctl instala só para você, sem a tela de login.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_it_needs_are_fa2dce": {
+    "message": "Os pacotes de que ele precisa estão na <0>página do Softcore</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_checks_for_new_813bdb": {
+    "message": "O Rivet Manager procura versões novas pelo ícone na bandeja e atualiza os apps que instalou. Os apps do repositório Arch da Rivetsoft atualizam com o resto do sistema, por <0/>. No AppImage, baixe o novo e rode-o no lugar do antigo. Na versão portátil, rode do mesmo jeito o <1/> da nova versão; ele substitui a antiga.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "every_app_builds_from_a_b9dd65": {
+    "message": "Todo app compila a partir de uma cópia de <0>rivetsoft/apps</0>. Na raiz da cópia, <1/> (<2/>, <3/>, <4/> e assim por diante) o compila, coloca o programa em <5/> e o adiciona ao lançador. O <6>README</6> tem os detalhes.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_65ddd3": {
+    "message": "Anterior <0/> <1>{0}</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_calendar_in_plain_ics_379392": {
@@ -937,10 +1245,6 @@
   },
   "accounts_and_subscriptions_b2e076": {
     "message": "Contas e assinaturas",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "files_6ce6c5": {
-    "message": "Files",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_e5651c": {
@@ -1055,18 +1359,6 @@
     "message": "hoje, <0/> e <1/> ou <2/> e <3/> antes e depois, <4/> <5/> <6/> <7/> para as visões, <8/> ou <9/> um novo evento, <10/> busca, <11/> salva o evento que você está editando, <12/> apaga o evento aberto, <13/> sincroniza, <14/> fecha a janela e <15/> fecha o editor. <16/> lista todos, e você pode mudar qualquer um lá.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "terminal_window_a07f4b": {
-    "message": "Janela do terminal",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "copy_to_clipboard_d8f482": {
-    "message": "Copiar para a área de transferência",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "copied_b7c3ca": {
-    "message": "Copiado!",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "is_a_tool_server_for_e3ffe6": {
     "message": "é um servidor de ferramentas para assistentes de IA (MCP, pela entrada e saída padrão). Ele lê as pastas de agendas, então funciona com o Calendar fechado.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1113,10 +1405,6 @@
   },
   "more_is_in_the_calendar_b9e6f3": {
     "message": "Há mais no <0>README do Calendar</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_65ddd3": {
-    "message": "Anterior <0/> <1>{0}</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_video_and_music_player_08e12d": {
@@ -1667,8 +1955,8 @@
     "message": "Rivet, One Dark, One Light, Dracula, Monokai, Monokai Pro, Solarized Dark, Solarized Light, Nord, Gruvbox Dark, Gruvbox Light, Catppuccin Latte, Catppuccin Frappé, Catppuccin Macchiato, Catppuccin Mocha, Tokyo Night, Tokyo Night Day, GitHub Light, GitHub Dark, GitHub Dark Dimmed, Rosé Pine, Rosé Pine Moon, Rosé Pine Dawn, Everforest, Everforest Light, Ayu Dark, Ayu Mirage, Ayu Light, Material, Palenight, Kanagawa, Night Owl, Light Owl, VS Code Dark Modern, VS Code Light Modern, JetBrains Darcula, Xcode Light, Xcode Dark, High Contrast Dark, High Contrast Light.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_shell_or_standalone_23a8b6": {
-    "message": "Anterior <0/> <1>Com o shell ou separado</1>",
+  "previous_what_isn_t_built_e7616a": {
+    "message": "Anterior <0/> <1>O que ainda não foi feito</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_keyboard_shortcuts_ac7039": {
@@ -2373,6 +2661,650 @@
   },
   "removing_the_program_leaves_installed_d796a5": {
     "message": "Remover o programa deixa os temas instalados no lugar, então rode <0/> antes para tirá-los também. Mais detalhes no <1>README do Cursors</1> e em <2>docs/cursors.md</2>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_rivetsoft_rivetsoft_9e0ea3": {
+    "message": "Instalar o Rivetsoft | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_the_rivetsoft_desktop_from_fe1cbf": {
+    "message": "Instale o desktop Rivetsoft por pacotes para Arch, Fedora, Debian, Ubuntu ou openSUSE, ou pelo Rivet Mixtape.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_the_repository_and_install_9fdbe5": {
+    "message": "Adicionar o repositório e instalar",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sign_in_ada2e9": {
+    "message": "Fazer login",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "removing_it_0e5493": {
+    "message": "Removendo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_desktop_comes_from_9de0e1": {
+    "message": "O desktop Rivetsoft vem do gerenciador de pacotes da sua distribuição: Softcore, Rivet Shell, Rivet Greeter, Rivet Lockbox, os apps lançados da Rivetsoft e os papéis de parede, tudo numa instalação só e atualizado com o resto do sistema. Quer só os apps? <0>Instalar os apps</0> é o caminho mais curto.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "still_early_e43771": {
+    "message": "Ainda no começo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_rivet_shell_and_rivet_a18ff0": {
+    "message": "Softcore, Rivet Shell e Rivet Lockbox ainda estão no começo. Telas de toque, canetas e gestos com vários dedos ainda não foram verificados, e <0>O que ainda não foi feito</0> tem o resto da lista do Softcore.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_packages_are_in_rivetsoft_546be4": {
+    "message": "Os pacotes estão no repositório pacman assinado da Rivetsoft, <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_rivetsoft_is_already_on_e9c435": {
+    "message": "Se o Rivetsoft já está na sua tela de login por uma instalação anterior do Softcore, remova antes esse Softcore, ou o pacman para no arquivo da tela de login. Mais em <0>Rivetsoft no Arch Linux</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_fedora_s_current_release_d3df29": {
+    "message": "Para a versão atual do Fedora e o Rawhide, em x86_64 e aarch64, pelo COPR, o serviço de compilação do Fedora.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "more_is_in_rivetsoft_on_d8f1e7": {
+    "message": "Mais em <0>Rivetsoft no Fedora</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_debian_13_ubuntu_24_b3be93": {
+    "message": "Para Debian 13, Ubuntu 24.04 e Ubuntu 26.04, em x86_64 e aarch64, pelo openSUSE Build Service. Os comandos são para o Debian 13. No Ubuntu, use <0/> ou <1/> no lugar de <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "debian_and_ubuntu_don_t_ae3652": {
+    "message": "Debian e Ubuntu não empacotam o xwayland-satellite, com que o Softcore roda programas X11, então programas que só falam X11 não abrem no Softcore até ele ser instalado de outro jeito. Mais em <0>Rivetsoft no Debian, Ubuntu e openSUSE</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_opensuse_tumbleweed_on_x86_c04527": {
+    "message": "Para o openSUSE Tumbleweed, em x86_64 e aarch64, pelo openSUSE Build Service.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "more_is_in_rivetsoft_on_11fd8d": {
+    "message": "Mais em <0>Rivetsoft no Debian, Ubuntu e openSUSE</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_mixtape_is_a_live_9b1c73": {
+    "message": "O <0>Rivet Mixtape</0> é uma ISO ao vivo com o desktop já nela, baseada no CachyOS. <1>Experimente ao vivo</1> por um pendrive ou uma máquina virtual e depois <2>instale</2>. Precisa de um processador x86_64 com AVX2.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_login_screen_now_lists_8ce759": {
+    "message": "Agora sua tela de login lista o Rivetsoft. Saia, escolha-o e entre. <0>Fazendo login</0> diz o que inicia.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "you_can_keep_the_login_a69dfe": {
+    "message": "Você pode manter a tela de login que tem ou usar o <0>Rivet Greeter</0>. Para mudar para o Rivet Greeter, dê ao greetd as configurações da Rivetsoft. Isso substitui <1/>, e <2/> coloca o greetd no lugar da sua tela de login atual a partir do próximo reinício.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_installed_rivet_mixtape_already_5fd38b": {
+    "message": "Um Rivet Mixtape instalado já faz o login pelo Rivet Greeter.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_have_your_login_password_1d1d9d": {
+    "message": "Para sua senha de login destravar o chaveiro, veja <0>Rivet Lockbox</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_desktop_updates_with_the_d5540d": {
+    "message": "O desktop se atualiza com o resto do sistema, pelo pacman, dnf, apt ou zypper.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_made_greetd_your_61df3b": {
+    "message": "Se você fez do greetd sua tela de login, reative antes a antiga, por exemplo <0/>. Depois remova o pacote do desktop: <1/> no Arch, ou <2/> com seu gerenciador de pacotes nas outras.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_what_rivetsoft_is_40bbf0": {
+    "message": "Anterior <0/> <1>O que é a Rivetsoft</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portals_rivetsoft_77ca04": {
+    "message": "Portais | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "how_apps_ask_the_rivetsoft_a25984": {
+    "message": "Como os apps pedem ao desktop Rivetsoft para abrir arquivos, compartilhar a tela, imprimir e mais, e que parte da Rivetsoft responde.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "who_answers_what_de04ea": {
+    "message": "Quem responde o quê",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_is_left_out_on_441e71": {
+    "message": "O que fica de fora, de propósito",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_apps_get_7ea7ec": {
+    "message": "O que os apps recebem",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_ask_the_desktop_for_3d8665": {
+    "message": "Os apps pedem coisas ao desktop pelo <0>xdg-desktop-portal</0>: abrir um arquivo, compartilhar a tela, imprimir, mostrar uma notificação. No desktop Rivetsoft, quem responde são os programas da Rivetsoft, então não é preciso o portal de outro desktop. A única exceção é o chaveiro, que recorre ao GNOME Keyring ou ao oo7 onde o Rivet Lockbox não está instalado. Para mandar uma interface para outro lugar, copie <1/> para <2/> e mude a linha dela.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "three_programs_are_backends_each_37816f": {
+    "message": "Três programas são backends, cada um com o próprio arquivo <0/>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "backend_conf_name_21fa51": {
+    "message": "Backend (nome no conf)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "program_9d6800": {
+    "message": "Programa",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "bus_name_974b08": {
+    "message": "Nome no bus",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "started_by_190065": {
+    "message": "Iniciado por",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_597298": {
+    "message": "softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_portal_a10897": {
+    "message": "softcore portal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "org_freedesktop_impl_portal_desktop_4c0198": {
+    "message": "org.freedesktop.impl.portal.desktop.softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_for_its_session_47d709": {
+    "message": "Softcore, para a sessão dele",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_9b5ab4": {
+    "message": "rivet",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_files_portal_a3595f": {
+    "message": "rivet-files --portal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "org_freedesktop_impl_portal_desktop_fc9691": {
+    "message": "org.freedesktop.impl.portal.desktop.rivet",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_session_bus_on_the_390818": {
+    "message": "o bus de sessão, no primeiro Abrir ou Salvar",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_0ceb49": {
+    "message": "rivet-shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_portal_2e939f": {
+    "message": "rivet-shell portal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "org_freedesktop_impl_portal_desktop_46cab9": {
+    "message": "org.freedesktop.impl.portal.desktop.rivetshell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_session_bus_on_the_4c708d": {
+    "message": "o bus de sessão, na primeira pergunta; sai após dez minutos ocioso",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "interface_7b4db7": {
+    "message": "Interface",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "backend_e758ca": {
+    "message": "Backend",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_the_person_sees_6b3996": {
+    "message": "O que a pessoa vê",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "screencast_3ea5c8": {
+    "message": "ScreenCast",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_own_picker_a_844fae": {
+    "message": "O seletor do próprio Softcore, um cartão para cada tela e janela com imagem ao vivo. A transmissão acaba quando o app, a janela ou quem pediu sai.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "screenshot_pickcolor_9de143": {
+    "message": "Screenshot, PickColor",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_own_chooser_an_9bd2b4": {
+    "message": "O seletor do próprio Softcore (uma área, uma janela ou a tela), ou a tela em foco depois de o Access perguntar uma vez. A cor é escolhida com um clique.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "inhibit_28b9e1": {
+    "message": "Inhibit",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_the_screen_stays_awake_b53568": {
+    "message": "Nada: a tela fica acesa enquanto o app pede. Um app que observa a sessão é informado de que ela está ativa e sem protetor de tela.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "globalshortcuts_577f0a": {
+    "message": "GlobalShortcuts",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_each_shortcut_gets_the_5c59d8": {
+    "message": "Nada: cada atalho recebe as teclas que o app sugere, a menos que algo já as use, ou as de uma linha <0/> nas configurações do Softcore.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wallpaper_466891": {
+    "message": "Wallpaper",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_through_rivet_shell_91c174": {
+    "message": "Softcore, pelo Rivet Shell",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "set_picture_as_your_wallpaper_48ccaa": {
+    "message": "“Definir ‘imagem’ como papel de parede?” toda vez que um app oferece prévia, senão o Access pergunta uma vez; então a imagem vira o papel de parede e as cores do desktop. Sem o Rivet Shell, o app é informado de que não deu.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_apps_go_dark_or_a0a976": {
+    "message": "Nada: os apps ficam escuros ou claros e pegam o destaque, a fonte, o cursor e o relógio (veja <0>O que os apps recebem</0>).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "filechooser_58297d": {
+    "message": "FileChooser",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_files_open_and_save_7fd05d": {
+    "message": "A janela de Abrir e Salvar do Rivet Files.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "appchooser_66c1bd": {
+    "message": "AppChooser",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "open_file_the_apps_that_1f3ec3": {
+    "message": "“Abrir ‘arquivo’”: os apps que conseguem abri-lo, com o último escolhido selecionado.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "access_2f81a2": {
+    "message": "Access",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "allow_with_the_app_s_386ccb": {
+    "message": "“Permitir…?” com as palavras do próprio app, o ícone e as escolhas extras dele. Captura sem seletor e papel de parede perguntam por ele.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "account_85dfa3": {
+    "message": "Account",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "share_your_name_and_picture_209bce": {
+    "message": "“Compartilhar seu nome e foto com App?” com seu nome, login e foto.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dynamiclauncher_ab9861": {
+    "message": "DynamicLauncher",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "add_name_to_your_apps_265e5b": {
+    "message": "“Adicionar ‘Nome’ aos seus apps?” com o ícone e um nome que dá para editar.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_print_window_printer_copies_a03e51": {
+    "message": "Uma janela de impressão: impressora, cópias, páginas, papel, orientação, cor, frente e verso. O trabalho vai para o CUPS com <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "notification_c18f8f": {
+    "message": "Notification",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_notification_as_rivet_shell_2348b6": {
+    "message": "A notificação como cartão do Rivet Shell, com os botões funcionando.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "email_84add5": {
+    "message": "Email",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_new_message_in_your_d43f0f": {
+    "message": "Uma nova mensagem no seu app de e-mail padrão (um link <0/>).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "secret_f4e7a8": {
+    "message": "Secret",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_else_gnome_keyring_e30cee": {
+    "message": "Rivet Lockbox, senão GNOME Keyring, senão oo7",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_the_app_s_key_8b6002": {
+    "message": "Nada: a chave do app é guardada no chaveiro. O GNOME Keyring ou o oo7 só respondem onde o Lockbox não está instalado (<0>o chaveiro</0>).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_questions_are_1985d0": {
+    "message": "Cada pergunta do Rivet Shell é uma janela própria (<0/>), de tamanho fixo para o Softcore deixá-la flutuar, no estilo e nas cores do desktop. Fechar é Não.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "these_are_in_the_conf_8adfaa": {
+    "message": "Estas estão como <0/> no conf, então um app que pede ouve não, em vez de chegar ao backend de outro desktop:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "why_21e2ca": {
+    "message": "Por quê",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "background_64dd60": {
+    "message": "Background",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_running_with_no_window_d532c8": {
+    "message": "Apps rodando sem janela ainda não são acompanhados, então não há lista nem permissão a dar.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lockdown_8ba043": {
+    "message": "Lockdown",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_is_locked_down_everything_b6555d": {
+    "message": "Nada é bloqueado; tudo é permitido.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "remotedesktop_inputcapture_3d0f34": {
+    "message": "RemoteDesktop, InputCapture",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "remote_control_and_sharing_input_de4a3f": {
+    "message": "Controle remoto e compartilhamento de entrada não foram feitos.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "clipboard_5efe0c": {
+    "message": "Área de transferência",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "it_only_goes_with_remotedesktop_3c301b": {
+    "message": "Só faz sentido com o RemoteDesktop.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "usb_68bcb2": {
+    "message": "Usb",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "no_device_chooser_yet_19845b": {
+    "message": "Ainda não há seletor de dispositivos.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_4_and_libadwaita_read_304cf0": {
+    "message": "<0>GTK 4 e libadwaita</0> leem o Settings para escuro ou claro, o destaque (como o destaque nomeado do GNOME mais próximo), a fonte, o cursor, o relógio e os botões da barra de título, e usam os portais FileChooser, AppChooser, Print e Notification quando em sandbox ou com <1/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_3_reads_its_own_051475": {
+    "message": "<0>GTK 3</0> lê os próprios arquivos de configuração e, em sandbox, os mesmos portais.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "qt_6_apps_with_the_4afd35": {
+    "message": "<0>Qt 6</0>: apps com o tema de plataforma <1/> (<2/>) usam os portais FileChooser e Settings; apps do KDE também usam Print, Email e Notification por ele quando em sandbox.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "firefox_and_thunderbird_read_settings_d76891": {
+    "message": "<0>Firefox e Thunderbird</0> leem o Settings para escuro ou claro e fontes, e usam o FileChooser (<1/>, ligado por padrão no Flatpak), o ScreenCast para compartilhar a tela em chamadas e o Notification em sandbox.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "chromium_and_electron_use_screencast_f5554b": {
+    "message": "<0>Chromium e Electron</0> usam o ScreenCast para compartilhar a tela, o Settings para escuro ou claro, o FileChooser quando o portal oferece e o Notification em sandbox.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "flatpak_apps_reach_the_desktop_fc287c": {
+    "message": "<0>Apps Flatpak</0> só chegam ao desktop pelo portal: todas as linhas acima valem para eles. Um lançador criado por um navegador (DynamicLauncher) é adicionado depois da pergunta.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_rivet_lockbox_fb8113": {
+    "message": "Anterior <0/> <1>Rivet Lockbox</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "signing_in_rivetsoft_d75181": {
+    "message": "Fazendo login | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_the_rivetsoft_entry_on_87476c": {
+    "message": "O que a entrada Rivetsoft da sua tela de login inicia, quais apps abrem seus arquivos e o que roda quando você entra.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_starts_d0590f": {
+    "message": "O que inicia",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "which_apps_open_what_e0a346": {
+    "message": "Qual app abre o quê",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "startup_apps_ac7902": {
+    "message": "Apps de inicialização",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "coming_from_softcore_06e14f": {
+    "message": "Vindo do Softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_login_screen_lists_rivetsoft_8340bd": {
+    "message": "Sua tela de login lista o Rivetsoft: uma entrada para o desktop inteiro. O Softcore é o compositor por baixo. Ele só ganha entrada própria quando você <0>instala o Softcore sozinho</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_entry_runs_that_7dcb83": {
+    "message": "A entrada Rivetsoft, <0/>, roda <1/>. Isso inicia o Softcore, que inicia o Rivet Shell e os serviços da sessão. Se houver um Softcore em <2/>, ele roda antes do instalado pelos pacotes.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "variable_19de69": {
+    "message": "Variável",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "value_in_the_rivetsoft_desktop_ab7447": {
+    "message": "Valor no desktop Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_current_desktop_7ff6fa": {
+    "message": "XDG_CURRENT_DESKTOP",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_softcore_e65d37": {
+    "message": "Rivetsoft:softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_session_desktop_e11cbf": {
+    "message": "XDG_SESSION_DESKTOP",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_4f7515": {
+    "message": "rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_names_are_there_so_eb35a7": {
+    "message": "Os dois nomes estão lá para que o que é feito para o desktop Rivetsoft e o que é feito para o Softcore o encontrem.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_the_rivetsoft_desktop_these_4d0e85": {
+    "message": "No desktop Rivetsoft, por padrão abrem assim:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_in_f6833d": {
+    "message": "Abre em",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "folders_19adc4": {
+    "message": "Pastas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "text_and_code_ebd4a1": {
+    "message": "Texto e código",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "markdown_23e67f": {
+    "message": "Markdown",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pdfs_and_comics_df0ec1": {
+    "message": "PDFs e quadrinhos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pictures_935edb": {
+    "message": "Imagens",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "archives_a50710": {
+    "message": "Arquivos compactados",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "calendars_944450": {
+    "message": "Calendários",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "your_own_choices_come_first_c900d8": {
+    "message": "Suas escolhas vêm primeiro. Mude-as nas <0>Configurações</0> do Rivet Shell, na página Apps padrão.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_runs_the_apps_set_cdacaf": {
+    "message": "O Softcore roda os apps configurados para iniciar no login: os arquivos <0/> em <1/> e <2/>. A página Apps de inicialização das Configurações os lista.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_signed_in_to_eba8d4": {
+    "message": "Se você entrava no Softcore antes de a entrada Rivetsoft existir, o Rivet Greeter oferece o Rivetsoft uma vez. Escolha o Softcore depois disso e a escolha fica.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_keeping_it_up_to_9446d8": {
+    "message": "Anterior <0/> <1>Mantendo atualizado</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_rivetsoft_97f20b": {
+    "message": "Configurações | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_is_59b134": {
+    "message": "É nas Configurações do Rivet Shell que o desktop Rivetsoft é configurado, com páginas que aparecem quando a parte delas está instalada.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_pages_bfd62a": {
+    "message": "As páginas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "pages_that_come_and_go_71f2b3": {
+    "message": "Páginas que vão e vêm",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_is_0cebdd": {
+    "message": "É nas Configurações do Rivet Shell que o desktop é configurado. Abra pelo lançador ou rode:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "settings_x27_passwords_page_with_c54cb4": {
+    "message": "A página Senhas das Configurações, com as outras páginas listadas ao lado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "group_171a06": {
+    "message": "Grupo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "profile_online_accounts_passwords_4e53bd": {
+    "message": "Perfil, Contas online, Senhas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "look_b8db51": {
+    "message": "Aparência",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wallpaper_appearance_app_colors_26509d": {
+    "message": "Papel de parede, Aparência, Cores dos apps",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "panels_dock_desktop_widgets_launcher_a46e80": {
+    "message": "Painéis, Dock, Área de trabalho, Widgets, Lançador, Notificações, Área de transferência",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "input_b568d4": {
+    "message": "Entrada",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keyboard_mouse_touchpad_pen_touch_c17f34": {
+    "message": "Teclado, Mouse, Touchpad, Caneta e toque",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "connections_8f3509": {
+    "message": "Conexões",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "network_bluetooth_vpn_89ae00": {
+    "message": "Rede, Bluetooth, VPN",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "displays_sound_printers_accessibility_date_2f2396": {
+    "message": "Telas, Som, Impressoras, Acessibilidade, Data e hora, Região e idioma, Apps padrão, Privacidade, Apps de inicialização, Ociosidade e bloqueio, Tela de login, Atualizações",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "import_export_plugins_softcore_4d4684": {
+    "message": "Importar / Exportar, Plugins, Softcore",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "some_pages_show_only_when_93299b": {
+    "message": "Algumas páginas só aparecem quando há algo para configurar:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "page_fb0627": {
+    "message": "Página",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "shows_when_ff436e": {
+    "message": "Aparece quando",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "passwords_02c830": {
+    "message": "Senhas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_is_installed_661ec0": {
+    "message": "o <0>Rivet Lockbox</0> está instalado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "login_screen_48f88e": {
+    "message": "Tela de login",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_greeter_is_installed_e48330": {
+    "message": "o <0>Rivet Greeter</0> está instalado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "updates_c76d18": {
+    "message": "Atualizações",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_is_installed_7e3299": {
+    "message": "o <0>Rivet Manager</0> está instalado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_is_running_83538c": {
+    "message": "o Softcore está rodando",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mouse_touchpad_pen_touch_9aca55": {
+    "message": "Mouse, Touchpad, Caneta e toque",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_is_running_and_has_0b4a42": {
+    "message": "o Softcore está rodando e há algo a ajustar no dispositivo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "network_bluetooth_sound_vpn_1548dd": {
+    "message": "Rede, Bluetooth, Som, VPN",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_system_has_the_tools_0a4e94": {
+    "message": "o sistema tem as ferramentas para elas e, no Bluetooth, um adaptador",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_keep_their_own_preferences_b238ca": {
+    "message": "Os apps mantêm as próprias Preferências.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_rivet_lockbox_aaa854": {
+    "message": "Próximo <0/> <1>Rivet Lockbox</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "getting_started_rivetsoft_b92425": {
@@ -3703,14 +4635,6 @@
     "message": "Contatos",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "notes_704400": {
-    "message": "Notes",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "terminal_a1f52c": {
-    "message": "Terminal",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "editing_3b9ba1": {
     "message": "Edição",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4471,6 +5395,490 @@
     "message": "Para compilar pelo código-fonte, rode isto na raiz de um clone do <0>repositório de apps da Rivetsoft</0>. Ele compila uma versão release, coloca o programa em <1/> e o adiciona ao lançador de apps:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "on_other_desktops_rivetsoft_ffb399": {
+    "message": "Em outros desktops | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_s_apps_rivet_shell_cbb3a1": {
+    "message": "Os apps da Rivetsoft, o Rivet Shell, o Softcore e o Rivet Greeter no desktop que você já usa.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "apps_the_easy_way_ce871b": {
+    "message": "Apps, do jeito fácil",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "run_an_app_on_its_5d77ca": {
+    "message": "Rodar um app sozinho",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_on_its_own_20b2ee": {
+    "message": "O Softcore sozinho",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_greeter_in_front_of_8fd6c2": {
+    "message": "Rivet Greeter na frente de outro desktop",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_beside_another_keyring_4e4d19": {
+    "message": "Rivet Lockbox ao lado de outro chaveiro",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "you_don_t_have_to_c0a575": {
+    "message": "Você não precisa levar o desktop inteiro. As peças principais da Rivetsoft rodam sozinhas, em outros desktops.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_is_the_easiest_85649d": {
+    "message": "O <0>Rivet Manager</0> é o jeito mais fácil de ter os apps. Baixe o AppImage dele, rode e instale os que quiser. <1>Instalar os apps</1> tem os passos e os outros jeitos.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_the_app_with_rivet_8e212a": {
+    "message": "Instale o app com o Rivet Manager ou por <0>Instalar os apps</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "open_it_from_your_launcher_b44fd2": {
+    "message": "Abra pelo lançador, ou rode.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_that_folder_the_page_d72856": {
+    "message": "abre essa pasta. A página é <0>Files</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_that_folder_of_notes_2dcd34": {
+    "message": "abre essa pasta de notas. A página é <0>Notes</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "opens_that_folder_extra_arguments_1d63ba": {
+    "message": "abre essa pasta. Argumentos extras são arquivos. A página é <0>Edit</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "starts_in_that_directory_the_9dc616": {
+    "message": "começa nesse diretório. A página é <0>Terminal</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_page_is_ftp_2f8a36": {
+    "message": "A página é <0>FTP</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "built_from_source_with_they_65c529": {
+    "message": "Compilados pelo código-fonte com <0/>, são os mesmos comandos.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_alpha_and_one_bar_a0425f": {
+    "message": "Uma alfa, e uma barra só",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_is_an_alpha_de657c": {
+    "message": "O Rivet Shell é um alfa. Roda no Softcore, niri, Hyprland, Sway, mango, river-classic, labwc e Wayfire. O COSMIC também deve funcionar, mas ainda não foi verificado. O GNOME não tem suporte a layer-shell, de que ele precisa. Feche antes o Waybar, o Noctalia ou qualquer outra barra, ou as duas ficam na tela.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_it_with_or_from_f498a2": {
+    "message": "Instale com <0/> ou pela <1>página de releases</1>. Para compilar, rode isto na raiz de um clone do <2>repositório Rivetsoft Apps</2>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "run_it_in_that_wayland_e7eb76": {
+    "message": "Rode-o nessa sessão Wayland.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "start_it_with_the_session_a2c094": {
+    "message": "Inicie-o com a sessão e associe uma tecla ao lançador, na configuração do compositor.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_9573c7": {
+    "message": "Hyprland",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_s_default_keys_already_5a3d3f": {
+    "message": "As teclas padrão do Softcore já abrem o lançador com <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_0_57_ignores_in_d8bd2d": {
+    "message": "O Hyprland 0.57 ignora <0/>. Em <1/>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "before_0_57_in_d46fd4": {
+    "message": "Antes da 0.57, em <0/>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_dock_starts_with_files_95ff02": {
+    "message": "O dock começa com Files, Terminal, Edit, Notes e Firefox fixados. Abra as configurações com <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "starts_it_with_the_graphical_16e323": {
+    "message": "o inicia com a sessão gráfica e de novo se ele parar. Tire a linha do shell da configuração do compositor quando usar isso. <0/> remove. Isso combina com <1/> e uwsm. Precisa da cópia instalada: uma versão rodada da pasta <2/> não adiciona um serviço.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rest_of_the_commands_7228b4": {
+    "message": "O resto dos comandos está na <0>página do Shell</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "softcore_runs_without_rivet_shell_5dd545": {
+    "message": "O Softcore roda sem o Rivet Shell nem o resto do desktop, com <0>as barras, lançadores e outras ferramentas Wayland</0> que você quiser. No Arch, <1/> o coloca na sua tela de login como Softcore. Nas outras, use o <2/> do arquivo. O <3/> também instala, mas aí sua tela de login o lista como Rivetsoft. Os passos estão na <4>página do Softcore</4>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_greeter_can_sign_you_e44158": {
+    "message": "O Rivet Greeter pode fazer login em qualquer desktop Wayland que o greetd inicie. Sem o Rivet Shell, <0/> deixa seu papel de parede e suas cores para ele. Veja <1>Rivet Greeter</1>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_never_takes_over_20896c": {
+    "message": "O Rivet Lockbox nunca assume o lugar de um chaveiro que guarda suas senhas, até você importá-las. Veja <0>Vindo de outro chaveiro</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_rivet_shell_on_other_a880ad": {
+    "message": "Próximo <0/> <1>Rivet Shell em outros compositores</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_on_other_compositors_2ebdf2": {
+    "message": "Rivet Shell em outros compositores | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_rivet_shell_on_another_573565": {
+    "message": "Instale o Rivet Shell em outro compositor, com o que desligar, teclas para atalhos e portais.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_s_been_checked_e60158": {
+    "message": "O que foi verificado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_all_compositors_c4c986": {
+    "message": "Instalação (todos os compositores)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_to_turn_off_all_a2ff29": {
+    "message": "O que desligar (todos os compositores)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "commands_to_bind_c66306": {
+    "message": "Comandos para atalhos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "portals_screen_sharing_and_file_3c4376": {
+    "message": "Portais (compartilhamento de tela e seletores de arquivos)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mango_934aae": {
+    "message": "mango",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "labwc_d8e041": {
+    "message": "labwc",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_08fbe5": {
+    "message": "river",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_classic_af3e1e": {
+    "message": "river-classic",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "river_0_4_and_later_c16e33": {
+    "message": "river 0.4 e posteriores",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "wayfire_acc5c0": {
+    "message": "Wayfire",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cosmic_1e0b33": {
+    "message": "COSMIC",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_rivet_shell_in_d04817": {
+    "message": "Verificado com o Rivet Shell {0}, numa execução de teste de cada compositor, em janeiro de 2027.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "each_compositor_ran_headless_niri_fb7c24": {
+    "message": "Cada compositor rodou sem tela (niri e Hyprland aninhados em um compositor sem tela), com uma pasta pessoal vazia, o próprio bus de sessão e sem bus de sistema.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_was_started_by_606db5": {
+    "message": "O shell foi iniciado pela linha mostrada, e os atalhos foram pressionados com um teclado virtual.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_a_screenshot_of_9d46cb": {
+    "message": "Verificado, com uma captura de tela de cada um: o início, o lançador, as configurações rápidas, as notificações, o calendário, o menu de energia, a visão geral, o HUD, a área de transferência, a tela de bloqueio e as capturas com <0/>. Cada um abriu pelo comando <1/> e pela tecla, exceto o calendário, verificado só pelo <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_checked_yet_a_real_8224c3": {
+    "message": "Ainda não verificado: um login real por um gerenciador de login, desbloqueio com senha, suspensão, sair, reiniciar, desligar, volume, brilho, mídia, Wi-Fi e Bluetooth, um compartilhamento de tela ou diálogo de arquivos reais e a instalação dos pacotes das distribuições.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetctl_installs_shell_into_with_94b0b9": {
+    "message": "<0>rivetctl</0> (instala o Shell {0} em <1/>, com os arquivos de portal em <2/>). Baixe o AppImage do rivetctl pela <3>página de releases</3> e depois:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_isn_t_on_your_f92214": {
+    "message": "Se <0/> não estiver no <1/> da sua sessão, use o caminho completo (<2/>) nas linhas abaixo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "arch_and_cachyos_9a0797": {
+    "message": "Arch e CachyOS:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "debian_13_ubuntu_and_opensuse_312269": {
+    "message": "<0>Debian 13, Ubuntu e openSUSE Tumbleweed:</0> adicione o repositório como em <1>docs/obs.md</1> e depois <2/> ou <3/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "optional_colors_from_your_wallpaper_9b043e": {
+    "message": "Opcional: <0/> (cores do papel de parede), <1/>, <2/> e <3/> (capturas de tela).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_does_09c057": {
+    "message": "O shell faz",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "so_stop_7e1e72": {
+    "message": "Então pare",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_you_don_t_584d2d": {
+    "message": "Se não",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "panel_and_dock_a29c7e": {
+    "message": "Painel e dock",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "waybar_swaybar_noctalia_wf_panel_5a6cb6": {
+    "message": "Waybar, swaybar, Noctalia, wf-panel",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_draw_4bb30d": {
+    "message": "Os dois desenham",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "mako_dunst_swaync_0ca255": {
+    "message": "mako, dunst, swaync",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_leaves_notifications_to_864889": {
+    "message": "O shell deixa as notificações com eles",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "swaybg_hyprpaper_wf_background_c621a4": {
+    "message": "swaybg, hyprpaper, wf-background",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_try_to_draw_the_7c158f": {
+    "message": "Os dois tentam desenhar o papel de parede",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "dim_after_4_minutes_lock_5346a7": {
+    "message": "Escurecer após 4 minutos, bloquear após 5, desligar telas após 10",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hypridle_swayidle_910520": {
+    "message": "hypridle, swayidle",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "both_act_settings_warns_about_032ad2": {
+    "message": "Os dois agem. As Configurações avisam. Ou desligue o controle de ociosidade do shell nas Configurações",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lock_screen_6e2b66": {
+    "message": "Tela de bloqueio",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_to_stop_but_remove_7dc9f7": {
+    "message": "nada a parar, mas remova atalhos que abrem swaylock ou hyprlock",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "password_prompts_polkit_11b353": {
+    "message": "Pedidos de senha (polkit)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "nothing_0feca7": {
+    "message": "nada",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shell_stays_out_if_c78800": {
+    "message": "O shell fica de fora se outro agente estiver rodando",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_full_list_is_on_d8df63": {
+    "message": ". A lista completa está na <0>página do Rivet Shell</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "volume_and_brightness_keys_if_67f5e1": {
+    "message": "Teclas de volume e brilho, se quiser passá-las pelo shell (ainda não verificado): <0/>, <1/>, <2/>, <3/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "there_is_no_bind_or_ca53dd": {
+    "message": "<0>Não</0> existe <1/>. Associe <2/>, ou <4/> do <3>Rivet Snip</3>. (O <5/> foi verificado nos sete.)",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_keys_below_are_a_191fba": {
+    "message": "As teclas abaixo são uma sugestão: Super+Espaço lançador, Super+A configurações rápidas, Super+N notificações, Super+Tab visão geral, Super+Esc energia, Super+V área de transferência, Super+Alt+L bloqueio, Super+H HUD.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_installs_a_portal_6889f2": {
+    "message": "O Rivet Shell instala um backend de portal, mas as configurações de portal do seu compositor não o citam, então nada muda até você configurar. Padrões como vêm no Arch:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "default_file_picker_screen_sharing_d01533": {
+    "message": "Seletor de arquivos / compartilhamento de tela padrão",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sway_mango_793656": {
+    "message": "Sway, mango",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "xdg_desktop_portal_gtk_wlr_d0c6af": {
+    "message": "xdg-desktop-portal, -gtk, -wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_wlr_2e0f58": {
+    "message": "gtk / wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_gnome_b50dad": {
+    "message": "-gtk, -gnome",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gnome_gnome_618d0d": {
+    "message": "gnome / gnome",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_hyprland_6976c1": {
+    "message": "-gtk, -hyprland",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_hyprland_873f0a": {
+    "message": "gtk / hyprland",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "labwc_wayfire_6ff111": {
+    "message": "labwc, Wayfire",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "gtk_wlr_a3860d": {
+    "message": "-gtk, -wlr",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_shipped_file_says_so_a70624": {
+    "message": "o arquivo incluído diz <0/>, então um backend do GNOME ou KDE pode ser usado se estiver instalado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "no_shipped_file_set_and_a52ac8": {
+    "message": "não vem arquivo: defina <0/> e adicione um",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "optional_rivet_files_as_the_b73eff": {
+    "message": "Opcional: o Rivet Files como seletor de arquivos e a janela “Abrir com” do Rivet Shell. Copie o arquivo do seu compositor de <0/> para <1/> (mesmo nome; o seu substitui o arquivo inteiro) e adicione:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_river_the_whole_file_0a6d17": {
+    "message": "Para o river, o arquivo inteiro, <0/>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "needs_rivet_files_its_package_65a0b4": {
+    "message": "precisa do Rivet Files: o pacote dele faz o registro; depois de instalar com o rivetctl, ative nas Preferências do Rivet Files, na página do seletor de arquivos. Verificado: <0/> escolhe esses backends no Sway e no river. Ainda não verificado: abrir um diálogo ou compartilhar a tela por eles.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_niri_26_04_31a24b": {
+    "message": "Verificado com o niri 26.04.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_niri_s_default_config_bc5ae5": {
+    "message": ". Na configuração padrão do niri, <0>troque</0> <1/> pela primeira linha e <2>substitua</2> os atalhos próprios Mod+H, Mod+V, Mod+Escape e Super+Alt+L: o niri rejeita uma tecla associada duas vezes. Adicione os atalhos dentro do <3/> existente.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "sets_up_the_environment_for_c16f7f": {
+    "message": "prepara o ambiente para os portais. Com ele, <0/> pode substituir a linha de início (ainda não verificado). Funciona: espaços de trabalho, título da janela, pontos do dock. Limites: sem zoom. O Night Light ainda não foi verificado no niri. Mudar os padrões tira do niri o focus-column-left em Mod+H (as setas continuam fazendo), alternar flutuante (Mod+V) e inibir atalhos (Mod+Escape): reassocie os que você usa.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_hyprland_f84acc": {
+    "message": "Verificado com o Hyprland {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "hyprland_0_57_reads_not_b1d550": {
+    "message": ". <0>O Hyprland 0.57 lê <1/>, não <2/>.</0> Só com <3/>, ele grava um <4/> padrão novo, e o shell não inicia. No arquivo padrão, remova o atalho de flutuar <5/> ou reassocie-o.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_portals_and_systemd_services_40b397": {
+    "message": "Para os portais e serviços do systemd, inicie o Hyprland pelo uwsm ou adicione <0/> antes da linha do shell. Hyprland mais antigo, com <1/> (ainda não verificado): <2/> e <3/>. Funciona: espaços de trabalho, título da janela, pontos do dock.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_sway_1_12_bd8fdd": {
+    "message": "Verificado com o Sway 1.12.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "in_the_default_config_delete_465fa0": {
+    "message": ". Na configuração padrão, apague o bloco <0/>. Estes atalhos substituem os do Sway em Super+Espaço (foco lado a lado/flutuante), Super+A (focar o pai), Super+V (dividir) e Super+H (foco à esquerda): reassocie os que você usa.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keep_the_line_on_arch_b34cbe": {
+    "message": "Mantenha a linha <0/>: no Arch ela passa o ambiente da sessão ao systemd e ao D-Bus, de que os portais precisam. Funciona: espaços de trabalho, título da janela, pontos do dock. Limites: sem zoom.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_mango_6c5191": {
+    "message": "Verificado com o mango {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_start_line_is_with_51261d": {
+    "message": ". A linha de início é <0/> com sublinhado; <1/> é rejeitada como palavra desconhecida. Remova os atalhos padrão <2/> (visão geral) e <3/> (trocar layout).",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "works_mango_s_tags_as_17a7b4": {
+    "message": "Funciona: as tags do mango como botões de espaço de trabalho, título da janela, pontos do dock. Limites: sem zoom.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_labwc_576222": {
+    "message": "Verificado com o labwc {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "yours_replaces_the_system_one_e67b6b": {
+    "message": "(o seu substitui o do sistema, então deixe de fora as linhas de waybar, mako, swaybg e swayidle):",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "inside_keep_super_a_replaces_16ec80": {
+    "message": ", dentro de <0/> (mantenha <1/>; Super+A substitui maximizar):",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "works_window_title_dock_dots_09e0b4": {
+    "message": "Funciona: título da janela, pontos do dock. Limites: sem botões de espaço de trabalho; o shell não desliga as telas quando ocioso; sem zoom; Sair encerra a sessão pelo loginctl.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_river_classic_b22314": {
+    "message": "Verificado com o river-classic {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "executable_add_to_your_existing_ee0f8b": {
+    "message": "(executável). Adicione ao seu arquivo atual; estes substituem Super+Espaço (flutuar), Super+H (proporção principal) e Super+Alt+L (mover à direita) do exemplo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "is_for_portals_limits_as_587210": {
+    "message": "(<0/> é para os portais.) Limites: como no labwc.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "tested_with_no_window_manager_718736": {
+    "message": "O {0} foi testado sem gerenciador de janelas: o shell inicia e <0/> dá certo, mas a tela fica preta. É preciso um gerenciador de janelas do river com suporte a layer-shell, e nenhum foi verificado ainda.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "checked_with_wayfire_d0f458": {
+    "message": "Verificado com o Wayfire {0}.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "edits_to_the_sample_config_0c4b1b": {
+    "message": ", alterações na configuração de exemplo:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "keep_and_in_with_a_4c0c2e": {
+    "message": "Mantenha <0/>, <1/>, <2/>, <3/> e <4/> em <5/>. Com uma lista de plugins reduzida (sem <6/>), Bloquear não fazia nada. Funciona: título da janela, pontos do dock. Limites: como no labwc.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "cosmic_has_layer_shell_so_c7b511": {
+    "message": "O COSMIC tem layer-shell, então o Rivet Shell deve rodar nele, mas isso ainda não foi verificado.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_on_other_desktops_3fd333": {
+    "message": "Anterior <0/> <1>Em outros desktops</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_connect_accounts_83fa61": {
+    "message": "Próximo <0/> <1>Conectar contas</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivetfetch_shows_this_computer_at_227d78": {
     "message": "O rivetfetch mostra este computador num relance no terminal, ao lado do Rivet, o mascote.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4557,10 +5965,6 @@
   },
   "what_install_sh_does_324b22": {
     "message": "O que o install.sh faz",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "from_source_d600de": {
-    "message": "Pelo código-fonte",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_files_is_the_file_d9fe47": {
@@ -5271,398 +6675,6 @@
     "message": "Pausar e retomar, mais de uma transferência por vez, sincronização de pastas, reconexão depois de uma queda, e os ícones e as visões compactas do Rivetsoft dentro dos painéis. A lista de pendências é <0>docs/rivet-ftp-parity.md</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_rivetsoft_670716": {
-    "message": "Instalar | Rivetsoft",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_rivetsoft_s_apps_with_e41918": {
-    "message": "Instale os apps Rivetsoft com o Rivet Manager, um AppImage, a versão portátil ou pacman no Arch.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "alternative_methods_2f7238": {
-    "message": "Outros métodos",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "appimage_for_one_app_d6e996": {
-    "message": "AppImage de um app só",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "portable_build_3b898e": {
-    "message": "Versão portátil",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "freebsd_b845fd": {
-    "message": "FreeBSD",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "one_app_by_hand_3e11cc": {
-    "message": "Um app à mão",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "updating_ec6952": {
-    "message": "Atualização",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "there_are_three_ways_to_576f2c": {
-    "message": "Há três formas de instalar um app Rivetsoft, e todos os apps, menos Softcore e Rivet Greeter, têm as três:",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_installs_and_updates_34b573": {
-    "message": "O <0>Rivet Manager</0> instala e atualiza os apps para você. É o jeito comum.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "an_appimage_is_one_file_dbb971": {
-    "message": "<0>Um AppImage</0> é um único arquivo que você executa. Nada é instalado.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_portable_build_is_an_720818": {
-    "message": "<0>A versão portátil</0> é um arquivo compactado com <1/>, que instala o app para o seu usuário. É o mesmo arquivo que o Rivet Manager instala.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "on_arch_pacman_can_also_71b227": {
-    "message": "No Arch, o pacman também pode instalá-los pelo repositório assinado da Rivetsoft: a aba Arch em <0>Primeiros passos</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_and_rivet_greeter_install_eb517f": {
-    "message": "Softcore e Rivet Greeter são instalados para todos do computador a partir do arquivo deles, já que a tela de login os inicia: veja <0>Softcore</0> e <1>Rivet Greeter</1>. O Rivet Manager também instala o Softcore e adiciona o Rivetsoft à tela de login; o Rivet Greeter vem no arquivo dele ou, no Arch, no pacote <2/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "to_set_up_a_whole_1e04a6": {
-    "message": "Para montar um computador inteiro com o desktop Rivetsoft, o <0>Rivet Mixtape</0> instala o CachyOS com tudo, atualizado pelo pacman.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_apps_are_rivet_shell_5babb8": {
-    "message": "Os apps são Rivet Shell, Softcore, Rivet Manager, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema, Rivet Greeter, rivetctl. Cada lançamento, com downloads, checksums, notas e o arquivo do código-fonte do GitHub na tag, está na <0>página de releases</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "on_freebsd_its_steps_are_4689fd": {
-    "message": "Usa FreeBSD? Os passos estão em <0>FreeBSD</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "download_the_rivet_manager_appimage_1736b3": {
-    "message": "Baixe o AppImage do Rivet Manager, torne-o executável e rode-o.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "download_from_on_the_releases_b7e7ac": {
-    "message": "Baixe <0/> de <1>{1} {0}</1> na página de versões.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "in_rivet_manager_install_the_baabeb": {
-    "message": "No Rivet Manager, instale os apps. Eles vão para <0/> e para o seu lançador. Ele não pede senha, a não ser para adicionar o Rivetsoft à tela de login quando você instala o Softcore.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "trust_the_signing_key_a3ecd8": {
-    "message": "Confie na chave de assinatura.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "add_to_the_end_of_51f59f": {
-    "message": "Adicione ao fim de <0/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_842f67": {
-    "message": "Instale.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_packages_are_they_update_9e6825": {
-    "message": "Os pacotes são <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>. Eles atualizam com o resto do sistema. Use pacman ou o Rivet Manager para um app, não os dois: a cópia do Rivet Manager em <17/> roda primeiro. <18/> também está lá, com <19>o comando <20/></19> para criar apps. Remover um app, e compilar os pacotes você mesmo, estão em <21>Rivetsoft no Arch Linux</21>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_rivet_manager_does_after_23b3e2": {
-    "message": "O que o Rivet Manager faz depois disso está na <0>página de documentação</0>. Os comandos de terminal estão no <1>README do Rivet Manager</1>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "each_app_also_has_its_3d585c": {
-    "message": "Cada app também tem sua própria versão, com um AppImage e uma versão portátil.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "libraries_for_the_portable_build_850ada": {
-    "message": "Bibliotecas para a versão portátil",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_appimage_already_includes_the_435fd3": {
-    "message": "O AppImage já inclui as bibliotecas de teclado. A versão portátil precisa delas num sistema mínimo. Um desktop completo geralmente as tem. Os builds são ligados à glibc 2.31 (2.33 no Rivet Shell), então Ubuntu 22.04 e Debian 12 servem. <0/> não pede senha.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "debian_and_ubuntu_8d3b50": {
-    "message": "Debian e Ubuntu",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "shell_bdc1fd": {
-    "message": "Shell",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "manager_babe30": {
-    "message": "Manager",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "ftp_acb282": {
-    "message": "FTP",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "edit_530164": {
-    "message": "Edit",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "color_1d0c83": {
-    "message": "Color",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "snip_cb55bc": {
-    "message": "Snip",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "vice_125020": {
-    "message": "Vice",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "fetch_d48aaf": {
-    "message": "Fetch",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "cursors_f4d2f9": {
-    "message": "Cursores",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "long_shot_7f00be": {
-    "message": "Long Shot",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "reader_ac5bbe": {
-    "message": "Reader",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "cinema_f4ea57": {
-    "message": "Cinema",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "download_from_on_the_releases_9e4c6d": {
-    "message": "Baixe <0/> de <1>{1} {0}</1> na página de versões. É um pré-lançamento.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "run_the_appimage_with_to_d47eaf": {
-    "message": "Rode o AppImage com <0/> para colocá-lo nos seus menus. No Rivet Files também está em Preferences, System, App launcher, Add.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "it_installs_the_command_it_41cda8": {
-    "message": "Instala o comando <0/>. Coloca o Rivet Shell Settings no lançador.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "it_installs_the_command_61c4a1": {
-    "message": "Instala o comando <0/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "it_installs_the_command_makes_f0cae3": {
-    "message": "Instala o comando <0/>. <1/> o torna o gerenciador de arquivos padrão.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "most_of_rivetsoft_s_apps_b94e93": {
-    "message": "A maioria dos apps Rivetsoft também tem uma versão inicial para FreeBSD 15 em x86_64, testada no FreeBSD 15.2 e no GhostBSD 26.3; algumas coisas faltam ou estão cruas. O Rivet Manager e o rivetctl também têm versões para FreeBSD, e instalam e atualizam os outros para você.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_downloads_with_curl_72ae68": {
-    "message": "O Rivet Manager baixa com curl, então instale o curl primeiro.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "download_rivet_manager_s_freebsd_8c51f0": {
-    "message": "Baixe a versão do Rivet Manager para FreeBSD, descompacte e rode o <0/> dele.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "then_install_the_apps_from_c4e155": {
-    "message": "Depois instale os apps pelo Rivet Manager.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "not_published_for_freebsd_yet_2c0782": {
-    "message": "Ainda não publicado para FreeBSD: Rivet Greeter.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_s_lock_screen_9a697f": {
-    "message": "A tela de bloqueio do Rivet Shell precisa de <0/>, o Rivet Reader de <1/>, e o Rivet Cinema de <2/>. O que mais o Rivet Shell precisa lá está na <3>página dele</3>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_s_freebsd_build_is_7527a6": {
-    "message": "A versão do Softcore para FreeBSD também é alfa, ainda não testada numa tela de verdade. O <0/> dela instala para todo mundo e adiciona à tela de login; o Rivet Manager instala só para você, sem a tela de login.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_packages_it_needs_are_fa2dce": {
-    "message": "Os pacotes de que ele precisa estão na <0>página do Softcore</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_manager_checks_for_new_813bdb": {
-    "message": "O Rivet Manager procura versões novas pelo ícone na bandeja e atualiza os apps que instalou. Os apps do repositório Arch da Rivetsoft atualizam com o resto do sistema, por <0/>. No AppImage, baixe o novo e rode-o no lugar do antigo. Na versão portátil, rode do mesmo jeito o <1/> da nova versão; ele substitui a antiga.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "every_app_builds_from_a_b9dd65": {
-    "message": "Todo app compila a partir de uma cópia de <0>rivetsoft/apps</0>. Na raiz da cópia, <1/> (<2/>, <3/>, <4/> e assim por diante) o compila, coloca o programa em <5/> e o adiciona ao lançador. O <6>README</6> tem os detalhes.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_what_rivetsoft_is_40bbf0": {
-    "message": "Anterior <0/> <1>O que é a Rivetsoft</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "next_shell_or_standalone_7b5127": {
-    "message": "Próximo <0/> <1>Com o shell ou sozinho</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "shell_or_standalone_rivetsoft_8a6a41": {
-    "message": "Com o shell ou sozinho | Rivetsoft",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_is_a_wayland_7859e1": {
-    "message": "O Rivet Shell é um painel e um dock para Wayland. Cada app também roda sozinho.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "use_rivet_shell_ff06bd": {
-    "message": "Usar o Rivet Shell",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "run_an_app_on_its_5d77ca": {
-    "message": "Rodar um app sozinho",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_draws_a_panel_e5b2b8": {
-    "message": "O Rivet Shell desenha painel, dock, lançador, widgets e papel de parede num compositor Wayland. Cada app é um programa próprio. Rode um no seu desktop atual e o shell nunca precisa estar lá.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "an_app_on_its_own_15de7a": {
-    "message": "Um app sozinho",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "what_you_get_8ac7aa": {
-    "message": "O que você ganha",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "panel_dock_launcher_widgets_wallpaper_ce8a34": {
-    "message": "Painel, dock, lançador, widgets, papel de parede",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "that_app_s_window_41b7f2": {
-    "message": "A janela desse app",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "where_it_runs_1d197d": {
-    "message": "Onde roda",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "wayland_on_a_compositor_with_3593aa": {
-    "message": "Wayland, num compositor com o protocolo layer-shell",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_desktop_you_already_use_7f695c": {
-    "message": "O desktop que você já usa",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "how_you_start_it_9c5fe2": {
-    "message": "Como você inicia",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "from_the_session_5db09f": {
-    "message": ", a partir da sessão",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_app_s_command_or_0f88d5": {
-    "message": "O comando do app, ou seu lançador",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "a_download_311b69": {
-    "message": "Um download",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "a_pre_release_rivet_manager_6e98c6": {
-    "message": "Um pré-lançamento: Rivet Manager, um AppImage ou um arquivo",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "its_own_release_30521e": {
-    "message": "A própria release",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "an_alpha_and_one_bar_a0425f": {
-    "message": "Uma alfa, e uma barra só",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_is_an_alpha_747760": {
-    "message": "O Rivet Shell é uma alfa. Roda no Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire e COSMIC. O GNOME não fala esse protocolo. Feche antes a Waybar, o Noctalia ou qualquer outra barra, senão as duas ficam na tela.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_it_with_rivet_manager_91af11": {
-    "message": "Instale com o Rivet Manager ou <0/>, ou pela <1>página de releases</1>. Para compilar em vez disso, rode isto na raiz de um clone do <2>repositório de apps da Rivetsoft</2>:",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "run_it_in_that_wayland_e7eb76": {
-    "message": "Rode-o nessa sessão Wayland.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "start_it_with_the_session_a2c094": {
-    "message": "Inicie-o com a sessão e associe uma tecla ao lançador, na configuração do compositor.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "hyprland_9573c7": {
-    "message": "Hyprland",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_s_default_keys_already_5a3d3f": {
-    "message": "As teclas padrão do Softcore já abrem o lançador com <0/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "hyprland_0_57_ignores_in_d8bd2d": {
-    "message": "O Hyprland 0.57 ignora <0/>. Em <1/>:",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "before_0_57_in_d46fd4": {
-    "message": "Antes da 0.57, em <0/>:",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_dock_starts_with_files_95ff02": {
-    "message": "O dock começa com Files, Terminal, Edit, Notes e Firefox fixados. Abra as configurações com <0/>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "starts_it_with_the_graphical_16e323": {
-    "message": "o inicia com a sessão gráfica e de novo se ele parar. Tire a linha do shell da configuração do compositor quando usar isso. <0/> remove. Isso combina com <1/> e uwsm. Precisa da cópia instalada: uma versão rodada da pasta <2/> não adiciona um serviço.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_rest_of_the_commands_7228b4": {
-    "message": "O resto dos comandos está na <0>página do Shell</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "install_the_app_from_the_66bf7e": {
-    "message": "Instale o app pela <0>página de instalação</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "open_it_from_your_launcher_b44fd2": {
-    "message": "Abra pelo lançador, ou rode.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "opens_that_folder_the_page_d72856": {
-    "message": "abre essa pasta. A página é <0>Files</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "opens_that_folder_of_notes_2dcd34": {
-    "message": "abre essa pasta de notas. A página é <0>Notes</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "opens_that_folder_extra_arguments_1d63ba": {
-    "message": "abre essa pasta. Argumentos extras são arquivos. A página é <0>Edit</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "starts_in_that_directory_the_9dc616": {
-    "message": "começa nesse diretório. A página é <0>Terminal</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_page_is_ftp_2f8a36": {
-    "message": "A página é <0>FTP</0>.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "built_from_source_with_they_65c529": {
-    "message": "Compilados pelo código-fonte com <0/>, são os mesmos comandos.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_install_2f26ac": {
-    "message": "Anterior <0/> <1>Instalar</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "next_how_colors_work_297050": {
-    "message": "Próximo <0/> <1>Como as cores funcionam</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "a_login_screen_in_the_ce332d": {
     "message": "Uma tela de login com o papel de parede e as cores que você escolheu por último, com a tela de bloqueio do Rivet Shell como rosto, e como configurá-la com o greetd.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -5717,6 +6729,10 @@
   },
   "the_retro_style_the_clock_e64f81": {
     "message": "O estilo Retro: o relógio como um adesivo inclinado sobre o mesmo papel de parede",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_desktop_brings_rivet_fc1363": {
+    "message": "O <0>desktop Rivetsoft</0> traz o Rivet Greeter, com as configurações do greetd prontas para copiar. Os passos abaixo são para instalá-lo sozinho.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "you_need_greetd_and_a_a3e8f0": {
@@ -5791,12 +6807,12 @@
     "message": "Há mais no <0>README do Greeter</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_what_isn_t_built_e7616a": {
-    "message": "Anterior <0/> <1>O que ainda não foi feito</1>",
+  "previous_signing_in_0a3972": {
+    "message": "Anterior <0/> <1>Fazendo login</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_overview_13ab28": {
-    "message": "Próximo <0/> <1>Visão geral</1>",
+  "next_settings_9d1438": {
+    "message": "Próximo <0/> <1>Configurações</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_icons_draws_an_icon_6321ec": {
@@ -6115,8 +7131,88 @@
     "message": "Anterior <0/> <1>Como as cores funcionam</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_connect_accounts_83fa61": {
-    "message": "Próximo <0/> <1>Conectar contas</1>",
+  "rivet_lockbox_rivetsoft_1683bd": {
+    "message": "Rivet Lockbox | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetsoft_s_keyring_which_keeps_d9222c": {
+    "message": "O chaveiro da Rivetsoft, que guarda criptografadas no disco as senhas que os apps salvam e destrava no login.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "unlock_it_when_you_log_6561d6": {
+    "message": "Destravar no login",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "moving_over_from_another_keyring_148d96": {
+    "message": "Vindo de outro chaveiro",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_passwords_page_43f42f": {
+    "message": "A página Senhas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "locking_d1d607": {
+    "message": "Bloqueio",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_is_rivetsoft_s_f7e3b0": {
+    "message": "O Rivet Lockbox é o chaveiro da Rivetsoft. Os apps guardam nele senhas, tokens e chaves pelo Secret Service do freedesktop, como fazem com o GNOME Keyring ou o KWallet, então navegadores, editores, clientes de sincronização e o <0/> funcionam com ele sem mudanças. Cada coleção é criptografada no disco com uma chave feita da senha dela.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_lockbox_is_an_early_23bc0d": {
+    "message": "O Rivet Lockbox é um alfa inicial. Bloquear após um tempo sem uso ainda não foi feito, e em outros desktops ele ainda não tem janela de senha própria: as perguntas são do Rivet Shell.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_asking_for_the_987542": {
+    "message": "O Rivet Shell pedindo a senha do chaveiro, porque o Rivet FTP quer usar suas senhas salvas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_rivetsoft_desktop_brings_it_5209db": {
+    "message": "O <0>desktop Rivetsoft</0> o traz. No Arch, <1/> o instala sozinho. Nas outras, o download da release tem um <2/> que o instala para todos.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lockbox_can_unlock_with_your_ca224b": {
+    "message": "O Lockbox pode destravar com sua senha de login. O Rivet Mixtape já deixa isso configurado, assim como os pacotes do Debian e do Ubuntu (<0/> desliga ou religa). Nas outras, você mesmo adiciona as linhas ao arquivo PAM da sua tela de login. Para o greetd no Arch, é <1/>:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "fedora_keeps_greetd_s_file_619d12": {
+    "message": "O Fedora guarda o arquivo do greetd em <0/>, então copie-o antes para <1/> e adicione as linhas na cópia:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "on_opensuse_offers_to_add_cecb31": {
+    "message": "No openSUSE, o <0/> se oferece para adicioná-las.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "for_a_changed_login_password_4f0cab": {
+    "message": "Para que trocar a senha de login troque também a do chaveiro, <0/> precisa da linha <1/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "only_one_keyring_can_answer_4b0c97": {
+    "message": "Só um chaveiro por vez responde aos apps. Se o GNOME Keyring ou o KWallet já guarda suas senhas e o Lockbox não tem nenhuma, o Lockbox deixa-o responder até você importar:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "or_use_import_on_settings_41ca62": {
+    "message": "Ou use Importar na página Senhas das Configurações. O outro chaveiro pede a própria senha. O KWallet só pode ser importado com a opção Secret Service ligada. Desligar o outro chaveiro fica por sua conta.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_shell_s_settings_has_f3bc78": {
+    "message": "As <0>Configurações</0> do Rivet Shell têm uma página Senhas: pesquise o que os apps salvaram, copie uma senha (ela sai da área de transferência após 30 segundos), apague uma, troque a senha do chaveiro e escolha quando ele bloqueia.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "lockbox_locks_when_the_screen_fa5f1e": {
+    "message": "O Lockbox bloqueia quando a tela bloqueia e antes de o computador suspender, a menos que você desligue um deles. A chave de uma coleção bloqueada não fica na memória.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_collections_are_files_in_947707": {
+    "message": "As coleções são arquivos em <0/>. O projeto e do que ele protege estão nas <1>notas do chaveiro</1>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_settings_0e6b97": {
+    "message": "Anterior <0/> <1>Configurações</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_portals_758ac1": {
+    "message": "Próximo <0/> <1>Portais</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_picture_viewer_that_steps_75c5c5": {
@@ -6165,10 +7261,6 @@
   },
   "copy_open_with_set_as_356768": {
     "message": "<0>Copiar</0>, <1>Open With</1>, <2>Set as Wallpaper</2> (com o Rivet Shell rodando) e <3>Move to Trash</3>, com Undo.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "pictures_935edb": {
-    "message": "Imagens",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_0c81ab": {
@@ -6367,12 +7459,16 @@
     "message": "Antes se chamava Rivet Welcome. Um Rivet Welcome se atualiza para Rivet Manager e mantém as configurações, as versões que você travou e a bandeja, e <0/> ainda o inicia.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_s_apps_each_have_7bbd53": {
-    "message": "Todo app Rivetsoft tem um cartão: o que está instalado, o que saiu, e Install, Update, Open ou Remove. Os cartões são agrupados em Desktop, Installed, Get more apps e Coming soon, com Utilities (Rivet Icons, Rivet Cursors e Rivet Fetch) abaixo. Desktop mantém o Rivet Shell e o Softcore juntos no topo. O selo diz Stable ou Alpha, conforme a versão.",
+  "rivetsoft_s_apps_each_have_03cd28": {
+    "message": "Cada app da Rivetsoft tem um cartão: o que está instalado, o que saiu, e Instalar, Atualizar, Abrir ou Remover. Os cartões se agrupam em Instalados, Obter mais apps e Em breve, com os Utilitários (Rivet Icons, Rivet Cursors e Rivet Fetch) abaixo. O selo de cada cartão diz Estável ou Alfa, conforme a release.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "install_puts_the_program_in_c73696": {
-    "message": "<0>Install</0> coloca o programa em <1/> e o app no seu lançador. Não pede senha, a não ser quando a instalação do Softcore adiciona o Rivetsoft à tela de login.",
+  "rivet_shell_and_softcore_are_3cd642": {
+    "message": "Rivet Shell e Softcore são peças do desktop, por isso o Rivet Manager não oferece novas instalações deles. Eles vêm com o <0>desktop Rivetsoft</0>, e o <1>rivetctl</1> os instala separados. Um Softcore ou Rivet Shell que o Rivet Manager instalou antes continua em Área de trabalho, onde segue sendo atualizado e pode ser removido.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "install_puts_the_program_in_21a561": {
+    "message": "<0>Install</0> coloca o programa em <1/> e o app no seu lançador. Não pede senha.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "update_all_installs_every_update_9a5252": {
@@ -6559,8 +7655,12 @@
     "message": "O <0>README do Rivet Manager</0> tem as configurações para testar contra outro repositório.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_connect_accounts_b9431a": {
-    "message": "Anterior <0/> <1>Conectar contas</1>",
+  "previous_keyboard_shortcuts_2dfda2": {
+    "message": "Anterior <0/> <1>Atalhos de teclado</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_install_apps_e0c134": {
+    "message": "Próximo <0/> <1>Instalar os apps</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_whole_rivetsoft_desktop_on_d11db5": {
@@ -6655,6 +7755,10 @@
     "message": "O sistema base e o kernel são do <0>CachyOS</0>, e o instalador é a versão do CachyOS do <1>Calamares</1>. O Rivet Mixtape é baseado no CachyOS, não é uma release do CachyOS, e não é feito nem endossado pela equipe do CachyOS. A ISO é gerada com o <2>archiso</2> e inicia com o <3>Limine</3>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "previous_install_rivetsoft_97c0f6": {
+    "message": "Anterior <0/> <1>Instalar o Rivetsoft</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "next_try_it_live_4434b2": {
     "message": "Próximo <0/> <1>Experimente ao vivo</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -6669,6 +7773,10 @@
   },
   "the_installer_727fa6": {
     "message": "O instalador",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_you_get_8ac7aa": {
+    "message": "O que você ganha",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "liked_it_live_open_install_3532ee": {
@@ -6731,8 +7839,8 @@
     "message": "<0>O desktop Rivetsoft.</0> O pacote <1/>, que traz o Softcore, o Rivet Shell, o Rivet Greeter, o Rivet Lockbox e os apps que estavam na sessão ao vivo, e <2/>, a chave que assina os pacotes da Rivetsoft. O repositório <3/> da Rivetsoft é adicionado ao pacman, então os apps Rivetsoft atualizam com todo o resto (<4>Mantendo em dia</4>).",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_greeter_as_the_login_08d710": {
-    "message": "<0>Rivet Greeter como tela de login</0>, pelo greetd, entrando no Softcore e no Rivet Shell.",
+  "rivet_greeter_as_the_login_b5539a": {
+    "message": "<0>Rivet Greeter como tela de login</0>, pelo greetd, entrando no Rivetsoft.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_lockbox_as_the_keyring_aa6718": {
@@ -6933,6 +8041,10 @@
   },
   "previous_install_it_6c9c89": {
     "message": "Anterior <0/> <1>Instale</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_signing_in_df028e": {
+    "message": "Próximo <0/> <1>Fazendo login</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "how_vaults_properties_links_editing_02eb69": {
@@ -8215,6 +9327,10 @@
     "message": "Ele roda no mesmo motor do Rivet Manager: as mesmas releases, canais, versões travadas e instalações em <0/>, e a mesma trava, então os dois nunca discordam nem mexem no mesmo app ao mesmo tempo. Tudo o que ele instala é só para você, sem senha, a não ser para adicionar o Rivetsoft à tela de login.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "rivetctl_also_installs_rivet_shell_ad0c81": {
+    "message": "O rivetctl também instala o Rivet Shell e o Softcore separados, o que o Rivet Manager não faz. Para o desktop completo, <0>instale o Rivetsoft</0>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivet_manager_installs_it_find_6859c1": {
     "message": "O Rivet Manager o instala: ache o rivetctl em Get more apps. Depois de tê-lo, <0/> o mantém em dia, mesmo enquanto roda. Ou pegue o AppImage ou o arquivo na <1>página do rivetctl</1>; o <2/> do arquivo coloca <3/> em <4/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8323,6 +9439,14 @@
     "message": "<0>No releases listed</0>: o rivetctl não alcançou o GitHub e mostra as releases da última consulta. <1/> confere o resto da instalação.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "previous_install_apps_cb3355": {
+    "message": "Anterior <0/> <1>Instalar os apps</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_on_other_desktops_cf547f": {
+    "message": "Próximo <0/> <1>Em outros desktops</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "a_wayland_desktop_shell_with_d81706": {
     "message": "Um shell de desktop Wayland com painel, dock, lançador e papel de parede.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8379,12 +9503,12 @@
     "message": "O lançador também encontra seus arquivos e faz contas. Os widgets incluem relógio, CPU, memória e bateria. As notificações saem do caminho quando o mako ou o dunst já está rodando.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_talks_to_the_compositor_462758": {
-    "message": "Ele conversa com o compositor pelo protocolo layer-shell. Isso inclui Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire e COSMIC. O GNOME não. No Softcore, <0/> nas configurações dele inicia o shell, e as teclas padrão já abrem o lançador e o resto.",
+  "it_talks_to_the_compositor_febce6": {
+    "message": "Ele conversa com o compositor pelo protocolo layer-shell. Isso abrange Softcore, niri, Hyprland, Sway, mango, river-classic, labwc e Wayfire. O COSMIC também deve funcionar, mas ainda não foi verificado. O GNOME não tem suporte a layer-shell. No Softcore, <0/> nas configurações dele inicia o shell, e as teclas padrão já abrem o lançador e o resto.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_shell_is_an_alpha_dfa867": {
-    "message": "O Rivet Shell é uma alfa: suas releases são pré-lançamentos. Instale com o Rivet Manager ou <0/>, baixe o AppImage ou o arquivo na <1>página de releases</1>, ou no Arch instale <2/> do <3>repositório da Rivetsoft</3>. <4>Com o shell ou sozinho</4> tem a linha que o inicia com o seu compositor. Para testar no Softcore sem instalar nada, <5>inicie o Rivet Mixtape</5>, a ISO ao vivo.",
+  "rivet_shell_is_an_alpha_d6bc25": {
+    "message": "O Rivet Shell é um alfa: suas releases são pré-lançamentos. O <0>desktop Rivetsoft</0> o traz. Em outro desktop, instale com <1/>, baixe o AppImage ou o arquivo pela <2>página de releases</2>, ou no Arch instale <3/> do <4>repositório da Rivetsoft</4>. <5>Em outros desktops</5> tem a linha que o inicia com seu compositor, e <6>Rivet Shell em outros compositores</6> tem o resto da configuração. Para experimentar no Softcore sem instalar nada, <7>inicie o Rivet Mixtape</7>, a ISO ao vivo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "to_build_it_from_source_a536de": {
@@ -8457,10 +9581,6 @@
   },
   "opens_or_closes_a_plugin_ee4c98": {
     "message": "Abre ou fecha o popup de um plugin; adicione <0/>, <1/> ou",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_597298": {
-    "message": "softcore",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_softcore_item_s_popup_614598": {
@@ -8737,6 +9857,10 @@
   },
   "panels_the_launcher_widgets_the_6a353e": {
     "message": "Painéis, o lançador, widgets, o HUD e cores para outros apps ainda não têm página própria. O <0>README do Shell</0> e o <1>changelog</1> têm a lista completa.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_portals_64bf70": {
+    "message": "Anterior <0/> <1>Portais</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_plugins_and_hooks_5a050f": {
@@ -9959,16 +11083,20 @@
     "message": "Traga sua própria barra: o Rivet Shell é opcional, e <0>outras ferramentas Wayland</0> lista as barras, lançadores, bloqueadores e outras ferramentas testadas no Softcore, e como se saíram.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_softcore_as_5fae35": {
-    "message": "O <0>Rivet Manager</0> instala o Softcore como parte do desktop Rivetsoft e adiciona o Rivetsoft à tela de login, pedindo sua senha uma vez. Para usar o Softcore sozinho, baixe-o: cada release tem uma versão portátil para x86_64. O <1/> pede sua senha, instala o Softcore para todos no computador e o adiciona à lista de sessões da tela de login. Saia e escolha Softcore lá. Por enquanto as releases são pré-lançamentos.",
+  "softcore_comes_with_the_rivetsoft_cca079": {
+    "message": "O Softcore vem com o <0>desktop Rivetsoft</0>. Para usá-lo sozinho, no Arch instale <1/>, ou baixe-o: cada release tem uma versão portátil para x86_64. O <2/> pede sua senha, instala o Softcore para todos no computador e o adiciona à lista de sessões da tela de login. Saia e escolha Softcore lá. Por enquanto as releases são pré-lançamentos.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivetctl_can_install_softcore_too_aa4a90": {
+    "message": "O <0>rivetctl</0> também pode instalar o Softcore. Instalado assim, a tela de login o lista como Rivetsoft.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "takes_it_all_away_again_7278ba": {
     "message": "tira tudo de novo. A versão portátil precisa da glibc 2.39 ou mais nova (Ubuntu 24.04, Fedora 40, Debian 13 e posteriores) e das bibliotecas que um desktop Wayland costuma ter: libseat, libinput, libgbm, EGL, libxkbcommon e PipeWire.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_runs_on_freebsd_15_a7907e": {
-    "message": "O Softcore roda no FreeBSD 15 (x86_64) como alfa, ainda não testado numa tela de verdade. Cada versão tem uma build para FreeBSD, cujo <0/> instala para todo mundo, como no Linux. O Rivet Manager e o rivetctl também instalam lá, só para você, mas não o colocam na tela de login: para isso é preciso <1/> ou <2/>.",
+  "softcore_runs_on_freebsd_15_9f1856": {
+    "message": "O Softcore roda no FreeBSD 15 (x86_64) como alfa, ainda não testado numa tela real. Cada release tem uma versão para FreeBSD, cujo <0/> o instala para todos, como no Linux. O rivetctl também o instala lá, só para você, mas não o coloca na tela de login: para isso é preciso <1/> ou <2/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "the_libraries_the_gpu_drivers_136b70": {
@@ -10031,8 +11159,8 @@
     "message": "/usr/share/wayland-sessions/softcore.desktop",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "what_that_entry_starts_your_98504d": {
-    "message": "O que essa entrada inicia: seu próprio Softcore de <0/> (o do Rivet Manager), senão este",
+  "what_that_entry_starts_your_2c76d2": {
+    "message": "O que essa entrada inicia: seu próprio Softcore de <0/> (o do rivetctl), senão este",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "usr_local_bin_softcore_session_e18cb3": {
@@ -10051,8 +11179,8 @@
     "message": "Os arquivos do portal",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_and_rivetctl_list_cb87c8": {
-    "message": "Já o Rivet Manager e o rivetctl listam o Rivetsoft. A entrada deles, <0/>, inicia <1/>, que roda o mesmo Softcore.",
+  "rivetctl_lists_rivetsoft_instead_its_8f8582": {
+    "message": "Já o rivetctl lista o Rivetsoft. A entrada dele, <0/>, inicia <1/>, que roda o mesmo Softcore.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "without_writes_the_session_target_2ed878": {
@@ -10181,10 +11309,6 @@
   },
   "previous_clipboard_history_f76fdb": {
     "message": "Anterior <0/> <1>Histórico da área de transferência</1>",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "next_settings_9d1438": {
-    "message": "Próximo <0/> <1>Configurações</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "keys_and_chords_rivetsoft_968db6": {
@@ -10713,10 +11837,6 @@
   },
   "input_methods_fcitx5_ibus_can_1a3305": {
     "message": "<0>Métodos de entrada</0> (fcitx5, ibus) podem receber o que é digitado e devolver texto.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "previous_settings_0e6b97": {
-    "message": "Anterior <0/> <1>Configurações</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_windows_and_workspaces_a3d63c": {
@@ -11315,152 +12435,8 @@
     "message": "<0>Definir o papel de parede</0>, pelo Rivet Shell, depois de você permitir o app.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_interface_is_named_in_4f3a25": {
-    "message": "Toda interface é nomeada em <0/>, então nenhuma cai no backend que por acaso esteja instalado.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "interface_7b4db7": {
-    "message": "Interface",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "answered_by_c518fc": {
-    "message": "Quem responde",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "why_21e2ca": {
-    "message": "Por quê",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "screencast_3ea5c8": {
-    "message": "ScreenCast",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "only_the_compositor_sees_the_de1a98": {
-    "message": "Só o compositor vê a tela; seletor próprio.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "screenshot_and_pickcolor_81eabd": {
-    "message": "Screenshot (e PickColor)",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "its_own_chooser_drawn_over_d53f8a": {
-    "message": "Seletor próprio, desenhado por cima de tudo.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "apps_go_dark_or_light_f5ba33": {
-    "message": "Os apps ficam escuros ou claros e pegam o destaque, a fonte, o cursor e o relógio do desktop.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "inhibit_28b9e1": {
-    "message": "Inhibit",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "idle_is_softcore_s_to_225908": {
-    "message": "A ociosidade é o Softcore que segura; suspender é do logind.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "globalshortcuts_577f0a": {
-    "message": "GlobalShortcuts",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "keys_are_softcore_s_before_4c8010": {
-    "message": "As teclas são do Softcore antes de qualquer janela.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "wallpaper_466891": {
-    "message": "Wallpaper",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "softcore_through_rivet_shell_91c174": {
-    "message": "Softcore, pelo Rivet Shell",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "the_wallpaper_is_rivet_shell_9adf18": {
-    "message": "O papel de parede é do Rivet Shell.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "filechooser_58297d": {
-    "message": "FileChooser",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_files_is_the_open_0720f5": {
-    "message": "O Rivet Files é a janela de Abrir e Salvar.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "appchooser_66c1bd": {
-    "message": "AppChooser",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_s_list_of_7bdf63": {
-    "message": "A lista do Rivet Shell com os apps que podem abrir o arquivo.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "notification_c18f8f": {
-    "message": "Notification",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "shown_as_rivet_shell_s_6a4699": {
-    "message": "Aparecem como notificações do próprio Rivet Shell.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "access_account_email_print_dynamiclauncher_dd2c12": {
-    "message": "Access, Account, Email, Print, DynamicLauncher",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_shell_s_own_windows_e8270f": {
-    "message": "Janelas do próprio Rivet Shell. Access é a pergunta “Permitir que este app…?” pela qual os outros portais perguntam.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "secret_f4e7a8": {
-    "message": "Secret",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_lockbox_else_gnome_keyring_e30cee": {
-    "message": "Rivet Lockbox, senão GNOME Keyring, senão oo7",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "rivet_lockbox_is_rivetsoft_s_2bb2f7": {
-    "message": "O Rivet Lockbox é o chaveiro da própria Rivetsoft, em alfa inicial. O GNOME Keyring ou o oo7 responde onde ele não está instalado.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "background_64dd60": {
-    "message": "Background",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "none_71f8e7": {
-    "message": "none",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "running_apps_in_the_background_9cd81c": {
-    "message": "Apps rodando em segundo plano sem janela ainda não são acompanhados; apps em sandbox que perguntam recebem não.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "lockdown_8ba043": {
-    "message": "Lockdown",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "no_locked_down_settings_everything_e85917": {
-    "message": "Nenhuma configuração travada; tudo é permitido.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "remotedesktop_clipboard_inputcapture_8b6450": {
-    "message": "RemoteDesktop, Clipboard, InputCapture",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "remote_control_and_sharing_input_de4a3f": {
-    "message": "Controle remoto e compartilhamento de entrada não foram feitos.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "usb_68bcb2": {
-    "message": "Usb",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "not_built_587212": {
-    "message": "Não foi feito.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "to_change_one_copy_to_0b0a7a": {
-    "message": "Para mudar um, copie <0/> para <1/> e edite a linha; o xdg-desktop-portal lê a sua primeiro.",
+  "portals_lists_every_interface_the_278710": {
+    "message": "<0>Portais</0> lista cada interface, o programa que responde e como mudar uma.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "area_2745de": {
@@ -11483,10 +12459,6 @@
     "message": "layer-shell, session lock, ext-workspace, idle notify e idle inhibit, desfoque atrás de uma superfície (ext-background-effect)",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "clipboard_5efe0c": {
-    "message": "Área de transferência",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "the_clipboard_primary_selection_data_dd7a7a": {
     "message": "A área de transferência, seleção primária, data-control, arrastar e soltar",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -11497,10 +12469,6 @@
   },
   "ext_image_copy_capture_of_347320": {
     "message": "ext-image-copy-capture, de monitores e de janelas",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "input_b568d4": {
-    "message": "Entrada",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "virtual_keyboards_and_pointers_pointer_41adeb": {
@@ -11683,10 +12651,6 @@
     "message": "Próximo <0/> <1>Conversando com ele</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "settings_rivetsoft_97f20b": {
-    "message": "Configurações | Rivetsoft",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "softcore_s_settings_file_the_8bd6b6": {
     "message": "O arquivo de configurações do Softcore, o comando de configurações, monitores, bordas, movimento, sombras e desfoque.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -11765,14 +12729,6 @@
   },
   "says_what_each_one_is_d85064": {
     "message": "diz o que cada uma é.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "group_171a06": {
-    "message": "Grupo",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "look_b8db51": {
-    "message": "Aparência",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "pointer_bc5de0": {
@@ -12037,6 +12993,10 @@
   },
   "previous_other_wayland_tools_e0e535": {
     "message": "Anterior <0/> <1>Outras ferramentas Wayland</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_how_colors_work_297050": {
+    "message": "Próximo <0/> <1>Como as cores funcionam</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "other_wayland_tools_rivetsoft_ef35a7": {

@@ -35,7 +35,7 @@ Softcore draws the same cursors itself, in the desktop's style and accent, and i
 
 ## Get it
 
-Rivet Cursors is an alpha: its releases are pre-releases. Rivet Manager lists it under Utilities, and `rivetctl install rivet-cursors` installs it too; on Arch, install `rivet-cursors` from [Rivetsoft's repository](/docs/getting-started/install/). The current downloads are on the [Cursors page](/cursors/). Build from the repo with:
+Rivet Cursors is an alpha: its releases are pre-releases. Rivet Manager lists it under Utilities, and `rivetctl install rivet-cursors` installs it too; on Arch, install `rivet-cursors` from [Rivetsoft's repository](/docs/apps/install/). The current downloads are on the [Cursors page](/cursors/). Build from the repo with:
 
 ```sh
 cargo build --release -p rivet-cursor

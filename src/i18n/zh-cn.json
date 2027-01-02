@@ -1127,6 +1127,10 @@
     "message": "在 Rivet Shell 中",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "print_5b221e": {
+    "message": "打印",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "pre_release_963080": {
     "message": "预发布版",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1181,10 +1185,6 @@
   },
   "rivet_reader_reading_a_field_806ebf": {
     "message": "Rivet Reader 正在阅读一本野外图鉴，旁边是页面缩略图",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "print_5b221e": {
-    "message": "打印",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "accessibility_d66004": {
@@ -2499,8 +2499,8 @@
     "message": "所有 Rivetsoft 应用和 Softcore 的发布，最新的在前，附带下载、校验和与说明。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "every_release_of_the_apps_4e1740": {
-    "message": "所有应用和 Softcore 的发布，最新的在前。AppImage 是一个可以直接运行的文件；便携版是一个带有 <0/> 的压缩包。<1>Rivet Manager</1> 会替你安装和更新它们。在 Arch 上，pacman 可以从 Rivetsoft 的软件仓库安装。具体步骤见<2>安装指南</2>。",
+  "every_release_of_the_apps_900896": {
+    "message": "应用和 Softcore 的所有发布，最新的在前。AppImage 是一个直接运行的文件；便携版是带 <0/> 的压缩包。<1>Rivet Manager</1> 会替你安装和更新应用。在 Arch 上，pacman 从 Rivetsoft 的软件仓库安装它们。步骤见<2>安装指南</2>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "latest_of_each_app_f8ff44": {
@@ -3315,8 +3315,8 @@
     "message": "一行接一行往下排，每行和屏幕一样宽。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "softcore_is_early_and_its_0d8e51": {
-    "message": "Softcore 还处于早期阶段，发布的都是预发布版。在 Linux 上，Rivet Manager 会安装它，并把构建在它之上的桌面 Rivetsoft 加到你的登录界面。",
+  "softcore_is_early_and_its_39eaa9": {
+    "message": "Softcore 还处于早期阶段，发布的都是预发布版。它随 Rivetsoft 桌面一起提供，来自你发行版的软件包或 Rivet Mixtape。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "install_and_run_it_74ef49": {

@@ -9,11 +9,11 @@ Rivet Shell is a Wayland shell. It draws a panel (you can have more than one), q
 
 The launcher also finds your files and works out sums. Widgets include a clock, CPU, memory, and battery. Notifications stay out of the way when mako or dunst is already running.
 
-It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river, labwc, Wayfire, and COSMIC. GNOME is not one of them. Under Softcore, `spawn=rivet-shell` in its settings starts the shell, and its default keys already open the launcher and the rest.
+It talks to the compositor with the layer-shell protocol. That covers Softcore, niri, Hyprland, Sway, mango, river-classic, labwc and Wayfire. COSMIC should work too, but hasn't been checked yet. GNOME doesn't support layer-shell. Under Softcore, `spawn=rivet-shell` in its settings starts the shell, and its default keys already open the launcher and the rest.
 
 ## Get it
 
-Rivet Shell is an alpha: its releases are pre-releases. Install it with Rivet Manager or `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivetsoft's repository](/docs/getting-started/install/). [Shell or standalone](/docs/getting-started/on-your-own/) has the line that starts it with your compositor. To try it on Softcore without installing anything, [start Rivet Mixtape](/docs/mixtape/live/), the live ISO.
+Rivet Shell is an alpha: its releases are pre-releases. The [Rivetsoft desktop](/docs/desktop/install/) brings it. On another desktop, install it with `rivetctl install shell`, download the AppImage or the archive from the [releases page](/releases/?app=shell), or on Arch install `rivet-shell` from [Rivetsoft's repository](/docs/apps/install/). [On other desktops](/docs/elsewhere/#rivet-shell) has the line that starts it with your compositor, and [Rivet Shell on other compositors](/docs/elsewhere/compositors/) has the rest of the setup. To try it on Softcore without installing anything, [start Rivet Mixtape](/docs/mixtape/live/), the live ISO.
 
 To build it from source, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts it in `~/.local/bin` with the plugins that come with it, and adds Rivet Shell Settings to the app launcher:
 
@@ -25,7 +25,7 @@ A build run from the `target` folder doesn't add a launcher entry or a service.
 
 ### On FreeBSD
 
-Rivet Shell runs on FreeBSD 15 too, as an alpha. Download the file ending in -x86_64-freebsd.tar.gz from its release, or follow [the FreeBSD steps](/docs/getting-started/install/#freebsd). It needs a compositor with layer-shell (Sway and niri both have FreeBSD packages) and a few packages of its own:
+Rivet Shell runs on FreeBSD 15 too, as an alpha. Download the file ending in -x86_64-freebsd.tar.gz from its release, or follow [the FreeBSD steps](/docs/apps/install/#freebsd). It needs a compositor with layer-shell (Sway and niri both have FreeBSD packages) and a few packages of its own:
 
 ```sh
 sudo pkg install wayland libxkbcommon unix-selfauth-helper

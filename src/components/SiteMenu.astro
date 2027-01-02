@@ -63,7 +63,7 @@ const resourceGroups = [
     label: "Learn",
     items: [
       resource("docs"),
-      { id: "install", label: "Install", path: "docs/getting-started/install/", line: "Rivet Manager, an AppImage or pacman on Arch." },
+      { id: "install", label: "Install", path: "docs/apps/install/", line: "Rivet Manager, an AppImage or pacman on Arch." },
       resource("releases"),
     ],
   },
@@ -91,11 +91,11 @@ const here = (slug: string) => (current === slug ? "page" : undefined);
 // the build couldn't read the releases.
 const get = managerDownload
   ? { href: managerDownload.asset.url, download: managerDownload.asset.name }
-  : { href: url("docs/getting-started/install/#get-started"), download: undefined };
+  : { href: url("docs/apps/install/#get-started"), download: undefined };
 // On a BSD, its FreeBSD build, or the install page's FreeBSD steps (src/components/BsdDownloads.astro).
 const bsd = managerFreeBSD
   ? { href: managerFreeBSD.asset.url, download: managerFreeBSD.asset.name }
-  : { href: url("docs/getting-started/install/#freebsd"), download: undefined };
+  : { href: url("docs/apps/install/#freebsd"), download: undefined };
 ---
 
 <div class="site-menu">
@@ -147,7 +147,7 @@ const bsd = managerFreeBSD
             <p class="mega-line">{welcome.line}</p>
           </div>
           <div class="mega-welcome-go">
-            <a class="mega-btn" href={url("docs/getting-started/install/#get-started")}>Install</a>
+            <a class="mega-btn" href={url("docs/apps/install/#get-started")}>Install</a>
             <a class="mega-more" href={url("manager/")} aria-current={here("manager")}>About Rivet Manager</a>
           </div>
         </section>

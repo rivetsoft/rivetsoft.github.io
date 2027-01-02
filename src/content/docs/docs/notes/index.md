@@ -199,7 +199,7 @@ More is in the [Notes README](https://github.com/rivetsoft/apps/blob/main/apps/r
 
 ## Installing
 
-The [install guide](/docs/getting-started/install/) has the usual ways. Unpacking the archive and running `install.sh` puts `rivet-notes` in `~/.local/bin` and adds Rivet Notes to the app launcher.
+The [install guide](/docs/apps/install/) has the usual ways. Unpacking the archive and running `install.sh` puts `rivet-notes` in `~/.local/bin` and adds Rivet Notes to the app launcher.
 
 The program is a portable x86_64 build, linked against glibc 2.31. The window needs [the same libraries as Rivet Files](/docs/files/#installing).
 

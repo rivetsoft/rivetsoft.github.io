@@ -90,7 +90,7 @@ for (const system of ["freebsd", "ghostbsd"]) {
     check(`${system}: ${slug} keeps an other downloads link`, page.bsdLines.some((line) => /Other downloads/.test(line)), page.bsdLines);
   }
 
-  const install = await visit(system, "docs/getting-started/install/");
+  const install = await visit(system, "docs/apps/install/");
   check(`${system}: the install page points to its FreeBSD steps`, install.pointer.some((line) => /FreeBSD/.test(line)), install.pointer);
 }
 
@@ -105,7 +105,7 @@ for (const [system, options] of [["linux", {}], ["openbsd", {}], ["freebsd", { s
   check(`${what}: Files shows the Arch tab`, files.archTab === true, files.archTab);
   const shell = await visit(system, "shell/", options);
   check(`${what}: Shell's downloads go to its releases`, /^\/releases\/\?app=shell/.test(shell.hero?.href ?? "") && /^\/releases\/\?app=shell/.test(shell.band?.href ?? "") && shell.bsdLines.length === 0, shell);
-  const install = await visit(system, "docs/getting-started/install/", options);
+  const install = await visit(system, "docs/apps/install/", options);
   check(`${what}: the install page has no FreeBSD pointer`, install.pointer.length === 0, install.pointer);
 }
 
