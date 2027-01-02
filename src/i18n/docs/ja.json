@@ -1195,10 +1195,6 @@
     "message": "あとはRivet Managerからアプリをインストールします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "not_published_for_freebsd_yet_2c0782": {
-    "message": "FreeBSD版がまだないもの：Rivet Greeter。",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "rivet_shell_s_lock_screen_9a697f": {
     "message": "Rivet Shellのロック画面には<0/>、Rivet Readerには<1/>、Rivet Cinemaには<2/>が必要です。Rivet Shellがほかに必要なものは<3>そのページ</3>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1999,8 +1995,8 @@
     "message": "<0>rivetsoft/rivet-mixtape</0>：Rivet Mixtape。ライブISOで、デスクトップのインストールもします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "changing_the_code_working_on_6f0fe8": {
-    "message": "コードを変更しますか？Labsドキュメントの<0>コードに取り組む</0>に、コンピューターの準備、変更の確認、送り方があります。自分のアプリを作るなら、<1>Rivetアプリを作る</1>から始めましょう。",
+  "changing_the_code_working_on_9eaafd": {
+    "message": "コードを変更しますか？Labsドキュメントの<0>コードに取り組む</0>に、コンピューターの準備、変更の確認、送り方があります。自分のアプリを作るなら、<1>Rivetsoftアプリを作る</1>から始めましょう。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "bug_reports_with_the_steps_b7c5f1": {
@@ -4779,12 +4775,12 @@
     "message": "Rivetsoft Labsドキュメント",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "for_people_who_write_code_cd7792": {
-    "message": "コードを書く人のためのドキュメント。Rivetアプリを作る、プラグインを書く、RivetsoftのRustライブラリを自分のプロジェクトで使う。",
+  "for_people_who_write_code_3a88d8": {
+    "message": "コードを書く人のためのドキュメント。Rivetsoftアプリを作る、プラグインを書く、RivetsoftのRustライブラリを自分のプロジェクトで使う。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_d94969": {
-    "message": "rivetコマンド",
+  "rivet_build_c162b8": {
+    "message": "Rivet Build",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "building_an_app_bb8ee3": {
@@ -4835,16 +4831,16 @@
     "message": "このドキュメントはコードを書く人のためのものです。Rivetsoftのアプリとデスクトップのインストールと使い方は、<0>ドキュメント</0>を読んでください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "an_app_that_looks_and_654e8b": {
-    "message": "Rivetsoftのアプリと同じ見た目と動きのアプリです。ウィンドウ、メニュー、Preferences、色は、アプリが共有するクレートから来ます。今のところRivetsoftのリポジトリの中で作るので、これはアプリを丸ごと作る方法で、今あるアプリに足すものではありません。",
+  "this_is_how_to_build_57c43f": {
+    "message": "Rivetsoftのアプリと同じ見た目と動きのアプリを、丸ごと作る方法です。ウィンドウ、メニュー、Preferences、色も同じです。今のところRivetsoftのリポジトリの中で作るので、すでにあるアプリにこれらの部品を足すことはできません。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "getting_started_install_the_command_eb6670": {
+  "getting_started_install_the_command_fe3310": {
     "message": "<0>はじめに</0>：<1/>コマンドをインストールして、最初のアプリを作ります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_the_tool_d5e73e": {
-    "message": "<0>rivetコマンド</0>：Rivetアプリを作り、動かし、チェックし、描画し、リリースするツールです。",
+  "rivet_build_the_tool_that_ec49cb": {
+    "message": "<0>Rivet Build</0>：アプリを作り、動かし、チェックし、描画し、リリースするツールです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "components_icons_and_the_crates_8b72dd": {
@@ -4855,8 +4851,8 @@
     "message": "好きな言語で書いた自分のプログラムで、Rivet Shell、Rivet Notes、Rivet Edit、Rivet Filesに機能を加えます。<0>プラグインの書き方</0>から始めましょう。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "these_drop_into_any_rust_5067f9": {
-    "message": "どんなRustプロジェクトにも加えられます。Rivetsoftのアプリもデスクトップも、ほかのライブラリも必要ありません。作業台に並んだ様子は<0>labs.rivetsoft.org</0>で見られます。",
+  "you_can_use_these_libraries_00d886": {
+    "message": "これらのライブラリは、自分のRustプロジェクトで使えます。Rivetsoftのアプリもデスクトップも、ほかのライブラリも必要ありません。それぞれのページが<0>labs.rivetsoft.org</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "library_b8100f": {
@@ -4871,8 +4867,8 @@
     "message": "プログラムの実行、ファイルの書き込み、秘密の保管を安全に。各クレートが何に触れるかをCIで確認",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "turning_a_release_tag_into_f4a9f2": {
-    "message": "リリースタグから各プラットフォーム向けのダウンロードを作る",
+  "turning_a_release_tag_into_8dd5ec": {
+    "message": "リリースタグからRustアプリのダウンロードとパッケージを作る",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "screenshot_tests_for_egui_apps_52ad49": {
@@ -4955,8 +4951,8 @@
     "message": "このコンピューターにあるものを確認します。<0/>は足りないツールとライブラリを、インストールするコマンドつきで一覧にします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_names_rivet_files_an_274bef": {
-    "message": "<0/>がRivet Filesを指している場合は、古いRivet Filesのリンクが<1/>の先にあります。消し方は<2>rivetコマンド</2>にあります。",
+  "if_names_rivet_files_an_6260f4": {
+    "message": "<0/>がRivet Filesを指している場合は、古いRivet Filesのリンクが<1/>の先にあります。消し方は<2>Rivet Build</2>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "make_the_app_the_name_645c99": {
@@ -4999,8 +4995,8 @@
     "message": "<0>クレート</0>：各共有クレートの役割。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_every_command_c16101": {
-    "message": "<0>rivetコマンド</0>：すべてのコマンドと<1/>の表。",
+  "rivet_build_every_command_and_c4509f": {
+    "message": "<0>Rivet Build</0>：すべてのコマンドと<1/>の表。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "building_an_app_what_makes_b81dc4": {
@@ -5015,8 +5011,8 @@
     "message": "前へ<0/><1>概要</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_the_rivet_command_d7b7a4": {
-    "message": "次へ<0/><1>rivetコマンド</1>",
+  "next_rivet_build_460654": {
+    "message": "次へ<0/><1>Rivet Build</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "anatomy_of_a_rivetsoft_app_765e9b": {
@@ -6495,8 +6491,8 @@
     "message": "11. 保留から公開へ",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "this_is_how_rivet_long_29c1ac": {
-    "message": "Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter、rivetctlはこの手順で1つずつ追加されました。各ステップで触るファイルを示しています。まず<0>コードに取り組む</0>を読み、たくさん書く前にissueを立ててアプリについて話しましょう。",
+  "this_is_how_rivet_long_5ea7a5": {
+    "message": "Rivet Long Shot、Rivet Reader、Rivet Cinema、Rivet Greeter、Rivet Manager TUIはこの手順で1つずつ追加されました。各ステップで触るファイルを示しています。まず<0>コードに取り組む</0>を読み、たくさん書く前にissueを立ててアプリについて話しましょう。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "makes_most_of_this_for_1f59ca": {
@@ -6511,8 +6507,8 @@
     "message": "ワークスペースは<0/>の下のすべてのフォルダーを取り込むので、最上位の<1/>に加えるのは、アプリを列挙したコメントの1行だけです。アプリ自身の<2/>：",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "says_what_the_app_is_944c37": {
-    "message": "は、<0>rivetコマンド</0>とリリース用スクリプトに向けてアプリが何かを示します。<1/>のすべてのフォルダーに必要で、CIは<2/>と一致するかをチェックします。<3/>が書いてくれます。",
+  "says_what_the_app_is_a70a5d": {
+    "message": "は、<0>Rivet Build</0>とリリース用スクリプトに向けてアプリが何かを示します。<1/>のすべてのフォルダーに必要で、CIは<2/>と一致するかをチェックします。<3/>が書いてくれます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "use_the_same_eframe_version_5c9d68": {
@@ -6591,8 +6587,8 @@
     "message": "：<0/>に追加し、<1/>に<2/>つきの行を書きます。全アプリを順に処理するリリースコマンドは、保留中のアプリを飛ばします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "cargo_toml_with_under_matching_48f4d2": {
-    "message": "<0>Cargo.toml</0>：<1/>、<3/>の下に<2/>を置き、その行と一致させます。すべてのキーは<4>rivetコマンド</4>にあります。",
+  "cargo_toml_with_under_matching_090590": {
+    "message": "<0>Cargo.toml</0>：<1/>、<3/>の下に<2/>を置き、その行と一致させます。すべてのキーは<4>Rivet Build</4>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "ci_add_it_to_the_d9430a": {
@@ -6631,8 +6627,8 @@
     "message": "<0>リリース。</0><1/>への1つのプルリクエストで、<3/>から<2/>を、アプリのCargo.tomlから<4/>を外して<5/>を実行し、Rivet Managerの変更履歴に1行書きます。それから<6/>、<7/>、<8/>でリリースします（<9>リリースする</9>を参照）。Webサイトでは<10/>を外し、<11/>の下にドキュメントを追加します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_the_rivet_command_a9045e": {
-    "message": "前へ<0/><1>rivetコマンド</1>",
+  "previous_rivet_build_3a8b18": {
+    "message": "前へ<0/><1>Rivet Build</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "next_anatomy_1d1284": {
@@ -6959,8 +6955,8 @@
     "message": "Rivet Shellプラグインの書き方",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_plugin_conf_what_a_22d049": {
-    "message": "Rivet Shellのパネルとランチャー向けプラグインのplugin.conf、プラグインが伝えることと受け取ること、ポップアップと呼び出し、共有の方法。",
+  "how_to_write_a_plugin_2a3292": {
+    "message": "Rivet Shellのパネルとランチャー向けプラグインの書き方：plugin.conf、送受信するメッセージ、ポップアップと呼び出し、共有の方法。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "where_plugins_live_271ca6": {
@@ -7847,12 +7843,12 @@
     "message": "次へ<0/><1>プラグインを公開する</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_rivetsoft_labs_4a48bc": {
-    "message": "rivetコマンド | Rivetsoft Labsドキュメント",
+  "rivet_build_rivetsoft_labs_docs_30405d": {
+    "message": "Rivet Build | Rivetsoft Labsドキュメント",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_rivet_command_makes_a_8717b2": {
-    "message": "rivetコマンドは新しいRivetsoftアプリを作り、実行し、チェックし、画像を描き、バンドルし、リリースします。",
+  "rivet_build_makes_a_new_3e0b15": {
+    "message": "Rivet Buildは新しいRivetsoftアプリを作り、実行し、チェックし、画像を描き、バンドルし、リリースします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "installing_it_94940a": {
@@ -14225,6 +14221,10 @@
   },
   "more_is_in_the_vice_3e59e9": {
     "message": "詳しくは<0>ViceのREADME</0>にあります。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "not_published_for_freebsd_yet_2c0782": {
+    "message": "FreeBSD版がまだないもの：Rivet Greeter。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   }
 }

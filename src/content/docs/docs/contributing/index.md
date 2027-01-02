@@ -10,7 +10,7 @@ Rivetsoft is four repositories on GitHub:
 - [rivetsoft/plugins](https://github.com/rivetsoft/plugins): the lists of plugins other people make for the apps, and where you submit yours.
 - [rivetsoft/rivet-mixtape](https://github.com/rivetsoft/rivet-mixtape): Rivet Mixtape, the live ISO that also installs the desktop.
 
-Changing the code? [Working on the code](/docs/labs/contributing/) in the Labs docs covers setting up a computer, checking a change and sending it. To make an app of your own, start with [Build a Rivet app](/docs/labs/build/).
+Changing the code? [Working on the code](/docs/labs/contributing/) in the Labs docs covers setting up a computer, checking a change and sending it. To make an app of your own, start with [Build a Rivetsoft app](/docs/labs/build/).
 
 ## What's welcome
 

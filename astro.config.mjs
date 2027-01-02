@@ -25,10 +25,10 @@ const labsDocs = {
   items: [
     { label: "Overview", link: "/docs/labs/" },
     {
-      label: "Build a Rivet app",
+      label: "Build a Rivetsoft app",
       items: [
         { label: "Getting started", link: "/docs/labs/build/" },
-        { label: "The rivet command", link: "/docs/labs/rivet-build/" },
+        { label: "Rivet Build", link: "/docs/labs/rivet-build/" },
         { label: "Building an app", link: "/docs/labs/build/step-by-step/" },
         { label: "Anatomy", link: "/docs/labs/build/anatomy/" },
         { label: "Components", link: "/docs/labs/build/components/" },
