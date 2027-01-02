@@ -85,7 +85,7 @@ ways, and each one is caught:
 | `undeclared-unsafe` | The source has `unsafe` code, and `unsafe` isn't declared |
 | `missing-forbid` | The package declares no `unsafe` but doesn't say `#![forbid(unsafe_code)]` |
 | `unguarded-ffi` | An `extern "C" fn` doesn't start with `ffi::guard` |
-| `banned-crate` | The package depends on a crate you banned |
+| `banned-crate` | The package depends on a crate you banned, directly or through another one |
 
 It also lists every exception to the lint pack, counts `unsafe` and calls to `Secret::expose`, and sums
 up each package in a line such as:
@@ -104,7 +104,7 @@ The check follows every normal dependency. For each crate, it uses the first of 
 3. The crate's own declaration, if it has one.
 
 If there's none, it looks at that crate's dependencies and says nothing about the crate itself.
-Dependencies used only for tests or builds aren't counted.
+Dependencies used only for tests or builds aren't counted, except that `[ban]` covers the ones for builds too.
 
 ## What it doesn't see
 
