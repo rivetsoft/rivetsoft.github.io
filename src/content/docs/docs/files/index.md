@@ -125,7 +125,9 @@ The status bar shows `-- VISUAL --` and any half-typed command. While Vim keys a
 | `files_trash` | Moves something to the trash |
 | `files_open_with` | Lists the apps for a file, or opens it in one |
 
-Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivet-tui mcp` offers the same tools with the other apps'.
+With Ask first on, which is the default, your AI app asks you before a change. Moving something to the trash always asks. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+
+`rivet-files mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
 
 ## Where things are kept
 

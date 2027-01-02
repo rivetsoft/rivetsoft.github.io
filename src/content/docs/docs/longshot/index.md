@@ -86,6 +86,12 @@ xdg-mime default rivet-longshot.desktop image/png image/jpeg image/webp image/gi
 
 `~/.config/rivet-longshot/settings` holds `key=value` lines: `theme`, `accent`, `follow_desktop_colors` and `text_size` as in Rivetsoft's other apps, `details` (the panel is open), `strip` (the row of pictures along the bottom) and `slideshow_seconds`.
 
+## AI tools
+
+AI assistants can use Rivet Long Shot to list a folder's pictures, read a picture's size and camera details, turn or flip a picture and save it, and open one for you. With Ask first on, which is the default, your AI app asks you before a picture is saved or opened. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+
+`rivet-longshot mcp` is the command, and `rivet-longshot mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+
 ## Get it
 
 The current downloads are on the [Long Shot page](/longshot/), and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:

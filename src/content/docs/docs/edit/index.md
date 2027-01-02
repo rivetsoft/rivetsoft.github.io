@@ -68,7 +68,9 @@ The full key table is in the [Edit README](https://github.com/rivetsoft/apps/blo
 | `edit_apply_edit` | Replaces a piece of text in a file |
 | `edit_save` | Writes a file whole |
 
-Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivet-tui mcp` offers the same tools with the other apps'.
+With Ask first on, which is the default, your AI app asks you before a change. Writing a file whole, which can replace one, always asks. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+
+`rivet-edit mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
 
 ## Build from source
 

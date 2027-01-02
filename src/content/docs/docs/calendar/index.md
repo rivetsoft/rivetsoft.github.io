@@ -81,7 +81,9 @@ rivet-calendar reminders                    # reminders with no window (Calendar
 | `calendar_add_event` | Adds an event, repeating or not |
 | `calendar_change_event` | Changes an event |
 
-Preferences, AI Tools turns them on or off, one by one, and whether a change waits for your OK; a tool that deletes or replaces something always asks. `rivet-tui mcp` offers the same tools with the other apps'.
+With Ask first on, which is the default, your AI app asks you before a change. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+
+`rivet-calendar mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
 
 ## Get it
 

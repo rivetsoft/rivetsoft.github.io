@@ -67,6 +67,12 @@ playerctl -p rivet_cinema status
 
 Softcore draws floating windows over the columns of their workspace. It doesn't keep one on every workspace yet.
 
+## AI tools
+
+AI assistants can use Rivet Cinema to see what is playing and what is in the queue, play files or add them to the queue, and pause, skip or seek. With Ask first on, which is the default, your AI app asks you before it plays, queues or controls anything. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+
+`rivet-cinema mcp` is the command, and `rivet-cinema mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+
 ## Keys
 
 | Key | What |

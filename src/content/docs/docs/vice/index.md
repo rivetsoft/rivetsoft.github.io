@@ -52,6 +52,12 @@ rivet-vice --compress --format tar.gz FILE…
 
 Adding to a compressed tar, deleting from an archive, opening a file straight from one, archives with a password, and archives split into parts.
 
+## AI tools
+
+AI assistants can use Rivet Vice to list what is in an archive, extract all or some of it, and make a new one. Extracting never writes over a file. With Ask first on, which is the default, your AI app asks you before it extracts or makes an archive. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+
+`rivet-vice mcp` is the command, and `rivet-vice mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+
 ## Get it
 
 Rivet Vice is an alpha: its releases are pre-releases. The current downloads are on the [Vice page](/vice/), and Rivet Manager and its terminal version install and update it. To build it from source instead, run this from the top of a checkout of the [Rivetsoft Apps repository](https://github.com/rivetsoft/apps). It builds a release, puts the program in `~/.local/bin` and adds it to the app launcher:

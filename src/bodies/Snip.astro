@@ -23,7 +23,7 @@ const app = appBySlug("snip");
       ],
     },
   ]}
-  facts={app.points && { items: app.points.map((text) => ({ icon: "checkbox", text })) }}
+  facts={app.points && { items: [...app.points.map((text) => ({ icon: "checkbox", text })), { icon: "alien", text: "An AI assistant can take a screenshot or start a recording, and asks you first unless you turn that off" }] }}
   download={{
     lead: "x86_64 builds for Ubuntu 22.04, Debian 12 and newer. They install for your user, with no root.",
     links: [

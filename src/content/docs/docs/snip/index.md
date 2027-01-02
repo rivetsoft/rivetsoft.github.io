@@ -45,6 +45,12 @@ Snip doesn't need a particular compositor.
 
 Copy puts the finished picture on the clipboard as a PNG. With `wl-clipboard` installed it stays there after the window closes.
 
+## AI tools
+
+AI assistants can use Rivet Snip to take a screenshot, start and stop a screen recording, list the ones you have, and open a picture for you to mark up. A recording has sound only when it's asked for, and the question you get says so. With Ask first on, which is the default, your AI app asks you before everything but the list. Preferences, AI Tools has a switch for each tool and for Ask first, and Copy MCP setup.
+
+`rivet-snip mcp` is the command, and `rivet-snip mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
+
 ## Keys
 
 | Keys | What |
