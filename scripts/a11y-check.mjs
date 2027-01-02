@@ -130,7 +130,7 @@ for (const [width, path] of [[1280, ""], [390, ""], [1280, "docs/files/"], [390,
   const { context, page } = await open(width, "light", path, { reducedMotion: "no-preference" });
   const where = `/${path} ${width}`;
   const expect = (ok, what) => ok || fail(`reading settings: ${what}`, where);
-  if (width < 960) {
+  if (width < 1100) {
     expect(!(await page.locator(".reading-fab").isVisible()), "a button floats over a phone's page");
     await page.locator(path.startsWith("docs/") ? ".docs-bar .menu-toggle" : "#menu-toggle").click();
   }
@@ -172,7 +172,7 @@ for (const [width, path] of [[1280, ""], [390, ""], [1280, "docs/files/"], [390,
   expect(state.wider <= 1, `with everything on, the page is ${state.wider}px wider than the window`);
   await codeBlocksReady(page);
   await scan(page, `${where} everything on`);
-  if (width < 960) await page.locator(path.startsWith("docs/") ? ".docs-bar .menu-toggle" : "#menu-toggle").click();
+  if (width < 1100) await page.locator(path.startsWith("docs/") ? ".docs-bar .menu-toggle" : "#menu-toggle").click();
   await page.locator("[data-reading-open]:visible").click();
   await page.locator("[data-reading-reset]").click();
   expect(await page.evaluate(() => localStorage.getItem("rivet-reading") === null && ![...document.documentElement.attributes].some((a) => a.name.startsWith("data-a11y-"))), "Reset doesn't clear the choices");
