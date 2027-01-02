@@ -1,0 +1,88 @@
+---
+title: Snapset's renderer on its own
+description: How to draw egui into an image or a pixel buffer on the CPU with Snapset's renderer, without a test.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Snapset isn't finished, and its API will change without notice.
+</Aside>
+
+`snapset::soft` is the part of Snapset that fills in the pixels. It takes what egui hands a graphics
+card and draws it on the CPU, in plain Rust. Use it on its own to make pictures of your UI, or to draw
+egui where there is no GPU, such as a Wayland panel that draws into shared memory.
+
+To use it in your program and not only in tests, add Snapset without `--dev`, and egui 0.37 beside it:
+
+```sh
+cargo add egui@0.37
+cargo add --git https://github.com/rivetsoft/snapset snapset
+```
+
+## Draw one frame into an image
+
+```rust
+use egui::{Context, Pos2, RawInput, Rect, Vec2};
+use snapset::soft::{Textures, render_scaled};
+
+let ctx = Context::default();
+let mut textures = Textures::default();
+
+let screen = Rect::from_min_size(Pos2::ZERO, Vec2::new(200.0, 100.0));
+let input = RawInput { screen_rect: Some(screen), ..Default::default() };
+let mut out = ctx.run_ui(input, |ui| {
+    ui.label("Hello");
+});
+
+let mut delta = std::mem::take(&mut out.textures_delta);
+textures.update(&delta);
+delta.clear();
+
+let shapes = ctx.tessellate(out.shapes, out.pixels_per_point);
+let image = render_scaled(&shapes, &textures, [200, 100], [0.1, 0.1, 0.1, 1.0], out.pixels_per_point);
+```
+
+`image` is an `egui::ColorImage`. Keep one `Textures` for as long as you keep the context, and give it
+every frame's changes, in order. egui sends its font texture once and then only what changed.
+
+If a picture is all you want, a [`Scene`](/docs/labs/snapset/tests/) does these steps for you:
+`scene.picture().save(path)` writes a PNG.
+
+## The functions
+
+| Function | What it draws on |
+| --- | --- |
+| `render` | A new image over one color, at one pixel for each point |
+| `render_scaled` | The same, at the scale you give. The size is in pixels. |
+| `render_over` | A copy of a picture you give it |
+| `draw` | A buffer of your own, over what's already in it |
+| `draw_in` | A buffer of your own, and only inside one rectangle |
+
+A buffer has four bytes for each pixel, with the color already multiplied by the alpha. `Order::Rgba`
+is the order images use. `Order::Bgra` is Wayland's ARGB8888 on a little-endian computer.
+
+## Draw only what changed
+
+When only a cursor blinks, there's no need to draw the whole window again. `Marks` remembers what a
+frame was made of, and comparing two frames gives the rectangle that may have changed:
+
+```rust
+use snapset::soft::{Marks, Order, draw_in};
+
+// `before` starts as Marks::default(), so the first time `area` covers everything egui painted.
+// Fill the whole buffer with the background before that first frame.
+let marks = Marks::of(&shapes, scale);
+if let Some(area) = marks.changed(&before) {
+    // Put the background back inside `area` first, then:
+    draw_in(&mut buffer, width, height, Order::Bgra, &shapes, &textures, scale, area);
+}
+before = marks;
+```
+
+`changed` gives `None` when nothing did. It compares shapes, not textures or the background, so draw
+the whole frame when one of those changes.
+
+## What it doesn't draw
+
+Paint callbacks, which are your own wgpu or OpenGL code inside an egui window, are skipped.

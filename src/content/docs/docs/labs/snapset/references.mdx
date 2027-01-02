@@ -1,0 +1,151 @@
+---
+title: Snapset references and CI
+description: Where Snapset keeps its reference pictures, what a failure tells you, how to update them, and how to run the tests in GitHub Actions.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Snapset isn't finished, and its API will change without notice.
+</Aside>
+
+A reference is the picture a test expects. Commit your references, so a change in how your app looks
+shows up as a changed picture in the pull request.
+
+## Where they are
+
+`snapset::check!("settings", …)` uses `tests/snapshots/settings.png` in the crate being tested. A
+name with a slash, such as `"dark/settings"`, goes in a subfolder.
+
+## What a check does
+
+| The picture | What happens |
+| --- | --- |
+| Is the same as the reference | The test passes. Files left by an earlier failure are removed. |
+| Is different | The test fails and writes two files. |
+| Is different, with `SNAPSET_UPDATE=1` | It becomes the reference, and the test passes. |
+| Has no reference yet | It becomes the reference, and the test passes. |
+| Has no reference yet, in CI | The test fails. |
+
+The two files are:
+
+- `settings.new.png`, what it looks like now
+- `settings.diff.png`, the differing pixels in red over a faded copy of the reference
+
+The message says how many pixels differ, how big the largest difference is, and which box of the
+picture holds them. If the size changed, it says that too.
+
+Keep both files out of git with two lines in `.gitignore`:
+
+```text
+*.new.png
+*.diff.png
+```
+
+## Update the references
+
+Look at the new pictures first. If they're right, run:
+
+```sh
+SNAPSET_UPDATE=1 cargo test
+```
+
+Only pictures that differ are written again. To update one test's picture, name the test:
+`SNAPSET_UPDATE=1 cargo test settings_page`.
+
+## Allow a small difference
+
+By default one different pixel fails the test. You can loosen that for a single check:
+
+```rust
+snapset::check!("chart", scene.picture(), tolerance = 2, max_pixels = 10);
+```
+
+| Option | What it allows | Default |
+| --- | --- | --- |
+| `tolerance` | How far red, green, blue or alpha may be off, from 0 to 255, before a pixel counts as different | 0 |
+| `max_pixels` | How many pixels may be different before the test fails | 0 |
+
+A picture of another size always fails.
+
+To handle the result yourself, use `snapset::Check`. Its `run` returns what it found instead of
+failing the test, and `dir` changes the folder.
+
+## Fonts
+
+egui's own fonts are the default. They're the same files on every computer, so there's nothing to
+set up.
+
+To draw with your own font, start with no fonts and add its file:
+
+```rust
+use egui::FontFamily;
+use snapset::{Fonts, Scene};
+
+let fonts = Fonts::empty().add("tests/fonts/MyFont.ttf", &[FontFamily::Proportional, FontFamily::Monospace]).unwrap();
+let form = |ui: &mut egui::Ui| {
+    ui.label("Hello");
+};
+let mut scene = Scene::new([260.0, 130.0], form).fonts(fonts);
+```
+
+Fonts are tried in the order you add them, and a later one only draws what the earlier ones lack.
+`Fonts::egui()` already holds egui's fonts, so a font added to it won't change ordinary text. Use it
+to add something egui doesn't have, such as a color emoji font.
+
+Each reference remembers which font files drew it. When a picture differs and the fonts did too, the
+message says so, and you know to look at the fonts before the layout. Keep the font files in your
+repository, because a font from the system changes when the system updates it.
+
+For color emoji, turn on the `color-emoji` feature and add an emoji font.
+
+## Environment variables
+
+| Variable | What it does |
+| --- | --- |
+| `SNAPSET_UPDATE=1` | Makes pictures that differ the new references. |
+| `SNAPSET_OUT=DIR` | Writes the `.new.png` and `.diff.png` files in that folder, not next to the references. |
+| `SNAPSET_KEEP=1` | Keeps each [`Home`](/docs/labs/snapset/tests/#give-the-app-a-home-folder) folder after the test, and prints where it is. Add `-- --nocapture` to see that for a test that passes. |
+| `CI` | Makes a missing reference fail. GitHub Actions sets it for you. |
+
+## Run it in GitHub Actions
+
+Snapset needs no display, GPU or graphics driver, so this is an ordinary test job. The last step keeps
+the pictures when a test fails, so you can download them and look.
+
+```yaml
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test
+      - name: Keep the pictures that differed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: snapset-differences
+          path: |
+            **/snapshots/**/*.new.png
+            **/snapshots/**/*.diff.png
+          if-no-files-found: ignore
+```
+
+Your app may still need its own system libraries to build.
+
+## Make the tests faster
+
+Drawing is slow in an unoptimized build. To optimize Snapset and leave the rest of your build as it
+is, add this to the `Cargo.toml` at the top of your workspace:
+
+```toml
+[profile.dev.package.snapset]
+opt-level = 3
+```
