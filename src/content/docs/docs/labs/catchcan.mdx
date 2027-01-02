@@ -121,8 +121,9 @@ If you misspell a key, Catchcan stops with an error.
 
 ## Limits
 
-- macOS and Windows downloads aren't signed or notarized yet, so Gatekeeper and SmartScreen
-  ask before the first run.
+- macOS and Windows downloads aren't signed or notarized yet, so macOS blocks an app the first
+  time, until you allow it in System Settings, under Privacy & Security, and SmartScreen may ask
+  before the first run on Windows.
 - The recipes follow each distro's packaging, but they aren't a distro's review.
 - No Flatpak, Snap, MSI, NSIS or dmg yet.
 - It's for Rust projects only, and the workflow it writes is for GitHub Actions only. The commands
