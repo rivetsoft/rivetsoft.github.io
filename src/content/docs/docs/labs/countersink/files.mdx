@@ -1,0 +1,120 @@
+---
+title: The file picker and reopening with Countersink
+description: How to open the desktop's own file picker from an egui app, and how to bring your app back with what it had open after a login.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Countersink isn't finished, and its API will change without notice.
+</Aside>
+
+## Open the desktop's file picker
+
+This needs the `dialogs` feature. To open the picker over your window, add `window` for X11 or `wayland` for Wayland and X11.
+
+Make a type for what each question is about, so you know which answer you got:
+
+```rust
+use countersink::{dialogs::{Ask, Dialogs, Filter}, window::WindowRef};
+
+enum Want {
+    AddTracks,
+}
+
+// Once:
+let mut dialogs: Dialogs<Want> = Dialogs::new(countersink::waker(ctx));
+
+// On a click:
+let music = Filter::new("Music").exts(&["flac", "mp3"]);
+dialogs.ask(Want::AddTracks, Ask::open_many("Add Tracks").filter(music));
+
+// Every frame:
+dialogs.set_window(WindowRef::of(frame));
+match dialogs.take() {
+    Some((Want::AddTracks, Ok(paths))) => self.add(&paths),
+    Some((Want::AddTracks, Err(e))) => self.status = e.to_string(),
+    None => {}
+}
+```
+
+Your window keeps drawing while the picker is open. If the person cancels, you get an empty list.
+
+| Ask for | What it opens |
+| --- | --- |
+| `Ask::open(title)` | One file |
+| `Ask::open_many(title)` | Any number of files |
+| `Ask::folder(title)` | A folder |
+| `Ask::save(title, name)` | Where to save, with a name suggested |
+
+- `.filter(filter)` adds a kind of file to show, and the first one is chosen at the start. `Filter::all("All Files")` shows everything.
+  Filters can also go by type, with `.mimes(&["audio/*"])`.
+- `.in_folder(Some(&path))` starts in that folder.
+- Only one picker can be open at a time. `ask` returns `false` if one is open already, and `busy()` tells you too.
+
+The picker comes from the desktop portal. Without one, Countersink tries `kdialog` and `zenity`. If there's none of
+these, you get an error.
+
+If a file picker is all you need, use [rfd](https://crates.io/crates/rfd).
+
+## Come back after a login
+
+The `session` feature is on by default. It keeps what your app has open, so the app can come back with it after
+the person logs out and in again.
+
+```rust
+use countersink::session::{Session, Start};
+
+let session = Session::new("org.example.Jukebox");
+match session.start() {
+    Start::Fresh => {}                            // the person opened it
+    Start::Restore(lines) => app.reopen(&lines),  // it was open at the last logout
+    Start::NothingToRestore => return,            // it wasn't, so leave without a window
+}
+```
+
+Call `start` once, before your window opens. Then:
+
+- **When something changes**, call `session.save(&lines)`. The lines are your own, such as one for each open file.
+- **When the person closes the window or quits**, call `session.closing()`. The app then stays closed after the next login.
+
+The lines are kept in `~/.local/state/countersink/APP/open`.
+
+### Have the desktop start it
+
+Something has to start your app at login:
+
+- **Some desktops reopen apps themselves**, and set a variable when they do. Softcore's is `RIVET_SESSION_RESTORE`.
+  Name it with `Session::new(…).restore_env("RIVET_SESSION_RESTORE")`.
+- **Anywhere else**, offer a setting that adds a login entry:
+
+  ```rust
+  let program = std::env::current_exe()?.to_string_lossy().into_owned();
+  session.install_login_entry("Jukebox", &[program])?;
+  ```
+
+  The app then starts at every login, and leaves at once if it wasn't open before. `remove_login_entry` takes the
+  entry away, and `login_entry_installed` tells you if it's there.
+
+On some desktops the app can't tell a logout from the person closing its window, so it won't come back. The
+[limits](/docs/labs/countersink/#limits) say more.
+
+### Keep the window's size
+
+`WindowState` turns the window's size into one more line:
+
+```rust
+use countersink::session::WindowState;
+
+// At the start, from the lines you got back:
+let window = WindowState::find(&lines).unwrap_or_default();
+let viewport = window.apply(egui::ViewportBuilder::default());
+
+// Every frame:
+if window.capture(ctx) {
+    // it changed: save window.line() with your other lines
+}
+```
+
+It also keeps whether the window was maximized or fullscreen. On X11 it keeps the position too, which Wayland doesn't
+tell apps.

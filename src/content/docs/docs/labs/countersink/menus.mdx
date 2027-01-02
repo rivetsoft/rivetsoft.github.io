@@ -1,0 +1,129 @@
+---
+title: Menus and the tray icon with Countersink
+description: How to write an egui app's menus once with Countersink, show them in the window or on the panel, and add a tray icon.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Countersink isn't finished, and its API will change without notice.
+</Aside>
+
+## Write your menus once
+
+With the `menu` feature, you write your menus as one function:
+
+```rust
+use countersink::menu::Menus;
+
+fn menus(&mut self, m: &mut Menus) {
+    m.menu("File", |m| {
+        if m.item("New Window", "Shift+Ctrl+N", true) {
+            self.new_window();
+        }
+        m.separator();
+        if m.check("Show Hidden Files", "Ctrl+H", self.hidden) {
+            self.hidden = !self.hidden;
+        }
+    });
+}
+```
+
+| Row | What it is |
+| --- | --- |
+| `m.item(label, keys, enabled)` | A row that does something |
+| `m.check(label, keys, on)` | A row with a checkbox |
+| `m.radio(label, keys, on)` | One of a set of choices |
+| `m.menu(label, rows)` | A menu, or a submenu inside one |
+| `m.note(text)` | A line that can't be chosen |
+| `m.separator()` | A line between rows |
+
+The rows you can choose return `true` when they're chosen. `keys` only shows the shortcut, so your app still has to
+listen for it. Use `""` if there isn't one.
+
+## Show them in the window or on the panel
+
+Some panels show the menus of the app in front. `AppMenu` puts yours there when it can:
+
+```rust
+use countersink::{menu::{AppMenu, Menus}, window::WindowRef};
+
+// Once:
+let app_menu = AppMenu::start(countersink::waker(ctx));
+
+// Every frame, before you draw. AppMenu is cheap to clone:
+let app_menu = self.app_menu.clone();
+app_menu.attach(WindowRef::of(frame));
+app_menu.frame(|m| self.menus(m));
+
+// Where you draw:
+if !app_menu.shown() {
+    egui::Panel::top("menus").show(ui, |ui| {
+        egui::MenuBar::new().ui(ui, |ui| self.menus(&mut Menus::draw(ui)));
+    });
+}
+```
+
+- A click on the panel runs the same code as a click in the window.
+- If no panel shows menus, your app keeps its own menu bar.
+- `WindowRef::of` needs the `window` feature. On Wayland, KDE also needs the `wayland` feature to tell which window the menus belong to.
+- `app_menu.keys(ctx)` opens the panel's menus with F10.
+
+This works on Rivet Shell's panel. KDE's is written from the protocol and [hasn't been run on Plasma yet](/docs/labs/countersink/#limits).
+
+`Menus::draw` also works in a right-click menu or any other popup.
+
+## Add a tray icon
+
+This needs the `tray` feature, and `menu` for its menu.
+
+```rust
+use countersink::tray::{Event, Spec, Tray};
+
+// Once. Keep it: the icon goes away when this is dropped.
+let spec = Spec::new("org.example.Jukebox", "Jukebox").icon_name("audio-player");
+let tray = Tray::start(spec, countersink::waker(ctx))?;
+
+// Every frame:
+for event in tray.events() {
+    if event == Event::Activate {
+        // show the window
+    }
+}
+tray.menu(|m| {
+    if m.item("Quit", "", true) {
+        self.quit = true;
+    }
+});
+```
+
+| Event | What the person did |
+| --- | --- |
+| `Activate` | Clicked the icon |
+| `SecondaryActivate` | Middle-clicked it |
+| `Scroll { delta, horizontal }` | Turned the wheel over it |
+
+The icon can be a name from the icon theme, your own pixels with `.icon(vec![pixmap(width, height, &rgba)])`, or both.
+The pixels are for when the name isn't found.
+
+### Change the icon
+
+`tray.show(Look { … })` changes what it shows:
+
+| Field | What it does |
+| --- | --- |
+| `tooltip` | The text when you point at it |
+| `attention` | Shows the attention icon, and asks the panel to point it out |
+| `icon` | A picture in place of the usual one |
+| `passive` | Hides it while your app has nothing to say |
+
+### Close to the tray
+
+Before you hide your window, check that the person can get it back:
+
+```rust
+let can_close_to_tray = WindowRef::of(frame).can_hide() && tray.shown();
+```
+
+`tray.shown()` is false on a desktop with no tray, such as GNOME without an extension. `can_hide()` is false on
+Wayland, where a window can't be hidden. In both cases, quit instead.

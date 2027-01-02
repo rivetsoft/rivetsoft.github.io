@@ -82,7 +82,17 @@ const labsDocs = {
             { label: "The renderer on its own", link: "/docs/labs/snapset/renderer/" },
           ],
         },
-        { label: "Countersink", link: "/docs/labs/countersink/" },
+        {
+          label: "Countersink",
+          collapsed: true,
+          items: [
+            { label: "Overview", link: "/docs/labs/countersink/" },
+            { label: "Colors, fonts and icons", link: "/docs/labs/countersink/colors/" },
+            { label: "Menus and the tray icon", link: "/docs/labs/countersink/menus/" },
+            { label: "Notifications and media keys", link: "/docs/labs/countersink/notify/" },
+            { label: "File picker and reopening", link: "/docs/labs/countersink/files/" },
+          ],
+        },
         {
           label: "Driftpin",
           collapsed: true,
