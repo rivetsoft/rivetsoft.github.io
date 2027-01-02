@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync } from "node:fs";
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
@@ -124,10 +124,6 @@ const movedToLabs = {
   "plugins/sharing/": "labs/plugins/sharing/",
 };
 
-function codeTheme(name) {
-  return JSON.parse(readFileSync(new URL(`./src/styles/${name}`, import.meta.url), "utf8"));
-}
-
 // Astro's i18n routing for the translated pages. It is added after Starlight has read the config,
 // because Starlight would otherwise make every docs page again under each language.
 const i18nRouting = {
@@ -205,10 +201,6 @@ export default defineConfig({
         alt: "Rivetsoft",
       },
       customCss: ["./src/styles/starlight.css"],
-      expressiveCode: {
-        themes: [codeTheme("rivet-code-dark.json"), codeTheme("rivet-code-light.json")],
-        minSyntaxHighlightingColorContrast: 0,
-      },
       components: {
         Header: "./src/components/DocsHeader.astro",
         Head: "./src/components/DocsHead.astro",
