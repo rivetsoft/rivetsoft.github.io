@@ -77,7 +77,7 @@ test("Rivet Build is listed after Rivet Fetch, released, and links to its page i
     const slugs = list.map((app) => app.slug);
     assert.equal(slugs[slugs.indexOf("fetch") + 1], "build");
   }
-  assert.equal(build.page, "docs/developers/rivet-command/");
+  assert.equal(build.page, "docs/labs/rivet-build/");
   assert.ok(!build.comingSoon);
   assert.ok(!pageApps.includes(build));
   assert.ok(build.line && build.summary);

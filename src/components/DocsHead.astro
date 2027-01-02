@@ -4,6 +4,7 @@ import { shareImage } from "../seo";
 import Alternates from "./Alternates.astro";
 import BsdDownloads from "./BsdDownloads.astro";
 import applyReading from "../a11y/apply.js?raw";
+import { docsSet } from "../docs-sets";
 import { barePath, localeFor } from "../i18n/config";
 
 const data = Astro.locals.starlightRoute.entry.data;
@@ -17,7 +18,8 @@ const crumbs = [
   { name: "Rivetsoft", url: home },
   { name: "Docs", url: docs },
 ];
-if (barePath(Astro.url.pathname) !== "docs/") {
+if (docsSet(Astro.url.pathname) === "labs") crumbs.push({ name: "Labs docs", url: `${docs}labs/` });
+if (!["docs/", "docs/labs/"].includes(barePath(Astro.url.pathname))) {
   crumbs.push({ name: data.title, url: canonical });
 }
 const graph = {

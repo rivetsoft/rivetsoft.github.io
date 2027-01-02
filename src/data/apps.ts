@@ -539,7 +539,7 @@ utilities/rivet-dev install color`,
     ],
     icon: "rivet-build.svg",
     category: "development",
-    page: "docs/developers/rivet-command/",
+    page: "docs/labs/rivet-build/",
     words: {
       headline: "Make, check, screenshot and release an app.",
       line: "Rivet Build makes a new Rivetsoft app, runs it, checks it, draws its pictures, bundles it and releases it.",

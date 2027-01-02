@@ -4416,64 +4416,6 @@ picture {
   font-weight: 700;
 }
 
-/* Docs and developers, side by side. */
-.home-learn {
-  display: grid;
-  gap: 1.6rem;
-  /* The Call to action band's wave runs up over this band's bottom, so the room under the cards
-     is the wave's height on top of the room above them. */
-  padding: 4.5rem var(--frame) calc(4.5rem + clamp(3.6rem, 8vw, 6rem));
-}
-@media (min-width: 900px) {
-  .home-learn {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-.learn-card {
-  min-width: 0;
-  overflow-wrap: anywhere;
-  display: flex;
-  flex-direction: column;
-  gap: 0.8rem;
-  padding: clamp(1.6rem, 2.6vw, 2.25rem) clamp(1.4rem, 2.8vw, 2.5rem);
-  border: 2px solid #24121b;
-  box-shadow: 6px 6px 0 var(--shadow-hard);
-  background: var(--bg-raised);
-}
-.learn-card h2 {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin: 0;
-}
-.learn-card p {
-  margin: 0;
-  color: var(--muted);
-}
-.learn-card ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin: 0.6rem 0 0.4rem;
-  padding: 0;
-  list-style: none;
-}
-.learn-card li a {
-  display: inline-block;
-  padding: 0.3rem 0.7rem;
-  border: 2px solid #24121b;
-  background: #e9dee5;
-  color: #24121b;
-  box-shadow: 3px 3px 0 var(--shadow-hard);
-  font-family: "Space Mono", ui-monospace, monospace;
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-.learn-card .callout-more {
-  color: var(--pink-text);
-}
-
 /* The Colors band's slideshow: Rivet apps recolored, stacked and faded one at a time, each for an
    equal share of the cycle (the keyframes are written beside it for the number of slides). It
    fades in place, so it runs on phones too; with reduced motion the slides sit in a row to swipe. */

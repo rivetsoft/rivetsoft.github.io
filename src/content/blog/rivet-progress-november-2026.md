@@ -98,7 +98,7 @@ The site got a new homepage that leads with the desktop (Rivet Shell and Softcor
 
 ## Want to help?
 
-There's a new [Contributing](/docs/contributing/) section in the docs: how to set up, find your way around the code and send a change. [The Rivet ethos](/docs/contributing/ethos/) says what Rivet is built on, and [Building a Rivet app](/docs/contributing/building-an-app/) walks through adding a new app, from the first folder to its first release.
+There's a new [Contributing](/docs/contributing/) section in the docs: how to set up, find your way around the code and send a change. [The Rivet ethos](/docs/contributing/ethos/) says what Rivet is built on, and [Building a Rivet app](/docs/labs/build/step-by-step/) walks through adding a new app, from the first folder to its first release.
 
 ## What's next
 

@@ -5,6 +5,7 @@ import starlight from "@astrojs/starlight";
 import rehypeBlogTables from "./src/rehype-blog-tables.mjs";
 import markdownImageText from "./src/markdown-image-text.mjs";
 import reducedMotionSetting from "./src/a11y/motion-postcss.mjs";
+import { labsGroup } from "./src/docs-sets.ts";
 import { locales } from "./src/i18n/config.ts";
 
 import { allApps } from "./src/data/apps.ts";
@@ -18,19 +19,59 @@ const appDocs = allApps
   .map((app) => ({ label: app.name, link: `/docs/${app.slug}/` }))
   .sort((a, b) => a.label.localeCompare(b.label));
 
-// The Developers section's pages are written by npm run developers:sync. Components and Icons
-// show once rivetsoft/apps has them.
-const developerDocs = [
-  { label: "Getting started", link: "/docs/developers/", page: "index" },
-  { label: "Anatomy", link: "/docs/developers/anatomy/", page: "anatomy" },
-  { label: "Components", link: "/docs/developers/components/", page: "components" },
-  { label: "Icons", link: "/docs/developers/icons/", page: "icons" },
-  { label: "The crates", link: "/docs/developers/crates/", page: "crates" },
-  { label: "Rivet Build", link: "/docs/developers/rivet-command/", page: "rivet-command" },
-  { label: "Releasing your app", link: "/docs/developers/releasing/", page: "releasing" },
-]
-  .filter((item) => existsSync(new URL(`./src/content/docs/docs/developers/${item.page}.mdx`, import.meta.url)))
-  .map(({ label, link }) => ({ label, link }));
+// The Labs docs, for people who write code: a set of their own at /docs/labs/. Starlight has one
+// sidebar, so they are a group in it, and src/docs-sets.ts shows each page only its own set's.
+const labsDocs = {
+  label: labsGroup,
+  items: [
+    { label: "Overview", link: "/docs/labs/" },
+    {
+      label: "Build a Rivetsoft app",
+      items: [
+        { label: "Getting started", link: "/docs/labs/build/" },
+        { label: "Rivet Build", link: "/docs/labs/rivet-build/" },
+        { label: "Building an app", link: "/docs/labs/build/step-by-step/" },
+        { label: "Anatomy", link: "/docs/labs/build/anatomy/" },
+        { label: "Components", link: "/docs/labs/build/components/" },
+        { label: "Icons", link: "/docs/labs/build/icons/" },
+        { label: "The crates", link: "/docs/labs/build/crates/" },
+        { label: "Releasing your app", link: "/docs/labs/build/releasing/" },
+      ],
+    },
+    {
+      label: "Plugins",
+      items: [
+        { label: "Writing a plugin", link: "/docs/labs/plugins/" },
+        { label: "Rivet Shell plugins", link: "/docs/labs/plugins/shell/" },
+        { label: "Share a plugin", link: "/docs/labs/plugins/sharing/" },
+      ],
+    },
+    {
+      label: "Libraries",
+      items: [
+        { label: "Buckingbar", link: "/docs/labs/buckingbar/" },
+        { label: "Catchcan", link: "/docs/labs/catchcan/" },
+        { label: "Snapset", link: "/docs/labs/snapset/" },
+        { label: "Countersink", link: "/docs/labs/countersink/" },
+        { label: "Driftpin", link: "/docs/labs/driftpin/" },
+      ],
+    },
+    { label: "Work on Rivetsoft", items: [{ label: "Working on the code", link: "/docs/labs/contributing/" }] },
+  ],
+};
+
+// Where the pages for people who write code were until the Labs docs (January 2027).
+const movedToLabs = {
+  "developers/": "labs/build/",
+  "developers/anatomy/": "labs/build/anatomy/",
+  "developers/components/": "labs/build/components/",
+  "developers/icons/": "labs/build/icons/",
+  "developers/crates/": "labs/build/crates/",
+  "developers/releasing/": "labs/build/releasing/",
+  "developers/rivet-command/": "labs/rivet-build/",
+  "contributing/building-an-app/": "labs/build/step-by-step/",
+  "plugins/sharing/": "labs/plugins/sharing/",
+};
 
 function codeTheme(name) {
   return JSON.parse(readFileSync(new URL(`./src/styles/${name}`, import.meta.url), "utf8"));
@@ -88,6 +129,7 @@ export default defineConfig({
       ["", ...locales.map(({ path }) => `/${path}`)].flatMap((prefix) => [
         [`${prefix}/docs/getting-started/install/`, `${prefix}/docs/apps/install/`],
         [`${prefix}/docs/getting-started/on-your-own/`, `${prefix}/docs/elsewhere/`],
+        ...Object.entries(movedToLabs).map(([from, to]) => [`${prefix}/docs/${from}`, `${prefix}/docs/${to}`]),
       ]),
     ),
     "/docs/getting-started/mixtape/": "/docs/mixtape/",
@@ -120,6 +162,7 @@ export default defineConfig({
         Header: "./src/components/DocsHeader.astro",
         Head: "./src/components/DocsHead.astro",
         SkipLink: "./src/components/DocsSkipLink.astro",
+        PageTitle: "./src/components/DocsPageTitle.astro",
       },
       lastUpdated: false,
       pagefind: true,
@@ -195,7 +238,6 @@ export default defineConfig({
           items: [
             { label: "Overview", link: "/docs/plugins/" },
             { label: "How plugins stay safe", link: "/docs/plugins/safety/" },
-            { label: "Share a plugin", link: "/docs/plugins/sharing/" },
           ],
         },
         {
@@ -206,21 +248,15 @@ export default defineConfig({
             { label: "Troubleshooting", link: "/docs/burrow-bubble/troubleshooting/" },
           ],
         },
-        { label: "Developers", items: developerDocs },
         {
           label: "About Rivet",
           items: [
             { label: "Ethos", link: "/docs/contributing/ethos/" },
             { label: "Privacy", link: "/docs/privacy/" },
-          ],
-        },
-        {
-          label: "Contributing",
-          items: [
             { label: "Contributing", link: "/docs/contributing/" },
-            { label: "Building an app", link: "/docs/contributing/building-an-app/" },
           ],
         },
+        labsDocs,
       ],
     }),
     sitemap({

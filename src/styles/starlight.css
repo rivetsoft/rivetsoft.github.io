@@ -58,7 +58,29 @@
   --sl-color-hairline-shade: #c9b4be;
 }
 
+/* The header is two rows: the site's menu with search, and under it the switch between the docs
+   and the Labs docs, in the color of the set that's open. Everything Starlight hangs under the
+   header follows --sl-nav-height. */
+:root {
+  --docs-bar-height: 3.5rem;
+  --docs-sets-height: calc(2.75rem + 2px);
+  --sl-nav-height: calc(var(--docs-bar-height) + var(--docs-sets-height));
+  --docs-set-color: #fff270;
+  --docs-set-strip: color-mix(in srgb, var(--docs-set-color) 14%, var(--bg));
+}
+
+:root:has(.docs-sets[data-set="labs"]) {
+  --docs-set-color: #8ad4f6;
+}
+
+@media (min-width: 50rem) {
+  :root {
+    --docs-bar-height: 4rem;
+  }
+}
+
 header.header {
+  padding: 0;
   overflow: visible;
   background: color-mix(in srgb, var(--bg) 88%, transparent);
   border-bottom: 0;
@@ -99,7 +121,24 @@ header.header button[data-open-modal]:hover {
   filter: none;
 }
 
+/* The sidebar's button sits in the header's first row. */
+[data-has-sidebar] header.header {
+  padding-inline-end: 0;
+}
+
+@media (max-width: 49.99rem) {
+  [data-has-sidebar] .docs-bar {
+    padding-inline-end: calc(var(--sl-nav-gap) + var(--sl-nav-pad-x) + var(--sl-menu-button-size));
+  }
+}
+
+/* The switch above the results does this panel's job (src/components/DocsHeader.astro). */
+#starlight__search .pagefind-ui__filter-panel {
+  display: none;
+}
+
 starlight-menu-button button {
+  top: calc((var(--docs-bar-height) - var(--sl-menu-button-size)) / 2);
   background: transparent;
   color: var(--fg);
   border: 0;
@@ -187,6 +226,23 @@ h4 {
   color: #0084b8;
 }
 
+/* On the code chip's tint these blues fall short of AA. */
+.sl-markdown-content h3 code {
+  color: #006a93;
+}
+
+:root[data-theme="dark"] .sl-markdown-content h3 code {
+  color: #40a3ca;
+}
+
+.sl-markdown-content a code {
+  color: #005c80;
+}
+
+:root[data-theme="dark"] .sl-markdown-content a code {
+  color: inherit;
+}
+
 .sl-markdown-content a {
   color: #006a93;
 }
@@ -245,7 +301,8 @@ h4 {
   color: inherit;
 }
 
-.starlight-aside__content a {
+.starlight-aside__content a,
+:root[data-theme="dark"] .sl-markdown-content .starlight-aside__content a {
   color: inherit;
   text-decoration: underline;
 }

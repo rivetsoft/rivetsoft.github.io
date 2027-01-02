@@ -7,6 +7,7 @@ import { screenshot, shotSizes } from "../data/shots";
 import Screenshot from "../components/Screenshot.astro";
 import { url } from "../paths";
 import { breadcrumb, siteRoot, websiteAndPerson } from "../seo";
+import HomeLearn from "../components/HomeLearn.astro";
 import Throwback from "../components/Throwback.astro";
 import webNotes from "../assets/cloud/web-notes.png";
 import { fadeKeyframes, recolorCaption, recolors } from "../data/recolors";
@@ -111,18 +112,6 @@ const callouts = [
     shot: webNotes,
     alt: "Burrow Bubble's web app showing a note with its tasks",
   },
-];
-const docs = [
-  { label: "Install", href: "docs/apps/install/" },
-  { label: "How colors work", href: "docs/colors/" },
-  { label: "Keyboard shortcuts", href: "docs/keys/" },
-  { label: "The apps", href: "docs/apps/" },
-];
-const developers = [
-  { label: "Rivet Build", href: "docs/developers/rivet-command/" },
-  { label: "The crates", href: "docs/developers/crates/" },
-  { label: "Components", href: "docs/developers/components/" },
-  { label: "Plugins", href: "plugins/" },
 ];
 ---
 
@@ -308,20 +297,7 @@ const developers = [
     </div>
   </section>
 
-  {/* Where to read more: the docs, and making things for Rivet. */}
-  <section class="band home-learn reveal" aria-label="Docs and developers">
-    <div class="learn-card">
-      <h2><Throwback name="floppy" />Docs</h2>
-      <p>How to install, how colors and keys work, and a page for each app that's out.</p>
-      <ul>{docs.map((link) => <li><a href={url(link.href)}>{link.label}</a></li>)}</ul>
-      <a class="callout-more" href={url("docs/")}>Browse the docs →</a>
-    </div>
-    <div class="learn-card">
-      <h2><Throwback name="pager" />For developers</h2>
-      <p>Make your own Rivetsoft app with the crates ours are built on, or a plugin for Rivet Shell.</p>
-      <ul>{developers.map((link) => <li><a href={url(link.href)}>{link.label}</a></li>)}</ul>
-    </div>
-  </section>
+  <HomeLearn />
 
   <section class="band band-cta reveal" aria-labelledby="cta-title">
     <svg class="cta-wave cta-wave-top" viewBox="-20 -28 1240 268" preserveAspectRatio="none" aria-hidden="true">

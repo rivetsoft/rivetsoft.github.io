@@ -71,7 +71,8 @@ const resourceGroups = [
     id: "build",
     label: "Build",
     items: [
-      resource("developers"),
+      resource("labs"),
+      { id: "build", label: "Build a Rivetsoft app", path: "docs/labs/build/", line: "Make an app with Rivet Build and Rivetsoft's crates." },
       { id: "plugins", label: "Marketplace", path: "plugins/", line: "Official and shared plugins for Rivet Shell and the apps." },
     ],
   },

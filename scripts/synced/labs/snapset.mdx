@@ -1,0 +1,48 @@
+---
+title: Snapset
+description: Screenshot tests for egui apps, drawn in memory with no display and no GPU, and compared with a reference PNG.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+We're building Snapset in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but please don't depend on it yet.
+</Aside>
+
+@include? snapset:README.md since=snapset-tests-how until=rust
+
+## Install it
+
+```sh
+cargo add --dev --git https://github.com/rivetsoft/snapset snapset
+```
+
+## A first test
+
+@include? snapset:README.md since=rust until=whats-in-it
+
+## What's in it
+
+@include? snapset:README.md#whats-in-it
+
+## The example app
+
+@include? snapset:README.md#the-example
+
+## Environment variables
+
+@include? snapset:README.md#environment
+
+## Next to egui_kittest
+
+@include? snapset:README.md#next-to-egui_kittest
+
+## Limits
+
+- It only speaks egui 0.37.
+- Its references are checked on x86_64 and arm64 Linux, and nowhere else yet.
+- It can't find a widget by its accessibility label. Use egui_kittest for that.
+
+## License
+
+MIT or Apache-2.0, your pick. The code is [rivetsoft/snapset](https://github.com/rivetsoft/snapset), and there's a shorter look at it on [Rivetsoft Labs](https://labs.rivetsoft.org/snapset/).

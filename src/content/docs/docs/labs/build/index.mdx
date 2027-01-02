@@ -10,7 +10,7 @@ A Rivetsoft app is a Rust program built on Rivetsoft's shared crates. The window
 Rivet Build, the `rivet-build` command, does the rest: it makes a new app, runs it, checks it against the shared crates, draws its pictures and releases it.
 
 <Aside title="Pre-release">
-Rivet Build is early. Apps are made inside Rivetsoft's repository for now, and some commands still run through the older scripts. [Releasing your app](/docs/developers/releasing/) says what is coming for apps of your own.
+Rivet Build is early. Apps are made inside Rivetsoft's repository for now, and some commands still run through the older scripts. [Releasing your app](/docs/labs/build/releasing/) says what is coming for apps of your own.
 </Aside>
 
 ## Install Rivet Build
@@ -42,7 +42,7 @@ You need Rust, git and a checkout of [rivetsoft/apps](https://github.com/rivetso
 
 </Steps>
 
-Before 0.5.0 it was called Rivet CLI, and its command was `rivet`. If you update from one of those versions, `rivet` still works for now. The [Rivet Build page](/docs/developers/rivet-command/#installing-it) has the details.
+Before 0.5.0 it was called Rivet CLI, and its command was `rivet`. If you update from one of those versions, `rivet` still works for now. The [Rivet Build page](/docs/labs/rivet-build/#installing-it) has the details.
 
 ## Make an app
 
@@ -50,7 +50,7 @@ Before 0.5.0 it was called Rivet CLI, and its command was `rivet`. If you update
 
 1. Make the app. The name is one word; `--line` is the one-line description people see.
 
-   ```sh
+   ```sh wrap
    rivet-build new stopwatch --line "Times things, with laps and a history."
    ```
 
@@ -80,11 +80,11 @@ Then fill in the app's data and page, and run `rivet-build check` and `rivet-bui
 
 ## Next
 
-- [Anatomy](/docs/developers/anatomy/): the parts of a Rivetsoft app window and the API that draws each one.
-- [Components](/docs/developers/components/): each shared part in light and dark, and when to use it.
-- [Icons](/docs/developers/icons/): every icon the crates draw, with a filter.
-- [The crates](/docs/developers/crates/): what each shared crate is for.
-- [Rivet Build](/docs/developers/rivet-command/): every command, and the `[package.metadata.rivet]` table.
-- [Building an app](/docs/contributing/building-an-app/): what `rivet-build new` makes, file by file, and how an app goes from held to released.
+- [Anatomy](/docs/labs/build/anatomy/): the parts of a Rivetsoft app window and the API that draws each one.
+- [Components](/docs/labs/build/components/): each shared part in light and dark, and when to use it.
+- [Icons](/docs/labs/build/icons/): every icon the crates draw, with a filter.
+- [The crates](/docs/labs/build/crates/): what each shared crate is for.
+- [Rivet Build](/docs/labs/rivet-build/): every command, and the `[package.metadata.rivet]` table.
+- [Building an app](/docs/labs/build/step-by-step/): what `rivet-build new` makes, file by file, and how an app goes from held to released.
 
 These commands were `utilities/rivet-dev` before. Every `rivet-dev` command is a `rivet-build` command too, with the same name and options.

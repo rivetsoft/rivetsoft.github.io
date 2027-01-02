@@ -10,7 +10,7 @@ Get Plugins, and in `rivet-tui`.
 ## What a listing needs
 
 - **An archive.** A `.tar.gz` of the plugin's folder, with `plugin.conf` at its top, at most
-  32 MB, published at an `https` address such as a release on your repository. Symbolic links inside it may only point within the folder. `rivet plugin pack` makes one, with its SHA-256 beside it.
+  32 MB, published at an `https` address such as a release on your repository. Symbolic links inside it may only point within the folder. `rivet-build plugin pack` makes one, with its SHA-256 beside it.
 - **An open-source license**, as an SPDX expression such as `MIT` or `GPL-3.0-or-later`.
 - **Its source**, at an `https` address where people can read it.
 
@@ -25,7 +25,7 @@ A plugin for both is listed in both. Each release names its version (the same as
 its `plugin.conf`), its download and its SHA-256. The pull request's check downloads your archive
 and reads it with the apps' rules. Rivetsoft reviews every listing before it's merged.
 
-[Sharing a plugin](/docs/shell/plugins/#sharing-a-plugin) in the Rivet Shell guide walks through a whole listing, field by field.
+[Sharing a plugin](/docs/labs/plugins/shell/#sharing-a-plugin) in the Rivet Shell guide walks through a whole listing, field by field.
 [CONTRIBUTING](https://github.com/rivetsoft/plugins/blob/main/CONTRIBUTING.md) in
 rivetsoft/plugins says what a review looks for.
 

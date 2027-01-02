@@ -29,4 +29,4 @@ Rivetsoft is built for fun and held together with rivets. These are the habits t
 
 **Robots, under human direction.** As the homepage says, we use robots to do our bidding. AI agents write much of the code, and a human chooses what gets built, looks at the results and decides what ships. Proudly vibe-coded with sloppy love. Rivet, the mascot, did not read the code. He's a rivet.
 
-Ready to help? [Contributing](/docs/contributing/) has the steps, and [Building a Rivetsoft app](/docs/contributing/building-an-app/) walks through a new app.
+Ready to help? [Contributing](/docs/contributing/) has the steps, and [Building a Rivetsoft app](/docs/labs/build/step-by-step/) walks through a new app.

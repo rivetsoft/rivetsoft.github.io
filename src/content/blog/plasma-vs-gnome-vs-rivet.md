@@ -76,7 +76,7 @@ There are far fewer of them than either of the others has. There's no web browse
 
 **GNOME** is designed "to stay out of your way" ([GNOME Help](https://help.gnome.org/users/gnome-help/stable/shell-introduction.html.en)), so it has fewer switches of its own. Most changes come from extensions at [extensions.gnome.org](https://extensions.gnome.org/), and each extension lists the GNOME versions it works with, so check that list after an upgrade.
 
-**Rivet** sits in between. Rivet Shell has as many panels as you like, sub panels that roll out of another panel, desktop widgets, a HUD, and plugins, which are programs in any language that talk to the shell in lines of JSON ([plugins](/docs/shell/plugins/)). Softcore is one settings file of plain `key=value` lines, with chords, window rules and a panel of every binding. Your setup exports to one file you can bring to another computer. The list of shared plugins is short next to the KDE Store or GNOME's extensions.
+**Rivet** sits in between. Rivet Shell has as many panels as you like, sub panels that roll out of another panel, desktop widgets, a HUD, and plugins, which are programs in any language that talk to the shell in lines of JSON ([plugins](/docs/labs/plugins/shell/)). Softcore is one settings file of plain `key=value` lines, with chords, window rules and a panel of every binding. Your setup exports to one file you can bring to another computer. The list of shared plugins is short next to the KDE Store or GNOME's extensions.
 
 ## Settings
 

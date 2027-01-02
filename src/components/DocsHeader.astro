@@ -1,9 +1,10 @@
 ---
 import Search from "@astrojs/starlight/components/Search.astro";
 import SiteMenu from "./SiteMenu.astro";
-import { barePath } from "../i18n/config";
+import { docsSet, docsSets } from "../docs-sets";
+import { url } from "../paths";
 
-const current = barePath(Astro.url.pathname).startsWith("docs/developers/") ? "developers" : "docs";
+const current = docsSet(Astro.url.pathname);
 ---
 
 <div class="docs-bar">
@@ -12,6 +13,45 @@ const current = barePath(Astro.url.pathname).startsWith("docs/developers/") ? "d
     <Search />
   </div>
 </div>
+{/* Which docs these are, and the way to the others. Search starts in the same set: each page is
+    indexed under its own (data-pagefind-filter). */}
+<nav class="docs-sets" aria-label="Which docs" data-set={current} data-pagefind-filter={`set:${current}`}>
+  {docsSets.map((set) => (
+    <a href={url(set.path)} aria-current={set.id === current ? "true" : undefined}>
+      <span class="docs-set-name">{set.label}</span>
+      <span class="docs-set-line">{set.line}</span>
+    </a>
+  ))}
+</nav>
+{/* Moved into the search window, in place of Pagefind's own filter panel. */}
+<div class="search-sets" role="group" aria-label="Search in" hidden>
+  {docsSets.map((set) => <button type="button" data-search-set={set.id} aria-pressed={String(set.id === current)}>{set.label}</button>)}
+</div>
+
+<script>
+  const sets = document.querySelector<HTMLElement>(".search-sets")!;
+  const box = document.querySelector<HTMLElement>("#starlight__search");
+  let chosen = document.querySelector<HTMLElement>(".docs-sets")!.dataset.set!;
+  // Pagefind looks for pages in every ticked set at once and no page is in both, so only one is
+  // ticked: the old one goes before the new one comes.
+  const apply = () => {
+    const ticks = [...(box?.querySelectorAll<HTMLInputElement>('.pagefind-ui__filter-checkbox[name="set"]') ?? [])];
+    for (const tick of ticks) if (tick.checked && tick.value !== chosen) tick.click();
+    for (const tick of ticks) if (!tick.checked && tick.value === chosen) tick.click();
+  };
+  if (box) {
+    box.before(sets);
+    sets.hidden = false;
+    new MutationObserver(apply).observe(box, { childList: true, subtree: true });
+    sets.addEventListener("click", (event) => {
+      const button = (event.target as HTMLElement).closest<HTMLButtonElement>("[data-search-set]");
+      if (!button) return;
+      chosen = button.dataset.searchSet!;
+      for (const other of sets.querySelectorAll("button")) other.setAttribute("aria-pressed", String(other === button));
+      apply();
+    });
+  }
+</script>
 
 <style>
   .docs-bar {
@@ -19,7 +59,93 @@ const current = barePath(Astro.url.pathname).startsWith("docs/developers/") ? "d
     align-items: center;
     gap: 0.75rem 1rem;
     width: 100%;
-    height: 100%;
+    height: var(--docs-bar-height);
+    padding: var(--sl-nav-pad-y) var(--sl-nav-pad-x);
+  }
+
+  .docs-sets {
+    display: flex;
+    gap: 0.5rem;
+    height: var(--docs-sets-height);
+    padding: 0 var(--sl-nav-pad-x);
+    border-bottom: 2px solid #24121b;
+    background: var(--docs-set-strip);
+  }
+
+  .docs-sets a {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0 1rem;
+    border: 2px solid transparent;
+    border-bottom: 0;
+    color: var(--fg);
+    text-decoration: none;
+  }
+
+  .docs-set-name {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .docs-set-line {
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .docs-sets a:hover .docs-set-name {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .docs-sets a[aria-current] {
+    border-color: #24121b;
+    background: var(--docs-set-color);
+    color: #24121b;
+  }
+
+  .docs-sets a:focus-visible {
+    outline: 3px solid var(--pink-text);
+    outline-offset: -5px;
+  }
+
+  .search-sets {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .search-sets[hidden] {
+    display: none;
+  }
+
+  .search-sets button {
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 2px solid var(--sl-color-gray-4);
+    background: transparent;
+    color: var(--sl-color-white);
+    font: 700 0.95rem/1.2 var(--sl-font);
+    cursor: pointer;
+  }
+
+  .search-sets button[aria-pressed="true"] {
+    border-color: #24121b;
+    background: var(--docs-set-color);
+    color: #24121b;
+  }
+
+  /* Where both lines may not fit in every language, the two sets share the width, by name alone. */
+  @media (max-width: 1023px) {
+    .docs-sets a {
+      flex: 1;
+      justify-content: center;
+      padding: 0 0.5rem;
+    }
+
+    .docs-set-line {
+      display: none;
+    }
   }
 
   .docs-bar :global(.site-menu) {
@@ -75,7 +201,7 @@ const current = barePath(Astro.url.pathname).startsWith("docs/developers/") ? "d
 
   /* From the width where the site's links sit in the bar to the width where a full search box
      fits beside them, search is its icon alone, so the links stay on one line. */
-  @media (min-width: 960px) and (max-width: 1279px) {
+  @media (min-width: 960px) and (max-width: 1359px) {
     .docs-search {
       flex: none;
     }

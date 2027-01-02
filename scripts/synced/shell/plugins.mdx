@@ -1,6 +1,6 @@
 ---
 title: Plugins and hooks
-description: Write a Rivet Shell plugin, install one someone else shared, share your own, and run commands on the shell's events.
+description: Install a Rivet Shell plugin, turn it on, and run commands of your own on the shell's events.
 ---
 
 @include apps/rivet-shell/PLUGINS.md until=where-plugins-live
@@ -8,4 +8,16 @@ description: Write a Rivet Shell plugin, install one someone else shared, share 
 The [Plugins page](/plugins/) lists the plugins there are: the official ones, and the
 ones other people have shared.
 
-@include apps/rivet-shell/PLUGINS.md since=where-plugins-live
+To write a plugin of your own, see [Writing a Rivet Shell plugin](/docs/labs/plugins/shell/) in the Labs docs.
+
+## Installing one
+
+@include apps/rivet-shell/PLUGINS.md#installing-one
+
+## Hooks
+
+@include apps/rivet-shell/PLUGINS.md#hooks
+
+### The events
+
+@include apps/rivet-shell/PLUGINS.md#what-a-plugin-is-told since=the-shells-events

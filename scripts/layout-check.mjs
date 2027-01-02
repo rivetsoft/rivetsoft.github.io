@@ -40,9 +40,7 @@ for (const language of ["de/", "fr/", "ja/", "zh-cn/"]) for (const path of ["", 
 for (const language of ["de/", "fr/", "ja/", "zh-cn/"]) {
   for (const file of readdirSync(join(dist, language, "docs"), { recursive: true })) {
     const path = file.split("\\").join("/");
-    // An old address's page only sends people on, so there is nothing to lay out.
-    if (path.endsWith("index.html") && readFileSync(join(dist, language, "docs", file), "utf8").startsWith("<!doctype html><title>Redirecting to:")) continue;
-    if (path === "index.html" || path.endsWith("/index.html")) paths.add(`${language}docs/${path.slice(0, -"index.html".length)}`);
+    if ((path === "index.html" || path.endsWith("/index.html")) && !readFileSync(join(dist, language, "docs", path), "utf8").startsWith("<!doctype html><title>Redirecting to:")) paths.add(`${language}docs/${path.slice(0, -"index.html".length)}`);
   }
 }
 
