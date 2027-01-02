@@ -1,0 +1,89 @@
+---
+title: Testing with Buckingbar
+description: The test helpers in Buckingbar, which are a temporary folder, a stand-in for a program, and golden files.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Buckingbar isn't finished, and its API will change without notice.
+</Aside>
+
+The helpers are behind the `testing` feature:
+
+```sh
+cargo add --dev --git https://github.com/rivetsoft/buckingbar buckingbar --features testing
+```
+
+## A temporary folder
+
+```rust
+use buckingbar::testing::TempDir;
+
+#[test]
+fn saves_a_note() {
+    let dir = TempDir::new();
+    buckingbar::fs::write_atomic(dir.join("today.md"), "# Today").unwrap();
+    assert_eq!(dir.read_text("today.md"), "# Today");
+}
+```
+
+The folder is under `target/`, and it's removed when the test ends, even if the test fails. `write` makes a
+file and the folders above it. `keep` leaves the folder in place so you can look at it.
+
+## A stand-in for a program
+
+`FakeProgram` puts a small script on a `PATH` of its own. The script prints what you tell it to and records
+each call, so the test doesn't need the real program.
+
+```rust
+use buckingbar::{Secret, testing::FakeProgram};
+
+#[test]
+fn the_token_stays_off_the_command_line() {
+    let curl = FakeProgram::new("curl").prints("200");
+    let token = Secret::from("hunter2");
+
+    buckingbar::program!("curl")
+        .args(["-K", "-"])
+        .stdin_secret(&token)
+        .env("PATH", curl.path_env())
+        .run()
+        .unwrap();
+
+    let call = &curl.calls()[0];
+    assert!(!call.args_contain("hunter2"));
+    assert_eq!(call.stdin_text(), "hunter2");
+}
+```
+
+`program!` still checks the name, so `curl` has to be under `exec`.
+
+| Call | What it does | Default |
+| --- | --- | --- |
+| `.prints(bytes)` | What it prints | Nothing |
+| `.prints_err(bytes)` | What it prints as errors | Nothing |
+| `.exits(code)` | Its exit status | 0 |
+| `.sleeps(time)` | How long it waits before it ends, to test a time limit | No wait |
+
+To test code that uses `net::Curl`, pass the stand-in's path to `.curl_program(curl.path())`.
+
+## Golden files
+
+`golden` compares text or bytes with a file you commit:
+
+```rust
+use buckingbar::testing::golden;
+
+#[test]
+fn the_report_reads_well() {
+    golden("tests/golden/report.txt", report());
+}
+```
+
+The path is relative to the crate's folder. If the text and the file differ, the test fails and shows the first line
+that's different. To write the file, or to accept a change, run:
+
+```sh
+UPDATE_GOLDEN=1 cargo test
+```

@@ -5,7 +5,7 @@ description: A Rust library and a CI check that make the safe way to run a progr
 
 import { Aside } from '@astrojs/starlight/components';
 
-{/* Made by npm run developers:sync from rivetsoft/buckingbar README.md, README.md#getting-started, README.md#what-it-catches, README.md#the-doors, README.md#declaring-what-you-touch, README.md#in-ci, README.md#the-lint-pack, README.md#test-helpers, README.md#the-limits-first. Change it there, or in scripts/synced/labs/buckingbar.mdx. */}
+{/* Made by npm run developers:sync from rivetsoft/buckingbar README.md, README.md#getting-started, README.md#the-limits-first. Change it there, or in scripts/synced/labs/buckingbar.mdx. */}
 
 <Aside type="caution" title="Work in progress">
 We're building Buckingbar in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but please don't depend on it yet.
@@ -13,7 +13,7 @@ We're building Buckingbar in the open. It isn't finished, its API will change wi
 
 A bucking bar is the steel block an ironworker holds behind a rivet so it sets right. Buckingbar does that job for Rust code: it sits behind the crates you write and pushes back when one reaches somewhere it didn't say it would.
 
-Buckingbar helps you keep track of what your Rust code touches. Each crate declares whether it uses the network, other programs, secrets or files, and a check in CI reports any crate that goes past what it declared. You can also have the check fail the build. The library that comes with it makes the safe way to run a program, write a file or keep a secret the quick way too. Running a program through `program!` that the crate didn't declare fails the build either way.
+Buckingbar helps you keep track of what your Rust code touches. Each crate declares whether it uses the network, other programs, secrets or files, and a check in CI compares that with the crate's dependencies and source, and reports anything it finds that goes further. You can also have the check fail the build. The library that comes with it makes the safe way to run a program, write a file or keep a secret the quick way too. Running a program through `program!` that the crate didn't declare fails the build either way.
 
 It's a seatbelt, not a sandbox. Buckingbar catches mistakes in code written in good faith. It doesn't contain code that sets out to do harm; run that in a sandbox.
 
@@ -34,172 +34,12 @@ exec = ["git"]
 write = "own"
 ```
 
-## What it catches
+## The rest of these docs
 
-**Your keyring doesn't need the internet. Now CI agrees.** [The keyring demo](https://github.com/rivetsoft/buckingbar/blob/main/examples/keyring-demo) is a small example crate. It declares that it stores secrets, writes its own files and runs one program you choose, and it doesn't declare the network. We then add a call to curl in three different ways, and each one is caught. `examples/keyring-demo/demo.sh` reproduces every step, and CI runs it.
-
-1. Through Buckingbar's own door, `program!`, the build stops:
-   ```rust
-   buckingbar::program!("curl").arg("https://api.pwnedpasswords.com/range/5BAA6").run()?;
-   ```
-   ```
-   error: keyring-demo doesn't declare `exec = ["curl"]` in Cargo.toml
-   ```
-2. Around that door, with `std::process::Command`, clippy stops it with the lint pack:
-   ```rust
-   std::process::Command::new("curl").arg("https://api.pwnedpasswords.com/range/5BAA6").output()
-   ```
-   ```
-   error: use of a disallowed method `std::process::Command::new`
-     = note: use buckingbar::program!, program!(dynamic: …) or run::person_line: no shell, a time limit and an output cap
-   ```
-3. In a helper crate that declares `net = true`, the check stops it:
-   ```
-   deny  keyring-demo says no network, but keyring-helper (a dependency) declares net.
-         fix: add `net = true` to [package.metadata.buckingbar] in examples/keyring-demo/Cargo.toml, or drop the dependency
-   ```
-
-Take the line out and the badge is back: `touches: secrets · own files · programs you choose`.
-
-## The doors
-
-Buckingbar calls its safe functions doors. There is one for each risky job, such as running a program or writing a file, and using it is the short way to do that job. `cargo run -p doors` runs each of these.
-
-**Running a program** (`buckingbar::run`): Programs are run by name, without a shell, and with a time limit and a cap on their output. If the time runs out or you cancel, the program and everything it started are killed.
-
-```rust
-let out = buckingbar::program!("git")             // checked against exec = [...] while it compiles
-    .args(["log", "--oneline", "-n", "20"])
-    .current_dir(&repo)
-    .timeout(Duration::from_secs(10))             // 60 seconds unless you say
-    .max_output(1 << 20)                          // keeps the last 1 MiB and marks what was cut
-    .cancel(&stop)                                // an Arc<AtomicBool> a Cancel button sets
-    .run()?;                                      // or .output() to keep a failed run's output
-```
-
-- A `Secret` can't be an argument, so you pass it with `.stdin_secret(&token)` or `.env_secret("TOKEN", &token)`.
-- `.env_clear().pass_env(["PATH", "HOME"])` is an allowlist. `program!(dynamic: path)` runs a program chosen at run time, starts from that allowlist, and needs `"any"` under `exec` with a reason.
-- `run::person_line(caps, line)` is the only door to `sh -c`, for a command line the person wrote themselves.
-- `.spawn()` kills the program's process group when the handle drops, unless you `.detach()` it.
-
-**Files** (`buckingbar::fs`):
-
-```rust
-buckingbar::fs::write_atomic(&path, bytes)?;      // temp file, fsync, rename, fsync the folder
-buckingbar::fs::write_private(&token_path, t)?;   // 0600, in folders made 0700
-let temp = buckingbar::fs::private_temp("thumbs")?; // 0700, unguessable, removed on drop
-let bytes = buckingbar::fs::read_capped(&path, 1 << 20)?;
-```
-
-`write_atomic` keeps an existing file's permissions, and writes through a symlink to its target instead of replacing the link.
-
-**Paths from outside** (`buckingbar::path`):
-
-```rust
-let inside = Confined::new(&extract_to)?;
-let dest = inside.join(entry_name)?;              // refuses .., absolute paths and symlinks that leave
-let file = inside.open(entry_name)?;              // openat2(RESOLVE_BENEATH) on Linux
-```
-
-**Secrets** (`buckingbar::Secret`): `Secret` helps keep passwords and tokens out of your logs. `Debug` and `Display` print `Secret(…)` instead of the value, and the bytes are zeroed on drop. The only way to read the value is `.expose()`, and the check counts those calls.
-
-**The network** (`buckingbar::net`): Requests go through curl, which gets its config on standard input so that a token never shows in `ps`. Every value is escaped, newlines included. Only HTTPS is allowed unless you say otherwise, and each request has a time and size limit.
-
-```rust
-let url = Url::parse("https://api.example.com")?.join("users")?.join(name)?;   // each part encoded
-let reply = Curl::get(buckingbar::caps!(), url)   // caps!() proves the crate declares net = true
-    .bearer(&token)
-    .max_time(30)
-    .max_filesize(16 << 20)
-    .send()?
-    .ok()?;
-```
-
-For a crate that doesn't declare `net`, `caps!()` makes a token the door won't take, and the compiler says which line to add.
-
-**And the rest:** `read::Bounded` stops a reader at a byte limit; `shell::quote`, `quote_exec` and `quote_ssh_config` write words for a line something else runs; `ffi::guard(default, || …)` keeps a panic inside an `extern "C"` callback; `env::set_before_threads` sets variables in `main` and refuses once another thread is running.
-
-**One error type.** Every door returns `buckingbar::Error`, whose `Display` is a sentence a person can read, with the operating system's words kept under `source()`:
-
-```
-Couldn't save the settings: the disk is read-only (~/.config/calc)
-```
-
-## Declaring what you touch
-
-A declaration uses only eight words, so a person can read it and know what the crate touches.
-
-| Word | Values | Means |
-|---|---|---|
-| `exec` | a list of names, plus `"any"` | Programs it runs by name. `"any"` is for programs chosen at run time, and needs a reason. |
-| `net` | `true`, `false` | It reaches the network: curl, sockets, an HTTP crate. |
-| `listen` | `false`, `"loopback"`, `"any"` | It listens for connections, on this computer only or on every address. |
-| `bus` | `false`, `"session"`, `"system"`, `"both"` | It talks on D-Bus. |
-| `secrets` | `true`, `false` | It reads or stores keys, tokens or passwords. |
-| `read` | `"own"`, `"home"`, `"anywhere"` | Which files it reads: its own folders, the home folder, or anywhere. |
-| `write` | `false`, `"own"`, `"home"`, `"anywhere"` | Which files it writes. |
-| `unsafe` | `true`, `false` | It has `unsafe` code. `false` means it says `#![forbid(unsafe_code)]`. |
-
-```toml
-[package.metadata.buckingbar]
-exec = ["any"]
-secrets = true
-write = "own"
-reasons = { exec-any = "asks for a password through the prompter named by KEYRING_PROMPTER" }
-```
-
-`cargo buckingbar check` reads that back as "keyring-demo runs programs you choose, stores secrets and writes its own files. No network."
-
-A package's real reach is its own declaration plus every dependency's: workspace crates and any crate that publishes a declaration, and a table of well-known crates (`reqwest`, `ureq`, `hyper`, `zbus`, `tokio` with `net`, and more). The declaration has to cover all of it, so "no network" can't hide a dependency that has it. The check also scans the source for what slipped past: `std::process::Command` in a crate that declares no programs, a socket without `net`, `unsafe` without `unsafe = true`, a missing `#![forbid(unsafe_code)]`, and an `extern "C" fn` that doesn't start with `ffi::guard`.
-
-`buckingbar.toml` at the workspace's root is the one config file:
-
-```toml
-version = 1
-phase = "warn"              # "deny" fails the check on any finding
-# table = "rivet.uses"      # read declarations from [package.metadata.rivet.uses] instead
-[crates]
-my-http-wrapper = ["net"]   # add to the known crates
-[ban]
-crates = ["gtk*", "qt*"]    # crates no package may depend on
-```
-
-## In CI
-
-```yaml
-- run: cargo install --git https://github.com/rivetsoft/buckingbar cargo-buckingbar
-- run: cargo buckingbar check --format markdown >> "$GITHUB_STEP_SUMMARY"
-- run: cargo buckingbar check   # fails only when buckingbar.toml says phase = "deny"
-```
-
-`--format json` is for tools, with each package's declaration, reach, exceptions and findings.
-
-## The lint pack
-
-`cargo buckingbar init` writes `clippy.toml`, and `cargo buckingbar pack` prints it with the `[workspace.lints]` block. It bans the std calls the doors replace, and each ban's message names the door:
-
-| Banned | Use |
-|---|---|
-| `std::process::Command::new` | `program!`, `program!(dynamic: …)`, `run::person_line` |
-| `std::process::Command::env_clear` | `Program::env_clear().pass_env([…])` |
-| `std::fs::write`, `File::create`, `fs::rename` | `fs::write_atomic`, `write_private`, `create_new` |
-| `std::env::set_var`, `remove_var` | `env::set_before_threads` |
-| `std::env::temp_dir` | `fs::private_temp`, or `testing::TempDir` in tests |
-| `TcpStream::connect`, `TcpListener::bind`, `UdpSocket::bind` | `net::connect`, `net::listen`, `net::Curl` |
-
-Clippy resolves these by type, so renaming an import doesn't get around them. The `[workspace.lints]` block warns on `unwrap`, `expect`, `dbg!`, `todo!`, printing to stdout and `unsafe` blocks without a `// SAFETY:` comment, and denies `unsafe` operations inside an `unsafe fn` without their own block. New lints arrive as warnings and only become errors in a release that says so.
-
-## Test helpers
-
-With the `testing` feature, in `[dev-dependencies]`:
-
-```rust
-let dir = TempDir::new();                          // under target/, removed even when the test fails
-let curl = FakeProgram::new("curl").prints("200"); // on a private PATH, recording argv and stdin
-// … run the code under test with curl.path_env() as its PATH …
-assert!(!curl.calls()[0].args_contain("Bearer")); // the token went in on stdin, not argv
-golden("tests/golden/report.txt", &report);        // UPDATE_GOLDEN=1 rewrites the file
-```
+- [What it checks](/docs/labs/buckingbar/checking/): the words a crate declares, what they're compared with, and a demo that gets caught three times.
+- [The doors](/docs/labs/buckingbar/doors/): running programs, writing files, keeping secrets and using the network.
+- [In CI](/docs/labs/buckingbar/ci/): a GitHub Actions job, `buckingbar.toml`, and the lint pack for Clippy.
+- [Test helpers](/docs/labs/buckingbar/testing/): a temporary folder, a stand-in for a program, and golden files.
 
 ## Limits
 
@@ -207,8 +47,8 @@ It works on Linux, the BSDs and macOS only, and `cargo buckingbar check` only re
 
 - **It stops nothing at run time.** It checks the code you wrote and the crates you declared, while you build. A program that's running can still do anything its user can. For that, use a sandbox (Flatpak, bubblewrap, Landlock).
 - **It can't see inside your dependencies.** It trusts each dependency's own declaration, and a table that says `reqwest` uses the network and `zbus` talks to D-Bus. A dependency can do more than the table says.
-- **FFI, `unsafe`, build scripts and proc-macros are reported, not inspected.** A crate that declares `unsafe` is trusted to mean it, and the check only counts the blocks and looks for `// SAFETY:` habits.
-- **Anyone can turn it off.** An `#[expect(clippy::disallowed_methods, reason = "…")]` gets through, and so does an honest-looking declaration. The report lists every exception, so shortcuts are visible, not impossible.
+- **`unsafe` is counted, not judged, and build scripts aren't read.** A crate that declares `unsafe` is trusted to mean it. The check counts it and flags an `extern "C" fn` without `ffi::guard`, but doesn't look for `// SAFETY:` comments (the lint pack's Clippy warning does). It doesn't scan `build.rs`, or the source of proc-macros from outside your workspace.
+- **Anyone can turn it off.** An `#[expect(clippy::disallowed_methods, reason = "…")]` gets through, and so does a declaration that isn't true. The report lists each `allow` and `expect` of the pack's lints, and of a group such as `clippy::all`, in the source of your libraries and programs and in Cargo.toml's `[lints]`. It doesn't list exceptions made in tests, examples or benches, in a crate's own `clippy.toml`, or by a flag on Clippy's command line.
 
 ## License
 
