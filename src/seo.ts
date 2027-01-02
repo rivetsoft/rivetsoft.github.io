@@ -1,4 +1,4 @@
-import type { AppEntry } from "./data/apps";
+import { discordUrl, type AppEntry } from "./data/apps";
 import type { AppRelease } from "./data/release-model";
 
 export const siteRoot = "https://rivetsoft.org/";
@@ -37,6 +37,7 @@ export const organization = {
   logo: `${siteRoot}rivet-mark.svg`,
   sameAs: [
     "https://github.com/rivetsoft",
+    discordUrl,
     "https://bsky.app/profile/rivetsoft.org",
     "https://www.youtube.com/@rivetsoft",
     "https://x.com/rivetsoft",
