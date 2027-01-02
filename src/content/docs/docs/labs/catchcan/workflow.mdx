@@ -20,14 +20,15 @@ on what your app ships.
 
 1. Set the new version in Cargo.toml.
 2. If you keep a `CHANGELOG.md`, add a section for the version, with a heading such as `## 1.0.0`. It
-   becomes the release notes, and the release fails without it.
+   becomes the release notes, followed by how to install each download. Without it, the release is held
+   back. `cargo catchcan check` tells you when it's missing.
 3. Commit, tag and push:
 
 ```sh
 git tag v1.0.0 && git push origin HEAD v1.0.0
 ```
 
-The tag has to match the version in Cargo.toml.
+The tag has to match the version in Cargo.toml, or the run ships nothing.
 
 To try the workflow without releasing anything, open Release in your repository's Actions tab and run it
 with the `tags` box empty. It builds every app and stops there.
@@ -82,8 +83,9 @@ git push origin HEAD hello-catch-v1.0.0 other-app-v2.1.0
 ```
 
 GitHub [starts no run](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#push)
-when you push more than three tags at once. For more apps, push the tags, then run Release by hand with all
-of them in its `tags` box, separated by spaces.
+when you push more than three tags at once. For more apps, push the tags three at a
+time or fewer, or push them all and run Release by hand: choose one of the tags under "Use workflow
+from", and put all of them in the `tags` box, separated by spaces.
 
 If one app fails to build, its release is held back and the others still go out. To keep an app from
 becoming the repository's latest release, set `not-latest = true`.

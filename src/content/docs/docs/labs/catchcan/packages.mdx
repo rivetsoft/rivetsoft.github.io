@@ -24,8 +24,8 @@ cargo catchcan sources
 ```
 
 The source comes from git: from this version's tag if it exists, or else from your last commit.
-Changes you haven't committed are left out, and Catchcan warns you about them. Use `--ref` to pick
-another commit.
+Changes you haven't committed are left out, and Catchcan warns you about them. To make them for
+another commit, check it out first and add `--ref HEAD`.
 
 For `hello-catch` 1.0.0, `dist` then holds:
 
@@ -38,14 +38,14 @@ For `hello-catch` 1.0.0, `dist` then holds:
 | `hello-catch-1.0.0.PKGBUILD` and `.SRCINFO` | The Arch recipe |
 
 With the crates in a file of their own, the build needs no network. It uses the
-distribution's own Rust, so that has to be new enough for your app. The recipes ask for your package's
-`rust-version`, or 1.85 if it has none.
+distribution's own Rust, so that has to be new enough for your app. The RPM and Debian
+recipes ask for your package's `rust-version`, or 1.85 if it has none.
 
 Some Debian and Ubuntu releases keep a newer Rust under another name. Say so with `deb.rust`:
 
 ```toml
 [package.metadata.catchcan.deb]
-rust = "cargo-1.97 | cargo (>= 1.95), rustc-1.97 | rustc (>= 1.95)"
+rust = "cargo-1.97 | cargo-web (>= 1.95) | cargo (>= 1.95), rustc-1.97 | rustc-web (>= 1.95) | rustc (>= 1.95)"
 ```
 
 ## Name what your app needs
@@ -74,10 +74,11 @@ deps-extra = { fedora = ["gnupg2"], suse = ["gpg2"], debian = ["gnupg"], arch = 
 | `suggests`, `suggests-extra` | Good to have, never installed on their own |
 | `conflicts` | Packages it can't be installed beside |
 | `provides` | Other names it answers to |
-| `replaces` | Packages it takes the place of at an update |
+| `replaces` | Packages it replaces when people update |
 
 `deps`, `recommends` and `suggests` take words. The others take package names for each of `fedora`,
-`suse`, `debian` and `arch`. Arch has no recommended packages, so both lists become `optdepends` there.
+`suse`, `debian` and `arch`. Arch has no recommended packages, so `recommends` and
+`suggests` both become `optdepends` there.
 
 ## Add files
 
@@ -142,7 +143,8 @@ run = "echo 'Hello Catch is installed.'"
 
 ## Send it to COPR or OBS
 
-Sending to COPR and OBS is new and hasn't shipped a real release yet, so watch the first one.
+Sending to COPR and OBS is new and hasn't been used for a real release yet, so check the first one you
+send.
 
 ### COPR
 
@@ -153,7 +155,7 @@ choose its Fedora versions there, then name it:
 copr = { project = "you/project" }
 ```
 
-The workflow sends the source there once the release is public. It needs
+Keep `rpm` in `targets`. The workflow sends the source there once the release is public. It needs
 [a secret](/docs/labs/catchcan/workflow/#secrets).
 
 ### The openSUSE Build Service
@@ -172,8 +174,9 @@ package in your project if it isn't there yet.
 ## Publish it on Arch
 
 Catchcan doesn't send anything to the AUR. Take the two Arch files from the release, name them
-`PKGBUILD` and `.SRCINFO`, and push them to your AUR repository. If your app has install scripts, the
-release has an `.install` file too. Name it `hello-catch.install` and push it with them.
+`PKGBUILD` and `.SRCINFO`, and push them to your AUR repository. If a package has
+install scripts, the release has an `.install` file for it too, such as
+`hello-catch-1.0.0.hello-catch.install`. Name it `hello-catch.install` and push it with them.
 
 The PKGBUILD downloads the source from your release, so publish the release first.
 
@@ -184,4 +187,5 @@ To package the finished Linux archive and not compile anything, set:
 mode = "binary"
 ```
 
-That package is called `hello-catch-bin`.
+That package is called `hello-catch-bin`. It holds the main package only, and doesn't work with an
+`install-script` of your own.

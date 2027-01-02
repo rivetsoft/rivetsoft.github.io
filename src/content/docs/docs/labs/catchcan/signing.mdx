@@ -29,12 +29,13 @@ It prints two lines and saves nothing:
 
 `keygen` runs on Linux, FreeBSD and macOS.
 
-From then on, the workflow puts a `.sig` beside every `.sha256` and the list. Without a key it still makes the
+From then on, the workflow puts a `.sig` beside every `.sha256` and beside the full list. Without a key it still makes the
 release, unsigned.
 
 ## Check a download
 
-You need the download, its `.sha256` and its `.sig`. Check the signature first, then the file:
+You need the download, its `.sha256`, the `.sig` for that file, and the public key from the project's
+README or website. Check the signature first, then the file:
 
 ```sh
 cargo catchcan verify hello.tar.gz.sha256 hello.tar.gz.sha256.sig PUBLIC_KEY
@@ -63,7 +64,7 @@ cargo catchcan sign
 It writes the `.sig` files into `dist`. Add `--upload` to put them on this version's GitHub release too, which needs
 the `gh` command. Catchcan only signs files that hold nothing but sums and file names.
 
-## If the key gets out
+## If your secret key leaks
 
 Make a new one, replace the secret, and publish the new public key. Catchcan has no way to cancel an old
 key, so tell people to stop trusting it.

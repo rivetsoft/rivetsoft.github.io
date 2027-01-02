@@ -42,7 +42,7 @@ folder, or install it:
 ```sh
 sh install.sh                              # for one person, in ~/.local
 sudo PREFIX=/usr/local sh install.sh       # for everyone
-sh install.sh --uninstall                  # take it away again
+sh install.sh --uninstall                  # uninstall it
 ```
 
 - For one person, it follows `XDG_BIN_HOME` and `XDG_DATA_HOME` when they're set.
@@ -87,12 +87,13 @@ packages = ["libxkbcommon0"]
 
 `libs` are file names, copied from the computer that builds the AppImage. `packages` are Ubuntu
 packages the workflow installs first, so the library is there to copy. Only the files you name are
-copied, so name any library they need in turn.
+copied. If one of them needs another library, name that one too.
 
 ## Older Linux systems
 
 A program built on a new Linux system may not start on an older one, because it asks for a newer
-glibc, the system's C library. The workflow builds on Ubuntu 22.04, so its downloads need glibc 2.35 or later. A build on
+glibc, the system's C library. The workflow builds on Ubuntu 22.04, so its downloads run on
+systems with glibc 2.35 or later. A build on
 your own computer may need a newer one.
 
 To reach further back, name the oldest glibc you want to support:
@@ -128,12 +129,13 @@ Every app gets an archive for Apple silicon and one for Intel. With `kind = "gui
 
 For the app's icon, set `icon-png` to a square PNG of 16, 32, 64, 128, 256, 512 or 1024 pixels.
 
-The app isn't signed with an Apple developer certificate or notarized, so macOS asks before it opens
-the first time.
+The app isn't signed with an Apple developer certificate or notarized, so macOS blocks it the first
+time. People can allow it in System Settings, under Privacy & Security.
 
 ## Windows
 
-The zip holds your programs and documents in one folder. There's no installer, and the launcher entry
-and icons stay out. Links, and files made by a command, are left out too.
+The zip holds your programs and documents in one folder. Your other `files` sit beside the
+programs, without their folders. There's no installer. The zip leaves out the launcher entry, the icons,
+links, and any files made by a command.
 
 The programs aren't signed, so SmartScreen may ask before the first run.
