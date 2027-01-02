@@ -48,7 +48,7 @@ It works on Linux, the BSDs and macOS only, and `cargo buckingbar check` only re
 - **It stops nothing at run time.** It checks the code you wrote and the crates you declared, while you build. A program that's running can still do anything its user can. For that, use a sandbox (Flatpak, bubblewrap, Landlock).
 - **It can't see inside your dependencies.** It trusts each dependency's own declaration, and a table that says `reqwest` uses the network and `zbus` talks to D-Bus. A dependency can do more than the table says.
 - **`unsafe` is counted, not judged, and build scripts aren't read.** A crate that declares `unsafe` is trusted to mean it. The check counts it and flags an `extern "C" fn` without `ffi::guard`, but doesn't look for `// SAFETY:` comments (the lint pack's Clippy warning does). It doesn't scan `build.rs`, or the source of proc-macros from outside your workspace.
-- **Anyone can turn it off.** An `#[expect(clippy::disallowed_methods, reason = "…")]` gets through, and so does an honest-looking declaration. The report lists an `expect` or `allow` of the pack's lints when it's written on one line. One split over lines, `#[allow(clippy::all)]` or a level set in Cargo.toml isn't listed.
+- **Anyone can turn it off.** An `#[expect(clippy::disallowed_methods, reason = "…")]` gets through, and so does a declaration that isn't true. The report lists each `allow` and `expect` of the pack's lints, and of a group such as `clippy::all`, in the source of your libraries and programs and in Cargo.toml's `[lints]`. It doesn't list exceptions made in tests, examples or benches, in a crate's own `clippy.toml`, or by a flag on Clippy's command line.
 
 ## License
 

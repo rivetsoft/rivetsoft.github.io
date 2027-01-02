@@ -127,5 +127,6 @@ When you do need the plain call, say why:
 let socket = std::net::UdpSocket::bind("127.0.0.1:0")?;
 ```
 
-`cargo buckingbar check` lists an exception when the attribute is on one line. rustfmt splits a long one, so keep the
-reason short.
+`cargo buckingbar check` lists each `allow` and `expect` of the pack's lints, and of a group such as `clippy::all`, in
+the source of your libraries and programs and in Cargo.toml's `[lints]`. It doesn't list exceptions made in tests,
+examples or benches, in a crate's own `clippy.toml`, or by a flag on Clippy's command line.
