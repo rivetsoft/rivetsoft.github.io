@@ -9,23 +9,17 @@ import { Aside } from '@astrojs/starlight/components';
 We're building Snapset in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but please don't depend on it yet.
 </Aside>
 
-@include? snapset:README.md since=snapset-tests-how until=rust
+@include? snapset:README.md since=snapset-tests-how until=getting-started
 
-## Install it
+## Getting started
 
-```sh
-cargo add --dev --git https://github.com/rivetsoft/snapset snapset
-```
-
-## A first test
-
-@include? snapset:README.md since=rust until=whats-in-it
+@include? snapset:README.md#getting-started
 
 ## What's in it
 
 @include? snapset:README.md#whats-in-it
 
-## The example app
+## The example
 
 @include? snapset:README.md#the-example
 

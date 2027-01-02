@@ -5,7 +5,7 @@ description: Give an egui app the Linux desktop's colors and fonts, a tray icon,
 
 import { Aside } from '@astrojs/starlight/components';
 
-{/* Made by npm run developers:sync from rivetsoft/countersink README.md, README.md#where-it-stands. Change it there, or in scripts/synced/labs/countersink.mdx. */}
+{/* Made by npm run developers:sync from rivetsoft/countersink README.md, README.md#getting-started, README.md#the-example-app, README.md#where-it-stands. Change it there, or in scripts/synced/labs/countersink.mdx. */}
 
 <Aside type="caution" title="Work in progress">
 We're building Countersink in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but please don't depend on it yet.
@@ -14,43 +14,6 @@ We're building Countersink in the open. It isn't finished, its API will change w
 A countersink is the bit that cuts a cone-shaped recess, so a rivet's head sits level with
 everything around it. Countersink does that for an [egui](https://github.com/emilk/egui) app on
 Linux, so the app stops sticking out of the desktop it runs on.
-
-## Install it
-
-Name the pieces you want as features. The desktop's look and reopening after a login are on by default; `full` turns on everything.
-
-```sh
-cargo add --git https://github.com/rivetsoft/countersink countersink --features menu,tray
-```
-
-## A first example
-
-When the desktop has something to tell your app, Countersink asks for a repaint and your app reads
-it in the next frame. Each piece takes a waker to do this (with egui, `countersink::waker(ctx)`):
-
-```rust
-// Once:
-let mut follow = countersink::theme::Follow::start(ctx);
-let tray = Tray::start(Spec::new("org.example.App", "App").icon_name("app"), countersink::waker(ctx))?;
-let app_menu = AppMenu::start(countersink::waker(ctx));
-
-// Every frame:
-follow.frame(ctx);
-app_menu.frame(|m| self.menus(m));
-tray.menu(|m| {
-    if m.item("Quit", "", true) {
-        self.quit();
-    }
-});
-```
-
-Jukebox (`examples/jukebox`) is a small playlist window that shows what Countersink does. When you
-switch the desktop to light, Jukebox changes with it. It answers to the media keys, its menus are
-on the panel and its icon is in the tray. It plays no sound: a clock stands in for the music.
-
-```sh
-cargo run -p jukebox -- --sample
-```
 
 ## What it does
 
@@ -68,6 +31,116 @@ connection, and none of them needs GTK, Qt or an async runtime.
 | `session` | The app keeps what it had open and comes back with it after a login. |
 | `icons`, `icons-render` | Icons from the desktop's icon theme, as egui textures. |
 
+`appearance`, `theme` and `session` are on by default. Turn on the others by name.
+
+## Getting started
+
+Start a new crate, or skip the first line if you already have one. Your app needs the eframe
+version that matches Countersink's egui, which is 0.37. Newer versions won't work yet:
+
+```sh
+cargo new hello && cd hello
+cargo add eframe@0.37
+cargo add --git https://github.com/rivetsoft/countersink countersink --features menu,tray,window
+```
+
+Put this in `src/main.rs`:
+
+```rust
+use countersink::menu::{AppMenu, Menus};
+use countersink::theme::Follow;
+use countersink::tray::{Spec, Tray};
+use countersink::window::WindowRef;
+use eframe::egui;
+
+#[derive(Default)]
+struct Counter {
+    count: u32,
+    quit: bool,
+}
+
+impl Counter {
+    // Written once, for the window, the panel and the tray icon.
+    fn rows(&mut self, m: &mut Menus) {
+        if m.item("Add One", "", true) {
+            self.count += 1;
+        }
+        if m.item("Quit", "", true) {
+            self.quit = true;
+        }
+    }
+}
+
+struct Hello {
+    counter: Counter,
+    follow: Follow,
+    app_menu: AppMenu,
+    tray: Option<Tray>,
+}
+
+impl Hello {
+    fn new(ctx: &egui::Context) -> Hello {
+        let icon = Spec::new("org.example.Hello", "Hello").icon_name("face-smile");
+        Hello {
+            counter: Counter::default(),
+            follow: Follow::start(ctx),
+            app_menu: AppMenu::start(countersink::waker(ctx)),
+            tray: Tray::start(icon, countersink::waker(ctx)).ok(),
+        }
+    }
+}
+
+impl eframe::App for Hello {
+    fn logic(&mut self, ctx: &egui::Context, frame: &mut eframe::Frame) {
+        self.follow.frame(ctx);
+        self.app_menu.attach(WindowRef::of(frame));
+        self.app_menu.frame(|m| m.menu("Hello", |m| self.counter.rows(m)));
+        if let Some(tray) = &self.tray {
+            tray.menu(|m| self.counter.rows(m));
+        }
+        if self.counter.quit {
+            ctx.send_viewport_cmd(egui::ViewportCommand::Close);
+        }
+    }
+
+    fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
+        if !self.app_menu.shown() {
+            egui::Panel::top("menus").show(ui, |ui| {
+                egui::MenuBar::new().ui(ui, |ui| Menus::draw(ui).menu("Hello", |m| self.counter.rows(m)));
+            });
+        }
+        egui::CentralPanel::default().show(ui, |ui| ui.heading(format!("Count: {}", self.counter.count)));
+    }
+}
+
+fn main() -> eframe::Result {
+    eframe::run_native("Hello", eframe::NativeOptions::default(), Box::new(|cc| Ok(Box::new(Hello::new(&cc.egui_ctx)))))
+}
+```
+
+Then run it:
+
+```sh
+cargo run
+```
+
+The window takes the desktop's colors and fonts, and changes when they do. The icon in the tray has
+the same menu as the window. On a panel that shows apps' menus, the menu moves there and the window
+drops its bar.
+
+When the desktop has something to tell your app, Countersink asks for a repaint and your app reads
+it in the next frame. That is what `countersink::waker(ctx)` is for.
+
+## The example app
+
+Jukebox (`examples/jukebox`) is a small playlist window that shows what Countersink does. When you
+switch the desktop to light, Jukebox changes with it. It answers to the media keys, its menus are
+on the panel and its icon is in the tray. It plays no sound: a clock stands in for the music.
+
+```sh
+cargo run -p jukebox -- --sample
+```
+
 ## Limits
 
 It speaks egui 0.37 and zbus 5.
@@ -82,8 +155,8 @@ It speaks egui 0.37 and zbus 5.
   quits instead.
 - Reopening after a login is a best effort on desktops that don't restore sessions themselves:
   the app learns the session is ending from systemd and logind, and a desktop that says
-  nothing before it closes the windows leaves nothing to reopen. So far this has been tested by
-  killing the app and starting it again, not with a real logout.
+  nothing before it closes the windows leaves nothing to reopen. It's been tested with a
+  real logout and login, and a restart, on Rivet Mixtape in a virtual machine.
 - If all you need is a file dialog, [rfd](https://crates.io/crates/rfd) is the crate for that.
 
 ## License
