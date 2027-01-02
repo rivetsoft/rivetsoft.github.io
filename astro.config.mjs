@@ -3,12 +3,13 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
 import rehypeBlogTables from "./src/rehype-blog-tables.mjs";
+import docsMarkdown from "./src/docs-markdown.mjs";
 import markdownImageText from "./src/markdown-image-text.mjs";
 import reducedMotionSetting from "./src/a11y/motion-postcss.mjs";
 import { labsGroup } from "./src/docs-sets.ts";
 import { locales } from "./src/i18n/config.ts";
 
-import { allApps } from "./src/data/apps.ts";
+import { allApps, words } from "./src/data/apps.ts";
 
 // The docs sidebar's Apps section: every app with a docs page, by name, held ones too. The desktop's
 // parts have the Rivetsoft desktop section, and Rivet Manager and its terminal version are with the pieces elsewhere.
@@ -267,5 +268,6 @@ export default defineConfig({
       },
     }),
     i18nRouting,
+    docsMarkdown({ summary: words.home.line }),
   ],
 });
