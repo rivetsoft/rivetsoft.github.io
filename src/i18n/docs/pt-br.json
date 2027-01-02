@@ -983,6 +983,14 @@
     "message": "Cole o que foi copiado nas configurações de MCP do seu app de IA.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "the_copied_lines_hold_the_82ce9e": {
+    "message": "As linhas copiadas têm o comando que funciona para a sua cópia do app, inclusive uma AppImage. As linhas são JSON, que muitos apps de IA aceitam. O Codex usa outro formato, então adicione o app lá à mão.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_add_rivet_notes_by_ef2923": {
+    "message": "Para adicionar o Rivet Notes à mão no Claude Code:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "terminal_window_a07f4b": {
     "message": "Janela do terminal",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -993,6 +1001,10 @@
   },
   "copied_b7c3ca": {
     "message": "Copiado!",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_in_codex_e2e6aa": {
+    "message": "faz o mesmo no Codex. Os dois precisam do comando do app no seu <0/>. Para uma AppImage, dê o caminho completo do arquivo no lugar de <1/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "offers_one_app_s_tools_f657fc": {
@@ -1513,6 +1525,10 @@
   },
   "changes_an_event_78fa6b": {
     "message": "Muda um evento",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_77e88c": {
+    "message": "Com Ask first ligado, que é o padrão, seu app de IA pergunta a você antes de uma mudança. A página AI Tools em Preferências tem uma chave para cada ferramenta e para Ask first, e copia as linhas de que as configurações do seu app de IA precisam.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "also_offers_the_tools_of_db5429": {
@@ -3171,6 +3187,10 @@
     "message": "Grava um arquivo inteiro",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_d2436d": {
+    "message": "Com Ask first ligado, que é o padrão, seu app de IA pergunta a você antes de uma mudança. Escrever um arquivo inteiro sempre pergunta, porque pode substituir um que você já tem. A página AI Tools em Preferências tem uma chave para cada ferramenta e para Ask first, e copia as linhas de que as configurações do seu app de IA precisam.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "to_build_it_from_source_aed62c": {
     "message": "Para compilar pelo código-fonte, rode isto na raiz de um clone do <0>repositório de apps da Rivetsoft</0>. Ele compila uma versão release, coloca o programa em <1/> e o adiciona ao lançador de apps:",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4053,6 +4073,10 @@
   },
   "lists_the_apps_for_a_df9499": {
     "message": "Lista os apps para um arquivo, ou o abre em um deles",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_17a393": {
+    "message": "Com Ask first ligado, que é o padrão, seu app de IA pergunta a você antes de uma mudança. Mover algo para a lixeira sempre pergunta. A página AI Tools em Preferências tem uma chave para cada ferramenta e para Ask first, e copia as linhas de que as configurações do seu app de IA precisam.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "filters_1542d1": {
@@ -9939,6 +9963,10 @@
     "message": "Marca ou desmarca uma tarefa",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_e72614": {
+    "message": "Com Ask first ligado, que é o padrão, seu app de IA pergunta a você antes de uma mudança. Escrever uma nota sempre pergunta, porque pode substituir uma que você já tem. A página AI Tools em Preferências tem uma chave para cada ferramenta e para Ask first, e copia as linhas de que as configurações do seu app de IA precisam.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "new_note_shift_ctrl_n_fbab49": {
     "message": "Nova nota. Shift+Ctrl+N cria uma pasta.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -14437,6 +14465,10 @@
   },
   "speaks_the_model_context_protocol_add7a5": {
     "message": "fala o Model Context Protocol pela entrada e saída padrão. Adicione a um assistente (Claude, Codex ou qualquer cliente MCP) como servidor local cujo comando é <0/>. Por exemplo, no Claude Code:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_tools_are_and_e813bc": {
+    "message": "As ferramentas próprias dele são <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/> e <10/>. As que mudam algo não fazem nada até serem chamadas com <11/> como verdadeiro; sem isso, dizem o que fariam. Quando uma ferramenta é chamada com <12/> como verdadeiro, seu app de IA também pergunta a você enquanto Ask first está ligado. Antes de remover algo, ele pergunta mesmo com Ask first desligado. Se o seu app de IA não consegue perguntar, <13/> basta, até para remover algo. A página AI Tools nos Settings do Rivet Manager tem as chaves dessas ferramentas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_also_offers_the_ai_3a7802": {

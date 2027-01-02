@@ -983,6 +983,14 @@
     "message": "Colle ce qui a été copié dans les réglages MCP de ton appli IA.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "the_copied_lines_hold_the_82ce9e": {
+    "message": "Les lignes copiées contiennent la commande qui marche pour ta copie de l’appli, AppImage comprise. Les lignes sont en JSON, que beaucoup d’applis IA acceptent. Codex utilise un autre format, donc ajoutes-y l’appli à la main.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_add_rivet_notes_by_ef2923": {
+    "message": "Pour ajouter Rivet Notes à la main dans Claude Code :",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "terminal_window_a07f4b": {
     "message": "Fenêtre de terminal",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -993,6 +1001,10 @@
   },
   "copied_b7c3ca": {
     "message": "Copié !",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_in_codex_e2e6aa": {
+    "message": "fait la même chose dans Codex. Dans les deux cas, la commande de l’appli doit être dans ton <0/>. Pour une AppImage, donne le chemin complet du fichier à la place de <1/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "offers_one_app_s_tools_f657fc": {
@@ -1513,6 +1525,10 @@
   },
   "changes_an_event_78fa6b": {
     "message": "Modifie un événement",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_77e88c": {
+    "message": "Avec Ask first activé, ce qui est le réglage par défaut, ton appli IA te demande avant une modification. La page AI Tools de Préférences a un interrupteur pour chaque outil et pour Ask first, et copie les lignes dont les réglages de ton appli IA ont besoin.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "also_offers_the_tools_of_db5429": {
@@ -3171,6 +3187,10 @@
     "message": "Écrit un fichier entier",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_d2436d": {
+    "message": "Avec Ask first activé, ce qui est le réglage par défaut, ton appli IA te demande avant une modification. Écrire un fichier entier demande toujours, parce que cela peut en remplacer un que tu as. La page AI Tools de Préférences a un interrupteur pour chaque outil et pour Ask first, et copie les lignes dont les réglages de ton appli IA ont besoin.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "to_build_it_from_source_aed62c": {
     "message": "Pour le compiler depuis les sources, lance ceci à la racine d’un clone du <0>dépôt des applis Rivetsoft</0>. Cela compile une version release, place le programme dans <1/> et l’ajoute au lanceur d’applis :",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4053,6 +4073,10 @@
   },
   "lists_the_apps_for_a_df9499": {
     "message": "Liste les applis pour un fichier, ou l’ouvre dans l’une d’elles",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_17a393": {
+    "message": "Avec Ask first activé, ce qui est le réglage par défaut, ton appli IA te demande avant une modification. Mettre quelque chose à la corbeille demande toujours. La page AI Tools de Préférences a un interrupteur pour chaque outil et pour Ask first, et copie les lignes dont les réglages de ton appli IA ont besoin.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "filters_1542d1": {
@@ -9939,6 +9963,10 @@
     "message": "Coche ou décoche une tâche",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_e72614": {
+    "message": "Avec Ask first activé, ce qui est le réglage par défaut, ton appli IA te demande avant une modification. Écrire une note demande toujours, parce que cela peut en remplacer une que tu as. La page AI Tools de Préférences a un interrupteur pour chaque outil et pour Ask first, et copie les lignes dont les réglages de ton appli IA ont besoin.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "new_note_shift_ctrl_n_fbab49": {
     "message": "Nouvelle note. Maj+Ctrl+N crée un dossier.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -14437,6 +14465,10 @@
   },
   "speaks_the_model_context_protocol_add7a5": {
     "message": "parle le Model Context Protocol via l’entrée et la sortie standard. Ajoute-le à un assistant (Claude, Codex ou tout client MCP) comme serveur local dont la commande est <0/>. Par exemple, dans Claude Code :",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_tools_are_and_e813bc": {
+    "message": "Ses propres outils sont <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/> et <10/>. Ceux qui modifient quelque chose ne font rien tant qu’ils ne sont pas appelés avec <11/> à vrai ; sans cela, ils disent ce qu’ils feraient. Quand un outil est appelé avec <12/> à vrai, ton appli IA te demande aussi tant qu’Ask first est activé. Avant de retirer quelque chose, elle demande même quand Ask first est désactivé. Si ton appli IA ne peut pas demander, <13/> suffit, même pour retirer quelque chose. La page AI Tools des Settings de Rivet Manager a les interrupteurs de ces outils.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_also_offers_the_ai_3a7802": {

@@ -983,6 +983,14 @@
     "message": "Füg das Kopierte in die MCP-Einstellungen deiner KI-App ein.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "the_copied_lines_hold_the_82ce9e": {
+    "message": "Die kopierten Zeilen enthalten den Befehl, der für deine Kopie der App funktioniert, auch bei einem AppImage. Die Zeilen sind JSON, das viele KI-Apps annehmen. Codex nutzt ein anderes Format, füg die App dort also von Hand hinzu.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_add_rivet_notes_by_ef2923": {
+    "message": "So fügst du Rivet Notes in Claude Code von Hand hinzu:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "terminal_window_a07f4b": {
     "message": "Terminalfenster",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -993,6 +1001,10 @@
   },
   "copied_b7c3ca": {
     "message": "Kopiert!",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_in_codex_e2e6aa": {
+    "message": "tut dasselbe in Codex. Für beides muss der Befehl der App in deinem <0/> liegen. Bei einem AppImage gib statt <1/> den vollen Pfad der Datei an.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "offers_one_app_s_tools_f657fc": {
@@ -1513,6 +1525,10 @@
   },
   "changes_an_event_78fa6b": {
     "message": "Ändert einen Termin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_77e88c": {
+    "message": "Ist Ask first an, und das ist die Voreinstellung, fragt dich deine KI-App vor einer Änderung. Die Seite AI Tools in den Einstellungen hat einen Schalter für jedes Werkzeug und für Ask first und kopiert die Zeilen, die die Einstellungen deiner KI-App brauchen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "also_offers_the_tools_of_db5429": {
@@ -3171,6 +3187,10 @@
     "message": "Schreibt eine ganze Datei",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_d2436d": {
+    "message": "Ist Ask first an, und das ist die Voreinstellung, fragt dich deine KI-App vor einer Änderung. Eine ganze Datei zu schreiben fragt immer, weil es eine ersetzen kann, die du schon hast. Die Seite AI Tools in den Einstellungen hat einen Schalter für jedes Werkzeug und für Ask first und kopiert die Zeilen, die die Einstellungen deiner KI-App brauchen.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "to_build_it_from_source_aed62c": {
     "message": "Um es aus dem Quellcode zu bauen, führe dies im Wurzelverzeichnis eines Checkouts von <0>Rivetsofts Apps-Repository</0> aus. Es baut ein Release, legt das Programm in <1/> ab und fügt es dem App-Starter hinzu:",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4053,6 +4073,10 @@
   },
   "lists_the_apps_for_a_df9499": {
     "message": "Listet die Apps für eine Datei oder öffnet sie in einer",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_17a393": {
+    "message": "Ist Ask first an, und das ist die Voreinstellung, fragt dich deine KI-App vor einer Änderung. Etwas in den Papierkorb zu verschieben fragt immer. Die Seite AI Tools in den Einstellungen hat einen Schalter für jedes Werkzeug und für Ask first und kopiert die Zeilen, die die Einstellungen deiner KI-App brauchen.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "filters_1542d1": {
@@ -9939,6 +9963,10 @@
     "message": "Hakt eine Aufgabe ab oder wieder auf",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_e72614": {
+    "message": "Ist Ask first an, und das ist die Voreinstellung, fragt dich deine KI-App vor einer Änderung. Eine Notiz zu schreiben fragt immer, weil es eine ersetzen kann, die du schon hast. Die Seite AI Tools in den Einstellungen hat einen Schalter für jedes Werkzeug und für Ask first und kopiert die Zeilen, die die Einstellungen deiner KI-App brauchen.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "new_note_shift_ctrl_n_fbab49": {
     "message": "Neue Notiz. Umschalt+Strg+N legt einen Ordner an.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -14437,6 +14465,10 @@
   },
   "speaks_the_model_context_protocol_add7a5": {
     "message": "spricht das Model Context Protocol über Standardein- und -ausgabe. Füg es einem Assistenten (Claude, Codex oder einem anderen MCP-Client) als lokalen Server mit dem Befehl <0/> hinzu. Zum Beispiel in Claude Code:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_tools_are_and_e813bc": {
+    "message": "Seine eigenen Werkzeuge sind <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/> und <10/>. Die, die etwas ändern, tun nichts, bis sie mit <11/> auf true aufgerufen werden; ohne das sagen sie, was sie tun würden. Wird ein Werkzeug mit <12/> auf true aufgerufen, fragt dich auch deine KI-App, solange Ask first an ist. Bevor etwas entfernt wird, fragt sie auch dann, wenn Ask first aus ist. Kann deine KI-App nicht fragen, reicht <13/>, sogar um etwas zu entfernen. Die Seite AI Tools in den Settings von Rivet Manager hat die Schalter für diese Werkzeuge.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_also_offers_the_ai_3a7802": {

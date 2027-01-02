@@ -983,6 +983,14 @@
     "message": "把复制的内容粘贴到你的 AI 应用的 MCP 设置里。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "the_copied_lines_hold_the_82ce9e": {
+    "message": "复制的内容里是适用于你这份应用的命令，AppImage 也一样。内容是 JSON，很多 AI 应用都接受。Codex 用的是另一种格式，所以请在那里手动添加应用。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_add_rivet_notes_by_ef2923": {
+    "message": "要在 Claude Code 里手动添加 Rivet Notes：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "terminal_window_a07f4b": {
     "message": "终端窗口",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -993,6 +1001,10 @@
   },
   "copied_b7c3ca": {
     "message": "已复制！",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_in_codex_e2e6aa": {
+    "message": "在 Codex 里做同样的事。两者都需要应用的命令在你的 <0/> 里。如果是 AppImage，请用文件的完整路径代替 <1/>。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "offers_one_app_s_tools_f657fc": {
@@ -1513,6 +1525,10 @@
   },
   "changes_an_event_78fa6b": {
     "message": "修改事件",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_77e88c": {
+    "message": "Ask first 打开时（默认如此），你的 AI 应用在修改之前会先问你。偏好设置里的 AI Tools 页面有每个工具和 Ask first 的开关，还能复制你的 AI 应用设置所需的内容。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "also_offers_the_tools_of_db5429": {
@@ -3171,6 +3187,10 @@
     "message": "完整写入一个文件",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_d2436d": {
+    "message": "Ask first 打开时（默认如此），你的 AI 应用在修改之前会先问你。写入整个文件总是会先问，因为它可能替换你已有的文件。偏好设置里的 AI Tools 页面有每个工具和 Ask first 的开关，还能复制你的 AI 应用设置所需的内容。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "to_build_it_from_source_aed62c": {
     "message": "如果想从源码构建，在 <0>Rivetsoft 应用仓库</0>的检出目录顶层运行下面的命令。它会构建 release 版本，把程序放进 <1/>，并加到应用启动器里：",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4053,6 +4073,10 @@
   },
   "lists_the_apps_for_a_df9499": {
     "message": "列出能打开某个文件的应用，或用其中一个打开它",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_17a393": {
+    "message": "Ask first 打开时（默认如此），你的 AI 应用在修改之前会先问你。把东西移到回收站总是会先问。偏好设置里的 AI Tools 页面有每个工具和 Ask first 的开关，还能复制你的 AI 应用设置所需的内容。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "filters_1542d1": {
@@ -9939,6 +9963,10 @@
     "message": "勾选或取消勾选一项待办",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_e72614": {
+    "message": "Ask first 打开时（默认如此），你的 AI 应用在修改之前会先问你。写笔记总是会先问，因为它可能替换你已有的笔记。偏好设置里的 AI Tools 页面有每个工具和 Ask first 的开关，还能复制你的 AI 应用设置所需的内容。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "new_note_shift_ctrl_n_fbab49": {
     "message": "新建笔记。Shift+Ctrl+N 新建文件夹。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -14437,6 +14465,10 @@
   },
   "speaks_the_model_context_protocol_add7a5": {
     "message": "通过标准输入和输出使用 Model Context Protocol。把它作为本地服务器加到助手（Claude、Codex 或任何 MCP 客户端）里，命令是 <0/>。比如在 Claude Code 中：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_tools_are_and_e813bc": {
+    "message": "它自己的工具有 <0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/> 和 <10/>。会修改东西的工具，在调用时没有把 <11/> 设为 true 之前什么都不做；不设的话，它们只会说明打算做什么。当工具以 <12/> 为 true 被调用时，只要 Ask first 打开，你的 AI 应用也会先问你。移除东西之前，即使 Ask first 关闭，它也会问。如果你的 AI 应用无法提问，有 <13/> 就够了，移除东西也是如此。这些工具的开关在 Rivet Manager 的 Settings 里的 AI Tools 页面。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_also_offers_the_ai_3a7802": {

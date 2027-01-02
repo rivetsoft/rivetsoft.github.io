@@ -983,12 +983,12 @@
     "message": "Paste what it copied into your AI app’s MCP settings.",
     "description": "Shown on /docs/ai-tools/."
   },
-  "the_copied_lines_hold_the_36d632": {
-    "message": "The copied lines hold the command that works for your copy of the app, an AppImage included. They’re JSON, which many AI apps take. Codex keeps its settings in another form, so add the app by hand there.",
+  "the_copied_lines_hold_the_82ce9e": {
+    "message": "The copied lines hold the command that works for your copy of the app, an AppImage included. The lines are JSON, which many AI apps accept. Codex uses a different format, so add the app there by hand.",
     "description": "Shown on /docs/ai-tools/."
   },
-  "to_add_one_by_hand_4dc614": {
-    "message": "To add one by hand in Claude Code, here Rivet Notes:",
+  "to_add_rivet_notes_by_ef2923": {
+    "message": "To add Rivet Notes by hand in Claude Code:",
     "description": "Shown on /docs/ai-tools/."
   },
   "terminal_window_a07f4b": {
@@ -14467,8 +14467,8 @@
     "message": "speaks the Model Context Protocol over standard input and output. Add it to an assistant (Claude, Codex or any MCP client) as a local server whose command is <0/>. For example, in Claude Code:",
     "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
-  "its_own_tools_are_and_a0547f": {
-    "message": "Its own tools are <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/> and <10/>. The ones that change something do nothing until they’re called with <11/> set to true; without it, they say what they would do. With it, your AI app also asks you while Ask first is on, and before removing something even when it’s off. If your AI app can’t ask, <12/> is enough, even for removing something. The AI Tools page in Rivet Manager’s Settings has the switches for these tools.",
+  "its_own_tools_are_and_e813bc": {
+    "message": "Its own tools are <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/> and <10/>. The ones that change something do nothing until they’re called with <11/> set to true; without it, they say what they would do. When a tool is called with <12/> set to true, your AI app also asks you while Ask first is on. Before removing something, it asks even when Ask first is off. If your AI app can’t ask, <13/> is enough, even for removing something. The AI Tools page in Rivet Manager’s Settings has the switches for these tools.",
     "description": "Shown on /docs/tui/. Keep every <0>…</0> and <0/> tag around the matching words; they are links, emphasis, code and pictures."
   },
   "it_also_offers_the_ai_3a7802": {

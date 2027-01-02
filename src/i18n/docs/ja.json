@@ -983,6 +983,14 @@
     "message": "コピーされた内容をAIアプリのMCP設定に貼り付けます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "the_copied_lines_hold_the_82ce9e": {
+    "message": "コピーされた行には、AppImageも含め、お使いのアプリで動くコマンドが入っています。形式はJSONで、多くのAIアプリが受け付けます。Codexは別の形式を使うので、そちらには手動でアプリを追加してください。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "to_add_rivet_notes_by_ef2923": {
+    "message": "Claude CodeにRivet Notesを手動で追加するには：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "terminal_window_a07f4b": {
     "message": "ターミナルウィンドウ",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -993,6 +1001,10 @@
   },
   "copied_b7c3ca": {
     "message": "コピーしました！",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "does_the_same_in_codex_e2e6aa": {
+    "message": "は、Codexで同じことをします。どちらも、アプリのコマンドが<0/>にある必要があります。AppImageの場合は、<1/>の代わりにファイルのフルパスを指定してください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "offers_one_app_s_tools_f657fc": {
@@ -1513,6 +1525,10 @@
   },
   "changes_an_event_78fa6b": {
     "message": "予定を変更",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_77e88c": {
+    "message": "Ask firstがオンのとき（初期設定）、AIアプリは変更の前にあなたに確認します。設定のAI Toolsページには各ツールとAsk firstのスイッチがあり、AIアプリの設定に必要な行をコピーできます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "also_offers_the_tools_of_db5429": {
@@ -3171,6 +3187,10 @@
     "message": "ファイル全体を書き込み",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_d2436d": {
+    "message": "Ask firstがオンのとき（初期設定）、AIアプリは変更の前にあなたに確認します。ファイル全体の書き込みは、既存のファイルを置き換えることがあるため、必ず確認します。設定のAI Toolsページには各ツールとAsk firstのスイッチがあり、AIアプリの設定に必要な行をコピーできます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "to_build_it_from_source_aed62c": {
     "message": "ソースからビルドするなら、<0>Rivetsoftのappsリポジトリ</0>のチェックアウトの最上位でこれを実行します。リリースビルドを作り、プログラムを<1/>に置いて、アプリランチャーに追加します：",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -4053,6 +4073,10 @@
   },
   "lists_the_apps_for_a_df9499": {
     "message": "ファイルを開けるアプリを一覧表示、またはそのアプリで開く",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "with_ask_first_on_which_17a393": {
+    "message": "Ask firstがオンのとき（初期設定）、AIアプリは変更の前にあなたに確認します。ゴミ箱への移動は必ず確認します。設定のAI Toolsページには各ツールとAsk firstのスイッチがあり、AIアプリの設定に必要な行をコピーできます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "filters_1542d1": {
@@ -9939,6 +9963,10 @@
     "message": "ToDoのチェックを入れる・外す",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "with_ask_first_on_which_e72614": {
+    "message": "Ask firstがオンのとき（初期設定）、AIアプリは変更の前にあなたに確認します。ノートの書き込みは、既存のノートを置き換えることがあるため、必ず確認します。設定のAI Toolsページには各ツールとAsk firstのスイッチがあり、AIアプリの設定に必要な行をコピーできます。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "new_note_shift_ctrl_n_fbab49": {
     "message": "新しいノート。Shift+Ctrl+Nでフォルダーを作成。",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -14437,6 +14465,10 @@
   },
   "speaks_the_model_context_protocol_add7a5": {
     "message": "は標準入出力でModel Context Protocolを話します。アシスタント（Claude、Codexなど任意のMCPクライアント）に、コマンドが<0/>のローカルサーバーとして追加してください。たとえばClaude Codeでは：",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "its_own_tools_are_and_e813bc": {
+    "message": "自身のツールは<0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>です。何かを変更するツールは、<11/>をtrueにして呼ばれるまで何もせず、指定がなければ何をするかを伝えるだけです。<12/>をtrueにしてツールが呼ばれると、Ask firstがオンの間は、AIアプリもあなたに確認します。何かを削除する前には、Ask firstがオフでも確認します。AIアプリが確認できない場合は、削除であっても<13/>だけで実行されます。これらのツールのスイッチは、Rivet ManagerのSettingsのAI Toolsページにあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_also_offers_the_ai_3a7802": {
