@@ -77,7 +77,7 @@ Every app follows the channel chosen in Rivet Manager's settings, Stable when th
 claude mcp add rivet -- rivet-tui mcp
 ```
 
-Its own tools are `list_apps`, `app_status`, `install_app`, `update_apps`, `pin_app`, `remove_app`, `list_plugins`, `install_plugin`, `turn_plugin`, `remove_plugin` and `doctor`. The ones that change something do nothing until they're called with `confirm` set to true; without it, they say what they would do. With it, your AI app also asks you, if it can; if it can't, `confirm` is enough. Removing something asks even with Ask first off. Rivet Manager's Settings, AI Tools has the switches for these tools.
+Its own tools are `list_apps`, `app_status`, `install_app`, `update_apps`, `pin_app`, `remove_app`, `list_plugins`, `install_plugin`, `turn_plugin`, `remove_plugin` and `doctor`. The ones that change something do nothing until they're called with `confirm` set to true; without it, they say what they would do. When a tool is called with `confirm` set to true, your AI app also asks you while Ask first is on. Before removing something, it asks even when Ask first is off. If your AI app can't ask, `confirm` is enough, even for removing something. The AI Tools page in Rivet Manager's Settings has the switches for these tools.
 
 It also offers the AI tools of your installed Rivetsoft apps that are on your `PATH`, named for each app, such as `notes_search` or `files_list`. With Ask first on, which is the default, your AI app asks you before one of them changes something or reads something private, such as what a terminal shows or your notifications. Some tools always ask, such as the ones that delete something, run a command or upload files. Each app's own AI Tools switches apply. [Connect an AI app](/docs/ai-tools/) has more.
 

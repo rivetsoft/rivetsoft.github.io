@@ -1,9 +1,9 @@
 ---
 title: Connect an AI app
-description: Let an AI app use Rivetsoft's apps over MCP, choose which tools it gets and what it asks you before.
+description: Let an AI app use Rivetsoft's apps over MCP, choose which tools it can use and when it has to ask you first.
 ---
 
-AI assistants can use many of Rivetsoft's apps, through tools each app serves over the Model Context Protocol (MCP). Any AI app that speaks MCP can use them, such as Claude Code or Codex.
+You can let an AI app use Rivetsoft's apps for you, such as to find something in a PDF or turn on Night Light. It's optional, and nothing uses these tools until you connect an AI app. They work over the Model Context Protocol (MCP), so any AI app that speaks it can use them, such as Claude Code or Codex.
 
 These have AI tools: [Files](/docs/files/#ai-tools), [Notes](/docs/notes/#ai-tools), [Edit](/docs/edit/#ai-tools), [Calendar](/docs/calendar/#ai-tools), [Terminal](/docs/terminal/#ai-tools), [FTP](/docs/ftp/#ai-tools), [Reader](/docs/reader/#ai-tools), [Long Shot](/docs/longshot/#ai-tools), [Color](/docs/color/#ai-tools), [Vice](/docs/vice/#ai-tools), [Cinema](/docs/cinema/#ai-tools), [Snip](/docs/snip/#ai-tools), [Rivet Shell](/docs/shell/#ai-tools) and [Rivet Manager](/docs/manager/#ai-tools).
 
@@ -13,15 +13,15 @@ These have AI tools: [Files](/docs/files/#ai-tools), [Notes](/docs/notes/#ai-too
 2. Under Connect an AI app, choose Copy MCP setup, then This App or Rivetsoft's Apps.
 3. Paste what it copied into your AI app's MCP settings.
 
-The copied lines hold the command that works for your copy of the app, an AppImage included.
+The copied lines hold the command that works for your copy of the app, an AppImage included. The lines are JSON, which many AI apps accept. Codex uses a different format, so add the app there by hand.
 
-You can also add it by hand. In Claude Code, for Rivet Notes alone:
+To add Rivet Notes by hand in Claude Code:
 
 ```sh
 claude mcp add notes -- rivet-notes mcp
 ```
 
-`codex mcp add notes -- rivet-notes mcp` does the same in Codex.
+`codex mcp add notes -- rivet-notes mcp` does the same in Codex. Both need the app's command on your `PATH`. For an AppImage, give the file's full path in place of `rivet-notes`.
 
 ## One app, or all of them
 
@@ -35,7 +35,7 @@ An AppImage has to have been started once to be found. Each app still follows it
 
 [Rivet Manager TUI](/docs/tui/#for-ai-assistants) has a server of its own, `rivet-tui mcp`, which also installs and updates apps.
 
-## What asks first
+## When it asks you first
 
 Ask first is a switch in each app's AI Tools page, on by default.
 
@@ -46,7 +46,7 @@ Ask first is a switch in each app's AI Tools page, on by default.
 | Changes something | Asks you | Runs |
 | Some tools, such as the ones that delete something, run a command or upload files | Asks you | Asks you |
 
-The question comes through your AI app. If your AI app can't ask, the app refuses the tool. For a change or a private read you can turn Ask first off. For a tool that always asks, do it in the app yourself.
+The question comes through your AI app. If your AI app can't ask, the tool doesn't run. For a change or a private read, you can turn Ask first off. For something that always asks, use the app yourself instead. Rivet Manager TUI's own tools work a little differently, and [its page](/docs/tui/#for-ai-assistants) explains how.
 
 ## Turn tools off
 

@@ -68,7 +68,7 @@ The full key table is in the [Edit README](https://github.com/rivetsoft/apps/blo
 | `edit_apply_edit` | Replaces a piece of text in a file |
 | `edit_save` | Writes a file whole |
 
-With Ask first on, which is the default, your AI app asks you before a change or a private read. Writing a file whole, which can replace one, always asks. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need.
+With Ask first on, which is the default, your AI app asks you before a change. Writing a whole file always asks, because it can replace one you have. The AI Tools page in Preferences has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need.
 
 `rivet-edit mcp --all` also offers the tools of your other Rivetsoft apps that have them. [Connect an AI app](/docs/ai-tools/) has the setup.
 

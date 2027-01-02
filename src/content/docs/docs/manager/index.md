@@ -88,7 +88,7 @@ Before a build, Rivet Manager lists what it needs (git, Rust, a C compiler and t
 
 ## AI tools
 
-AI assistants can use Rivet Manager to see which of Rivetsoft's apps and plugins you have, install, update and remove them, turn plugins on or off, keep an app at a version, and run the Doctor's checks. The command is `rivet-manager mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a change. Removing something always asks.
+AI assistants can use Rivet Manager to see which of Rivetsoft's apps and plugins you have, install, update and remove them, turn plugins on or off, keep an app at a version, and check what your apps are missing. The command is `rivet-manager mcp`, a tool server that speaks MCP over standard input and output. With Ask first on, which is the default, your AI app asks you before a change. Removing something always asks.
 
 `rivet-manager mcp --all` also offers the tools of your other Rivetsoft apps that have them. The AI Tools page in Settings has a switch for each tool and for Ask first, and it copies the lines your AI app's settings need. [Connect an AI app](/docs/ai-tools/) has the setup.
 

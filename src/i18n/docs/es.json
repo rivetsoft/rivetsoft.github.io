@@ -43,6 +43,10 @@
     "message": "Principal",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "connect_an_ai_app_92d62a": {
+    "message": "Conecta una app de IA",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "rivetsoft_desktop_a3a4c0": {
     "message": "Escritorio Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -227,8 +231,8 @@
     "message": "Las apps de Rivetsoft tienen <0>páginas propias</0>, junto con las que aún están por llegar.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "next_install_rivetsoft_2b16fa": {
-    "message": "Siguiente <0/> <1>Instalar Rivetsoft</1>",
+  "next_connect_an_ai_app_33094f": {
+    "message": "Siguiente <0/> <1>Conecta una app de IA</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "connect_your_accounts_rivetsoft_fe5c91": {
@@ -935,6 +939,130 @@
     "message": "Siguiente <0/> <1>Resumen</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "connect_an_ai_app_rivetsoft_c835dd": {
+    "message": "Conecta una app de IA | Rivetsoft",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "let_an_ai_app_use_1d9177": {
+    "message": "Deja que una app de IA use las apps de Rivetsoft por MCP, y elige qué herramientas puede usar y cuándo tiene que preguntarte antes.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "set_it_up_40fae2": {
+    "message": "Configúralo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "one_app_or_all_of_5b6a3f": {
+    "message": "Una app, o todas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "when_it_asks_you_first_cb7a57": {
+    "message": "Cuándo te pregunta antes",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "turn_tools_off_c2ccb3": {
+    "message": "Desactiva herramientas",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "you_can_let_an_ai_e258b7": {
+    "message": "Puedes dejar que una app de IA use las apps de Rivetsoft por ti, por ejemplo para encontrar algo en un PDF o activar Night Light. Es opcional, y nada usa estas herramientas hasta que conectas una app de IA. Funcionan con el Model Context Protocol (MCP), así que puede usarlas cualquier app de IA que lo hable, como Claude Code o Codex.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "these_have_ai_tools_files_08a488": {
+    "message": "Estas tienen herramientas de IA: <0>Files</0>, <1>Notes</1>, <2>Edit</2>, <3>Calendar</3>, <4>Terminal</4>, <5>FTP</5>, <6>Reader</6>, <7>Long Shot</7>, <8>Color</8>, <9>Vice</9>, <10>Cinema</10>, <11>Snip</11>, <12>Rivet Shell</12> y <13>Rivet Manager</13>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "open_the_app_s_preferences_a06296": {
+    "message": "Abre las Preferencias de la app (Settings, en Rivet Shell y Rivet Manager) y ve a AI Tools.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "under_connect_an_ai_app_509e42": {
+    "message": "En Connect an AI app, elige Copy MCP setup y luego This App o Rivetsoft’s Apps.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "paste_what_it_copied_into_b463b5": {
+    "message": "Pega lo copiado en los ajustes de MCP de tu app de IA.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "terminal_window_a07f4b": {
+    "message": "Ventana de terminal",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "copy_to_clipboard_d8f482": {
+    "message": "Copiar al portapapeles",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "copied_b7c3ca": {
+    "message": "¡Copiado!",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "offers_one_app_s_tools_f657fc": {
+    "message": "ofrece las herramientas de una app. <0/> también ofrece las de tus otras apps de Rivetsoft que las tienen, así que una sola línea las cubre:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "an_appimage_has_to_have_73f14a": {
+    "message": "Para que se encuentre una AppImage, tiene que haberse abierto una vez. Cada app sigue respetando sus propios interruptores.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "rivet_manager_tui_has_a_3caef8": {
+    "message": "<0>Rivet Manager TUI</0> tiene su propio servidor, <1/>, que además instala y actualiza apps.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ask_first_is_a_switch_9d2513": {
+    "message": "Ask first es un interruptor de la página AI Tools de cada app, activado de forma predeterminada.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "what_a_tool_does_e84538": {
+    "message": "Lo que hace una herramienta",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ask_first_on_721dc4": {
+    "message": "Ask first activado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ask_first_off_0f6409": {
+    "message": "Ask first desactivado",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_1c6674": {
+    "message": "Lee",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "runs_fcde5c": {
+    "message": "Se ejecuta",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "reads_something_private_such_as_cb8148": {
+    "message": "Lee algo privado, como lo que muestra una terminal o tus notificaciones",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "asks_you_a19b88": {
+    "message": "Te pregunta",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "changes_something_e5ab9d": {
+    "message": "Cambia algo",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "some_tools_such_as_the_20084c": {
+    "message": "Algunas herramientas, como las que borran algo, ejecutan una orden o suben archivos",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_question_comes_through_your_d27abe": {
+    "message": "La pregunta te llega por tu app de IA. Si tu app de IA no puede preguntar, la herramienta no se ejecuta. Para un cambio o una lectura privada, puedes desactivar Ask first. Para lo que siempre pregunta, usa tú la app. Las herramientas propias de Rivet Manager TUI funcionan de forma algo distinta, y <0>su página</0> explica cómo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "the_ai_tools_page_also_a955a2": {
+    "message": "La página AI Tools también tiene un interruptor para toda la app y uno para cada herramienta. Una herramienta desactivada no se ofrece a tu app de IA.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "previous_what_rivetsoft_is_40bbf0": {
+    "message": "Anterior <0/> <1>Qué es Rivetsoft</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "next_install_rivetsoft_2b16fa": {
+    "message": "Siguiente <0/> <1>Instalar Rivetsoft</1>",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "apps_rivetsoft_cfd086": {
     "message": "Apps | Rivetsoft",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -1045,18 +1173,6 @@
   },
   "download_from_on_the_releases_b7e7ac": {
     "message": "Descarga <0/> de <1>{1} {0}</1> en la página de versiones.",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "terminal_window_a07f4b": {
-    "message": "Ventana de terminal",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "copy_to_clipboard_d8f482": {
-    "message": "Copiar al portapapeles",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
-  "copied_b7c3ca": {
-    "message": "¡Copiado!",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "in_rivet_manager_install_the_679494": {
@@ -1399,8 +1515,8 @@
     "message": "Cambia un evento",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "preferences_ai_tools_turns_them_936152": {
-    "message": "En Preferencias, AI Tools las activa o desactiva una a una, y decide si un cambio espera tu visto bueno; una herramienta que borra o sustituye algo siempre pregunta. <0/> ofrece las mismas herramientas junto con las de las demás apps.",
+  "also_offers_the_tools_of_db5429": {
+    "message": "también ofrece las herramientas de tus otras apps de Rivetsoft que las tienen. <0>Conecta una app de IA</0> explica cómo configurarlo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_calendar_is_an_alpha_a7a5b1": {
@@ -1577,6 +1693,14 @@
   },
   "softcore_draws_floating_windows_over_3e6630": {
     "message": "Softcore dibuja las ventanas flotantes sobre las columnas de su espacio de trabajo. Todavía no mantiene una en todos los espacios.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ai_assistants_can_use_rivet_d2482b": {
+    "message": "Los asistentes de IA pueden usar Rivet Cinema para ver qué se está reproduciendo y qué hay en la cola, reproducir archivos o añadirlos a la cola, y pausar, saltar o moverse por la reproducción. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de reproducir, poner en cola o controlar nada.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "also_offers_the_tools_of_907bdb": {
+    "message": "también ofrece las herramientas de tus otras apps de Rivetsoft que las tienen. La página AI Tools de Preferencias tiene un interruptor para cada herramienta y para Ask first, y copia las líneas que necesitan los ajustes de tu app de IA. <0>Conecta una app de IA</0> explica cómo configurarlo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "key_c67dd2": {
@@ -1837,6 +1961,10 @@
   },
   "bind_it_picks_copies_keeps_8f5724": {
     "message": "Asigna <0/>. Elige, copia, guarda el color en el historial y muestra una notificación. En Softcore:",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ai_assistants_can_use_rivet_827f4d": {
+    "message": "Los asistentes de IA pueden usar Rivet Color para convertir un color, comprobar el contraste, listar tonos y colores que combinan, leer tu historial y tus paletas, guardar un color en una paleta y abrir el selector de color para ti. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de guardar un color o abrir el selector.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_color_is_an_alpha_4674e2": {
@@ -2311,8 +2439,8 @@
     "message": "Si pusiste greetd como pantalla de inicio de sesión, vuelve a activar antes la anterior, por ejemplo <0/>. Después quita el paquete del escritorio: <1/> en Arch, o <2/> con tu gestor de paquetes en los demás.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "previous_what_rivetsoft_is_40bbf0": {
-    "message": "Anterior <0/> <1>Qué es Rivetsoft</1>",
+  "previous_connect_an_ai_app_0e7f1e": {
+    "message": "Anterior <0/> <1>Conecta una app de IA</1>",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "portals_rivetsoft_77ca04": {
@@ -4289,6 +4417,10 @@
   },
   "close_the_window_dd4923": {
     "message": "Cerrar la ventana.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ai_assistants_can_use_rivet_364058": {
+    "message": "Los asistentes de IA pueden usar Rivet FTP para listar tus conexiones guardadas y sus carpetas, descargar, subir y abrirte una conexión. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Las descargas y subidas nunca sobrescriben un archivo. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de descargar o abrir una conexión. Subir siempre pregunta.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "a_filter_field_above_each_a27016": {
@@ -8711,6 +8843,10 @@
     "message": "guarda líneas <0/>: <1/>, <2/>, <3/> y <4/> como en las demás apps de Rivetsoft, <5/> (el panel está abierto), <6/> (la fila de imágenes de abajo) y <7/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "ai_assistants_can_use_rivet_d08cc5": {
+    "message": "Los asistentes de IA pueden usar Rivet Long Shot para listar las imágenes de una carpeta, leer el tamaño y los datos de cámara de una imagen, girarla o voltearla y guardarla, y abrirte una. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de guardar o abrir una imagen.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_current_downloads_are_on_74d0be": {
     "message": "Las descargas actuales están en la <0>página de Long Shot</0>, y Rivet Manager y su versión de terminal lo instalan y actualizan. Para compilarlo desde el código, ejecuta esto desde la raíz de un clon del <1>repositorio de apps de Rivetsoft</1>. Compila una versión de publicación, pone el programa en <2/> y lo añade al lanzador de aplicaciones:",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -8917,6 +9053,14 @@
   },
   "another_rivet_manager_is_installing_7c364d": {
     "message": "<0>«Another Rivet Manager is installing or removing it right now».</0> Espera a que termine el otro (la bandeja, la ventana o una terminal) y vuelve a intentarlo.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ai_assistants_can_use_rivet_eff59e": {
+    "message": "Los asistentes de IA pueden usar Rivet Manager para ver qué apps y plugins de Rivetsoft tienes, instalarlos, actualizarlos y quitarlos, activar o desactivar plugins, mantener una app en una versión y comprobar qué les falta a tus apps. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de hacer un cambio. Quitar algo siempre pregunta.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "also_offers_the_tools_of_7d7fa4": {
+    "message": "también ofrece las herramientas de tus otras apps de Rivetsoft que las tienen. La página AI Tools de Settings tiene un interruptor para cada herramienta y para Ask first, y copia las líneas que necesitan los ajustes de tu app de IA. <0>Conecta una app de IA</0> explica cómo configurarlo.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "it_needs_and_which_nearly_2cce9d": {
@@ -9943,10 +10087,6 @@
     "message": "Qué significa",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "reads_1c6674": {
-    "message": "Lee",
-    "description": "Machine-drafted, not yet checked by a native speaker."
-  },
   "reads_the_file_or_note_f9aa39": {
     "message": "Lee el archivo o la nota que tienes abierta",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10491,6 +10631,10 @@
     "message": "Libros EPUB (lo siguiente previsto), rellenar formularios, añadir notas o resaltados a un PDF, imprimir cómics e imágenes y seleccionar texto en más de una página.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "ai_assistants_can_use_rivet_de7059": {
+    "message": "Los asistentes de IA pueden usar Rivet Reader para leer las páginas de un PDF como texto, buscar en él, leer su índice, listar los documentos que abriste hace poco y abrirte uno. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de abrir un documento.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_current_downloads_are_on_c7fe19": {
     "message": "Las descargas actuales están en la <0>página de Reader</0>, y Rivet Manager y su versión de terminal también lo instalan. Su AppImage y su archivo llevan PDFium, el motor de PDF que usa, así que no hay nada más que instalar. Para compilarlo desde el código, ejecuta esto desde la raíz de un clon del <1>repositorio de apps de Rivetsoft</1>. Compila una versión de publicación, pone el programa en <2/> y lo añade al lanzador de aplicaciones:",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -10659,8 +10803,8 @@
     "message": ", <0/>, <1/>, o un número",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_volume_757c0c": {
-    "message": "El volumen",
+  "the_volume_switches_the_sound_948495": {
+    "message": "El volumen. <0/> quita el sonido o lo devuelve; añade <1/> o <2/> para decir cuál",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "mic_mute_a130ae": {
@@ -10683,8 +10827,8 @@
     "message": "El reproductor de Now Playing; <0/> trae su ventana al frente",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "turns_that_on_or_off_828869": {
-    "message": "Activa o desactiva eso",
+  "turns_that_on_or_off_2390e1": {
+    "message": "Activa o desactiva eso; añade <0/> o <1/> para decir cuál",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "subpanel_name_ff3b93": {
@@ -10891,8 +11035,12 @@
     "message": "Lo que fue mal, cuando el shell se detuvo",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "if_a_tool_is_missing_184046": {
-    "message": "Si falta una herramienta, ese control simplemente no aparece. La lista incluye <0/>, <1/> (la ventana y la página de Sound), <2/>, <3/> (también la página Network), <4/> (también la página Bluetooth), <5/>, <6/> y <7/>. La página Printers funciona con CUPS. La música y el vídeo solo necesitan un reproductor que hable MPRIS. Night Light no necesita ninguna herramienta: en un compositor que deja a los programas fijar los colores de las pantallas (wlr-gamma-control), Softcore entre ellos, el shell las tiñe él mismo, desde la página Displays. Mientras otro programa de luz nocturna como wlsunset o gammastep está en marcha, el shell le deja las pantallas.",
+  "ai_assistants_can_use_rivet_2df7a8": {
+    "message": "Los asistentes de IA pueden usar Rivet Shell para ver el volumen, el brillo, la red, la batería y lo que se está reproduciendo, y leer tus notificaciones. Pueden cambiar el volumen, el brillo y el fondo de pantalla, controlar lo que se reproduce, activar o desactivar Do Not Disturb, Night Light y Keep Awake, y bloquear la pantalla. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de un cambio y antes de leer las notificaciones, que pueden mostrar códigos de inicio de sesión.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "if_a_tool_is_missing_1e3843": {
+    "message": "Si falta una herramienta, ese control simplemente no aparece. La lista incluye <0/>, <1/> (la ventana y la página de Sound), <2/> (también la página Network), <3/> (también la página Bluetooth), <4/>, <5/> y <6/>. El brillo no necesita ninguna herramienta; donde no se puede cambiar el brillo de una pantalla, el control deslizante se oculta. La página Printers funciona con CUPS. La música y el vídeo solo necesitan un reproductor que hable MPRIS. Night Light no necesita ninguna herramienta: en un compositor que deja a los programas fijar los colores de las pantallas (wlr-gamma-control), Softcore entre ellos, el shell las tiñe él mismo, desde la página Displays. Mientras otro programa de luz nocturna como wlsunset o gammastep está en marcha, el shell le deja las pantallas.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_freebsd_the_battery_comes_e7bc42": {
@@ -11177,6 +11325,10 @@
   },
   "copy_puts_the_finished_picture_65ba7a": {
     "message": "Copy pone la imagen terminada en el portapapeles como PNG. Con <0/> instalado sigue ahí cuando se cierra la ventana.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ai_assistants_can_use_rivet_5d4631": {
+    "message": "Los asistentes de IA pueden usar Rivet Snip para hacer una captura de pantalla, empezar y detener una grabación de pantalla, listar las que tienes y abrirte una imagen para que la marques. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Una grabación solo lleva sonido cuando se pide, y la pregunta que recibes lo dice. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de hacer cualquier cosa menos listar.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "select_crop_bccdf4": {
@@ -14139,6 +14291,10 @@
     "message": "Se guardan en <0/>, un <1/> por línea:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
+  "ai_assistants_can_use_rivet_3028fd": {
+    "message": "Los asistentes de IA pueden usar Rivet Terminal para listar las terminales que tienes abiertas, leer lo que muestra una y ejecutar una orden en una pestaña nueva donde puedes verla. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Para listar y leer, Rivet Terminal tiene que estar abierto. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de leer una terminal, que puede mostrar contraseñas y claves. Ejecutar una orden siempre pregunta.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
   "the_install_guide_has_the_470e6a": {
     "message": "La <0>guía de instalación</0> tiene las formas habituales. Descomprimir el archivo y ejecutar <1/> pone <2/> en <3/> y añade Rivet Terminal al lanzador de aplicaciones. Las descargas actuales están en la <4>página de Terminal</4>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
@@ -14271,8 +14427,8 @@
     "message": "habla el Model Context Protocol por entrada y salida estándar. Añádelo a un asistente (Claude, Codex o cualquier cliente MCP) como servidor local cuya orden es <0/>. Por ejemplo, en Claude Code:",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "its_tools_are_and_installing_3f664e": {
-    "message": "Sus herramientas son <0/>, <1/>, <2/>, <3/>, <4/>, <5/> y <6/>. Instalar, actualizar, retener y quitar no cambian nada hasta que se llaman con <7/> puesto a verdadero; sin eso, dicen lo que harían, para que el asistente pueda preguntarte antes.",
+  "it_also_offers_the_ai_3a7802": {
+    "message": "También ofrece las herramientas de IA de tus apps de Rivetsoft instaladas que están en tu <0/>, con el nombre de cada app, como <1/> o <2/>. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de que una de ellas cambie algo o lea algo privado, como lo que muestra una terminal o tus notificaciones. Algunas herramientas siempre preguntan, como las que borran algo, ejecutan una orden o suben archivos. Se aplican los interruptores de AI Tools de cada app. <3>Conecta una app de IA</3> cuenta más.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_is_installing_or_690328": {
@@ -14385,6 +14541,10 @@
   },
   "adding_to_a_compressed_tar_6f9aaa": {
     "message": "Añadir a un tar comprimido, borrar de un archivo, abrir un archivo directamente desde uno, archivos con contraseña y archivos divididos en partes.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "ai_assistants_can_use_rivet_6c7b0d": {
+    "message": "Los asistentes de IA pueden usar Rivet Vice para listar lo que hay en un archivo comprimido, extraerlo todo o una parte, y crear uno nuevo. La orden es <0/>, un servidor de herramientas que habla MCP por entrada y salida estándar. Extraer nunca sobrescribe un archivo. Con Ask first activado, que es lo predeterminado, tu app de IA te pregunta antes de extraer o crear un archivo comprimido.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_vice_is_an_alpha_eabbdd": {

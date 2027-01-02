@@ -63,7 +63,7 @@ rivet-shell --install-service      # start it with your session; --remove-servic
 | `softcore` | The Softcore item's popup, on Softcore |
 | `app-menu` | The App Menu item's first menu, with the keyboard in it |
 | `clipboard` | The [clipboard history](/docs/shell/clipboard/); `clipboard N` copies the Nth copy again, `clipboard clear` clears the ones not pinned |
-| `volume up`, `down`, `mute`, or a number | The volume; `mute on` and `mute off` set it one way |
+| `volume up`, `down`, `mute`, or a number | The volume. `mute` switches the sound off or back on; add `on` or `off` to say which |
 | `mic mute` | Mutes or unmutes the microphone |
 | `brightness up`, `down`, or a number | The screen's brightness |
 | `media play-pause`, `next`, `previous`, `raise` | The player in Now Playing; `raise` brings its window forward |
