@@ -87,7 +87,7 @@ ways, and each one is caught:
 | `unguarded-ffi` | An `extern "C" fn` doesn't start with `ffi::guard` |
 | `banned-crate` | The package depends on a crate you banned, directly or through another one |
 
-It also lists every exception to the lint pack, counts `unsafe` and calls to `Secret::expose`, and sums
+It also lists the exceptions to the lint pack that are written on one line, counts `unsafe` and calls to `Secret::expose`, and sums
 up each package in a line such as:
 
 ```text
@@ -96,15 +96,15 @@ touches: secrets · own files · programs you choose
 
 ## How it knows about dependencies
 
-The check follows every normal dependency. For each crate, it uses the first of these it finds:
+The check follows normal dependencies until it reaches a crate it has words for, and doesn't look past that one. It uses the first of these it finds:
 
 1. What you wrote under `[crates]` in `buckingbar.toml`.
 2. Its own table of well-known crates. It says, for example, that `reqwest` uses the network and `zbus`
    uses D-Bus.
 3. The crate's own declaration, if it has one.
 
-If there's none, it looks at that crate's dependencies and says nothing about the crate itself.
-Dependencies used only for tests or builds aren't counted, except that `[ban]` covers the ones for builds too.
+If it finds none of these, it still checks that crate's own dependencies, but it reports nothing about the crate itself.
+Dependencies used only for tests or builds aren't counted. The `[ban]` list is the exception: it covers build dependencies too.
 
 ## What it doesn't see
 
@@ -114,5 +114,7 @@ Dependencies used only for tests or builds aren't counted, except that `[ban]` c
   The lint pack still does.
 - The source scan looks for known calls by name, so one written another way gets past it.
 - Code inside `#[cfg(test)]` modules isn't scanned.
+- A program the crate runs can do anything. `exec = ["curl"]` with no `net` passes, and the summary still says "No network."
+- Only the source folders of the library and binaries are scanned, not `build.rs`, `tests/` or `examples/`.
 
 The [overview's limits](/docs/labs/buckingbar/#limits) cover what Buckingbar as a whole doesn't do.

@@ -25,8 +25,7 @@ let out = buckingbar::program!("git")
 println!("{}", out.stdout_text());
 ```
 
-`git` has to be under `exec` in your declaration, or the build stops. Programs run without a shell, so
-nothing in an argument is taken for a command. `program!` refuses `sh`, `bash` and the other shells by name.
+`git` has to be under `exec` in your declaration, or the build stops. Programs run without a shell, so no shell can read an argument as a command. `program!` refuses `sh`, `bash` and the other shells by name.
 
 Choose how to start it:
 
@@ -42,10 +41,10 @@ And set what you need:
 | --- | --- | --- |
 | `.timeout(limit)`, `.no_timeout()` | Kills the program after this long. `.spawn()` has no limit. | 60 seconds |
 | `.max_output(bytes)` | Keeps only the end of the output and of the errors, each up to this size | 16 MiB |
-| `.cancel(&flag)` | Kills the program when this `Arc<AtomicBool>` turns true | |
-| `.current_dir(dir)` | The folder to run it in | Yours |
+| `.cancel(&flag)` | Kills the program when this `Arc<AtomicBool>` turns true. `.spawn()` ignores it; call `.kill()` on the handle. | |
+| `.current_dir(dir)` | The folder to run it in | Your program's current folder |
 | `.env(name, value)`, `.env_remove(name)` | Sets or removes a variable | |
-| `.env_clear()`, `.pass_env(names)` | Starts with no variables, then passes only the ones you name | All of yours |
+| `.env_clear()`, `.pass_env(names)` | Starts with no variables, then passes only the ones you name | All of your program's variables |
 | `.stdin_bytes(bytes)`, `.stdin_inherit()` | What the program reads | Nothing |
 | `.stdin_secret(&secret)` | Hands it a secret on standard input | |
 | `.env_secret(name, &secret)` | Hands it a secret in a variable, which your other programs may be able to see | |
@@ -69,8 +68,9 @@ This needs `"any"` under `exec`, with a reason. The program gets only the usual 
 buckingbar::run::person_line(buckingbar::caps!(), &settings.command).run()?;
 ```
 
-This is the only door to a shell, and it needs `"any"` under `exec` too. Only give it a line the person
-typed themselves.
+This is the door for a command line, and it needs `"any"` under `exec` too. Only give it a line the person typed
+themselves. `program!` refuses a shell written by name, but `program!(dynamic: path)` runs whatever path it gets, a
+shell included.
 
 ## Write and read files
 
