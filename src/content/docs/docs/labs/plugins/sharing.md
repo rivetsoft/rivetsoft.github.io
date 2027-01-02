@@ -25,7 +25,7 @@ A plugin for both is listed in both. Each release names its version (the same as
 its `plugin.conf`), its download and its SHA-256. The pull request's check downloads your archive
 and reads it with the apps' rules. Rivetsoft reviews every listing before it's merged.
 
-[Sharing a plugin](/docs/shell/plugins/#sharing-a-plugin) in the Rivet Shell guide walks through a whole listing, field by field.
+[Sharing a plugin](/docs/labs/plugins/shell/#sharing-a-plugin) in the Rivet Shell guide walks through a whole listing, field by field.
 [CONTRIBUTING](https://github.com/rivetsoft/plugins/blob/main/CONTRIBUTING.md) in
 rivetsoft/plugins says what a review looks for.
 

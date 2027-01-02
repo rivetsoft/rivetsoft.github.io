@@ -171,4 +171,4 @@ export const marketPath = (id: string) => `plugins/?app=${id}`;
 export const marketAppsWithPlugins = marketApps.filter((app) => marketCount(app.id) > 0);
 
 /** The plugin guide in the docs (a site path, for `url()`). */
-export const pluginsGuidePath = "docs/shell/plugins/";
+export const pluginsGuidePath = "docs/labs/plugins/shell/";

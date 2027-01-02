@@ -1,0 +1,64 @@
+---
+title: Catchcan
+description: Turn a release tag into downloads, distro recipes, sums, signatures and release notes for a Rust program, from one table in Cargo.toml.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+{/* Made by npm run developers:sync from rivetsoft/catchcan README.md, README.md#getting-started, README.md#the-config, README.md#limits. Change it there, or in scripts/synced/labs/catchcan.mdx. */}
+
+<Aside type="caution" title="Work in progress">
+We're building Catchcan in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but don't depend on it yet.
+</Aside>
+
+Catchcan turns a release tag into downloads and packages for your Rust app. It builds the
+downloads for Linux, FreeBSD, macOS and Windows, and writes the recipes that Fedora, openSUSE,
+Debian, Ubuntu and Arch build from. It also makes the sums, signatures and release notes. You
+describe your app in one table in Cargo.toml, and Catchcan writes the GitHub workflow that does
+the rest when you push a tag.
+
+## Install it and make a first release
+
+```sh
+cargo install --locked --git https://github.com/rivetsoft/catchcan cargo-catchcan
+cargo catchcan init --gui          # or without --gui for a command-line tool
+cargo catchcan check
+cargo catchcan build               # dist/: archive and AppImage for this machine
+cargo catchcan sources             # dist/: tarballs, spec, Debian source package, PKGBUILD
+cargo catchcan workflow --out .github/workflows/release.yml
+git tag v0.1.0 && git push --tags
+```
+
+## The config
+
+```toml
+[package.metadata.catchcan]
+name = "Hello Catch"
+id = "org.example.HelloCatch"
+kind = "gui"
+desktop = "data/hello-catch.desktop"
+icon = "data/hello-catch.svg"
+icon-png = "data/hello-catch.png"
+targets = ["archive", "appimage", "rpm", "deb", "arch", "freebsd", "macos", "windows"]
+deps = ["window"]                      # words, turned into each distro's package names
+publish = "draft"                      # or "auto"
+copr = { project = "you/project" }
+obs = { project = "home:you:project" }
+```
+
+Version, license, description, repository and programs come from Cargo. Every key is in
+[config.rs](https://github.com/rivetsoft/catchcan/blob/main/crates/catchcan/src/config.rs), `cargo catchcan deps` lists the dependency words,
+and [examples/hello-catch](https://github.com/rivetsoft/catchcan/blob/main/examples/hello-catch) is a whole app shipped this way.
+
+## Limits
+
+- macOS and Windows downloads aren't signed or notarized yet, so Gatekeeper and SmartScreen
+  ask before the first run.
+- The recipes follow each distro's packaging, but they aren't a distro's review.
+- No Flatpak, Snap, MSI, NSIS or dmg yet.
+- It's for Rust projects only, and the workflow it writes is for GitHub Actions only. The commands
+  themselves run anywhere.
+
+## License
+
+MIT or Apache-2.0, your pick. The code is [rivetsoft/catchcan](https://github.com/rivetsoft/catchcan), and there's a shorter look at it on [Rivetsoft Labs](https://labs.rivetsoft.org/catchcan/).

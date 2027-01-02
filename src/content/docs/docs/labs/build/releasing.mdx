@@ -5,7 +5,7 @@ description: How a Rivetsoft app is released, in Rivetsoft's repository today an
 
 import { Aside } from '@astrojs/starlight/components';
 
-{/* Made by npm run developers:sync from rivetsoft/apps docs/cli.md#outside-rivetsofts-repository. Change it there, or in scripts/developers/releasing.mdx. */}
+{/* Made by npm run developers:sync from rivetsoft/apps docs/cli.md#outside-rivetsofts-repository. Change it there, or in scripts/synced/labs/build/releasing.mdx. */}
 
 A release is a GitHub release with the portable build (an archive with the program and `install.sh`) and an AppImage, each with a `.sha256`.
 
@@ -17,7 +17,7 @@ Start with a dry run. It changes nothing and lists the version, the last tag, th
 rivet release stopwatch --dry-run
 ```
 
-The steps are `rivet release bump`, `ship` and `live`. `ship` pushes the tag and a workflow builds the release as a draft; `live` publishes it. A new app is held back from release until it's ready; [Building an app](/docs/contributing/building-an-app/#11-from-held-to-released) has the steps from held to released, and [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md) has the details.
+The steps are `rivet release bump`, `ship` and `live`. `ship` pushes the tag and a workflow builds the release as a draft; `live` publishes it. A new app is held back from release until it's ready; [Building an app](/docs/labs/build/step-by-step/#11-from-held-to-released) has the steps from held to released, and [Releasing](https://github.com/rivetsoft/apps/blob/main/docs/releasing.md) has the details.
 
 ## From a repository of your own
 

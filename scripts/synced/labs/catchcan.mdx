@@ -1,0 +1,28 @@
+---
+title: Catchcan
+description: Turn a release tag into downloads, distro recipes, sums, signatures and release notes for a Rust program, from one table in Cargo.toml.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+We're building Catchcan in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but don't depend on it yet.
+</Aside>
+
+@include? catchcan:README.md since=catchcan-turns-a-release until=limits
+
+## Install it and make a first release
+
+@include? catchcan:README.md#getting-started
+
+## The config
+
+@include? catchcan:README.md#the-config
+
+## Limits
+
+@include? catchcan:README.md#limits
+
+## License
+
+MIT or Apache-2.0, your pick. The code is [rivetsoft/catchcan](https://github.com/rivetsoft/catchcan), and there's a shorter look at it on [Rivetsoft Labs](https://labs.rivetsoft.org/catchcan/).

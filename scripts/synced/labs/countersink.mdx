@@ -1,0 +1,36 @@
+---
+title: Countersink
+description: Give an egui app the Linux desktop's colors and fonts, a tray icon, panel menus, notifications, media keys and file picker.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+We're building Countersink in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but don't depend on it yet.
+</Aside>
+
+@include? countersink:README.md since=a-countersink-is until=each-piece-is-a
+
+## Install it
+
+Name the pieces you want as features. The desktop's look and reopening after a login are on by default; `full` turns on everything.
+
+```sh
+cargo add --git https://github.com/rivetsoft/countersink countersink --features menu,tray
+```
+
+## A first example
+
+@include? countersink:README.md since=when-the-desktop-has until=where-it-stands
+
+## What it does
+
+@include? countersink:README.md since=each-piece-is-a until=when-the-desktop-has
+
+## Limits
+
+@include? countersink:README.md#where-it-stands
+
+## License
+
+MIT or Apache-2.0, your pick. The code is [rivetsoft/countersink](https://github.com/rivetsoft/countersink), and there's a shorter look at it on [Rivetsoft Labs](https://labs.rivetsoft.org/countersink/).

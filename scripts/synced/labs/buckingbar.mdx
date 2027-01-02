@@ -1,0 +1,50 @@
+---
+title: Buckingbar
+description: A Rust library and a CI check that make the safe way to run a program, write a file or keep a secret the short way.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+We're building Buckingbar in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but don't depend on it yet.
+</Aside>
+
+@include? buckingbar:README.md since=a-bucking-bar until=the-limits-first
+
+## Install it and run a first check
+
+@include? buckingbar:README.md#getting-started
+
+## What it catches
+
+@include? buckingbar:README.md#what-it-catches
+
+## The doors
+
+@include? buckingbar:README.md#the-doors
+
+## Declaring what you touch
+
+@include? buckingbar:README.md#declaring-what-you-touch
+
+## In CI
+
+@include? buckingbar:README.md#in-ci
+
+## The lint pack
+
+@include? buckingbar:README.md#the-lint-pack
+
+## Test helpers
+
+@include? buckingbar:README.md#test-helpers
+
+## Limits
+
+It works on Linux, the BSDs and macOS only, and `cargo buckingbar check` only reports until you set `phase = "deny"`.
+
+@include? buckingbar:README.md#the-limits-first
+
+## License
+
+MIT or Apache-2.0, your pick. The code is [rivetsoft/buckingbar](https://github.com/rivetsoft/buckingbar), and there's a shorter look at it on [Rivetsoft Labs](https://labs.rivetsoft.org/buckingbar/).

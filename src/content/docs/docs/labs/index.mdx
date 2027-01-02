@@ -1,0 +1,41 @@
+---
+title: Labs docs
+description: For people who write code. Build a Rivet app, write a plugin, or use Rivetsoft's Rust libraries in a project of your own.
+tableOfContents: false
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+These docs are for people who write code. To install and use Rivetsoft's apps and desktop, read the [Docs](/docs/).
+
+## Build a Rivet app
+
+An app that looks and works like Rivetsoft's own: the same window, menus, Preferences and colors, from crates the apps share. It's made inside Rivetsoft's repository for now, so this is a way to build a whole app, not something you add to one you have.
+
+- [Getting started](/docs/labs/build/): install the `rivet` command and make a first app.
+- [The rivet command](/docs/labs/rivet-build/): the tool that makes, runs, checks, draws and releases a Rivet app.
+- [Components](/docs/labs/build/components/), [Icons](/docs/labs/build/icons/) and [The crates](/docs/labs/build/crates/): the parts it's built from.
+
+## Write a plugin
+
+Add to Rivet Shell, Rivet Notes, Rivet Edit or Rivet Files with a program of your own, in any language. Start with [Writing a plugin](/docs/labs/plugins/).
+
+## Use a library
+
+These drop into any Rust project. They don't need Rivetsoft's apps, its desktop or each other. See them on the bench at [labs.rivetsoft.org](https://labs.rivetsoft.org/).
+
+| Library | What it's for |
+| --- | --- |
+| [Buckingbar](/docs/labs/buckingbar/) | Running programs, writing files and keeping secrets safely, and a CI check of what each crate touches |
+| [Catchcan](/docs/labs/catchcan/) | Turning a release tag into downloads for every platform |
+| [Snapset](/docs/labs/snapset/) | Screenshot tests for egui apps, with no display |
+| [Countersink](/docs/labs/countersink/) | Fitting an egui app into the Linux desktop it runs on |
+| [Driftpin](/docs/labs/driftpin/) | Letting AI assistants use a desktop app, within the limits its user sets |
+
+<Aside type="caution" title="Work in progress">
+The libraries are being built in the open. They aren't finished, their APIs will change without notice, and none of them is on crates.io yet.
+</Aside>
+
+## Work on Rivetsoft
+
+Fix a bug or add a feature in the apps, the shell or Softcore: [Working on the code](/docs/labs/contributing/).

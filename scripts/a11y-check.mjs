@@ -25,7 +25,7 @@ const base = `http://127.0.0.1:${server.address().port}/`;
 const axe = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
 
 const post = readdirSync(join(dist, "blog"), { withFileTypes: true }).find((entry) => entry.isDirectory() && entry.name !== "category").name;
-const pages = ["", "files/", "shell/", "apps/", "desktop/", "releases/", "blog/", `blog/${post}/`, "plugins/", "roadmap/", "resources/", "assets/", "privacy/", "burrow-bubble/", "riveting/", "404.html", "docs/", "docs/files/", "docs/apps/install/", "de/", "de/docs/"];
+const pages = ["", "files/", "shell/", "apps/", "desktop/", "releases/", "blog/", `blog/${post}/`, "plugins/", "roadmap/", "resources/", "assets/", "privacy/", "burrow-bubble/", "riveting/", "404.html", "docs/", "docs/files/", "docs/apps/install/", "docs/labs/", "docs/labs/snapset/", "docs/labs/build/", "de/", "de/docs/"];
 
 const browser = await chromium.launch({ args: ["--host-resolver-rules=MAP analytics.rivetsoft.org ~NOTFOUND"] });
 const failures = new Map();

@@ -38,7 +38,7 @@ Rivet Shell is the desktop shell of the Rivet family, written in Rust. Each part
 
 - **What's in it:** as many panels as you like, sub panels that roll out of another panel, a dock, a launcher, quick settings, notifications, a password prompt for apps that need administrator rights, clipboard history, an on-screen display, desktop widgets, a lock screen and the wallpaper, with a Settings window.
 - **Colors:** pick a wallpaper and the shell runs matugen on it. Every Rivet app follows those colors live, and with qt6ct so do Qt apps. You can also choose a built-in palette, or a light or dark style and an accent.
-- **Plugins:** a plugin is a separate program in any language that talks to the shell in lines of JSON, so one that crashes can't take the shell down. Shared plugins are listed in a registry file anyone can add to by pull request. See [Plugins and hooks](/docs/shell/plugins/).
+- **Plugins:** a plugin is a separate program in any language that talks to the shell in lines of JSON, so one that crashes can't take the shell down. Shared plugins are listed in a registry file anyone can add to by pull request. See [Writing a Rivet Shell plugin](/docs/labs/plugins/shell/).
 - **With the apps:** Rivet Notes, FTP, Edit, Calendar and Color have plugins of their own, and the apps all share the shell's look. Under Softcore, Settings also edits the compositor's settings.
 
 Where it's younger: fewer people use it, it has no shared plugins yet, and you start it from your compositor's settings yourself. [The Rivet Shell docs](/docs/shell/) cover setup.

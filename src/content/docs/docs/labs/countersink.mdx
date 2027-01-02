@@ -1,0 +1,91 @@
+---
+title: Countersink
+description: Give an egui app the Linux desktop's colors and fonts, a tray icon, panel menus, notifications, media keys and file picker.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+{/* Made by npm run developers:sync from rivetsoft/countersink README.md, README.md#where-it-stands. Change it there, or in scripts/synced/labs/countersink.mdx. */}
+
+<Aside type="caution" title="Work in progress">
+We're building Countersink in the open. It isn't finished, its API will change without notice, and it isn't on crates.io yet. Try it, but don't depend on it yet.
+</Aside>
+
+A countersink is the bit that cuts a cone-shaped recess, so a rivet's head sits level with
+everything around it. Countersink does that for an [egui](https://github.com/emilk/egui) app on
+Linux, so the app stops sticking out of the desktop it runs on.
+
+## Install it
+
+Name the pieces you want as features. The desktop's look and reopening after a login are on by default; `full` turns on everything.
+
+```sh
+cargo add --git https://github.com/rivetsoft/countersink countersink --features menu,tray
+```
+
+## A first example
+
+When the desktop has something to tell your app, Countersink asks for a repaint and your app reads
+it in the next frame. Each piece takes a waker to do this (with egui, `countersink::waker(ctx)`):
+
+```rust
+// Once:
+let mut follow = countersink::theme::Follow::start(ctx);
+let tray = Tray::start(Spec::new("org.example.App", "App").icon_name("app"), countersink::waker(ctx))?;
+let app_menu = AppMenu::start(countersink::waker(ctx));
+
+// Every frame:
+follow.frame(ctx);
+app_menu.frame(|m| self.menus(m));
+tray.menu(|m| {
+    if m.item("Quit", "", true) {
+        self.quit();
+    }
+});
+```
+
+Jukebox (`examples/jukebox`) is a small playlist window that shows what Countersink does. When you
+switch the desktop to light, Jukebox changes with it. It answers to the media keys, its menus are
+on the panel and its icon is in the tray. It plays no sound: a clock stands in for the music.
+
+```sh
+cargo run -p jukebox -- --sample
+```
+
+## What it does
+
+Each piece is a Cargo feature, so you turn on only the ones you want. They share one session-bus
+connection, and none of them needs GTK, Qt or an async runtime.
+
+| Feature | What your app gets |
+|---|---|
+| `appearance`, `theme` | The desktop's dark or light, accent, contrast and motion settings, fonts, text scale and (on KDE) color scheme, as egui visuals. It follows them live. |
+| `menu` | Menus written once. They draw as egui's menu bar, or show on the panel's global menu, and a click there runs the same code. |
+| `tray` | A tray icon with a menu, written the same way as the window's menus. |
+| `notify` | Notifications, and the clicks, buttons and replies that come back. |
+| `media` | MPRIS: the media keys, the panel's player controls and `playerctl`. |
+| `dialogs` | The desktop's own file picker, opened over your window. |
+| `session` | The app keeps what it had open and comes back with it after a login. |
+| `icons`, `icons-render` | Icons from the desktop's icon theme, as egui textures. |
+
+## Limits
+
+It speaks egui 0.37 and zbus 5.
+
+- It's for Linux and the BSDs. There is nothing here for Windows or macOS.
+- It adds no look of its own: what isn't the desktop's is egui's.
+- The global menu works on Rivet Shell's panel (its App Menu item, on Softcore). KDE's, on X11 or
+  Wayland, is written from the protocol and hasn't been run on Plasma yet. Other X11 panels
+  haven't been tried either.
+- On Wayland a window can't be hidden, so an app there can't close to its tray icon.
+  `WindowRef::can_hide` tells you whether the window can be hidden. Where it can't, Jukebox
+  quits instead.
+- Reopening after a login is a best effort on desktops that don't restore sessions themselves:
+  the app learns the session is ending from systemd and logind, and a desktop that says
+  nothing before it closes the windows leaves nothing to reopen. So far this has been tested by
+  killing the app and starting it again, not with a real logout.
+- If all you need is a file dialog, [rfd](https://crates.io/crates/rfd) is the crate for that.
+
+## License
+
+MIT or Apache-2.0, your pick. The code is [rivetsoft/countersink](https://github.com/rivetsoft/countersink), and there's a shorter look at it on [Rivetsoft Labs](https://labs.rivetsoft.org/countersink/).

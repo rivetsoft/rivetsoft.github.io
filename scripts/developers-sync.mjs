@@ -1,13 +1,17 @@
 #!/usr/bin/env node
-// Writes the docs' Developers pages (src/content/docs/docs/developers/) from rivetsoft/apps, so
-// they say what the repository's own docs say. Each page starts as a template in
-// scripts/developers/: frontmatter and the site's own words, with lines that pull in the repo's
-// docs:
+// Writes the docs pages that come from our repositories, so they say what the repositories' own docs
+// say: Build a Rivet app and the library pages in the Labs docs, and a few of the user docs. A page
+// starts as a template in scripts/synced/, at the same path it has in src/content/docs/docs/
+// (scripts/synced/labs/build/icons.mdx writes docs/labs/build/icons.mdx): frontmatter and the
+// site's own words, with lines that pull in a repository's docs:
 //
 //   @include docs/cli.md#outside-rivetsofts-repository   one section (or the whole file, with no #)
 //   @include docs/cli.md without=how-its-built        the same, less some sections
-//   @include? docs/components.md                     optional: with no such file, no page
-//   @crates AGENTS.md                                the crate table, shortened
+//   @include docs/cli.md since=commands until=bundles    from one place to another: a heading's
+//                                                    anchor, or the start of a line written like one
+//   @include? docs/components.md                     optional: with no such file, the page is left as it is
+//   @include? snapset:README.md                      another rivetsoft repository's file
+//   @crates AGENTS.md without=driftpin               the crate table, shortened, less some crates
 //
 // Links to pages the site has become site links, the rest point at GitHub. Pictures are copied to
 // src/assets/screenshots/developers/, so they go through the image pipeline, and a dark picture
@@ -16,10 +20,7 @@
 //   npm run developers:sync                              GitHub, at main
 //   RIVET_APPS_REF=capy/developer-docs npm run developers:sync
 //   RIVET_APPS=../apps npm run developers:sync           a local checkout
-//
-// A template in scripts/synced/ makes a page outside Developers: scripts/synced/shell/plugins.mdx
-// writes src/content/docs/docs/shell/plugins.mdx, and
-// desktop/portals.mdx the Portals page.
+//   RIVET_LABS=.. npm run developers:sync                the folder with the libraries' checkouts
 //
 // Commit what it writes. The build reads only the committed pages.
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -27,25 +28,26 @@ import { dirname, join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const templates = join(root, "scripts/developers");
-const pagesDir = join(root, "src/content/docs/docs/developers");
-const syncedTemplates = join(root, "scripts/synced");
+const templates = join(root, "scripts/synced");
 const docsDir = join(root, "src/content/docs/docs");
 const picturesDir = join(root, "src/assets/screenshots/developers");
 const local = process.env.RIVET_APPS;
+const labs = process.env.RIVET_LABS;
 const ref = process.env.RIVET_APPS_REF || "main";
 const repoUrl = "https://github.com/rivetsoft/apps";
 
 // Repo docs that are pages here. The rest of the repository is linked on GitHub.
 const sitePages = {
-  "docs/cli.md": "/docs/developers/rivet-command/",
-  "docs/cli.md#outside-rivetsofts-repository": "/docs/developers/releasing/",
-  "docs/components.md": "/docs/developers/components/",
-  "docs/icons.md": "/docs/developers/icons/",
-  "docs/new-app.md": "/docs/developers/",
-  "docs/ecosystem.md#anatomy-of-a-rivetsoft-app-window": "/docs/developers/anatomy/",
-  "AGENTS.md": "/docs/developers/crates/",
-  "apps/rivet-shell/PLUGINS.md": "/docs/shell/plugins/",
+  "docs/cli.md": "/docs/labs/rivet-build/",
+  "docs/cli.md#outside-rivetsofts-repository": "/docs/labs/build/releasing/",
+  "docs/components.md": "/docs/labs/build/components/",
+  "docs/icons.md": "/docs/labs/build/icons/",
+  "docs/new-app.md": "/docs/labs/build/",
+  "docs/ecosystem.md#anatomy-of-a-rivetsoft-app-window": "/docs/labs/build/anatomy/",
+  "AGENTS.md": "/docs/labs/build/crates/",
+  "apps/rivet-shell/PLUGINS.md": "/docs/labs/plugins/shell/",
+  "apps/rivet-shell/PLUGINS.md#installing-one": "/docs/shell/plugins/#installing-one",
+  "apps/rivet-shell/PLUGINS.md#hooks": "/docs/shell/plugins/#hooks",
   "docs/portal.md": "/docs/desktop/portals/",
 };
 
@@ -53,15 +55,23 @@ const sitePages = {
 const partial = new Set(["AGENTS.md"]);
 
 const cache = new Map();
-/** A file of the apps repository as a Buffer, or null when it isn't there. */
+/** "snapset:README.md" is README.md in rivetsoft/snapset; a path with no repository is in rivetsoft/apps. */
+function inRepo(path) {
+  const [, repo = "apps", file] = path.match(/^(?:([a-z-]+):)?(.*)$/);
+  return { repo, file, url: `https://github.com/rivetsoft/${repo}` };
+}
+
+/** A file of one of our repositories as a Buffer, or null when it isn't there. */
 async function source(path) {
   if (cache.has(path)) return cache.get(path);
   let bytes = null;
-  if (local) {
-    const file = join(local, path);
+  const at = inRepo(path);
+  const folder = at.repo === "apps" ? local : labs && join(labs, at.repo);
+  if (folder) {
+    const file = join(folder, at.file);
     bytes = existsSync(file) ? readFileSync(file) : null;
   } else {
-    const response = await fetch(`https://raw.githubusercontent.com/rivetsoft/apps/${ref}/${path}`, { signal: AbortSignal.timeout(30_000) });
+    const response = await fetch(`https://raw.githubusercontent.com/rivetsoft/${at.repo}/${at.repo === "apps" ? ref : "main"}/${at.file}`, { signal: AbortSignal.timeout(30_000) });
     if (response.ok) bytes = Buffer.from(await response.arrayBuffer());
     else if (response.status !== 404) throw new Error(`GitHub HTTP ${response.status} for ${path}`);
   }
@@ -74,10 +84,8 @@ async function text(path) {
   return bytes && bytes.toString("utf8");
 }
 
-const posixPath = (p) => p.split("\\").join("/");
-
 /** The templates under scripts/synced/, as paths inside it (shell/plugins.mdx). */
-export function syncedPages(dir = syncedTemplates, prefix = "") {
+export function syncedPages(dir = templates, prefix = "") {
   if (!existsSync(dir)) return [];
   const found = [];
   for (const entry of readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
@@ -170,7 +178,13 @@ function section(md, from, without = []) {
 /** Where a link in a repo doc goes on the site: a site page, a heading on this page, or GitHub. */
 function linkTarget(target, from, page) {
   if (/^[a-z]+:/i.test(target)) return target;
-  if (target.startsWith("/")) return `${repoUrl}/blob/main${target}`;
+  const { repo, file: source, url } = inRepo(from);
+  if (target.startsWith("/")) return `${url}/blob/main${target}`;
+  if (repo !== "apps") {
+    const [path, hash = ""] = target.split("#");
+    if (!path && page.anchors.has(hash)) return target;
+    return `${url}/blob/main/${path ? posix.join(posix.dirname(source), path) : source}${hash ? "#" + hash : ""}`;
+  }
   const [path, hash = ""] = target.split("#");
   const file = path ? posix.normalize(posix.join(posix.dirname(from), path)) : from;
   if (file.startsWith("../")) return target;
@@ -295,7 +309,7 @@ async function copyPicture(path, page) {
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, bytes);
   written.add(file);
-  return posix.relative("src/content/docs/docs/developers", posix.join("src/assets/screenshots/developers", name));
+  return posix.relative(page.dir, posix.join("src/assets/screenshots/developers", name));
 }
 
 function importName(page, rel) {
@@ -335,7 +349,7 @@ export function shorten(description, limit = 170) {
 }
 
 /** AGENTS.md's crate table as two shorter tables: crates that draw, and crates with no interface. */
-async function crates(path, page) {
+async function crates(path, without = []) {
   const md = await text(path);
   if (!md) throw new Error(`No ${path}`);
   const start = md.indexOf("| Crate | What it holds |");
@@ -346,7 +360,8 @@ async function crates(path, page) {
     .slice(2)
     .filter((_, i, all) => all.slice(0, i + 1).every((l) => l.startsWith("|")))
     .map((l) => l.split(/(?<!\\)\|/).map((c) => c.trim()))
-    .map((cells) => ({ name: cells[1].replace(/`/g, ""), holds: cells[2] }));
+    .map((cells) => ({ name: cells[1].replace(/`/g, ""), holds: cells[2] }))
+    .filter((c) => !without.includes(c.name));
   const table = (list) =>
     ["| Crate | What it's for |", "| --- | --- |", ...list.map((c) => `| [\`${c.name}\`](${repoUrl}/tree/main/crates/${c.name}) | ${mdxSafe(shorten(c.holds))} |`)].join("\n");
   const headless = (c) => /with no (interface|window)|not a library/i.test(c.holds);
@@ -406,55 +421,68 @@ async function iconGrid(icons, page) {
     sets.push({ anchor: h.slug, label: h.text, note: lead.replace(/\s*\n\s*/g, " ").replace(/^Light[^.]*\.\s*/, "") });
   }
   iconData = { sets, icons: list };
-  page.extraImports.push("import IconGrid from '../../../../components/IconGrid.astro';");
+  page.extraImports.push(`import IconGrid from '${page.up}components/IconGrid.astro';`);
   return "<IconGrid />";
 }
 
 let iconData = { sets: [], icons: [] };
 const written = new Set();
 
-async function build(templateName, from = templates, into = pagesDir, base = "/docs/developers/") {
-  const template = readFileSync(join(from, templateName), "utf8");
+/** The line of `md` that `mark` names: a heading's anchor, or else the start of a line written like one. */
+function lineOf(md, mark) {
+  const heading = headings(md).find((h) => h.slug === mark);
+  return heading ? heading.line : md.split("\n").findIndex((line) => slug(line).startsWith(mark));
+}
+
+/** Leaves a page as it was last written, when what it's made from can't be read. */
+function keep(name, why) {
+  written.add(join(docsDir, `${name}.mdx`));
+  return { name, skipped: why };
+}
+
+async function build(templateName) {
+  const template = readFileSync(join(templates, templateName), "utf8");
   const name = templateName.replace(/\.mdx$/, "");
-  const page = { url: name === "index" ? base : `${base}${name}/`, imports: new Map(), usesThemeShot: false, anchors: new Set(), extraImports: [] };
+  const dir = posix.join("src/content/docs/docs", posix.dirname(templateName));
+  const page = { url: `/docs/${name.replace(/(^|\/)index$/, "$1").replace(/([^/])$/, "$1/")}`, dir, up: `${posix.relative(dir, "src")}/`, imports: new Map(), usesThemeShot: false, anchors: new Set(), extraImports: [] };
   const sources = [];
   const lines = [];
   for (const line of template.split("\n")) {
     const include = line.match(/^@include(\?)?\s+(\S+?)(?:#(\S+))?(?:\s+without=(\S+))?(?:\s+since=(\S+))?(?:\s+until=(\S+))?\s*$/);
-    const crateTable = line.match(/^@crates\s+(\S+)\s*$/);
+    const crateTable = line.match(/^@crates\s+(\S+)(?:\s+without=(\S+))?\s*$/);
     const iconList = line.match(/^@icons(\?)?\s+(\S+)\s*$/);
     if (include) {
       const [, optional, path, from, without, since, until] = include;
       const md = await text(path);
       if (!md) {
-        if (optional) return { name, skipped: `${path} is not in rivetsoft/apps at ${ref}` };
-        throw new Error(`${templateName}: ${path} is not in rivetsoft/apps at ${ref}`);
+        if (optional) return keep(name, `can't read ${path}`);
+        throw new Error(`${templateName}: can't read ${path}`);
       }
       sources.push(from ? `${path}#${from}` : path);
       let part = section(md, from, without ? without.split(",") : []);
       if (since) {
-        const start = headings(part).find((h) => h.slug === since);
-        if (!start) throw new Error(`${templateName}: no #${since} in ${path}`);
-        part = part.split("\n").slice(start.line).join("\n");
+        const start = lineOf(part, since);
+        if (start < 0) throw new Error(`${templateName}: no ${since} in ${path}`);
+        part = part.split("\n").slice(start).join("\n");
       }
       if (until) {
-        const stop = headings(part).find((h) => h.slug === until);
-        if (!stop) throw new Error(`${templateName}: no #${until} in ${path}`);
-        part = part.split("\n").slice(0, stop.line).join("\n");
+        const stop = lineOf(part, until);
+        if (stop < 0) throw new Error(`${templateName}: no ${until} in ${path}`);
+        part = part.split("\n").slice(0, stop).join("\n");
       }
       lines.push(await adapt(part, path, page));
     } else if (iconList) {
       const [, optional, path] = iconList;
       const json = await text(path);
       if (!json) {
-        if (optional) return { name, skipped: `${path} is not in rivetsoft/apps at ${ref}` };
+        if (optional) return keep(name, `can't read ${path}`);
         throw new Error(`${templateName}: ${path} is not in rivetsoft/apps at ${ref}`);
       }
       sources.push(path);
       lines.push(await iconGrid(JSON.parse(json), page));
     } else if (crateTable) {
       sources.push(`${crateTable[1]} (the crate table)`);
-      lines.push(await crates(crateTable[1], page));
+      lines.push(await crates(crateTable[1], crateTable[2]?.split(",")));
     } else lines.push(line);
   }
   const body = lines.join("\n");
@@ -464,13 +492,14 @@ async function build(templateName, from = templates, into = pagesDir, base = "/d
   const head = [];
   const templateImports = rest.match(/^import .*$/gm) ?? [];
   const content = rest.replace(/^import .*\n/gm, "").replace(/^\n+/, "");
-  if (page.usesThemeShot) head.push("import ThemeShot from '../../../../components/ThemeShot.astro';");
+  if (page.usesThemeShot) head.push(`import ThemeShot from '${page.up}components/ThemeShot.astro';`);
   head.push(...page.extraImports, ...templateImports);
   for (const [id, rel] of page.imports) head.push(`import ${id} from '${rel}';`);
-  const templatePath = posixPath(from === templates ? `scripts/developers/${templateName}` : `scripts/synced/${templateName}`);
-  const note = sources.length ? `{/* Made by npm run developers:sync from rivetsoft/apps ${[...new Set(sources)].join(", ")}. Change it there, or in ${templatePath}. */}` : "";
+  const from = [...new Set(sources.map((source) => inRepo(source).repo))];
+  const files = [...new Set(sources.map((source) => inRepo(source).file))];
+  const note = sources.length ? `{/* Made by npm run developers:sync from rivetsoft/${from.join(" and ")} ${files.join(", ")}. Change it there, or in scripts/synced/${templateName}. */}` : "";
   const out = [front, "", ...head, ...(head.length ? [""] : []), ...(note ? [note, ""] : []), content.trim(), ""].join("\n");
-  const file = join(into, `${name}.mdx`);
+  const file = join(docsDir, templateName);
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, out);
   written.add(file);
@@ -478,12 +507,10 @@ async function build(templateName, from = templates, into = pagesDir, base = "/d
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  mkdirSync(pagesDir, { recursive: true });
   const results = [];
-  for (const name of readdirSync(templates).filter((f) => f.endsWith(".mdx")).sort()) results.push(await build(name));
-  for (const name of syncedPages()) results.push(await build(name, syncedTemplates, docsDir, "/docs/"));
+  for (const name of syncedPages()) results.push(await build(name));
   writeFileSync(join(root, "src/data/developer-icons.json"), JSON.stringify(iconData, null, 1) + "\n");
-  // Pages and pictures this run didn't write are left over from an earlier one.
+  // Pictures this run didn't write are left over from an earlier one.
   const sweep = (dir) => {
     if (!existsSync(dir)) return;
     for (const entry of readdirSync(dir, { withFileTypes: true })) {
@@ -494,7 +521,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       } else if (!written.has(path)) rmSync(path);
     }
   };
-  sweep(pagesDir);
   sweep(picturesDir);
   for (const r of results) console.log(r.skipped ? `skipped ${r.name}: ${r.skipped}` : `wrote ${r.name}.mdx from ${r.sources.join(", ") || "the template"}`);
   console.log(`from ${local ? local : `rivetsoft/apps at ${ref}`}`);
