@@ -12,7 +12,8 @@ Rivetsoft's apps share their code through crates in the [apps repository](https:
 | Crate | What it's for |
 | --- | --- |
 | [`rivet-look`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-look) | The shared look: live desktop colors, fonts, icon themes, Rivetsoft's own icons, code colors, the egui theme, in-app windows. |
-| [`rivet-kit`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-kit) | Checks and screenshots: the software renderer that draws a window in memory. |
+| [`rivet-kit`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-kit) | Checks and screenshots: drawing a window in memory for `--screenshot`, with the software renderer re-exported from `snapset` as `rivet_kit::soft`. |
+| [`snapset`](https://github.com/rivetsoft/apps/tree/main/crates/snapset) | A copy of rivetsoft/snapset, Rivetsoft's standalone screenshot-testing library for egui, at the commit in `crates/snapset/PINNED`: the software renderer. |
 | [`rivet-app`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-app) | The Rivetsoft app layer: `App::new.run` is an app's whole `main`; `#[derive]` keeps each setting in one place, a field with its key; `#[derive]` writes `ALL`. |
 | [`rivet-media`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-media) | Previews: pictures, video frames, audio, text, thumbnails, the light box; full-size pictures with their frames and camera details. |
 | [`rivet-term`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-term) | The terminal: a shell in a pseudo-terminal, drawn as an egui widget. |
@@ -20,6 +21,7 @@ Rivetsoft's apps share their code through crates in the [apps repository](https:
 | [`rivet-lockscreen`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-lockscreen) | What Rivet Shell's lock screen and Rivet Greeter share: the screen's face and look, the Wayland program that shows it. |
 | [`pam-rivet-lockbox`](https://github.com/rivetsoft/apps/tree/main/crates/pam-rivet-lockbox) | `pam_rivet_lockbox.so`, Rivet Lockbox's PAM module. |
 | [`rivet-menu`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-menu) | An app's menus written once: drawn as its in-window menu bar, or recorded as a tree and served over `com.canonical.dbusmenu`. |
+| [`driftpin`](https://github.com/rivetsoft/apps/tree/main/crates/driftpin) | A copy of rivetsoft/driftpin, Rivetsoft's standalone library for giving a desktop app tools an AI assistant can use. |
 | [`rivet-ext-protocol`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-ext-protocol) | The plugin API as data, with only `serde_json` under it: versions, capabilities, events, documents, edits made together in characters. |
 | [`rivet-plugin`](https://github.com/rivetsoft/apps/tree/main/crates/rivet-plugin) | Writing a plugin in Rust: the program's side of the API, and examples with their plugin.conf, which `tests/e2e.rs` runs under `rivet-ext`'s host. |
 

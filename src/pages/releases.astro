@@ -194,7 +194,7 @@ const description = "Releases of Rivetsoft's apps and Softcore, newest first, wi
               </li>
               {bySlug.has(app.slug) && (
                 <li>
-                  <a href={url(`${app.slug}/`)}>About {app.name}</a>
+                  <a href={url(app.page ?? `${app.slug}/`)}>About {app.name}</a>
                 </li>
               )}
             </ul>
@@ -229,8 +229,8 @@ const description = "Releases of Rivetsoft's apps and Softcore, newest first, wi
         return params.getAll(name).join(",").split(",").filter(Boolean);
       };
       // Rivet Manager was Rivet Welcome and Rivet Manager TUI was rivetctl, and older links still ask
-      // for those. The apps' own pages on GitHub link to rivet-tui.
-      var renamed = { welcome: "manager", rivetctl: "tui", "rivet-tui": "tui" };
+      // for those. Rivet Build was Rivet CLI. The apps' own pages on GitHub link to rivet-tui and rivet-build.
+      var renamed = { welcome: "manager", rivetctl: "tui", "rivet-tui": "tui", cli: "build", "rivet-cli": "build", "rivet-build": "build" };
       var appsWanted = list("app").map(function (slug) { return renamed[slug] || slug; });
       var categories = list("category");
       var channel = params.get("channel") || "";

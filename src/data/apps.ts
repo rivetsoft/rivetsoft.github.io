@@ -47,6 +47,8 @@ export interface AppEntry {
   nav: boolean;
   /** Short header label. Defaults to the name. */
   navLabel?: string;
+  /** Its words, when rivetsoft/apps has none for it yet. Words in src/data/copy.json win over these. */
+  words?: Words;
   /** One line for the Apps menu and the cards: the app's headline, from src/data/copy.json. */
   line: string;
   /** Home index and generic page. Also the meta description. The line under the headline, from src/data/copy.json. */
@@ -98,8 +100,8 @@ export interface AppEntry {
   comingSoon?: boolean;
   /**
    * A page of its own outside the app pages, under public paths such as riveting/ (Riveting's
-   * page belongs with Burrow Bubble). A coming soon app with one links there in the menus and lists,
-   * still with no download or install line.
+   * page belongs with Burrow Bubble, and Rivet Build's is in the Developers docs). The menus and lists
+   * link there. A coming soon app with one still has no download or install line.
    */
   page?: string;
   /** schema.org applicationCategory. */
@@ -240,7 +242,6 @@ utilities/rivet-dev install manager`,
     tagPrefixes: ["rivet-tui-v", "rivetctl-v"],
     renamedFrom: { name: "rivetctl", tagPrefix: "rivetctl-v", program: "rivetctl" },
     program: "rivet-tui",
-    archPackage: "rivetctl",
     nav: false,
     applicationCategory: "UtilitiesApplication",
     icon: "rivet-tui.svg",
@@ -532,6 +533,22 @@ utilities/rivet-dev install color`,
     ],
   },
   {
+    slug: "build",
+    icon: "rivet-build.svg",
+    category: "development",
+    page: "docs/developers/rivet-command/",
+    words: {
+      headline: "Make, check, screenshot and release an app.",
+      line: "Rivet Build makes a new Rivetsoft app, runs it, checks it, draws its pictures, bundles it and releases it.",
+    },
+    name: "Rivet Build",
+    tagPrefixes: ["rivet-build-v", "rivet-cli-v"],
+    renamedFrom: { name: "Rivet CLI", tagPrefix: "rivet-cli-v", program: "rivet" },
+    nav: false,
+    applicationCategory: "DeveloperApplication",
+    readme: "apps/rivet-build/README.md",
+  },
+  {
     slug: "icons",
     homeShots: [
       { file: "shell/settings-dynamic-icons.jpg", alt: "The same icons in Rivet Shell's Appearance page: apps, folders and files on matching tiles, with a choice of shape and finish" },
@@ -787,16 +804,22 @@ utilities/rivet-dev install cinema`,
 ];
 
 /** Every app, held ones included, with its words: the headline as its line, and the plain line under it as its summary. The site reads apps. */
-export const allApps: AppEntry[] = listed.map((app) => ({ ...app, line: wordsFor(app.slug).headline, summary: wordsFor(app.slug).line ?? "" }));
+export const allApps: AppEntry[] = listed.map((app) => {
+  const { headline, line } = words.apps[app.slug] ?? app.words ?? wordsFor(app.slug);
+  return { ...app, line: headline, summary: line ?? "" };
+});
 
 /** The apps the site shows: every app but the held ones. Coming soon ones are listed too. */
 export const apps: AppEntry[] = allApps.filter((app) => !app.held);
 
-/** The apps with a page of their own: every listed app but the coming soon ones. */
-export const pageApps = apps.filter((app) => !app.comingSoon);
+/** The apps that are out: every listed app but the coming soon ones. */
+export const outApps = apps.filter((app) => !app.comingSoon);
+
+/** The apps with an app page, at /{slug}/: the ones that are out, but for one whose page is elsewhere. */
+export const pageApps = outApps.filter((app) => !app.page);
 
 /** Every app released from rivetsoft/apps. */
-export const releaseApps = pageApps.filter((app) => app.tagPrefixes.length > 0);
+export const releaseApps = outApps.filter((app) => app.tagPrefixes.length > 0);
 
 /** The apps the install guide lists, in its order: every released app that installs for one person. */
 export const installApps = releaseApps.filter((app) => !app.systemInstall);
@@ -809,7 +832,7 @@ export function programFor(app: { slug: string; program?: string; renamedFrom?: 
 
 /** The apps in Rivet's signed pacman repository (the `arch` release of rivetsoft/apps, set up as
  *  its docs/arch.md says). Held and coming soon apps have no package, so they never show here. */
-const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "tui", "calendar", "color", "fetch", "cursors", "snip", "vice", "shell", "reader", "longshot", "cinema"];
+const archSlugs = ["files", "ftp", "notes", "edit", "terminal", "manager", "tui", "calendar", "color", "fetch", "build", "cursors", "snip", "vice", "shell", "reader", "longshot", "cinema"];
 export const archApps = releaseApps.filter((app) => archSlugs.includes(app.slug));
 
 /** The key that signs the repository. public/rivet.asc is the same file as packaging/arch/rivet.asc in rivetsoft/apps. */

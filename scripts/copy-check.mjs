@@ -64,7 +64,7 @@ function check(where, owner, text, opts = {}) {
 // The words themselves, where the site shows them.
 const max = rules["headline-max"];
 for (const app of allApps) {
-  const w = words.apps[app.slug];
+  const w = words.apps[app.slug] ?? app.words;
   if (!w) {
     say("src/data/apps.ts", "missing", `${app.slug} has no words in src/data/copy.json (npm run copy:sync)`);
     continue;

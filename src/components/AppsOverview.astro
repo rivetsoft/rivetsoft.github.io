@@ -32,7 +32,7 @@ const pageFor = (app: (typeof allApps)[number]) => (app.held ? undefined : app.p
                 {app.held && <p class="apps-overview-soon">Built from source</p>}
                 <p class="apps-overview-links">
                   {documented.has(app.slug) && <a href={url(`docs/${app.slug}/`)}>Docs<span class="sr-only"> for {app.name}</span></a>}
-                  {page && <a href={url(page)}>App page<span class="sr-only"> for {app.name}</span></a>}
+                  {page && <a href={url(page)}>{page.startsWith("docs/") ? "Docs" : "App page"}<span class="sr-only"> for {app.name}</span></a>}
                 </p>
               </div>
             </li>

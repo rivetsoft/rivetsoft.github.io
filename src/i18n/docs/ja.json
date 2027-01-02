@@ -215,8 +215,8 @@
     "message": "<0>Rivet Lockbox</0>は、アプリが保存するパスワードを預かるキーリングです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_5491ac": {
-    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10>、<11>Cinema</11>はアプリで、<12>Rivet Fetch</12>（<13/>）はターミナル向けのシステム情報表示です。<14>Rivet Icons</14>と<15>Rivet Cursors</15>は、Rivetsoftのアイコンとポインターをほかのデスクトップに持ち込みます。",
+  "rivet_files_ftp_notes_edit_691e91": {
+    "message": "<0>Rivet Files</0>、<1>FTP</1>、<2>Notes</2>、<3>Edit</3>、<4>Terminal</4>、<5>Color</5>、<6>Snip</6>、<7>Vice</7>、<8>Calendar</8>、<9>Reader</9>、<10>Long Shot</10>、<11>Cinema</11>はアプリで、<12>Rivet Fetch</12>（<13/>）はターミナル向けのシステム情報表示です。<14>Rivet Icons</14>と<15>Rivet Cursors</15>は、Rivetsoftのアイコンとポインターをほかのデスクトップに持ち込みます。<16><17>Rivet Build</17></16>（<18/>）は自分のアプリを作るためのものです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_installs_and_updates_e46b96": {
@@ -1035,8 +1035,8 @@
     "message": "Rivet Shell、Softcore、Rivet Greeterはデスクトップの部品です。単体で入れる方法は<0>ほかのデスクトップで</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_apps_are_rivet_manager_2a074e": {
-    "message": "アプリはRivet Manager, Rivet Manager TUI, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinemaです。各リリースは、ダウンロード、チェックサム、リリースノート、タグ時点のソースコードのGitHubアーカイブとともに<0>リリースページ</0>にあります。",
+  "the_apps_are_rivet_manager_cc9fc6": {
+    "message": "アプリはRivet Manager, Rivet Manager TUI, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Build, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinemaです。各リリースは、ダウンロード、チェックサム、リリースノート、タグ時点のソースコードのGitHubアーカイブとともに<0>リリースページ</0>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_freebsd_its_steps_are_4689fd": {
@@ -1079,8 +1079,8 @@
     "message": "インストールします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_packages_are_they_update_9bd5d0": {
-    "message": "パッケージは<0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>、<16/>です。システムのほかの部分と一緒に更新されます。1つのアプリにはpacmanかRivet Managerのどちらかを使い、両方は使わないでください：<17/>にあるRivet Managerのコピーが先に実行されます。当面は、<18/>が<19>Rivet Manager TUI</19>の、<20/>がアプリを作る<21>Rivet Build</21>のパッケージです。アプリの削除や、パッケージを自分でビルドする方法は<22>Arch LinuxでのRivetsoft</22>にあります。",
+  "the_packages_are_they_update_077b35": {
+    "message": "パッケージは<0/>、<1/>、<2/>、<3/>、<4/>、<5/>、<6/>、<7/>、<8/>、<9/>、<10/>、<11/>、<12/>、<13/>、<14/>、<15/>、<16/>、<17/>です。システムのほかの部分と一緒に更新されます。1つのアプリにはpacmanかRivet Managerのどちらかを使い、両方は使わないでください：<18/>にあるRivet Managerのコピーが先に実行されます。<19>Rivet Manager TUI</19>は<20/>パッケージです。自分のアプリを作るための<21>Rivet Build</21>は<22/>です。アプリの削除や、パッケージを自分でビルドする方法は<23>Arch LinuxでのRivetsoft</23>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -3359,16 +3359,16 @@
     "message": "コマンドをインストールします。<0/>に入ります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_s_released_too_as_2dcbbc": {
-    "message": "プレリリースとしても公開されています：Rivet Managerか<0/>でインストールでき、AppImageとアーカイブは<1>GitHub</1>に、Archでは<2/>パッケージです。",
+  "you_can_install_it_from_2b3648": {
+    "message": "Rivet Managerから、または<0/>でインストールできます。<1>GitHub</1>にもAppImageとアーカイブがあり、Archでは<2/>パッケージです。リリースは今のところプレリリースです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "check_what_this_computer_has_344e7b": {
     "message": "このコンピューターにあるものを確認します。<0/>は足りないツールとライブラリを、インストールするコマンドつきで一覧にします。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_was_rivet_cli_and_fdb60c": {
-    "message": "{0}より前はRivet CLIという名前で、コマンドは<0/>でした。その名前でインストールした環境では、当面は<1/>でも動きます。詳しくは<2>Rivet Build</2>にあります。",
+  "before_it_was_called_rivet_117cf5": {
+    "message": "{0}より前はRivet CLIという名前で、コマンドは<0/>でした。それらのバージョンから更新した場合、当面は<1/>も使えます。詳しくは<2>Rivet Buildのページ</2>にあります。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "make_the_app_the_name_645c99": {
@@ -4303,8 +4303,16 @@
     "message": "共通の見た目：デスクトップの色へのライト追従、フォント、アイコンテーマ、Rivetsoft独自のアイコン、コードの色、eguiのテーマ、アプリ内ウィンドウ。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "checks_and_screenshots_the_software_2324a5": {
-    "message": "チェックとスクリーンショット：ウィンドウをメモリ上に描くソフトウェアレンダラー。",
+  "checks_and_screenshots_drawing_a_d21a14": {
+    "message": "チェックとスクリーンショット：<0/>のためにウィンドウをメモリ上に描きます。ソフトウェアレンダラーは<1/>のものを<2/>として再エクスポートしています。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "snapset_e8c433": {
+    "message": "snapset",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_copy_of_rivetsoft_snapset_04690b": {
+    "message": "rivetsoft/snapsetのコピー。egui向けのRivetsoftの独立したスクリーンショットテスト用ライブラリで、<0/>にあるコミットのものです：ソフトウェアレンダラー。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_app_0cc82d": {
@@ -4345,6 +4353,14 @@
   },
   "an_app_s_menus_written_8671cc": {
     "message": "アプリのメニューを一度だけ書く：ウィンドウ内のメニューバーとして描くか、ツリーとして記録して<0/>で提供します。",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "driftpin_04fe43": {
+    "message": "driftpin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_copy_of_rivetsoft_driftpin_cb24ad": {
+    "message": "rivetsoft/driftpinのコピー。AIアシスタントが使えるツールをデスクトップアプリに持たせる、Rivetsoftの独立したライブラリです。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_ext_protocol_7a130d": {
@@ -7587,8 +7603,8 @@
     "message": "以前はRivet Welcomeという名前でした。Rivet Welcomeは自分でRivet Managerに更新され、設定、固定したバージョン、トレイを引き継ぎます。<0/>でも起動します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_s_apps_each_have_03cd28": {
-    "message": "Rivetsoftの各アプリにはカードがあり、インストール状況、最新版、インストール、更新、開く、削除が表示されます。カードは「インストール済み」「ほかのアプリを入手」「近日公開」に分かれ、その下にユーティリティ（Rivet Icons、Rivet Cursors、Rivet Fetch）があります。各カードのバッジは、リリースに応じて安定版かアルファ版を示します。",
+  "rivetsoft_s_apps_each_have_28d06e": {
+    "message": "Rivetsoftの各アプリにはカードがあり、インストール状況、最新版、インストール、更新、開く、削除が表示されます。カードは「インストール済み」「ほかのアプリを入手」「近日公開」に分かれ、その下にユーティリティ（Rivet Icons、Rivet Cursors、Rivet Fetch、<0>Rivet Build</0>）があります。各カードのバッジは、リリースに応じて安定版かアルファ版を示します。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_and_softcore_are_d1b5c5": {
@@ -13951,8 +13967,8 @@
     "message": "Rivet Manager TUIはターミナルで使うRivet Managerで、コマンドは<0/>です。Rivetsoftアプリのインストール、更新、削除、ビルドを、全画面のリストか1コマンドずつで行い、<1/>でAIアシスタントにも同じことをさせられます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_was_called_rivetctl_up_68ae8e": {
-    "message": "{0}まではrivetctlという名前で、それらのバージョンは今も<0/>で実行します。{1}からはコマンドが<1/>になります。インストール済みのrivetctlは自分で更新してこれになり、当面は<2/>でも動きます。",
+  "up_to_version_it_was_45f180": {
+    "message": "バージョン{0}まではrivetctlという名前で、コマンドも同じでした。{1}からは、コマンドは<0/>です。rivetctlをインストール済みなら、更新するとRivet Manager TUIになります。<1/>コマンドも当面は使えます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_tui_x27_s_b94f5c": {
@@ -13967,8 +13983,8 @@
     "message": "Rivet Manager TUIはRivet ShellとSoftcoreも単体でインストールできます（Rivet Managerはできません）。デスクトップ全体は<0>Rivetsoftをインストール</0>してください。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_it_find_6a65d7": {
-    "message": "Rivet Managerでインストールできます：一覧でRivet Manager TUIを探してください。入れた後は<0/>が実行中でも最新に保ちます。または<1>Rivet Manager TUIのページ</1>からAppImageかアーカイブを入手してください。アーカイブの<2/>が<3/>を<4/>に置きます。",
+  "to_install_it_find_rivet_a885f3": {
+    "message": "インストールするには、Rivet Managerの一覧でRivet Manager TUIを探してください。入れた後は<0/>が実行中でも最新に保ちます。または<1>Rivet Manager TUIのページ</1>からAppImageかアーカイブを入手してください。アーカイブの<2/>が<3/>を<4/>に置きます。",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "run_on_its_own_every_9aba64": {

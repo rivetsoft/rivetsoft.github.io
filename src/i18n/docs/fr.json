@@ -215,8 +215,8 @@
     "message": "<0>Rivet Lockbox</0> est le trousseau, qui garde les mots de passe enregistrés par les applis.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_files_ftp_notes_edit_5491ac": {
-    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> et <11>Cinema</11> sont des applis, et <12>Rivet Fetch</12> (<13/>) est un résumé du système pour le terminal. <14>Rivet Icons</14> et <15>Rivet Cursors</15> apportent les icônes et pointeurs de Rivetsoft à d’autres bureaux.",
+  "rivet_files_ftp_notes_edit_691e91": {
+    "message": "<0>Rivet Files</0>, <1>FTP</1>, <2>Notes</2>, <3>Edit</3>, <4>Terminal</4>, <5>Color</5>, <6>Snip</6>, <7>Vice</7>, <8>Calendar</8>, <9>Reader</9>, <10>Long Shot</10> et <11>Cinema</11> sont des applis, et <12>Rivet Fetch</12> (<13/>) est un résumé du système pour le terminal. <14>Rivet Icons</14> et <15>Rivet Cursors</15> apportent les icônes et pointeurs de Rivetsoft à d’autres bureaux, et <16><17>Rivet Build</17></16> (<18/>) sert à créer tes propres applis.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_installs_and_updates_e46b96": {
@@ -1035,8 +1035,8 @@
     "message": "Rivet Shell, Softcore et Rivet Greeter sont des pièces du bureau. <0>Sur d’autres bureaux</0> explique comment les avoir seuls.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_apps_are_rivet_manager_2a074e": {
-    "message": "Les applis sont Rivet Manager, Rivet Manager TUI, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema. Chaque version, avec ses téléchargements, sommes de contrôle, notes et l’archive GitHub du code source à son étiquette, est sur la <0>page des versions</0>.",
+  "the_apps_are_rivet_manager_cc9fc6": {
+    "message": "Les applis sont Rivet Manager, Rivet Manager TUI, Rivet Files, Rivet FTP, Rivet Notes, Rivet Edit, Rivet Terminal, Rivet Color, Rivet Snip, Rivet Vice, Rivet Calendar, Rivet Fetch, Rivet Build, Rivet Icons, Rivet Cursors, Rivet Long Shot, Rivet Reader, Rivet Cinema. Chaque version, avec ses téléchargements, sommes de contrôle, notes et l’archive GitHub du code source à son étiquette, est sur la <0>page des versions</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "on_freebsd_its_steps_are_4689fd": {
@@ -1079,8 +1079,8 @@
     "message": "Installe.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "the_packages_are_they_update_9bd5d0": {
-    "message": "Les paquets sont <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>. Ils se mettent à jour avec le reste du système. Utilise pacman ou Rivet Manager pour une appli, pas les deux : la copie de Rivet Manager dans <17/> passe en premier. Pour l’instant, <18/> est le paquet de <19>Rivet Manager TUI</19> et <20/> celui de <21>Rivet Build</21>, qui crée des applis. Supprimer une appli et compiler les paquets toi-même sont expliqués dans <22>Rivetsoft sur Arch Linux</22>.",
+  "the_packages_are_they_update_077b35": {
+    "message": "Les paquets sont <0/>, <1/>, <2/>, <3/>, <4/>, <5/>, <6/>, <7/>, <8/>, <9/>, <10/>, <11/>, <12/>, <13/>, <14/>, <15/>, <16/>, <17/>. Ils se mettent à jour avec le reste du système. Utilise pacman ou Rivet Manager pour une appli, pas les deux : la copie de Rivet Manager dans <18/> passe en premier. <19>Rivet Manager TUI</19> est le paquet <20/>. <21>Rivet Build</21>, qui sert à créer tes propres applis, est <22/>. Supprimer une appli et compiler les paquets toi-même sont expliqués dans <23>Rivetsoft sur Arch Linux</23>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "what_rivet_manager_does_after_23b3e2": {
@@ -3359,16 +3359,16 @@
     "message": "Installe la commande. Elle va dans <0/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_s_released_too_as_2dcbbc": {
-    "message": "Il est aussi publié, en préversion : Rivet Manager ou <0/> l’installe, son AppImage et son archive sont sur <1>GitHub</1>, et sur Arch c’est le paquet <2/>.",
+  "you_can_install_it_from_2b3648": {
+    "message": "Tu peux l’installer depuis Rivet Manager ou avec <0/>. Il est aussi sur <1>GitHub</1> en AppImage et en archive, et sur Arch c’est le paquet <2/>. Ses versions sont des préversions pour l’instant.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "check_what_this_computer_has_344e7b": {
     "message": "Vérifie ce que cet ordinateur a. <0/> liste les outils et bibliothèques manquants, avec la commande qui les installe.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_was_rivet_cli_and_fdb60c": {
-    "message": "Avant {0}, c’était Rivet CLI, et sa commande <0/>. Là où il a été installé sous ce nom, <1/> le lance encore pour l’instant. Les détails sont dans <2>Rivet Build</2>.",
+  "before_it_was_called_rivet_117cf5": {
+    "message": "Avant {0}, il s’appelait Rivet CLI, et sa commande était <0/>. Si tu mets à jour depuis l’une de ces versions, <1/> marche encore pour l’instant. Les détails sont sur la <2>page de Rivet Build</2>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "make_the_app_the_name_645c99": {
@@ -4303,8 +4303,16 @@
     "message": "L’apparence commune : couleurs du bureau en direct, polices, thèmes d’icônes, icônes propres à Rivetsoft, couleurs de code, thème egui, fenêtres dans l’appli.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "checks_and_screenshots_the_software_2324a5": {
-    "message": "Vérifications et captures : le moteur de rendu logiciel qui dessine une fenêtre en mémoire.",
+  "checks_and_screenshots_drawing_a_d21a14": {
+    "message": "Vérifications et captures : dessine une fenêtre en mémoire pour <0/>, avec le moteur de rendu logiciel de <1/> réexporté sous le nom <2/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "snapset_e8c433": {
+    "message": "snapset",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_copy_of_rivetsoft_snapset_04690b": {
+    "message": "Une copie de rivetsoft/snapset, la bibliothèque autonome de Rivetsoft pour les tests par captures avec egui, au commit indiqué dans <0/> : le moteur de rendu logiciel.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_app_0cc82d": {
@@ -4345,6 +4353,14 @@
   },
   "an_app_s_menus_written_8671cc": {
     "message": "Les menus d’une appli écrits une fois : dessinés en barre de menus dans la fenêtre, ou enregistrés en arbre et servis par <0/>.",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "driftpin_04fe43": {
+    "message": "driftpin",
+    "description": "Machine-drafted, not yet checked by a native speaker."
+  },
+  "a_copy_of_rivetsoft_driftpin_cb24ad": {
+    "message": "Une copie de rivetsoft/driftpin, la bibliothèque autonome de Rivetsoft pour donner à une appli de bureau des outils qu’un assistant IA peut utiliser.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_ext_protocol_7a130d": {
@@ -7587,8 +7603,8 @@
     "message": "Il s’appelait Rivet Welcome avant. Un Rivet Welcome se met à jour en Rivet Manager et garde ses réglages, les versions que tu as figées et la zone de notification, et <0/> le démarre toujours.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivetsoft_s_apps_each_have_03cd28": {
-    "message": "Chaque appli Rivetsoft a une carte : ce qui est installé, ce qui est sorti, et Installer, Mettre à jour, Ouvrir ou Retirer. Les cartes sont groupées en Installées, Obtenir d’autres applis et Bientôt, avec les Utilitaires (Rivet Icons, Rivet Cursors et Rivet Fetch) en dessous. Le badge de chaque carte indique Stable ou Alpha, selon la version.",
+  "rivetsoft_s_apps_each_have_28d06e": {
+    "message": "Chaque appli Rivetsoft a une carte : ce qui est installé, ce qui est sorti, et Installer, Mettre à jour, Ouvrir ou Retirer. Les cartes sont groupées en Installées, Obtenir d’autres applis et Bientôt, avec les Utilitaires (Rivet Icons, Rivet Cursors, Rivet Fetch et <0>Rivet Build</0>) en dessous. Le badge de chaque carte indique Stable ou Alpha, selon la version.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_shell_and_softcore_are_d1b5c5": {
@@ -13951,8 +13967,8 @@
     "message": "Rivet Manager TUI est Rivet Manager dans le terminal, et sa commande est <0/>. Il installe, met à jour, retire et compile les applis Rivetsoft, dans une liste plein écran ou une commande à la fois, et <1/> permet à un assistant IA de faire de même.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "it_was_called_rivetctl_up_68ae8e": {
-    "message": "Il s’appelait rivetctl jusqu’à {0}, et ces versions se lancent toujours avec <0/>. À partir de {1}, la commande est <1/>. Un rivetctl installé se met à jour vers lui tout seul, et <2/> le lance encore pour l’instant.",
+  "up_to_version_it_was_45f180": {
+    "message": "Jusqu’à la version {0}, il s’appelait rivetctl, et sa commande aussi. À partir de {1}, la commande est <0/>. Si rivetctl est installé chez toi, mets-le à jour pour avoir Rivet Manager TUI. La commande <1/> marche encore pour l’instant.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "rivet_manager_tui_x27_s_b94f5c": {
@@ -13967,8 +13983,8 @@
     "message": "Rivet Manager TUI installe aussi Rivet Shell et Softcore seuls, ce que Rivet Manager ne fait pas. Pour le bureau complet, <0>installe Rivetsoft</0>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
-  "rivet_manager_installs_it_find_6a65d7": {
-    "message": "Rivet Manager l’installe : trouve Rivet Manager TUI dans sa liste. Une fois que tu l’as, <0/> le garde à jour, même pendant qu’il tourne. Ou prends l’AppImage ou l’archive sur la <1>page de Rivet Manager TUI</1> ; le <2/> de l’archive place <3/> dans <4/>.",
+  "to_install_it_find_rivet_a885f3": {
+    "message": "Pour l’installer, trouve Rivet Manager TUI dans la liste de Rivet Manager. Une fois que tu l’as, <0/> le garde à jour, même pendant qu’il tourne. Ou prends l’AppImage ou l’archive sur la <1>page de Rivet Manager TUI</1> ; le <2/> de l’archive place <3/> dans <4/>.",
     "description": "Machine-drafted, not yet checked by a native speaker."
   },
   "run_on_its_own_every_9aba64": {

@@ -5,7 +5,7 @@ description: Rivet Manager TUI installs, updates, removes and builds Rivetsoft's
 
 Rivet Manager TUI is Rivet Manager in the terminal, and its command is `rivet-tui`. It installs, updates, removes and builds Rivetsoft's apps, in a full-screen list or one command at a time, and `rivet-tui mcp` lets an AI assistant do the same.
 
-It was called rivetctl up to 0.11.0, and those versions are still run as `rivetctl`. From 0.12.0 on the command is `rivet-tui`. An installed rivetctl updates itself into it, and `rivetctl` still runs it for now.
+Up to version 0.11.0 it was called rivetctl, and so was its command. From 0.12.0 on, the command is `rivet-tui`. If you have rivetctl installed, update it to get Rivet Manager TUI. The `rivetctl` command still works for now.
 
 ![Rivet Manager TUI's list of Rivetsoft's apps in Rivet Terminal, with two updates](../../../../assets/screenshots/rivet-tui-wide.png)
 
@@ -15,7 +15,7 @@ Rivet Manager TUI also installs Rivet Shell and Softcore on their own, which Riv
 
 ## Get it
 
-Rivet Manager installs it: find Rivet Manager TUI in its list. Once you have it, `rivet-tui install tui` keeps it up to date, even while it's running. Or take the AppImage or the archive from the [Rivet Manager TUI page](/tui/); the archive's `install.sh` puts `rivet-tui` in `~/.local/bin`.
+To install it, find Rivet Manager TUI in Rivet Manager's list. Once you have it, `rivet-tui install tui` keeps it up to date, even while it's running. Or take the AppImage or the archive from the [Rivet Manager TUI page](/tui/); the archive's `install.sh` puts `rivet-tui` in `~/.local/bin`.
 
 ## The full-screen list
 

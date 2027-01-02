@@ -31,7 +31,7 @@ const shell = appBySlug("shell");
 const softcore = appBySlug("softcore");
 const greeter = appBySlug("greeter");
 const desktopSoon = apps.filter((app) => app.spotlight === "desktop" && app.comingSoon);
-// An app with a page of its own elsewhere (Riveting's, with Burrow Bubble) leaves Apps unmarked there.
+// An app with a page of its own elsewhere (Rivet Build's, in the docs) leaves Apps unmarked there.
 const inApps = groups.some((group) => group.apps.some((app) => app.slug === current && !app.page)) || current === "manager" || current === "tui" || current === "apps";
 const inDesktop = ["shell", "softcore", "greeter", "desktop"].includes(current);
 const inCloud = current === "cloud" || current === "riveting";
