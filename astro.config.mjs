@@ -51,7 +51,14 @@ const labsDocs = {
       label: "Libraries",
       items: [
         { label: "Buckingbar", link: "/docs/labs/buckingbar/" },
-        { label: "Catchcan", link: "/docs/labs/catchcan/" },
+        {
+          label: "Catchcan",
+          collapsed: true,
+          items: [
+            { label: "Overview", link: "/docs/labs/catchcan/" },
+            { label: "Downloads", link: "/docs/labs/catchcan/downloads/" },
+          ],
+        },
         {
           label: "Snapset",
           collapsed: true,

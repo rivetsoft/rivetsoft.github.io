@@ -1,0 +1,139 @@
+---
+title: Catchcan downloads
+description: The files Catchcan builds for Linux, FreeBSD, macOS and Windows, what's inside each one, and how to support older Linux systems.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Catchcan isn't finished, and its config will change without notice.
+</Aside>
+
+A download is a file people get from your release page and run, with nothing to compile. Name the ones
+you want in `targets`:
+
+```toml
+[package.metadata.catchcan]
+targets = ["archive", "appimage", "freebsd", "macos", "windows"]
+```
+
+For an app called Hello Catch, whose package is `hello-catch` 1.0.0, that makes:
+
+| Target | File | Built for |
+| --- | --- | --- |
+| `archive` | `hello-catch-1.0.0-x86_64-linux.tar.gz` | Linux, x86_64 and aarch64 |
+| `appimage` | `Hello_Catch-1.0.0-x86_64.AppImage` | Linux, x86_64 and aarch64 |
+| `freebsd` | `hello-catch-1.0.0-x86_64-freebsd.tar.gz` | FreeBSD, x86_64 |
+| `macos` | `hello-catch-1.0.0-aarch64-macos.tar.gz` | macOS, aarch64 and x86_64 |
+| `macos`, with `kind = "gui"` | `Hello_Catch-1.0.0-aarch64-macos.app.zip` as well | The same |
+| `windows` | `hello-catch-1.0.0-x86_64-windows.zip` | Windows, x86_64 |
+
+Each file gets a `.sha256` beside it. `appimage` needs the archive too, so you get both.
+
+`cargo catchcan build` makes the downloads for the computer you run it on and puts them in `dist`. The
+GitHub workflow makes the rest.
+
+## The archive
+
+The Linux, FreeBSD and macOS archives unpack to one folder. It holds your programs, the files they
+install, your README and license, and an `install.sh`. On a command line, people can run the program from that
+folder, or install it:
+
+```sh
+sh install.sh                              # for one person, in ~/.local
+sudo PREFIX=/usr/local sh install.sh       # for everyone
+sh install.sh --uninstall                  # take it away again
+```
+
+- For one person, it follows `XDG_BIN_HOME` and `XDG_DATA_HOME` when they're set.
+- To uninstall from a `PREFIX`, give the same `PREFIX` again.
+- The launcher entry gets the program's full path, so it works when the folder isn't on `PATH`.
+- Each file is written beside its place and then moved in, so updating a program that's running is fine.
+
+To run a command of your own after an install for one person, set `after-install`. It doesn't run
+with `PREFIX`.
+
+```toml
+[package.metadata.catchcan.archive]
+after-install = '"$BIN/hello-catch" --set-up'
+```
+
+If your app needs a different installer, write your own and name it. The archive is then a flat
+folder with that script, your programs, your documents and the `files` you list.
+
+```toml
+[package.metadata.catchcan.archive]
+install-script = "install.sh"
+files = [{ src = "data/hello-catch.service" }]
+```
+
+## The AppImage
+
+An AppImage is one file that runs without installing. Catchcan packs the same build as the archive, and
+starts the first program in `bins`. Making one needs `mksquashfs`, which is in the `squashfs-tools`
+package. The first time, Catchcan downloads AppImage's own
+[runtime](https://github.com/AppImage/type2-runtime) and keeps it in your cache folder.
+
+An AppImage uses the libraries of the system it runs on. If your program needs one that people may
+not have, carry it along:
+
+```toml
+[package.metadata.catchcan.appimage]
+libs = ["libxkbcommon.so.0"]
+
+[package.metadata.catchcan.linux]
+packages = ["libxkbcommon0"]
+```
+
+`libs` are file names, copied from the computer that builds the AppImage. `packages` are Ubuntu
+packages the workflow installs first, so the library is there to copy. Only the files you name are
+copied, so name any library they need in turn.
+
+## Older Linux systems
+
+A program built on a new Linux system may not start on an older one, because it asks for a newer
+glibc, the system's C library. The workflow builds on Ubuntu 22.04, so its downloads need glibc 2.35 or later. A build on
+your own computer may need a newer one.
+
+To reach further back, name the oldest glibc you want to support:
+
+```toml
+[package.metadata.catchcan.linux]
+glibc = "2.31"
+```
+
+Catchcan then links with [cargo-zigbuild](https://github.com/rust-cross/cargo-zigbuild). The workflow
+installs it; on your own computer you install it yourself. After the build, Catchcan reads each
+program and stops if one needs a newer glibc than you named. It doesn't check the libraries you carry in
+an AppImage.
+
+| Key under `linux` | What it does | Default |
+| --- | --- | --- |
+| `glibc` | Links for this glibc | The build system's own |
+| `glibc-max` | The newest glibc a program may need before the build stops | `glibc`, or no check |
+| `link-libs` | With `glibc` set, system libraries your program links to, such as `libpam.so` | None |
+| `arch` | Which of `x86_64` and `aarch64` get downloads | The app's `arch`, or both |
+| `runner` | The GitHub runner for x86_64, if you need newer libraries than Ubuntu 22.04 has | `ubuntu-22.04` |
+| `packages` | More Ubuntu packages the build needs | None |
+
+## FreeBSD
+
+The workflow builds in a FreeBSD 15 virtual machine. The archive has the same layout and `install.sh`
+as the Linux one.
+
+## macOS
+
+Every app gets an archive for Apple silicon and one for Intel. With `kind = "gui"` you also get the
+`.app`, zipped, for each. It asks for macOS 11 or later.
+
+For the app's icon, set `icon-png` to a square PNG of 16, 32, 64, 128, 256, 512 or 1024 pixels.
+
+The app isn't signed with an Apple developer certificate or notarized, so macOS asks before it opens
+the first time.
+
+## Windows
+
+The zip holds your programs and documents in one folder. There's no installer, and the launcher entry
+and icons stay out. Links, and files made by a command, are left out too.
+
+The programs aren't signed, so SmartScreen may ask before the first run.
