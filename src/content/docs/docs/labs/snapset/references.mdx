@@ -32,8 +32,8 @@ The two files are:
 - `settings.new.png`, what it looks like now
 - `settings.diff.png`, the differing pixels in red over a faded copy of the reference
 
-The message says how many pixels differ, the largest difference, and the box they're in. If the size
-changed, it says that too.
+The message says how many pixels differ, how big the largest difference is, and which box of the
+picture holds them. If the size changed, it says that too.
 
 Keep both files out of git with two lines in `.gitignore`:
 
@@ -83,6 +83,9 @@ use egui::FontFamily;
 use snapset::{Fonts, Scene};
 
 let fonts = Fonts::egui().add("tests/fonts/MyFont.ttf", &[FontFamily::Proportional]).unwrap();
+let form = |ui: &mut egui::Ui| {
+    ui.label("Hello");
+};
 let mut scene = Scene::new([260.0, 130.0], form).fonts(fonts);
 ```
 
@@ -138,8 +141,8 @@ Your app may still need its own system libraries to build.
 
 ## Make the tests faster
 
-Drawing is slow in an unoptimized build. Add this to the `Cargo.toml` at the top of your workspace,
-and only Snapset is optimized:
+Drawing is slow in an unoptimized build. To optimize Snapset and leave the rest of your build as it
+is, add this to the `Cargo.toml` at the top of your workspace:
 
 ```toml
 [profile.dev.package.snapset]

@@ -44,6 +44,7 @@ Call these before the first frame:
 A light picture at twice the scale:
 
 ```rust
+// form is the closure from the first example.
 let mut scene = Scene::new([260.0, 130.0], form)
     .scale(2.0)
     .setup(|ctx| ctx.set_visuals(egui::Visuals::light()));
@@ -104,6 +105,8 @@ The two numbers are how many pictures go in a row and the gap between them in pi
 To catch what a click starts, run the click first and count from there:
 
 ```rust
+// Where the button is.
+let plus = egui::Pos2::new(60.0, 45.0);
 scene.click(plus).run(3);
 let start = scene.time();
 let frames = scene.frames_at(&[start, start + 0.08, start + 0.3]);
@@ -133,9 +136,9 @@ snapset::check!("empty", scene.picture());
 
 ## Give the app a home folder
 
-An app that reads its settings would read yours. `Home` points `HOME`, the XDG folders and `TMPDIR`
-at a new temporary folder while it's in scope, then puts everything back and removes the folder, even
-when the test fails.
+Without this, an app that reads its settings would read your own. `Home` points `HOME`, the XDG
+folders and `TMPDIR` at a new temporary folder while it's in scope, then puts everything back and
+removes the folder, even when the test fails.
 
 ```rust
 use snapset::{Home, Scene};

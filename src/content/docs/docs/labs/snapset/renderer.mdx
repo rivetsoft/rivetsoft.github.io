@@ -63,8 +63,8 @@ is the order images use. `Order::Bgra` is Wayland's ARGB8888 on a little-endian 
 
 ## Draw only what changed
 
-Drawing a whole window for a blinking cursor is a waste. `Marks` remembers what a frame was made of,
-and comparing two frames gives the rectangle that can have changed:
+When only a cursor blinks, there's no need to draw the whole window again. `Marks` remembers what a
+frame was made of, and comparing two frames gives the rectangle that may have changed:
 
 ```rust
 use snapset::soft::{Marks, Order, draw_in};
