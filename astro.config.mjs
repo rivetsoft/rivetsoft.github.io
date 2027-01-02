@@ -50,7 +50,17 @@ const labsDocs = {
     {
       label: "Libraries",
       items: [
-        { label: "Buckingbar", link: "/docs/labs/buckingbar/" },
+        {
+          label: "Buckingbar",
+          collapsed: true,
+          items: [
+            { label: "Overview", link: "/docs/labs/buckingbar/" },
+            { label: "What it checks", link: "/docs/labs/buckingbar/checking/" },
+            { label: "The doors", link: "/docs/labs/buckingbar/doors/" },
+            { label: "In CI", link: "/docs/labs/buckingbar/ci/" },
+            { label: "Test helpers", link: "/docs/labs/buckingbar/testing/" },
+          ],
+        },
         {
           label: "Catchcan",
           collapsed: true,

@@ -1,0 +1,190 @@
+---
+title: Buckingbar's doors
+description: How to run programs, write files, join untrusted paths, keep secrets and use the network through Buckingbar, with every default.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Work in progress">
+Buckingbar isn't finished, and its API will change without notice.
+</Aside>
+
+A door is Buckingbar's function for a risky job, such as running a program or writing a file. Each one
+has the careful choices built in, so the short way to do the job is also the safe way.
+[`examples/doors`](https://github.com/rivetsoft/buckingbar/blob/main/examples/doors) runs them.
+
+## Run a program
+
+```rust
+use std::time::Duration;
+
+let out = buckingbar::program!("git")
+    .args(["log", "--oneline", "-n", "20"])
+    .timeout(Duration::from_secs(10))
+    .run()?;
+println!("{}", out.stdout_text());
+```
+
+`git` has to be under `exec` in your declaration, or the build stops. Programs run without a shell, so no shell can read an argument as a command. `program!` refuses `sh`, `bash` and the other shells by name.
+
+Choose how to start it:
+
+| Call | What it does |
+| --- | --- |
+| `.run()` | Waits, and returns an error if the program fails |
+| `.output()` | Waits, and returns the output even if the program fails |
+| `.spawn()` | Returns at once. The program is killed when you drop the handle, unless you call `.detach()`. |
+
+And set what you need:
+
+| Call | What it does | Default |
+| --- | --- | --- |
+| `.timeout(limit)`, `.no_timeout()` | Kills the program after this long. `.spawn()` has no limit. | 60 seconds |
+| `.max_output(bytes)` | Keeps only the end of the output and of the errors, each up to this size | 16 MiB |
+| `.cancel(&flag)` | Kills the program when this `Arc<AtomicBool>` turns true. After `.detach()` it no longer applies. | |
+| `.current_dir(dir)` | The folder to run it in | Your program's current folder |
+| `.env(name, value)`, `.env_remove(name)` | Sets or removes a variable | |
+| `.env_clear()`, `.pass_env(names)` | Starts with no variables, then passes only the ones you name | All of your program's variables |
+| `.stdin_bytes(bytes)`, `.stdin_inherit()` | What the program reads | Nothing |
+| `.stdin_secret(&secret)` | Hands it a secret on standard input | |
+| `.env_secret(name, &secret)` | Hands it a secret in a variable, which your other programs may be able to see | |
+| `.inherit_output()` | With `.spawn()`, shows the output where yours goes | Hidden |
+| `.doing("check the repository")` | What to call this in an error | "run git" |
+
+Killing a program also kills what it started, as long as that stayed in its process group.
+
+### A program chosen at run time
+
+```rust
+buckingbar::program!(dynamic: editor).arg(&file).no_timeout().run()?;
+```
+
+This needs `"any"` under `exec`, with a reason. The program gets only the usual session variables, such as
+`PATH`, `HOME` and `LANG`.
+
+### A command line the person wrote
+
+```rust
+buckingbar::run::person_line(buckingbar::caps!(), &settings.command).run()?;
+```
+
+This is the door for a command line, and it needs `"any"` under `exec` too. Only give it a line the person typed
+themselves. `program!` refuses a shell written by name. `program!(dynamic: "sh")` still runs one, and the check reports
+that. When the name comes from a variable, the check can't tell.
+
+## Write and read files
+
+| Call | What it does |
+| --- | --- |
+| `fs::write_atomic(path, bytes)` | Replaces a file in one step, so a crash never leaves half of it. It keeps the file's permissions and follows symlinks. |
+| `fs::write_private(path, bytes)` | The same for keys and tokens: only the person can read the file, and folders it makes are private too |
+| `fs::create_new(path)` | Makes a file, and fails if there's one already |
+| `fs::private_temp(tag)` | Makes a private temporary folder, and removes it when you drop it |
+| `fs::read_capped(path, limit)` | Reads a file, and fails if it's bigger than the limit |
+
+```rust
+buckingbar::fs::write_atomic(&path, text)?;
+let bytes = buckingbar::fs::read_capped(&path, 1 << 20)?;
+```
+
+For a reader that isn't a file, use `read::Bounded::new(reader, limit)` or
+`read::read_to_end(reader, limit)`.
+
+## Use a path from outside
+
+Names in an archive or a plugin can point anywhere. `Confined` keeps them inside one folder:
+
+```rust
+use buckingbar::path::Confined;
+
+let inside = Confined::new(&folder)?;
+inside.write_atomic(name, bytes)?;
+let file = inside.open(name)?;
+```
+
+It refuses `..`, absolute paths, and symlinks that lead out. `join` gives you the path, and `create_dir_all`
+makes folders.
+
+On Linux 5.6 and later, `open` has the kernel hold the path inside the folder. The other calls check the path
+first and then use it, so another program that can change the folder could swap in a symlink between the two.
+
+## Keep a secret
+
+```rust
+use buckingbar::Secret;
+
+let token = Secret::from("hunter2");
+println!("{token}");                 // Secret(…)
+if token.matches(given) { /* … */ }  // given is &[u8]
+```
+
+- Printing it, with `{}` or `{:?}`, shows `Secret(…)`.
+- It can't be a program's argument. Use `.stdin_secret()` or `.env_secret()`.
+- Its memory is cleared when you drop it.
+- `.expose()` gives you the value. `cargo buckingbar check` counts those calls. A copy you make of the value
+  is an ordinary string again.
+
+## Use the network
+
+```rust
+use buckingbar::{Url, net::Curl};
+
+let url = Url::parse("https://api.example.com")?.join("users")?.join(name)?;
+let reply = Curl::get(buckingbar::caps!(), url).bearer(&token).send()?.ok()?;
+println!("{}", reply.text());
+```
+
+`caps!()` stands for what your crate declares. Without `net = true`, this doesn't compile, and the error says
+which line to add.
+
+Requests go through the system's `curl`, so it has to be installed. The token goes to it on standard input
+and never shows in the list of running programs. `Url` encodes each part, so a `/` in a name stays part of
+the name.
+
+| Call | What it does | Default |
+| --- | --- | --- |
+| `.max_time(seconds)` | Limits the whole request | 30 |
+| `.connect_timeout(seconds)` | Limits the wait for a connection | 10 |
+| `.max_filesize(bytes)` | Limits the reply's size | 16 MiB |
+| `.max_redirects(n)` | How many redirects to follow | 5 |
+| `.allow_http()` | Allows plain `http://` too | HTTPS only |
+| `.header(name, value)`, `.header_secret(name, &secret)` | Adds a header | |
+| `.body(content_type, bytes)` | Adds a body | |
+| `.cancel(&flag)` | Stops the request when the flag turns true | |
+
+`Curl` also has `post`, `put`, `delete` and `request`. `.send()` returns any answer from the server, and `.ok()`
+turns one that isn't 2xx into an error.
+
+For sockets, use `net::connect`, `net::listen` (this computer only) and `net::listen_any`. Listening needs
+`listen` in your declaration.
+
+## The smaller doors
+
+| Call | What it does |
+| --- | --- |
+| `shell::quote(word)`, `shell::join(words)` | Writes words for a shell script |
+| `shell::quote_exec(words, codes)` | Writes the `Exec=` line of a desktop entry |
+| `shell::quote_ssh_config(value)` | Writes a value for an SSH config |
+| `ffi::guard(default, f)` | Keeps a panic inside an `extern "C"` callback, and returns `default` |
+| `env::set_before_threads(vars)` | Sets variables at the start of `main`. On Linux it refuses once another thread is running. |
+
+## Errors a person can read
+
+Every door returns the same `buckingbar::Error`:
+
+```text
+Couldn't save the settings: the disk is read-only (~/.config/calc)
+```
+
+Say what you were doing with `.doing()`. To act on the error, look at `.kind()`. `.details()` has the operating
+system's own words, for a log.
+
+```rust
+use buckingbar::{Kind, ResultExt};
+
+match std::fs::read(&path).doing("open the notes") {
+    Ok(bytes) => show(bytes),
+    Err(e) if e.kind() == Kind::NotFound => start_empty(),
+    Err(e) => eprintln!("{e}"),
+}
+```
